@@ -1,0 +1,245 @@
+[
+ {
+  "search_name": "머핀 광주 동명동",
+  "decision": "drop",
+  "reason": "캡션은 동명동 힙합 클럽 머핀인데 picked 은 동명로 56 러블리카페이고 카카오에도 동명동 머핀 클럽이 없다"
+ },
+ {
+  "search_name": "고창 선운사",
+  "decision": "replace",
+  "kakao_place_id": "7947126",
+  "reason": "캡션이 가리키는 곳은 사찰 선운사 본체인데 picked 은 부속 건물인 천왕문이라 사찰 POI 로 바꾼다"
+ },
+ {
+  "search_name": "인생쭈꾸미",
+  "decision": "drop",
+  "reason": "캡션은 광주 서구 운천로184번길 7 쭈꾸미집인데 picked 은 순천 호프집 인생역전이고 광주 인생쭈꾸미는 카카오에 없다"
+ },
+ {
+  "search_name": "광주식당",
+  "decision": "drop",
+  "reason": "캡션은 광산구 장덕로 41 광주식당인데 picked 은 같은 골목의 일품양평해장국이고 수완 광주식당은 카카오에 없다"
+ },
+ {
+  "search_name": "롯데마트 수완점 2층",
+  "decision": "replace",
+  "kakao_place_id": "17799491",
+  "reason": "캡션이 말하는 장소는 장신로 98 롯데마트 수완점 2층이므로 입점 매장인 아디다스 아울렛 대신 마트 본 POI 로 바꾼다"
+ },
+ {
+  "search_name": "엄니",
+  "decision": "replace",
+  "kakao_place_id": "206831746",
+  "reason": "캡션은 광산구 평동 가성비 뷔페 엄니인데 picked 은 서구 상무점이라 평동산단로 192 평동점으로 바꾼다"
+ },
+ {
+  "search_name": "멘모찌 수완본점",
+  "decision": "drop",
+  "reason": "캡션의 수완로50번길 44-11 수완 본점은 카카오에 없고 picked 은 동구 동명직영점이라 다른 지점이다"
+ },
+ {
+  "search_name": "춘자네소금구이",
+  "decision": "drop",
+  "reason": "캡션은 서구 상무연하로 16 상무지구 지점인데 picked 은 남구 봉선점이고 상무 지점은 카카오에 없다"
+ },
+ {
+  "search_name": "상무해장국(",
+  "decision": "keep",
+  "reason": "캡션 주소 서구 시청로 27 과 picked 상무감자탕&등갈비의 도로명이 일치하고 감자탕 무한리필이라는 업종도 맞는다"
+ },
+ {
+  "search_name": "오치옛날통닭",
+  "decision": "replace",
+  "kakao_place_id": "706040814",
+  "reason": "캡션 주소 북구 오치동 946-24 와 지번이 똑같은 치킨집 오치통닭&J푸드가 있어 스모프양념통닭 대신 그곳으로 바꾼다"
+ },
+ {
+  "search_name": "조봉순국밥",
+  "decision": "keep",
+  "reason": "캡션이 광산구 밥집으로 분류했고 picked 조봉순국밥 본점이 광산구 우산동에 있어 상호와 지역이 모두 맞는다"
+ },
+ {
+  "search_name": "송경솥밥 본점",
+  "decision": "keep",
+  "reason": "캡션의 동구 동명동 75-20 과 picked 송경솥밥 동명점의 지번이 같아 같은 가게다"
+ },
+ {
+  "search_name": "숙수 (SUKSU)",
+  "decision": "keep",
+  "reason": "캡션 주소 동구 금남로 226-11 ACC디자인호텔 11층과 picked 숙수 충장점의 도로명 주소가 일치한다"
+ },
+ {
+  "search_name": "어부의 초밥",
+  "decision": "drop",
+  "reason": "캡션은 서구 치평로 112 지하 초밥집인데 picked 은 나주 도시어부이고 어부의 초밥은 카카오에 없다"
+ },
+ {
+  "search_name": "담양 라온글램핑",
+  "decision": "keep",
+  "reason": "캡션 주소 담양군 용면 금성산성길 548 과 picked 라온캠핑장 담양지점이 같은 주소의 같은 캠핑장이다"
+ },
+ {
+  "search_name": "샤브20 광주첨단점",
+  "decision": "drop",
+  "reason": "캡션은 북구 첨단연신로 100 첨단점인데 picked 은 서구 상무점이고 광주에는 상무점만 카카오에 등록돼 있다"
+ },
+ {
+  "search_name": "돈",
+  "decision": "keep",
+  "reason": "캡션 주소 북구 용봉택지로 59 와 picked 돈 용봉점의 도로명 주소가 일치한다"
+ },
+ {
+  "search_name": "성원정닭한마리칼국수",
+  "decision": "replace",
+  "kakao_place_id": "2052539754",
+  "reason": "같은 주소에 성원정 본점과 성원정닭한마리 본점이 함께 있어 캡션 상호에 더 가까운 성원정닭한마리 본점으로 바꾼다"
+ },
+ {
+  "search_name": "이주막 첨단점",
+  "decision": "drop",
+  "reason": "캡션의 광산구 임방울대로800번길 48 이주막 첨단점은 카카오에 없고 picked 춘심이주막은 수완동의 다른 상호다"
+ },
+ {
+  "search_name": "우디앤버터",
+  "decision": "drop",
+  "reason": "캡션은 서구 화개중앙로의 광주 꽃집인데 picked 은 강진군 숙박업소 버터앤우디라 지역도 업종도 다르다"
+ },
+ {
+  "search_name": "두쫀쿠",
+  "decision": "drop",
+  "reason": "충장로에서 며칠만 연 팝업이라 고정 POI 가 없고 picked 은 광산구 송정동 피낭시에라 전혀 다른 가게다"
+ },
+ {
+  "search_name": "호정가",
+  "decision": "drop",
+  "reason": "캡션은 창평면에서 들르는 호정가 한과 매장인데 picked 은 금성면 제조업체 호정식품이고 창평에는 호정가 POI 가 없다"
+ },
+ {
+  "search_name": "보물섬회수산",
+  "decision": "keep",
+  "reason": "캡션 주소 북구 문흥동 995-3 과 picked 보물섬회직판장의 지번이 같고 업종도 횟집으로 같다"
+ },
+ {
+  "search_name": "붙임머리모든[MODEN]",
+  "decision": "replace",
+  "kakao_place_id": "433370568",
+  "reason": "캡션 주소 동구 지산로 46 에 붙임머리모든 POI 가 따로 있어 광산구 첨단점 대신 그곳으로 바꾼다"
+ },
+ {
+  "search_name": "첨단 더블유테라피마사지",
+  "decision": "replace",
+  "kakao_place_id": "1595538506",
+  "reason": "캡션 주소 광산구 임방울대로 552 와 상호가 그대로 맞는 첨단더블유테라피가 있어 쌍암동 W테라피에서 바꾼다"
+ },
+ {
+  "search_name": "대금육회",
+  "decision": "drop",
+  "reason": "캡션의 임방울대로800번길 52 대금육회는 카카오에 없고 picked 대금상회는 130m 떨어진 다른 상호의 고깃집이다"
+ },
+ {
+  "search_name": "장백산양꼬치 송정본점",
+  "decision": "keep",
+  "reason": "캡션 주소 광산구 송정로1번길 20 과 picked 장백산 송정직영점의 도로명 주소가 일치하는 같은 양꼬치집이다"
+ },
+ {
+  "search_name": "신안 퍼플섬",
+  "decision": "replace",
+  "kakao_place_id": "10406409",
+  "reason": "picked 이 주차장이라 업종이 맞지 않아 퍼플섬을 이루는 관광명소 POI 인 박지도로 바꾼다"
+ },
+ {
+  "search_name": "퍼드카페",
+  "decision": "keep",
+  "reason": "캡션 주소 동구 동계로15번길 7 과 picked 퍼드커피의 도로명 주소가 같고 업종도 카페로 맞는다"
+ },
+ {
+  "search_name": "광주무역회관",
+  "decision": "replace",
+  "kakao_place_id": "11265991",
+  "reason": "picked 미르솔루션은 같은 건물의 전기자재 업체라 업종이 맞지 않아 건물 POI 인 광주무역회관으로 바꾼다"
+ },
+ {
+  "search_name": "아필코 첨단점",
+  "decision": "keep",
+  "reason": "캡션 주소 광산구 첨단중앙로124번길 27 과 picked 아필코 본점의 도로명 주소가 일치한다"
+ },
+ {
+  "search_name": "쌍교숯불갈비",
+  "decision": "replace",
+  "kakao_place_id": "16204475",
+  "reason": "캡션은 담양 들꽃숲 바로 앞 지점을 말하므로 광산구 송정점 대신 봉산면 송강정로 212 담양본점으로 바꾼다"
+ },
+ {
+  "search_name": "롤링파스타 광주첨단점",
+  "decision": "drop",
+  "reason": "캡션이 적은 광산구 월계동 888-10 첨단점은 카카오에 없고 picked 은 수완점이라 다른 지점이다"
+ },
+ {
+  "search_name": "따뜻한밥상",
+  "decision": "keep",
+  "reason": "캡션이 서구 저가 밥집으로 분류했고 picked 따뜻한밥상 광주점이 서구 양동에 있어 지역이 맞는다"
+ },
+ {
+  "search_name": "빽다방",
+  "decision": "replace",
+  "kakao_place_id": "656834300",
+  "reason": "캡션은 돌배기집이 있는 시청로60번길 21-6 메가박스 건물 옆 매장이므로 상무1호점 대신 같은 주소의 상무메가점으로 바꾼다"
+ },
+ {
+  "search_name": "판다양꼬치 일곡점",
+  "decision": "drop",
+  "reason": "캡션 주소 북구 일곡동 832-1 주변에 판다양꼬치가 없고 picked 은 광산구 첨단점이라 다른 지점이다"
+ },
+ {
+  "search_name": "아크레타양림",
+  "decision": "replace",
+  "kakao_place_id": "487974003",
+  "reason": "캡션은 축제가 열린 아크레타양림 광장인데 picked 은 그 주차장이라 건물 POI 인 아크레타양림으로 바꾼다"
+ },
+ {
+  "search_name": "14일동안",
+  "decision": "keep",
+  "reason": "캡션 주소 서구 시청로 64 와 picked 칼로리바 광주상무점의 도로명 주소가 같고 캡션이 말하는 칼로리바 다이어트 관리와 업종도 맞는다"
+ },
+ {
+  "search_name": "용봉 패션독",
+  "decision": "keep",
+  "reason": "캡션은 용봉동 강아지 옷 가게이고 picked 패션독 광주본점이 북구 용봉동 반려동물용품점이라 맞는다"
+ },
+ {
+  "search_name": "Bangte",
+  "decision": "keep",
+  "reason": "캡션 주소 동구 동계천로 159-10 과 picked 빵테의 도로명 주소가 같고 Bangte 는 빵테의 로마자 표기다"
+ },
+ {
+  "search_name": "oxpc방",
+  "decision": "keep",
+  "reason": "캡션 주소 서구 상무번영로 37 과 picked 오엑스피시방 광주상무지구점의 도로명 주소가 일치한다"
+ },
+ {
+  "search_name": "첨단돌솥감자탕",
+  "decision": "drop",
+  "reason": "캡션에 주소도 지점명도 없어 광주에만 여덟 곳인 지점 가운데 picked 쌍촌5.18공원점을 고를 근거가 없다"
+ },
+ {
+  "search_name": "스시이안앤 광주하남점",
+  "decision": "drop",
+  "reason": "캡션 주소 광산구 우산동 1583-2 하남점은 카카오에 없고 picked 은 수완점이라 다른 지점이다"
+ },
+ {
+  "search_name": "ACC디자인호텔 11층",
+  "decision": "keep",
+  "reason": "캡션이 말한 금남로 226-11 호텔 11층 식당은 같은 주소에 등록된 유일한 음식점 POI 인 숙수 충장점이다"
+ },
+ {
+  "search_name": "AVVIO",
+  "decision": "keep",
+  "reason": "캡션 주소 동구 동계천로 159 와 picked 아비오의 도로명 주소가 같고 AVVIO 는 아비오의 알파벳 표기다"
+ },
+ {
+  "search_name": "상무초밥 상무본점",
+  "decision": "replace",
+  "kakao_place_id": "1579058409",
+  "reason": "캡션 주소 서구 치평동 1223 과 지번이 똑같은 상무초밥 상무점이 있어 칸세이스시에서 바꾼다"
+ }
+]

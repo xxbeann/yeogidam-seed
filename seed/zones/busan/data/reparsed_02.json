@@ -1,0 +1,1118 @@
+[
+  {
+    "code": "Daz0KLcmjxM",
+    "handle": "busanplanet",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "해운대 이벤트 광장",
+        "search_name": "해운대 이벤트광장",
+        "address_raw": null,
+        "hint": "해운대",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "해운대 모래사장",
+        "search_name": "해운대해수욕장",
+        "address_raw": null,
+        "hint": "해운대",
+        "order": 1,
+        "from": "caption",
+        "confidence": "medium"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "kept",
+    "change_note": "쿠키런 팝업스토어와 포토존, 에어벌룬은 행사명이라 잡지 않고 행사장으로 이름이 나온 해운대 이벤트광장과 모래사장(해운대해수욕장) 2곳을 그대로 두었으며, 같은 해운대 접두라 brand_list 로 걸렸을 뿐 프랜차이즈 지점 나열이 아님"
+  },
+  {
+    "code": "DdSplQvmkRm",
+    "handle": "busanplanet",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "롯데시네마 광복",
+        "search_name": "롯데시네마 광복",
+        "address_raw": null,
+        "hint": "광복동",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "롯데시네마 부산본점",
+        "search_name": "롯데시네마 부산본점",
+        "address_raw": null,
+        "hint": "서면",
+        "order": 1,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "CGV 서면",
+        "search_name": "CGV 서면",
+        "address_raw": null,
+        "hint": "서면",
+        "order": 2,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "CGV 센텀시티",
+        "search_name": "CGV 센텀시티",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 3,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "롯데시네마 센텀시티",
+        "search_name": "롯데시네마 센텀시티",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 4,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "영화의전당",
+        "search_name": "영화의전당",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 5,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "kept",
+    "change_note": "영화 인턴 무대인사 일정으로 극장 6곳이 방문 장소가 되는 경우라 6곳 모두 유지하고 hint 만 극장별 동네로 채움"
+  },
+  {
+    "code": "DPA0NrQCJ6y",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "치플레 광안리점",
+        "search_name": "치플레 광안리점",
+        "address_raw": null,
+        "hint": "광안리",
+        "order": 0,
+        "from": "caption",
+        "confidence": "medium"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "reduced",
+    "change_note": "치플레 말차 치즈케이크 출시 홍보이지만 본문이 광안리 웨이팅 핫플과 광안리 해시태그로 광안리점 한 곳을 다루고 있어 광안리점만 남기고, 판매 지점으로만 나열된 센텀시티신세계점은 뺌"
+  },
+  {
+    "code": "DQtYWUMgeFd",
+    "handle": "busantravel",
+    "relevant": false,
+    "places": [],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": "용용선생 겨울 신메뉴 홍보에 전국 매장과 전북대점, 부산동래점을 나열한 프랜차이즈 홍보로, 특정 지점 방문 내용이 아님",
+    "change": "dropped",
+    "change_note": "용용선생 겨울 신메뉴 홍보에 전국 매장과 전북대점, 부산동래점을 나열한 프랜차이즈 홍보로, 특정 지점 방문 내용이 아님"
+  },
+  {
+    "code": "DRgHww0E8fK",
+    "handle": "busantravel",
+    "relevant": false,
+    "places": [],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": "피자몰 신메뉴 3종 출시 홍보에 아트몰링부산하단점, NC해운대점과 전국 직영점을 나열한 프랜차이즈 홍보로, 특정 지점 방문 내용이 아님",
+    "change": "dropped",
+    "change_note": "피자몰 신메뉴 3종 출시 홍보에 아트몰링부산하단점, NC해운대점과 전국 직영점을 나열한 프랜차이즈 홍보로, 특정 지점 방문 내용이 아님"
+  },
+  {
+    "code": "DUpnb01GGs6",
+    "handle": "busantravel",
+    "relevant": false,
+    "places": [],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": "애슐리퀸즈 딸기 디저트 홍보에 부산 소재 매장 6곳을 나열한 프랜차이즈 광고로, 특정 지점 방문 내용이 아님",
+    "change": "dropped",
+    "change_note": "애슐리퀸즈 딸기 디저트 홍보에 부산 소재 매장 6곳을 나열한 프랜차이즈 광고로, 특정 지점 방문 내용이 아님"
+  },
+  {
+    "code": "DWXimSRCCij",
+    "handle": "busantravel",
+    "relevant": false,
+    "places": [],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": "세븐일레븐 과일 스무디 자판기 홍보에 판매 점포 4곳을 나열한 프랜차이즈 홍보이고 사진도 타 지역 매장이라 특정 지점 방문 내용이 아님",
+    "change": "dropped",
+    "change_note": "세븐일레븐 과일 스무디 자판기 홍보에 판매 점포 4곳을 나열한 프랜차이즈 홍보이고 사진도 타 지역 매장이라 특정 지점 방문 내용이 아님"
+  },
+  {
+    "code": "DWk8CnAmNoQ",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "광안리해양레포츠센터",
+        "search_name": "광안리해양레포츠센터",
+        "address_raw": "광안해변로54번길222",
+        "hint": "광안리",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(빌라쥬드아난티 루)를 버리고 캡션대로 다시 잡았으며, PLAY IN THE BOX 팝업은 행사명이라 빼고 행사장이자 벚꽃 요트 할인 장소인 광안리해양레포츠센터 1곳을 캡션 주소와 함께 넣음"
+  },
+  {
+    "code": "DWkvPtyk0Hk",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "#향화정",
+        "search_name": "향화정",
+        "address_raw": "경북 경주시 사정로57번길 17",
+        "hint": "황리단길",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(장소 없음)를 버리고 캡션의 경주 황리단길 꼬막비빔밥집 향화정을 주소와 함께 잡았으며, 부산 밖이지만 규칙대로 그대로 뽑음"
+  },
+  {
+    "code": "DWkhRszj9jW",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "#빌라쥬드아난티루",
+        "search_name": "빌라쥬드아난티 루",
+        "address_raw": "부산 기장군 기장읍 기장해안로 267-7",
+        "hint": "기장",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(2026부산국제보트쇼, 수영강 APEC 나루공원)를 버리고 캡션의 아난티 레스토랑 루를 주소와 함께 잡았으며, 임태훈 셰프 팝업은 행사명이라 장소로 잡지 않음"
+  },
+  {
+    "code": "DWoBRcsGPi0",
+    "handle": "busantravel",
+    "relevant": false,
+    "places": [],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": "4월 2일 밤 핑크문 관측 소식으로 캡션에 장소가 없음",
+    "change": "dropped",
+    "change_note": "밀린 결과(스튜디오잉크)를 버렸고 캡션은 핑크문 관측 소식뿐이라 장소 없음으로 처리"
+  },
+  {
+    "code": "DWn4lM1E2iA",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "벡스코 제1전시장",
+        "search_name": "벡스코 제1전시장",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "수영강APEC 나루공원",
+        "search_name": "APEC나루공원",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 1,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(스프링워크in부산)를 버리고, 2026부산국제보트쇼는 행사명이라 빼며 행사장으로 이름이 나온 벡스코 제1전시장과 APEC나루공원 2곳을 잡음"
+  },
+  {
+    "code": "DWnrcH7GNQZ",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "#스튜디오잉크",
+        "search_name": "스튜디오잉크",
+        "address_raw": "부산 수영구 광남로 121 4층 & B1",
+        "hint": "광안리",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(미례국밥 전포본점)를 버리고 캡션의 광안리 셀프사진관 스튜디오잉크를 주소와 함께 잡음"
+  },
+  {
+    "code": "DWndmS2GKNI",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "삼락생태공원 럭비구장",
+        "search_name": "삼락생태공원",
+        "address_raw": null,
+        "hint": "사상",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(장소 없음)를 버리고, 스프링워크in부산은 행사명이라 빼며 행사장으로 이름이 나온 삼락생태공원을 잡음"
+  },
+  {
+    "code": "DWnQZKuCHYy",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "#미례국밥 전포본점",
+        "search_name": "미례국밥 전포본점",
+        "address_raw": "부산 부산진구 전포동 356-10",
+        "hint": "전포",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(삼익비치타운아파트)를 버리고 캡션의 전포 우동국밥집 미례국밥 전포본점을 지번 주소와 함께 잡음"
+  },
+  {
+    "code": "DWnJbSrDDer",
+    "handle": "busantravel",
+    "relevant": false,
+    "places": [],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": "한교검 온라인 자격증 무료수강 광고로 캡션에 장소가 없음",
+    "change": "dropped",
+    "change_note": "밀린 결과(극장 4곳)를 버렸고 캡션은 온라인 교육 광고뿐이라 장소 없음으로 처리"
+  },
+  {
+    "code": "DWqpysJlWVf",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "삼익비치타운아파트",
+        "search_name": "삼익비치타운아파트",
+        "address_raw": "부산 수영구 광안해변로 100",
+        "hint": "남천동",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(사직야구장 랜덤토이샵)를 버리고 캡션의 벚꽃 명소 삼익비치타운아파트를 주소와 함께 잡음"
+  },
+  {
+    "code": "DWqXvqMmkJi",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "롯데시네마 광복",
+        "search_name": "롯데시네마 광복",
+        "address_raw": null,
+        "hint": "광복동",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "CGV 서면",
+        "search_name": "CGV 서면",
+        "address_raw": null,
+        "hint": "서면",
+        "order": 1,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "CGV 신세계백화점센텀시티점",
+        "search_name": "CGV 센텀시티",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 2,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "롯데시네마 센텀시티",
+        "search_name": "롯데시네마 센텀시티",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 3,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(스타벅스 화명강변DT점)를 버리고, 영화 짱구 무대인사 장소로 이름이 나온 극장 4곳을 잡았으며 무대인사는 시설이 방문 장소가 되는 경우라 유지"
+  },
+  {
+    "code": "DWqJ9SLCQB8",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "사직야구장 랜덤토이샵",
+        "search_name": "사직야구장 랜덤토이샵",
+        "address_raw": "부산 동래구 사직로 55-32",
+        "hint": "사직동",
+        "order": 0,
+        "from": "caption",
+        "confidence": "medium"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(만덕 덕천천)를 버리고 캡션의 사직야구장 랜덤토이샵을 잡았으며, 주소에서 광장 내 컨테이너 3루측 2층 같은 위치 설명은 떼고 도로명만 남김"
+  },
+  {
+    "code": "DWp1ZvdjHTC",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "스타벅스 화명강변DT점",
+        "search_name": "스타벅스 화명강변DT점",
+        "address_raw": "부산 북구 금곡대로 77 (덕천동)",
+        "hint": "덕천동",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(장소 없음, needs_media)를 버리고 캡션의 벚꽃뷰 스타벅스 화명강변DT점을 주소와 함께 잡았으며 캐러셀 확인은 필요 없음"
+  },
+  {
+    "code": "DWpkKP3jQ76",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "만덕 덕천천",
+        "search_name": "덕천천",
+        "address_raw": null,
+        "hint": "만덕동",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(장소 없음, needs_media)를 버리고 캡션의 벚꽃 스팟 덕천천을 잡았으며, 만덕 동네 표기는 hint 로 옮기고 동원공영주차장 주소는 주차장 것이라 address_raw 에 넣지 않음"
+  },
+  {
+    "code": "DWtNob_jhF_",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [],
+    "needs_media": true,
+    "media_reason": "부산 봄 디저트 12곳 모음인데 캡션에 상호가 하나도 없고 캐러셀 10장에 있을 것으로 보임",
+    "skip_reason": null,
+    "change": "media",
+    "change_note": "밀린 결과(하이프갸루)를 버렸고 캡션에 상호가 없는 12곳 모음이라 캐러셀 판독으로 넘김"
+  },
+  {
+    "code": "DWsI86lDYg4",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [],
+    "needs_media": true,
+    "media_reason": "부산 무한리필 27곳 모음인데 캡션에 상호가 없고(폐업 안내된 청년고기장수 제외) 캐러셀 10장에 있을 것으로 보임",
+    "skip_reason": null,
+    "change": "media",
+    "change_note": "기존 결과도 needs_media 였지만 밀린 결과라 다시 판정했고, 캡션에 상호가 없는 27곳 모음이라 캐러셀 판독으로 넘기며 폐업 안내된 청년고기장수는 잡지 않음"
+  },
+  {
+    "code": "DWvyaoSDoHG",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "하이프갸루",
+        "search_name": "하이프갸루",
+        "address_raw": "부산 부산진구 중앙대로702번길 17",
+        "hint": "서면",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(우사기)를 버리고 캡션의 서면 갸루 컨셉 뽑기방 하이프갸루를 주소와 함께 잡음"
+  },
+  {
+    "code": "DWutwDACZcg",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [],
+    "needs_media": true,
+    "media_reason": "부산 심야데이트 스팟 24곳 모음인데 캡션에 장소 이름이 없고 캐러셀 10장에 있을 것으로 보임",
+    "skip_reason": null,
+    "change": "media",
+    "change_note": "밀린 결과(부산민주공원)를 버렸고 캡션에 장소 이름이 없는 24곳 모음이라 캐러셀 판독으로 넘김"
+  },
+  {
+    "code": "DWyhsmniIfI",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "우사기",
+        "search_name": "우사기",
+        "address_raw": "부산 수영구 수영로588번길 101 1층",
+        "hint": null,
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": true,
+    "media_reason": "부산 푸딩맛집 17곳 모음인데 캡션에는 주소 정정으로 추가된 우사기 1곳만 있고 나머지 16곳은 캐러셀 9장에 있을 것으로 보임",
+    "skip_reason": null,
+    "change": "media",
+    "change_note": "밀린 결과(김천 연화지)를 버리고 캡션에 주소 정정으로 나온 우사기 1곳을 잡았으며 나머지 16곳은 캐러셀 판독으로 넘김"
+  },
+  {
+    "code": "DWyUOjjARTK",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "부산민주공원",
+        "search_name": "부산민주공원",
+        "address_raw": "부산 중구 민주공원길 19",
+        "hint": "영주동",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(아이러브페스티벌)를 버리고 캡션의 겹벚꽃 스팟 부산민주공원을 주소와 함께 잡음"
+  },
+  {
+    "code": "DWyNlKpimSt",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "김천 연화지",
+        "search_name": "김천 연화지",
+        "address_raw": null,
+        "hint": "김천 교동",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(근이네당근)를 버리고 캡션의 김천 연화지를 잡았으며, 김천시 교동은 번지가 없어 주소 대신 hint 로 둠"
+  },
+  {
+    "code": "DWyE44Lk_ug",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "부산은행 본점",
+        "search_name": "부산은행 본점",
+        "address_raw": null,
+        "hint": "문현동",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(할미방)를 버리고, 아이러브페스티벌은 행사명이라 빼며 행사장으로 이름이 나온 부산은행 본점 1곳을 잡았고 BIFC 앞마당은 같은 단지라 따로 잡지 않음"
+  },
+  {
+    "code": "DWxqoETD_Zz",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "근이네당근",
+        "search_name": "근이네당근",
+        "address_raw": "부산 기장군 정관읍 웅상대로 553",
+        "hint": "정관",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(대나무행주 팝업)를 버리고 캡션의 기장 당근주스 가게 근이네당근을 주소와 함께 잡음"
+  },
+  {
+    "code": "DWxSis-D8Ym",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "할미방",
+        "search_name": "할미방",
+        "address_raw": "부산 영도구 일산봉로 53",
+        "hint": "영도",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(솔브 광복점)를 버리고 캡션의 영도 레트로 카페 할미방을 주소와 함께 잡음"
+  },
+  {
+    "code": "DW0xs9kjM6F",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "서면 삼정타워",
+        "search_name": "삼정타워",
+        "address_raw": "부산 부산진구 중앙대로 672, 2층",
+        "hint": "서면",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(이동규 통통김밥)를 버리고, 대나무행주 팝업은 행사명이라 빼며 행사장으로 이름이 나온 서면 삼정타워를 주소와 함께 잡았고 사진 출처로만 언급된 롯데백화점 부산본점은 잡지 않음"
+  },
+  {
+    "code": "DW0i0SejY9l",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "#솔브 광복점",
+        "search_name": "솔브 광복점",
+        "address_raw": "부산 중구 광복로 52-1",
+        "hint": "광복동",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(스파해수랑)를 버리고 캡션의 스캔바이미 체험 매장 솔브 광복점을 주소와 함께 잡음"
+  },
+  {
+    "code": "DW0WSyYiIxh",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "이동규 통통김밥",
+        "search_name": "이동규 통통김밥",
+        "address_raw": "부산 북구 구포시장길 12",
+        "hint": "구포시장",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(거창반점)를 버리고 캡션의 구포시장 벚꽃김밥집 이동규 통통김밥을 주소와 함께 잡음"
+  },
+  {
+    "code": "DW0Ii8miYbk",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "스파해수랑",
+        "search_name": "스파해수랑",
+        "address_raw": "부산 서구 충무대로 134",
+        "hint": null,
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(포르타르트 신세계센텀)를 버리고 캡션의 신상 찜질방 스파해수랑을 주소와 함께 잡았으며 동네 정보가 없어 hint 는 비움"
+  },
+  {
+    "code": "DWz3WZxgQs3",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "거창반점",
+        "search_name": "거창반점",
+        "address_raw": "부산 사상구 농산물시장로25번길 75 2층",
+        "hint": "엄궁동",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "밀린 결과(하오바오버터떡 신세계센텀)를 버리고 캡션의 엄궁동 공판장 중국집 거창반점을 주소와 함께 잡음"
+  },
+  {
+    "code": "DX9Mn6oj-t9",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "동아대학교 승학캠퍼스",
+        "search_name": "동아대학교 승학캠퍼스",
+        "address_raw": null,
+        "hint": "하단",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "동아대학교 부민캠퍼스",
+        "search_name": "동아대학교 부민캠퍼스",
+        "address_raw": null,
+        "hint": "부민동",
+        "order": 1,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "kept",
+    "change_note": "2026 동아대학교 대동제는 행사명이라 search_name 에서 걷어내고 행사장으로 이름이 나온 승학캠퍼스와 부민캠퍼스 2곳을 각자 이름으로 검색하게 고쳤으며 장소 수는 그대로"
+  },
+  {
+    "code": "Daw41fgFHxI",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "밀양아리랑아트센터",
+        "search_name": "밀양아리랑아트센터",
+        "address_raw": null,
+        "hint": "밀양",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "밀양아리나",
+        "search_name": "밀양아리나",
+        "address_raw": null,
+        "hint": "밀양",
+        "order": 1,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "밀양소통협력공간",
+        "search_name": "밀양소통협력공간",
+        "address_raw": null,
+        "hint": "밀양",
+        "order": 2,
+        "from": "caption",
+        "confidence": "medium"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "kept",
+    "change_note": "밀양공연예술축제는 행사명이라 잡지 않고 행사장으로 이름이 나온 공연장 3곳을 그대로 두었으며, 같은 밀양 접두라 brand_list 로 걸렸을 뿐 프랜차이즈 나열이 아니고 밀양시 일원은 장소가 아니라 뺌"
+  },
+  {
+    "code": "Dawrj4iGkjW",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "해운대 이벤트 광장",
+        "search_name": "해운대 이벤트광장",
+        "address_raw": null,
+        "hint": "해운대",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "해운대 모래사장",
+        "search_name": "해운대해수욕장",
+        "address_raw": null,
+        "hint": "해운대",
+        "order": 1,
+        "from": "caption",
+        "confidence": "medium"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "kept",
+    "change_note": "쿠키런 팝업스토어와 포토존, 에어벌룬은 행사명이라 잡지 않고 행사장으로 이름이 나온 해운대 이벤트광장과 모래사장(해운대해수욕장) 2곳을 그대로 두었으며, 같은 해운대 접두라 brand_list 로 걸렸을 뿐 프랜차이즈 지점 나열이 아님"
+  },
+  {
+    "code": "DcsnD5aGiUE",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "롯데시네마 광복",
+        "search_name": "롯데시네마 광복",
+        "address_raw": null,
+        "hint": "광복동",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "롯데시네마 부산본점",
+        "search_name": "롯데시네마 부산본점",
+        "address_raw": null,
+        "hint": "서면",
+        "order": 1,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "CGV 서면",
+        "search_name": "CGV 서면",
+        "address_raw": null,
+        "hint": "서면",
+        "order": 2,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "CGV 센텀시티",
+        "search_name": "CGV 센텀시티",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 3,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "롯데시네마 센텀시티",
+        "search_name": "롯데시네마 센텀시티",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 4,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "영화의전당",
+        "search_name": "영화의전당",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 5,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "kept",
+    "change_note": "영화 인턴 무대인사 일정으로 극장 6곳이 방문 장소가 되는 경우라 6곳 모두 유지하고, 기존 결과에서 서면으로 잘못 채워진 hint 를 극장별 동네로 고침"
+  },
+  {
+    "code": "DcxVOKcmhO5",
+    "handle": "busantravel",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "롯데시네마 부산본점",
+        "search_name": "롯데시네마 부산본점",
+        "address_raw": null,
+        "hint": "서면",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "CGV 서면",
+        "search_name": "CGV 서면",
+        "address_raw": null,
+        "hint": "서면",
+        "order": 1,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "CGV 센텀시티",
+        "search_name": "CGV 센텀시티",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 2,
+        "from": "caption",
+        "confidence": "high"
+      },
+      {
+        "name_as_written": "롯데시네마 센텀시티",
+        "search_name": "롯데시네마 센텀시티",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 3,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "kept",
+    "change_note": "영화 암살자(들) 무대인사 일정으로 극장 4곳이 방문 장소가 되는 경우라 4곳 모두 유지하고 hint 만 극장별 동네로 채움"
+  },
+  {
+    "code": "DdGO-YpANzi",
+    "handle": "busantravel",
+    "relevant": false,
+    "places": [],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": "용용선생 가을 한정 메뉴 로제투도우펀 홍보에 서면점, 부산동래점, 부산하단점을 나열한 프랜차이즈 홍보로, 특정 지점 방문 내용이 아님",
+    "change": "dropped",
+    "change_note": "용용선생 가을 한정 메뉴 로제투도우펀 홍보에 서면점, 부산동래점, 부산하단점을 나열한 프랜차이즈 홍보로, 특정 지점 방문 내용이 아님"
+  },
+  {
+    "code": "DWdmM4Zk6Uh",
+    "handle": "busanunnie",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "CGV 서면",
+        "search_name": "CGV 서면",
+        "address_raw": null,
+        "hint": "서면",
+        "order": 0,
+        "from": "caption",
+        "confidence": "medium"
+      },
+      {
+        "name_as_written": "CGV 센텀시티",
+        "search_name": "CGV 센텀시티",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 1,
+        "from": "caption",
+        "confidence": "medium"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "kept",
+    "change_note": "귀멸의 칼날 4DX 재개봉과 SCREENX 굿즈 증정은 지정 극장에서만 관람과 수령이 가능해 무대인사처럼 시설이 방문 장소가 되는 경우로 보고 CGV 서면, CGV 센텀시티 2곳을 유지"
+  },
+  {
+    "code": "DXBAjMQERG6",
+    "handle": "busanunnie",
+    "relevant": false,
+    "places": [],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": "제로팩토리 저당 디저트 카페 브랜드 홍보와 이용권 이벤트로 전포점, 동래점을 나열했을 뿐 특정 지점 방문 내용이 아님",
+    "change": "dropped",
+    "change_note": "제로팩토리 저당 디저트 카페 브랜드 홍보와 이용권 이벤트로 전포점, 동래점을 나열했을 뿐 특정 지점 방문 내용이 아님"
+  },
+  {
+    "code": "DbISc57j9vk",
+    "handle": "busanunnie",
+    "relevant": false,
+    "places": [],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": "홈플러스 재개장 뉴스에 부산과 경남, 경북 지점 11곳을 나열한 소식 항목으로, 방문 소개가 아님",
+    "change": "dropped",
+    "change_note": "홈플러스 재개장 뉴스에 부산과 경남, 경북 지점 11곳을 나열한 소식 항목으로, 방문 소개가 아님"
+  },
+  {
+    "code": "DZgqBc7TMJx",
+    "handle": "channelbusan",
+    "relevant": false,
+    "places": [],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": "삼진어묵 보라 위크 증정 이벤트 안내에 부산역광장점, 부산라마다점을 나열한 프랜차이즈 이벤트 홍보로, 특정 지점 방문 내용이 아님",
+    "change": "dropped",
+    "change_note": "삼진어묵 보라 위크 증정 이벤트 안내에 부산역광장점, 부산라마다점을 나열한 프랜차이즈 이벤트 홍보로, 특정 지점 방문 내용이 아님"
+  },
+  {
+    "code": "DaHmUm1T63b",
+    "handle": "channelbusan",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "롯데백화점 센텀점",
+        "search_name": "롯데백화점 센텀시티점",
+        "address_raw": null,
+        "hint": "센텀",
+        "order": 0,
+        "from": "caption",
+        "confidence": "medium"
+      },
+      {
+        "name_as_written": "롯데백화점 동래점",
+        "search_name": "롯데백화점 동래점",
+        "address_raw": null,
+        "hint": "동래",
+        "order": 1,
+        "from": "caption",
+        "confidence": "medium"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "kept",
+    "change_note": "두부 레시피 영상이지만 부자두부 팝업이 열리는 롯데백화점 센텀점과 동래점이 이름으로 나와 규칙 1에 따라 행사장 2곳을 유지했으며 팝업 브랜드 부자두부는 잡지 않음"
+  },
+  {
+    "code": "DarxjlpTU-Z",
+    "handle": "channelbusan",
+    "relevant": false,
+    "places": [],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": "쏘쏘사라다 여름 신메뉴 출시 홍보에 부산대본점, 부산서면점, 해운대장산점, 잠실새내역점을 나열한 브랜드 홍보로, 특정 지점 방문 내용이 아님",
+    "change": "dropped",
+    "change_note": "쏘쏘사라다 여름 신메뉴 출시 홍보에 부산대본점, 부산서면점, 해운대장산점, 잠실새내역점을 나열한 브랜드 홍보로, 특정 지점 방문 내용이 아님"
+  },
+  {
+    "code": "Da18SWUzhSv",
+    "handle": "channelbusan",
+    "relevant": false,
+    "places": [],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": "젊은이의양지 전지점 이용 방식 변경 홍보에 광안본점, 경성대점, 전포점, 거제일운점, 거제고현점을 나열한 프랜차이즈 홍보로, 특정 지점 방문 내용이 아님",
+    "change": "dropped",
+    "change_note": "젊은이의양지 전지점 이용 방식 변경 홍보에 광안본점, 경성대점, 전포점, 거제일운점, 거제고현점을 나열한 프랜차이즈 홍보로, 특정 지점 방문 내용이 아님"
+  },
+  {
+    "code": "Dc8Ost4ziOE",
+    "handle": "channelbusan",
+    "relevant": true,
+    "places": [
+      {
+        "name_as_written": "롯데백화점 광복점",
+        "search_name": "롯데백화점 광복점",
+        "address_raw": "부산 중구 중앙대로 2",
+        "hint": "남포동",
+        "order": 0,
+        "from": "caption",
+        "confidence": "high"
+      }
+    ],
+    "needs_media": false,
+    "media_reason": null,
+    "skip_reason": null,
+    "change": "rewritten",
+    "change_note": "다른 게시물의 범일동 화어정을 걷어내고 캡션의 롯데백화점 광복점을 주소와 함께 잡았으며, 타이니빌과 거부기밥 팝업, 바샤커피, 정크아트 전시는 한 행사장의 참여 항목이라 백화점 하나만 둠"
+  }
+]

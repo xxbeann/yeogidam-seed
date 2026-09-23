@@ -1,0 +1,25 @@
+{
+ "zone_id": "gunja",
+ "name": "서울 군자역",
+ "collection_method": "keyword",
+ "started_at": "2026-09-02",
+ "refresh_days": null,
+ "center": {
+  "lat": 37.55716,
+  "lng": 127.07966,
+  "label": "군자역"
+ },
+ "radius_city_m": 1200,
+ "address": {
+  "unified_prefix": null,
+  "core_districts": [
+   "광진구"
+  ],
+  "core_legacy_prefix": "서울 ",
+  "outer_legacy_prefix": null,
+  "normalize": []
+ },
+ "seed_user_id": "2507752c-cfe6-4c3c-bf04-3cc4c473aa8d",
+ "food_only": false,
+ "note": "1차 파일럿. 키워드 검색 기반이라 계정 레지스트리가 없고 스크립트도 zone 공용판 이전 것(zones/gunja/data/*.py, seed_loader.mjs v9). 보관용."
+}

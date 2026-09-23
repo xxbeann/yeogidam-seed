@@ -1,0 +1,54 @@
+[
+ {
+  "issues": [
+   {
+    "severity": "major",
+    "claim": "계약 §1 체크리스트 #4의 분기 서술이 코드와 다르다. \"reel_places 0개면 copyCompletedReel이 null을 반환하고 정상 파이프라인(AI 포함)으로 떨어진다\"고 했지만, 체크리스트 #5대로 place_id를 채운 시드에서는 reel_places가 0개여도 null이 아니라 place_id 폴백 1건으로 단락 복사가 그대로 진행된다. null 반환은 reel_places 0개 그리고 place_id도 null일 때뿐이다. #5 스스로 place_id를 \"reel_places가 없을 때의 폴백\"이라 적어 계약이 내부 모순이다.",
+    "evidence": "index.ts:429 `const placeIds = await reelPlaceIds(admin, source.id, source.place_id);` → reelPlaceIds(index.ts:382-399)는 reel_places가 비면 `fallbackPlaceId ? [fallbackPlaceId] : []`로 폴백한다. 라이브 배포본(get_edge_function으로 실측)도 동일 코드임을 확인했다. 따라서 장소 2곳짜리 릴스를 reels 행만 적재하고 reel_places 적재가 누락되면, AI 폴백이 아니라 position 0 한 곳짜리 불완전 완료본이 이후 모든 공유자에게 복사·전파된다(계약 위험 #6이 말하는 자동 교정 경로 없음).",
+    "fix": "§1 #4를 \"단락 성립에는 reel_places ≥1 또는 place_id 중 하나면 충분하다. 둘 다 비어 있을 때만 copyCompletedReel이 null을 반환해 정상 파이프라인으로 떨어진다\"로 정정하고, §7 위험 목록에 \"reel_places 부분 적재 실패 시 1곳짜리 불완전 복사가 조용히 전파됨 — 적재 후 reels.place_id별 reel_places 행 수 검증 쿼리 필수\"를 추가."
+   },
+   {
+    "severity": "minor",
+    "claim": "계약이 reel_places의 UNIQUE (reel_id, position) 제약(reel_places_reel_id_position_key)을 어디에도 언급하지 않는다. §4는 CHECK 제약으로 position >= 0만 나열했고, 템플릿의 on conflict (reel_id, place_id) do nothing은 position 충돌을 흡수하지 못한다.",
+    "evidence": "라이브 DDL 실측: CREATE UNIQUE INDEX reel_places_reel_id_position_key ON public.reel_places (reel_id, \"position\"). 현행 템플릿(0, 1 고정)은 통과하지만, §4의 CSV 로더(reel_places.csv의 position을 사람이 입력)에서 같은 릴스에 서로 다른 장소가 같은 position을 받으면 conflict target이 (reel_id, place_id)라 DO NOTHING이 적용되지 않고 트랜잭션 전체가 unique violation으로 중단된다. 반대로 같은 장소가 두 position에 오면 두 번째 행이 조용히 스킵돼 position에 구멍이 생긴다(복사 시 재압축돼 기능 영향은 없음).",
+    "fix": "§4 제약 목록에 UNIQUE(reel_id, position)을 추가하고, 로더에 릴스별 position 중복·장소 중복 사전 검증(적재 전 CSV 검사)을 명시."
+   }
+  ],
+  "overall": "needs-fixes"
+ },
+ {
+  "issues": [
+   {
+    "severity": "minor",
+    "claim": "계약에 크로스유저 shortcode 선점 사전 점검 절차가 없다. 시드하려는 shortcode에 이미 COMPLETED v9 행이 있으면 시드는 created_at 오름차순 정렬에서 항상 뒤져 영원히 조회되지 않는 죽은 행이 되고, 사람이 검수한 장소 매칭이 전파되지 않는다.",
+    "evidence": "라이브 실측: COMPLETED v9 행 34개(shortcode 34종), 복수 유저가 공유한 shortcode 9종 존재. 재사용 쿼리는 order by created_at asc limit 1 (배포본 v52에서 레포 index.ts와 동일 확인). 계약 §1은 '시드가 먼저 들어가면 정본 노릇'만 말하고 기존 v9 행과의 충돌 검사 스텝이 §3·§4·§6 어디에도 없다. reels 쪽 중복 판정은 같은 유저 파샬 유니크 인덱스뿐이라 크로스유저 중복 삽입을 막지도, 알려주지도 않는다.",
+    "fix": "로더에 사전 점검 쿼리 추가: 시드 대상 shortcode 목록으로 select instagram_shortcode, user_id, created_at from reels where processing_status='COMPLETED' and processing_version=9 and instagram_shortcode = any(...) 조회 후, 걸리는 shortcode는 시드에서 제외하거나 기존 행의 장소 매칭을 검수 대상으로 전환한다."
+   },
+   {
+    "severity": "minor",
+    "claim": "§4 템플릿이 시드 계정의 saved_places 행을 만들지 않아 파이프라인 불변식(COMPLETED 릴스 소유자는 해당 장소의 saved_places 보유)이 깨지고, 시드 계정으로 앱에 로그인해 적재 결과를 검수할 수 없다.",
+    "evidence": "정상 파이프라인(persistMatchedPlace)과 복사 경로(copyCompletedReel→savePlacesForUser) 모두 릴스 소유자의 saved_places를 upsert한다(index.ts). iOS 앱은 메인 목록을 saved_places로 조회하고(RLS 마이그레이션 주석 'MVP 앱은 saved_places를 직접 조회한다'), 장소 상세→관련 릴스도 saved_places 진입이 전제다. 계약이 '적재 전 장소 매칭 전수 검수 필수'(§7-6)라면서 앱 검수 경로를 스스로 막는다. 단, copyCompletedReel 자체는 소스 유저의 saved_places를 읽지 않으므로 단락 경로는 깨지지 않음을 확인했다.",
+    "fix": "§4 템플릿 마지막에 insert into public.saved_places (user_id, place_id, thumbnail_url) select '<SEED_USER_UUID>', p.id, p.thumbnail_url from (p0·p1) on conflict (user_id, place_id) do nothing 추가."
+   },
+   {
+    "severity": "minor",
+    "claim": "§2 username 규칙('프로필 표기 그대로, CHECK 위반이면 null')이 파이프라인의 소문자 정규화와 달라, 대문자 표기 계정의 username을 불필요하게 null로 버린다.",
+    "evidence": "instagram.ts:38 `if (username) return username.toLowerCase();` — 파이프라인은 항상 소문자로 접어 저장한다. DB CHECK는 `^[a-z0-9._]{1,30}$`(라이브 pg_constraint 실측)이라 대문자 표기를 '그대로' 넣으면 위반이고, 계약 지시대로면 null 처리돼 파이프라인 산출물과 형식이 어긋난다.",
+    "fix": "§2를 '소문자로 변환 후 패턴 검증, 그래도 위반이면 null'로 수정한다."
+   },
+   {
+    "severity": "minor",
+    "claim": "장소 썸네일을 무조건 업로드하는 §5·§6-C 절차는 기존 장소와 겹칠 때마다 참조되지 않는 고아 스토리지 객체를 남긴다.",
+    "evidence": "라이브 실측: places 379행 전부(379/379) thumbnail_url 보유 — 군자 3행(툭툭탁·사이사이·보난자커피)도 이미 google_places/instagram 썸네일이 있다. §4 coalesce는 DB 값을 보존하지만 §5 로더는 {REEL_UUID}-{position}-manual.jpg 업로드를 먼저 수행하므로, 기존 장소마다 어떤 행도 참조하지 않는 객체가 버킷(현재 819객체·50.2MB)에 쌓인다.",
+    "fix": "로더에서 kakao_place_id로 기존 행의 thumbnail_url을 먼저 조회해 null인 경우에만 장소 썸네일을 업로드한다(신규 장소 포함)."
+   },
+   {
+    "severity": "minor",
+    "claim": "§1 조건 #4의 'reel_places 0개면 copyCompletedReel이 null을 반환하고 정상 파이프라인으로 떨어진다'는 서술이 부정확하다 — place_id 폴백이 있으면 null을 반환하지 않는다.",
+    "evidence": "index.ts reelPlaceIds()는 reel_places가 0행이어도 fallbackPlaceId(reels.place_id)가 있으면 [place_id]를 반환하고, copyCompletedReel은 placeIds.length===0일 때만 null을 반환한다(배포본 동일 확인). 즉 #5(place_id 채움)를 지킨 시드는 reel_places가 없어도 단일 장소로 복사된다. 조건 #4·#5를 함께 지키면 실무 영향은 없으나, 이 서술을 믿고 'reel_places 누락 = 안전한 무효화'로 운영 판단하면 틀린다.",
+    "fix": "#4 설명을 'reel_places 0개 그리고 place_id null일 때만 null 반환 → 정상 파이프라인 폴백. place_id만 있으면 단일 장소로 복사됨'으로 수정한다."
+   }
+  ],
+  "overall": "sound"
+ }
+]

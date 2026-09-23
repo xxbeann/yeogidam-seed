@@ -1,0 +1,248 @@
+[
+  {
+    "search_name": "아크레타",
+    "decision": "replace",
+    "kakao_place_id": "487974003",
+    "reason": "캡션이 말한 양림동 아크레타는 남구 양림동 백서로 76의 아크레타양림이고 picked는 광산구 첨단의 동명 상가입니다."
+  },
+  {
+    "search_name": "캡카페",
+    "decision": "keep",
+    "reason": "캡션 주소인 동구 동명로 52와 picked 카페 캡의 주소가 일치합니다."
+  },
+  {
+    "search_name": "크렘드밀",
+    "decision": "keep",
+    "reason": "캡션 주소인 동구 동명로26번길 17과 picked 크램드밀의 주소가 일치하고 표기만 다릅니다."
+  },
+  {
+    "search_name": "남평507",
+    "decision": "keep",
+    "reason": "캡션이 말한 폐교를 고친 복합문화공간과 picked 남평북초등학교 테마공원이 동촌로 283, 광촌리 507로 같은 자리입니다."
+  },
+  {
+    "search_name": "보자기",
+    "decision": "replace",
+    "kakao_place_id": "12134151",
+    "reason": "캡션은 담양 우렁쌈밥집을 말하는데 picked는 광산구 족발집이고 담양군 대전면의 한식당 보자기가 맞습니다."
+  },
+  {
+    "search_name": "수완지구 롯데마트",
+    "decision": "replace",
+    "kakao_place_id": "17799491",
+    "reason": "캡션은 롯데마트 수완점 2층 의류 행사장을 말하는데 picked는 같은 건물 입점 의류매장입니다."
+  },
+  {
+    "search_name": "도래막창",
+    "decision": "drop",
+    "reason": "캡션 주소인 서구 상무화원로32번길 29-7에 도래막창이 등록되어 있지 않고 picked는 순천의 다른 가게입니다."
+  },
+  {
+    "search_name": "오사이초밥 상무지구",
+    "decision": "keep",
+    "reason": "캡션 주소인 서구 마륵동 162-7과 picked 오마카세오사이초밥 광주상무점의 지번이 일치합니다."
+  },
+  {
+    "search_name": "창고1974",
+    "decision": "drop",
+    "reason": "캡션이 말한 남구 봉선로19번길 25의 봉선점이 카카오에 등록되어 있지 않고 picked는 효천1지구의 다른 지점입니다."
+  },
+  {
+    "search_name": "쌍교숯불갈비 송정점",
+    "decision": "keep",
+    "reason": "캡션이 평동 주변 맛집으로 든 쌍교숯불갈비 송정점과 picked의 상호 및 지점명이 같습니다."
+  },
+  {
+    "search_name": "신세계백화점 광주점 지하1층",
+    "decision": "replace",
+    "kakao_place_id": "12836615",
+    "reason": "캡션은 백화점 지하1층 팝업을 말하므로 입점 김밥집이 아니라 신세계백화점 광주신세계점 본 항목이 맞습니다."
+  },
+  {
+    "search_name": "카페봉봉",
+    "decision": "drop",
+    "reason": "캡션은 광주 핸드드립 카페를 말하는데 picked는 장성군의 카페드봉봉이고 광주에는 같은 상호가 등록되어 있지 않습니다."
+  },
+  {
+    "search_name": "신세계백화점 광주신세계점 지하1층",
+    "decision": "replace",
+    "kakao_place_id": "12836615",
+    "reason": "캡션은 백화점 지하1층 하이디라오 팝업을 말하므로 입점 식품매장이 아니라 신세계백화점 광주신세계점 본 항목이 맞습니다."
+  },
+  {
+    "search_name": "브래드누아젯",
+    "decision": "keep",
+    "reason": "캡션의 수완로160번길 40은 실재하지 않는 주소이고 광주에 등록된 브레드누아젯은 picked 한 곳뿐입니다."
+  },
+  {
+    "search_name": "꽃담",
+    "decision": "drop",
+    "reason": "캡션이 말한 광산구 첨단과기로 109의 불고기전골집 꽃담이 카카오에 없고 picked는 서구의 전기차 충전소입니다."
+  },
+  {
+    "search_name": "천년닭강정 광주광산점",
+    "decision": "drop",
+    "reason": "캡션 주소인 광산구 첨단중앙로170번길 12에 천년닭강정이 없고 picked는 북구점이라 지점이 다릅니다."
+  },
+  {
+    "search_name": "신세계백화점 광주점",
+    "decision": "replace",
+    "kakao_place_id": "12836615",
+    "reason": "캡션은 백화점 지하1층 행사장을 말하므로 입점 삼성스토어가 아니라 신세계백화점 광주신세계점 본 항목이 맞습니다."
+  },
+  {
+    "search_name": "화사루",
+    "decision": "drop",
+    "reason": "캡션이 말한 서구 염화로83번길 8-3의 중식당 화사루가 카카오에 없고 picked는 동구의 꽃집입니다."
+  },
+  {
+    "search_name": "담양 라온 글램핑",
+    "decision": "keep",
+    "reason": "캡션 힌트인 담양호 인근과 picked 라온캠핑장 담양지점의 위치 및 업종이 맞습니다."
+  },
+  {
+    "search_name": "빠삐용zip",
+    "decision": "keep",
+    "reason": "캡션 주소인 장흥읍 원도리 191과 picked 빠삐용집의 지번이 일치합니다."
+  },
+  {
+    "search_name": "유니버시아드체육관",
+    "decision": "replace",
+    "kakao_place_id": "19807092",
+    "reason": "캡션이 말한 광주여대 유니버시아드체육관은 같은 주소의 광주여자대학교 시립유니버시아드체육관이고 picked는 옆 헬스클럽입니다."
+  },
+  {
+    "search_name": "담담 붕어빵",
+    "decision": "keep",
+    "reason": "캡션이 붕어빵 파는 곳으로 든 수완지구 담담은 picked 담담과일 수완점과 주소와 상호가 같은 과일가게 겸업 자리입니다."
+  },
+  {
+    "search_name": "아주커",
+    "decision": "drop",
+    "reason": "캡션은 통닭 비교 영상에서 브랜드만 언급했고 지점을 특정할 근거가 없어 picked 쌍촌점을 확정할 수 없습니다."
+  },
+  {
+    "search_name": "오빠통닭",
+    "decision": "keep",
+    "reason": "캡션이 브랜드만 언급했고 picked는 지점명 없는 본점 성격의 항목이라 대표 매장으로 맞습니다."
+  },
+  {
+    "search_name": "서부농수산물도매시장 수산물동",
+    "decision": "replace",
+    "kakao_place_id": "17579332",
+    "reason": "캡션이 말한 도매시장 내 수산물동 자체가 후보에 있는데 picked는 그 안의 개별 점포입니다."
+  },
+  {
+    "search_name": "제로스토어 전남대점",
+    "decision": "drop",
+    "reason": "캡션 주소인 북구 설죽로214번길 115에 제로스토어가 없고 picked는 조선대점이라 지점이 다릅니다."
+  },
+  {
+    "search_name": "마초스테이크 동명동/상무지구",
+    "decision": "keep",
+    "reason": "캡션 주소인 동구 동명동 79-1과 picked 마초스테이크 광주동명점의 지번이 일치합니다."
+  },
+  {
+    "search_name": "움버거앤윙스",
+    "decision": "keep",
+    "reason": "캡션이 광산구 신규 매장을 말하고 picked 광주수완장덕점이 그 지역의 매장입니다."
+  },
+  {
+    "search_name": "상무초밥 본점",
+    "decision": "keep",
+    "reason": "캡션이 상무지구 본점을 말하고 광주 상무지구에 등록된 상무초밥은 picked 상무점 한 곳입니다."
+  },
+  {
+    "search_name": "담빛칼국수",
+    "decision": "replace",
+    "kakao_place_id": "1526426570",
+    "reason": "같은 주소 후보 중에 상호가 정확히 같은 담빛칼국수가 있는데 picked는 옆 샤브샤브집입니다."
+  },
+  {
+    "search_name": "숯토리 광주수완직영점",
+    "decision": "keep",
+    "reason": "캡션 주소인 광산구 수완로50번길 27과 picked 숯토리 광주수완지구점의 주소가 일치합니다."
+  },
+  {
+    "search_name": "장흥 선학동마을",
+    "decision": "keep",
+    "reason": "캡션이 말한 장흥 선학동마을과 picked 선학동유채마을이 회진면 회진리의 같은 지명입니다."
+  },
+  {
+    "search_name": "디진다돈까스",
+    "decision": "drop",
+    "reason": "캡션은 오픈 예정 공지이고 해당 주소에 디진다돈까스가 아직 등록되어 있지 않으며 picked는 같은 건물의 다른 돈까스집입니다."
+  },
+  {
+    "search_name": "담양5일장",
+    "decision": "keep",
+    "reason": "캡션이 담양시장에서 서는 5일장을 말하고 picked 담양시장이 담주리의 그 시장입니다."
+  },
+  {
+    "search_name": "테라엔 곡성",
+    "decision": "replace",
+    "kakao_place_id": "2098991611",
+    "reason": "캡션이 말한 상호는 테라엔이고 곡성군 오곡면 오지리에 카페테라엔이 있는데 picked는 이름이 다른 테라밸리 거점센터입니다."
+  },
+  {
+    "search_name": "한우큰마당",
+    "decision": "replace",
+    "kakao_place_id": "239491528",
+    "reason": "캡션이 수완지구 붕어빵 파는 곳으로 한우큰마당을 들었는데 picked는 운남점이라 동네가 다릅니다."
+  },
+  {
+    "search_name": "Arrange 광주 수완",
+    "decision": "keep",
+    "reason": "캡션 주소인 광산구 수완로 67과 picked 어레인지의 주소가 일치하고 업종도 바입니다."
+  },
+  {
+    "search_name": "전주 경기전",
+    "decision": "replace",
+    "kakao_place_id": "10170551",
+    "reason": "캡션이 명소로 든 전주 경기전 본 항목이 따로 있는데 picked는 그 매표소입니다."
+  },
+  {
+    "search_name": "롯데하이마트 상무점",
+    "decision": "replace",
+    "kakao_place_id": "10862131",
+    "reason": "같은 주소 후보 중에 롯데하이마트 상무점이 있는데 picked는 같은 건물의 애플 서비스센터입니다."
+  },
+  {
+    "search_name": "V-one",
+    "decision": "drop",
+    "reason": "캡션은 동구 장동로 25에서 열흘만 여는 빈티지 팝업을 말하는데 그 자리에는 다른 카페가 등록되어 있고 picked는 북구의 빌라입니다."
+  },
+  {
+    "search_name": "장성 황룡강",
+    "decision": "replace",
+    "kakao_place_id": "17384756",
+    "reason": "캡션이 가을 명소로 든 장성 황룡강은 기산리의 황룡강생태공원이 실체이고 picked는 그 진입로입니다."
+  },
+  {
+    "search_name": "ACE FAIR 김대중컨벤션센터",
+    "decision": "replace",
+    "kakao_place_id": "16440291",
+    "reason": "캡션이 말한 행사장은 김대중컨벤션센터 본 항목이고 picked는 그 안의 행사 사무국입니다."
+  },
+  {
+    "search_name": "동해팥죽",
+    "decision": "replace",
+    "kakao_place_id": "2014133972",
+    "reason": "같은 주소 후보 중에 상호가 정확히 같은 동해팥죽이 있는데 picked는 동해분식입니다."
+  },
+  {
+    "search_name": "하도가2호점",
+    "decision": "drop",
+    "reason": "캡션 주소인 광산구 장덕로95번길 16에 하도가 2호점이 등록되어 있지 않고 picked는 풍영로의 장덕점이라 자리가 다릅니다."
+  },
+  {
+    "search_name": "분",
+    "decision": "keep",
+    "reason": "캡션 주소인 동구 제봉로140번길 4와 인스타 계정 boon.house가 picked 분하우스와 맞습니다."
+  },
+  {
+    "search_name": "케이찹사라다 첨단점",
+    "decision": "drop",
+    "reason": "캡션이 말한 광산구 월계동 첨단점이 카카오에 없고 picked는 신창점이라 지점이 다릅니다."
+  }
+]

@@ -1,0 +1,977 @@
+[
+  {
+    "chunk": 0,
+    "code": "DO4xpSvj0rI",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "코지",
+        "address_raw": "서전로46번길 22 2F"
+      }
+    ]
+  },
+  {
+    "chunk": 0,
+    "code": "DPnG0k-E5SI",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "헷츠",
+        "address_raw": "부산 수영구 수영로575번길 10 103호"
+      }
+    ]
+  },
+  {
+    "chunk": 0,
+    "code": "DR89kgyEXQv",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "보일드에그 골든킴 부산하우스",
+        "address_raw": "부산 수영구 광안로49번길 67 1층"
+      }
+    ]
+  },
+  {
+    "chunk": 0,
+    "code": "DSUKbfxEeuO",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "청산1954 광안리본점",
+        "address_raw": "부산 수영구 황령산로 29"
+      }
+    ]
+  },
+  {
+    "chunk": 1,
+    "code": "DUE87TNCfpP",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "쟈흐다",
+        "address_raw": "경남 창원시 성산구 용지로239번길 8-1 1층"
+      }
+    ]
+  },
+  {
+    "chunk": 1,
+    "code": "DUke81Tkbl3",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "참못골돼지국밥",
+        "address_raw": "부산 남구 못골로12번길 4 1층"
+      }
+    ]
+  },
+  {
+    "chunk": 1,
+    "code": "DUj1a5gD0k0",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "세븐아일랜드",
+        "address_raw": "부산 강서구 가덕해안로 560"
+      }
+    ]
+  },
+  {
+    "chunk": 1,
+    "code": "DXyIhS6EQPH",
+    "verdict": "ok",
+    "issues": [
+      "참고: 배스킨라빈스x포켓몬 전국 프랜차이즈 안내라 relevant=false 가 맞음"
+    ],
+    "correct_places": []
+  },
+  {
+    "chunk": 2,
+    "code": "DYbpyNNRe7K",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "소연옥",
+        "address_raw": "부산 수영구 민락로 22"
+      }
+    ]
+  },
+  {
+    "chunk": 2,
+    "code": "DYhLLGvpzoH",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "롯데월드 어드벤처 부산",
+        "address_raw": "부산 기장군 기장읍 동부산관광로 42"
+      }
+    ]
+  },
+  {
+    "chunk": 2,
+    "code": "DY_uxYaRpAA",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "깡총",
+        "address_raw": "부산 부산진구 전포대로210번길 20 2층"
+      }
+    ]
+  },
+  {
+    "chunk": 2,
+    "code": "DbAWSpARjhZ",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "조개뷰",
+        "address_raw": "부산 수영구 민락수변로 1 3층"
+      }
+    ]
+  },
+  {
+    "chunk": 3,
+    "code": "DcQR5TKxhCD",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "와라야키탄요",
+        "address_raw": "부산 사상구 사상로238번길 11 1층"
+      }
+    ]
+  },
+  {
+    "chunk": 3,
+    "code": "DcUyMuupW7U",
+    "verdict": "ok",
+    "issues": [
+      "참고: 근처 힐링 장소로 지나가듯 언급된 신평소공원, 동백방파제는 주소 없는 공공장소라 빼는 편이 맞음"
+    ],
+    "correct_places": [
+      {
+        "search_name": "버거베이",
+        "address_raw": "부산 기장군 일광읍 일광로 493-29"
+      }
+    ]
+  },
+  {
+    "chunk": 3,
+    "code": "Dc-oH98JIk7",
+    "verdict": "major",
+    "issues": [
+      "과잉: 롯데백화점 부산본점 디저트페어(9/7~10/1 한시 팝업)의 참여 브랜드 11개(구름도원, 꾸덕희, 원어거스트, 랜드로드커피, 당도, 후쿠사야카스테라, 윤달, 모락절미, 영도다리떡방, 경기떡집, 익산농협)를 각각 백화점 주소를 단 장소로 넣음. 경기떡집(서울), 익산농협(익산), 후쿠사야카스테라(일본)는 부산에 매장이 없고, 카카오 확정 결과에서 윤달은 '윤달심리언어학습연구소', 영도다리떡방은 영도 본점, 원어거스트는 해운대 본점으로 잘못 붙음",
+      "누락: 정작 방문 장소인 팝업 자체(서면롯데백화점 디저트페어, 가야대로 772 B1 키네틱스테이지)가 한 행으로 없음"
+    ],
+    "correct_places": [
+      {
+        "search_name": "롯데백화점 부산본점 디저트페어",
+        "address_raw": "부산 부산진구 가야대로 772 B1 키네틱스테이지"
+      }
+    ]
+  },
+  {
+    "chunk": 3,
+    "code": "DPdkO72ks-R",
+    "verdict": "ok",
+    "issues": [
+      "참고: 캡션에 상호가 전혀 없는 14장 캐러셀 모음이라 needs_media=true 가 맞음"
+    ],
+    "correct_places": []
+  },
+  {
+    "chunk": 4,
+    "code": "DP531QYkpNh",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "듀플릿 광안점",
+        "address_raw": "부산 수영구 광안동 132-10"
+      },
+      {
+        "search_name": "듀플릿 해리단길점",
+        "address_raw": "부산 해운대구 우동 533-3"
+      }
+    ]
+  },
+  {
+    "chunk": 4,
+    "code": "DQBS1e3Cjt6",
+    "verdict": "minor",
+    "issues": [
+      "needs_media 누락 가능: 10장 캐러셀 뉴스 모음인데 '벌써 부산에 등장한 크리스마스 카페'(상호 없음)와 '부산 키즈아니야'(장소 없음)의 상세가 이미지에만 있음",
+      "참고: '기장 왕새우 야시장'은 주소 없는 한시 행사라 후처리 규칙대로면 빠져야 하나 카카오에 동명 업소가 있어 확정은 됨",
+      "참고: 로또 당첨 편의점 2곳은 주소 있는 실물 공간이라 규칙상 장소지만 방문 추천 성격은 아님"
+    ],
+    "correct_places": [
+      {
+        "search_name": "GS25 기장읍내로",
+        "address_raw": "부산 기장군 읍내로94번길 2"
+      },
+      {
+        "search_name": "로또성지",
+        "address_raw": "부산 부산진구 백양관문로 104-1"
+      },
+      {
+        "search_name": "기장 왕새우 야시장",
+        "address_raw": null
+      },
+      {
+        "search_name": "부산근현대역사관",
+        "address_raw": null
+      }
+    ]
+  },
+  {
+    "chunk": 4,
+    "code": "DQYk0SCASzj",
+    "verdict": "minor",
+    "issues": [
+      "과잉(경미): 하루짜리 거리 축제(2025 글로컬 문화 in 남산 페스티벌)를 장소로 넣음. 고정 업소가 없어 relevant=false 가 더 적절하고, search_name '글로컬문화in남산'은 카카오 후보 0건이라 시드에는 안 들어감",
+      "참고: 주소 있는 행사는 남긴다는 후처리 정책에는 부합"
+    ],
+    "correct_places": []
+  },
+  {
+    "chunk": 4,
+    "code": "DQlqk9okuo0",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "건물생심 해운대시장직영점",
+        "address_raw": "부산 해운대구 구남로41번길 46 1층"
+      }
+    ]
+  },
+  {
+    "chunk": 5,
+    "code": "DROwYzCiE2Z",
+    "verdict": "minor",
+    "issues": [
+      "오기: search_name 이 별칭 '부일페'라 카카오 후보 0건. 정식 명칭 '부산일러스트레이션페어'나 장소인 '벡스코 제2전시장'으로 검색해야 함",
+      "참고: 3일 행사(11/21~11/23)라 전시 규칙으로 남긴 판단은 정책에 부합"
+    ],
+    "correct_places": [
+      {
+        "search_name": "부산일러스트레이션페어",
+        "address_raw": "벡스코 제2전시장 4홀"
+      }
+    ]
+  },
+  {
+    "chunk": 5,
+    "code": "DRjP3Oggbmp",
+    "verdict": "minor",
+    "issues": [
+      "오기: 비코즈프렌즈의 address_raw 에 주소가 아닌 '비코즈프렌즈 광안점 / 전포점'이 들어감",
+      "누락(경미): 비코즈프렌즈 광안점과 전포점 두 지점을 한 행으로 묶어 카카오 확정이 전포점 하나로만 붙음. 지점별 두 행으로 나눠야 함",
+      "참고: 나머지 7개 사진관은 상호와 주소가 모두 정확함"
+    ],
+    "correct_places": [
+      {
+        "search_name": "시엘로스튜디오",
+        "address_raw": "부산 부산진구 범천동 980-85 2층"
+      },
+      {
+        "search_name": "스튜디오잉크",
+        "address_raw": "부산 수영구 광안동 174-9 B1"
+      },
+      {
+        "search_name": "스튜디오점포",
+        "address_raw": "부산 부산진구 전포동 664-5 3층"
+      },
+      {
+        "search_name": "셰어리",
+        "address_raw": "부산 수영구 남천동 5-27 3층"
+      },
+      {
+        "search_name": "비코즈프렌즈 광안점",
+        "address_raw": null
+      },
+      {
+        "search_name": "비코즈프렌즈 전포점",
+        "address_raw": null
+      },
+      {
+        "search_name": "사랑옵다",
+        "address_raw": "부산 부산진구 부전동 170-32 2층"
+      },
+      {
+        "search_name": "비비디스튜디오",
+        "address_raw": "부산 부산진구 부전동 171"
+      },
+      {
+        "search_name": "캐치미 스튜디오",
+        "address_raw": "부산 수영구 남천동 32-3 2층"
+      }
+    ]
+  },
+  {
+    "chunk": 5,
+    "code": "DRwH2niE-9Q",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "좋은차",
+        "address_raw": "부산 중구 대청로138번길 9 대원빌딩 1층"
+      }
+    ]
+  },
+  {
+    "chunk": 5,
+    "code": "DRyRII6kmFk",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "치플레 광안리점",
+        "address_raw": "부산 수영구 민락로 21"
+      },
+      {
+        "search_name": "치플레 센텀점",
+        "address_raw": "부산 해운대구 센텀남대로 35 B1층"
+      }
+    ]
+  },
+  {
+    "chunk": 6,
+    "code": "DSCAw8KGCr5",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "사또분식",
+        "address_raw": "부산 영도구 절영로35번길 39"
+      }
+    ]
+  },
+  {
+    "chunk": 6,
+    "code": "DSHkOJxkvHe",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": []
+  },
+  {
+    "chunk": 6,
+    "code": "DSG-ZIFDZTy",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "상하이마라꼬치 서면점",
+        "address_raw": "부산 부산진구 부전동 220-14"
+      }
+    ]
+  },
+  {
+    "chunk": 6,
+    "code": "DSjLCfLD0xZ",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": []
+  },
+  {
+    "chunk": 7,
+    "code": "DTheyLDiR-7",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "부성각",
+        "address_raw": "부산 연제구 중앙대로1150번길 54"
+      }
+    ]
+  },
+  {
+    "chunk": 7,
+    "code": "DThayVhDk3U",
+    "verdict": "ok",
+    "issues": [
+      "참고: 열흘짜리 팝업이라 search_name '브론즈윅'만으로는 성수 매장이 잡힐 수 있으나 주소(부전동 503-15)가 있어 확정 가능"
+    ],
+    "correct_places": [
+      {
+        "search_name": "브론즈윅 팝업스토어(롯데백화점 부산본점)",
+        "address_raw": "부산 부산진구 부전동 503-15"
+      }
+    ]
+  },
+  {
+    "chunk": 7,
+    "code": "DTztKhbjGWY",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": []
+  },
+  {
+    "chunk": 7,
+    "code": "DTzqHWfD4Tw",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "워크업 동부산오시리아점",
+        "address_raw": "부산 기장군 기장읍 동부산관광9로 22 206호, 207호"
+      }
+    ]
+  },
+  {
+    "chunk": 8,
+    "code": "DUuxjpTD4hg",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": []
+  },
+  {
+    "chunk": 8,
+    "code": "DU-AlVziLw3",
+    "verdict": "ok",
+    "issues": [
+      "참고: '부산수영에 오픈'이라는 문구는 있으나 주소 없이 배달앱 주문만 안내해 배달 전용으로 본 relevant=false 판정은 타당함"
+    ],
+    "correct_places": []
+  },
+  {
+    "chunk": 8,
+    "code": "DVH_Kt6kqWH",
+    "verdict": "minor",
+    "issues": [
+      "오기: address_raw 가 None 인데 캡션에 장소 '롯데백화점 부산 본점'이 있음. 이 값을 address_raw 로 넣어야 확정이 되고, search_name '감자밭'만으로는 다른 지역 감자밭 매장이 붙을 위험이 있음"
+    ],
+    "correct_places": [
+      {
+        "search_name": "감자밭 두바이 쫀득 감자빵 팝업(롯데백화점 부산본점)",
+        "address_raw": "롯데백화점 부산 본점"
+      }
+    ]
+  },
+  {
+    "chunk": 8,
+    "code": "DVsrhr_kdw8",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "서면벚꽃포차거리",
+        "address_raw": "부산광역시 부산진구 가야대로750번길 26"
+      }
+    ]
+  },
+  {
+    "chunk": 9,
+    "code": "DWS7T6xj_Rb",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": []
+  },
+  {
+    "chunk": 9,
+    "code": "DWS39mPElT7",
+    "verdict": "major",
+    "issues": [
+      "과잉: 3~4월 팝업&전시 총정리의 전시 제목 26개('흩어진 조각들', '뒤틀린 존재들', 'Blue Lullaby', '리틀프린스', '() 나의 집' 등)를 주소 없이 장소로 넣음. 전시 제목은 행사명이지 장소가 아니며, 카카오 검색 시 엉뚱한 업소가 붙거나 실패함",
+      "needs_media 누락: 13장 캐러셀 모음이라 각 전시가 열리는 장소와 주소는 이미지에만 있음. needs_media=true 로 넘겨야 함",
+      "누락: 캡션 계정 표기로 확실한 전시 장소(고은사진미술관, 신세계 센텀시티, 부산시민회관, 뮤지엄원, 소울아트스페이스)가 장소 행으로 없음",
+      "오기: hint 가 근거 없이 추정됨(한교동 생일카페→해운대, 체인소맨→서면, 미피→광안리, 푸릇푸릇프렌즈→기장)"
+    ],
+    "correct_places": [
+      {
+        "search_name": "고은사진미술관",
+        "address_raw": null
+      },
+      {
+        "search_name": "신세계 센텀시티",
+        "address_raw": null
+      },
+      {
+        "search_name": "부산시민회관",
+        "address_raw": null
+      },
+      {
+        "search_name": "뮤지엄원",
+        "address_raw": null
+      },
+      {
+        "search_name": "소울아트스페이스",
+        "address_raw": null
+      }
+    ]
+  },
+  {
+    "chunk": 9,
+    "code": "DWqlp57jZzo",
+    "verdict": "minor",
+    "issues": [
+      "오기: search_name 이 행사명 '진주논개제'라 검색이 안 됨. 장소인 '진주성'을 search_name 으로 두어야 함",
+      "참고: 4일 축제(5/2~5/5)를 장소로 남긴 것은 주소 있는 행사 유지 정책에 부합"
+    ],
+    "correct_places": [
+      {
+        "search_name": "진주성",
+        "address_raw": "진주성 및 진주대첩역사공원 일대"
+      }
+    ]
+  },
+  {
+    "chunk": 9,
+    "code": "DW57XiGyaBN",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "지옥도",
+        "address_raw": "부산 부산진구 서전로10번길 32-1 2층"
+      }
+    ]
+  },
+  {
+    "chunk": 10,
+    "code": "DXL859cjL7R",
+    "verdict": "ok",
+    "issues": [
+      "참고: 일주일 세일 행사 대신 행사 장소인 아울렛을 장소로 잡은 판단이 맞음"
+    ],
+    "correct_places": [
+      {
+        "search_name": "롯데프리미엄아울렛 김해점",
+        "address_raw": "경남 김해시 장유로 469, 1층"
+      }
+    ]
+  },
+  {
+    "chunk": 10,
+    "code": "DXL2DMRCMu_",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "포레스트탐험대(롯데백화점 센텀시티점)",
+        "address_raw": "롯데백화점 센텀시티점 B1F 이벤트홀"
+      }
+    ]
+  },
+  {
+    "chunk": 10,
+    "code": "DYEELkPAtKZ",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "코노미스시 롯데아울렛 동부산점",
+        "address_raw": "부산광역시 기장군 기장읍 기장해안로 147"
+      }
+    ]
+  },
+  {
+    "chunk": 10,
+    "code": "DYRXow7j3fU",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "마루가메 우동 광복점",
+        "address_raw": "롯데백화점 광복점 아쿠아몰 B1F"
+      },
+      {
+        "search_name": "마루가메 우동 잠실롯데월드몰점",
+        "address_raw": "서울 송파구 올림픽로 300, 롯데월드몰 5층"
+      }
+    ]
+  },
+  {
+    "chunk": 11,
+    "code": "DYjSYeWjBV_",
+    "verdict": "ok",
+    "issues": [
+      "참고: 본문의 '신방점 오픈'은 타지역 문구가 섞인 것이고 위치 줄의 부산안락점이 맞음"
+    ],
+    "correct_places": [
+      {
+        "search_name": "돼지게티 부산안락점",
+        "address_raw": "부산광역시 동래구 충렬대로 410번길 21 1층 35호"
+      }
+    ]
+  },
+  {
+    "chunk": 11,
+    "code": "DYoPMogEyEE",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "엔시티위시 위시니니하우스 팝업(신세계 센텀시티)",
+        "address_raw": "부산 해운대구 우동 1495"
+      }
+    ]
+  },
+  {
+    "chunk": 11,
+    "code": "DYtuezEAAt2",
+    "verdict": "ok",
+    "issues": [
+      "참고: 캡션에 상호가 전혀 없는 8장 캐러셀 모음이라 needs_media=true 가 맞음"
+    ],
+    "correct_places": []
+  },
+  {
+    "chunk": 11,
+    "code": "DZCXtShgQsf",
+    "verdict": "ok",
+    "issues": [
+      "참고: 오프라인 판매처(사직야구장 콜라보샵, 윌비플레이 잠실롯데월드몰점)가 있으나 굿즈 판매 안내라 relevant=false 판정은 타당함"
+    ],
+    "correct_places": []
+  },
+  {
+    "chunk": 12,
+    "code": "DZmO6Kmj28k",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "디오션 워터파크",
+        "address_raw": "전남 여수시 소호로 295"
+      }
+    ]
+  },
+  {
+    "chunk": 12,
+    "code": "DZrOvCPkfqv",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "내원정사",
+        "address_raw": "부산 서구 서대신동3가 1"
+      }
+    ]
+  },
+  {
+    "chunk": 12,
+    "code": "DZwo7OkDNt-",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": []
+  },
+  {
+    "chunk": 12,
+    "code": "DaPl1cmE2mM",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": []
+  },
+  {
+    "chunk": 13,
+    "code": "DbInboTEjDf",
+    "verdict": "ok",
+    "issues": [
+      "참고: 전시 제목 대신 장소인 김해문화의전당 윤슬미술관을 잡은 판단이 맞음"
+    ],
+    "correct_places": [
+      {
+        "search_name": "김해문화의전당 윤슬미술관",
+        "address_raw": null
+      }
+    ]
+  },
+  {
+    "chunk": 13,
+    "code": "Dbc5PpeBRm1",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "롯데월드 어드벤처 부산",
+        "address_raw": "부산 기장군 기장읍 동부산관광로 42"
+      }
+    ]
+  },
+  {
+    "chunk": 13,
+    "code": "Dbkq8Mdj8-A",
+    "verdict": "ok",
+    "issues": [
+      "참고: 지점 8곳이 캡션에 나열돼 주소 없이도 지점명으로 확정 가능"
+    ],
+    "correct_places": [
+      {
+        "search_name": "샤브올데이 부산수영점",
+        "address_raw": null
+      },
+      {
+        "search_name": "샤브올데이 부산해운대점",
+        "address_raw": null
+      },
+      {
+        "search_name": "샤브올데이 부산용호점",
+        "address_raw": null
+      },
+      {
+        "search_name": "샤브올데이 부산화명점",
+        "address_raw": null
+      },
+      {
+        "search_name": "샤브올데이 부산명륜점",
+        "address_raw": null
+      },
+      {
+        "search_name": "샤브올데이 부산대연점",
+        "address_raw": null
+      },
+      {
+        "search_name": "샤브올데이 부산명지점",
+        "address_raw": null
+      },
+      {
+        "search_name": "샤브올데이 부산장림점",
+        "address_raw": null
+      }
+    ]
+  },
+  {
+    "chunk": 13,
+    "code": "Dbw_ccSElTR",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": []
+  },
+  {
+    "chunk": 14,
+    "code": "DcNh970yvFr",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "파워스테이션",
+        "address_raw": "부산 부산진구 전포동 683-11"
+      }
+    ]
+  },
+  {
+    "chunk": 14,
+    "code": "DcQE8UNkkm6",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": []
+  },
+  {
+    "chunk": 14,
+    "code": "Dck8c5GSTPA",
+    "verdict": "ok",
+    "issues": [
+      "참고: 첫 줄은 '올리브영 광복타운점', 위치 줄은 '올리브영 남포타운점'으로 표기가 엇갈리며 파싱은 위치 줄을 따름. 확정 시 두 이름 모두 시도해야 함"
+    ],
+    "correct_places": [
+      {
+        "search_name": "올리브영 남포타운점",
+        "address_raw": null
+      }
+    ]
+  },
+  {
+    "chunk": 14,
+    "code": "Dcp-uY_klKp",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": []
+  },
+  {
+    "chunk": 15,
+    "code": "Ddijl_IjwAw",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": []
+  },
+  {
+    "chunk": 15,
+    "code": "DSoMcnfgb73",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": []
+  },
+  {
+    "chunk": 15,
+    "code": "DTg6l5PErpr",
+    "verdict": "ok",
+    "issues": [
+      "참고: 간판 없는 집이라 캡션의 내비 검색어 '공항앞185돼지국밥'을 search_name 으로 쓰고 confidence=low 를 준 처리가 적절함"
+    ],
+    "correct_places": [
+      {
+        "search_name": "공항앞185돼지국밥",
+        "address_raw": null
+      }
+    ]
+  },
+  {
+    "chunk": 15,
+    "code": "DUu43LQDilY",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "어가가이텐스시 부산대점",
+        "address_raw": "부산 금정구 장전온천천로95"
+      }
+    ]
+  },
+  {
+    "chunk": 16,
+    "code": "DVkNLGIjs0b",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "주씨네",
+        "address_raw": "부산 부산진구 서전로10번길 45-7 1층"
+      }
+    ]
+  },
+  {
+    "chunk": 16,
+    "code": "DWq2tlbmduY",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "정짓간 부산역점",
+        "address_raw": "부산 동구 중앙대로209번길 11"
+      }
+    ]
+  },
+  {
+    "chunk": 16,
+    "code": "DW0GhYlDuBZ",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "영칼로리포케&샐러드 경성대부경대점",
+        "address_raw": "부산 남구 수영로 286 1층"
+      }
+    ]
+  },
+  {
+    "chunk": 16,
+    "code": "DXIsFlXjluM",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "연막창 남포점",
+        "address_raw": "부산 중구 광복로12번길 10"
+      }
+    ]
+  },
+  {
+    "chunk": 17,
+    "code": "Da2ZNpuOaHC",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "삼색식당",
+        "address_raw": "부산 기장군 기장읍 기장해안로 560-7 1층"
+      }
+    ]
+  },
+  {
+    "chunk": 17,
+    "code": "DbF1bJZuS9F",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "루베르부산",
+        "address_raw": "부산 수영구 광안해변로255번길 23 1층"
+      }
+    ]
+  },
+  {
+    "chunk": 17,
+    "code": "DbkuUSFuQx3",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "진달래",
+        "address_raw": "부산 수영구 남천바다로33번길 108 1층"
+      }
+    ]
+  },
+  {
+    "chunk": 17,
+    "code": "Db7C-lVuclt",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "벽돌집 언양불고기 부산당감",
+        "address_raw": "부산 부산진구 당감서로 88 성우빌딩 1층"
+      }
+    ]
+  },
+  {
+    "chunk": 18,
+    "code": "DclGIfFO9fe",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "가야부처스 양산점",
+        "address_raw": "경남 양산시 신덕계5길 7-4"
+      }
+    ]
+  },
+  {
+    "chunk": 18,
+    "code": "Dcx97wRuoFS",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "대길막창집",
+        "address_raw": "부산 연제구 거제천로118번길 8"
+      }
+    ]
+  },
+  {
+    "chunk": 18,
+    "code": "Dc7M0iqBgoO",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "화락바베큐치킨 부산직영점",
+        "address_raw": "부산 부산진구 범전로10번길 56-5"
+      }
+    ]
+  },
+  {
+    "chunk": 18,
+    "code": "DddlIPOu1mx",
+    "verdict": "ok",
+    "issues": [],
+    "correct_places": [
+      {
+        "search_name": "라또 광안점",
+        "address_raw": "부산 수영구 민락로9"
+      }
+    ]
+  }
+]

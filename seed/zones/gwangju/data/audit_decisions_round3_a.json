@@ -1,0 +1,221 @@
+[
+ {
+  "search_name": "오일내 상무점",
+  "decision": "drop",
+  "reason": "캡션은 서구 치평로 116 신규 상무점인데 카카오에는 금호·수완·용봉·첨단점만 있고 치평로 116 검색에도 없어 picked 금호점은 다른 지점이다."
+ },
+ {
+  "search_name": "호프닭",
+  "decision": "drop",
+  "reason": "캡션 주소 동구 장동로 7 에 호프닭이 등재되어 있지 않고 picked 는 광산구 소촌동의 다른 치킨집이다."
+ },
+ {
+  "search_name": "앞다리집",
+  "decision": "drop",
+  "reason": "캡션 주소 북구 첨단연신로107번길 19 에 앞다리집이 등재되어 있지 않고 picked 초가왕족발은 신안동의 다른 족발집이다."
+ },
+ {
+  "search_name": "돈 고기집",
+  "decision": "keep",
+  "reason": "picked 돈 용봉점이 캡션 주소 용봉동 1376-3 과 일치하고 고깃집 업종도 맞다."
+ },
+ {
+  "search_name": "픽스팟 상무",
+  "decision": "keep",
+  "reason": "상무지구 챌린지 항목이며 picked 픽스팟 광주상무점이 치평동 폰케이스 매장으로 맞다."
+ },
+ {
+  "search_name": "더스팟 수완",
+  "decision": "replace",
+  "kakao_place_id": "1962201551",
+  "reason": "수완지구 챌린지 항목인데 picked 는 운암점이고 후보에 더스팟 수완점이 있다."
+ },
+ {
+  "search_name": "BBB베이커리",
+  "decision": "keep",
+  "reason": "카카오에서 BBB베이커리 검색 시 운림동 비비비(제과점)로 매핑되며 광주 유일 베이커리라 같은 가게다."
+ },
+ {
+  "search_name": "상무알찜 본점",
+  "decision": "replace",
+  "kakao_place_id": "1640014448",
+  "reason": "picked 장군 쌍촌본점은 다른 가게이고 카카오 검색으로 캡션 주소 상무화원로32번길 13-14 의 상무알찜을 찾았다."
+ },
+ {
+  "search_name": "여기수완점",
+  "decision": "drop",
+  "reason": "캡션은 수완동 1351 안주 술집인데 picked 여기눈썹꾸미다는 운암동 미용업이고 수완 일대에 여기 술집이 등재되어 있지 않다."
+ },
+ {
+  "search_name": "오일장시장",
+  "decision": "keep",
+  "reason": "담양 오일장은 담양시장(담주4길 40)에서 열리며 picked 주소가 캡션 주소와 일치한다."
+ },
+ {
+  "search_name": "꾸석지진짜한돈 쌍촌점",
+  "decision": "drop",
+  "reason": "캡션 주소 상무대로868번길 25 에는 막회팅만 등재되어 있고 picked 용봉점은 다른 지점이다."
+ },
+ {
+  "search_name": "봉선오뎅",
+  "decision": "drop",
+  "reason": "캡션 주소 봉선중앙로 58 에는 효마구로&포차 등만 있고 봉선오뎅은 미등재이며 picked 신전떡볶이는 다른 가게다."
+ },
+ {
+  "search_name": "몰두 상무",
+  "decision": "keep",
+  "reason": "상무지구 실내데이트 항목이며 picked 몰두가 치평동 미술공예 공방으로 맞다."
+ },
+ {
+  "search_name": "구도",
+  "decision": "drop",
+  "reason": "캡션은 첨단 쌍암동 694-35(CGV 건물) 9월 신상 카페인데 picked 구도는 남구 월산동의 동명 카페이고 첨단 쪽은 미등재다."
+ },
+ {
+  "search_name": "롯데마트 첨단점",
+  "decision": "replace",
+  "kakao_place_id": "8351429",
+  "reason": "picked 는 상무점 주차장이고 카카오에 롯데마트 첨단점(쌍암동 694-3)이 별도로 있다."
+ },
+ {
+  "search_name": "첨단 우물집",
+  "decision": "keep",
+  "reason": "광주에 우물집은 첨단 쌍암동 한 곳뿐이고 전골·솥밥 업종이 맞으며 캡션 주소와 724m 차이는 이전 또는 등록 오차로 본다."
+ },
+ {
+  "search_name": "양문숯불갈비 첨단점",
+  "decision": "keep",
+  "reason": "남영동양문 광주첨단점은 같은 브랜드 표기이고 주소 첨단강변로87번길 20 이 일치한다."
+ },
+ {
+  "search_name": "50페이지 동명동",
+  "decision": "keep",
+  "reason": "동명동 챌린지 항목이며 picked 50페이지 광주점이 동명동 즉석사진관으로 맞다."
+ },
+ {
+  "search_name": "두암상회",
+  "decision": "drop",
+  "reason": "캡션 주소 밤실로 196 에는 대성이발관만 등재되어 있고 picked 드림상회는 밤실로 199 의 식품판매점으로 다른 가게다."
+ },
+ {
+  "search_name": "유스퀘어문화관",
+  "decision": "drop",
+  "reason": "유스퀘어 문화관(공연장)은 카카오에 미등재이고 picked 모던하우스 광주터미널점은 생활용품점으로 업종이 다르다."
+ },
+ {
+  "search_name": "황룡강",
+  "decision": "replace",
+  "kakao_place_id": "25731189",
+  "reason": "캡션은 장성읍 황룡강 백일홍인데 picked 는 광산구 선암동 구간이며 카카오에 장성읍 기산리 황룡강 항목이 있다."
+ },
+ {
+  "search_name": "서남만찬",
+  "decision": "replace",
+  "kakao_place_id": "9116369",
+  "reason": "캡션이 남원 당일치기 코스라 후보 중 전북 남원시 서남만찬이 맞고 picked 만찬코다리 봉선점은 다른 가게다."
+ },
+ {
+  "search_name": "아푸 광주",
+  "decision": "keep",
+  "reason": "광주 유일 아푸(APOO 아시안푸드)이며 대만식 족발덮밥을 파는 아시아음식점이라 맞다."
+ },
+ {
+  "search_name": "지피 동명동",
+  "decision": "keep",
+  "reason": "picked 지피는 장동로 23-33 의 인테리어 소품 매장으로 동명동 소품샵 힌트와 맞다."
+ },
+ {
+  "search_name": "광주비엔날레 전시관",
+  "decision": "replace",
+  "kakao_place_id": "15871855",
+  "reason": "picked 는 제16회 광주비엔날레 행사 항목이고 후보에 상설 시설인 광주비엔날레 전시관이 있다."
+ },
+ {
+  "search_name": "무브 충장로",
+  "decision": "replace",
+  "kakao_place_id": "1315231554",
+  "reason": "picked 무브앤플레이는 운암동 헬스클럽이고 카카오 검색으로 충장로1가 무브 광주충장로점(게임방)을 찾았다."
+ },
+ {
+  "search_name": "생츄어리카페",
+  "decision": "keep",
+  "reason": "picked 생츄어리 담양점이 캡션 주소 금성면 원율리 230-4 와 일치한다."
+ },
+ {
+  "search_name": "디아망 상무",
+  "decision": "drop",
+  "reason": "캡션은 상무지구 반지만들기 체험 공방인데 picked 디아망테라피는 체형관리 업종이고 반지 공방 디아망은 미등재다."
+ },
+ {
+  "search_name": "초록잎이 펼쳐지는 세상 티하우스",
+  "decision": "keep",
+  "reason": "picked 초록잎이펼치는세상카페가 보성 녹차로 613 의 같은 티하우스다."
+ },
+ {
+  "search_name": "청송뜨개실",
+  "decision": "keep",
+  "reason": "picked 오도원은 캡션 주소 중흥동 750-3 과 일치하는 직물·원단 매장이고 카카오에서 청송뜨개실 검색 시 이 항목이 나온다."
+ },
+ {
+  "search_name": "마이엔 수완",
+  "decision": "keep",
+  "reason": "수완지구 챌린지 항목이며 picked 마이엔이 수완동 소품샵으로 맞고 후보 마이엔 무인소품샵은 같은 전화번호의 같은 업체다."
+ },
+ {
+  "search_name": "신선 수완본점",
+  "decision": "keep",
+  "reason": "picked 신선 광산구점이 캡션 주소 수완로50번길 34-4 와 일치하는 술집이다."
+ },
+ {
+  "search_name": "보영만두",
+  "decision": "keep",
+  "reason": "picked 보영만두 3층 클럽라운지가 기아챔피언스필드 안 매장이라 캡션과 맞다."
+ },
+ {
+  "search_name": "냠냠숯불두마리치킨 하남흑석점",
+  "decision": "keep",
+  "reason": "picked 광주하남점이 캡션 주소 흑석동 583 과 일치한다."
+ },
+ {
+  "search_name": "냠냠숯불두마리치킨 송정선운점",
+  "decision": "keep",
+  "reason": "picked 광주송정선운점이 캡션 주소 도산동 1292-8 과 일치한다."
+ },
+ {
+  "search_name": "단하나 동명동",
+  "decision": "drop",
+  "reason": "캡션은 동명동 담금주 술집인데 picked 단하나는 광산구 운남동 미용업이고 동명동 일대에 단하나 술집이 미등재다."
+ },
+ {
+  "search_name": "도화 동명동",
+  "decision": "replace",
+  "kakao_place_id": "880803677",
+  "reason": "picked 도화그림샘어린이집은 업종이 다르고 카카오 검색으로 동명동 154-187 의 술집 도화를 찾았다."
+ },
+ {
+  "search_name": "감쪽갈비",
+  "decision": "keep",
+  "reason": "picked 감쪽 전남대점이 캡션 주소 용봉동 155-30 과 일치한다."
+ },
+ {
+  "search_name": "쌍학어린이공원",
+  "decision": "keep",
+  "reason": "picked 쌍학어린이공원이 물놀이장이 있는 쌍촌동 1205 공원 본체이고 후보 물놀이장 항목도 같은 지번이다."
+ },
+ {
+  "search_name": "룸즈에이 수완",
+  "decision": "replace",
+  "kakao_place_id": "2140609768",
+  "reason": "수완지구 실내데이트 항목인데 picked 는 상무점이고 후보에 룸즈에이 광주수완점이 있다."
+ },
+ {
+  "search_name": "투사랑",
+  "decision": "drop",
+  "reason": "캡션은 유촌동 버들마을 야장 거리의 투사랑인데 반경 800m 에 투사랑이 없고 picked 상일점은 1.1km 떨어진 쌍촌동 다른 지점이다."
+ },
+ {
+  "search_name": "동이네 치평동",
+  "decision": "keep",
+  "reason": "picked 동이네막걸리가 캡션 주소 치평동 1168-1 과 일치하는 술집이라 같은 가게다."
+ }
+]

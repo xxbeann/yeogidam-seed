@@ -1,0 +1,326 @@
+[
+ {
+  "search_name": "TEJE",
+  "decision": "keep",
+  "reason": "캡션 주소 장전동 420-8과 picked 카페테제 주소가 일치하고 TEJE는 테제의 영문 표기다."
+ },
+ {
+  "search_name": "텐퍼센트커피 부산시청점",
+  "decision": "keep",
+  "reason": "캡션이 부산시청이 본점이라 했고 picked가 텐퍼센트커피 부산시청본점이다."
+ },
+ {
+  "search_name": "도예",
+  "decision": "drop",
+  "reason": "캡션은 광안해변로255번길 52의 광안리 한식 술집인데 picked는 기장 토암선비식당이고 도예는 카카오에 미등록이다."
+ },
+ {
+  "search_name": "승학산",
+  "decision": "keep",
+  "reason": "캡션이 승학산 백패킹이고 picked가 승학산(산)이다."
+ },
+ {
+  "search_name": "이재모피자",
+  "decision": "replace",
+  "kakao_place_id": "10070964",
+  "reason": "캡션 주소 광복중앙로 31의 이재모피자 본점이 카카오에 있고 picked 광복동커피는 같은 주소의 다른 가게다."
+ },
+ {
+  "search_name": "삼천포횟집",
+  "decision": "drop",
+  "reason": "캡션에 주소가 없고 부산에 동명 횟집이 9곳이라 picked 사직동점이 그 가게인지 확인할 수 없다."
+ },
+ {
+  "search_name": "초량 168계단",
+  "decision": "replace",
+  "kakao_place_id": "21546007",
+  "reason": "같은 명소지만 캡션의 168계단 전망대와 이름이 바로 맞는 카카오 항목 168계단이 있고 picked는 하늘길 접미가 붙은 별도 항목이다."
+ },
+ {
+  "search_name": "류센소",
+  "decision": "replace",
+  "kakao_place_id": "1302058023",
+  "reason": "캡션이 광안리 맛집 목록이고 카카오에 류센소 광안직영점이 있어 picked 연산점은 다른 지점이다."
+ },
+ {
+  "search_name": "DELIGHT MUSIC BAR",
+  "decision": "keep",
+  "reason": "캡션 주소 전포동 340-38과 picked 딜라이트뮤직바 주소가 일치한다."
+ },
+ {
+  "search_name": "기장해안로",
+  "decision": "drop",
+  "reason": "캡션의 기장해안로는 드라마 촬영지 도로명인데 picked는 펜션 타이드어웨이라 업종이 다르고 같은 이름의 시설 후보가 없다."
+ },
+ {
+  "search_name": "암남공원조개구이",
+  "decision": "drop",
+  "reason": "캡션은 암남동 620-24 조개구이 포장마차촌 전체를 가리키는데 picked 은실이네는 그중 한 노점이고 촌 전체 항목이 카카오에 없다."
+ },
+ {
+  "search_name": "오륙도 스카이워크",
+  "decision": "replace",
+  "kakao_place_id": "22250028",
+  "reason": "picked는 공영주차장이고 후보에 오륙도스카이워크 전망대가 있다."
+ },
+ {
+  "search_name": "사천케이블카 자연휴양림",
+  "decision": "replace",
+  "kakao_place_id": "225867771",
+  "reason": "picked 사천목재문화체험장은 다른 시설이고 후보에 사천케이블카자연휴양림이 있다."
+ },
+ {
+  "search_name": "홍반장",
+  "decision": "replace",
+  "kakao_place_id": "53812963",
+  "reason": "캡션은 광안리 저가 맛집인데 picked는 주택수리업체이고 광안리 1.5km 안에서 음식점 홍반장은 남천동 남천홍반장(중식)뿐이다."
+ },
+ {
+  "search_name": "듀플릿 해운대",
+  "decision": "replace",
+  "kakao_place_id": "1409933138",
+  "reason": "이미지 파싱이 해운대 구역에 넣은 가게이고 후보에 해운대구 우동 듀플릿 본점이 있어 picked 광안점은 다른 지점이다."
+ },
+ {
+  "search_name": "아이스캐슬",
+  "decision": "replace",
+  "kakao_place_id": "401380860",
+  "reason": "캡션은 롯데월드 부산 겨울축제 아이스캐슬이라 행사장 롯데월드 어드벤처 부산으로 바꾸고 picked 식품판매점 아이스캐슬은 무관하다."
+ },
+ {
+  "search_name": "연산해수피아",
+  "decision": "replace",
+  "kakao_place_id": "18558365",
+  "reason": "picked 맛퍼줘는 같은 건물의 식당이고 후보에 찜질방 연산해수피아가 있다."
+ },
+ {
+  "search_name": "정동진",
+  "decision": "drop",
+  "reason": "캡션은 강릉 정동진 여행지인데 picked는 부산 서면 한식당이라 지역과 업종이 다르다."
+ },
+ {
+  "search_name": "거제조선해양문화관",
+  "decision": "replace",
+  "kakao_place_id": "12728251",
+  "reason": "picked 거제어촌민속전시관은 문화관 안의 전시관 하나이고 후보에 조선해양문화관이 있다."
+ },
+ {
+  "search_name": "톤쇼우 광안리",
+  "decision": "keep",
+  "reason": "이미지 파싱 힌트가 광안리이고 picked가 톤쇼우 광안점이다."
+ },
+ {
+  "search_name": "용두산 미디어파크",
+  "decision": "keep",
+  "reason": "미디어파크는 용두산공원 안의 상설 미디어아트이고 카카오도 이 검색어를 용두산공원으로 돌려준다."
+ },
+ {
+  "search_name": "용두산공원",
+  "decision": "replace",
+  "kakao_place_id": "11339636",
+  "reason": "picked 테니스장은 부속 시설이고 카카오에 용두산공원 항목이 있다."
+ },
+ {
+  "search_name": "비프거리 남포동",
+  "decision": "keep",
+  "reason": "picked BIFF거리가 캡션의 비프거리다."
+ },
+ {
+  "search_name": "이조숯불갈비",
+  "decision": "keep",
+  "reason": "캡션 주소 망미동 431-6과 picked 이조식당(갈비) 주소가 일치하고 동명 후보들은 다른 동네다."
+ },
+ {
+  "search_name": "고민석불오뎅해운대",
+  "decision": "keep",
+  "reason": "picked가 해운대시장 안 고민석불오뎅 본점이고 캡션 주소 우동 513-8과 같은 구역이다."
+ },
+ {
+  "search_name": "한입분식 부산거제동점",
+  "decision": "drop",
+  "reason": "캡션은 거제대로 162의 거제동점인데 picked는 동래점이고 거제동점은 카카오에 미등록이다."
+ },
+ {
+  "search_name": "부산자유도매시장",
+  "decision": "replace",
+  "kakao_place_id": "8392352",
+  "reason": "picked 꽃길화원은 시장 안 점포이고 카카오에 자유도매시장 항목이 있다."
+ },
+ {
+  "search_name": "공지카페",
+  "decision": "keep",
+  "reason": "캡션 주소 연화리 195-2와 picked 카페공지 주소가 일치한다."
+ },
+ {
+  "search_name": "루시앙베이커리",
+  "decision": "keep",
+  "reason": "캡션은 1호선 빵집 순례이고 4개 지점 중 1호선 시청역 앞은 picked 부산시청점뿐이다."
+ },
+ {
+  "search_name": "럭키상회",
+  "decision": "keep",
+  "reason": "캡션은 방어 횟집 목록이고 picked 부전동 럭키상회가 회 전문점이며 카카오 방어 키워드 검색도 이 지점만 돌려준다."
+ },
+ {
+  "search_name": "초량845",
+  "decision": "drop",
+  "reason": "캡션은 초량동 845-1 2층 초량845인데 picked 초량1941은 같은 건물 1층의 다른 카페이고 초량845는 카카오에 미등록이다."
+ },
+ {
+  "search_name": "홈플러스 장림점",
+  "decision": "drop",
+  "reason": "캡션이 2025년 11월 16일 폐점 세일이라 했고 카카오에 항목이 없으며 picked는 우체통이다."
+ },
+ {
+  "search_name": "라발스호텔",
+  "decision": "replace",
+  "kakao_place_id": "1749414791",
+  "reason": "picked는 호텔 안 카페이고 후보에 라발스호텔이 있다."
+ },
+ {
+  "search_name": "TEA1",
+  "decision": "keep",
+  "reason": "캡션 주소 청룡동 230-1과 picked 티원 주소가 일치한다."
+ },
+ {
+  "search_name": "만리식당",
+  "decision": "drop",
+  "reason": "캡션은 초량동 287-1 백반집인데 picked는 창원 만리객잔이고 초량동에 만리식당이 카카오에 없다."
+ },
+ {
+  "search_name": "한다솥 기장",
+  "decision": "replace",
+  "kakao_place_id": "345459453",
+  "reason": "이미지 파싱 힌트가 기장 오시리아이고 카카오에 한다솥 기장점(시랑리)이 있어 picked 서면점은 다른 지점이다."
+ },
+ {
+  "search_name": "남포동 토스트",
+  "decision": "drop",
+  "reason": "캡션은 부평동1가 45-2 앞 심야 토스트 트럭(노점)이고 picked 엔제리너스는 무관하다."
+ },
+ {
+  "search_name": "삼송빵집",
+  "decision": "replace",
+  "kakao_place_id": "1560246806",
+  "reason": "캡션이 대구 수성구 두산동 695를 명시했고 그 주소의 카카오 항목은 삼송1957(인스타 @samsong1957)이라 picked 부산연산점은 다른 지점이다."
+ },
+ {
+  "search_name": "롱샴",
+  "decision": "replace",
+  "kakao_place_id": "7969139",
+  "reason": "캡션은 신세계백화점 센텀시티점 팝업이라 행사장으로 바꾸고 picked 롯데백화점 매장은 무관하다."
+ },
+ {
+  "search_name": "런닝맨 체험관 부산",
+  "decision": "keep",
+  "reason": "캡션의 서면 삼정타워 10층과 picked 런닝맨 부산점(중앙대로 672) 위치가 일치한다."
+ },
+ {
+  "search_name": "피아크 영도",
+  "decision": "replace",
+  "kakao_place_id": "679271425",
+  "reason": "picked는 전기차충전소이고 후보에 피아크(문화시설)가 있다."
+ },
+ {
+  "search_name": "고관명물꽈배기방",
+  "decision": "replace",
+  "kakao_place_id": "831087185",
+  "reason": "캡션이 본점 주소 고관로 95를 명시했고 후보에 그 본점이 있어 picked 커넥트현대점은 다른 지점이다."
+ },
+ {
+  "search_name": "삼익비치",
+  "decision": "replace",
+  "kakao_place_id": "11355607",
+  "reason": "캡션은 벚꽃 명소 삼익비치 아파트 단지인데 picked는 노동조합이고 카카오에 남천삼익비치아파트 항목이 있다."
+ },
+ {
+  "search_name": "용당나루매화공원",
+  "decision": "replace",
+  "kakao_place_id": "830026144",
+  "reason": "picked는 축제 항목이고 후보에 용당나루 매화공원이 있다."
+ },
+ {
+  "search_name": "소공간",
+  "decision": "keep",
+  "reason": "캡션의 고메 셀렉션 참여 식당 소공간(@sogonggan_dining)이 picked 해운대 한식당이다."
+ },
+ {
+  "search_name": "더베이101",
+  "decision": "replace",
+  "kakao_place_id": "27457865",
+  "reason": "picked 더그랜드카페는 입점 매장이고 카카오에 더베이101 본 항목이 있다."
+ },
+ {
+  "search_name": "대변항",
+  "decision": "replace",
+  "kakao_place_id": "7825588",
+  "reason": "picked는 기장멸치축제 행사 항목이고 카카오에 대변항(항구) 항목이 있다."
+ },
+ {
+  "search_name": "자유꽃시장",
+  "decision": "replace",
+  "kakao_place_id": "1180717092",
+  "reason": "picked 꽃길화원은 개별 꽃집이고 카카오가 자유꽃시장 검색어에 자유시장 꽃상가 항목을 돌려준다."
+ },
+ {
+  "search_name": "부산현대미술관",
+  "decision": "replace",
+  "kakao_place_id": "1257896804",
+  "reason": "picked 아르프 을숙은 미술관 안 식당이고 카카오에 부산현대미술관 항목이 있다."
+ },
+ {
+  "search_name": "정직화벌집삼겹",
+  "decision": "replace",
+  "kakao_place_id": "723550125",
+  "reason": "캡션이 장전 신규 오픈 매장이고 카카오에 부산장전점이 있어 picked 연산점은 다른 지점이다."
+ },
+ {
+  "search_name": "비코즈프렌즈",
+  "decision": "keep",
+  "reason": "캡션이 광안점과 전포점을 함께 적었고 picked가 전포동 본점이다."
+ },
+ {
+  "search_name": "부산타워",
+  "decision": "replace",
+  "kakao_place_id": "1534486834",
+  "reason": "picked 용두산공원은 타워가 있는 공원이고 카카오에 부산타워(전망대) 항목이 있다."
+ },
+ {
+  "search_name": "부평족발골목 남포동",
+  "decision": "keep",
+  "reason": "picked 부평족발거리가 캡션의 부평족발골목이다."
+ },
+ {
+  "search_name": "푸주인 마린시티점",
+  "decision": "drop",
+  "reason": "캡션은 마린시티1로 127의 푸주인인데 picked 더푸주886은 다른 정육점이고 푸주인은 카카오에 미등록이다."
+ },
+ {
+  "search_name": "해운대블루라인파크",
+  "decision": "replace",
+  "kakao_place_id": "188403018",
+  "reason": "picked는 주차장이고 후보에 해운대블루라인파크 미포정거장(테마파크) 항목이 있다."
+ },
+ {
+  "search_name": "라라베이커리",
+  "decision": "replace",
+  "kakao_place_id": "7969139",
+  "reason": "캡션은 신세계백화점 센텀시티점 팝업이라 행사장으로 바꾸고 picked 양산 라라랜드는 무관하다."
+ },
+ {
+  "search_name": "카페이즈더네임",
+  "decision": "keep",
+  "reason": "캡션 주소 전포동 309-41과 picked 이스더네임 주소가 일치하고 카카오도 카페 이즈 더 네임 검색어를 이 항목으로 돌려준다."
+ },
+ {
+  "search_name": "생생김밥",
+  "decision": "keep",
+  "reason": "캡션 주소 부전동 341-10과 picked 생생상회 주소가 일치하고 카카오가 생생김밥 검색어를 이 항목으로 돌려주며 2호점은 다른 주소다."
+ },
+ {
+  "search_name": "롯데백화점 광복점 식품관",
+  "decision": "replace",
+  "kakao_place_id": "11666996",
+  "reason": "picked 샤브진은 백화점 입점 식당이고 카카오에 롯데백화점 광복점 항목이 있다."
+ }
+]

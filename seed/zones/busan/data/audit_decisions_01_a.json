@@ -1,0 +1,322 @@
+[
+ {
+  "search_name": "풀피리",
+  "decision": "keep",
+  "reason": "캡션의 부산 꽃집 목록 항목이고 picked 는 부산진구 전포동 꽃집(꽃집 카테고리)이라 일치한다."
+ },
+ {
+  "search_name": "봉래산",
+  "decision": "replace",
+  "kakao_place_id": "7903485",
+  "reason": "picked 농청산은 이름이 다른 산이고, 카카오에 영도구 청학동 봉래산(산) 항목이 따로 있다."
+ },
+ {
+  "search_name": "강경불고기 센텀점",
+  "decision": "drop",
+  "reason": "캡션은 해운대구 센텀동로 26 센텀점인데 picked 는 영도동삼점이고 카카오에 센텀점이 없다."
+ },
+ {
+  "search_name": "이자카야 시선 광안리점",
+  "decision": "keep",
+  "reason": "picked 시선 부산광안리점은 광안해변로의 일본식주점으로 지점명 표기만 다르다."
+ },
+ {
+  "search_name": "해운대 해변열차",
+  "decision": "replace",
+  "kakao_place_id": "321220117",
+  "reason": "picked 는 운영사(관광지관리운영) 항목이고, 캡션 주소 중동 555-2 와 같은 해운대블루라인파크 청사포정거장(테마파크) 항목이 있다."
+ },
+ {
+  "search_name": "부산금정문화회관",
+  "decision": "replace",
+  "kakao_place_id": "19083167",
+  "reason": "picked 는 부속 야외무대이고, 본 공연장인 금정문화회관(공연장, 체육공원로 7) 항목이 따로 있다."
+ },
+ {
+  "search_name": "사랑방 영도",
+  "decision": "replace",
+  "kakao_place_id": "18617892",
+  "reason": "영상 슬라이드의 영도 태종대 맛집 목록 항목이라 picked 전포동 사랑방다실이 아니라 동삼동 사랑방 태종대점(조개구이)이 맞다."
+ },
+ {
+  "search_name": "소원사",
+  "decision": "replace",
+  "kakao_place_id": "188468881",
+  "reason": "벚꽃 명소 목록이라 운명감정 업소인 picked 는 아니고, 부산의 사찰 소원사 중 황령산 자락 남구 대연동 소원사로 본다(확신도 낮음)."
+ },
+ {
+  "search_name": "쉐프스토리",
+  "decision": "replace",
+  "kakao_place_id": "13584091",
+  "reason": "캡션 주소 경북 구미시 형곡동 168-1 과 일치하는 쉐프스토리 구미점이 후보에 있고 picked 양산 이셰프푸드스토리는 다른 가게다."
+ },
+ {
+  "search_name": "일광야구체험관",
+  "decision": "keep",
+  "reason": "기장 일광읍의 전국 최대 야구체험관은 카카오에 기장야구체험관 하나뿐이라 접두만 다른 같은 시설이다."
+ },
+ {
+  "search_name": "그늘집",
+  "decision": "drop",
+  "reason": "캡션은 전포대로209번길 9 의 신상 한식집인데 picked 는 동래구 온천동 그늘집이고 전포 가게는 카카오에 없다."
+ },
+ {
+  "search_name": "카페바람",
+  "decision": "drop",
+  "reason": "캡션은 기장군 일광읍 원리 642-2 카페인데 picked 는 금정구 라이브카페 쉼터바람소리이고 일광의 카페바람은 카카오에 없다."
+ },
+ {
+  "search_name": "부산 KBS홀",
+  "decision": "keep",
+  "reason": "picked KBS 부산홀은 수영구 남천동 공연장으로 같은 곳이다."
+ },
+ {
+  "search_name": "별난씨호떡",
+  "decision": "drop",
+  "reason": "캡션은 청사포역(해운대구 중동 637-3) 앞 호떡집인데 picked 는 금정구 장전동 본점이고 청사포 지점은 카카오에 없다(해운대시장 지점은 3km 떨어진 다른 지점)."
+ },
+ {
+  "search_name": "지세포성",
+  "decision": "keep",
+  "reason": "picked 지세포진성은 캡션 주소 거제 일운면 지세포리 235-4 와 일치하는 같은 성곽 유적이다."
+ },
+ {
+  "search_name": "파인드아워 유니버스 부산대",
+  "decision": "keep",
+  "reason": "picked Find Our Universe 는 장전동 카페로 영문 표기만 다르다."
+ },
+ {
+  "search_name": "이치란라멘",
+  "decision": "drop",
+  "reason": "신세계 센텀시티와 롯데아울렛 동부산점에서 기간 한정으로 연 팝업이고 picked 는 창원의 다른 라멘집이다."
+ },
+ {
+  "search_name": "다대포해수욕장",
+  "decision": "replace",
+  "kakao_place_id": "8214103",
+  "reason": "picked 는 고기집 골목살이고 카카오에 다대포해수욕장(해수욕장) 항목이 있다."
+ },
+ {
+  "search_name": "국립해양박물관 영도",
+  "decision": "replace",
+  "kakao_place_id": "17657287",
+  "reason": "picked 는 임시주차장이고 본 시설인 국립해양박물관(박물관) 항목이 있다."
+ },
+ {
+  "search_name": "오륙도",
+  "decision": "replace",
+  "kakao_place_id": "11274963",
+  "reason": "캡션의 부산 오륙도 해맞이는 남구 용호동 오륙도 명소를 말하고 picked 는 연산동 낙지집이다."
+ },
+ {
+  "search_name": "Sereno",
+  "decision": "drop",
+  "reason": "캡션은 해운대 해리단길(우동1로38번가길 31) 신상 레스토랑인데 picked 는 창원 피자집이고 해운대 세레노는 카카오에 없다."
+ },
+ {
+  "search_name": "롯데몰 동부산점",
+  "decision": "replace",
+  "kakao_place_id": "847326217",
+  "reason": "picked 는 입점 영화관이고 카카오에 롯데몰 동부산점(복합쇼핑몰, 기장해안로 147) 항목이 있다."
+ },
+ {
+  "search_name": "개미집",
+  "decision": "keep",
+  "reason": "캡션에 지점 정보가 없고 picked 는 부산 개미집 직영 지점이라 다른 가게로 볼 근거가 없다."
+ },
+ {
+  "search_name": "진미막창",
+  "decision": "drop",
+  "reason": "캡션은 서면 중앙대로702번길 46-9 의 신상 막창집인데 picked 는 연제구 진미양곱창이고 서면 진미막창은 카카오에 없다."
+ },
+ {
+  "search_name": "퇴근길",
+  "decision": "drop",
+  "reason": "수영로 663 에서 12월 말까지 연 전시·팝업 항목이고 picked 는 동래구 유흥주점이다."
+ },
+ {
+  "search_name": "광안리 연하",
+  "decision": "keep",
+  "reason": "picked 연하고옥은 캡션 주소 민락로 16 과 일치하는 주택 감성 술집으로 같은 가게다."
+ },
+ {
+  "search_name": "무섬마을",
+  "decision": "replace",
+  "kakao_place_id": "25236073",
+  "reason": "picked 는 울산 여행사이고 후보에 캡션대로 영주시 문수면 수도리의 무섬마을 항목이 있다."
+ },
+ {
+  "search_name": "해운대",
+  "decision": "replace",
+  "kakao_place_id": "7913306",
+  "reason": "캡션의 명소 해운대(해운대구 우동)는 해운대해수욕장이고 picked 는 화학 제조업체다."
+ },
+ {
+  "search_name": "칠리스 서면삼정타워",
+  "decision": "drop",
+  "reason": "삼정타워 5층에서 3월에만 연 팝업이고 picked 이타치는 전포동 일본식주점이다."
+ },
+ {
+  "search_name": "우일맨션",
+  "decision": "replace",
+  "kakao_place_id": "855478901",
+  "reason": "행사장인 우일맨션 자체가 후보(빌라,주택)에 있고 picked 무니는 그 안의 양식당이다."
+ },
+ {
+  "search_name": "동백상회",
+  "decision": "replace",
+  "kakao_place_id": "941159001",
+  "reason": "캡션의 집결지는 부산역 유라시아플랫폼 동백상회이고 카카오에 동백상회 부산역점(기념품판매, 동구 초량동) 항목이 있다."
+ },
+ {
+  "search_name": "부산시민회관",
+  "decision": "replace",
+  "kakao_place_id": "7906064",
+  "reason": "picked 는 부설주차장이고 본 시설인 부산시민회관(동구 범일동) 항목이 있다."
+ },
+ {
+  "search_name": "보수동책방골목",
+  "decision": "replace",
+  "kakao_place_id": "427198875",
+  "reason": "picked 는 사진관이고 후보에 보수동책방골목(테마거리) 항목이 있다."
+ },
+ {
+  "search_name": "코지",
+  "decision": "replace",
+  "kakao_place_id": "847437705",
+  "reason": "캡션의 전포 멕시칸 식당은 카카오의 코지 서면점(양식, 전포동)이고 picked 는 연제구 호프집이다."
+ },
+ {
+  "search_name": "이낙에산다",
+  "decision": "replace",
+  "kakao_place_id": "776748377",
+  "reason": "광안리 맛집 목록이라 수영구 남천동 이낙에산다가 맞고 picked 는 서면직영점이다."
+ },
+ {
+  "search_name": "태평빌딩",
+  "decision": "keep",
+  "reason": "부산에 태평빌딩 등록이 없고 picked 태평수산빌딩은 캡션 지번 23-1 바로 옆 23-2 의 같은 건물로 본다(확신도 중간)."
+ },
+ {
+  "search_name": "베이크백",
+  "decision": "replace",
+  "kakao_place_id": "247580637",
+  "reason": "1호선 빵지순례 목록이라 초량동 베이크백이 맞고 picked 광안점은 2호선권의 다른 지점이다."
+ },
+ {
+  "search_name": "박만배아리랑보쌈",
+  "decision": "drop",
+  "reason": "캡션은 동래구 명륜로129번가길 7 신규 지점인데 picked 는 수영점이고 동래점은 카카오에 없다."
+ },
+ {
+  "search_name": "비바무역",
+  "decision": "drop",
+  "reason": "롯데백화점 센텀시티점에서 열흘간 연 팝업이고 picked 는 무역업체다."
+ },
+ {
+  "search_name": "오티티시네마",
+  "decision": "drop",
+  "reason": "캡션은 남구 대연동 지점을 가리키는데 picked 는 서면점이고 대연동 지점은 카카오에 없어 확정할 수 없다."
+ },
+ {
+  "search_name": "목구멍 일광점",
+  "decision": "keep",
+  "reason": "picked 목구멍 기장점은 일광읍 삼성리에 있는 유일한 기장 지점으로 캡션의 일광점과 같은 곳이다."
+ },
+ {
+  "search_name": "지옥도 서면점",
+  "decision": "keep",
+  "reason": "picked 주소 서전로10번길 32-1 이 캡션의 서면점 주소와 일치한다."
+ },
+ {
+  "search_name": "생생김밥 1호점",
+  "decision": "keep",
+  "reason": "picked 생생상회는 캡션 1호점 주소 새싹로14번길 94 와 일치하고 카카오도 생생김밥 검색에 이 항목을 돌려준다."
+ },
+ {
+  "search_name": "기장 롯데마트&아울렛",
+  "decision": "replace",
+  "kakao_place_id": "847326217",
+  "reason": "슬라이드의 기장 롯데 아울렛 단지는 롯데몰 동부산점이고 picked 는 입점 신발매장이다."
+ },
+ {
+  "search_name": "부산베이비페어",
+  "decision": "drop",
+  "reason": "벡스코에서 나흘간 연 행사이고 picked 는 명지동 유아용품점이다."
+ },
+ {
+  "search_name": "합천식당",
+  "decision": "keep",
+  "reason": "연제구의 합천식당은 picked 하나뿐이고 카테고리(육류)도 맞지만 캡션 지번(연산동 730-7)과 1.5km 차이가 있어 주소 불일치를 남긴다."
+ },
+ {
+  "search_name": "페탈플라워",
+  "decision": "keep",
+  "reason": "캡션에 지점 정보가 없고 부산의 페탈플라워스튜디오 두 곳(화명동, 해운대) 모두 같은 상호라 picked 를 다른 가게로 볼 근거가 없다."
+ },
+ {
+  "search_name": "광안대교",
+  "decision": "replace",
+  "kakao_place_id": "170421478",
+  "reason": "picked 는 밀면집이고 카카오에 광안대교(대교) 항목이 있다."
+ },
+ {
+  "search_name": "스카이캡슐",
+  "decision": "replace",
+  "kakao_place_id": "443706791",
+  "reason": "후보에 같은 주소의 해운대블루라인파크 스카이캡슐 항목이 있고 picked 는 청사포정거장이다."
+ },
+ {
+  "search_name": "벡스코",
+  "decision": "replace",
+  "kakao_place_id": "17813985",
+  "reason": "picked 는 악기점 벡스코피아노이고 카카오에 벡스코(전시관, APEC로 55) 항목이 있다."
+ },
+ {
+  "search_name": "페이퍼가든",
+  "decision": "drop",
+  "reason": "캡션은 해운대구 중동 1521-26 매장인데 picked 는 전포동 본점이고 해운대 지점은 카카오에 없다."
+ },
+ {
+  "search_name": "리오네 수영센텀본점",
+  "decision": "keep",
+  "reason": "picked 리오네레스토랑 주소 구락로 36 이 캡션과 일치한다."
+ },
+ {
+  "search_name": "경포해변",
+  "decision": "replace",
+  "kakao_place_id": "8199114",
+  "reason": "picked 는 횟집이고 카카오에 강릉 강문동 산1 경포해수욕장 항목이 있다."
+ },
+ {
+  "search_name": "카페페이지원",
+  "decision": "drop",
+  "reason": "캡션은 민락동 181-84 8층 신상 카페인데 picked 는 동래구 원페이지하우스이고 그 주소에 페이지원 등록이 없다."
+ },
+ {
+  "search_name": "명랑핫도그 부산대점",
+  "decision": "drop",
+  "reason": "슬라이드는 장전동 본점(부산대점)을 말하는데 picked 는 부산시청점이고 장전동과 부산대 지점은 카카오에 없다."
+ },
+ {
+  "search_name": "임시수도기념관",
+  "decision": "replace",
+  "kakao_place_id": "27019549",
+  "reason": "picked 는 안내실이고 후보에 본 시설인 임시수도기념관(기념관) 항목이 있다."
+ },
+ {
+  "search_name": "동삼해수천",
+  "decision": "keep",
+  "reason": "picked 는 영도구 동삼동의 하천 명소 동삼해수천으로 캡션과 일치한다."
+ },
+ {
+  "search_name": "동서대학교 소향씨어터",
+  "decision": "keep",
+  "reason": "카카오의 유일한 항목 소향씨어터 우리은행홀은 센텀 소향씨어터(신한카드홀 이전 명칭)와 같은 공연장이다."
+ },
+ {
+  "search_name": "타코비",
+  "decision": "drop",
+  "reason": "캡션은 서면 부전동 190-1 지점인데 picked 는 부산시청점이고 서면 지점은 카카오에 없다."
+ }
+]

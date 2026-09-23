@@ -1,0 +1,324 @@
+[
+ {
+  "search_name": "갓바위",
+  "decision": "keep",
+  "reason": "캡션이 경산 와촌면 대한리 587-2의 팔공산 갓바위를 명시하고, picked 관봉석조여래좌상은 같은 지번의 갓바위 공식 명칭이다."
+ },
+ {
+  "search_name": "김해 신세계백화점",
+  "decision": "replace",
+  "kakao_place_id": "26817316",
+  "reason": "캡션이 김해 신세계백화점을 말하는데 picked는 동래 롯데백화점의 의류 매장이라 후보의 신세계백화점 김해점으로 바꾼다."
+ },
+ {
+  "search_name": "에코랜드",
+  "decision": "keep",
+  "reason": "캡션의 에코랜드(@a.co_land, 해운대구 중동 1010)와 picked 애코랜드 카페가 같은 지번의 같은 카페다."
+ },
+ {
+  "search_name": "체인소맨전시",
+  "decision": "keep",
+  "reason": "캡션의 전시 장소가 더샵센트럴스타 B1(중앙대로666번길 50)이고 picked 덕스 부산이 그 주소의 전시관(@duex.official)이다."
+ },
+ {
+  "search_name": "자갈치시장",
+  "decision": "replace",
+  "kakao_place_id": "11168886",
+  "reason": "캡션은 자갈치시장을 말하는데 picked는 시장 안 횟집 총각상회라서 카카오 검색으로 찾은 자갈치시장(시장)으로 바꾼다."
+ },
+ {
+  "search_name": "더베이101 해운대",
+  "decision": "replace",
+  "kakao_place_id": "27457865",
+  "reason": "picked는 부속 시설인 더베이101 요트클럽이고 카카오 검색에 더베이101 본 시설(동백로 52)이 따로 있어서 그쪽으로 바꾼다."
+ },
+ {
+  "search_name": "하이리페움",
+  "decision": "replace",
+  "kakao_place_id": "828027363",
+  "reason": "캡션은 사우나 하이리페움(횡계리 301)인데 picked는 같은 건물의 마트라서 후보의 하이리페움 스포츠센터로 바꾼다."
+ },
+ {
+  "search_name": "성남이로46번길",
+  "decision": "drop",
+  "reason": "캡션의 촬영지는 골목길 자체이고 picked 연동떡방앗간은 그 길에 있는 무관한 가게라서 맞는 후보가 없다."
+ },
+ {
+  "search_name": "부엉이횟집",
+  "decision": "drop",
+  "reason": "캡션은 부산 방어 맛집 목록인데 picked와 후보 모두 창원 진해와 진도의 동명 유사 가게이고 카카오 검색에도 부산 부엉이횟집이 없다."
+ },
+ {
+  "search_name": "대천공원",
+  "decision": "keep",
+  "reason": "캡션의 대천공원(좌동 1390)은 카카오에 대천산림문화공원이라는 이름으로 등록돼 있고 picked가 그 항목이다."
+ },
+ {
+  "search_name": "미친막창 부산대연점",
+  "decision": "drop",
+  "reason": "캡션은 대연점(용소로7번길 68)인데 picked는 서면점이고 카카오 검색에 대연점이 등록돼 있지 않아 맞는 후보가 없다."
+ },
+ {
+  "search_name": "대보름 기장",
+  "decision": "keep",
+  "reason": "슬라이드가 롯데월드부산 근처 맛집 대보름을 말하고, 카카오에서 대보름 검색이 오시리아스퀘어(기장해안로 98)의 파티더풀문(=The Full Moon, 대보름의 영문명)만 돌려주어 같은 업체로 본다."
+ },
+ {
+  "search_name": "중앙모밀",
+  "decision": "replace",
+  "kakao_place_id": "8532756",
+  "reason": "캡션의 중앙모밀(중앙동2가 27-2)이 후보에 그대로 있는데 picked는 전주의 한스델리라서 후보의 중앙모밀로 바꾼다."
+ },
+ {
+  "search_name": "다다생모밀",
+  "decision": "keep",
+  "reason": "캡션이 광안리 맛집 목록이고 picked 다다생모밀 광안수영점이 광안동 지점이다."
+ },
+ {
+  "search_name": "버거샵해운대",
+  "decision": "drop",
+  "reason": "캡션은 버거샵 해운대(우동 532-17)인데 picked는 버거킹이고 카카오에 버거샵 해운대점이 등록돼 있지 않다."
+ },
+ {
+  "search_name": "청사포정거장",
+  "decision": "replace",
+  "kakao_place_id": "321220117",
+  "reason": "캡션은 해변열차 청사포정거장(청사포로 116)인데 picked는 같은 주소의 카페라서 카카오 검색으로 찾은 해운대블루라인파크 청사포정거장으로 바꾼다."
+ },
+ {
+  "search_name": "호텔농심",
+  "decision": "keep",
+  "reason": "캡션의 행사장 호텔농심 야외마당&비어가든과 picked 호텔농심 야외정원이 같은 호텔의 같은 야외 공간이다."
+ },
+ {
+  "search_name": "영도포장마차",
+  "decision": "drop",
+  "reason": "캡션의 영도포장마차(봉래동1가 29)는 라발스호텔 앞 야장 포차거리를 가리키는 일반 명칭이고 picked 한잔ok는 다른 지번의 별개 실내포차다."
+ },
+ {
+  "search_name": "버던트",
+  "decision": "keep",
+  "reason": "캡션이 청도 버던트(@cafe_verdant, 양원리 455-2)를 명시하고 picked가 같은 지번의 카페 버던트다."
+ },
+ {
+  "search_name": "그늘집 전포점",
+  "decision": "drop",
+  "reason": "캡션은 전포점(전포대로209번길 9)인데 picked는 온천동의 그늘집이고 카카오에 전포점이 등록돼 있지 않다."
+ },
+ {
+  "search_name": "호린옥 동부산직영점",
+  "decision": "keep",
+  "reason": "캡션의 동부산아울렛 3층(기장해안로 147)과 picked 호린옥 롯데프리미엄아울렛동부산점이 같은 곳이다."
+ },
+ {
+  "search_name": "웨이브락클라이밍",
+  "decision": "keep",
+  "reason": "캡션의 웨이브락클라이밍(@waverock_pnu, 장전동 643-117)과 picked 웨이브락 부산대점이 같은 지번이다."
+ },
+ {
+  "search_name": "구디너프 부산대",
+  "decision": "replace",
+  "kakao_place_id": "805492119",
+  "reason": "슬라이드의 부산대 구역 항목인데 picked는 양정 지점이라서 후보 중 장전동 본점 구디너프로 바꾼다."
+ },
+ {
+  "search_name": "가야CC",
+  "decision": "replace",
+  "kakao_place_id": "27302337",
+  "reason": "캡션은 김해 가야CC에서 열리는 골프 대회인데 picked는 부산진구 골프연습장이라서 후보의 가야CC 골프장으로 바꾼다."
+ },
+ {
+  "search_name": "달톡",
+  "decision": "keep",
+  "reason": "캡션의 달톡은 광안리 느린우체통 달팽이톡의 줄임말이고 picked 광안리느린우체통 수영달팽이톡이 같은 곳이다."
+ },
+ {
+  "search_name": "공원집",
+  "decision": "keep",
+  "reason": "캡션의 야장맛집 공원집에 대해 picked가 부산 가야동의 상호 일치 식당이고 다른 후보는 상호가 다르다."
+ },
+ {
+  "search_name": "부산 베이비페어",
+  "decision": "replace",
+  "kakao_place_id": "27446157",
+  "reason": "행사 장소가 벡스코 제1전시장 2홀인데 picked는 명지의 유아용품점이라서 카카오 검색으로 찾은 벡스코 제1전시장으로 바꾼다."
+ },
+ {
+  "search_name": "퇴로정 한옥카페",
+  "decision": "keep",
+  "reason": "캡션이 밀양 퇴로리 334의 퇴로정 한옥카페를 명시하고 picked 퇴로정마실이 같은 지번의 카페다."
+ },
+ {
+  "search_name": "화명장미원",
+  "decision": "replace",
+  "kakao_place_id": "17558240",
+  "reason": "캡션은 무료 데이트 장소 화명장미원(화명동 2280)인데 picked는 풋살장이라서 카카오 검색으로 찾은 같은 지번의 화명장미공원으로 바꾼다."
+ },
+ {
+  "search_name": "자갈치",
+  "decision": "replace",
+  "kakao_place_id": "11168886",
+  "reason": "캡션은 자갈치시장에서 열리는 부산 자갈치축제인데 picked는 시장 안 횟집 대양상회라서 자갈치시장으로 바꾼다."
+ },
+ {
+  "search_name": "재한유엔기념공원",
+  "decision": "replace",
+  "kakao_place_id": "11181019",
+  "reason": "picked는 상징구역 부속 항목이고 카카오 검색에 재한유엔기념공원 본 항목이 있어서 그쪽으로 바꾼다."
+ },
+ {
+  "search_name": "부산아시아드주경기장",
+  "decision": "replace",
+  "kakao_place_id": "7897575",
+  "reason": "공연 장소 부산아시아드주경기장인데 picked는 같은 주소의 복지단체라서 카카오 검색으로 찾은 부산아시아드 주경기장으로 바꾼다."
+ },
+ {
+  "search_name": "다이도코로",
+  "decision": "keep",
+  "reason": "캡션이 광안리 맛집 목록이고 picked 다이도코로가 수영구 남천동 본점이며 다른 후보는 광복점이다."
+ },
+ {
+  "search_name": "보노베리",
+  "decision": "keep",
+  "reason": "캡션이 1호선 빵지순례이고 picked 보노베리가 1호선 부산대역 인근 장전동 본점이다."
+ },
+ {
+  "search_name": "리조트휘트니스 동래점",
+  "decision": "replace",
+  "kakao_place_id": "341033305",
+  "reason": "picked는 수영장 부속 항목이고 캡션이 헬스 이용권까지 다루는 피트니스 전체를 말하므로 같은 업체의 본 항목 리조트휘트니스 롯데백화점동래점으로 바꾼다."
+ },
+ {
+  "search_name": "해운대해수욕장",
+  "decision": "replace",
+  "kakao_place_id": "7913306",
+  "reason": "picked는 해수욕장 공중화장실이라서 카카오 검색으로 찾은 해운대해수욕장 본 항목으로 바꾼다."
+ },
+ {
+  "search_name": "롯데월드",
+  "decision": "replace",
+  "kakao_place_id": "401380860",
+  "reason": "캡션은 기장 시랑리 산46의 롯데월드인데 picked는 인근 식당 라라코스트이고 후보는 서울 롯데월드뿐이라서 카카오 검색으로 찾은 롯데월드 어드벤처 부산으로 바꾼다."
+ },
+ {
+  "search_name": "이앤디스튜디오",
+  "decision": "keep",
+  "reason": "캡션의 이앤디스튜디오(@_endcake, 광안동 169-4)와 picked 이엔디스튜디오 디저트카페가 같은 지번이다."
+ },
+ {
+  "search_name": "사랑은 연필로쓰세요",
+  "decision": "keep",
+  "reason": "캡션이 지점 없이 심야카페 사랑은 연필로쓰세요를 말하고 picked가 부전동 본점이다."
+ },
+ {
+  "search_name": "사직야구장",
+  "decision": "replace",
+  "kakao_place_id": "8396881",
+  "reason": "캡션은 사직야구장인데 picked는 식당 다리집이라서 후보의 부산사직종합운동장 사직야구장으로 바꾼다."
+ },
+ {
+  "search_name": "솔밭집",
+  "decision": "keep",
+  "reason": "캡션의 솔밭집(장전동 산29-4)과 picked 솔밭집이 같은 지번이다."
+ },
+ {
+  "search_name": "박수식당",
+  "decision": "replace",
+  "kakao_place_id": "363026163",
+  "reason": "캡션의 박수식당(남포동6가 108)이 후보에 그대로 있는데 picked는 같은 주소의 카페 꼬떼스완이라서 후보의 박수식당으로 바꾼다."
+ },
+ {
+  "search_name": "우리포차 광안리",
+  "decision": "replace",
+  "kakao_place_id": "16870107",
+  "reason": "슬라이드가 광안리 구역의 우리포차를 말하는데 picked는 동래 안락동의 우리포차라서 후보의 광안동 우리포차 본점으로 바꾼다."
+ },
+ {
+  "search_name": "ONIS",
+  "decision": "keep",
+  "reason": "캡션의 ONIS(@cafe.onis, 전포동 341-1)와 picked 오니스 카페가 같은 지번이다."
+ },
+ {
+  "search_name": "서면 피플",
+  "decision": "keep",
+  "reason": "캡션의 의류잡화 매장 서면 피플(서전로10번길 61)과 picked 피플 부산점이 같은 주소의 의류판매점이다."
+ },
+ {
+  "search_name": "오성빵집",
+  "decision": "drop",
+  "reason": "캡션은 서대신동3가 184-7의 오성빵집인데 picked는 울산의 복호두 지점이고 카카오 검색에 부산 오성빵집이 등록돼 있지 않다."
+ },
+ {
+  "search_name": "통도사",
+  "decision": "replace",
+  "kakao_place_id": "26392032",
+  "reason": "캡션이 양산 통도사를 명시하는데 picked는 부산 부전동의 포교원이라서 카카오 검색으로 찾은 양산 하북면의 통도사로 바꾼다."
+ },
+ {
+  "search_name": "마티에오시리아",
+  "decision": "replace",
+  "kakao_place_id": "2074175524",
+  "reason": "캡션의 숙소 마티에오시리아(@matie_official)에 대해 picked 르컬렉티브 부산기장은 같은 단지의 다른 호텔이라서 카카오 검색으로 찾은 마티에오시리아호텔로 바꾼다."
+ },
+ {
+  "search_name": "솔솥",
+  "decision": "replace",
+  "kakao_place_id": "619554169",
+  "reason": "캡션이 광안리 맛집 목록인데 picked는 서면점이라서 후보의 솔솥 부산광안점으로 바꾼다."
+ },
+ {
+  "search_name": "청춘횟집",
+  "decision": "keep",
+  "reason": "캡션이 지점 없이 부산 방어 맛집 청춘횟집을 말하고 부산에는 대연동 청춘횟집과 광안동 수영점 두 곳뿐이라 같은 브랜드의 picked 수영점을 유지한다."
+ },
+ {
+  "search_name": "더리터 양정 본점",
+  "decision": "keep",
+  "reason": "슬라이드가 양정동이 본점인 더리터를 말하고 picked 더리터 부산본점이 양정동 매장이다."
+ },
+ {
+  "search_name": "SOBAE",
+  "decision": "keep",
+  "reason": "캡션의 SOBAE 레스토랑은 동부산 롯데아울렛 옆 라우어 안에 있고 picked 소배가 그 위치(당사리 530)의 매장이다."
+ },
+ {
+  "search_name": "CGV 서면",
+  "decision": "replace",
+  "kakao_place_id": "7986690",
+  "reason": "picked는 별개 지점인 CGV 서면상상마당이고 카카오 검색에 상호가 정확히 일치하는 CGV 서면(동천로 4)이 따로 있어서 그쪽으로 바꾼다."
+ },
+ {
+  "search_name": "거제파노라마케이블카",
+  "decision": "replace",
+  "kakao_place_id": "761111328",
+  "reason": "캡션은 거제파노라마케이블카인데 picked는 같은 주소의 편의점이라서 후보의 거제파노라마케이블카로 바꾼다."
+ },
+ {
+  "search_name": "렛츠런파크부산경남 더비랜드",
+  "decision": "replace",
+  "kakao_place_id": "25690817",
+  "reason": "캡션은 렛츠런파크부산경남 더비랜드인데 picked는 인근 식품점 꽃길만걷자라서 후보의 렛츠런파크부산경남 더비랜드로 바꾼다."
+ },
+ {
+  "search_name": "해운대요트",
+  "decision": "keep",
+  "reason": "캡션의 놀거리 해운대요트(우동 1393)는 요트 투어가 출발하는 수영만요트경기장을 가리키고 picked가 그 지번의 요트경기장이다."
+ },
+ {
+  "search_name": "광안해수월드",
+  "decision": "replace",
+  "kakao_place_id": "13135698",
+  "reason": "캡션은 사우나 광안해수월드(민락동 110-14)인데 picked는 같은 건물의 수영장이라서 후보의 광안해수월드 목욕탕으로 바꾼다."
+ },
+ {
+  "search_name": "디오션 워터파크",
+  "decision": "replace",
+  "kakao_place_id": "26924902",
+  "reason": "캡션이 여수 디오션 워터파크를 명시하는데 picked는 리조트 본 항목이라서 후보의 디오션리조트 워터파크로 바꾼다."
+ },
+ {
+  "search_name": "밀락더마켓 광안리",
+  "decision": "keep",
+  "reason": "슬라이드가 광안리 구역의 밀락더마켓을 말하고 picked 밀락더마켓이 민락동의 그 상가다."
+ }
+]

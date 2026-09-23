@@ -1,0 +1,877 @@
+[
+ {
+  "search_name": "영풍문고 유스퀘어점",
+  "decision": "keep",
+  "reason": "유스퀘어 영풍문고는 광천동 유스퀘어 안의 영풍문고 광주터미널점으로 지역과 업종이 모두 맞다."
+ },
+ {
+  "search_name": "숙희",
+  "decision": "drop",
+  "reason": "캡션 주소가 광산구 쌍암동 694-50인데 picked는 북구 운암동 포차이고 쌍암동 숙희는 카카오에 없다."
+ },
+ {
+  "search_name": "정동 수완점",
+  "decision": "drop",
+  "reason": "캡션의 정동은 봉선·전대·수완에 있는 돈까스집인데 picked는 화장품점이라 업종이 다르다."
+ },
+ {
+  "search_name": "눈치",
+  "decision": "keep",
+  "reason": "캡션이 금호동과 신창동 두 곳을 말했고 picked는 금호동 눈치 금호점이라 맞다."
+ },
+ {
+  "search_name": "담빛갈비",
+  "decision": "replace",
+  "kakao_place_id": "304294777",
+  "reason": "같은 주소(담양군 수북면 용구동2길 33-8)에 상호가 일치하는 담양 담빛갈비가 후보에 있다."
+ },
+ {
+  "search_name": "베니시모 광산구점",
+  "decision": "keep",
+  "reason": "캡션 주소 광산구 북문대로 899-7과 picked 주소가 그대로 일치한다."
+ },
+ {
+  "search_name": "매곡동 아쿠아시티",
+  "decision": "replace",
+  "kakao_place_id": "1553633244",
+  "reason": "캡션이 말한 매곡동 아쿠아시티 워터파크는 같은 주소에 등록된 아쿠아시티광주다."
+ },
+ {
+  "search_name": "맥주엔닭",
+  "decision": "drop",
+  "reason": "캡션 주소가 북구 군왕로 49인데 picked는 동구 황금동 다른 가게이고 실제 맥주엔딹은 후보에 없다."
+ },
+ {
+  "search_name": "존재의존재",
+  "decision": "drop",
+  "reason": "광주 서구 마륵동 카페인데 picked는 장흥군 고택이라 지역과 업종이 모두 어긋난다."
+ },
+ {
+  "search_name": "딥시커피로스터스",
+  "decision": "replace",
+  "kakao_place_id": "134543002",
+  "reason": "힌트가 북구 중흥동이고 후보에 중흥동 딥시커피로스터스가 그대로 있다."
+ },
+ {
+  "search_name": "KREDS",
+  "decision": "keep",
+  "reason": "KREDS의 한글 상호 크레즈가 힌트와 같은 광산구 도천동에 있다."
+ },
+ {
+  "search_name": "메가스토어약국 수완",
+  "decision": "drop",
+  "reason": "캡션 주소가 광산구 장신로147번길 6-11인데 picked는 흑석동의 다른 약국이다."
+ },
+ {
+  "search_name": "청년연어",
+  "decision": "keep",
+  "reason": "광주 연어 맛집 목록의 청년연어로 picked가 같은 브랜드의 광주 매장이라 맞다."
+ },
+ {
+  "search_name": "달",
+  "decision": "drop",
+  "reason": "연어 맛집 목록의 가게인데 picked는 파티룸 공간대여이고 후보에 맞는 음식점이 없다."
+ },
+ {
+  "search_name": "토부",
+  "decision": "replace",
+  "kakao_place_id": "186154144",
+  "reason": "연어 맛집 목록이므로 부동산중개업이 아니라 동구 장동의 일본식주점 토부가 맞다."
+ },
+ {
+  "search_name": "시선",
+  "decision": "keep",
+  "reason": "연어로 알려진 일식주점 시선 광주상무점이라 업종이 맞다."
+ },
+ {
+  "search_name": "훈훈",
+  "decision": "keep",
+  "reason": "광산구 우산동 훈훈이 호프·요리주점이라 연어 맛집 목록과 업종이 맞다."
+ },
+ {
+  "search_name": "사랑각",
+  "decision": "keep",
+  "reason": "목록에 지점 정보가 없고 picked가 같은 브랜드 사랑각 상무지구점이라 맞다."
+ },
+ {
+  "search_name": "연어하다",
+  "decision": "keep",
+  "reason": "목록에 지점 정보가 없고 picked가 같은 브랜드 연어하다 상무직영점이라 맞다."
+ },
+ {
+  "search_name": "용산저수지",
+  "decision": "replace",
+  "kakao_place_id": "10705394",
+  "reason": "힌트가 전북 정읍이고 후보에 정읍시 용산동 용산저수지가 있다."
+ },
+ {
+  "search_name": "펭귄마을",
+  "decision": "replace",
+  "kakao_place_id": "27368555",
+  "reason": "양림동 펭귄마을 자체는 관광안내소가 아니라 관광명소로 등록된 펭귄마을이다."
+ },
+ {
+  "search_name": "파밀리에",
+  "decision": "drop",
+  "reason": "힌트가 전남 나주인데 picked는 광산구 미용실이고 나주 파밀리에는 후보에 없다."
+ },
+ {
+  "search_name": "노을공원",
+  "decision": "drop",
+  "reason": "힌트가 전남 목포인데 picked는 서구 노을마루이고 목포 노을공원은 후보에 없다."
+ },
+ {
+  "search_name": "하마네 아구찜",
+  "decision": "replace",
+  "kakao_place_id": "1059824203",
+  "reason": "힌트가 광산구이고 후보에 광산구 수완동 하마네아구찜이 있다."
+ },
+ {
+  "search_name": "어등뼈해장국보쌈",
+  "decision": "keep",
+  "reason": "광산구에서 어등 계열 뼈해장국은 picked 한 곳뿐이라 같은 가게로 본다."
+ },
+ {
+  "search_name": "형제송정떡갈비",
+  "decision": "drop",
+  "reason": "힌트가 광산구인데 picked는 서구 금호점이고 광산구 송정동 지점은 후보에 없다."
+ },
+ {
+  "search_name": "중앙식당 우아한 게장",
+  "decision": "replace",
+  "kakao_place_id": "10779893",
+  "reason": "상호가 그대로 일치하는 광산구 중앙식당 우아한게장 동곡본점이 후보에 있다."
+ },
+ {
+  "search_name": "돌곱1991",
+  "decision": "replace",
+  "kakao_place_id": "1934807198",
+  "reason": "힌트가 광산구이고 후보에 광산구 수완본점 곱창연구소돌곱1991이 있다."
+ },
+ {
+  "search_name": "남도쌈밥 본점",
+  "decision": "keep",
+  "reason": "광산구 수완동 남도쌈밥이라 힌트와 일치한다."
+ },
+ {
+  "search_name": "진우네한우곱창",
+  "decision": "replace",
+  "kakao_place_id": "1045264858",
+  "reason": "힌트가 광산구이고 후보에 광산구 월계동 진우네한우곱창 첨단금호직영점이 있다."
+ },
+ {
+  "search_name": "대왕김밥",
+  "decision": "drop",
+  "reason": "전남대 용봉동 대왕김밥은 별개 가게이고 picked는 서구 화정동의 동명 분식집이다."
+ },
+ {
+  "search_name": "필링돈까스",
+  "decision": "keep",
+  "reason": "북구 힌트와 일치하는 용봉동 필링돈까스 본점이다."
+ },
+ {
+  "search_name": "람바다",
+  "decision": "replace",
+  "kakao_place_id": "7865114",
+  "reason": "북구 맛집 힌트이므로 서구 유흥주점이 아니라 북구 두암동 람바다 본점이 맞다."
+ },
+ {
+  "search_name": "밤실마을",
+  "decision": "replace",
+  "kakao_place_id": "20204597",
+  "reason": "맛집 목록이므로 친목시설이 아니라 북구 풍향동 한식 밤실마을이 맞다."
+ },
+ {
+  "search_name": "쭈마담",
+  "decision": "replace",
+  "kakao_place_id": "966808091",
+  "reason": "캡션 주소 신용동 698과 일치하는 쭈마담 첨단직영점이 후보에 있다."
+ },
+ {
+  "search_name": "김연수 해물나라",
+  "decision": "keep",
+  "reason": "북구 일곡동 김연수해물나라라 힌트와 일치한다."
+ },
+ {
+  "search_name": "장흥수산",
+  "decision": "replace",
+  "kakao_place_id": "1172803296",
+  "reason": "맛집 목록의 북구 힌트에 맞는 북구 문흥동 장흥수산 직영점이 후보에 있다."
+ },
+ {
+  "search_name": "돼지전설",
+  "decision": "replace",
+  "kakao_place_id": "63074707",
+  "reason": "힌트가 북구이고 후보에 북구 동림동 돼지전설 동림직영점이 있다."
+ },
+ {
+  "search_name": "오메오메",
+  "decision": "keep",
+  "reason": "서구 마륵동 오메오메 상무직영점이라 힌트와 일치한다."
+ },
+ {
+  "search_name": "김강심 칼국수",
+  "decision": "replace",
+  "kakao_place_id": "17073361",
+  "reason": "picked가 주차장이므로 같은 주소의 김강심칼국수 본점이 맞다."
+ },
+ {
+  "search_name": "등촌",
+  "decision": "keep",
+  "reason": "서구 힌트와 일치하는 서구 마륵동 등촌 상무점이다."
+ },
+ {
+  "search_name": "매월농원",
+  "decision": "replace",
+  "kakao_place_id": "10347846",
+  "reason": "힌트가 서구이고 후보에 서구 매월동 매월농원이 있다."
+ },
+ {
+  "search_name": "뭉클돈",
+  "decision": "keep",
+  "reason": "서구 치평동 뭉클돈 광주상무점이라 힌트와 일치한다."
+ },
+ {
+  "search_name": "백두산",
+  "decision": "keep",
+  "reason": "서구 쌍촌동 양꼬치집 백두산이라 힌트와 일치한다."
+ },
+ {
+  "search_name": "칠우불고기",
+  "decision": "replace",
+  "kakao_place_id": "238198068",
+  "reason": "힌트가 동구이고 후보에 동구 대인동 칠우불고기가 있다."
+ },
+ {
+  "search_name": "민속촌",
+  "decision": "drop",
+  "reason": "동구 이색음식 목록의 갈비집 민속촌인데 picked는 순천 낙안읍성이고 동구 도청점은 후보에 없다."
+ },
+ {
+  "search_name": "바리에",
+  "decision": "keep",
+  "reason": "동구 불로동 바리에 충장점이라 힌트와 일치한다."
+ },
+ {
+  "search_name": "월계수식당",
+  "decision": "drop",
+  "reason": "힌트가 동구인데 picked는 광산구 수완점이고 동구 충장로1가 본점은 후보에 없다."
+ },
+ {
+  "search_name": "신락원",
+  "decision": "drop",
+  "reason": "힌트가 동구인데 picked는 서구 상무점이고 동구 충장·학동 지점은 후보에 없다."
+ },
+ {
+  "search_name": "남해가든",
+  "decision": "replace",
+  "kakao_place_id": "21317832",
+  "reason": "picked가 주차장이므로 같은 주소의 한식 남해가든이 맞다."
+ },
+ {
+  "search_name": "라무진",
+  "decision": "replace",
+  "kakao_place_id": "1690024935",
+  "reason": "힌트가 남구이고 후보에 남구 봉선동 라무진 광주봉선점이 있다."
+ },
+ {
+  "search_name": "저팔계",
+  "decision": "drop",
+  "reason": "힌트가 남구인데 picked는 서구 치평동이고 남구 봉선동 저팔계는 후보에 없다."
+ },
+ {
+  "search_name": "시골집국밥",
+  "decision": "replace",
+  "kakao_place_id": "12549466",
+  "reason": "힌트가 남구이고 후보에 남구 진월동 시골집국밥이 있다."
+ },
+ {
+  "search_name": "장인닭갈비",
+  "decision": "replace",
+  "kakao_place_id": "1514771478",
+  "reason": "힌트가 남구이고 후보에 남구 진월동 장인닭갈비 진월점이 있다."
+ },
+ {
+  "search_name": "봉선골",
+  "decision": "keep",
+  "reason": "남구 봉선동 봉선골이라 힌트와 일치한다."
+ },
+ {
+  "search_name": "봉선회관",
+  "decision": "drop",
+  "reason": "캡션 주소 남구 봉선동 497-2와 상호가 모두 다른 동산회관이 잡혔고 봉선회관은 카카오에 없다."
+ },
+ {
+  "search_name": "정박숯불가든",
+  "decision": "replace",
+  "kakao_place_id": "2018367550",
+  "reason": "힌트가 남구이고 후보에 남구 봉선동 정박숯불가든 봉선직영점이 있다."
+ },
+ {
+  "search_name": "메가박스 전대점",
+  "decision": "drop",
+  "reason": "picked는 같은 건물의 학원이라 업종이 다르고 메가박스 전대 광주는 후보에 없다."
+ },
+ {
+  "search_name": "멜로우네일 상무",
+  "decision": "keep",
+  "reason": "캡션 주소 치평동 1278-8과 같은 자리의 멜로우 왁싱·네일 매장이라 같은 가게다."
+ },
+ {
+  "search_name": "CGV 전대점",
+  "decision": "keep",
+  "reason": "전남대 인근 영화관은 북구 용봉동 CGV 광주용봉이라 힌트와 맞다."
+ },
+ {
+  "search_name": "CGV 첨단점",
+  "decision": "keep",
+  "reason": "광산구 쌍암동 CGV 광주첨단이라 첨단 힌트와 일치한다."
+ },
+ {
+  "search_name": "롯데시네마 광주점",
+  "decision": "drop",
+  "reason": "롯데시네마 광주는 동구 대인동 점포인데 후보에 없고 picked는 광산 지점이다."
+ },
+ {
+  "search_name": "롯데시네마 광산점",
+  "decision": "keep",
+  "reason": "광산구 우산동 롯데시네마 광주광산이라 힌트와 일치한다."
+ },
+ {
+  "search_name": "국립광주과학관",
+  "decision": "keep",
+  "reason": "국립광주과학관 부지(북구 오룡동 1-6) 안의 시설이라 위치가 같다."
+ },
+ {
+  "search_name": "광주시립미술관",
+  "decision": "keep",
+  "reason": "북구 운암동 시립미술관이 통합 뒤 명칭만 바뀐 같은 기관이다."
+ },
+ {
+  "search_name": "어라운드더문",
+  "decision": "keep",
+  "reason": "북구 용봉동 어라운드더문파티룸 전대점이라 힌트와 일치한다."
+ },
+ {
+  "search_name": "쇼부",
+  "decision": "replace",
+  "kakao_place_id": "219271614",
+  "reason": "힌트가 수완동이고 후보에 광산구 수완동 쇼부 수완점이 있다."
+ },
+ {
+  "search_name": "케이븐",
+  "decision": "keep",
+  "reason": "서구 치평동 케이븐이라 힌트와 일치한다."
+ },
+ {
+  "search_name": "오늘도와인한잔",
+  "decision": "keep",
+  "reason": "동명동 지점은 카카오에 없고 picked가 광주 안의 같은 브랜드 와인바다."
+ },
+ {
+  "search_name": "양푼매운갈비찜",
+  "decision": "drop",
+  "reason": "캡션 주소 서구 화정동 69-3과 무관한 목포 호프집이 잡혔고 맞는 후보가 없다."
+ },
+ {
+  "search_name": "덥",
+  "decision": "keep",
+  "reason": "캡션 주소 서구 농성동 642-2와 일치하는 dUb, 덥이다."
+ },
+ {
+  "search_name": "어나더키친",
+  "decision": "replace",
+  "kakao_place_id": "251811061",
+  "reason": "캡션 주소 용봉동 300과 일치하는 어나더키친 전대점이 후보에 있다."
+ },
+ {
+  "search_name": "스테이크집",
+  "decision": "drop",
+  "reason": "캡션 주소 풍암동 1119-2와 다른 국밥집이 잡혔고 스테이크집이라는 상호는 카카오에 없다."
+ },
+ {
+  "search_name": "BIG APPLE",
+  "decision": "keep",
+  "reason": "캡션 주소 풍암동 918-1과 일치하는 빅애플이라 BIG APPLE과 같은 가게다."
+ },
+ {
+  "search_name": "은빛",
+  "decision": "drop",
+  "reason": "캡션 주소 풍암동 956-5와 다른 쌍촌동 업체가 잡혔고 풍암동 은빛은 카카오에 없다."
+ },
+ {
+  "search_name": "청불천막집포차",
+  "decision": "keep",
+  "reason": "상무지구 천막집 광주상무점이 청불천막집포차와 같은 브랜드다."
+ },
+ {
+  "search_name": "NEMEM",
+  "decision": "keep",
+  "reason": "NEMEM의 한글 상호 내맴이 힌트와 같은 서구 쌍촌동에 있다."
+ },
+ {
+  "search_name": "생생호프",
+  "decision": "replace",
+  "kakao_place_id": "1614284946",
+  "reason": "힌트가 전남대이고 후보에 북구 용봉동 생생호프 전남대점이 있다."
+ },
+ {
+  "search_name": "파쿠야",
+  "decision": "keep",
+  "reason": "힌트 가운데 서구와 일치하는 서구 화정동 파쿠야 화정점이다."
+ },
+ {
+  "search_name": "청주",
+  "decision": "replace",
+  "kakao_place_id": "1160264151",
+  "reason": "종친회가 아니라 후보 중 광산구 수완동 오뎅바 청주 수완점이 맞다."
+ },
+ {
+  "search_name": "소풍",
+  "decision": "drop",
+  "reason": "첨단 월계동 술집인데 picked는 서구 동천동 분식집이라 다른 가게다."
+ },
+ {
+  "search_name": "홀리데이인 광주",
+  "decision": "replace",
+  "kakao_place_id": "19925119",
+  "reason": "picked가 주차장이므로 같은 자리의 홀리데이인광주호텔이 맞다."
+ },
+ {
+  "search_name": "광주문화예술회관",
+  "decision": "keep",
+  "reason": "북구 운암동 문화예술회관 부지 안의 시설이라 위치가 같다."
+ },
+ {
+  "search_name": "짱탁구장",
+  "decision": "keep",
+  "reason": "전남대 힌트와 일치하는 북구 짱탁구장 광주전남대점이다."
+ },
+ {
+  "search_name": "말바우시장",
+  "decision": "drop",
+  "reason": "picked는 공영주차장이고 시장 자체인 말바우시장은 후보에 없다."
+ },
+ {
+  "search_name": "무각사",
+  "decision": "replace",
+  "kakao_place_id": "18061438",
+  "reason": "템플스테이가 아니라 같은 주소의 사찰 5.18기념공원 무각사가 맞다."
+ },
+ {
+  "search_name": "대골저수지",
+  "decision": "keep",
+  "reason": "남구 원산동 대골제가 대골저수지의 등록 명칭이다."
+ },
+ {
+  "search_name": "거징이쉼터",
+  "decision": "replace",
+  "kakao_place_id": "26477254",
+  "reason": "화장실이 아니라 같은 자리에 공원으로 등록된 거징이쉼터가 맞다."
+ },
+ {
+  "search_name": "도르르커피",
+  "decision": "keep",
+  "reason": "캡션 주소 금호동 240-55와 일치하는 도르르의 법인 명의 매장이다."
+ },
+ {
+  "search_name": "카페밀당",
+  "decision": "drop",
+  "reason": "캡션 주소가 북구 용봉동 1396-4인데 picked는 여수 카페라 지역이 다르다."
+ },
+ {
+  "search_name": "마라키친마라탕",
+  "decision": "keep",
+  "reason": "캡션 주소 동구 광산동 79와 일치하는 마라키친 문화전당점이다."
+ },
+ {
+  "search_name": "일빴다",
+  "decision": "keep",
+  "reason": "일빴따는 쌍촌동 972-6 한 자리뿐이라 같은 가게다."
+ },
+ {
+  "search_name": "이지 easy",
+  "decision": "drop",
+  "reason": "뮤직바인데 picked는 동구 통신대리점이라 업종이 다르고 맞는 후보가 없다."
+ },
+ {
+  "search_name": "행복담",
+  "decision": "keep",
+  "reason": "캡션 주소 동구 대의동 35-4와 일치하는 행복한담벼락이다."
+ },
+ {
+  "search_name": "갤러리존",
+  "decision": "drop",
+  "reason": "picked는 같은 건물 오락실이고 피어싱 상가인 갤러리존은 후보에 없다."
+ },
+ {
+  "search_name": "길목식당",
+  "decision": "drop",
+  "reason": "조선대 앞 길목식당은 동구 지산동의 별개 가게이고 picked는 북구 운암동이다."
+ },
+ {
+  "search_name": "엔타이",
+  "decision": "keep",
+  "reason": "조선대 인근 동구 지산동 옌타이라 엔타이와 같은 가게다."
+ },
+ {
+  "search_name": "통큰돈까스",
+  "decision": "keep",
+  "reason": "조선대 인근 동구 지산동 통큰돈가스라 힌트와 일치한다."
+ },
+ {
+  "search_name": "동궁찜닭",
+  "decision": "replace",
+  "kakao_place_id": "1999096349",
+  "reason": "후보에 동구 지산동 동궁찜닭 조선대점이 있다."
+ },
+ {
+  "search_name": "현완단겸상추튀김",
+  "decision": "keep",
+  "reason": "조선대 지점은 카카오에 없고 picked가 같은 브랜드 본점이다."
+ },
+ {
+  "search_name": "청진동해장국",
+  "decision": "keep",
+  "reason": "조선대 인근 지점은 없고 picked가 같은 상호의 광주 해장국집이다."
+ },
+ {
+  "search_name": "주당",
+  "decision": "replace",
+  "kakao_place_id": "258373714",
+  "reason": "동명동 힌트와 일치하는 동구 동명동 주당라이브펍이 후보에 있다."
+ },
+ {
+  "search_name": "아문당",
+  "decision": "keep",
+  "reason": "아문당은 국립아시아문화전당을 줄여 부르는 이름이다."
+ },
+ {
+  "search_name": "무브",
+  "decision": "drop",
+  "reason": "충장로 무브는 동구 충장로1가 게임방인데 picked는 북구 헬스클럽이다."
+ },
+ {
+  "search_name": "풀덤",
+  "decision": "drop",
+  "reason": "충장로 풀덤 광주충장점이 따로 있는데 picked는 북구 운암점이다."
+ },
+ {
+  "search_name": "유탑부티크호텔",
+  "decision": "keep",
+  "reason": "상무지구 힌트와 일치하는 서구 치평동 유탑부티크호텔&레지던스다."
+ },
+ {
+  "search_name": "냥냥스테이션",
+  "decision": "keep",
+  "reason": "상무지구 힌트와 일치하는 냥냥스테이션 상무점이다."
+ },
+ {
+  "search_name": "위트 셀프사진관",
+  "decision": "keep",
+  "reason": "상무지구 힌트와 일치하는 위트 셀프사진관 상무지구점이다."
+ },
+ {
+  "search_name": "다락",
+  "decision": "drop",
+  "reason": "전남대 용봉동 카페 다락은 별개 가게이고 picked는 서구 쌍촌동 다락오브앤틱이다."
+ },
+ {
+  "search_name": "사직타워",
+  "decision": "keep",
+  "reason": "남구 양림동 사직공원 전망타워가 사직타워의 등록 명칭이다."
+ },
+ {
+  "search_name": "수완문화체육센터",
+  "decision": "keep",
+  "reason": "광산구 수완동 수완문화체육센터라 힌트와 일치한다."
+ },
+ {
+  "search_name": "더스팟",
+  "decision": "replace",
+  "kakao_place_id": "1962201551",
+  "reason": "힌트가 수완지구이고 후보에 광주셀프사진관 더스팟 수완점이 있다."
+ },
+ {
+  "search_name": "룸즈에이",
+  "decision": "keep",
+  "reason": "힌트 가운데 상무지구와 일치하는 룸즈에이 광주상무점이다."
+ },
+ {
+  "search_name": "플레이 그라운드",
+  "decision": "keep",
+  "reason": "수완지구 힌트와 일치하는 플레이그라운드 문구팬시 수완지구점이다."
+ },
+ {
+  "search_name": "머든만화카페",
+  "decision": "drop",
+  "reason": "수완 힌트인데 picked는 상무점이고 머든 수완점은 후보에 없다."
+ },
+ {
+  "search_name": "야키토리",
+  "decision": "drop",
+  "reason": "수완동 야키토리집을 가리키는데 picked는 서구 치평동 야키토리텐이라 다른 가게다."
+ },
+ {
+  "search_name": "유스퀘어 문화관",
+  "decision": "drop",
+  "reason": "picked는 터미널 안 생활용품점이라 업종이 다르고 유스퀘어 문화관은 카카오에 없다."
+ },
+ {
+  "search_name": "부리나바베큐치킨",
+  "decision": "replace",
+  "kakao_place_id": "1376900639",
+  "reason": "힌트가 화정동이고 후보에 서구 화정동 부리나바베큐치킨 화정점이 있다."
+ },
+ {
+  "search_name": "빨간토마토피자",
+  "decision": "keep",
+  "reason": "양림동 지점은 없고 picked가 광주 안의 같은 브랜드 본점이다."
+ },
+ {
+  "search_name": "빛고을닭강정",
+  "decision": "keep",
+  "reason": "양림동 지점은 없고 picked가 광주 안의 같은 브랜드 지점이다."
+ },
+ {
+  "search_name": "롤링파스타",
+  "decision": "replace",
+  "kakao_place_id": "1637007878",
+  "reason": "힌트가 전남대 인근이고 후보에 롤링파스타 광주전남대점이 있다."
+ },
+ {
+  "search_name": "너랑나랑",
+  "decision": "replace",
+  "kakao_place_id": "9749456",
+  "reason": "용봉동 힌트와 일치하는 비아돼지찌개&너랑나랑이 후보에 있다."
+ },
+ {
+  "search_name": "갓튀긴후라이드",
+  "decision": "replace",
+  "kakao_place_id": "1637935587",
+  "reason": "후보에 전남대 인근 갓튀긴후라이드 전남대점이 있다."
+ },
+ {
+  "search_name": "어바웃피자",
+  "decision": "replace",
+  "kakao_place_id": "1460312580",
+  "reason": "후보에 용봉동 어바웃피자 광주북구전남대점이 있다."
+ },
+ {
+  "search_name": "오늘의김밥",
+  "decision": "keep",
+  "reason": "치평동 지점은 없고 picked가 같은 브랜드 첨단본점이다."
+ },
+ {
+  "search_name": "큰집닭강정",
+  "decision": "keep",
+  "reason": "치평동 힌트와 일치하는 큰집닭강정 상무점이다."
+ },
+ {
+  "search_name": "보울레시피",
+  "decision": "keep",
+  "reason": "같은 주소에 중복 등록된 동일 매장이라 위치가 맞다."
+ },
+ {
+  "search_name": "애머이",
+  "decision": "keep",
+  "reason": "애머이는 에머이의 표기 차이이고 치평동 에머이 광주상무점이 맞다."
+ },
+ {
+  "search_name": "만리장성",
+  "decision": "replace",
+  "kakao_place_id": "148341393",
+  "reason": "힌트가 광산구 선암동이고 후보에 만리장성 선운점이 있다."
+ },
+ {
+  "search_name": "행파",
+  "decision": "drop",
+  "reason": "선암동에는 행파 선운점이 따로 있는데 picked는 수완동 지점이다."
+ },
+ {
+  "search_name": "행복튀김",
+  "decision": "drop",
+  "reason": "행복튀김은 카카오에 없고 picked는 상호가 전혀 다른 수완동 음식점이다."
+ },
+ {
+  "search_name": "잇샌드",
+  "decision": "drop",
+  "reason": "쌍암동에는 잇샌드 첨단병원점이 따로 있는데 picked는 서구 상무세정점이다."
+ },
+ {
+  "search_name": "백족발",
+  "decision": "replace",
+  "kakao_place_id": "1536070269",
+  "reason": "힌트가 쌍암동이고 후보에 광산구 쌍암동 백족발 첨단본점이 있다."
+ },
+ {
+  "search_name": "문흥셀프주유소",
+  "decision": "keep",
+  "reason": "캡션 주소 오치동 965-15와 일치하는 SK에너지 문흥주유소다."
+ },
+ {
+  "search_name": "클릭주유소",
+  "decision": "replace",
+  "kakao_place_id": "11378395",
+  "reason": "전기차충전소가 아니라 같은 주소의 GS칼텍스 클릭주유소가 맞다."
+ },
+ {
+  "search_name": "현대하남제일점",
+  "decision": "keep",
+  "reason": "캡션 주소 도천동 295-1과 일치하는 하남제일주유소다."
+ },
+ {
+  "search_name": "스페셜나잇트",
+  "decision": "keep",
+  "reason": "캡션 주소 용봉동 157-22와 일치하는 스페샬나잇트 전대후문점이다."
+ },
+ {
+  "search_name": "이자까야",
+  "decision": "drop",
+  "reason": "캡션 주소 북구 중흥동 360-3과 무관한 용봉동 주점이 잡혔고 맞는 후보가 없다."
+ },
+ {
+  "search_name": "꼬치와떡갈비",
+  "decision": "keep",
+  "reason": "캡션 주소 동명동 137-3이 일치하고 상호는 닭갈비의 표기 차이다."
+ },
+ {
+  "search_name": "월간맥주",
+  "decision": "drop",
+  "reason": "캡션 주소가 광산구 선암동 628인데 picked는 서구 상무점이라 위치가 다르다."
+ },
+ {
+  "search_name": "ACC전시",
+  "decision": "keep",
+  "reason": "국립아시아문화전당 부지(동구 광산동 113) 안의 전시관이라 위치가 맞다."
+ },
+ {
+  "search_name": "소촌아트팩토리",
+  "decision": "keep",
+  "reason": "광산구 소촌동 소촌아트팩토리 큐브미술관이라 같은 시설이다."
+ },
+ {
+  "search_name": "비엔날레",
+  "decision": "drop",
+  "reason": "전시 명소를 가리키는데 picked는 북구 닭요리집이라 업종이 다르다."
+ },
+ {
+  "search_name": "무등왕돈까스",
+  "decision": "keep",
+  "reason": "서구 힌트와 일치하는 무등왕돈까스 상무점이다."
+ },
+ {
+  "search_name": "헤이키커피",
+  "decision": "drop",
+  "reason": "힌트가 남구인데 picked는 서구 상무CGV점이고 남구 지점은 후보에 없다."
+ },
+ {
+  "search_name": "하울",
+  "decision": "replace",
+  "kakao_place_id": "13308630",
+  "reason": "이색디저트 목록이므로 미용실이 아니라 동구 서석동 카페 하울이 맞다."
+ },
+ {
+  "search_name": "알베르",
+  "decision": "keep",
+  "reason": "서구 쌍촌동 와인바 알베르라 와인바 힌트와 업종이 맞다."
+ },
+ {
+  "search_name": "부엌간",
+  "decision": "keep",
+  "reason": "양식 맛집 힌트와 맞는 부엌간 상무본점이다."
+ },
+ {
+  "search_name": "전남대",
+  "decision": "drop",
+  "reason": "전남대학교 광주캠퍼스가 아니라 부속 시설 한 곳이 잡혔고 본 캠퍼스는 후보에 없다."
+ },
+ {
+  "search_name": "송산유원지",
+  "decision": "keep",
+  "reason": "광산구 송산동 송산공원이 송산유원지 자리다."
+ },
+ {
+  "search_name": "봉선동구름다리",
+  "decision": "keep",
+  "reason": "봉선동 쪽 산에 놓인 제석산 구름다리가 같은 다리다."
+ },
+ {
+  "search_name": "군왕봉",
+  "decision": "replace",
+  "kakao_place_id": "12323021",
+  "reason": "야경명소이므로 식품제조업체가 아니라 북구 청풍동 산봉우리 군왕봉이 맞다."
+ },
+ {
+  "search_name": "술링",
+  "decision": "keep",
+  "reason": "북구 용봉동 술링이라 북구 힌트와 일치한다."
+ },
+ {
+  "search_name": "목구멍",
+  "decision": "replace",
+  "kakao_place_id": "1278042759",
+  "reason": "힌트가 첨단이고 후보에 광산구 월계동 목구멍 광주첨단점이 있다."
+ },
+ {
+  "search_name": "88포장마차",
+  "decision": "drop",
+  "reason": "첨단 힌트인데 picked는 서구 쌍촌동이고 88포장마차 첨단점은 후보에 없다."
+ },
+ {
+  "search_name": "그밥에이반찬",
+  "decision": "keep",
+  "reason": "한식뷔페 힌트와 맞는 남구 봉선동 그밥에이반찬이다."
+ },
+ {
+  "search_name": "레드 VR",
+  "decision": "keep",
+  "reason": "충장로 힌트와 일치하는 동구 레드브이알 광주점이다."
+ },
+ {
+  "search_name": "전일빌딩 245",
+  "decision": "keep",
+  "reason": "동구 금남로 전일빌딩245가 그대로 맞다."
+ },
+ {
+  "search_name": "이이남 스튜디오",
+  "decision": "keep",
+  "reason": "남구 양림동 이이남스튜디오라 힌트와 일치한다."
+ },
+ {
+  "search_name": "몰두",
+  "decision": "keep",
+  "reason": "서구 치평동 몰두라 상무지구 힌트와 일치한다."
+ },
+ {
+  "search_name": "대인예술야시장",
+  "decision": "keep",
+  "reason": "대인예술야시장이 열리는 동구 대인동 대인시장이다."
+ },
+ {
+  "search_name": "소촌 만물상",
+  "decision": "drop",
+  "reason": "소촌동에서 열린 팝업 행사인데 picked는 북구 철물점이라 무관하다."
+ },
+ {
+  "search_name": "종착역",
+  "decision": "replace",
+  "kakao_place_id": "830839464",
+  "reason": "캡션 주소 월계동 876-1과 일치하는 종착역이 후보에 있다."
+ },
+ {
+  "search_name": "명인면옥",
+  "decision": "drop",
+  "reason": "캡션 주소가 신용동 486-5인데 picked는 서구 상무점이고 첨단 지점은 카카오에 없다."
+ },
+ {
+  "search_name": "참나무장작구이",
+  "decision": "drop",
+  "reason": "캡션 주소 월계동 887-5와 무관한 북구 신안동 고깃집이 잡혔다."
+ },
+ {
+  "search_name": "마당",
+  "decision": "drop",
+  "reason": "캡션 주소 북구 용봉동 739-9의 감성카페인데 picked는 서구 빌라라 업종이 다르다."
+ }
+]

@@ -1,0 +1,2862 @@
+[
+ {
+  "search_name": "3found 서면전포본점",
+  "names": [
+   "3found 서면전포본점"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산 부산진구",
+   "전포"
+  ],
+  "posts": [
+   "DQ8FrSejZAT",
+   "DUPqSFyDoZ3"
+  ],
+  "picked": {
+   "kakao_place_id": "14835079",
+   "name": "쓰리파운드 서면전포본점",
+   "category": "음식점 > 양식 > 이탈리안",
+   "road_address": "부산 부산진구 전포대로189번길 30",
+   "address": "부산 부산진구 전포동 693-2"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "14835079",
+    "name": "쓰리파운드 서면전포본점",
+    "category": "음식점 > 양식 > 이탈리안",
+    "road_address": "부산 부산진구 전포대로189번길 30",
+    "address": "부산 부산진구 전포동 693-2",
+    "dist_m": 3098
+   }
+  ]
+ },
+ {
+  "search_name": "모모스커피",
+  "names": [
+   "모모스커피"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산"
+  ],
+  "posts": [
+   "DZFHgP1kuDz"
+  ],
+  "picked": {
+   "kakao_place_id": "27259030",
+   "name": "모모스커피 부산본점",
+   "category": "음식점 > 카페 > 커피전문점",
+   "road_address": "부산 금정구 오시게로 20",
+   "address": "부산 금정구 부곡동 873-98"
+  },
+  "method": "city12000_nearest:모모스커피",
+  "reasons": [
+   "weak_method=city12000_nearest:모모스커피"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1996881675",
+    "name": "슬릭카페",
+    "category": "음식점 > 카페",
+    "road_address": "부산 연제구 신촌로 5",
+    "address": "부산 연제구 연산동 1342-4",
+    "dist_m": 328
+   },
+   {
+    "kakao_place_id": "1996881675",
+    "name": "슬릭카페",
+    "category": "음식점 > 카페",
+    "road_address": "부산 연제구 신촌로 5",
+    "address": "부산 연제구 연산동 1342-4",
+    "dist_m": 328
+   },
+   {
+    "kakao_place_id": "27259030",
+    "name": "모모스커피 부산본점",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "부산 금정구 오시게로 20",
+    "address": "부산 금정구 부곡동 873-98",
+    "dist_m": 4522
+   },
+   {
+    "kakao_place_id": "27259030",
+    "name": "모모스커피 부산본점",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "부산 금정구 오시게로 20",
+    "address": "부산 금정구 부곡동 873-98",
+    "dist_m": 4522
+   },
+   {
+    "kakao_place_id": "808807331",
+    "name": "모모스커피 도모헌점",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "부산 수영구 황령산로7번길 60",
+    "address": "부산 수영구 남천동 59-6",
+    "dist_m": 4641
+   }
+  ]
+ },
+ {
+  "search_name": "광안 포디움프레스티지",
+  "names": [
+   "광안 포디움프레스티지 1 (미피와 마법우체통 전시)"
+  ],
+  "addresses": [
+   "부산 수영구 광안동 199-7"
+  ],
+  "hints": [
+   "광안리"
+  ],
+  "posts": [
+   "DPn5_sgkhIO"
+  ],
+  "picked": {
+   "kakao_place_id": "505419822",
+   "name": "이레브",
+   "category": "음식점 > 카페 > 테마카페 > 갤러리카페",
+   "road_address": "부산 수영구 광남로 96",
+   "address": "부산 수영구 광안동 199-7"
+  },
+  "method": "addr_radius_300:광안 포디움프레스티지",
+  "reasons": [
+   "name_sim=0.00",
+   "weak_method=addr_radius_300:광안 포디움프레스티지"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "505419822",
+    "name": "이레브",
+    "category": "음식점 > 카페 > 테마카페 > 갤러리카페",
+    "road_address": "부산 수영구 광남로 96",
+    "address": "부산 수영구 광안동 199-7",
+    "dist_m": 4835
+   },
+   {
+    "kakao_place_id": "858158",
+    "name": "광안포디움프레스티지",
+    "category": "부동산 > 주거시설 > 도시형생활주택",
+    "road_address": "부산 수영구 광남로 96",
+    "address": "부산 수영구 광안동 199-7",
+    "dist_m": 4853
+   }
+  ]
+ },
+ {
+  "search_name": "대창인생",
+  "names": [
+   "대창인생"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산진구"
+  ],
+  "posts": [
+   "DUPqSFyDoZ3"
+  ],
+  "picked": {
+   "kakao_place_id": "1900606724",
+   "name": "대창인생 부산시청점",
+   "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+   "road_address": "부산 연제구 시청로31번길 20",
+   "address": "부산 연제구 연산동 1507-5"
+  },
+  "method": "city12000_nearest:대창인생",
+  "reasons": [
+   "weak_method=city12000_nearest:대창인생"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1900606724",
+    "name": "대창인생 부산시청점",
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "road_address": "부산 연제구 시청로31번길 20",
+    "address": "부산 연제구 연산동 1507-5",
+    "dist_m": 280
+   },
+   {
+    "kakao_place_id": "1900606724",
+    "name": "대창인생 부산시청점",
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "road_address": "부산 연제구 시청로31번길 20",
+    "address": "부산 연제구 연산동 1507-5",
+    "dist_m": 280
+   },
+   {
+    "kakao_place_id": "1311011144",
+    "name": "대창인생 전포직영점",
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "road_address": "부산 부산진구 서전로46번길 81",
+    "address": "부산 부산진구 전포동 689-32",
+    "dist_m": 3012
+   },
+   {
+    "kakao_place_id": "1311011144",
+    "name": "대창인생 전포직영점",
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "road_address": "부산 부산진구 서전로46번길 81",
+    "address": "부산 부산진구 전포동 689-32",
+    "dist_m": 3012
+   },
+   {
+    "kakao_place_id": "595117922",
+    "name": "대창인생 온천장점",
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "road_address": "부산 금정구 중앙대로1531번길 8",
+    "address": "부산 금정구 장전동 647-26",
+    "dist_m": 4818
+   }
+  ]
+ },
+ {
+  "search_name": "페이센동 서면본점",
+  "names": [
+   "페이센동 서면본점"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산 부산진구"
+  ],
+  "posts": [
+   "DQ8FrSejZAT"
+  ],
+  "picked": {
+   "kakao_place_id": "720214486",
+   "name": "페이센동 서면",
+   "category": "음식점 > 일식",
+   "road_address": "부산 부산진구 서전로46번길 6",
+   "address": "부산 부산진구 전포동 674-14"
+  },
+  "method": "city12000_nearest:페이센동",
+  "reasons": [
+   "weak_method=city12000_nearest:페이센동"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "720214486",
+    "name": "페이센동 서면",
+    "category": "음식점 > 일식",
+    "road_address": "부산 부산진구 서전로46번길 6",
+    "address": "부산 부산진구 전포동 674-14",
+    "dist_m": 2658
+   },
+   {
+    "kakao_place_id": "1334899780",
+    "name": "페이센동 광안직영점",
+    "category": "음식점 > 일식",
+    "road_address": "부산 수영구 민락로 7-5",
+    "address": "부산 수영구 민락동 218-3",
+    "dist_m": 5009
+   }
+  ]
+ },
+ {
+  "search_name": "사카나",
+  "names": [
+   "사카나"
+  ],
+  "addresses": [
+   "동삼동 344"
+  ],
+  "hints": [
+   "영도구 동삼동"
+  ],
+  "posts": [
+   "DScHGlgDfRu"
+  ],
+  "picked": {
+   "kakao_place_id": "1732500089",
+   "name": "사카나라멘",
+   "category": "음식점 > 일식 > 일본식라면",
+   "road_address": "부산 수영구 수영로610번길 7",
+   "address": "부산 수영구 광안동 120-165"
+  },
+  "method": "city12000_nearest:사카나",
+  "reasons": [
+   "weak_method=city12000_nearest:사카나"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1732500089",
+    "name": "사카나라멘",
+    "category": "음식점 > 일식 > 일본식라면",
+    "road_address": "부산 수영구 수영로610번길 7",
+    "address": "부산 수영구 광안동 120-165",
+    "dist_m": 4111
+   },
+   {
+    "kakao_place_id": "1732500089",
+    "name": "사카나라멘",
+    "category": "음식점 > 일식 > 일본식라면",
+    "road_address": "부산 수영구 수영로610번길 7",
+    "address": "부산 수영구 광안동 120-165",
+    "dist_m": 4111
+   },
+   {
+    "kakao_place_id": "94251088",
+    "name": "사카나",
+    "category": "음식점 > 술집 > 일본식주점",
+    "road_address": "부산 영도구 동삼로28번길 20",
+    "address": "부산 영도구 동삼동 344-11",
+    "dist_m": 11432
+   },
+   {
+    "kakao_place_id": "94251088",
+    "name": "사카나",
+    "category": "음식점 > 술집 > 일본식주점",
+    "road_address": "부산 영도구 동삼로28번길 20",
+    "address": "부산 영도구 동삼동 344-11",
+    "dist_m": 11432
+   },
+   {
+    "kakao_place_id": "1789740013",
+    "name": "사카나칸세",
+    "category": "음식점 > 일식",
+    "road_address": "대구 북구 대현로21길 40-15",
+    "address": "대구 북구 대현동 189-7",
+    "dist_m": 89250
+   }
+  ]
+ },
+ {
+  "search_name": "스스키노",
+  "names": [
+   "스스키노"
+  ],
+  "addresses": [
+   "우동 397-22"
+  ],
+  "hints": [
+   "해운대 우동"
+  ],
+  "posts": [
+   "DaZiIKvDlL9"
+  ],
+  "picked": {
+   "kakao_place_id": "1322503656",
+   "name": "스스키노 전포본점",
+   "category": "음식점 > 퓨전요리 > 퓨전일식",
+   "road_address": "부산 부산진구 서전로38번길 7-1",
+   "address": "부산 부산진구 전포동 674-9"
+  },
+  "method": "city12000_nearest:스스키노",
+  "reasons": [
+   "weak_method=city12000_nearest:스스키노"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1322503656",
+    "name": "스스키노 전포본점",
+    "category": "음식점 > 퓨전요리 > 퓨전일식",
+    "road_address": "부산 부산진구 서전로38번길 7-1",
+    "address": "부산 부산진구 전포동 674-9",
+    "dist_m": 2682
+   },
+   {
+    "kakao_place_id": "1322503656",
+    "name": "스스키노 전포본점",
+    "category": "음식점 > 퓨전요리 > 퓨전일식",
+    "road_address": "부산 부산진구 서전로38번길 7-1",
+    "address": "부산 부산진구 전포동 674-9",
+    "dist_m": 2682
+   },
+   {
+    "kakao_place_id": "1637523857",
+    "name": "스스키노 부산대점",
+    "category": "음식점 > 일식",
+    "road_address": "부산 금정구 부산대학로49번길 43",
+    "address": "부산 금정구 장전동 422-21",
+    "dist_m": 5610
+   },
+   {
+    "kakao_place_id": "1637523857",
+    "name": "스스키노 부산대점",
+    "category": "음식점 > 일식",
+    "road_address": "부산 금정구 부산대학로49번길 43",
+    "address": "부산 금정구 장전동 422-21",
+    "dist_m": 5610
+   },
+   {
+    "kakao_place_id": "498703908",
+    "name": "스스키노식당",
+    "category": "음식점 > 일식",
+    "road_address": "강원특별자치도 원주시 흥업면 흥업밤골길 4-5",
+    "address": "강원특별자치도 원주시 흥업면 흥업리 396-8",
+    "dist_m": 257531
+   }
+  ]
+ },
+ {
+  "search_name": "웨이브락",
+  "names": [
+   "웨이브락"
+  ],
+  "addresses": [],
+  "hints": [
+   "광안리"
+  ],
+  "posts": [
+   "DYtuezEAAt2"
+  ],
+  "picked": {
+   "kakao_place_id": "577987078",
+   "name": "웨이브락 서면점",
+   "category": "스포츠,레저 > 클라이밍",
+   "road_address": "부산 부산진구 서전로9번길 20",
+   "address": "부산 부산진구 부전동 117-1"
+  },
+  "method": "city12000_nearest:웨이브락",
+  "reasons": [
+   "weak_method=city12000_nearest:웨이브락"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "577987078",
+    "name": "웨이브락 서면점",
+    "category": "스포츠,레저 > 클라이밍",
+    "road_address": "부산 부산진구 서전로9번길 20",
+    "address": "부산 부산진구 부전동 117-1",
+    "dist_m": 2673
+   },
+   {
+    "kakao_place_id": "577987078",
+    "name": "웨이브락 서면점",
+    "category": "스포츠,레저 > 클라이밍",
+    "road_address": "부산 부산진구 서전로9번길 20",
+    "address": "부산 부산진구 부전동 117-1",
+    "dist_m": 2673
+   },
+   {
+    "kakao_place_id": "1473458003",
+    "name": "웨이브락 남천점",
+    "category": "스포츠,레저 > 클라이밍",
+    "road_address": "부산 수영구 황령대로473번길 15",
+    "address": "부산 수영구 남천동 323",
+    "dist_m": 5235
+   },
+   {
+    "kakao_place_id": "1473458003",
+    "name": "웨이브락 남천점",
+    "category": "스포츠,레저 > 클라이밍",
+    "road_address": "부산 수영구 황령대로473번길 15",
+    "address": "부산 수영구 남천동 323",
+    "dist_m": 5235
+   },
+   {
+    "kakao_place_id": "26542158",
+    "name": "웨이브락 부산대점",
+    "category": "스포츠,레저 > 클라이밍",
+    "road_address": "부산 금정구 장전온천천로 51",
+    "address": "부산 금정구 장전동 643-117",
+    "dist_m": 5694
+   }
+  ]
+ },
+ {
+  "search_name": "밀양순대돼지국밥",
+  "names": [
+   "밀양순대돼지국밥"
+  ],
+  "addresses": [],
+  "hints": [
+   "해운대구"
+  ],
+  "posts": [
+   "DUPqSFyDoZ3"
+  ],
+  "picked": {
+   "kakao_place_id": "26626498",
+   "name": "밀양순대돼지국밥 서면점",
+   "category": "음식점 > 한식 > 국밥",
+   "road_address": "부산 부산진구 신천대로50번길 65",
+   "address": "부산 부산진구 부전동 196-2"
+  },
+  "method": "city12000_nearest:밀양순대돼지국밥",
+  "reasons": [
+   "weak_method=city12000_nearest:밀양순대돼지국밥"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "26626498",
+    "name": "밀양순대돼지국밥 서면점",
+    "category": "음식점 > 한식 > 국밥",
+    "road_address": "부산 부산진구 신천대로50번길 65",
+    "address": "부산 부산진구 부전동 196-2",
+    "dist_m": 3223
+   },
+   {
+    "kakao_place_id": "26626498",
+    "name": "밀양순대돼지국밥 서면점",
+    "category": "음식점 > 한식 > 국밥",
+    "road_address": "부산 부산진구 신천대로50번길 65",
+    "address": "부산 부산진구 부전동 196-2",
+    "dist_m": 3223
+   },
+   {
+    "kakao_place_id": "379178167",
+    "name": "밀양순대돼지국밥",
+    "category": "음식점 > 한식 > 국밥",
+    "road_address": "부산 동구 중앙대로332번길 7",
+    "address": "부산 동구 초량동 1151",
+    "dist_m": 6569
+   },
+   {
+    "kakao_place_id": "379178167",
+    "name": "밀양순대돼지국밥",
+    "category": "음식점 > 한식 > 국밥",
+    "road_address": "부산 동구 중앙대로332번길 7",
+    "address": "부산 동구 초량동 1151",
+    "dist_m": 6569
+   },
+   {
+    "kakao_place_id": "1765344037",
+    "name": "밀양순대 돼지국밥 부산역점",
+    "category": "음식점 > 한식 > 국밥",
+    "road_address": "부산 동구 중앙대로231번길 5",
+    "address": "부산 동구 초량동 348-2",
+    "dist_m": 7579
+   }
+  ]
+ },
+ {
+  "search_name": "금정문화회관 금샘미술관",
+  "names": [
+   "금정문화회관 금샘미술관 (너무 크게 상상해도 괜찮아 전시)"
+  ],
+  "addresses": [
+   "부산 금정구 체육공원로 7"
+  ],
+  "hints": [
+   "금정구"
+  ],
+  "posts": [
+   "DPn5_sgkhIO"
+  ],
+  "picked": {
+   "kakao_place_id": "1315695944",
+   "name": "금정문화재단",
+   "category": "사회,공공기관 > 단체,협회",
+   "road_address": "부산 금정구 체육공원로 7",
+   "address": "부산 금정구 구서동 481"
+  },
+  "method": "address_multi_nearest",
+  "reasons": [
+   "weak_method=address_multi_nearest"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1315695944",
+    "name": "금정문화재단",
+    "category": "사회,공공기관 > 단체,협회",
+    "road_address": "부산 금정구 체육공원로 7",
+    "address": "부산 금정구 구서동 481",
+    "dist_m": 7580
+   },
+   {
+    "kakao_place_id": "430520900",
+    "name": "금정문화회관 금샘미술관",
+    "category": "문화,예술 > 문화시설 > 미술관",
+    "road_address": "부산 금정구 체육공원로 7",
+    "address": "부산 금정구 구서동 481",
+    "dist_m": 7581
+   }
+  ]
+ },
+ {
+  "search_name": "짱탁구장",
+  "names": [
+   "짱탁구장"
+  ],
+  "addresses": [],
+  "hints": [
+   "금정구"
+  ],
+  "posts": [
+   "DYtuezEAAt2"
+  ],
+  "picked": {
+   "kakao_place_id": "1038194106",
+   "name": "짱탁구장 양정점",
+   "category": "스포츠,레저 > 탁구 > 탁구장",
+   "road_address": "부산 부산진구 중앙대로 900",
+   "address": "부산 부산진구 양정동 353-12"
+  },
+  "method": "city12000_nearest:짱탁구장",
+  "reasons": [
+   "weak_method=city12000_nearest:짱탁구장"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1038194106",
+    "name": "짱탁구장 양정점",
+    "category": "스포츠,레저 > 탁구 > 탁구장",
+    "road_address": "부산 부산진구 중앙대로 900",
+    "address": "부산 부산진구 양정동 353-12",
+    "dist_m": 1150
+   },
+   {
+    "kakao_place_id": "1559137186",
+    "name": "짱탁구장 사직야구장점",
+    "category": "스포츠,레저 > 탁구 > 탁구장",
+    "road_address": "부산 동래구 사직로 54",
+    "address": "부산 동래구 사직동 92-10",
+    "dist_m": 2306
+   },
+   {
+    "kakao_place_id": "1335410440",
+    "name": "짱탁구장 명륜동래점",
+    "category": "스포츠,레저 > 탁구 > 탁구장",
+    "road_address": "부산 동래구 충렬대로181번길 28",
+    "address": "부산 동래구 명륜동 532-28",
+    "dist_m": 2850
+   },
+   {
+    "kakao_place_id": "88536973",
+    "name": "짱탁구 서면점",
+    "category": "스포츠,레저 > 탁구 > 탁구장",
+    "road_address": "부산 부산진구 중앙대로692번길 22",
+    "address": "부산 부산진구 부전동 205-1",
+    "dist_m": 3132
+   },
+   {
+    "kakao_place_id": "1810290597",
+    "name": "짱탁구장 수영점",
+    "category": "스포츠,레저 > 탁구 > 탁구장",
+    "road_address": "부산 수영구 수영로725번길 24",
+    "address": "부산 수영구 수영동 304-2",
+    "dist_m": 3992
+   }
+  ]
+ },
+ {
+  "search_name": "카페 린",
+  "names": [
+   "카페 린"
+  ],
+  "addresses": [
+   "광안동 138-15"
+  ],
+  "hints": [
+   "광안리"
+  ],
+  "posts": [
+   "DaZiIKvDlL9"
+  ],
+  "picked": {
+   "kakao_place_id": "1211302116",
+   "name": "카페린",
+   "category": "음식점 > 카페",
+   "road_address": "부산 동구 초량중로 103",
+   "address": "부산 동구 초량동 110"
+  },
+  "method": "city12000_nearest:카페 린",
+  "reasons": [
+   "weak_method=city12000_nearest:카페 린"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1211302116",
+    "name": "카페린",
+    "category": "음식점 > 카페",
+    "road_address": "부산 동구 초량중로 103",
+    "address": "부산 동구 초량동 110",
+    "dist_m": 7290
+   },
+   {
+    "kakao_place_id": "1211302116",
+    "name": "카페린",
+    "category": "음식점 > 카페",
+    "road_address": "부산 동구 초량중로 103",
+    "address": "부산 동구 초량동 110",
+    "dist_m": 7290
+   },
+   {
+    "kakao_place_id": "1978032642",
+    "name": "카페린",
+    "category": "음식점 > 카페",
+    "road_address": "부산 금정구 오륜대로 241",
+    "address": "부산 금정구 오륜동 583-4",
+    "dist_m": 8363
+   },
+   {
+    "kakao_place_id": "1978032642",
+    "name": "카페린",
+    "category": "음식점 > 카페",
+    "road_address": "부산 금정구 오륜대로 241",
+    "address": "부산 금정구 오륜동 583-4",
+    "dist_m": 8363
+   },
+   {
+    "kakao_place_id": "1097953025",
+    "name": "카페린",
+    "category": "음식점 > 카페",
+    "road_address": "경남 창원시 진해구 용원동로 244",
+    "address": "경남 창원시 진해구 용원동 1133-12",
+    "dist_m": 25134
+   }
+  ]
+ },
+ {
+  "search_name": "부산시립미술관",
+  "names": [
+   "부산시립미술관"
+  ],
+  "addresses": [],
+  "hints": [
+   "해운대"
+  ],
+  "posts": [
+   "DZ9mAO8kpxh"
+  ],
+  "picked": {
+   "kakao_place_id": "454771397",
+   "name": "부산시립미술관작은도서관",
+   "category": "교육,학문 > 학습시설 > 도서관 > 작은도서관",
+   "road_address": "부산 해운대구 APEC로 58",
+   "address": "부산 해운대구 우동 1413"
+  },
+  "method": "city12000_nearest:부산시립미술관",
+  "reasons": [
+   "weak_method=city12000_nearest:부산시립미술관"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "7900239",
+    "name": "부산시립미술관",
+    "category": "문화,예술 > 문화시설 > 미술관",
+    "road_address": "부산 해운대구 APEC로 58",
+    "address": "부산 해운대구 우동 1413",
+    "dist_m": 5771
+   },
+   {
+    "kakao_place_id": "454771397",
+    "name": "부산시립미술관작은도서관",
+    "category": "교육,학문 > 학습시설 > 도서관 > 작은도서관",
+    "road_address": "부산 해운대구 APEC로 58",
+    "address": "부산 해운대구 우동 1413",
+    "dist_m": 5771
+   },
+   {
+    "kakao_place_id": "454771397",
+    "name": "부산시립미술관작은도서관",
+    "category": "교육,학문 > 학습시설 > 도서관 > 작은도서관",
+    "road_address": "부산 해운대구 APEC로 58",
+    "address": "부산 해운대구 우동 1413",
+    "dist_m": 5771
+   },
+   {
+    "kakao_place_id": "7900239",
+    "name": "부산시립미술관",
+    "category": "문화,예술 > 문화시설 > 미술관",
+    "road_address": "부산 해운대구 APEC로 58",
+    "address": "부산 해운대구 우동 1413",
+    "dist_m": 5771
+   },
+   {
+    "kakao_place_id": "1520002974",
+    "name": "아첸투스",
+    "category": "음식점 > 카페",
+    "road_address": "부산 해운대구 APEC로 58",
+    "address": "부산 해운대구 우동 1413",
+    "dist_m": 5775
+   }
+  ]
+ },
+ {
+  "search_name": "상국이네",
+  "names": [
+   "상국이네"
+  ],
+  "addresses": [],
+  "hints": [
+   "해운대구"
+  ],
+  "posts": [
+   "DUPqSFyDoZ3"
+  ],
+  "picked": {
+   "kakao_place_id": "68633537",
+   "name": "상국이네분식 신세계백화점 센텀시티점",
+   "category": "음식점 > 분식",
+   "road_address": "부산 해운대구 센텀남대로 35",
+   "address": "부산 해운대구 우동 1495"
+  },
+  "method": "city12000_nearest:상국이네",
+  "reasons": [
+   "weak_method=city12000_nearest:상국이네"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "68633537",
+    "name": "상국이네분식 신세계백화점 센텀시티점",
+    "category": "음식점 > 분식",
+    "road_address": "부산 해운대구 센텀남대로 35",
+    "address": "부산 해운대구 우동 1495",
+    "dist_m": 5013
+   },
+   {
+    "kakao_place_id": "68633537",
+    "name": "상국이네분식 신세계백화점 센텀시티점",
+    "category": "음식점 > 분식",
+    "road_address": "부산 해운대구 센텀남대로 35",
+    "address": "부산 해운대구 우동 1495",
+    "dist_m": 5013
+   },
+   {
+    "kakao_place_id": "9089301",
+    "name": "상국이네",
+    "category": "음식점 > 분식",
+    "road_address": "부산 해운대구 구남로41번길 40-1",
+    "address": "부산 해운대구 중동 1394-42",
+    "dist_m": 8179
+   },
+   {
+    "kakao_place_id": "9089301",
+    "name": "상국이네",
+    "category": "음식점 > 분식",
+    "road_address": "부산 해운대구 구남로41번길 40-1",
+    "address": "부산 해운대구 중동 1394-42",
+    "dist_m": 8179
+   },
+   {
+    "kakao_place_id": "1337417434",
+    "name": "시장안에상국이네횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "경북 포항시 남구 구룡포읍 호미로221번길 15-2",
+    "address": "경북 포항시 남구 구룡포읍 구룡포리 963-28",
+    "dist_m": 100078
+   }
+  ]
+ },
+ {
+  "search_name": "구포촌국수 부산대",
+  "names": [
+   "구포촌국수"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산 금정구"
+  ],
+  "posts": [
+   "DQ8FrSejZAT"
+  ],
+  "picked": {
+   "kakao_place_id": "622579304",
+   "name": "구포촌국수 서면",
+   "category": "음식점 > 한식 > 국수",
+   "road_address": "부산 부산진구 동천로 56",
+   "address": "부산 부산진구 전포동 692-3"
+  },
+  "method": "city12000_nearest:구포촌국수",
+  "reasons": [
+   "weak_method=city12000_nearest:구포촌국수"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "622579304",
+    "name": "구포촌국수 서면",
+    "category": "음식점 > 한식 > 국수",
+    "road_address": "부산 부산진구 동천로 56",
+    "address": "부산 부산진구 전포동 692-3",
+    "dist_m": 3122
+   },
+   {
+    "kakao_place_id": "1715744364",
+    "name": "남산동구포촌국수 부산역점",
+    "category": "음식점 > 한식 > 국수",
+    "road_address": "부산 동구 중앙대로203번길 16",
+    "address": "부산 동구 초량동 465-10",
+    "dist_m": 7823
+   },
+   {
+    "kakao_place_id": "1108348571",
+    "name": "구포촌국수",
+    "category": "음식점 > 한식 > 국수",
+    "road_address": "부산 남구 용호로177번길 34",
+    "address": "부산 남구 용호동 516-22",
+    "dist_m": 7852
+   },
+   {
+    "kakao_place_id": "927600926",
+    "name": "구포촌국수",
+    "category": "음식점 > 한식 > 국수",
+    "road_address": "부산 해운대구 달맞이길62번길 7",
+    "address": "부산 해운대구 중동 971",
+    "dist_m": 8956
+   },
+   {
+    "kakao_place_id": "11817591",
+    "name": "구포촌국수",
+    "category": "음식점 > 한식 > 국수",
+    "road_address": "부산 금정구 금샘로 490",
+    "address": "부산 금정구 남산동 989-13",
+    "dist_m": 9713
+   }
+  ]
+ },
+ {
+  "search_name": "대구iM뱅크파크",
+  "names": [
+   "대구iM뱅크PARK"
+  ],
+  "addresses": [
+   "대구 북구 고성동3가 2"
+  ],
+  "hints": [
+   "대구 북구"
+  ],
+  "posts": [
+   "DbsX82hEqGE"
+  ],
+  "picked": {
+   "kakao_place_id": "1037569168",
+   "name": "떡볶이 페스티벌",
+   "category": "이슈 > 이벤트 > 페스티벌",
+   "road_address": "대구 북구 고성로 191",
+   "address": "대구 북구 고성동3가 2"
+  },
+  "method": "addr_radius_300:대구iM뱅크파크",
+  "reasons": [
+   "name_sim=0.00",
+   "weak_method=addr_radius_300:대구iM뱅크파크"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "255838118",
+    "name": "대구삼성라이온즈파크 IM뱅크 캠핑존",
+    "category": "스포츠,레저 > 스포츠시설",
+    "road_address": null,
+    "address": "대구 수성구 연호동 648",
+    "dist_m": 81790
+   },
+   {
+    "kakao_place_id": "1445971889",
+    "name": "iM뱅크 캐슬골드파크5단지 ATM",
+    "category": "금융,보험 > 금융서비스 > 은행 > ATM",
+    "road_address": "대구 수성구 청수로 214",
+    "address": "대구 수성구 황금동 369",
+    "dist_m": 83829
+   },
+   {
+    "kakao_place_id": "1444668218",
+    "name": "iM뱅크 캐슬골드파크3단지 ATM",
+    "category": "금융,보험 > 금융서비스 > 은행 > ATM",
+    "road_address": "대구 수성구 청수로 257",
+    "address": "대구 수성구 황금동 367",
+    "dist_m": 83836
+   },
+   {
+    "kakao_place_id": "1196711426",
+    "name": "iM뱅크 상인화성파크드림2단지 ATM",
+    "category": "금융,보험 > 금융서비스 > 은행 > ATM",
+    "road_address": "대구 달서구 송현로7길 9",
+    "address": "대구 달서구 상인동 1596",
+    "dist_m": 86108
+   },
+   {
+    "kakao_place_id": "1125257367",
+    "name": "iM뱅크 월배아이파크 2차 ATM",
+    "category": "금융,보험 > 금융서비스 > 은행 > ATM",
+    "road_address": "대구 달서구 월배로5길 76",
+    "address": "대구 달서구 유천동 612",
+    "dist_m": 87516
+   }
+  ]
+ },
+ {
+  "search_name": "트레져스커피",
+  "names": [
+   "트레져스커피"
+  ],
+  "addresses": [
+   "문현동 59-182"
+  ],
+  "hints": [
+   "문현동"
+  ],
+  "posts": [
+   "Da7Bq7jElZ_"
+  ],
+  "picked": {
+   "kakao_place_id": "32706384",
+   "name": "트레져스커피",
+   "category": "음식점 > 카페",
+   "road_address": "부산 동래구 사직로 45",
+   "address": "부산 동래구 사직동 960"
+  },
+  "method": "city12000_nearest:트레져스커피",
+  "reasons": [
+   "weak_method=city12000_nearest:트레져스커피"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "32706384",
+    "name": "트레져스커피",
+    "category": "음식점 > 카페",
+    "road_address": "부산 동래구 사직로 45",
+    "address": "부산 동래구 사직동 960",
+    "dist_m": 2090
+   },
+   {
+    "kakao_place_id": "32706384",
+    "name": "트레져스커피",
+    "category": "음식점 > 카페",
+    "road_address": "부산 동래구 사직로 45",
+    "address": "부산 동래구 사직동 960",
+    "dist_m": 2090
+   },
+   {
+    "kakao_place_id": "1976387479",
+    "name": "트레져스커피",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "부산 부산진구 전포대로216번길 28",
+    "address": "부산 부산진구 전포동 308-1",
+    "dist_m": 2768
+   },
+   {
+    "kakao_place_id": "1976387479",
+    "name": "트레져스커피",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "부산 부산진구 전포대로216번길 28",
+    "address": "부산 부산진구 전포동 308-1",
+    "dist_m": 2768
+   }
+  ]
+ },
+ {
+  "search_name": "티앤북스",
+  "names": [
+   "티앤북스"
+  ],
+  "addresses": [],
+  "hints": [
+   "금정구"
+  ],
+  "posts": [
+   "DYtuezEAAt2"
+  ],
+  "picked": {
+   "kakao_place_id": "2035624831",
+   "name": "티앤북스 사직점",
+   "category": "가정,생활 > 여가시설 > 만화방 > 만화카페",
+   "road_address": "부산 동래구 사직북로 4",
+   "address": "부산 동래구 사직동 93-6"
+  },
+  "method": "city12000_nearest:티앤북스",
+  "reasons": [
+   "weak_method=city12000_nearest:티앤북스"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "2035624831",
+    "name": "티앤북스 사직점",
+    "category": "가정,생활 > 여가시설 > 만화방 > 만화카페",
+    "road_address": "부산 동래구 사직북로 4",
+    "address": "부산 동래구 사직동 93-6",
+    "dist_m": 2261
+   },
+   {
+    "kakao_place_id": "2035624831",
+    "name": "티앤북스 사직점",
+    "category": "가정,생활 > 여가시설 > 만화방 > 만화카페",
+    "road_address": "부산 동래구 사직북로 4",
+    "address": "부산 동래구 사직동 93-6",
+    "dist_m": 2261
+   },
+   {
+    "kakao_place_id": "269345113",
+    "name": "티앤북스 경성대점",
+    "category": "가정,생활 > 여가시설 > 만화방 > 만화카페",
+    "road_address": "부산 남구 수영로 274-17",
+    "address": "부산 남구 대연동 76-8",
+    "dist_m": 5302
+   },
+   {
+    "kakao_place_id": "269345113",
+    "name": "티앤북스 경성대점",
+    "category": "가정,생활 > 여가시설 > 만화방 > 만화카페",
+    "road_address": "부산 남구 수영로 274-17",
+    "address": "부산 남구 대연동 76-8",
+    "dist_m": 5302
+   },
+   {
+    "kakao_place_id": "1129640735",
+    "name": "티앤북스 광안점",
+    "category": "음식점 > 카페 > 테마카페 > 북카페",
+    "road_address": "부산 수영구 민락수변로 29",
+    "address": "부산 수영구 민락동 181-223",
+    "dist_m": 5347
+   }
+  ]
+ },
+ {
+  "search_name": "이가네떡볶이",
+  "names": [
+   "이가네떡볶이"
+  ],
+  "addresses": [],
+  "hints": [
+   "중구"
+  ],
+  "posts": [
+   "DUPqSFyDoZ3"
+  ],
+  "picked": {
+   "kakao_place_id": "260769639",
+   "name": "이가네떡볶이 롯데백화점부산본점",
+   "category": "음식점 > 분식",
+   "road_address": "부산 부산진구 가야대로 772",
+   "address": "부산 부산진구 부전동 503-15"
+  },
+  "method": "city12000_nearest:이가네떡볶이",
+  "reasons": [
+   "weak_method=city12000_nearest:이가네떡볶이"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "260769639",
+    "name": "이가네떡볶이 롯데백화점부산본점",
+    "category": "음식점 > 분식",
+    "road_address": "부산 부산진구 가야대로 772",
+    "address": "부산 부산진구 부전동 503-15",
+    "dist_m": 3128
+   },
+   {
+    "kakao_place_id": "579468405",
+    "name": "이가네떡볶이",
+    "category": "음식점 > 분식 > 떡볶이",
+    "road_address": "부산 금정구 수림로 57",
+    "address": "부산 금정구 장전동 158-2",
+    "dist_m": 6775
+   },
+   {
+    "kakao_place_id": "579468405",
+    "name": "이가네떡볶이",
+    "category": "음식점 > 분식 > 떡볶이",
+    "road_address": "부산 금정구 수림로 57",
+    "address": "부산 금정구 장전동 158-2",
+    "dist_m": 6775
+   },
+   {
+    "kakao_place_id": "711772146",
+    "name": "이가네떡볶이",
+    "category": "음식점 > 분식 > 떡볶이",
+    "road_address": "부산 북구 백양대로 1136",
+    "address": "부산 북구 구포동 1300",
+    "dist_m": 7151
+   },
+   {
+    "kakao_place_id": "711772146",
+    "name": "이가네떡볶이",
+    "category": "음식점 > 분식 > 떡볶이",
+    "road_address": "부산 북구 백양대로 1136",
+    "address": "부산 북구 구포동 1300",
+    "dist_m": 7151
+   }
+  ]
+ },
+ {
+  "search_name": "돌낙집",
+  "names": [
+   "돌낙집"
+  ],
+  "addresses": [
+   "범천동 837-43"
+  ],
+  "hints": [
+   "범천동"
+  ],
+  "posts": [
+   "DdD7ttkkvZd"
+  ],
+  "picked": {
+   "kakao_place_id": "932170195",
+   "name": "돌낙집 시청직영점",
+   "category": "음식점 > 한식",
+   "road_address": "부산 부산진구 동평로405번길 91",
+   "address": "부산 부산진구 양정동 260-7"
+  },
+  "method": "city12000_nearest:돌낙집",
+  "reasons": [
+   "weak_method=city12000_nearest:돌낙집"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "932170195",
+    "name": "돌낙집 시청직영점",
+    "category": "음식점 > 한식",
+    "road_address": "부산 부산진구 동평로405번길 91",
+    "address": "부산 부산진구 양정동 260-7",
+    "dist_m": 408
+   },
+   {
+    "kakao_place_id": "932170195",
+    "name": "돌낙집 시청직영점",
+    "category": "음식점 > 한식",
+    "road_address": "부산 부산진구 동평로405번길 91",
+    "address": "부산 부산진구 양정동 260-7",
+    "dist_m": 408
+   },
+   {
+    "kakao_place_id": "66796789",
+    "name": "돌낙집 본점",
+    "category": "음식점 > 한식 > 해물,생선",
+    "road_address": "부산 해운대구 좌동순환로15번길 35",
+    "address": "부산 해운대구 좌동 1357-4",
+    "dist_m": 8125
+   },
+   {
+    "kakao_place_id": "66796789",
+    "name": "돌낙집 본점",
+    "category": "음식점 > 한식 > 해물,생선",
+    "road_address": "부산 해운대구 좌동순환로15번길 35",
+    "address": "부산 해운대구 좌동 1357-4",
+    "dist_m": 8125
+   }
+  ]
+ },
+ {
+  "search_name": "3found",
+  "names": [
+   "3found"
+  ],
+  "addresses": [
+   "부산 부산진구 전포동 693-2"
+  ],
+  "hints": [
+   "전포"
+  ],
+  "posts": [
+   "DUujxTsktYk"
+  ],
+  "picked": {
+   "kakao_place_id": "14835079",
+   "name": "쓰리파운드 서면전포본점",
+   "category": "음식점 > 양식 > 이탈리안",
+   "road_address": "부산 부산진구 전포대로189번길 30",
+   "address": "부산 부산진구 전포동 693-2"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "name_sim=0.00",
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "14835079",
+    "name": "쓰리파운드 서면전포본점",
+    "category": "음식점 > 양식 > 이탈리안",
+    "road_address": "부산 부산진구 전포대로189번길 30",
+    "address": "부산 부산진구 전포동 693-2",
+    "dist_m": 3098
+   },
+   {
+    "kakao_place_id": "951257359",
+    "name": "파운드3",
+    "category": "가정,생활 > 이발소",
+    "road_address": "서울 강남구 도곡로4길 38",
+    "address": "서울 강남구 도곡동 947-2",
+    "dist_m": 317033
+   },
+   {
+    "kakao_place_id": "1069668412",
+    "name": "서울교통공사 3,4호선 충무로역유실물센터",
+    "category": "서비스,산업 > 관리,운영 > 기차역관리운영",
+    "road_address": "서울 중구 퇴계로 지하 214",
+    "address": "서울 중구 필동2가 16-2",
+    "dist_m": 325785
+   },
+   {
+    "kakao_place_id": "382055518",
+    "name": "코레일 대곡역 3호선유실물센터",
+    "category": "서비스,산업 > 관리,운영 > 기차역관리운영",
+    "road_address": "경기 고양시 덕양구 대주로107번길 71-81",
+    "address": "경기 고양시 덕양구 대장동 387-9",
+    "dist_m": 342006
+   }
+  ]
+ },
+ {
+  "search_name": "엘부리또",
+  "names": [
+   "엘부리또"
+  ],
+  "addresses": [
+   "남천동 5-14"
+  ],
+  "hints": [
+   "남천동"
+  ],
+  "posts": [
+   "DaZiIKvDlL9"
+  ],
+  "picked": {
+   "kakao_place_id": "101969613",
+   "name": "엘부리또",
+   "category": "음식점 > 양식 > 멕시칸,브라질",
+   "road_address": "부산 남구 용소로21번길 56",
+   "address": "부산 남구 대연동 459"
+  },
+  "method": "city12000_nearest:엘부리또",
+  "reasons": [
+   "weak_method=city12000_nearest:엘부리또"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1967781565",
+    "name": "엘까르니따스 광안리점",
+    "category": "음식점 > 양식 > 멕시칸,브라질",
+    "road_address": "부산 수영구 광안로62번길 39",
+    "address": "부산 수영구 광안동 193-4",
+    "dist_m": 4837
+   },
+   {
+    "kakao_place_id": "1967781565",
+    "name": "엘까르니따스 광안리점",
+    "category": "음식점 > 양식 > 멕시칸,브라질",
+    "road_address": "부산 수영구 광안로62번길 39",
+    "address": "부산 수영구 광안동 193-4",
+    "dist_m": 4837
+   },
+   {
+    "kakao_place_id": "618499133",
+    "name": "엘브리또 경성대점",
+    "category": "음식점 > 양식 > 멕시칸,브라질",
+    "road_address": "부산 남구 수영로293번길 42",
+    "address": "부산 남구 대연동 314-24",
+    "dist_m": 5014
+   },
+   {
+    "kakao_place_id": "618499133",
+    "name": "엘브리또 경성대점",
+    "category": "음식점 > 양식 > 멕시칸,브라질",
+    "road_address": "부산 남구 수영로293번길 42",
+    "address": "부산 남구 대연동 314-24",
+    "dist_m": 5014
+   },
+   {
+    "kakao_place_id": "101969613",
+    "name": "엘부리또",
+    "category": "음식점 > 양식 > 멕시칸,브라질",
+    "road_address": "부산 남구 용소로21번길 56",
+    "address": "부산 남구 대연동 459",
+    "dist_m": 5523
+   }
+  ]
+ },
+ {
+  "search_name": "청학동로 공영주차장",
+  "names": [
+   "청학동로(노외)"
+  ],
+  "addresses": [
+   "부산 영도구 청학동 120-8"
+  ],
+  "hints": [
+   "영도구"
+  ],
+  "posts": [
+   "Db9-RSxjVEJ"
+  ],
+  "picked": {
+   "kakao_place_id": "20587735",
+   "name": "청학2동공영주차장",
+   "category": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+   "road_address": "부산 영도구 청학동로 18-1",
+   "address": "부산 영도구 청학동 99-229"
+  },
+  "method": "addr_radius_500:청학동로 공영주차장",
+  "reasons": [
+   "weak_method=addr_radius_500:청학동로 공영주차장"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "20587735",
+    "name": "청학2동공영주차장",
+    "category": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+    "road_address": "부산 영도구 청학동로 18-1",
+    "address": "부산 영도구 청학동 99-229",
+    "dist_m": 10133
+   },
+   {
+    "kakao_place_id": "1283754053",
+    "name": "청학2동 공영주차장 전기차충전소",
+    "category": "교통,수송 > 자동차 > 전기차 충전소",
+    "road_address": "부산 영도구 청학동로 18-1",
+    "address": "부산 영도구 청학동 99-229",
+    "dist_m": 10138
+   }
+  ]
+ },
+ {
+  "search_name": "부사노뎅",
+  "names": [
+   "부사노뎅"
+  ],
+  "addresses": [],
+  "hints": [
+   "수영구 광안리"
+  ],
+  "posts": [
+   "DScHGlgDfRu"
+  ],
+  "picked": {
+   "kakao_place_id": "631296058",
+   "name": "부사노뎅 광안리본점",
+   "category": "음식점 > 술집 > 일본식주점",
+   "road_address": "부산 수영구 광안로 59-4",
+   "address": "부산 수영구 민락동 185-9"
+  },
+  "method": "city12000_nearest:부사노뎅",
+  "reasons": [
+   "weak_method=city12000_nearest:부사노뎅"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "631296058",
+    "name": "부사노뎅 광안리본점",
+    "category": "음식점 > 술집 > 일본식주점",
+    "road_address": "부산 수영구 광안로 59-4",
+    "address": "부산 수영구 민락동 185-9",
+    "dist_m": 4810
+   },
+   {
+    "kakao_place_id": "631296058",
+    "name": "부사노뎅 광안리본점",
+    "category": "음식점 > 술집 > 일본식주점",
+    "road_address": "부산 수영구 광안로 59-4",
+    "address": "부산 수영구 민락동 185-9",
+    "dist_m": 4810
+   },
+   {
+    "kakao_place_id": "1644601741",
+    "name": "부사노뎅 남포점",
+    "category": "음식점 > 술집 > 오뎅바",
+    "road_address": "부산 중구 광복로6번길 7",
+    "address": "부산 중구 부평동2가 37-4",
+    "dist_m": 10064
+   },
+   {
+    "kakao_place_id": "1644601741",
+    "name": "부사노뎅 남포점",
+    "category": "음식점 > 술집 > 오뎅바",
+    "road_address": "부산 중구 광복로6번길 7",
+    "address": "부산 중구 부평동2가 37-4",
+    "dist_m": 10064
+   }
+  ]
+ },
+ {
+  "search_name": "중앙횟집",
+  "names": [
+   "중앙횟집"
+  ],
+  "addresses": [
+   "전포동 334-40"
+  ],
+  "hints": [
+   "전포"
+  ],
+  "posts": [
+   "DdD7ttkkvZd"
+  ],
+  "picked": {
+   "kakao_place_id": "16782941",
+   "name": "중앙횟집",
+   "category": "음식점 > 한식 > 해물,생선 > 회",
+   "road_address": "부산 부산진구 범일로154번길 15",
+   "address": "부산 부산진구 범천동 844-79"
+  },
+  "method": "city12000_nearest:중앙횟집",
+  "reasons": [
+   "weak_method=city12000_nearest:중앙횟집"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "16782941",
+    "name": "중앙횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 부산진구 범일로154번길 15",
+    "address": "부산 부산진구 범천동 844-79",
+    "dist_m": 4223
+   },
+   {
+    "kakao_place_id": "16782941",
+    "name": "중앙횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 부산진구 범일로154번길 15",
+    "address": "부산 부산진구 범천동 844-79",
+    "dist_m": 4223
+   },
+   {
+    "kakao_place_id": "21356588",
+    "name": "중앙초장",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 사상구 새벽로168번길 21",
+    "address": "부산 사상구 감전동 121-12",
+    "dist_m": 8691
+   },
+   {
+    "kakao_place_id": "20492221",
+    "name": "중앙횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 해운대구 송정해변로 8-4",
+    "address": "부산 해운대구 송정동 272-1",
+    "dist_m": 11774
+   },
+   {
+    "kakao_place_id": "20492221",
+    "name": "중앙횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 해운대구 송정해변로 8-4",
+    "address": "부산 해운대구 송정동 272-1",
+    "dist_m": 11774
+   }
+  ]
+ },
+ {
+  "search_name": "쌍둥이돼지국밥 동래",
+  "names": [
+   "쌍둥이돼지국밥"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산 동래구"
+  ],
+  "posts": [
+   "DQ8FrSejZAT"
+  ],
+  "picked": {
+   "kakao_place_id": "36529498",
+   "name": "쌍둥이돼지국밥",
+   "category": "음식점 > 한식 > 국밥",
+   "road_address": "부산 연제구 월드컵대로114번길 1",
+   "address": "부산 연제구 연산동 746-12"
+  },
+  "method": "city12000_nearest:쌍둥이돼지국밥",
+  "reasons": [
+   "weak_method=city12000_nearest:쌍둥이돼지국밥"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "36529498",
+    "name": "쌍둥이돼지국밥",
+    "category": "음식점 > 한식 > 국밥",
+    "road_address": "부산 연제구 월드컵대로114번길 1",
+    "address": "부산 연제구 연산동 746-12",
+    "dist_m": 854
+   },
+   {
+    "kakao_place_id": "36529498",
+    "name": "쌍둥이돼지국밥",
+    "category": "음식점 > 한식 > 국밥",
+    "road_address": "부산 연제구 월드컵대로114번길 1",
+    "address": "부산 연제구 연산동 746-12",
+    "dist_m": 854
+   },
+   {
+    "kakao_place_id": "11943082",
+    "name": "쌍둥이돼지국밥",
+    "category": "음식점 > 한식 > 국밥",
+    "road_address": "부산 동래구 아시아드대로 147",
+    "address": "부산 동래구 사직동 66-8",
+    "dist_m": 2212
+   },
+   {
+    "kakao_place_id": "11943082",
+    "name": "쌍둥이돼지국밥",
+    "category": "음식점 > 한식 > 국밥",
+    "road_address": "부산 동래구 아시아드대로 147",
+    "address": "부산 동래구 사직동 66-8",
+    "dist_m": 2212
+   },
+   {
+    "kakao_place_id": "10611827",
+    "name": "쌍둥이돼지국밥 대연점",
+    "category": "음식점 > 한식 > 국밥",
+    "road_address": "부산 남구 유엔평화로 16",
+    "address": "부산 남구 대연동 986-4",
+    "dist_m": 5323
+   }
+  ]
+ },
+ {
+  "search_name": "보문관광단지",
+  "names": [
+   "보문관광단지"
+  ],
+  "addresses": [
+   "경북 경주시 신평동"
+  ],
+  "hints": [
+   "경주"
+  ],
+  "posts": [
+   "DTjycR8kbRv"
+  ],
+  "picked": {
+   "kakao_place_id": "9157542",
+   "name": "베니키아 스위스로젠호텔",
+   "category": "여행 > 숙박 > 호텔 > 베니키아 호텔",
+   "road_address": "경북 경주시 보문로 465-37",
+   "address": "경북 경주시 신평동 242-19"
+  },
+  "method": "addr_radius_300:보문관광단지",
+  "reasons": [
+   "name_sim=0.00",
+   "weak_method=addr_radius_300:보문관광단지"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "340736486",
+    "name": "롯데렌터카 픽업존 경주보문관광단지지점",
+    "category": "서비스,산업 > 전문대행 > 렌터카 > 롯데렌터카 G car",
+    "road_address": "경북 경주시 보문로 484-7",
+    "address": "경북 경주시 신평동 370",
+    "dist_m": 76075
+   },
+   {
+    "kakao_place_id": "18119355",
+    "name": "경주보문관광단지 1주차장",
+    "category": "교통,수송 > 교통시설 > 주차장",
+    "road_address": null,
+    "address": "경북 경주시 신평동 375-5",
+    "dist_m": 76154
+   },
+   {
+    "kakao_place_id": "17581534",
+    "name": "경주보문관광단지 보문주차장휴게소",
+    "category": "교통,수송 > 휴게소",
+    "road_address": "경북 경주시 보문로 484-16",
+    "address": "경북 경주시 신평동 375-8",
+    "dist_m": 76182
+   },
+   {
+    "kakao_place_id": "10170779",
+    "name": "경주보문관광단지",
+    "category": "여행 > 관광,명소 > 관광단지",
+    "road_address": null,
+    "address": "경북 경주시 신평동 719-203",
+    "dist_m": 76251
+   },
+   {
+    "kakao_place_id": "716921498",
+    "name": "카카오T 경주보문관광단지 주차장",
+    "category": "교통,수송 > 교통시설 > 주차장",
+    "road_address": "경북 경주시 한국관광1번로 33",
+    "address": "경북 경주시 신평동 375",
+    "dist_m": 76349
+   }
+  ]
+ },
+ {
+  "search_name": "바이스벌사",
+  "names": [
+   "바이스벌사"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산커피클럽 참여 로스터리"
+  ],
+  "posts": [
+   "DVxtk3VEuhK"
+  ],
+  "picked": {
+   "kakao_place_id": "1613790921",
+   "name": "바이스벌사로스터리",
+   "category": "음식점 > 카페",
+   "road_address": "부산 부산진구 서전로57번길 27",
+   "address": "부산 부산진구 전포동 194-11"
+  },
+  "method": "city12000_nearest:바이스벌사",
+  "reasons": [
+   "weak_method=city12000_nearest:바이스벌사"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1613790921",
+    "name": "바이스벌사로스터리",
+    "category": "음식점 > 카페",
+    "road_address": "부산 부산진구 서전로57번길 27",
+    "address": "부산 부산진구 전포동 194-11",
+    "dist_m": 2459
+   },
+   {
+    "kakao_place_id": "1613790921",
+    "name": "바이스벌사로스터리",
+    "category": "음식점 > 카페",
+    "road_address": "부산 부산진구 서전로57번길 27",
+    "address": "부산 부산진구 전포동 194-11",
+    "dist_m": 2459
+   },
+   {
+    "kakao_place_id": "1890569671",
+    "name": "바이스벌사컴퍼니",
+    "category": "가정,생활 > 식품판매",
+    "road_address": "부산 남구 석포로126번길 7",
+    "address": "부산 남구 대연동 949-15",
+    "dist_m": 5893
+   },
+   {
+    "kakao_place_id": "1890569671",
+    "name": "바이스벌사컴퍼니",
+    "category": "가정,생활 > 식품판매",
+    "road_address": "부산 남구 석포로126번길 7",
+    "address": "부산 남구 대연동 949-15",
+    "dist_m": 5893
+   }
+  ]
+ },
+ {
+  "search_name": "금정산",
+  "names": [
+   "금정산"
+  ],
+  "addresses": [],
+  "hints": [
+   "금정구"
+  ],
+  "posts": [
+   "DU42-W9jZcp"
+  ],
+  "picked": {
+   "kakao_place_id": "410074603",
+   "name": "금정산하늘채루미엘 견본주택",
+   "category": "부동산 > 모델하우스",
+   "road_address": null,
+   "address": "부산 동래구 온천동 1441-1"
+  },
+  "method": "city12000_nearest:금정산",
+  "reasons": [
+   "weak_method=city12000_nearest:금정산"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "410074603",
+    "name": "금정산하늘채루미엘 견본주택",
+    "category": "부동산 > 모델하우스",
+    "road_address": null,
+    "address": "부산 동래구 온천동 1441-1",
+    "dist_m": 2831
+   },
+   {
+    "kakao_place_id": "20551131",
+    "name": "금정산교회",
+    "category": "문화,예술 > 종교 > 기독교",
+    "road_address": "부산 동래구 쇠미로129번길 62-12",
+    "address": "부산 동래구 온천동 1600",
+    "dist_m": 3195
+   },
+   {
+    "kakao_place_id": "1827055652",
+    "name": "금정산용수암",
+    "category": "문화,예술 > 종교 > 불교",
+    "road_address": "부산 동래구 쇠미로 179",
+    "address": "부산 동래구 온천동 1202-8",
+    "dist_m": 3210
+   },
+   {
+    "kakao_place_id": "1514812824",
+    "name": "금정산아름파크",
+    "category": "부동산 > 주거시설 > 도시형생활주택",
+    "road_address": "부산 동래구 우장춘로67번길 6",
+    "address": "부산 동래구 온천동 1073-1",
+    "dist_m": 3866
+   },
+   {
+    "kakao_place_id": "10206534",
+    "name": "금정산별장",
+    "category": "음식점 > 한식 > 육류,고기 > 오리",
+    "road_address": "부산 동래구 금정마을로 11",
+    "address": "부산 동래구 온천동 1716-7",
+    "dist_m": 3926
+   }
+  ]
+ },
+ {
+  "search_name": "유수",
+  "names": [
+   "유수"
+  ],
+  "addresses": [],
+  "hints": [
+   "사상구"
+  ],
+  "posts": [
+   "DUPqSFyDoZ3"
+  ],
+  "picked": {
+   "kakao_place_id": "1151728370",
+   "name": "유수베이커리 본점",
+   "category": "음식점 > 간식 > 제과,베이커리",
+   "road_address": "부산 금정구 식물원로 11",
+   "address": "부산 금정구 장전동 607-37"
+  },
+  "method": "city12000_nearest:유수",
+  "reasons": [
+   "weak_method=city12000_nearest:유수"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "26509616",
+    "name": "법률사무소 유수",
+    "category": "서비스,산업 > 법률,행정 > 변호사",
+    "road_address": "부산 연제구 법원남로 16",
+    "address": "부산 연제구 거제동 1489-4",
+    "dist_m": 1259
+   },
+   {
+    "kakao_place_id": "1842586112",
+    "name": "부산동래 사직쌍용예가아파트1 전기차충전소",
+    "category": "교통,수송 > 자동차 > 전기차 충전소",
+    "road_address": "부산 동래구 사직로 80",
+    "address": "부산 동래구 사직동 1017",
+    "dist_m": 2511
+   },
+   {
+    "kakao_place_id": "1854425945",
+    "name": "부산동래 사직쌍용예가아파트13 전기차충전소",
+    "category": "교통,수송 > 자동차 > 전기차 충전소",
+    "road_address": "부산 동래구 사직로 80",
+    "address": "부산 동래구 사직동 1017",
+    "dist_m": 2511
+   },
+   {
+    "kakao_place_id": "1836345639",
+    "name": "부산동래 사직쌍용예가아파트2 전기차충전소",
+    "category": "교통,수송 > 자동차 > 전기차 충전소",
+    "road_address": "부산 동래구 사직로 80",
+    "address": "부산 동래구 사직동 1017",
+    "dist_m": 2511
+   },
+   {
+    "kakao_place_id": "1838055424",
+    "name": "부산동래 사직쌍용예가아파트3 전기차충전소",
+    "category": "교통,수송 > 자동차 > 전기차 충전소",
+    "road_address": "부산 동래구 사직로 80",
+    "address": "부산 동래구 사직동 1017",
+    "dist_m": 2511
+   }
+  ]
+ },
+ {
+  "search_name": "오아스로스터스",
+  "names": [
+   "오아스로스터스"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산커피클럽 참여 로스터리"
+  ],
+  "posts": [
+   "DVxtk3VEuhK"
+  ],
+  "picked": {
+   "kakao_place_id": "1934682947",
+   "name": "모듈커피로스터스",
+   "category": "음식점 > 카페",
+   "road_address": "부산 수영구 광안로21번길 23",
+   "address": "부산 수영구 광안동 145-36"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1934682947",
+    "name": "모듈커피로스터스",
+    "category": "음식점 > 카페",
+    "road_address": "부산 수영구 광안로21번길 23",
+    "address": "부산 수영구 광안동 145-36",
+    "dist_m": 4359
+   }
+  ]
+ },
+ {
+  "search_name": "의령식당 해운대",
+  "names": [
+   "의령식당"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산 해운대구"
+  ],
+  "posts": [
+   "DQ8FrSejZAT"
+  ],
+  "picked": {
+   "kakao_place_id": "1308255657",
+   "name": "의령식당",
+   "category": "음식점 > 한식",
+   "road_address": "부산 해운대구 우동1로 73",
+   "address": "부산 해운대구 우동 395-15"
+  },
+  "method": "city12000_nearest:의령식당",
+  "reasons": [
+   "weak_method=city12000_nearest:의령식당"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "17812819",
+    "name": "의령한우소국밥 본점",
+    "category": "음식점 > 한식 > 국밥",
+    "road_address": "부산 부산진구 동평로 416",
+    "address": "부산 부산진구 양정동 370-4",
+    "dist_m": 879
+   },
+   {
+    "kakao_place_id": "15690191",
+    "name": "의령국밥",
+    "category": "음식점 > 한식 > 국밥",
+    "road_address": "부산 동래구 명륜로98번길 65",
+    "address": "부산 동래구 수안동 379-1",
+    "dist_m": 2698
+   },
+   {
+    "kakao_place_id": "318796763",
+    "name": "의령해장국 수영점",
+    "category": "음식점 > 한식 > 해장국",
+    "road_address": "부산 수영구 수영로680번길 12",
+    "address": "부산 수영구 광안동 89-3",
+    "dist_m": 3927
+   },
+   {
+    "kakao_place_id": "318796763",
+    "name": "의령해장국 수영점",
+    "category": "음식점 > 한식 > 해장국",
+    "road_address": "부산 수영구 수영로680번길 12",
+    "address": "부산 수영구 광안동 89-3",
+    "dist_m": 3927
+   },
+   {
+    "kakao_place_id": "98482118",
+    "name": "의령아구탕",
+    "category": "음식점 > 한식 > 해물,생선 > 아구",
+    "road_address": "부산 동구 성북로 49",
+    "address": "부산 동구 범일동 1429-25",
+    "dist_m": 5200
+   }
+  ]
+ },
+ {
+  "search_name": "어나더미네스",
+  "names": [
+   "어나더미네스"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산커피클럽 참여 로스터리"
+  ],
+  "posts": [
+   "DVxtk3VEuhK"
+  ],
+  "picked": {
+   "kakao_place_id": "1842054292",
+   "name": "어나더미네스",
+   "category": "음식점 > 카페",
+   "road_address": "부산 연제구 쌍미천로 47",
+   "address": "부산 연제구 연산동 2150-2"
+  },
+  "method": "city12000_nearest:어나더미네스",
+  "reasons": [
+   "weak_method=city12000_nearest:어나더미네스"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1842054292",
+    "name": "어나더미네스",
+    "category": "음식점 > 카페",
+    "road_address": "부산 연제구 쌍미천로 47",
+    "address": "부산 연제구 연산동 2150-2",
+    "dist_m": 1265
+   },
+   {
+    "kakao_place_id": "1842054292",
+    "name": "어나더미네스",
+    "category": "음식점 > 카페",
+    "road_address": "부산 연제구 쌍미천로 47",
+    "address": "부산 연제구 연산동 2150-2",
+    "dist_m": 1265
+   },
+   {
+    "kakao_place_id": "234742689",
+    "name": "어나더미네스",
+    "category": "음식점 > 카페",
+    "road_address": "부산 부산진구 서전로38번길 43-13",
+    "address": "부산 부산진구 전포동 680-8",
+    "dist_m": 2830
+   },
+   {
+    "kakao_place_id": "234742689",
+    "name": "어나더미네스",
+    "category": "음식점 > 카페",
+    "road_address": "부산 부산진구 서전로38번길 43-13",
+    "address": "부산 부산진구 전포동 680-8",
+    "dist_m": 2830
+   }
+  ]
+ },
+ {
+  "search_name": "원조소문난칼국수 동래",
+  "names": [
+   "원조소문난칼국수"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산 동래구"
+  ],
+  "posts": [
+   "DQ8FrSejZAT"
+  ],
+  "picked": {
+   "kakao_place_id": "16725982",
+   "name": "원조소문난칼국수",
+   "category": "음식점 > 한식 > 국수 > 칼국수",
+   "road_address": "부산 동래구 온천장로119번길 3",
+   "address": "부산 동래구 온천동 153-11"
+  },
+  "method": "city12000_nearest:원조소문난칼국수",
+  "reasons": [
+   "weak_method=city12000_nearest:원조소문난칼국수"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "16242445",
+    "name": "잘나이 소문난원조칼국수",
+    "category": "음식점 > 한식 > 국수 > 칼국수",
+    "road_address": "부산 부산진구 새싹로14번길 17",
+    "address": "부산 부산진구 부전동 264-24",
+    "dist_m": 2694
+   },
+   {
+    "kakao_place_id": "16242445",
+    "name": "잘나이 소문난원조칼국수",
+    "category": "음식점 > 한식 > 국수 > 칼국수",
+    "road_address": "부산 부산진구 새싹로14번길 17",
+    "address": "부산 부산진구 부전동 264-24",
+    "dist_m": 2694
+   },
+   {
+    "kakao_place_id": "16725982",
+    "name": "원조소문난칼국수",
+    "category": "음식점 > 한식 > 국수 > 칼국수",
+    "road_address": "부산 동래구 온천장로119번길 3",
+    "address": "부산 동래구 온천동 153-11",
+    "dist_m": 4711
+   },
+   {
+    "kakao_place_id": "16725982",
+    "name": "원조소문난칼국수",
+    "category": "음식점 > 한식 > 국수 > 칼국수",
+    "road_address": "부산 동래구 온천장로119번길 3",
+    "address": "부산 동래구 온천동 153-11",
+    "dist_m": 4711
+   },
+   {
+    "kakao_place_id": "14514024",
+    "name": "원조소문난칼국수",
+    "category": "음식점 > 한식 > 국수 > 칼국수",
+    "road_address": "부산 중구 흑교로31번길 32",
+    "address": "부산 중구 부평동4가 56-1",
+    "dist_m": 9882
+   }
+  ]
+ },
+ {
+  "search_name": "선창횟집",
+  "names": [
+   "선창횟집"
+  ],
+  "addresses": [],
+  "hints": [
+   "해운대구"
+  ],
+  "posts": [
+   "DUPqSFyDoZ3"
+  ],
+  "picked": {
+   "kakao_place_id": "16782673",
+   "name": "선창횟집",
+   "category": "음식점 > 한식 > 해물,생선 > 회",
+   "road_address": "부산 해운대구 달맞이길62번길 67",
+   "address": "부산 해운대구 중동 996-6"
+  },
+  "method": "city12000_nearest:선창횟집",
+  "reasons": [
+   "weak_method=city12000_nearest:선창횟집"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "16782673",
+    "name": "선창횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 해운대구 달맞이길62번길 67",
+    "address": "부산 해운대구 중동 996-6",
+    "dist_m": 9287
+   },
+   {
+    "kakao_place_id": "16782673",
+    "name": "선창횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 해운대구 달맞이길62번길 67",
+    "address": "부산 해운대구 중동 996-6",
+    "dist_m": 9287
+   },
+   {
+    "kakao_place_id": "16582770",
+    "name": "선창횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 서구 등대로 109-2",
+    "address": "부산 서구 남부민동 523-61",
+    "dist_m": 11419
+   },
+   {
+    "kakao_place_id": "16582770",
+    "name": "선창횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 서구 등대로 109-2",
+    "address": "부산 서구 남부민동 523-61",
+    "dist_m": 11419
+   },
+   {
+    "kakao_place_id": "27452048",
+    "name": "선창횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 영도구 하리해안길 22",
+    "address": "부산 영도구 동삼동 769-5",
+    "dist_m": 12284
+   }
+  ]
+ },
+ {
+  "search_name": "모디포차 닭도리탕 영도",
+  "names": [
+   "모디포차 닭도리탕"
+  ],
+  "addresses": [],
+  "hints": [
+   "영도"
+  ],
+  "posts": [
+   "DPqcMe9Ceby"
+  ],
+  "picked": {
+   "kakao_place_id": "1464004388",
+   "name": "모디포차 1호점 해물탕",
+   "category": "음식점 > 한식 > 해물,생선 > 매운탕,해물탕",
+   "road_address": "부산 영도구 태종로113번길 36",
+   "address": "부산 영도구 봉래동3가 27"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "name_sim=0.43",
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1464004388",
+    "name": "모디포차 1호점 해물탕",
+    "category": "음식점 > 한식 > 해물,생선 > 매운탕,해물탕",
+    "road_address": "부산 영도구 태종로113번길 36",
+    "address": "부산 영도구 봉래동3가 27",
+    "dist_m": 10116
+   }
+  ]
+ },
+ {
+  "search_name": "밥이보약",
+  "names": [
+   "밥이보약 65"
+  ],
+  "addresses": [
+   "신창동2가 12-5"
+  ],
+  "hints": [
+   "남포 신창동"
+  ],
+  "posts": [
+   "DaZiIKvDlL9"
+  ],
+  "picked": {
+   "kakao_place_id": "16725991",
+   "name": "밥이보약",
+   "category": "음식점 > 한식",
+   "road_address": "부산 동래구 중앙대로1267번길 91",
+   "address": "부산 동래구 사직동 156-13"
+  },
+  "method": "city12000_nearest:밥이보약",
+  "reasons": [
+   "weak_method=city12000_nearest:밥이보약"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "16725991",
+    "name": "밥이보약",
+    "category": "음식점 > 한식",
+    "road_address": "부산 동래구 중앙대로1267번길 91",
+    "address": "부산 동래구 사직동 156-13",
+    "dist_m": 2164
+   },
+   {
+    "kakao_place_id": "16725991",
+    "name": "밥이보약",
+    "category": "음식점 > 한식",
+    "road_address": "부산 동래구 중앙대로1267번길 91",
+    "address": "부산 동래구 사직동 156-13",
+    "dist_m": 2164
+   },
+   {
+    "kakao_place_id": "1581823961",
+    "name": "밥이보약65",
+    "category": "음식점 > 한식",
+    "road_address": "부산 부산진구 서전로38번길 65",
+    "address": "부산 부산진구 전포동 686-1",
+    "dist_m": 2972
+   },
+   {
+    "kakao_place_id": "1581823961",
+    "name": "밥이보약65",
+    "category": "음식점 > 한식",
+    "road_address": "부산 부산진구 서전로38번길 65",
+    "address": "부산 부산진구 전포동 686-1",
+    "dist_m": 2972
+   },
+   {
+    "kakao_place_id": "192067552",
+    "name": "밥이보약",
+    "category": "음식점 > 한식",
+    "road_address": "부산 부산진구 가야대로784번길 42",
+    "address": "부산 부산진구 부전동 516-2",
+    "dist_m": 3162
+   }
+  ]
+ },
+ {
+  "search_name": "미친막창 부산본점",
+  "names": [
+   "미친막창 부산본점"
+  ],
+  "addresses": [],
+  "hints": [
+   "중구"
+  ],
+  "posts": [
+   "DUPqSFyDoZ3"
+  ],
+  "picked": {
+   "kakao_place_id": "641897026",
+   "name": "미친막창 부산서면점",
+   "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+   "road_address": "부산 부산진구 동천로95번길 20",
+   "address": "부산 부산진구 부전동 152-3"
+  },
+  "method": "city12000_nearest:미친막창",
+  "reasons": [
+   "weak_method=city12000_nearest:미친막창"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "641897026",
+    "name": "미친막창 부산서면점",
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "road_address": "부산 부산진구 동천로95번길 20",
+    "address": "부산 부산진구 부전동 152-3",
+    "dist_m": 2811
+   },
+   {
+    "kakao_place_id": "1918621177",
+    "name": "미친막창 동래점",
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "road_address": "부산 동래구 명륜로129번다길 14-1",
+    "address": "부산 동래구 명륜동 551-30",
+    "dist_m": 2958
+   },
+   {
+    "kakao_place_id": "341851521",
+    "name": "미친막창 수영점",
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "road_address": "부산 수영구 무학로9번길 118",
+    "address": "부산 수영구 광안동 75-5",
+    "dist_m": 3981
+   },
+   {
+    "kakao_place_id": "990108683",
+    "name": "미친막창",
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "road_address": "부산 중구 광복로 16-2",
+    "address": "부산 중구 부평동1가 38-1",
+    "dist_m": 9975
+   }
+  ]
+ },
+ {
+  "search_name": "거인왕돈까스",
+  "names": [
+   "거인왕돈까스"
+  ],
+  "addresses": [
+   "영선동4가 1040"
+  ],
+  "hints": [
+   "영도 영선동"
+  ],
+  "posts": [
+   "Dam2dZ0k9-P"
+  ],
+  "picked": {
+   "kakao_place_id": "543377230",
+   "name": "흰여울돈까스",
+   "category": "음식점 > 일식 > 돈까스,우동",
+   "road_address": "부산 영도구 절영로 218-2",
+   "address": "부산 영도구 영선동4가 1040"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "name_sim=0.40",
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "543377230",
+    "name": "흰여울돈까스",
+    "category": "음식점 > 일식 > 돈까스,우동",
+    "road_address": "부산 영도구 절영로 218-2",
+    "address": "부산 영도구 영선동4가 1040",
+    "dist_m": 11596
+   }
+  ]
+ },
+ {
+  "search_name": "인얼스커피",
+  "names": [
+   "인얼스커피"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산커피클럽 참여 로스터리"
+  ],
+  "posts": [
+   "DVxtk3VEuhK"
+  ],
+  "picked": {
+   "kakao_place_id": "27194070",
+   "name": "인얼스커피 커넥트현대 부산점",
+   "category": "음식점 > 카페 > 커피전문점",
+   "road_address": null,
+   "address": "부산 동구 범일동 62-5"
+  },
+  "method": "city12000_nearest:인얼스커피",
+  "reasons": [
+   "weak_method=city12000_nearest:인얼스커피"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "27194070",
+    "name": "인얼스커피 커넥트현대 부산점",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": null,
+    "address": "부산 동구 범일동 62-5",
+    "dist_m": 4532
+   },
+   {
+    "kakao_place_id": "27194070",
+    "name": "인얼스커피 커넥트현대 부산점",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": null,
+    "address": "부산 동구 범일동 62-5",
+    "dist_m": 4532
+   },
+   {
+    "kakao_place_id": "2121510203",
+    "name": "인얼스커피",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "부산 해운대구 대천로 225",
+    "address": "부산 해운대구 좌동 1319",
+    "dist_m": 9658
+   },
+   {
+    "kakao_place_id": "2121510203",
+    "name": "인얼스커피",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "부산 해운대구 대천로 225",
+    "address": "부산 해운대구 좌동 1319",
+    "dist_m": 9658
+   },
+   {
+    "kakao_place_id": "812137374",
+    "name": "인얼스커피",
+    "category": "음식점 > 카페",
+    "road_address": "부산 해운대구 송정광어골로 41",
+    "address": "부산 해운대구 송정동 436-4",
+    "dist_m": 11064
+   }
+  ]
+ },
+ {
+  "search_name": "마즈도 기장",
+  "names": [
+   "마즈도"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산 기장군"
+  ],
+  "posts": [
+   "DQ8FrSejZAT"
+  ],
+  "picked": {
+   "kakao_place_id": "2106915020",
+   "name": "비상주사무실 공유오피스 비즈더마즈 부산 금정점",
+   "category": "서비스,산업 > 전문대행 > 공간대여 > 공유오피스",
+   "road_address": "부산 금정구 금강로 395",
+   "address": "부산 금정구 구서동 471-24"
+  },
+  "method": "city12000_unique:마즈도",
+  "reasons": [
+   "weak_method=city12000_unique:마즈도"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "2106915020",
+    "name": "비상주사무실 공유오피스 비즈더마즈 부산 금정점",
+    "category": "서비스,산업 > 전문대행 > 공간대여 > 공유오피스",
+    "road_address": "부산 금정구 금강로 395",
+    "address": "부산 금정구 구서동 471-24",
+    "dist_m": 7159
+   }
+  ]
+ },
+ {
+  "search_name": "미광",
+  "names": [
+   "미광"
+  ],
+  "addresses": [],
+  "hints": [
+   "금정구 장전동"
+  ],
+  "posts": [
+   "DScHGlgDfRu"
+  ],
+  "picked": {
+   "kakao_place_id": "20557888",
+   "name": "미광헤어",
+   "category": "가정,생활 > 미용 > 미용실",
+   "road_address": "부산 연제구 아시아드대로46번길 12",
+   "address": "부산 연제구 거제동 918-2"
+  },
+  "method": "city12000_nearest:미광",
+  "reasons": [
+   "weak_method=city12000_nearest:미광"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1541377846",
+    "name": "아이스펙안경",
+    "category": "가정,생활 > 패션 > 패션잡화점 > 안경,렌즈",
+    "road_address": "부산 연제구 연수로 130",
+    "address": "부산 연제구 연산동 2352",
+    "dist_m": 954
+   },
+   {
+    "kakao_place_id": "20557888",
+    "name": "미광헤어",
+    "category": "가정,생활 > 미용 > 미용실",
+    "road_address": "부산 연제구 아시아드대로46번길 12",
+    "address": "부산 연제구 거제동 918-2",
+    "dist_m": 1189
+   },
+   {
+    "kakao_place_id": "13560636",
+    "name": "미광버티칼",
+    "category": "서비스,산업 > 건설,건축 > 인테리어",
+    "road_address": "부산 부산진구 동평로 343",
+    "address": "부산 부산진구 양정동 509-29",
+    "dist_m": 1283
+   },
+   {
+    "kakao_place_id": "1312007978",
+    "name": "미광수도종합상사",
+    "category": "서비스,산업 > 건설,건축 > 시공업체 > 배관,누수시공",
+    "road_address": "부산 부산진구 동성로118번길 30",
+    "address": "부산 부산진구 전포동 175-27",
+    "dist_m": 2185
+   },
+   {
+    "kakao_place_id": "1208302711",
+    "name": "미광옷수선",
+    "category": "가정,생활 > 패션 > 의류수선",
+    "road_address": "부산 동래구 여고로113번길 45",
+    "address": "부산 동래구 사직동 148-13",
+    "dist_m": 2326
+   }
+  ]
+ },
+ {
+  "search_name": "울산문화의거리",
+  "names": [
+   "울산문화의거리"
+  ],
+  "addresses": [
+   "울산 중구 성남동 96-2"
+  ],
+  "hints": [
+   "울산 성남동"
+  ],
+  "posts": [
+   "DbsX82hEqGE"
+  ],
+  "picked": {
+   "kakao_place_id": "10536057",
+   "name": "스타모텔",
+   "category": "여행 > 숙박 > 여관,모텔",
+   "road_address": "울산 중구 문화의거리 13",
+   "address": "울산 중구 성남동 50-3"
+  },
+  "method": "addr_radius_300:울산문화의거리",
+  "reasons": [
+   "name_sim=0.00",
+   "weak_method=addr_radius_300:울산문화의거리"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1718046724",
+    "name": "네모돼지돈까스",
+    "category": "음식점 > 일식 > 돈까스,우동",
+    "road_address": "울산 중구 문화의거리 5",
+    "address": "울산 중구 성남동 11-3",
+    "dist_m": 47465
+   },
+   {
+    "kakao_place_id": "1609705045",
+    "name": "한국공인금거래소 울산중구지점",
+    "category": "가정,생활 > 패션 > 보석,귀금속 > 한국공인금거래소",
+    "road_address": "울산 중구 문화의거리 6",
+    "address": "울산 중구 옥교동 262-4",
+    "dist_m": 47472
+   },
+   {
+    "kakao_place_id": "27134618",
+    "name": "칼질",
+    "category": "음식점 > 양식 > 스테이크,립",
+    "road_address": "울산 중구 문화의거리 6",
+    "address": "울산 중구 옥교동 262-2",
+    "dist_m": 47477
+   },
+   {
+    "kakao_place_id": "9780476",
+    "name": "로얄앵커",
+    "category": "음식점 > 술집 > 칵테일바",
+    "road_address": "울산 중구 문화의거리 9",
+    "address": "울산 중구 성남동 10",
+    "dist_m": 47479
+   },
+   {
+    "kakao_place_id": "2114622497",
+    "name": "현대세공 성남점",
+    "category": "가정,생활 > 패션 > 보석,귀금속",
+    "road_address": "울산 중구 문화의거리 9",
+    "address": "울산 중구 성남동 10",
+    "dist_m": 47480
+   }
+  ]
+ },
+ {
+  "search_name": "PUSIL 광안리",
+  "names": [
+   "PUSIL 광안리"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산 수영구"
+  ],
+  "posts": [
+   "DQ8FrSejZAT"
+  ],
+  "picked": {
+   "kakao_place_id": "1860254749",
+   "name": "푸실",
+   "category": "음식점 > 양식 > 이탈리안",
+   "road_address": "부산 수영구 광남로 43",
+   "address": "부산 수영구 남천동 28-22"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "name_sim=0.00",
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1860254749",
+    "name": "푸실",
+    "category": "음식점 > 양식 > 이탈리안",
+    "road_address": "부산 수영구 광남로 43",
+    "address": "부산 수영구 남천동 28-22",
+    "dist_m": 4909
+   }
+  ]
+ },
+ {
+  "search_name": "계주 숯불닭갈비 사상",
+  "names": [
+   "계주 숯불닭갈비"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산 사상구"
+  ],
+  "posts": [
+   "DQ8FrSejZAT"
+  ],
+  "picked": {
+   "kakao_place_id": "1243888288",
+   "name": "계주숯불닭갈비 서면직영점",
+   "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+   "road_address": "부산 부산진구 동천로95번길 18",
+   "address": "부산 부산진구 부전동 152-5"
+  },
+  "method": "city12000_nearest:계주 숯불닭갈비",
+  "reasons": [
+   "weak_method=city12000_nearest:계주 숯불닭갈비"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1243888288",
+    "name": "계주숯불닭갈비 서면직영점",
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+    "road_address": "부산 부산진구 동천로95번길 18",
+    "address": "부산 부산진구 부전동 152-5",
+    "dist_m": 2805
+   },
+   {
+    "kakao_place_id": "1243888288",
+    "name": "계주숯불닭갈비 서면직영점",
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+    "road_address": "부산 부산진구 동천로95번길 18",
+    "address": "부산 부산진구 부전동 152-5",
+    "dist_m": 2805
+   },
+   {
+    "kakao_place_id": "1501179194",
+    "name": "계주숯불닭갈비",
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+    "road_address": "부산 사상구 사상로224번길 16",
+    "address": "부산 사상구 괘법동 273-1",
+    "dist_m": 8464
+   },
+   {
+    "kakao_place_id": "1501179194",
+    "name": "계주숯불닭갈비",
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+    "road_address": "부산 사상구 사상로224번길 16",
+    "address": "부산 사상구 괘법동 273-1",
+    "dist_m": 8464
+   }
+  ]
+ },
+ {
+  "search_name": "얼크니손칼국수 기장",
+  "names": [
+   "얼크니손칼국수"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산 기장군"
+  ],
+  "posts": [
+   "DQ8FrSejZAT"
+  ],
+  "picked": {
+   "kakao_place_id": "654372788",
+   "name": "얼크니손칼국수 주차장",
+   "category": "교통,수송 > 교통시설 > 주차장",
+   "road_address": "부산 금정구 금강로 752",
+   "address": "부산 금정구 청룡동 32-18"
+  },
+  "method": "city12000_nearest:얼크니손칼국수",
+  "reasons": [
+   "weak_method=city12000_nearest:얼크니손칼국수"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "783619330",
+    "name": "얼크니샤브손칼국수",
+    "category": "음식점 > 한식 > 국수 > 칼국수",
+    "road_address": "부산 동래구 중앙대로1367번길 32-20",
+    "address": "부산 동래구 온천동 750-110",
+    "dist_m": 3448
+   },
+   {
+    "kakao_place_id": "654372788",
+    "name": "얼크니손칼국수 주차장",
+    "category": "교통,수송 > 교통시설 > 주차장",
+    "road_address": "부산 금정구 금강로 752",
+    "address": "부산 금정구 청룡동 32-18",
+    "dist_m": 10643
+   },
+   {
+    "kakao_place_id": "1589786478",
+    "name": "얼크니손칼국수",
+    "category": "음식점 > 한식 > 국수 > 칼국수",
+    "road_address": "부산 금정구 금강로 752",
+    "address": "부산 금정구 청룡동 32-18",
+    "dist_m": 10643
+   },
+   {
+    "kakao_place_id": "1362181883",
+    "name": "얼크니손칼국수 주차장",
+    "category": "교통,수송 > 교통시설 > 주차장",
+    "road_address": null,
+    "address": "부산 기장군 기장읍 교리 25-1",
+    "dist_m": 15350
+   },
+   {
+    "kakao_place_id": "9903563",
+    "name": "얼크니손칼국수 기장",
+    "category": "음식점 > 한식",
+    "road_address": "부산 기장군 기장읍 차성로417번길 22",
+    "address": "부산 기장군 기장읍 교리 25-1",
+    "dist_m": 15359
+   }
+  ]
+ },
+ {
+  "search_name": "고옥 광안리",
+  "names": [
+   "고옥"
+  ],
+  "addresses": [],
+  "hints": [
+   "부산 수영구"
+  ],
+  "posts": [
+   "DQ8FrSejZAT"
+  ],
+  "picked": {
+   "kakao_place_id": "15206679",
+   "name": "고옥",
+   "category": "음식점 > 일식 > 일식집",
+   "road_address": "부산 수영구 광남로 6",
+   "address": "부산 수영구 남천동 12-8"
+  },
+  "method": "city12000_nearest:고옥",
+  "reasons": [
+   "weak_method=city12000_nearest:고옥"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "258568631",
+    "name": "동화고옥 부산BIFCII스퀘어가든점",
+    "category": "음식점 > 한식",
+    "road_address": "부산 남구 남동천로 128",
+    "address": "부산 남구 문현동 1226",
+    "dist_m": 3642
+   },
+   {
+    "kakao_place_id": "1164931610",
+    "name": "연하고옥",
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "road_address": "부산 수영구 민락로 16",
+    "address": "부산 수영구 민락동 172-36",
+    "dist_m": 4962
+   },
+   {
+    "kakao_place_id": "1164931610",
+    "name": "연하고옥",
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "road_address": "부산 수영구 민락로 16",
+    "address": "부산 수영구 민락동 172-36",
+    "dist_m": 4962
+   },
+   {
+    "kakao_place_id": "15206679",
+    "name": "고옥",
+    "category": "음식점 > 일식 > 일식집",
+    "road_address": "부산 수영구 광남로 6",
+    "address": "부산 수영구 남천동 12-8",
+    "dist_m": 5066
+   },
+   {
+    "kakao_place_id": "15206679",
+    "name": "고옥",
+    "category": "음식점 > 일식 > 일식집",
+    "road_address": "부산 수영구 광남로 6",
+    "address": "부산 수영구 남천동 12-8",
+    "dist_m": 5066
+   }
+  ]
+ },
+ {
+  "search_name": "베르",
+  "names": [
+   "베르"
+  ],
+  "addresses": [
+   "동래구 명륜동 672-23"
+  ],
+  "hints": [
+   "동래 명륜동"
+  ],
+  "posts": [
+   "DYjeylwEpUA"
+  ],
+  "picked": {
+   "kakao_place_id": "1853942946",
+   "name": "베르",
+   "category": "문화,예술 > 미술,공예 > 수예,자수",
+   "road_address": "부산 부산진구 서전로47번길 39",
+   "address": "부산 부산진구 전포동 652"
+  },
+  "method": "city12000_nearest:베르",
+  "reasons": [
+   "weak_method=city12000_nearest:베르"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1853942946",
+    "name": "베르",
+    "category": "문화,예술 > 미술,공예 > 수예,자수",
+    "road_address": "부산 부산진구 서전로47번길 39",
+    "address": "부산 부산진구 전포동 652",
+    "dist_m": 2434
+   },
+   {
+    "kakao_place_id": "619826587",
+    "name": "하우스오브베르",
+    "category": "문화,예술 > 문화시설 > 공연장,연극극장",
+    "road_address": "부산 수영구 광남로 14",
+    "address": "부산 수영구 남천동 11-16",
+    "dist_m": 5046
+   },
+   {
+    "kakao_place_id": "1082033984",
+    "name": "베르",
+    "category": "음식점 > 간식 > 초콜릿",
+    "road_address": "부산 북구 의성로77번길 19",
+    "address": "부산 북구 덕천동 321-14",
+    "dist_m": 7015
+   },
+   {
+    "kakao_place_id": "1082033984",
+    "name": "베르",
+    "category": "음식점 > 간식 > 초콜릿",
+    "road_address": "부산 북구 의성로77번길 19",
+    "address": "부산 북구 덕천동 321-14",
+    "dist_m": 7015
+   },
+   {
+    "kakao_place_id": "1415989037",
+    "name": "베르",
+    "category": "문화,예술 > 영화,영상 > 영상제작,배급",
+    "road_address": "부산 동구 중앙대로 270",
+    "address": "부산 동구 초량동 1169-3",
+    "dist_m": 7200
+   }
+  ]
+ }
+]

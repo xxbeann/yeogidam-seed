@@ -1,0 +1,13 @@
+{
+ "round_id": "01-shared",
+ "label": "부산 1차: 실사용자 공유 이력 3개 계정 백필(12개월)",
+ "suffix": "_01",
+ "collected_at": "2026-09-22",
+ "loaded_at": "2026-09-22",
+ "accounts": [
+  "all.about.busan",
+  "ahni_busan",
+  "yunddo_muk"
+ ],
+ "kind": "backfill"
+}

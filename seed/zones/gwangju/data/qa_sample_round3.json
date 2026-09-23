@@ -1,0 +1,2059 @@
+[
+ {
+  "chunk": 0,
+  "code": "DdV_RKbmcXt",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "수수미학",
+    "address_raw": "광주 광산구 왕버들로252번길 10"
+   }
+  ]
+ },
+ {
+  "chunk": 0,
+  "code": "DVxDAFFiS7B",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": []
+ },
+ {
+  "chunk": 0,
+  "code": "DaANYtuhKXG",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "산우옥 광주송정역 본점",
+    "address_raw": "광주 광산구 상도산길 82 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 0,
+  "code": "DakG3E5mIyp",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": []
+ },
+ {
+  "chunk": 1,
+  "code": "DcK1exPmKxe",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": []
+ },
+ {
+  "chunk": 1,
+  "code": "DcfrF6xBk_u",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": []
+ },
+ {
+  "chunk": 1,
+  "code": "DcfbnuDmFNH",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": []
+ },
+ {
+  "chunk": 1,
+  "code": "DdiCbIMjONz",
+  "verdict": "minor",
+  "issues": [
+   "누락: 선운사, 학원농장(고창 관광지, 캡션에 명시됐으나 상하농원과 석정온천휴스파만 뽑음, 카테고리 경계)"
+  ],
+  "correct_places": [
+   {
+    "search_name": "선운사",
+    "address_raw": null
+   },
+   {
+    "search_name": "학원농장",
+    "address_raw": null
+   },
+   {
+    "search_name": "상하농원",
+    "address_raw": null
+   },
+   {
+    "search_name": "석정온천휴스파",
+    "address_raw": null
+   }
+  ]
+ },
+ {
+  "chunk": 2,
+  "code": "DPTmbTOCWg8",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "해남집 첨단점",
+    "address_raw": "광주 광산구 임방울대로801번길 32"
+   }
+  ]
+ },
+ {
+  "chunk": 2,
+  "code": "DPh-HfKCcwu",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "미공간 한정식",
+    "address_raw": "광주 북구 동문대로100번길 21"
+   }
+  ]
+ },
+ {
+  "chunk": 2,
+  "code": "DQWc3AUiWDN",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": []
+ },
+ {
+  "chunk": 2,
+  "code": "DSbe6hcEwR5",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "정류장",
+    "address_raw": "광주 서구 계수로59번길 4-22"
+   }
+  ]
+ },
+ {
+  "chunk": 3,
+  "code": "DTjlmXzk1EY",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "소코아",
+    "address_raw": "광주 동구 동계천로 123"
+   }
+  ]
+ },
+ {
+  "chunk": 3,
+  "code": "DTtpiNzky6P",
+  "verdict": "minor",
+  "issues": [
+   "오기: search_name '유소바 수완지구점'(캡션 표기는 '수완점', 카카오는 주소로 '유소바 수완점' 확정됨)"
+  ],
+  "correct_places": [
+   {
+    "search_name": "유소바 수완점",
+    "address_raw": "광주 광산구 수완로48번길 41-2"
+   },
+   {
+    "search_name": "유소바 양림본점",
+    "address_raw": null
+   }
+  ]
+ },
+ {
+  "chunk": 3,
+  "code": "DUIMl1QE-qm",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "방축마을",
+    "address_raw": "광주 동구 장동로 23-49"
+   }
+  ]
+ },
+ {
+  "chunk": 3,
+  "code": "DW_cbBiiZgx",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "자유떡상",
+    "address_raw": "전남 목포시 산정동 1383"
+   }
+  ]
+ },
+ {
+  "chunk": 4,
+  "code": "DX_SRVsJg5E",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "순천황소곱창",
+    "address_raw": "광주 북구 문흥동 1010-2"
+   }
+  ]
+ },
+ {
+  "chunk": 4,
+  "code": "DYi0JASpoba",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "손의손쭈꾸미",
+    "address_raw": "광주 광산구 수완로52번길 42"
+   }
+  ]
+ },
+ {
+  "chunk": 4,
+  "code": "DZod3MTpWmV",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "해담사진관",
+    "address_raw": "광주 북구 용봉로 5, 2층"
+   }
+  ]
+ },
+ {
+  "chunk": 4,
+  "code": "DaCyHcFpKw2",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "포치볼 팝업",
+    "address_raw": "광주신세계백화점 지하 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 5,
+  "code": "DcUpSv5paSr",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "네모네쫀득감자 팝업",
+    "address_raw": "광주 롯데백화점"
+   }
+  ]
+ },
+ {
+  "chunk": 5,
+  "code": "DdiBAqvpFCa",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "득량집",
+    "address_raw": "광주 광산구 수완동 1273"
+   }
+  ]
+ },
+ {
+  "chunk": 5,
+  "code": "DPTVtzIj_Bu",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "오자미해물포차",
+    "address_raw": "광주 서구 상무민주로5번길 16"
+   }
+  ]
+ },
+ {
+  "chunk": 5,
+  "code": "DPxrNCEDyJN",
+  "verdict": "minor",
+  "issues": [
+   "relevant 경계: 창고형 약국 매장(주소 있는 실물 공간)을 대상 아님으로 제외, 다른 청크는 소품샵과 빈티지샵, 명품샵을 포함해 기준이 엇갈림"
+  ],
+  "correct_places": [
+   {
+    "search_name": "메가스토어",
+    "address_raw": "광주광역시 광산구 장신로147번길 6-11 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 6,
+  "code": "DQT3rZQDzxB",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "꾀꾀로 전대후문점",
+    "address_raw": "광주 북구 우치로110번길 43"
+   }
+  ]
+ },
+ {
+  "chunk": 6,
+  "code": "DQdN4kVD24m",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "하이퍼스탠다드커피랩",
+    "address_raw": "광주 북구 첨단연신로 88 2층 201~204호"
+   }
+  ]
+ },
+ {
+  "chunk": 6,
+  "code": "DQqGPjNDxwn",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "매운돼지등갈비찜",
+    "address_raw": "광주 남구 군분로 163"
+   }
+  ]
+ },
+ {
+  "chunk": 6,
+  "code": "DRoGswSk848",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "모찌대왕 팝업",
+    "address_raw": "신세계백화점 지하 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 7,
+  "code": "DTo8it4j21u",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "온새미로",
+    "address_raw": "광주 북구 서방로63번길 31"
+   }
+  ]
+ },
+ {
+  "chunk": 7,
+  "code": "DT4jAcYD-Fy",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "트루와지엠",
+    "address_raw": "전남 담양군 수북면 동상길 78 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 7,
+  "code": "DVGQ2fZj401",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "대복전",
+    "address_raw": "광주광역시 광산구 수완로 26 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 7,
+  "code": "DVOALspD6Bd",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "이은낙지",
+    "address_raw": "광주 광산구 첨단중앙로152번길 81-15 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 8,
+  "code": "DX8rInZOw3G",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": null,
+    "address_raw": "광주 동구 동명로14번길 14"
+   }
+  ]
+ },
+ {
+  "chunk": 8,
+  "code": "DYbKfnzv6WO",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "머무른하우스",
+    "address_raw": "전남 담양군 창평면 창평로 577-1 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 8,
+  "code": "DYkEYY5vnA4",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "동천떡집",
+    "address_raw": "광주광역시 남구 군분로 11 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 8,
+  "code": "DZZqnTAvq-l",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "88소곱탄 운암점",
+    "address_raw": "광주 북구 대자로 20 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 9,
+  "code": "Dackv-zPOAX",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "연남희나리 염주직영점",
+    "address_raw": "전남광주통합특별시 서구 염화로65번길 4-15"
+   }
+  ]
+ },
+ {
+  "chunk": 9,
+  "code": "DakDK2MvmTc",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "쉿비밀보장",
+    "address_raw": "전남광주 동구 동명로14번길 20 2층"
+   }
+  ]
+ },
+ {
+  "chunk": 9,
+  "code": "DbVlrgjvxBH",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "소문난대왕짬뽕",
+    "address_raw": "전남광주 광산구 첨단중앙로182번길 22"
+   }
+  ]
+ },
+ {
+  "chunk": 9,
+  "code": "Db2rEKlvGeZ",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "우트롱",
+    "address_raw": "전남광주 서구 운천로 261 어반피크 상무 2층"
+   }
+  ]
+ },
+ {
+  "chunk": 10,
+  "code": "Dcf_knCPGyL",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "네이비소셜클럽",
+    "address_raw": "전남광주통합특별시 동구 동계로10번길 6"
+   }
+  ]
+ },
+ {
+  "chunk": 10,
+  "code": "DcdxAqBvdI1",
+  "verdict": "major",
+  "issues": [
+   "오기: search_name '호재(동명동카페)'에 캡션에 없는 수식어를 붙임, 카카오 검색 0건으로 미확정(REV) 처리되어 장소가 시드에서 빠질 위험"
+  ],
+  "correct_places": [
+   {
+    "search_name": "호재",
+    "address_raw": "전남광주 동구 동명로67번길 22-49"
+   }
+  ]
+ },
+ {
+  "chunk": 10,
+  "code": "DQ_ac3ljcvT",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": []
+ },
+ {
+  "chunk": 10,
+  "code": "DSSIihBEy-S",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": []
+ },
+ {
+  "chunk": 11,
+  "code": "DUIT5pfGM9a",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": []
+ },
+ {
+  "chunk": 11,
+  "code": "DUnQK7Tld1T",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "스마일플라워",
+    "address_raw": "광주 서구 쌍촌동 265"
+   }
+  ]
+ },
+ {
+  "chunk": 11,
+  "code": "DUprdeSAUnz",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "패밀리랜드",
+    "address_raw": "광주 북구 생용동 산127-2"
+   },
+   {
+    "search_name": "양산호수공원",
+    "address_raw": "광주 북구 양산동 288-3"
+   },
+   {
+    "search_name": "운천저수지",
+    "address_raw": "광주 서구 쌍촌동"
+   },
+   {
+    "search_name": "쌍암공원",
+    "address_raw": "광주 광산구 쌍암동 653-1"
+   },
+   {
+    "search_name": "조선대학교",
+    "address_raw": "광주 동구 조선대길 146"
+   },
+   {
+    "search_name": "중외공원",
+    "address_raw": "광주 북구 운암동 164"
+   },
+   {
+    "search_name": "광주천",
+    "address_raw": "광주 서구 쌍촌동 914-1"
+   }
+  ]
+ },
+ {
+  "chunk": 11,
+  "code": "DVxFAh9CQFe",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "신스글램핑",
+    "address_raw": "고흥군 과역면 고흥로 3172-11 신스글램핑"
+   }
+  ]
+ },
+ {
+  "chunk": 12,
+  "code": "DZ9h_AoFX0t",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "꾸메상점",
+    "address_raw": "광주 광산구 월계동 893-7"
+   }
+  ]
+ },
+ {
+  "chunk": 12,
+  "code": "Dar5cAHk-Nm",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "스테이인공간",
+    "address_raw": "담양군 담양읍 서원길 9-2"
+   }
+  ]
+ },
+ {
+  "chunk": 12,
+  "code": "Db5CacPj53-",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "월산근린공원야영장",
+    "address_raw": "전남광주 남구 월산동 100"
+   }
+  ]
+ },
+ {
+  "chunk": 12,
+  "code": "DQEYHoDksno",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "하마네아구찜 수완본점",
+    "address_raw": "광주 광산구 수완로14번길 27 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 13,
+  "code": "DTopX0uknuq",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "BLCK",
+    "address_raw": "광주 남구 백서로 50-1"
+   }
+  ]
+ },
+ {
+  "chunk": 13,
+  "code": "DVNtVz4Elwk",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "백식",
+    "address_raw": "광주 동구 동명로20번길 17-6 1층, 2층"
+   }
+  ]
+ },
+ {
+  "chunk": 13,
+  "code": "DWEF2zjkZzn",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "우디집 반지공방",
+    "address_raw": "광주 동구 장동로 53-9 3층"
+   }
+  ]
+ },
+ {
+  "chunk": 13,
+  "code": "DW0c87sEWZJ",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "온유하우스",
+    "address_raw": "광산구 평동로800번길 32-9"
+   }
+  ]
+ },
+ {
+  "chunk": 14,
+  "code": "DYzHlTwSI8v",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "본앤우 480 동명지점",
+    "address_raw": "광주 동구 동명로 49 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 14,
+  "code": "DY4SKxByEEd",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "쪽갈비대장 용봉직영점",
+    "address_raw": "광주 북구 용봉택지로 94 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 14,
+  "code": "DaNMfQGScqP",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "AMPM",
+    "address_raw": "광주 광산구 수완로52번길 46-5 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 14,
+  "code": "DaxSbIjyznF",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "똔꼬집 나주혁신점",
+    "address_raw": "전남광주 나주시 문화로 230 202호"
+   }
+  ]
+ },
+ {
+  "chunk": 15,
+  "code": "DdgH2fUyC5O",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "25시 소문난오돌뼈",
+    "address_raw": "광주 서구 금화로85번길 16-7 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 15,
+  "code": "DdgUHjpn5Dp",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": []
+ },
+ {
+  "chunk": 15,
+  "code": "DQqtPf_iJ-n",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "월드드림랜드",
+    "address_raw": "광주 광산구 풍영로 83 우석빌딩"
+   }
+  ]
+ },
+ {
+  "chunk": 15,
+  "code": "DSHZ2LjjTF2",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "페이지날",
+    "address_raw": "광주 동구 장동로 1-2 1층 페이지날"
+   }
+  ]
+ },
+ {
+  "chunk": 16,
+  "code": "DZ_hPHun3tn",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "추억의골목",
+    "address_raw": "전남 담양군 금성면 금성산성길 282-6"
+   }
+  ]
+ },
+ {
+  "chunk": 16,
+  "code": "Ddd5W7yzZi5",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "어화담 효천지구",
+    "address_raw": "전남광주 남구 임암동 698"
+   }
+  ]
+ },
+ {
+  "chunk": 16,
+  "code": "DO7UMDECMZ-",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "동명동 연꽃",
+    "address_raw": "광주 동구 장동 12-1"
+   }
+  ]
+ },
+ {
+  "chunk": 16,
+  "code": "DPP1aPogV0V",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "뭉텅 상무점",
+    "address_raw": "광주 서구 시청로60번길 17-9 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 17,
+  "code": "DT41_NRga6v",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "동명동 이츠키",
+    "address_raw": "광주 동구 동명로 11 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 17,
+  "code": "DUj1_Hzgb77",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "기웃",
+    "address_raw": "광주 동구 장동로 13-3 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 17,
+  "code": "DVii66oAuQM",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "보브바디케어",
+    "address_raw": "광주 광산구 흑석동 686-1"
+   }
+  ]
+ },
+ {
+  "chunk": 17,
+  "code": "DWYhZn5gtK8",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "레파스베이커스 송정점",
+    "address_raw": "광주 광산구 용보로51번길 23"
+   }
+  ]
+ },
+ {
+  "chunk": 18,
+  "code": "DZSUE7Uiks4",
+  "verdict": "minor",
+  "issues": [
+   "상호 불확실: 해시태그 '#연제곱창볶음'을 상호로 채택했으나 캡션에 상호 명시 없음, confidence high 부적절(medium 이하 또는 needs_media 권장)"
+  ],
+  "correct_places": [
+   {
+    "search_name": "연제곱창볶음(추정)",
+    "address_raw": "광주 북구 양일로 85"
+   }
+  ]
+ },
+ {
+  "chunk": 18,
+  "code": "DaRIrULT8im",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "오지상 치즈케이크 팝업(롯데마트 월드컵점)",
+    "address_raw": "광주광역시 서구 금화로 240 롯데마트 월드컵점"
+   }
+  ]
+ },
+ {
+  "chunk": 18,
+  "code": "DPEdi1IkbE0",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "디어문",
+    "address_raw": "광주 서구 화정동 833-14"
+   }
+  ]
+ },
+ {
+  "chunk": 18,
+  "code": "DPK347qAbAH",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "올드스쿨하우스",
+    "address_raw": "광주 남구 봉선동 1021-17"
+   }
+  ]
+ },
+ {
+  "chunk": 19,
+  "code": "DQTiKQMEZ77",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "놋포숯불가든",
+    "address_raw": "광주 광산구 우산동 1586-21"
+   }
+  ]
+ },
+ {
+  "chunk": 19,
+  "code": "DQ6NT9fkWQ2",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "남촌황소곱창",
+    "address_raw": "광주 북구 용봉택지로 87 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 19,
+  "code": "DSFcsDlgTTW",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "칠성가",
+    "address_raw": "광주 서구 치평동 1233-1"
+   }
+  ]
+ },
+ {
+  "chunk": 19,
+  "code": "DUr0xeJkSsy",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "굿모닝토스트",
+    "address_raw": "화정동 334-123"
+   }
+  ]
+ },
+ {
+  "chunk": 20,
+  "code": "DX5dCiRhZ1y",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": null,
+    "address_raw": "광주 북구 북동 50-1"
+   }
+  ]
+ },
+ {
+  "chunk": 20,
+  "code": "DZG2nIlhylj",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "동천떡집",
+    "address_raw": "광주 남구 주월동 974-207"
+   }
+  ]
+ },
+ {
+  "chunk": 20,
+  "code": "DZd4kNyhA9R",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "태화오리탕",
+    "address_raw": "광주 북구 유동 103-33"
+   }
+  ]
+ },
+ {
+  "chunk": 20,
+  "code": "DZtbdNKB2Vx",
+  "verdict": "minor",
+  "issues": [
+   "누락: 관산식당 화정동 지점(해시태그 #화정동관신칡냉면, 부수 언급, 주소 없음)"
+  ],
+  "correct_places": [
+   {
+    "search_name": "관산식당",
+    "address_raw": "전남 고흥군 고흥읍 남계리 223-4"
+   },
+   {
+    "search_name": "관산칡냉면 화정동",
+    "address_raw": null
+   }
+  ]
+ },
+ {
+  "chunk": 21,
+  "code": "DaASrZwRyYN",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "마일드스탠다드",
+    "address_raw": "광주 동구 동명동 68-8"
+   }
+  ]
+ },
+ {
+  "chunk": 21,
+  "code": "DaRb4J8h261",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "진월동 영광분식",
+    "address_raw": "광주 남구 진월동 274-4"
+   }
+  ]
+ },
+ {
+  "chunk": 21,
+  "code": "Da_9NmFRPy2",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "들꽃숲",
+    "address_raw": "전남광주 담양군 봉산면 양지리 126-2"
+   }
+  ]
+ },
+ {
+  "chunk": 21,
+  "code": "DbKHrBfB2WK",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "앵치커피",
+    "address_raw": "전남광주 동구 산수동 488-9"
+   }
+  ]
+ },
+ {
+  "chunk": 22,
+  "code": "DQJcqNXEdDd",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "오자미해물포차 동명점",
+    "address_raw": "광주 동구 제봉로138번길 8-1 1층 오자미해물포차 동명점"
+   }
+  ]
+ },
+ {
+  "chunk": 22,
+  "code": "DRY6_vpEWg4",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "우성오리탕",
+    "address_raw": "광주 서구 풍금로 25 (풍암2지구) 우성오리탕"
+   }
+  ]
+ },
+ {
+  "chunk": 22,
+  "code": "DShlUPckkC3",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "태화옥",
+    "address_raw": "광주 서구 상무대로868번길 17-25 1층 태화옥"
+   }
+  ]
+ },
+ {
+  "chunk": 22,
+  "code": "DS7pzwbj_Sb",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": []
+ },
+ {
+  "chunk": 23,
+  "code": "DUCobKiEQez",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "오지당",
+    "address_raw": "광주 광산구 첨단내촌로35번길 26-8 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 23,
+  "code": "DUK6BvRkaVd",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "쌍촌미나리곱창",
+    "address_raw": "광주 서구 상무민주로76번길 25 쌍촌미나리곱창"
+   }
+  ]
+ },
+ {
+  "chunk": 23,
+  "code": "DUiJa3MkfYX",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "쌍촌미나리곱창",
+    "address_raw": "광주 서구 상무민주로76번길 25 쌍촌미나리곱창"
+   }
+  ]
+ },
+ {
+  "chunk": 23,
+  "code": "DVcfeARkpoT",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "지산골",
+    "address_raw": "광주 동구 지호로 98 1층 지산골"
+   }
+  ]
+ },
+ {
+  "chunk": 24,
+  "code": "DWOW5w4EW82",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "심야식당진테츠",
+    "address_raw": "광주 남구 광복마을6길 8 1층 심야식당진테츠"
+   }
+  ]
+ },
+ {
+  "chunk": 24,
+  "code": "DWyU9TPSqSN",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "진심장어참숯구이",
+    "address_raw": "광주 광산구 운남동 525-7 진심장어참숯구이"
+   }
+  ]
+ },
+ {
+  "chunk": 24,
+  "code": "DX5mhe2yd4k",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "뚜껑생고기",
+    "address_raw": "광주 서구 월드컵4강로116번길 3"
+   }
+  ]
+ },
+ {
+  "chunk": 24,
+  "code": "DYn_MJXyfsq",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "돈카츠인정",
+    "address_raw": "광주 광산구 앰코로, 첨단 메가박스 1층 돈카츠인정"
+   }
+  ]
+ },
+ {
+  "chunk": 25,
+  "code": "DZmp5Hsh3iL",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "김태주선산곱창",
+    "address_raw": "광주 북구 저불로 73 김태주선산곱창"
+   }
+  ]
+ },
+ {
+  "chunk": 25,
+  "code": "DaKdSfQMC4F",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "첨단공원국밥 동명직영점",
+    "address_raw": "광주 동구 제봉로110번길 7 1층 첨단공원국밥 동명직영점"
+   }
+  ]
+ },
+ {
+  "chunk": 25,
+  "code": "DakEhS1B-m2",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "판다양꼬치",
+    "address_raw": "광주 광산구 임방울대로826번길 30 103,104호 판다양꼬치"
+   }
+  ]
+ },
+ {
+  "chunk": 25,
+  "code": "DapT8AjOueB",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "장어명가",
+    "address_raw": "전남 담양군 담양읍 죽향대로 1175 장어명가"
+   }
+  ]
+ },
+ {
+  "chunk": 26,
+  "code": "Db4PJS1Tatl",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "강진한우",
+    "address_raw": "전남광주 서구 운천로 223 1층 강진한우"
+   }
+  ]
+ },
+ {
+  "chunk": 26,
+  "code": "DcKW-1WT5S5",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "키리샤브",
+    "address_raw": "광주 동구 충장로안길 5-2 키리샤브"
+   }
+  ]
+ },
+ {
+  "chunk": 26,
+  "code": "Dc0Dq2IPhn3",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "해탄",
+    "address_raw": "전남광주통합특별시 나주시 상야1길 7 해탄"
+   }
+  ]
+ },
+ {
+  "chunk": 26,
+  "code": "DO5ZY6SDz-4",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "서창감성조망대",
+    "address_raw": "서구 서창동 1044-17"
+   }
+  ]
+ },
+ {
+  "chunk": 27,
+  "code": "DQGov0Zkqer",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "지은초밥 푸른길점",
+    "address_raw": "동구 계림동 549-14"
+   }
+  ]
+ },
+ {
+  "chunk": 27,
+  "code": "DQL5r5zj-02",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "샤브올데이",
+    "address_raw": "남구 진월동 299-3"
+   }
+  ]
+ },
+ {
+  "chunk": 27,
+  "code": "DQgO8cxj04F",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "언노운웨이브",
+    "address_raw": "남구 백운동 635-20"
+   }
+  ]
+ },
+ {
+  "chunk": 27,
+  "code": "DSEvnIaj98r",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "담빛파인대패삼겹살",
+    "address_raw": "전남 담양군 수북면 용구동2길 33-8 주4동"
+   }
+  ]
+ },
+ {
+  "chunk": 28,
+  "code": "DS1tbWSj4Om",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "민돈이네",
+    "address_raw": "북구 용봉동 1358-6"
+   }
+  ]
+ },
+ {
+  "chunk": 28,
+  "code": "DS1HA6nkxt3",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "뼈칼집",
+    "address_raw": "북구 용봉동 1389-6"
+   }
+  ]
+ },
+ {
+  "chunk": 28,
+  "code": "DS_-MVTj-EN",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "대화의온도",
+    "address_raw": "동구 장동 60-10"
+   }
+  ]
+ },
+ {
+  "chunk": 28,
+  "code": "DTwVGYBkzPk",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "목하식당",
+    "address_raw": "동구 동명동 200-155"
+   }
+  ]
+ },
+ {
+  "chunk": 29,
+  "code": "DWDX3baj_2C",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "밀물",
+    "address_raw": "동구 동명동 141-9"
+   }
+  ]
+ },
+ {
+  "chunk": 29,
+  "code": "DX3Ait2TVrz",
+  "verdict": "minor",
+  "issues": [
+   "relevant 경계: 기간 행사로 제외했으나 상시 시설인 나로우주센터 우주과학관이 장소로 명시됨"
+  ],
+  "correct_places": [
+   {
+    "search_name": "나로우주센터 우주과학관",
+    "address_raw": null
+   }
+  ]
+ },
+ {
+  "chunk": 29,
+  "code": "DX8NaRuTC8I",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "문어랑",
+    "address_raw": "광주 광산구 신가동 961-3"
+   }
+  ]
+ },
+ {
+  "chunk": 29,
+  "code": "DYodQ9RTMXY",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "태산식육식당",
+    "address_raw": "광주 동구 계림동 521-11"
+   }
+  ]
+ },
+ {
+  "chunk": 30,
+  "code": "DamXmcNMDGE",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "라온수상레저",
+    "address_raw": "전남광주 담양군 용면 도림리 176-7"
+   }
+  ]
+ },
+ {
+  "chunk": 30,
+  "code": "DbXvsGkT1nE",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "불구멍",
+    "address_raw": "전남광주 광산구 월계동 891-3"
+   }
+  ]
+ },
+ {
+  "chunk": 30,
+  "code": "DcP_QF0pmyr",
+  "verdict": "minor",
+  "issues": [
+   "누락: 용매골항아리바베큐(바로 옆 식당, 부수 언급, 주소 없음)"
+  ],
+  "correct_places": [
+   {
+    "search_name": "담청",
+    "address_raw": "전남광주 장성군 삼계면 용매골길 46"
+   },
+   {
+    "search_name": "용매골항아리바베큐",
+    "address_raw": null
+   }
+  ]
+ },
+ {
+  "chunk": 30,
+  "code": "DdAl3H5sHGT",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "조대버거",
+    "address_raw": "전남광주 동구 지산동 503-5"
+   }
+  ]
+ },
+ {
+  "chunk": 31,
+  "code": "DdYS2AozWtf",
+  "verdict": "minor",
+  "issues": [
+   "relevant 경계: 4일 기간 박람회를 제외, 팝업(포치볼, 모찌대왕 등)은 포함하는 기준과 엇갈림, 시드 영향은 적음"
+  ],
+  "correct_places": [
+   {
+    "search_name": "2026 국제차·티푸드박람회",
+    "address_raw": "김대중컨벤션센터 C홀"
+   }
+  ]
+ },
+ {
+  "chunk": 31,
+  "code": "DQu_2tlknhI",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "밥상따로술상따로",
+    "address_raw": "광주 서구 월드컵4강로181번길 29-1"
+   }
+  ]
+ },
+ {
+  "chunk": 31,
+  "code": "DRVn347ErYK",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "소요",
+    "address_raw": "광주 동구 필문대로287번길 15-6 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 31,
+  "code": "DRlEl5zEqYA",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "리큐브에스테틱",
+    "address_raw": "광주 서구 죽봉대로 17 103C동 2층 210호~211호"
+   }
+  ]
+ },
+ {
+  "chunk": 32,
+  "code": "DSbUD1hEqT_",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "정성카츠",
+    "address_raw": "광주 서구 화정동 1330"
+   }
+  ]
+ },
+ {
+  "chunk": 32,
+  "code": "DSi3oTGkmZs",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "사거리통골뱅이",
+    "address_raw": "광주 동구 충장로4가 30-6"
+   }
+  ]
+ },
+ {
+  "chunk": 32,
+  "code": "DURl3yxjdf6",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "동명제과 롯데아울렛 광주수완점",
+    "address_raw": "광주 광산구 장덕동 1678"
+   }
+  ]
+ },
+ {
+  "chunk": 32,
+  "code": "DU1pCPNE4HH",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "방축마을 쌍촌점",
+    "address_raw": "광주 서구 상무대로876번길 19 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 33,
+  "code": "DVcVbmOlb-B",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "해송",
+    "address_raw": "광주 북구 서양로41번길 9"
+   }
+  ]
+ },
+ {
+  "chunk": 33,
+  "code": "DWsFlM-DwnA",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "더 룸",
+    "address_raw": "광주 광산구 장신로 191 1층, 더 룸"
+   }
+  ]
+ },
+ {
+  "chunk": 33,
+  "code": "DXwAMvhCkOb",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "치너스",
+    "address_raw": "광주 동구 장동로 23-6 1,2층 CHEENUS"
+   }
+  ]
+ },
+ {
+  "chunk": 33,
+  "code": "DYs1RvGE1uX",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "뭉클돈 수완지구본점",
+    "address_raw": "광주 광산구 장신로148번길 9-14"
+   }
+  ]
+ },
+ {
+  "chunk": 34,
+  "code": "DZyWxomCt3J",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "정동 광주봉선점",
+    "address_raw": "광주 남구 봉선로 151 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 34,
+  "code": "DaZszuiSXnn",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "고이비토 광주상무점",
+    "address_raw": "광주 서구 상무중앙로 10 105호"
+   }
+  ]
+ },
+ {
+  "chunk": 34,
+  "code": "DbcxK1gyyb-",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": null,
+    "address_raw": "전남 여수시 통제영5길 11 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 34,
+  "code": "DbvENUQyxWQ",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "갈비연",
+    "address_raw": null
+   }
+  ]
+ },
+ {
+  "chunk": 35,
+  "code": "DdiW9Ito-Zc",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "무뜨",
+    "address_raw": "전남광주 서구 회재로 733"
+   }
+  ]
+ },
+ {
+  "chunk": 35,
+  "code": "DdYLCIvh3UF",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "빈티지포럼 양산점",
+    "address_raw": "전남 광주 북구 연양로 28"
+   }
+  ]
+ },
+ {
+  "chunk": 35,
+  "code": "DPdnwRtEzmy",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "33년왕십리",
+    "address_raw": "광주 북구 북문대로 11"
+   }
+  ]
+ },
+ {
+  "chunk": 35,
+  "code": "DQIzckggM-J",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "바칼",
+    "address_raw": "광주 남구 봉선1로62번길3 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 36,
+  "code": "DQ1Sx6nkltu",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "철주네식육식당",
+    "address_raw": "광주 서구 상무버들로54번길 17"
+   }
+  ]
+ },
+ {
+  "chunk": 36,
+  "code": "DRRYoHfksBl",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "고향보쌈칼국수 상무본점",
+    "address_raw": "광주 서구 상무자유로 180 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 36,
+  "code": "DRn6grGEgoP",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "미식가든",
+    "address_raw": "광주 서구 풍암순환로 128번길 69-3 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 36,
+  "code": "DSE_UwnEnkY",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "리안토",
+    "address_raw": "광주 북구 설죽로217번길 37-2 1층 101호"
+   }
+  ]
+ },
+ {
+  "chunk": 37,
+  "code": "DTB--eUki8W",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "북촌가",
+    "address_raw": "광주 서구 북촌길 41 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 37,
+  "code": "DTHnfdpEhwa",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "금향갈비",
+    "address_raw": "광주 동구 중앙로272번길 4 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 37,
+  "code": "DVIbndrEgvr",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "포레스톤",
+    "address_raw": "전남 구례군 간전면 양천리 824-5"
+   }
+  ]
+ },
+ {
+  "chunk": 37,
+  "code": "DVUzqUeD2dh",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "학짬뽕",
+    "address_raw": "광주 남구 오기원길 1"
+   }
+  ]
+ },
+ {
+  "chunk": 38,
+  "code": "DV7l9efD9Nv",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "왕산식당",
+    "address_raw": "광주 서구 운천로 261 어반피크 상무 2층 235~236호"
+   }
+  ]
+ },
+ {
+  "chunk": 38,
+  "code": "DWgEiTMBfmc",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "감쪽",
+    "address_raw": "광주 북구 우치로100번길 37 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 38,
+  "code": "DWiAsCavkPR",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "도리스하우스",
+    "address_raw": null
+   },
+   {
+    "search_name": "로우쉬프트",
+    "address_raw": null
+   },
+   {
+    "search_name": "아페드셀",
+    "address_raw": null
+   },
+   {
+    "search_name": "노트커피",
+    "address_raw": null
+   },
+   {
+    "search_name": "백운몽",
+    "address_raw": null
+   },
+   {
+    "search_name": "교집합",
+    "address_raw": null
+   }
+  ]
+ },
+ {
+  "chunk": 38,
+  "code": "DXv8i8chArZ",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "삼일집 본점",
+    "address_raw": null
+   },
+   {
+    "search_name": "삼일집 상무점",
+    "address_raw": null
+   },
+   {
+    "search_name": "삼일집 동명점",
+    "address_raw": null
+   }
+  ]
+ },
+ {
+  "chunk": 39,
+  "code": "DYl94XWhRLZ",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "엔야",
+    "address_raw": "광주 서구 운천로184번길 8 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 39,
+  "code": "DY9wECyu2jk",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "유자카야",
+    "address_raw": "광주 북구 우치로228번길 42 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 39,
+  "code": "DZ85cizP1YD",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "삼미닭곰탕",
+    "address_raw": "광주 북구 밤실로167번길 1 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 39,
+  "code": "Dab4IxzBkAJ",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "본앤우480 매월본점",
+    "address_raw": "광주 서구 서광주로 31 짬뽕지존 2층 본앤우480"
+   }
+  ]
+ },
+ {
+  "chunk": 40,
+  "code": "DbwqRIezgEE",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "정희",
+    "address_raw": "전남광주 동구 동명로20번길 20 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 40,
+  "code": "Db7LCwLz1Ou",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "유씨네본가누룽지삼계탕 광주본점",
+    "address_raw": "전남광주 광산구 북문대로 561 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 40,
+  "code": "DcH2rMBTubs",
+  "verdict": "minor",
+  "issues": [
+   "누락(주소): 캡션의 '담양읍 지침리 88'을 address_raw에 넣지 않음(레지스트리에는 다른 게시물 주소로 보완됨)"
+  ],
+  "correct_places": [
+   {
+    "search_name": "시와노래",
+    "address_raw": "담양읍 지침리 88"
+   }
+  ]
+ },
+ {
+  "chunk": 40,
+  "code": "Dck_cAShTvw",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "쉿비밀보장",
+    "address_raw": "전남광주 동구 동명로14번길 20 2층"
+   }
+  ]
+ },
+ {
+  "chunk": 41,
+  "code": "DdTTcN-zbs7",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "온달",
+    "address_raw": "전남광주 서구 시청로56번길 18 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 41,
+  "code": "DdgMQ3UT0mK",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "바라바라",
+    "address_raw": "전남광주 동구 동계천로 118 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 41,
+  "code": "DdaRtNWhl3b",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "소코아",
+    "address_raw": "전남광주 동구 동계천로 123 1층"
+   }
+  ]
+ },
+ {
+  "chunk": 41,
+  "code": "DdiVhKqJSQ-",
+  "verdict": "ok",
+  "issues": [],
+  "correct_places": [
+   {
+    "search_name": "궁전제과 운암점",
+    "address_raw": null
+   }
+  ]
+ }
+]

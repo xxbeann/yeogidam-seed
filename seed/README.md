@@ -1,0 +1,47 @@
+# seed — 지역별 사전 적재 관리
+
+인스타그램 지역 맛집 계정의 게시물을 모아 장소를 확정하고, 여기담 운영 DB에 "이미 처리된 릴스"로 미리 넣어 두는 작업의 루트다. 현황은 `STATUS.md`, 결정과 근거는 `adr-seed-account-collection.md`, 실행 순서는 `RUNBOOK.md` 에 있다.
+
+## 구조
+
+```
+seed/
+├── STATUS.md                     zone별 현황판 (scripts/status.py 가 생성)
+├── zones.csv                     zone 목록 (zone_id, 이름, 방식, 상태, 시작일)
+├── RUNBOOK.md                    한 회차를 돌리는 순서 (채집 → 파싱 → 판독 → 확정 → 감사 → 조립 → 적재 → 검증)
+├── PARSE_GUIDE.md                캡션·이미지에서 장소를 뽑는 규칙 (서브에이전트용)
+├── adr-seed-account-collection.md 계정 기반 수집 결정, 갱신 주기 7일 근거, 모니터링
+├── .env.local                    SUPABASE_SERVICE_ROLE_KEY (gitignore)
+├── scripts/                      zone 공용 스크립트. 전부 --zone <id> --round <id> 로 대상을 받는다
+│   ├── zonelib.py                zone.json / round.json 읽기, 경로 규칙
+│   ├── make_chunks.py            피드 번들 → posts/ 갱신 + 파싱용 청크
+│   ├── postprocess_chunks.py     힌트 채우기, 행사명 제거, 괄호 제거, needs_media 목록
+│   ├── fetch_thumbs.py           대표 이미지, fetch_media.py 판독용 이미지·프레임
+│   ├── build_registry.py         장소 후보 병합, kakao_resolve.py 카카오 확정
+│   ├── audit_matches.py          감사 대상 추출, apply_audit.py 판정 반영
+│   ├── find_dups.py              재업로드 중복, build_seed.py 시드 조립 + 검토 목록
+│   ├── mark_reviewed.py          검토 완료 ID 기록, status.py 현황판, registry_md.py 계정 레지스트리 문서
+│   └── seed_loader_v10.mjs       운영 DB 적재 (v10 파이프라인 모양)
+└── zones/
+    └── <zone_id>/
+        ├── zone.json             중심 좌표, 반경, 주소 규칙(통합시 접두·핵심 구·외곽 접두 여러 개), 상권 용어, 갱신 주기, 시드 계정, registry 문구
+        ├── accounts.csv          계정 레지스트리 (handle, 팔로워, tier, 전용/광역, collect_status, collected_at, batch …)
+        ├── collection-log.md     회차별 결과 기록
+        ├── data/                 피드 원본, 청크, 파싱 결과, kakao_resolved.json(확정 누적), 감사 파일, reviewed_place_ids.json
+        ├── media/<code>/         게시물 이미지·프레임 (gitignore)
+        └── rounds/<round_id>/    round.json(접미사·계정·날짜), seed_data.json, csv 3종, 로그, (검토 중이면) REVIEW_recommended.md
+```
+
+`data/` 안의 회차별 파일은 `round.json` 의 `suffix` 로 구분된다(예: `parsed_chunks_round3/`, `place_registry_round3.json`). 새 회차는 suffix 를 `_<round_id>` 로 두면 된다.
+
+## 새 zone 추가
+
+1. `zones.csv` 에 한 줄 추가하고 `zones/<zone_id>/zone.json` 을 만든다(광주 것을 복사해 중심 좌표, 주소 접두, 핵심 구, 상권 용어를 바꾼다).
+2. 인스타에서 계정을 모아 `accounts.csv` 를 만든다(컬럼은 광주 것과 같게). 검색 API에 "<지역>맛집/카페/술집/핫플/데이트" 를 넣는 것만으로는 부족하고, 팔로워 많은 계정의 연관 계정(추천 계정 API)을 2~3단계 따라가야 tier A 가 거의 다 잡힌다(부산은 tier A 53개 중 37개가 연관 계정 경로). 판정을 붙인 전체 후보는 `data/candidates-<날짜>.csv` 에, 판정 근거는 같은 폴더의 `build_candidates.py` 에 남긴다.
+   `zone.json` 의 `registry` 블록(후보 수집 방법, 전용·광역 기준, 다음 단계)을 채우고 `python3 scripts/registry_md.py --zone <zone_id>` 로 `계정-레지스트리.md` 를 만든다.
+3. `RUNBOOK.md` 순서대로 회차를 돌린다. 첫 회차는 12개월 백필, 이후는 7일 증분.
+4. `python3 scripts/status.py` 로 현황판을 갱신한다.
+
+## 단일 진실원
+
+적재가 끝난 장소·릴스의 진실은 운영 DB(places 의 kakao_place_id, reel_extractions + reel_extraction_places)다. 이 폴더의 seed_data.json 과 csv 는 적재 입력이고, `data/kakao_resolved.json` 과 감사 파일은 "왜 그 카카오 ID로 정했는가"의 근거 기록이다.

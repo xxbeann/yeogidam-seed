@@ -1,0 +1,290 @@
+[
+ {
+  "search_name": "영도 봉래동 창고군",
+  "decision": "replace",
+  "kakao_place_id": "288597681",
+  "reason": "플리마켓 행사장 주소 봉래나루로 138 에 정확히 위치한 문화시설 블루포트2021 이 맞고, picked 대일창고는 66m 옆의 물류 창고 업체라 행사장이 아니다."
+ },
+ {
+  "search_name": "무적",
+  "decision": "drop",
+  "reason": "게시물은 동래 온천동의 해산물 오마카세 술집인데 picked 와 후보 전부 금정구 영어학원과 디자인업체이며, 캡션 주소 반경 500m 카카오 검색에도 무적이 없다."
+ },
+ {
+  "search_name": "텍사스두마리치킨",
+  "decision": "keep",
+  "reason": "picked 텍사스치킨 마린시티직영점이 캡션 주소 마린시티3로 23 과 정확히 같고, 카카오에서 텍사스두마리치킨 마린시티 검색 시 이 매장만 나오므로 같은 가게다."
+ },
+ {
+  "search_name": "깃발집 온천장본점",
+  "decision": "keep",
+  "reason": "picked 깃발집국수전골이 캡션의 온천장본점 주소 온천장로107번길 10 과 같고 캡션 해시태그도 깃발집국수전골이다."
+ },
+ {
+  "search_name": "신창동커피 부산 남포점",
+  "decision": "replace",
+  "kakao_place_id": "1589516319",
+  "reason": "카카오에 신창동커피가 캡션 주소 광복로49번길 15 에 등록돼 있고, picked 마스커피랩 남포점은 다른 주소의 다른 카페다."
+ },
+ {
+  "search_name": "미니소 센텀시티몰점",
+  "decision": "keep",
+  "reason": "부산 유일 미니소가 신세계 센텀시티 복합단지 안에 하나뿐이고 캡션 주소 센텀4로 15 에서 160m 거리라 같은 매장이다."
+ },
+ {
+  "search_name": "더아로마해운대",
+  "decision": "replace",
+  "kakao_place_id": "1408608183",
+  "reason": "후보 더아로마 부산해운대점이 캡션 주소 해운대로570번길 43 과 정확히 같고, picked 더채움힐링테라피는 이름이 다른 옆 건물 업소다."
+ },
+ {
+  "search_name": "깃발집 서면점",
+  "decision": "drop",
+  "reason": "picked 는 온천장본점(다른 지점, 동래구)이고 캡션의 서면점 주소 중앙대로691번가길 24-5 에는 카카오 등록 매장이 없다."
+ },
+ {
+  "search_name": "40계단",
+  "decision": "replace",
+  "kakao_place_id": "1302798230",
+  "reason": "게시물은 관광명소 40계단 일대를 말하는데 picked 는 문화센터 건물이고, 카카오에 관광명소 40계단(대청로135번길 13)이 따로 등록돼 있다."
+ },
+ {
+  "search_name": "울산 철구소",
+  "decision": "replace",
+  "kakao_place_id": "25086316",
+  "reason": "계곡 총정리 게시물이라 물놀이 명소 철구소 계곡이 맞고, picked 철구소펜션은 근처 숙박업소다."
+ },
+ {
+  "search_name": "애슐리퀸즈",
+  "decision": "keep",
+  "reason": "게시물이 부산 6개 지점 전 매장 공통 행사를 광고하는데 picked 이마트 문현점은 캡션에 적힌 6개 지점 중 하나라 다른 가게가 아니다."
+ },
+ {
+  "search_name": "뭍 MOOT",
+  "decision": "keep",
+  "reason": "picked 뭍이 캡션 주소 민락본동로11번길 5 와 정확히 같고 업종도 캡션의 사케바와 맞는 일본식주점이다."
+ },
+ {
+  "search_name": "포도",
+  "decision": "replace",
+  "kakao_place_id": "2141129513",
+  "reason": "부산진구 항목으로 적힌 포도는 전포동 주류샵 포도 서면본점(같은 목록의 베이커스와 협업 매장)이 맞고, picked 포도A&P 는 연제구 자산관리 회사다."
+ },
+ {
+  "search_name": "AOP",
+  "decision": "replace",
+  "kakao_place_id": "1536475675",
+  "reason": "울산 대형카페 모음 게시물이라 같은 주소의 카페 에이오피가 맞고, picked 는 그 카페의 주차장 항목이다."
+ },
+ {
+  "search_name": "롯데백화점 엔젤리너스",
+  "decision": "keep",
+  "reason": "서면 롯데백화점 부산본점(가야대로 772) 식당가의 엔제리너스 매장이라 캡션의 서면 롯데백화점 엔젤리너스와 같다."
+ },
+ {
+  "search_name": "자유도매시장",
+  "decision": "replace",
+  "kakao_place_id": "8392352",
+  "reason": "카카오에 시장 항목 자유도매시장(조방로 48, 전화 051-632-8785 가 캡션과 일치)이 있고, picked 는 그 시장의 2호문 출입구 항목이다."
+ },
+ {
+  "search_name": "센텀 우적",
+  "decision": "keep",
+  "reason": "영화의전당 근처 식사류로 적힌 센텀 우적은 센텀5로 55 의 고기집 우적 센텀점이 맞다."
+ },
+ {
+  "search_name": "경주",
+  "decision": "drop",
+  "reason": "게시물은 경주 일대에서 열리는 APEC 불꽃쇼 행사이고 행사장 이름이 없으며, picked 는 부산 연제구 국밥집이라 지역과 업종이 모두 다르다."
+ },
+ {
+  "search_name": "띵스오브노트",
+  "decision": "keep",
+  "reason": "전포 소품샵 모음 게시물이라 picked 띵스오브노트 전포점(전포동 디자인문구)이 맞다."
+ },
+ {
+  "search_name": "홈플러스 동래점",
+  "decision": "replace",
+  "kakao_place_id": "8160001",
+  "reason": "카카오에 대형마트 항목 홈플러스 동래점(중앙대로 1523)이 있고, picked 는 같은 매장의 고객주차장 입구 항목이다."
+ },
+ {
+  "search_name": "불끈낙지보쌈",
+  "decision": "keep",
+  "reason": "picked 불끈낙지 송정점이 캡션 주소 송정광어골로 80 과 정확히 같고 상호 끝의 보쌈만 빠진 같은 가게다."
+ },
+ {
+  "search_name": "금정사계",
+  "decision": "keep",
+  "reason": "카카오에서 금정사계를 검색하면 캡션 주소 금샘로 379 의 이흥용과자점 구서직영점이 나오고, 같은 명장 가게 목록에 있는 칠암사계와 같은 계열의 이흥용 명장 매장이라 주소가 같은 같은 가게다."
+ },
+ {
+  "search_name": "명륜1번가",
+  "decision": "keep",
+  "reason": "축제 장소 명륜1번가 차없는 거리는 picked 테마거리 명륜1번가(동래구 명륜동)가 맞다."
+ },
+ {
+  "search_name": "유라리광장",
+  "decision": "replace",
+  "kakao_place_id": "27564676",
+  "reason": "자갈치축제 장소로 적힌 유라리광장은 후보 중 광장 항목(관광명소)이 맞고, picked 는 그 광장의 공중화장실 항목이다."
+ },
+ {
+  "search_name": "하늘횟집",
+  "decision": "drop",
+  "reason": "게시물은 광안리 민락수변로 125 골든뷰 6층의 횟집인데 picked 횟집하늘바다는 울산 진하 가게이고, 캡션 주소 반경 카카오 검색에 하늘횟집이 없다."
+ },
+ {
+  "search_name": "금련산 청소년수련원",
+  "decision": "replace",
+  "kakao_place_id": "17851419",
+  "reason": "불꽃축제 명당으로 적힌 금련산 청소년수련원은 카카오의 시설 본 항목 금련산청소년수련원(황령산로 156)이 맞고, picked 는 그 수련원의 주차장 항목이다."
+ },
+ {
+  "search_name": "해운대 그랜드조선호텔",
+  "decision": "keep",
+  "reason": "해운대 전광판 곰돌이 게시물의 그랜드조선호텔은 picked 그랜드조선 부산(해운대해변로 292)이 맞다."
+ },
+ {
+  "search_name": "사명대사공원",
+  "decision": "replace",
+  "kakao_place_id": "600592446",
+  "reason": "김천 김밥축제 행사장으로 적힌 사명대사공원은 후보 중 공원 항목이 맞고, picked 김천김밥축제는 행사 이벤트 항목이라 장소가 아니다."
+ },
+ {
+  "search_name": "영덕 산성계곡",
+  "decision": "keep",
+  "reason": "캡션 주소 팔각산로 1034 에서 136m 떨어진 산성계곡생태공원이 계곡 물놀이 구역이라 같은 장소로 보며, 계곡 항목은 564m 떨어진 자연지형 표기다."
+ },
+ {
+  "search_name": "홈플러스 아시아드점",
+  "decision": "replace",
+  "kakao_place_id": "8690154",
+  "reason": "게시물 세 건 모두 종합운동장로 7 의 홈플러스 매장 행사 이야기라 후보 홈플러스 메가푸드마켓 아시아드점이 맞고, picked CGV 아시아드는 같은 건물의 영화관이다."
+ },
+ {
+  "search_name": "홈플러스 영도점",
+  "decision": "drop",
+  "reason": "카카오에 홈플러스 영도점 매장 본 항목이 없어 폐점으로 추정되고, picked 와 후보는 그 부지의 주차장과 입점 전자매장 항목이라 게시물이 말한 마트가 아니다."
+ },
+ {
+  "search_name": "남포동 포차거리",
+  "decision": "replace",
+  "kakao_place_id": "32677938",
+  "reason": "캡션 주소 남포동6가 117-1 에서 138m 거리의 테마거리 항목 남포동 포장마차거리가 맞고, picked 는 그 거리 이름을 붙인 CU 편의점이다."
+ },
+ {
+  "search_name": "소일창 부민점",
+  "decision": "keep",
+  "reason": "picked 소일창 보수점이 캡션 주소 보수대로 116-1 과 정확히 같아 지점명 표기만 다른 같은 곱창집이다."
+ },
+ {
+  "search_name": "서프홀릭",
+  "decision": "replace",
+  "kakao_place_id": "24856228",
+  "reason": "송정 서핑 체험 업체 서프홀릭은 이름이 정확히 같은 송정해변로 50 의 스포츠시설 항목이 맞고, picked 서프홀릭빌리지는 다른 주소의 별도 시설이다."
+ },
+ {
+  "search_name": "대교닭강정",
+  "decision": "drop",
+  "reason": "게시물은 광안해변로 269 의 광안리 닭강정집인데 picked 쌀통닭 영도대교점은 영도의 다른 치킨집이고, 캡션 주소 주변 카카오 검색에 대교닭강정이 없다."
+ },
+ {
+  "search_name": "그때 만난 순필씨",
+  "decision": "keep",
+  "reason": "삼광사(초읍) 주변 맛집으로 적힌 가게이고 picked 그때만난 순필씨(연지동 성지로 36)가 삼광사 인근 본점이라 맞다."
+ },
+ {
+  "search_name": "서면 메디컬스트리트",
+  "decision": "replace",
+  "kakao_place_id": "1153272045",
+  "reason": "축제 장소인 서면 메디컬스트리트는 후보 중 테마거리 항목(부전동)이 맞고, picked 는 이름이 같은 협회 사무실(부암동) 항목이다."
+ },
+ {
+  "search_name": "덥티",
+  "decision": "keep",
+  "reason": "게시물이 덥티 서면점과 전포점을 함께 소개하는데 picked 덥티 전포점은 그중 하나의 즉석사진관이라 다른 가게가 아니다."
+ },
+ {
+  "search_name": "누리마루",
+  "decision": "replace",
+  "kakao_place_id": "213928278",
+  "reason": "캡션의 동백섬 누리마루 전망대는 카카오의 동백섬 누리마루전망대(해운대구 우동) 항목이 맞고, picked 누리마루는 양정동 빌라다."
+ },
+ {
+  "search_name": "김해 삼계동 김해해탄",
+  "decision": "keep",
+  "reason": "게시물이 김해 삼계동 가게라고 명시하고 picked 해탄 김해삼계점이 캡션 주소 삼계동 1473-1 과 정확히 같다."
+ },
+ {
+  "search_name": "김해 수로왕릉",
+  "decision": "replace",
+  "kakao_place_id": "20197637",
+  "reason": "능소화 명소로 적힌 김해 수로왕릉은 카카오의 문화유적 본 항목 수로왕릉(왕릉길 26)이 맞고, picked 서원청은 그 안의 부속 건물 항목이다."
+ },
+ {
+  "search_name": "고향통닭",
+  "decision": "replace",
+  "kakao_place_id": "16669250",
+  "reason": "캡션이 범내골 고향통닭이라 적었고 범천동 중앙대로635번길 17 의 고향통닭이 범내골역 앞 본점이며, picked 연산점은 다른 지점이다."
+ },
+ {
+  "search_name": "김천 연화지",
+  "decision": "drop",
+  "reason": "이 게시물은 부산 푸딩맛집 모음이라 김천 연화지를 전혀 언급하지 않는 밀린 파싱 결과이고(실제 언급 게시물은 DWyNlKpimSt), picked 연화지보리밥식당은 김천 식당이라 업종도 다르다."
+ },
+ {
+  "search_name": "케이닭",
+  "decision": "keep",
+  "reason": "사직 케이닭은 사직야구장 맞은편 아시아드대로 87 의 카레치킨 노포 케이닥이 맞고 표기만 케이닭으로 적힌 것이다."
+ },
+ {
+  "search_name": "을숙도",
+  "decision": "replace",
+  "kakao_place_id": "10668701",
+  "reason": "을숙도 가을축제 장소 을숙도 일원과 을숙도 ECO 르네상스 투어는 카카오의 섬 관광명소 을숙도(사하구 하단동)가 맞고, picked 을숙도아침아파트는 북구 구포동 아파트다."
+ },
+ {
+  "search_name": "일광 일광숯불장어",
+  "decision": "drop",
+  "reason": "picked 진미숯불장어는 상호의 고유 부분이 다르고 캡션에 주소가 없으며 일광 이천리 장어촌에 장어집이 여럿이라 같은 가게로 확정할 근거가 없다."
+ },
+ {
+  "search_name": "아홉산돼지갈비",
+  "decision": "keep",
+  "reason": "picked 곰내재468 이 캡션 주소 곰내길 468 과 전화번호 051-728-4135 가 모두 같아 상호만 다른 같은 가게다."
+ },
+ {
+  "search_name": "본전",
+  "decision": "drop",
+  "reason": "게시물은 동래 명륜로129번다길 33 의 코리안펍인데 picked 본전은 해운대 재송동 한식당이고, 캡션 주소 반경 500m 카카오 검색에 본전이 없다."
+ },
+ {
+  "search_name": "센텀 스파랜드",
+  "decision": "replace",
+  "kakao_place_id": "12016287",
+  "reason": "찜질방 모음과 스파랜드 할인 게시물이라 후보 중 찜질방 항목 스파랜드 센텀이 맞고, picked 지온피트니스는 같은 건물의 헬스클럽이다."
+ },
+ {
+  "search_name": "중리해변",
+  "decision": "keep",
+  "reason": "영도 동삼동 592 의 노지캠핑 스팟 중리해변은 picked 중리바닷가(동삼동 해변 항목)와 같은 장소다."
+ },
+ {
+  "search_name": "화명생태공원 축구장",
+  "decision": "replace",
+  "kakao_place_id": "17572824",
+  "reason": "콘서트 장소 화명생태공원 축구장 A, B 는 카카오에 화명운동장 축구장A 와 축구장B(화명동 1718-10)로 등록돼 있어 A 항목으로 바꾸며, picked 축구장D 는 다른 구장이다."
+ },
+ {
+  "search_name": "김영상회 서면점",
+  "decision": "replace",
+  "kakao_place_id": "337086242",
+  "reason": "게시물은 04/10~04/16 서면 팝업 행사이고 행사장 롯데백화점 부산본점 B1 이 텍스트에 있어 그 행사장으로 두며, picked 김영상회 2호점은 남포동 상설 매장이라 게시물 장소가 아니다."
+ },
+ {
+  "search_name": "씨스타",
+  "decision": "keep",
+  "reason": "picked C스타가 캡션 주소 광복로39번길 38 과 정확히 같고 업종도 소품샵에 맞는 디자인문구라 표기만 다른 같은 가게다."
+ }
+]

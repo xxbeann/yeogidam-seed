@@ -1,0 +1,281 @@
+[
+ {
+  "search_name": "성수 서면",
+  "decision": "keep",
+  "reason": "서면 술집 목록의 '성수'이고 picked 성수술집(전포동 호프·요리주점)이 서면권에서 유일한 동명 술집입니다."
+ },
+ {
+  "search_name": "꼬지사께",
+  "decision": "drop",
+  "reason": "게시물은 영도구 남항동 지점을 말하는데 카카오에는 광안역·화명·기장점만 있고 영도 지점이 없습니다."
+ },
+ {
+  "search_name": "우리돈까스",
+  "decision": "keep",
+  "reason": "슬라이드에 적힌 광안동 744-3이 picked 우리돈가스 주소와 일치합니다."
+ },
+ {
+  "search_name": "아수라",
+  "decision": "replace",
+  "kakao_place_id": "23524217",
+  "reason": "기장군 고기집(고기말이) '아수라'는 기장읍 동부리의 한식당 아수라이고 picked 아수라발발타는 동래 보드카페입니다."
+ },
+ {
+  "search_name": "하단끝집",
+  "decision": "replace",
+  "kakao_place_id": "2044048168",
+  "reason": "사상구 괘법동 항목이고 카카오의 하단끝집 사상점(괘법동)이 유일한 사상구 지점이며 picked 경성부경대점은 남구입니다."
+ },
+ {
+  "search_name": "주도락",
+  "decision": "keep",
+  "reason": "부산진구 항목이고 picked 주도락 부산전포점이 부산진구 지점입니다."
+ },
+ {
+  "search_name": "경북식당",
+  "decision": "keep",
+  "reason": "같은 슬라이드의 부전동 267-22가 picked 주소와 정확히 일치하고 동삼동 343-8은 옆 칸 석화정의 주소입니다."
+ },
+ {
+  "search_name": "강호 해운대",
+  "decision": "replace",
+  "kakao_place_id": "1239546740",
+  "reason": "해운대 술집 목록의 '강호'는 해운대구 중동의 호프·요리주점 강호이고 picked 는 연제구 합기도장입니다."
+ },
+ {
+  "search_name": "남천다움 광안리",
+  "decision": "drop",
+  "reason": "수영구 한식당 '남천다움'은 카카오에 없고 picked 오늘더라움다움은 피부관리실이라 업종이 다릅니다."
+ },
+ {
+  "search_name": "PUSIL",
+  "decision": "keep",
+  "reason": "수영구 양식(뇨끼·파스타) 항목이고 picked 푸실이 수영구 남천동 이탈리안 식당입니다."
+ },
+ {
+  "search_name": "온천천",
+  "decision": "replace",
+  "kakao_place_id": "24481224",
+  "reason": "'온천천거리' 데이트 장소는 동래구 온천천카페거리(테마거리)이고 picked 는 아파트 후문 입출구입니다."
+ },
+ {
+  "search_name": "오륙도낙지 동래",
+  "decision": "replace",
+  "kakao_place_id": "9286527",
+  "reason": "동래구 항목이고 후보 오륙도낙지(사직동)가 이름과 구 모두 일치하며 picked 오륙도낙지볶음연포탕은 연제구의 다른 상호입니다."
+ },
+ {
+  "search_name": "부엉이 캐리커쳐",
+  "decision": "keep",
+  "reason": "부산진구 실내데이트 항목이고 picked 부엉이캐리커쳐가 부전동 본점입니다."
+ },
+ {
+  "search_name": "천백돈가스",
+  "decision": "keep",
+  "reason": "슬라이드에 적힌 초량동 100-8이 picked 천백돈까스 주소와 일치합니다."
+ },
+ {
+  "search_name": "공방쉼",
+  "decision": "drop",
+  "reason": "금정구 항목인데 picked 공간의쉼은 사상구의 다른 상호이고 금정구에 동명 공방이 카카오에 없습니다."
+ },
+ {
+  "search_name": "구석",
+  "decision": "replace",
+  "kakao_place_id": "244207167",
+  "reason": "사상구 괘법동 술집 항목이고 후보 구석(괘법동 544-2 호프·요리주점)이 일치하며 picked 는 동래 갈비집입니다."
+ },
+ {
+  "search_name": "경주 보덕동행정복지센터",
+  "decision": "replace",
+  "kakao_place_id": "7899535",
+  "reason": "검색어가 마라톤 출발지 시설명이고 후보에 동명·동주소의 보덕동행정복지센터가 있으며 picked 는 행사(경주벚꽃마라톤대회)입니다."
+ },
+ {
+  "search_name": "뉴러우멘관즈",
+  "decision": "replace",
+  "kakao_place_id": "1658897328",
+  "reason": "수영구 항목이고 후보 뉴러우멘관즈(남천동)가 수영구 지점이며 picked 는 서면점입니다."
+ },
+ {
+  "search_name": "자유인",
+  "decision": "keep",
+  "reason": "슬라이드 주소 '부천동 56-38'은 picked 부전동 156-38의 OCR 누락으로 보이고 부산진구 술집으로 일치합니다."
+ },
+ {
+  "search_name": "젊은이의 양지",
+  "decision": "replace",
+  "kakao_place_id": "1243273766",
+  "reason": "수영구 실내데이트 항목이고 후보 젊은이의양지 광안본점(민락동)이 수영구이며 picked 는 전포점입니다."
+ },
+ {
+  "search_name": "원조전복죽",
+  "decision": "replace",
+  "kakao_place_id": "11945864",
+  "reason": "같은 슬라이드의 두 주소 중 중동 1124-2가 원조전복죽 본점이고 중앙동4가 84-14는 옆 칸 페어런츠커피&샐러드 중앙동점의 주소라서, picked 센텀점(우동)이 아니라 본점이 맞습니다."
+ },
+ {
+  "search_name": "다다하다",
+  "decision": "replace",
+  "kakao_place_id": "643615125",
+  "reason": "슬라이드가 [금정구] 술집 목록이고 카카오의 금정구 지점은 다다하다 부산남산역점뿐이며 picked 토곡점은 연제구입니다."
+ },
+ {
+  "search_name": "타이가텐푸라 해운대",
+  "decision": "keep",
+  "reason": "해운대구 일식 항목이고 picked 타이가텐푸라(우동)가 이름이 정확히 같은 해운대 매장입니다."
+ },
+ {
+  "search_name": "대항 포진지",
+  "decision": "keep",
+  "reason": "슬라이드의 '대항항포진지'는 가덕도 대항동의 일제 포진지 유적을 가리키고 카카오에는 대항동의 외양포진지(문화유적)만 등록돼 있어 같은 유적으로 봅니다."
+ },
+ {
+  "search_name": "레전드히어로즈 서면",
+  "decision": "replace",
+  "kakao_place_id": "1288116086",
+  "reason": "부산진구 실내데이트 항목에 '서면' 힌트가 붙었고 후보 레전드히어로즈 부산서면점이 그 이름을 가지며 picked 는 롯데백화점 입점 매장입니다."
+ },
+ {
+  "search_name": "대구 동성로",
+  "decision": "replace",
+  "kakao_place_id": "18995843",
+  "reason": "게시물이 대구 당일치기 코스의 '동성로' 거리를 말하는데 picked 는 보석가게이고 카카오에 동성로 테마거리(대구 중구 동성로2가 187-1)가 따로 있습니다."
+ },
+ {
+  "search_name": "키즈 서면",
+  "decision": "replace",
+  "kakao_place_id": "1627004848",
+  "reason": "부산진구 고기(양갈비) 항목인데 picked 는 유아교육 시설이고, 전포동의 양갈비 식당 '키츠'가 OCR 오독(츠→즈)으로 보이는 같은 가게입니다."
+ },
+ {
+  "search_name": "계주 숯불닭갈비",
+  "decision": "replace",
+  "kakao_place_id": "1501179194",
+  "reason": "사상구 항목이고 후보 계주숯불닭갈비(괘법동 273-1)가 사상구 지점이며 picked 는 서면직영점입니다."
+ },
+ {
+  "search_name": "한잔 영도",
+  "decision": "replace",
+  "kakao_place_id": "2035784958",
+  "reason": "영도 술집 목록의 '한잔'은 다른 게시물 슬라이드에도 동삼동 341-3으로 적혀 있고 카카오 한잔(영도구 동삼동 341-3)이 그 주소이며 picked 한잔인가요는 수영구의 다른 상호입니다."
+ },
+ {
+  "search_name": "APEC나루공원",
+  "decision": "replace",
+  "kakao_place_id": "7974237",
+  "reason": "나이트워크 행사장 'APEC 나루공원'은 공원 자체인데 picked 는 공원 안의 수변전망테크 시설물이고 카카오에 APEC나루공원(도시근린공원)이 따로 있습니다."
+ },
+ {
+  "search_name": "사이먼커피",
+  "decision": "replace",
+  "kakao_place_id": "1291556690",
+  "reason": "부산커피클럽 로스터리 목록의 '사이먼커피'는 이름이 정확히 같은 연산동 본매장(중앙대로1056번길 2)이 있고 picked 사이먼커피브루어스는 같은 브랜드의 다른 매장입니다."
+ },
+ {
+  "search_name": "M543 Cafe Gallery",
+  "decision": "keep",
+  "reason": "슬라이드에 적힌 '부산 북구 만덕동 543(M543 Cafe. Gallery)'이 picked M543카페갤러리의 주소·업종과 일치합니다."
+ },
+ {
+  "search_name": "거창반점 사상",
+  "decision": "replace",
+  "kakao_place_id": "12281533",
+  "reason": "사상구 항목이고 후보 거창반점(사상구 엄궁동 644)이 구와 이름이 일치하며 picked 는 부산진구 가야동의 동명 중식당입니다."
+ },
+ {
+  "search_name": "해운대 하선집",
+  "decision": "replace",
+  "kakao_place_id": "1267052758",
+  "reason": "253곳 목록에 '숯불돼지갈비, 해운대 하선집, 고기'로 적혀 있어 후보 해운대하선집 숯불돼지갈비전문점(중동)이 맞고 picked 는 한우불고기·육회비빔밥 매장입니다."
+ },
+ {
+  "search_name": "왔다식당 영도",
+  "decision": "keep",
+  "reason": "영도구 한식(스지전골) 항목이고 picked 왔다식당이 영도구 청학동의 찌개·전골 식당으로 이름과 구가 일치합니다."
+ },
+ {
+  "search_name": "모루식당 서면",
+  "decision": "drop",
+  "reason": "부산진구 '모루식당'은 카카오에 부산 매장이 없고(창원·울산만 있음) picked 사루각20은 이름이 전혀 다른 가게입니다."
+ },
+ {
+  "search_name": "거창맷돌 본점 부산대",
+  "decision": "keep",
+  "reason": "금정구 '거창맷돌 본점' 항목인데 카카오의 금정구 거창맷돌은 부곡점 하나뿐이라 지점 표기만 다른 같은 가게로 봅니다."
+ },
+ {
+  "search_name": "솔내음한정식",
+  "decision": "replace",
+  "kakao_place_id": "16610024",
+  "reason": "253곳 목록에서 해운대구 항목이고 후보 솔내음한정식(해운대구 중동 달맞이길)이 있으며 picked 는 부산진구 부전동의 동명 매장입니다."
+ },
+ {
+  "search_name": "트레져스 커피",
+  "decision": "keep",
+  "reason": "부산커피클럽 로스터리 '트레져스'는 브랜드만 적혀 있고 후보 두 곳이 모두 부산의 트레져스커피라 picked(사직동)를 유지합니다."
+ },
+ {
+  "search_name": "까사부사노",
+  "decision": "keep",
+  "reason": "'바다 보면서 커피 마시기' 항목이라 광안해변로의 카페인 picked 까사부사노 광안점이 맞고 까사부사노테라스는 양식당입니다."
+ },
+ {
+  "search_name": "수성못",
+  "decision": "replace",
+  "kakao_place_id": "10545564",
+  "reason": "대구 당일치기 코스와 수성못페스티벌 항목의 '수성못'은 두산동의 저수지 명소인데 picked 뽀야막창은 근처 막창집이고 카카오에 수성못(관광명소) 항목이 따로 있습니다."
+ },
+ {
+  "search_name": "해성막창집 해운대",
+  "decision": "replace",
+  "kakao_place_id": "928880596",
+  "reason": "253곳 목록에서 해운대구 항목이고 후보 해성막창집 센텀점(재송동)이 해운대구 지점이며 picked 는 서면점입니다."
+ },
+ {
+  "search_name": "쉽커피",
+  "decision": "replace",
+  "kakao_place_id": "927453678",
+  "reason": "'쉽커피 은하수빵' 항목에 지점 표시가 없고 후보 중 지점명 없는 쉽커피(전포동 디저트카페)가 본매장이라 연산점보다 맞습니다."
+ },
+ {
+  "search_name": "유어타입",
+  "decision": "replace",
+  "kakao_place_id": "632695184",
+  "reason": "같은 슬라이드의 주소 세 개 중 전포동 201-17은 옆 칸 몬나니의 주소이고 남는 광안동 158-14가 후보 유어타입 광안본점 주소와 일치하며 picked 전포직영점(363-27)은 어느 주소와도 다릅니다."
+ },
+ {
+  "search_name": "고래불해수욕장",
+  "decision": "replace",
+  "kakao_place_id": "10159579",
+  "reason": "마라톤 출발지가 '고래불해수욕장'인데 picked 는 같은 주소로 등록된 덕천해수욕장이고 카카오에 고래불해수욕장(해수욕장,해변) 항목이 따로 있습니다."
+ },
+ {
+  "search_name": "박성환돈까스 광안리",
+  "decision": "keep",
+  "reason": "목록은 수영구로 적었지만 카카오에 수영구 지점이 없고 후보 두 곳이 모두 같은 브랜드라 본점(전포동)을 유지합니다."
+ },
+ {
+  "search_name": "부산족발 남포동",
+  "decision": "replace",
+  "kakao_place_id": "10465006",
+  "reason": "중구 족발·보쌈 항목 '부산족발'은 부평족발거리의 원조부산족발(부평동1가)이고 picked 날마다대박나는집은 이름이 전혀 다른 가게입니다."
+ },
+ {
+  "search_name": "딤타오 본점",
+  "decision": "replace",
+  "kakao_place_id": "2132611355",
+  "reason": "목록이 해운대구의 '딤타오본점'을 말하는데 후보 딤타오 해리단길점(우동)이 해운대구 매장이고 picked 는 서면점입니다."
+ },
+ {
+  "search_name": "연화반점",
+  "decision": "replace",
+  "kakao_place_id": "157476239",
+  "reason": "기장군 중식(벌집탕수육) 항목이고 후보 연화반점(기장읍 연화리)이 이름과 군이 일치하며 picked 연화향은 남구의 다른 상호입니다."
+ },
+ {
+  "search_name": "명륜고려삼계탕",
+  "decision": "drop",
+  "reason": "슬라이드 주소 명륜동 671-7에는 현재 다른 식당(두만골)이 있고 picked 동래고려삼계탕 본점은 620m 떨어진 수안동의 다른 접두 상호라 같은 가게로 볼 수 없습니다."
+ }
+]

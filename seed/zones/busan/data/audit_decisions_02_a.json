@@ -1,0 +1,304 @@
+[
+ {
+  "search_name": "케이찹사라다 서면점",
+  "decision": "drop",
+  "reason": "캡션은 서면점(가야대로784번길 15)인데 picked 는 6km 떨어진 개금점이고 서면점은 카카오에 아직 없다."
+ },
+ {
+  "search_name": "다대포 갈대밭",
+  "decision": "keep",
+  "reason": "다대포 갈대밭은 다대포해변공원 안의 명소로 카카오에 별도 POI 가 없고 캡션 주소(사하구 다대동)도 일치한다."
+ },
+ {
+  "search_name": "부산아시아드 주경기장",
+  "decision": "replace",
+  "kakao_place_id": "7897575",
+  "reason": "picked 는 노외주차장이고 공연장인 부산아시아드 주경기장(종합운동장) POI 가 따로 있다."
+ },
+ {
+  "search_name": "트럭우동",
+  "decision": "drop",
+  "reason": "만덕 우리마트 맞은편 노점 트럭이라 카카오 POI 가 없고 picked 는 해운대 이사업체로 업종이 다르다."
+ },
+ {
+  "search_name": "진해",
+  "decision": "drop",
+  "reason": "진해군항제는 창원 진해구 행사이고 행사장 이름이 텍스트에 없으며 picked 는 부산 연제구 전기자재 업체다."
+ },
+ {
+  "search_name": "기장 아난티",
+  "decision": "keep",
+  "reason": "캡션 주소(기장해안로 267-7)가 빌라쥬 드 아난티 주소와 정확히 일치한다."
+ },
+ {
+  "search_name": "한우축제",
+  "decision": "replace",
+  "kakao_place_id": "847326217",
+  "reason": "행사명이 검색어가 됐고 행사장 롯데몰 동부산점(기장해안로 147)이 텍스트에 있어 그 POI 로 바꾸며 picked 철마한우 축제추진위원회는 무관하다."
+ },
+ {
+  "search_name": "세븐일레븐",
+  "decision": "replace",
+  "kakao_place_id": "191906910",
+  "reason": "캡션이 지정한 4개 점포(해운대미포·구서BNK·범천동일·NewWave광안리) 중 picked 시청비스타점은 없어 첫 점포 부산해운대미포점으로 바꾼다(나머지 2027747236, 7950033, 464294053)."
+ },
+ {
+  "search_name": "해운대점 본가어탕",
+  "decision": "drop",
+  "reason": "캡션 주소 좌동순환로 43-1 의 본가어탕 해운대점은 카카오에 없고 picked 남원본가맛추어탕은 연제구의 다른 가게다."
+ },
+ {
+  "search_name": "SEA BAR 포차",
+  "decision": "drop",
+  "reason": "해운대 구남로 29 지하1층의 SEA BAR 포차는 카카오에 없고 picked 바다&육지는 통영 가게다."
+ },
+ {
+  "search_name": "신세계 센텀시티점",
+  "decision": "replace",
+  "kakao_place_id": "7969139",
+  "reason": "picked 는 센텀시티몰 D게이트(입출구)이며 팝업 행사장인 신세계백화점 센텀시티점 POI 로 바꾼다."
+ },
+ {
+  "search_name": "첨성대초콜릿",
+  "decision": "replace",
+  "kakao_place_id": "26452348",
+  "reason": "picked 오르신라는 상호가 전혀 다른 초콜릿집이고 후보 첨성대초콜렛(경주 황남동)이 캡션 해시태그와 상호가 같으며 캡션 주소(태종로 714)와는 약 500m 차이가 있다."
+ },
+ {
+  "search_name": "남포수제비",
+  "decision": "drop",
+  "reason": "캡션의 남포수제비 창선점(광복로49번길 7-1 2층)은 카카오에 없고 picked 초원당손수제비는 다른 가게이며 나머지 후보는 다른 지점이다."
+ },
+ {
+  "search_name": "야장하단",
+  "decision": "replace",
+  "kakao_place_id": "988291487",
+  "reason": "하단 오일장에서 열리는 축제이고 캡션 주소 하단동 612 가 하단오일상설시장 POI 와 정확히 일치하며 picked 장터찌짐이는 무관하다."
+ },
+ {
+  "search_name": "부산가톨릭대학교",
+  "decision": "replace",
+  "kakao_place_id": "10463244",
+  "reason": "picked 는 학생관2 부속시설이며 축제 장소인 부산가톨릭대학교 본교 POI 로 바꾼다."
+ },
+ {
+  "search_name": "평화공원",
+  "decision": "replace",
+  "kakao_place_id": "10094213",
+  "reason": "캡션이 부산 남구 평화공원이라 했는데 picked 는 금정구 서동 평화공원이고 후보에 남구 대연동 평화공원이 있다."
+ },
+ {
+  "search_name": "동래 헤어샵동래숙이네",
+  "decision": "drop",
+  "reason": "'숙이네'와 picked '미숙이네집미용실'은 일부 글자만 겹치는 다른 상호이고 주소 근거가 없다."
+ },
+ {
+  "search_name": "요트 경기장",
+  "decision": "replace",
+  "kakao_place_id": "821880371",
+  "reason": "picked 는 요트투어 업체이고 불꽃축제 명당으로 언급된 시설은 수영만요트경기장(해운대해변로 84) POI 다."
+ },
+ {
+  "search_name": "라이프버거",
+  "decision": "replace",
+  "kakao_place_id": "498807988",
+  "reason": "부산역 근처 목록이고 캡션 주소가 '부산 중구 중앙대'로 시작하므로 중구 중앙동 라이프버거가 맞으며 picked 는 부산진구 범천동점이다."
+ },
+ {
+  "search_name": "다대포 해수욕장",
+  "decision": "replace",
+  "kakao_place_id": "8214103",
+  "reason": "picked 커뮤니케이션다움은 남구 이벤트대행사로 무관하고 다대포해수욕장 POI 가 있다."
+ },
+ {
+  "search_name": "황령산",
+  "decision": "replace",
+  "kakao_place_id": "11204671",
+  "reason": "해돋이 명소로 언급된 산 자체이며 picked 황령산둘레길은 산책로 하위 시설이라 황령산(관광명소 > 산) POI 로 바꾼다."
+ },
+ {
+  "search_name": "부원냉삼집",
+  "decision": "drop",
+  "reason": "캡션이 화명동 학사로 8 의 부원냉삼집이라 했으나 화명점은 카카오에 없고 picked 는 연제구 거제레이카운티점이다."
+ },
+ {
+  "search_name": "가음당 물금점",
+  "decision": "drop",
+  "reason": "캡션은 양산 물금읍 물금리 867-6 의 물금점인데 picked 는 16km 떨어진 동면 본점이고 물금점은 카카오에 없다."
+ },
+ {
+  "search_name": "코르",
+  "decision": "keep",
+  "reason": "사직동 야구공빵 카페와 picked 코르(동래구 사직동 디저트카페)가 동네와 업종 모두 일치한다."
+ },
+ {
+  "search_name": "동서대학교",
+  "decision": "replace",
+  "kakao_place_id": "26580820",
+  "reason": "picked 는 양정동 선교복지대학원이고 축제가 열리는 본교는 사상구 주례로 47 동서대학교 POI 다."
+ },
+ {
+  "search_name": "마린시티 영화의 거리",
+  "decision": "keep",
+  "reason": "마린시티에 있는 해운대 영화의거리 POI 와 일치한다."
+ },
+ {
+  "search_name": "부산아시아드 보조경기장",
+  "decision": "replace",
+  "kakao_place_id": "18192992",
+  "reason": "picked 는 VIP주차장이고 후보에 부산아시아드보조경기장(운동장) POI 가 있다."
+ },
+ {
+  "search_name": "롤링파스타 부산명지점",
+  "decision": "drop",
+  "reason": "캡션 주소 명지국제8로 246 의 명지점은 카카오에 없고 picked 서면점은 같은 캡션에 별도로 적힌 다른 지점이다."
+ },
+ {
+  "search_name": "중경식객",
+  "decision": "replace",
+  "kakao_place_id": "204888402",
+  "reason": "캡션이 서면 중경식객이라 했고 후보에 중경식객 부산서면점이 있으며 picked 는 동래점이다."
+ },
+ {
+  "search_name": "국제시장 계란빵",
+  "decision": "drop",
+  "reason": "국제시장1공구 B동 앞 노점이라 카카오 POI 가 없고 picked 호두마당은 다른 가게다."
+ },
+ {
+  "search_name": "이순신공원",
+  "decision": "replace",
+  "kakao_place_id": "11807745",
+  "reason": "캡션이 통영 이순신공원(정량동 688-1)이라 했고 후보에 통영 이순신공원 POI 가 있으며 picked 는 부산 이순신장군동상이다."
+ },
+ {
+  "search_name": "장원족발",
+  "decision": "drop",
+  "reason": "캡션 주소 해운대구 선수촌로 140-5 의 장원족발은 카카오에 없고 picked 장원왕족발은 창원 가게다."
+ },
+ {
+  "search_name": "팔공산 갓바위",
+  "decision": "keep",
+  "reason": "경산팔공산관봉석조여래좌상이 갓바위의 정식 명칭이고 주소(경산시 와촌면 대한리 587-2)가 정확히 일치한다."
+ },
+ {
+  "search_name": "암남공원 포장마차",
+  "decision": "drop",
+  "reason": "포장마차촌 통칭이라 특정 가게를 지정할 수 없고 같은 주소(암남동 620-24)에 오씨할매와 제주해녀 두 곳이 있어 picked 를 확정할 근거가 없다."
+ },
+ {
+  "search_name": "경성횟집",
+  "decision": "drop",
+  "reason": "하단 낙동남로1367번길 23 의 신상 경성횟집은 카카오에 없고 picked 해금횟집 경성대부경대점은 남구의 다른 가게다."
+ },
+ {
+  "search_name": "아몬드 키즈풀빌라 남포점",
+  "decision": "keep",
+  "reason": "자갈치시장 바로 앞이라는 캡션과 아몬드호텔 남포동(자갈치해안로 57)의 위치와 브랜드가 일치하며 별도 키즈풀빌라 POI 가 없다."
+ },
+ {
+  "search_name": "No Words",
+  "decision": "keep",
+  "reason": "캡션 주소 경주 태종로 744 와 노워즈 경주점 주소가 같고 이름은 한글 표기 차이다."
+ },
+ {
+  "search_name": "두레라움 광장",
+  "decision": "keep",
+  "reason": "두레라움광장은 영화의전당 야외광장이고 카카오도 두레라움광장 검색에 영화의전당으로 응답한다."
+ },
+ {
+  "search_name": "홈플러스 정관점",
+  "decision": "replace",
+  "kakao_place_id": "16720876",
+  "reason": "picked 는 금정구 휴대폰 판매점이고 홈플러스 부산정관점(대형마트) POI 가 있다."
+ },
+ {
+  "search_name": "삼정타워 7층",
+  "decision": "replace",
+  "kakao_place_id": "974194707",
+  "reason": "picked 가농네일은 입점 매장이고 팝업 행사장인 삼정타워(복합쇼핑몰) POI 가 있다."
+ },
+ {
+  "search_name": "BEXCO 제1전시장",
+  "decision": "replace",
+  "kakao_place_id": "27446157",
+  "reason": "picked 는 gate1 입출구이고 벡스코 제1전시장(전시관) POI 가 있다."
+ },
+ {
+  "search_name": "본가어탕 해운대점",
+  "decision": "drop",
+  "reason": "해운대점 본가어탕 건과 같은 가게로 좌동순환로 43-1 의 본가어탕 해운대점은 카카오에 없고 picked 는 연제구 남원본가맛추어탕이다."
+ },
+ {
+  "search_name": "오륙도 해맞이공원",
+  "decision": "keep",
+  "reason": "남구 용호동 오륙도해맞이공원 POI 와 일치하며 hint 대저는 같은 게시물의 다른 장소에서 번진 값이다."
+ },
+ {
+  "search_name": "첨벙",
+  "decision": "replace",
+  "kakao_place_id": "625948636",
+  "reason": "캡션 주소 민락로 165-5 가 수영구 민락동 첨벙과 일치하며 picked 는 전포동 첨벙이다."
+ },
+ {
+  "search_name": "카이브 송정",
+  "decision": "keep",
+  "reason": "캡션이 지점 없이 카이브 송정이라만 적어 송정의 카이브 5개 지점 중 특정할 수 없고 picked 2호점도 그중 하나다."
+ },
+ {
+  "search_name": "동양사라다",
+  "decision": "replace",
+  "kakao_place_id": "217131038",
+  "reason": "캡션이 남천본점·동래점·남포점·해운대점을 적었는데 picked 민락점은 없고 첫 번째인 남천본점이 후보에 있다."
+ },
+ {
+  "search_name": "부산어린이대공원",
+  "decision": "replace",
+  "kakao_place_id": "12572854",
+  "reason": "picked 는 매표소이며 공원 자체 POI 부산어린이대공원(테마파크)이 있다."
+ },
+ {
+  "search_name": "두레라움광장",
+  "decision": "keep",
+  "reason": "두레라움 광장 건과 같이 영화의전당 야외광장이라 영화의전당 POI 가 맞다."
+ },
+ {
+  "search_name": "모루비 해리단길 본점",
+  "decision": "keep",
+  "reason": "캡션 주소 우동1로38번길 11 과 모루비 과자점 주소가 같다."
+ },
+ {
+  "search_name": "몽타이 마사지 부산광안점",
+  "decision": "keep",
+  "reason": "캡션 주소 민락동 181-86 과 몽타이마사지 광안리점 주소가 같다."
+ },
+ {
+  "search_name": "1984이바구밀면",
+  "decision": "replace",
+  "kakao_place_id": "1751129106",
+  "reason": "캡션이 부산역 1984이바구밀면이라 했고 후보에 동구 초량동 본점이 있으며 picked 는 서면점이다."
+ },
+ {
+  "search_name": "하단시장",
+  "decision": "replace",
+  "kakao_place_id": "988291487",
+  "reason": "캡션의 하단오일시장이며 주소 하단동 612 가 하단오일상설시장 POI 와 정확히 일치하고 picked 시장횟집은 무관하다."
+ },
+ {
+  "search_name": "광안리",
+  "decision": "replace",
+  "kakao_place_id": "8202423",
+  "reason": "광안리 어방축제 행사장은 광안리해수욕장이고 picked 는 재활의학과의원으로 업종이 다르다."
+ },
+ {
+  "search_name": "무장애숲길",
+  "decision": "replace",
+  "kakao_place_id": "26564368",
+  "reason": "구포 무장애숲길은 북구 구포동 산책로인데 picked 는 울산 간절곶 무장애나눔길로 지역이 다르고 카카오에 구포무장애숲길 무장애탐방구간 POI 가 있다."
+ },
+ {
+  "search_name": "생초국제조각공원",
+  "decision": "replace",
+  "kakao_place_id": "12392294",
+  "reason": "검색어는 공원인데 picked 는 산청꽃잔디축제 행사 POI 이고 후보에 같은 주소의 생초국제조각공원이 있다."
+ }
+]

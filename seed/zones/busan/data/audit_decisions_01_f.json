@@ -1,0 +1,267 @@
+[
+ {
+  "search_name": "3found 서면전포본점",
+  "decision": "keep",
+  "reason": "3found 서면전포본점은 쓰리파운드 서면전포본점의 영문 표기이며 부산진구 전포동 양식(파스타) 항목과 picked 주소와 업종이 일치한다."
+ },
+ {
+  "search_name": "모모스커피",
+  "decision": "keep",
+  "reason": "캡션은 모모스커피를 고메셀렉션 협찬 브랜드로만 언급하고 지점을 특정하지 않으므로 부산본점을 브랜드 대표로 두는 것이 맞다."
+ },
+ {
+  "search_name": "광안 포디움프레스티지",
+  "decision": "replace",
+  "kakao_place_id": "858158",
+  "reason": "검색어는 전시 장소인 건물 광안 포디움프레스티지이고 picked 이레브는 같은 주소의 다른 이름 카페라, 이름이 같은 시설 후보(광안포디움프레스티지)로 바꾼다."
+ },
+ {
+  "search_name": "대창인생",
+  "decision": "replace",
+  "kakao_place_id": "1311011144",
+  "reason": "253곳 목록 158번 대창인생의 동네 칸이 부산진구인데 picked는 연제구 시청점이므로 부산진구 전포동의 전포직영점이 맞다."
+ },
+ {
+  "search_name": "페이센동 서면본점",
+  "decision": "keep",
+  "reason": "페이센동 서면본점은 부산진구 항목이며 picked 페이센동 서면(전포동)과 지점명 표기만 다르다."
+ },
+ {
+  "search_name": "사카나",
+  "decision": "replace",
+  "kakao_place_id": "94251088",
+  "reason": "술집 모음 슬라이드에 사카나가 영도구 동삼동 344, @umino_sakana로 적혀 있어 영도구 동삼동 344-11의 일본식주점 사카나가 맞고 picked 사카나라멘(광안동)은 다른 가게다."
+ },
+ {
+  "search_name": "스스키노",
+  "decision": "keep",
+  "reason": "같은 슬라이드의 세 주소를 카카오로 대조하면 우동 397-22는 나가하마만게츠, 남천동 3-60은 난파센이고 전포동 674-9가 스스키노라서 picked 전포본점이 맞다."
+ },
+ {
+  "search_name": "웨이브락",
+  "decision": "replace",
+  "kakao_place_id": "1473458003",
+  "reason": "실내데이트 슬라이드가 수영구 편이고 @waverock_gwangan 핸들이 붙어 있어 수영구 남천동의 웨이브락 남천점이 맞고 picked 서면점은 다른 지점이다."
+ },
+ {
+  "search_name": "밀양순대돼지국밥",
+  "decision": "replace",
+  "kakao_place_id": "960933553",
+  "reason": "253곳 목록 18번 밀양순대돼지국밥의 동네 칸이 해운대구이므로 카카오 검색으로 찾은 밀양순대돼지국밥 해운대점(우동 1317)이 맞고 picked 서면점은 다른 지점이다."
+ },
+ {
+  "search_name": "금정문화회관 금샘미술관",
+  "decision": "replace",
+  "kakao_place_id": "430520900",
+  "reason": "전시 장소가 금정문화회관 금샘미술관인데 picked는 같은 주소의 단체 금정문화재단이라 이름이 같은 미술관 후보로 바꾼다."
+ },
+ {
+  "search_name": "짱탁구장",
+  "decision": "replace",
+  "kakao_place_id": "1367486757",
+  "reason": "실내데이트 슬라이드가 금정구 편이고 같은 칸의 주주타임과 티앤북스가 장전동 414-23 부산대 앞이므로 카카오 검색으로 찾은 짱탁구장 부산대점(장전동 414-11)이 맞고 picked 양정점은 부산진구다."
+ },
+ {
+  "search_name": "카페 린",
+  "decision": "keep",
+  "reason": "같은 슬라이드의 세 주소 중 광안동 138-15는 카페 공원의 주소이고 초량동 110-25가 카페 린이라 판독자가 옆 칸 주소를 붙인 것이며 picked 카페린(초량동 110)이 맞다."
+ },
+ {
+  "search_name": "부산시립미술관",
+  "decision": "replace",
+  "kakao_place_id": "7900239",
+  "reason": "부산시립미술관이 전시 기관으로 언급됐는데 picked는 부속 작은도서관이라 이름이 같은 미술관 후보로 바꾼다."
+ },
+ {
+  "search_name": "상국이네",
+  "decision": "replace",
+  "kakao_place_id": "9089301",
+  "reason": "253곳 목록 3번 상국이네(해운대구, 떡볶이)는 지점명 없이 적혀 있어 해운대시장의 본래 상국이네가 맞고 picked는 신세계 센텀시티 입점 분점이다."
+ },
+ {
+  "search_name": "구포촌국수 부산대",
+  "decision": "replace",
+  "kakao_place_id": "11817591",
+  "reason": "253곳 목록의 구포촌국수는 금정구 항목인데 picked는 부산진구 서면점이므로 금정구 남산동의 구포촌국수가 맞다."
+ },
+ {
+  "search_name": "대구iM뱅크파크",
+  "decision": "replace",
+  "kakao_place_id": "7816505",
+  "reason": "떡볶이페스티벌의 행사장이 대구iM뱅크PARK(고성동3가 2)로 적혀 있는데 picked는 행사 자체라, 카카오 검색으로 찾은 같은 주소의 축구장 대구iM뱅크파크로 바꾼다."
+ },
+ {
+  "search_name": "트레져스커피",
+  "decision": "replace",
+  "kakao_place_id": "1976387479",
+  "reason": "블루리본 슬라이드의 문현동 59-182는 카카오에 없는 번지이고 트레져스커피 카카오 항목 중 문현동과 붙어 있는 전포동 308-1 매장이 대표 항목이라 그쪽이 맞고 picked 사직동 매장은 동래구라 멀다."
+ },
+ {
+  "search_name": "티앤북스",
+  "decision": "replace",
+  "kakao_place_id": "1471667147",
+  "reason": "실내데이트 슬라이드가 금정구 편인데 picked는 동래구 사직점이라 카카오 검색으로 찾은 티앤북스 부산대(장전동 414-23)가 맞다."
+ },
+ {
+  "search_name": "이가네떡볶이",
+  "decision": "replace",
+  "kakao_place_id": "20204736",
+  "reason": "253곳 목록 87번 이가네떡볶이의 동네 칸이 중구이므로 카카오 검색으로 찾은 중구 부평동의 이가네떡볶이 본점이 맞고 picked 롯데백화점 부산본점은 부산진구 분점이다."
+ },
+ {
+  "search_name": "돌낙집",
+  "decision": "replace",
+  "kakao_place_id": "66796789",
+  "reason": "같은 슬라이드의 두 주소를 대조하면 범천동 837-43은 원조할매낙지이고 좌동 1357-4가 돌낙집이라 후보 돌낙집 본점이 맞고 picked 시청직영점은 다른 지점이다."
+ },
+ {
+  "search_name": "3found",
+  "decision": "keep",
+  "reason": "슬라이드가 3found의 주소를 전포동 693-2로 적었고 picked 쓰리파운드 서면전포본점 주소와 같다."
+ },
+ {
+  "search_name": "엘부리또",
+  "decision": "keep",
+  "reason": "같은 슬라이드의 세 주소 중 남천동 5-14는 알로하오노, 중동 1256-3은 샐로우이고 대연동 459가 엘부리또라 picked가 맞다."
+ },
+ {
+  "search_name": "청학동로 공영주차장",
+  "decision": "drop",
+  "reason": "공영주차장 목록의 청학동로(노외, 청학동 120-8)는 카카오에 없고 picked 청학2동공영주차장(청학동 99-229)은 같은 목록의 다른 주차장이다."
+ },
+ {
+  "search_name": "부사노뎅",
+  "decision": "keep",
+  "reason": "술집 모음의 수영구 편에 부사노뎅이 오뎅바로 적혀 있어 picked 부사노뎅 광안리본점이 맞다."
+ },
+ {
+  "search_name": "중앙횟집",
+  "decision": "keep",
+  "reason": "같은 슬라이드의 두 주소 중 전포동 334-40은 목탄이고 범천동 844-79가 중앙횟집이라 picked가 맞다."
+ },
+ {
+  "search_name": "쌍둥이돼지국밥 동래",
+  "decision": "replace",
+  "kakao_place_id": "11943082",
+  "reason": "253곳 목록의 쌍둥이돼지국밥은 동래구 항목인데 picked는 연제구 연산동이라 동래구 사직동의 쌍둥이돼지국밥이 맞다."
+ },
+ {
+  "search_name": "보문관광단지",
+  "decision": "replace",
+  "kakao_place_id": "10170779",
+  "reason": "경주 코스의 보문관광단지(신평동)인데 picked는 단지 안의 호텔이라 이름이 같은 관광단지 후보로 바꾼다."
+ },
+ {
+  "search_name": "바이스벌사",
+  "decision": "keep",
+  "reason": "부산커피클럽 참여 로스터리 바이스벌사는 picked 바이스벌사로스터리(전포동 카페)와 접미만 다르다."
+ },
+ {
+  "search_name": "금정산",
+  "decision": "replace",
+  "kakao_place_id": "8236930",
+  "reason": "봄 데이트 목록의 금정산 등산인데 picked는 견본주택이라 카카오의 산 항목 금정산으로 바꾸며, 산이 부산과 양산에 걸쳐 있어 카카오 주소가 양산시로 표기된다."
+ },
+ {
+  "search_name": "유수",
+  "decision": "replace",
+  "kakao_place_id": "2041739031",
+  "reason": "253곳 목록 244번 유수는 사상구 일식(사시미, 봉초밥)인데 picked는 금정구 베이커리라 카카오 검색으로 찾은 사상구 괘법동의 일본식주점 유수가 맞다."
+ },
+ {
+  "search_name": "오아스로스터스",
+  "decision": "drop",
+  "reason": "부산커피클럽 참여 로스터리 오아스로스터스는 카카오에 없고 picked 모듈커피로스터스는 다른 상호다."
+ },
+ {
+  "search_name": "의령식당 해운대",
+  "decision": "keep",
+  "reason": "253곳 목록의 의령식당은 해운대구 항목이고 picked 의령식당(해운대구 우동)과 이름과 구가 일치한다."
+ },
+ {
+  "search_name": "어나더미네스",
+  "decision": "keep",
+  "reason": "게시물에 주소가 없고 어나더미네스 두 지점이 모두 같은 상호의 카페라 picked를 유지한다."
+ },
+ {
+  "search_name": "원조소문난칼국수 동래",
+  "decision": "keep",
+  "reason": "253곳 목록의 원조소문난칼국수는 동래구 항목이고 picked가 동래구 온천동이다."
+ },
+ {
+  "search_name": "선창횟집",
+  "decision": "keep",
+  "reason": "253곳 목록 2번 선창횟집은 해운대구 생선회코스이고 picked가 해운대구 중동 달맞이길이다."
+ },
+ {
+  "search_name": "모디포차 닭도리탕 영도",
+  "decision": "keep",
+  "reason": "모디포차는 카카오에 영도구 봉래동 1호점 하나만 있고 게시물도 영도 술집으로 말하므로 같은 가게로 본다."
+ },
+ {
+  "search_name": "밥이보약",
+  "decision": "replace",
+  "kakao_place_id": "1581823961",
+  "reason": "같은 슬라이드의 세 주소 중 신창동2가 12-5는 돌고래순두부, 안락동 436-2는 고메밀면이고 전포동 686-이 밥이보약 65라 후보 밥이보약65(전포동 686-1)가 맞다."
+ },
+ {
+  "search_name": "미친막창 부산본점",
+  "decision": "replace",
+  "kakao_place_id": "990108683",
+  "reason": "253곳 목록 88번 미친막창 부산본점의 동네 칸이 중구이므로 후보 미친막창(중구 부평동1가)이 맞고 picked 서면점은 다른 지점이다."
+ },
+ {
+  "search_name": "거인왕돈까스",
+  "decision": "keep",
+  "reason": "거인왕돈까스의 주소 영선동4가 1040이 picked 흰여울돈까스와 같고 카카오 키워드 검색에서 거인왕돈까스가 이 항목 하나만 돌려줘 같은 가게의 다른 표기로 본다."
+ },
+ {
+  "search_name": "인얼스커피",
+  "decision": "keep",
+  "reason": "게시물에 지점 정보가 없고 인얼스커피 후보가 모두 같은 브랜드라 picked를 유지한다."
+ },
+ {
+  "search_name": "마즈도 기장",
+  "decision": "replace",
+  "kakao_place_id": "725870886",
+  "reason": "253곳 목록 152번 마즈도는 기장군 일식(아부라소바)이고 OCR에 마츠도로도 읽히므로 기장읍 당사리의 마츠도가 맞고 picked 공유오피스는 업종이 다르다."
+ },
+ {
+  "search_name": "미광",
+  "decision": "replace",
+  "kakao_place_id": "1338317926",
+  "reason": "술집 모음의 금정구 장전동 편에 미광이 스지전골과 한우타다끼 안주로 적혀 있어 장전동의 요리주점 미광이 맞고 picked 미광헤어는 미용실이다."
+ },
+ {
+  "search_name": "울산문화의거리",
+  "decision": "drop",
+  "reason": "성남동 커피페스티벌의 행사장 울산문화의거리는 카카오에 거리 자체 항목이 없고 picked 스타모텔은 무관한 숙박업소다."
+ },
+ {
+  "search_name": "PUSIL 광안리",
+  "decision": "keep",
+  "reason": "253곳 목록 81번 PUSIL 광안리는 수영구 양식(뇨끼, 파스타)이고 picked 푸실(수영구 남천동 이탈리안)과 일치한다."
+ },
+ {
+  "search_name": "계주 숯불닭갈비 사상",
+  "decision": "replace",
+  "kakao_place_id": "1501179194",
+  "reason": "253곳 목록 241번 계주 숯불닭갈비의 동네 칸이 사상구이므로 후보 계주숯불닭갈비(사상구 괘법동)가 맞고 picked 서면직영점은 다른 지점이다."
+ },
+ {
+  "search_name": "얼크니손칼국수 기장",
+  "decision": "replace",
+  "kakao_place_id": "9903563",
+  "reason": "253곳 목록 134번 얼크니손칼국수는 기장군 항목인데 picked는 금정구 주차장이라 후보 얼크니손칼국수 기장(기장읍 교리)이 맞다."
+ },
+ {
+  "search_name": "고옥 광안리",
+  "decision": "keep",
+  "reason": "253곳 목록의 고옥은 수영구 항목이고 picked 고옥(수영구 남천동 일식집)과 일치한다."
+ },
+ {
+  "search_name": "베르",
+  "decision": "drop",
+  "reason": "우체국 맛집 목록의 베르는 동래구 명륜동 672-23인데 그 번지 주변에 베르가 카카오에 없고 picked 베르는 부산진구 전포동의 수예 공방이다."
+ }
+]

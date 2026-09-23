@@ -1,0 +1,154 @@
+[
+ {
+  "search_name": "슈퍼크리스피 부산구서점",
+  "decision": "keep",
+  "reason": "캡션 주소 구서로 29와 picked 주소가 일치하고 지점명도 같다."
+ },
+ {
+  "search_name": "소소한한우",
+  "decision": "keep",
+  "reason": "캡션 주소 다송로72번길 33과 picked 소소한한우 주소가 일치한다."
+ },
+ {
+  "search_name": "비아조",
+  "decision": "keep",
+  "reason": "캡션 주소 식만로 164(식만동 828-8)와 picked 카페 비아조 주소가 일치한다."
+ },
+ {
+  "search_name": "으뜸플러스안경 해운대역점",
+  "decision": "keep",
+  "reason": "캡션이 해운대역점과 해운대해수욕장점을 같은 가게로 함께 적었고 주소 구남로11번길 30이 picked와 일치한다."
+ },
+ {
+  "search_name": "냥레스트",
+  "decision": "keep",
+  "reason": "캡션 주소 용소로7번길 16-1과 picked 냥레스트 주소가 일치한다."
+ },
+ {
+  "search_name": "딘",
+  "decision": "keep",
+  "reason": "캡션 주소 광장로87번길 38과 picked 요리주점 딘 주소가 일치한다."
+ },
+ {
+  "search_name": "푸룻푸룻",
+  "decision": "keep",
+  "reason": "캡션 주소 광남로 156과 picked 푸룻푸룻 주소가 일치한다."
+ },
+ {
+  "search_name": "양화옥 해운대점",
+  "decision": "keep",
+  "reason": "캡션 주소 마린시티3로 46과 picked 양화옥 해운대직영점 주소가 일치한다."
+ },
+ {
+  "search_name": "신세계백화점 센텀시티몰",
+  "decision": "replace",
+  "kakao_place_id": "27470238",
+  "reason": "캡션은 센텀시티몰 지하 1층 팝업 행사장인데 picked는 입점 매장 블랙야크이고 후보에 신세계 센텀시티몰 본 항목이 있다."
+ },
+ {
+  "search_name": "킷타",
+  "decision": "keep",
+  "reason": "캡션 주소 동성로49번길 17과 picked 일본식주점 킷타 주소가 일치한다."
+ },
+ {
+  "search_name": "와쿠와쿠 광안리점",
+  "decision": "keep",
+  "reason": "캡션 주소 광안해변로255번길 5와 picked 와쿠와쿠 광안리점 주소가 일치한다."
+ },
+ {
+  "search_name": "중화객잔진",
+  "decision": "keep",
+  "reason": "캡션 주소 서면로 31과 picked 중화객잔진 주소가 일치한다."
+ },
+ {
+  "search_name": "화담장어",
+  "decision": "keep",
+  "reason": "캡션 주소 광남로 120과 picked 화담장어 광안점 주소가 일치한다."
+ },
+ {
+  "search_name": "치플레 광안점",
+  "decision": "keep",
+  "reason": "캡션 주소 민락로 21과 picked 치플레 주소가 일치하고 신세계센텀점은 다른 지점이다."
+ },
+ {
+  "search_name": "따끈따끈베이커리",
+  "decision": "keep",
+  "reason": "캡션이 대구 동성로3가 7-6을 명시했고 picked가 그 주소의 따끈따끈베이커리다."
+ },
+ {
+  "search_name": "후키친",
+  "decision": "keep",
+  "reason": "캡션 주소 중앙대로680번가길 80-16과 picked 후키친 서면본점 주소가 일치한다."
+ },
+ {
+  "search_name": "이동맨숀",
+  "decision": "keep",
+  "reason": "캡션 주소 이동길 9-1(이천리 265-1)과 picked 숙박 이동맨숀 주소가 일치한다."
+ },
+ {
+  "search_name": "석암생소금구이 부산남포점",
+  "decision": "keep",
+  "reason": "캡션 주소 광복로 17-1과 picked 주소가 일치하고 지점명도 같다."
+ },
+ {
+  "search_name": "한끼니쿠",
+  "decision": "keep",
+  "reason": "캡션이 화명동 금곡대로 205를 명시했고 picked가 그 주소의 한끼니쿠 화명점이다."
+ },
+ {
+  "search_name": "해쉬커피 서면1호점",
+  "decision": "keep",
+  "reason": "캡션 주소 서면문화로 44-1과 picked 주소가 일치하고 지점명도 같다."
+ },
+ {
+  "search_name": "주렁박",
+  "decision": "keep",
+  "reason": "캡션 주소 초량중로34번길 18과 picked 국밥집 주렁박 주소가 일치한다."
+ },
+ {
+  "search_name": "불필요 수영직영점",
+  "decision": "keep",
+  "reason": "캡션 주소 수영로680번길 21과 picked 주소가 일치하고 지점명도 같다."
+ },
+ {
+  "search_name": "동삼동불짬뽕",
+  "decision": "keep",
+  "reason": "캡션 주소 동삼남로 21과 picked 동삼동불짬뽕 주소가 일치한다."
+ },
+ {
+  "search_name": "달조리법 광안점",
+  "decision": "keep",
+  "reason": "캡션 주소 민락로 10과 picked 달조리법 광안점 주소가 일치한다."
+ },
+ {
+  "search_name": "까사쏠레",
+  "decision": "keep",
+  "reason": "캡션이 울산 울주군 해맞이로 1271-40을 명시했고 picked가 그 주소의 펜션 까사쏠레다."
+ },
+ {
+  "search_name": "다운트빌리지",
+  "decision": "keep",
+  "reason": "캡션 주소 감포로102번길 23-3과 picked 카페 다운트빌리지 주소가 일치한다."
+ },
+ {
+  "search_name": "김해공항",
+  "decision": "replace",
+  "kakao_place_id": "8239831",
+  "reason": "캡션은 김해공항 자체인데 picked는 공항 안 출입국외국인사무소이고, 카카오에 공항 단일 항목이 없어 캡션 주소 대저2동 2350-1의 공항 항목인 김해국제공항 국제선청사로 바꾼다."
+ },
+ {
+  "search_name": "해미",
+  "decision": "keep",
+  "reason": "캡션 주소 흑교로 15와 picked 해물 식당 해미 주소가 일치한다."
+ },
+ {
+  "search_name": "샌디스 남천동",
+  "decision": "keep",
+  "reason": "캡션 주소 남천바다로 38-1과 picked 디저트카페 샌디스 주소가 일치한다."
+ },
+ {
+  "search_name": "소문난순대",
+  "decision": "keep",
+  "reason": "캡션 주소 당감로16번길 33과 picked 당감동 소문난순대 주소가 일치하고 연산동 동명 가게는 다른 주소다."
+ }
+]

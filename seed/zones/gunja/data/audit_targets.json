@@ -1,0 +1,283 @@
+[
+ {
+  "search_name": "힘찬갯벌낙지",
+  "method": "gunja1200_nearest:힘찬갯벌낙지",
+  "picked": {
+   "kakao_place_id": "17184149",
+   "name": "힘찬갯벌낙지",
+   "road_address": "서울 광진구 능동로37길 6",
+   "address": "서울 광진구 중곡동 648-14",
+   "category": "음식점 > 한식 > 해물,생선"
+  },
+  "evidence_addr": [],
+  "evidence_hint": [
+   "광진구 군자역",
+   "군자역"
+  ]
+ },
+ {
+  "search_name": "본전주먹구이 군자본점",
+  "method": "gunja1200_unique:본전주먹구이",
+  "picked": {
+   "kakao_place_id": "11887286",
+   "name": "본전주먹구이",
+   "road_address": "서울 광진구 능동로35길 32",
+   "address": "서울 광진구 군자동 472-7",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  "evidence_addr": [],
+  "evidence_hint": []
+ },
+ {
+  "search_name": "마우로아 2015",
+  "method": "manual_battery",
+  "picked": {
+   "kakao_place_id": "2109503059",
+   "name": "마우로아",
+   "road_address": "서울 광진구 능동로 320",
+   "address": "서울 광진구 중곡동 158-24",
+   "category": "음식점 > 양식"
+  },
+  "evidence_addr": [
+   "서울 광진구 능동로 320 1층 mau loa"
+  ],
+  "evidence_hint": []
+ },
+ {
+  "search_name": "후타리 본점",
+  "method": "addr_radius_300:후타리",
+  "picked": {
+   "kakao_place_id": "1894400574",
+   "name": "후타리",
+   "road_address": "서울 광진구 긴고랑로 58",
+   "address": "서울 광진구 중곡동 41-43",
+   "category": "음식점 > 술집 > 일본식주점"
+  },
+  "evidence_addr": [
+   "서울 광진구 긴고랑로 58"
+  ],
+  "evidence_hint": [
+   "군자"
+  ]
+ },
+ {
+  "search_name": "그릴드 패티",
+  "method": "gunja1200_nearest:그릴드 패티",
+  "picked": {
+   "kakao_place_id": "831616827",
+   "name": "그릴드 패티",
+   "road_address": "서울 광진구 면목로 25",
+   "address": "서울 광진구 군자동 48-49",
+   "category": "음식점 > 양식 > 햄버거"
+  },
+  "evidence_addr": [],
+  "evidence_hint": [
+   "군자역"
+  ]
+ },
+ {
+  "search_name": "현심야식당",
+  "method": "address_multi_nearest",
+  "picked": {
+   "kakao_place_id": "688665881",
+   "name": "현이자카야",
+   "road_address": "서울 광진구 자양로43길 61",
+   "address": "서울 광진구 중곡동 115-6",
+   "category": "음식점 > 술집 > 일본식주점"
+  },
+  "evidence_addr": [
+   "서울 광진구 자양로43길 61 1층"
+  ],
+  "evidence_hint": [
+   "아차산역 근처"
+  ]
+ },
+ {
+  "search_name": "브네",
+  "method": "gunja_radius_unique",
+  "picked": {
+   "kakao_place_id": "1483784768",
+   "name": "브네피",
+   "road_address": "서울 광진구 군자로 166-1",
+   "address": "서울 광진구 군자동 45-36",
+   "category": "음식점 > 카페 > 테마카페 > 디저트카페"
+  },
+  "evidence_addr": [],
+  "evidence_hint": [
+   "군자, 돈가스집"
+  ]
+ },
+ {
+  "search_name": "윤숲 후루츠산도점",
+  "method": "fuzzy:윤숲 후르츠산도:1.00",
+  "picked": {
+   "kakao_place_id": "1775568752",
+   "name": "윤숲 후르츠산도점",
+   "road_address": "서울 광진구 면목로7길 8",
+   "address": "서울 광진구 중곡동 628-7",
+   "category": "음식점 > 카페"
+  },
+  "evidence_addr": [
+   "서울 광진구 면목로7길 8 1층"
+  ],
+  "evidence_hint": []
+ },
+ {
+  "search_name": "오스트리아 현",
+  "method": "fuzzy:오스테리아 현:1.00",
+  "picked": {
+   "kakao_place_id": "789445511",
+   "name": "오스테리아현",
+   "road_address": "서울 광진구 능동로 237",
+   "address": "서울 광진구 군자동 249",
+   "category": "음식점 > 양식 > 이탈리안"
+  },
+  "evidence_addr": [
+   "서울 광진구 능동로 237 1층"
+  ],
+  "evidence_hint": []
+ },
+ {
+  "search_name": "군자주민",
+  "method": "addr_radius_300:군자주민",
+  "picked": {
+   "kakao_place_id": "47871580",
+   "name": "군자주민",
+   "road_address": "서울 광진구 천호대로112길 28",
+   "address": "서울 광진구 능동 224-15",
+   "category": "음식점 > 한식"
+  },
+  "evidence_addr": [
+   "서울 광진구 능동 224-15"
+  ],
+  "evidence_hint": [
+   "서울 군자동"
+  ]
+ },
+ {
+  "search_name": "소요 군자",
+  "method": "manual_battery",
+  "picked": {
+   "kakao_place_id": "1610420443",
+   "name": "소요",
+   "road_address": "서울 광진구 군자로 35",
+   "address": "서울 광진구 화양동 16-1",
+   "category": "음식점 > 술집"
+  },
+  "evidence_addr": [],
+  "evidence_hint": [
+   "군자 이자카야"
+  ]
+ },
+ {
+  "search_name": "제주올레포차",
+  "method": "gunja_radius_unique",
+  "picked": {
+   "kakao_place_id": "15806357",
+   "name": "제주올레포차 군자본점",
+   "road_address": "서울 광진구 능동로35길 41",
+   "address": "서울 광진구 군자동 471-1",
+   "category": "음식점 > 한식 > 해물,생선"
+  },
+  "evidence_addr": [],
+  "evidence_hint": [
+   "제주 감성 포차, 해산물"
+  ]
+ },
+ {
+  "search_name": "대명소곱창",
+  "method": "gunja1200_nearest:대명소곱창",
+  "picked": {
+   "kakao_place_id": "14697504",
+   "name": "대명소곱창",
+   "road_address": "서울 광진구 능동로 298",
+   "address": "서울 광진구 능동 279-2",
+   "category": "음식점 > 한식 > 육류,고기 > 곱창,막창"
+  },
+  "evidence_addr": [],
+  "evidence_hint": [
+   "소곱창"
+  ]
+ },
+ {
+  "search_name": "능동곱창",
+  "method": "gunja1200_nearest:능동곱창",
+  "picked": {
+   "kakao_place_id": "15392743",
+   "name": "능동곱창전문점",
+   "road_address": "서울 광진구 능동로36길 15",
+   "address": "서울 광진구 능동 220-13",
+   "category": "음식점 > 한식 > 육류,고기 > 곱창,막창"
+  },
+  "evidence_addr": [],
+  "evidence_hint": [
+   "소곱창"
+  ]
+ },
+ {
+  "search_name": "윤슾 후르츠산도",
+  "method": "fuzzy:윤숲 후르츠산도:1.00",
+  "picked": {
+   "kakao_place_id": "1775568752",
+   "name": "윤숲 후르츠산도점",
+   "road_address": "서울 광진구 면목로7길 8",
+   "address": "서울 광진구 중곡동 628-7",
+   "category": "음식점 > 카페"
+  },
+  "evidence_addr": [
+   "서울 광진구 면목로7길 8 1층"
+  ],
+  "evidence_hint": [
+   "과일 산도, 파르페 카페"
+  ]
+ },
+ {
+  "search_name": "멕시칼리 군자",
+  "method": "gunja1200_unique:멕시칼리",
+  "picked": {
+   "kakao_place_id": "1130537615",
+   "name": "멕시칼리",
+   "road_address": "서울 광진구 천호대로 634",
+   "address": "서울 광진구 능동 255-4",
+   "category": "음식점 > 양식 > 멕시칸,브라질"
+  },
+  "evidence_addr": [],
+  "evidence_hint": [
+   "멕시칸 음식점 (간판: SLOWLY BUT SURELY EST.2017)"
+  ]
+ },
+ {
+  "search_name": "윤키 베이크샵",
+  "method": "fuzzy:윤키:1.00",
+  "picked": {
+   "kakao_place_id": "98016856",
+   "name": "윤키",
+   "road_address": "서울 광진구 능동로38길 27",
+   "address": "서울 광진구 중곡동 142-21",
+   "category": "음식점 > 카페 > 테마카페 > 디저트카페"
+  },
+  "evidence_addr": [
+   "서울 광진구 능동로38길 27 1층"
+  ],
+  "evidence_hint": [
+   "베이크샵, 타르트·구움과자"
+  ]
+ },
+ {
+  "search_name": "싸우전드",
+  "method": "manual_battery",
+  "picked": {
+   "kakao_place_id": "714768981",
+   "name": "따우전드",
+   "road_address": "서울 광진구 긴고랑로12길 59",
+   "address": "서울 광진구 중곡동 259-12",
+   "category": "음식점 > 카페 > 커피전문점"
+  },
+  "evidence_addr": [
+   "서울 광진구 긴고랑로12길 59 1층"
+  ],
+  "evidence_hint": [
+   "아메리칸 파이 카페"
+  ]
+ }
+]

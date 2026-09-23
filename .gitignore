@@ -1,0 +1,40 @@
+# 시스템
+.DS_Store
+
+# 비밀
+seed/.env.local
+
+# 의존성
+seed/node_modules/
+
+# 용량이 크고 다시 받을 수 있는 원본 미디어
+seed/zones/*/media/
+seed/zones/*/slides/
+seed/zones/*/thumbs_raw/
+seed/zones/*/thumbs_display/
+
+# 채집 원본 번들(브라우저에서 다시 내려받는다)
+seed/zones/*/data/feed-bundle*.json
+seed/zones/*/data/candidates-raw-*.json
+
+# 번들에서 다시 만들 수 있는 중간 산출물
+seed/zones/*/data/posts/
+seed/zones/*/data/chunks*/
+seed/zones/*/data/parsed_chunks*/
+seed/zones/*/data/parsed_media*/
+seed/zones/*/data/ocr_*/
+seed/zones/*/data/codes*.json
+seed/zones/*/data/place_registry*.json
+seed/zones/*/data/post_places_merged*.json
+seed/zones/*/data/needs_media*.json
+seed/zones/*/audit_scratch/
+
+# 실행 로그
+seed/zones/*/rounds/*/*.log
+
+# 파이썬
+__pycache__/
+*.pyc
+
+# 컴파일한 OCR 바이너리(swiftc 로 다시 만든다)
+seed/scripts/ocr/ocr

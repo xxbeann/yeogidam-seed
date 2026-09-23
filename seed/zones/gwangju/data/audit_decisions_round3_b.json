@@ -1,0 +1,228 @@
+[
+ {
+  "search_name": "메타세콰이어길",
+  "decision": "keep",
+  "reason": "캡션의 담양군 담양읍 학동리 메타세콰이어길이며 picked 메타세쿼이아 가로수길이 같은 담양 명소다."
+ },
+ {
+  "search_name": "갤러리존 충장로",
+  "decision": "replace",
+  "kakao_place_id": "8778955",
+  "reason": "캡션 주소 충장로2가 18에 있는 상가 갤러리존(8778955)이 카카오에 따로 있고, picked 쿵스게임랜드는 그 건물 안의 오락실이다."
+ },
+ {
+  "search_name": "아키 첨단",
+  "decision": "keep",
+  "reason": "광주에 아키라는 음식점은 첨단 신용동 한 곳뿐이고 위치가 첨단 목록과 맞아 같은 가게로 본다."
+ },
+ {
+  "search_name": "전남대학교 대운동장",
+  "decision": "replace",
+  "kakao_place_id": "27202709",
+  "reason": "picked는 서영대 운동장이고, 전남대 정문 안 종합운동장(27202709)이 캡션의 전대 운동장이다."
+ },
+ {
+  "search_name": "예술공간 소촌",
+  "decision": "replace",
+  "kakao_place_id": "26568042",
+  "reason": "캡션 주소 광산구 소촌동 845는 소촌아트팩토리(26568042)이며 picked 공간예술은 송정동 인테리어 업체다."
+ },
+ {
+  "search_name": "호정식품창평한과",
+  "decision": "replace",
+  "kakao_place_id": "21808879",
+  "reason": "캡션이 지정한 창평면 의병로 217 매장은 카카오의 창평한과(21808879)이고 picked는 금성면에 있는 호정식품 공장이다."
+ },
+ {
+  "search_name": "아쿠아나",
+  "decision": "replace",
+  "kakao_place_id": "14637055",
+  "reason": "캡션의 화순 아쿠아나 워터파크는 후보 금호리조트 화순아쿠아나(14637055)이며 picked는 같은 단지의 스파리조트 숙박 항목이다."
+ },
+ {
+  "search_name": "힐링족욕 전남대",
+  "decision": "keep",
+  "reason": "광주에 힐링족욕은 문흥점 한 곳뿐이라 챌린지 목록의 힐링족욕은 이 지점으로 본다."
+ },
+ {
+  "search_name": "푸름",
+  "decision": "replace",
+  "kakao_place_id": "792798578",
+  "reason": "캡션의 동명동 신상 카페 푸름은 후보 중 동명동 72-16의 카페 푸름(792798578)이고 picked는 금호동 어린이공원이다."
+ },
+ {
+  "search_name": "양동시장 호떡",
+  "decision": "drop",
+  "reason": "간판 없이 해농물산 앞에서 할머니가 파는 호떡 노점이라 카카오 등재 대상이 아니며 picked 파리바게뜨는 무관하다."
+ },
+ {
+  "search_name": "대접나주배닭강정 나주본점",
+  "decision": "keep",
+  "reason": "캡션 주소 나주시 우정로 106과 picked 대접닭강정 빛가람본점 주소가 같아 상호 표기만 다른 같은 가게다."
+ },
+ {
+  "search_name": "레브 동명동",
+  "decision": "replace",
+  "kakao_place_id": "1347720903",
+  "reason": "동명동 브런치 파스타 가게 레브는 동명동 68-35의 양식당 레브(1347720903)이며 picked 레브헤어는 용봉동 미용실이다."
+ },
+ {
+  "search_name": "돈페 수완",
+  "decision": "keep",
+  "reason": "광주에 돈페는 하남점 한 곳뿐이고 하남동은 수완지구와 붙어 있어 챌린지 목록의 돈페로 본다."
+ },
+ {
+  "search_name": "SK에너지 보람주유소",
+  "decision": "keep",
+  "reason": "캡션 힌트의 북구 신안동 473-1 주소와 picked 보람주유소 주소가 같다."
+ },
+ {
+  "search_name": "캣툰만화카페",
+  "decision": "keep",
+  "reason": "캡션 주소 첨단중앙로106번길 29와 picked 캣툰 광주첨단점 주소가 같고 업종도 만화카페로 맞는다."
+ },
+ {
+  "search_name": "몬스터대패 첨단본점",
+  "decision": "drop",
+  "reason": "캡션 주소 첨단중앙로152번길 6-33의 몬스터대패 첨단본점은 카카오에 없고 picked는 다른 지점인 신가점이다."
+ },
+ {
+  "search_name": "청진동",
+  "decision": "drop",
+  "reason": "같은 계정의 이전 글에서 수육 맛집 청진동은 상무대로868번길 19-1의 원조쌍촌할매청진동해장국인데 카카오에 없고 picked는 치평동의 다른 청진동해장국이다."
+ },
+ {
+  "search_name": "영우해장국 쌍촌직영점",
+  "decision": "keep",
+  "reason": "캡션 주소 쌍촌로 58과 picked 영우해장국 본점 주소가 같아 지점명만 다른 같은 가게다."
+ },
+ {
+  "search_name": "점핑배틀 충장로",
+  "decision": "keep",
+  "reason": "충장로 챌린지 항목이고 picked 점핑배틀 광주충장점이 동구 불로동 충장로 상권에 있다."
+ },
+ {
+  "search_name": "소문난쭈꾸미 구시청",
+  "decision": "keep",
+  "reason": "캡션 주소 문화전당로35번길 7-1 바로 옆 9번지의 소문난쭈구미로 표기만 다른 같은 가게다."
+ },
+ {
+  "search_name": "짱탁구장 첨단",
+  "decision": "replace",
+  "kakao_place_id": "82965162",
+  "reason": "첨단 실내데이트 항목이므로 후보 짱탁구장 광주첨단점(82965162)이 맞고 picked는 전남대점이다."
+ },
+ {
+  "search_name": "금호월드뷔페",
+  "decision": "replace",
+  "kakao_place_id": "21363710",
+  "reason": "해시태그 금호월드월드밥과 군분2로 54 지하 주소가 후보 월드밥(21363710)과 맞고 picked 정가네한식뷔페는 같은 건물의 다른 뷔페다."
+ },
+ {
+  "search_name": "야키토리 수완",
+  "decision": "drop",
+  "reason": "수완지구 항목인데 picked 야키토리텐은 상무지구 가게이고 수완에는 야키토리라는 상호가 카카오에 없다."
+ },
+ {
+  "search_name": "J펭귄 타로카페",
+  "decision": "keep",
+  "reason": "전남대 챌린지 항목이고 picked J펭귄타로까페멀티샵이 전남대 후문 중흥동에 있다."
+ },
+ {
+  "search_name": "액티브게임파크 첨단",
+  "decision": "replace",
+  "kakao_place_id": "839214916",
+  "reason": "첨단 실내데이트 항목이므로 후보 액티브게임파크 광주첨단점(839214916)이 맞고 picked는 전남대점이다."
+ },
+ {
+  "search_name": "화엄사 계곡",
+  "decision": "replace",
+  "kakao_place_id": "11206145",
+  "reason": "캡션이 계곡 모음에서 구례 화엄사 계곡을 말하므로 후보 화엄사계곡(11206145)이 맞고 picked는 국립공원 탐방지구 항목이다."
+ },
+ {
+  "search_name": "영숙백숙",
+  "decision": "replace",
+  "kakao_place_id": "1563176149",
+  "reason": "캡션과 위치 태그가 전북 완주 영숙백숙을 말하므로 후보 완주 영숙백숙(1563176149)이 맞고 picked 영숙이네는 광주 산수동 다른 가게다."
+ },
+ {
+  "search_name": "룸즈에이 상무",
+  "decision": "keep",
+  "reason": "상무지구 실내데이트 항목이고 picked 룸즈에이 광주상무점이 치평동 상무지구에 있다."
+ },
+ {
+  "search_name": "반지더하기 충장로",
+  "decision": "keep",
+  "reason": "충장로 챌린지 항목이고 picked 반지더하기 광주점이 충장로4가에 있다."
+ },
+ {
+  "search_name": "붕어의신 충장로",
+  "decision": "keep",
+  "reason": "충장로 챌린지 항목이고 picked 붕어의신낚시카페가 충장로 옆 호남동에 있다."
+ },
+ {
+  "search_name": "멘모찌 수완점",
+  "decision": "drop",
+  "reason": "캡션 주소 수완로50번길 44-11의 멘모찌 수완점은 카카오에 없고 picked 동명직영점은 별도 항목으로 이미 있는 다른 지점이다."
+ },
+ {
+  "search_name": "동가리계곡",
+  "decision": "drop",
+  "reason": "카카오에 동가리계곡이라는 명소 항목이 없고 후보는 동가리 안의 산재골 등 이름이 다른 골짜기들이라 어느 것이 캡션의 계곡인지 확정할 수 없다."
+ },
+ {
+  "search_name": "꾀꾀로 전대후문점",
+  "decision": "drop",
+  "reason": "캡션 주소 우치로110번길 43의 꾀꾀로 전대후문점은 카카오에 없고 picked는 동명동 다른 지점이다."
+ },
+ {
+  "search_name": "진초동순두부",
+  "decision": "replace",
+  "kakao_place_id": "840947734",
+  "reason": "캡션 주소 장성 진원면 초동길 1은 카카오의 초동순두부(840947734) 본점이고 picked는 수완장덕점이다."
+ },
+ {
+  "search_name": "해안선",
+  "decision": "keep",
+  "reason": "캡션이 상무지구 해안선을 말하고 picked 해안선 광주상무점이 치평동 상무지구에 있다."
+ },
+ {
+  "search_name": "한마루",
+  "decision": "drop",
+  "reason": "캡션 주소 발산로 35의 백반집 한마루는 카카오에 없고 picked 한마루는 화정동 건설 시공업체다."
+ },
+ {
+  "search_name": "어텐션 담양",
+  "decision": "replace",
+  "kakao_place_id": "1847742837",
+  "reason": "캡션 주소 담양 금성면 대성리 1049-4와 유저태그 attentionplzzz가 후보 카페 어텐션플리즈(1847742837)와 맞고 picked는 광고대행사다."
+ },
+ {
+  "search_name": "담양 메타세콰이어길",
+  "decision": "keep",
+  "reason": "캡션의 담양읍 학동리 메타세콰이어길이며 picked 메타세쿼이아 가로수길이 같은 담양 명소다."
+ },
+ {
+  "search_name": "전주완산공원",
+  "decision": "keep",
+  "reason": "캡션 주소 동완산동 산 124-1이 picked 완산칠봉꽃동산 주소와 같고 겹벚꽃 터널이 있는 바로 그 자리다."
+ },
+ {
+  "search_name": "포레스트 수목원",
+  "decision": "keep",
+  "reason": "캡션 주소 해남 황산리 산1-4와 picked 4est수목원 주소가 같고 4est는 포레스트의 영문 표기다."
+ },
+ {
+  "search_name": "서빛마루문화예술회관",
+  "decision": "replace",
+  "kakao_place_id": "263988890",
+  "reason": "picked는 주차장 항목이고 후보 서빛마루문화예술회관(263988890) 공연장 본체가 캡션의 공연 전시 장소다."
+ },
+ {
+  "search_name": "연재 동명동",
+  "decision": "replace",
+  "kakao_place_id": "1945054076",
+  "reason": "동명동 물레체험 항목이므로 후보 도자기 공방 스튜디오 연재(1945054076)가 맞고 picked 연재정밀기계는 운암동 공작기계 업체다."
+ }
+]
