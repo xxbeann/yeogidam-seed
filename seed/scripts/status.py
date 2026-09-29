@@ -45,5 +45,7 @@ for z, rounds, acc, done in detail:
         for a in done: by_tier_done[a.get("tier", "?")] += 1
         L.append(""); L.append("계정: " + ", ".join(f"tier {t} {by_tier_done[t]}/{by_tier[t]}" for t in sorted(by_tier)) + f" (적재완료/전체). 목록은 zones/{z['zone_id']}/accounts.csv, 회차 기록은 collection-log.md.")
     L.append("")
+todo = SEED_ROOT / "TODO.md"
+if todo.exists(): L += ["---", "", todo.read_text().rstrip(), ""]
 (SEED_ROOT / "STATUS.md").write_text("\n".join(L) + "\n")
 print("\n".join(L[:6]))

@@ -6,7 +6,8 @@
 
 ```
 seed/
-├── STATUS.md                     zone별 현황판 (scripts/status.py 가 생성)
+├── STATUS.md                     zone별 현황판 + 할 일 (scripts/status.py 가 생성, TODO.md 를 뒤에 붙인다)
+├── TODO.md                       할 일 목록 (손으로 고친다. STATUS.md 의 할 일 부분은 이 파일이 원본)
 ├── zones.csv                     zone 목록 (zone_id, 이름, 방식, 상태, 시작일)
 ├── RUNBOOK.md                    한 회차를 돌리는 순서 (채집 → 파싱 → 판독 → 확정 → 감사 → 조립 → 적재 → 검증)
 ├── PARSE_GUIDE.md                캡션·이미지에서 장소를 뽑는 규칙 (서브에이전트용)
