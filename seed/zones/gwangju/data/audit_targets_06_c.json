@@ -1,0 +1,1524 @@
+[
+ {
+  "search_name": "넓은들 학원농장",
+  "names": [
+   "넓은들 학원농장"
+  ],
+  "addresses": [
+   "전북 고창군 공음면 학원농장길 150"
+  ],
+  "hints": [
+   "고창"
+  ],
+  "posts": [
+   "DeD1vuYv3y_"
+  ],
+  "picked": {
+   "kakao_place_id": "690717575",
+   "name": "카페 넓은들",
+   "category": "음식점 > 카페",
+   "road_address": "전북특별자치도 고창군 공음면 학원농장길 150",
+   "address": "전북특별자치도 고창군 공음면 예전리 469-4"
+  },
+  "method": "address_multi_nearest",
+  "reasons": [
+   "weak_method=address_multi_nearest"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "690717575",
+    "name": "카페 넓은들",
+    "category": "음식점 > 카페",
+    "road_address": "전북특별자치도 고창군 공음면 학원농장길 150",
+    "address": "전북특별자치도 고창군 공음면 예전리 469-4",
+    "dist_m": 37010
+   },
+   {
+    "kakao_place_id": "8195583",
+    "name": "고창청보리밭축제",
+    "category": "이슈 > 이벤트 > 페스티벌",
+    "road_address": "전북특별자치도 고창군 공음면 학원농장길 150",
+    "address": "전북특별자치도 고창군 공음면 예전리 469-4",
+    "dist_m": 37014
+   },
+   {
+    "kakao_place_id": "8124918",
+    "name": "넓은들 학원농장",
+    "category": "여행 > 관광,명소 > 관광농원",
+    "road_address": "전북특별자치도 고창군 공음면 학원농장길 150",
+    "address": "전북특별자치도 고창군 공음면 예전리 469-4",
+    "dist_m": 37018
+   },
+   {
+    "kakao_place_id": "1976245070",
+    "name": "고창메밀꽃잔치",
+    "category": "이슈 > 이벤트 > 페스티벌",
+    "road_address": "전북특별자치도 고창군 공음면 학원농장길 158-6",
+    "address": "전북특별자치도 고창군 공음면 선동리",
+    "dist_m": 37043
+   }
+  ]
+ },
+ {
+  "search_name": "보성 율포해변",
+  "names": [
+   "보성 율포해변"
+  ],
+  "addresses": [
+   "전남 보성군 회천면 등율리 544-13"
+  ],
+  "hints": [
+   "보성"
+  ],
+  "posts": [
+   "DSzEyzOEhwV"
+  ],
+  "picked": {
+   "kakao_place_id": "9340442",
+   "name": "율포해수욕장",
+   "category": "여행 > 관광,명소 > 해수욕장,해변",
+   "road_address": "전남광주통합특별시 보성군 회천면 우암길 24",
+   "address": "전남광주통합특별시 보성군 회천면 동율리 678"
+  },
+  "method": "outer_unique",
+  "reasons": [
+   "name_sim=0.40",
+   "weak_method=outer_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "9340442",
+    "name": "율포해수욕장",
+    "category": "여행 > 관광,명소 > 해수욕장,해변",
+    "road_address": "전남광주통합특별시 보성군 회천면 우암길 24",
+    "address": "전남광주통합특별시 보성군 회천면 동율리 678",
+    "dist_m": 58583
+   }
+  ]
+ },
+ {
+  "search_name": "HEe",
+  "names": [
+   "HEe."
+  ],
+  "addresses": [
+   "전남 광양시 광양읍 대림오성로 122 1층"
+  ],
+  "hints": [
+   "광양"
+  ],
+  "posts": [
+   "DVaXTrDkt7R"
+  ],
+  "picked": {
+   "kakao_place_id": "580160773",
+   "name": "희",
+   "category": "음식점 > 카페",
+   "road_address": "전남광주통합특별시 광양시 광양읍 대림오성로 122",
+   "address": "전남광주통합특별시 광양시 광양읍 덕례리 1727-1"
+  },
+  "method": "addr_radius_300:HEe",
+  "reasons": [
+   "name_sim=0.00",
+   "weak_method=addr_radius_300:HEe"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "8176719",
+    "name": "경희식당",
+    "category": "음식점 > 한식 > 한정식",
+    "road_address": "충북 보은군 속리산면 사내7길 11-4",
+    "address": "충북 보은군 속리산면 사내리 282",
+    "dist_m": 176446
+   },
+   {
+    "kakao_place_id": "1542074457",
+    "name": "희자매",
+    "category": "음식점 > 한식 > 해물,생선 > 조개",
+    "road_address": null,
+    "address": "부산 서구 암남동 620-28",
+    "dist_m": 197683
+   },
+   {
+    "kakao_place_id": "195326753",
+    "name": "희마쯔 서면롯백후문점",
+    "category": "음식점 > 샤브샤브",
+    "road_address": "부산 부산진구 부전로66번길 12",
+    "address": "부산 부산진구 부전동 515-1",
+    "dist_m": 200475
+   },
+   {
+    "kakao_place_id": "24254845",
+    "name": "경희대학교 국제캠퍼스",
+    "category": "교육,학문 > 학교 > 대학교",
+    "road_address": "경기 용인시 기흥구 덕영대로 1732",
+    "address": "경기 용인시 기흥구 서천동 1",
+    "dist_m": 232856
+   },
+   {
+    "kakao_place_id": "2080334451",
+    "name": "경희대학교 국제캠퍼스 정문",
+    "category": "교통,수송 > 입출구",
+    "road_address": "경기 용인시 기흥구 덕영대로 1732",
+    "address": "경기 용인시 기흥구 서천동 1",
+    "dist_m": 233327
+   }
+  ]
+ },
+ {
+  "search_name": "매월동수산시장",
+  "names": [
+   "매월동수산시장"
+  ],
+  "addresses": [
+   "광주 서구 매월2로 16 수산물동"
+  ],
+  "hints": [
+   "매월동"
+  ],
+  "posts": [
+   "DX0vl4URZp6"
+  ],
+  "picked": {
+   "kakao_place_id": "17384827",
+   "name": "서부농수산물도매시장",
+   "category": "가정,생활 > 시장",
+   "road_address": "전남광주통합특별시 서구 매월2로 16",
+   "address": "전남광주통합특별시 서구 매월동 954"
+  },
+  "method": "address_multi_nearest",
+  "reasons": [
+   "name_sim=0.33",
+   "weak_method=address_multi_nearest"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "14705942",
+    "name": "동서회수산시장",
+    "category": "서비스,산업 > 농축산",
+    "road_address": "전남광주통합특별시 북구 북문대로242번길 5",
+    "address": "전남광주통합특별시 북구 동림동 1150-2",
+    "dist_m": 3367
+   },
+   {
+    "kakao_place_id": "1401255685",
+    "name": "동네수산물",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "전남광주통합특별시 서구 금화로 493",
+    "address": "전남광주통합특별시 서구 농성동 630-3",
+    "dist_m": 3637
+   },
+   {
+    "kakao_place_id": "25860002",
+    "name": "동은수산",
+    "category": "가정,생활 > 시장",
+    "road_address": "전남광주통합특별시 북구 청계로 23",
+    "address": "전남광주통합특별시 북구 신안동 297-3",
+    "dist_m": 4105
+   },
+   {
+    "kakao_place_id": "16023327",
+    "name": "월곡시장",
+    "category": "가정,생활 > 시장",
+    "road_address": "전남광주통합특별시 광산구 사암로 300",
+    "address": "전남광주통합특별시 광산구 월곡동 687-3",
+    "dist_m": 4121
+   },
+   {
+    "kakao_place_id": "27463501",
+    "name": "고래등수산시장",
+    "category": "가정,생활 > 시장",
+    "road_address": "전남광주통합특별시 북구 저불로39번길 11",
+    "address": "전남광주통합특별시 북구 용봉동 1395-1",
+    "dist_m": 4274
+   }
+  ]
+ },
+ {
+  "search_name": "그레이",
+  "names": [
+   "GRAY",
+   "그레이"
+  ],
+  "addresses": [
+   "광주 광산구 임방울대로 785 1F"
+  ],
+  "hints": [
+   "첨단"
+  ],
+  "posts": [
+   "DRcCFqQgbOx",
+   "DRcCFqQgbOx"
+  ],
+  "picked": {
+   "kakao_place_id": "344200694",
+   "name": "그레이룸소주방",
+   "category": "음식점 > 술집",
+   "road_address": "전남광주통합특별시 서구 시청로60번길 17-5",
+   "address": "전남광주통합특별시 서구 치평동 1222-7"
+  },
+  "method": "city8000_nearest:그레이",
+  "reasons": [
+   "weak_method=city8000_nearest:그레이"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "304154392",
+    "name": "헬스토랑",
+    "category": "음식점 > 샐러드",
+    "road_address": "전남광주통합특별시 서구 시청로 64",
+    "address": "전남광주통합특별시 서구 치평동 1220-3",
+    "dist_m": 581
+   },
+   {
+    "kakao_place_id": "344200694",
+    "name": "그레이룸소주방",
+    "category": "음식점 > 술집",
+    "road_address": "전남광주통합특별시 서구 시청로60번길 17-5",
+    "address": "전남광주통합특별시 서구 치평동 1222-7",
+    "dist_m": 586
+   },
+   {
+    "kakao_place_id": "1788644498",
+    "name": "포토그레이 상무지구점",
+    "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 즉석사진 > 포토그레이",
+    "road_address": "전남광주통합특별시 서구 시청로60번길 21-6",
+    "address": "전남광주통합특별시 서구 치평동 1223-3",
+    "dist_m": 620
+   },
+   {
+    "kakao_place_id": "1069418860",
+    "name": "그레이피",
+    "category": "가정,생활 > 미용 > 미용실",
+    "road_address": "전남광주통합특별시 서구 내방로418번길 23",
+    "address": "전남광주통합특별시 서구 농성동 403-1",
+    "dist_m": 3169
+   },
+   {
+    "kakao_place_id": "674408228",
+    "name": "포토그레이 수완지구점",
+    "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 즉석사진 > 포토그레이",
+    "road_address": "전남광주통합특별시 광산구 임방울대로 330",
+    "address": "전남광주통합특별시 광산구 수완동 1475",
+    "dist_m": 4217
+   }
+  ]
+ },
+ {
+  "search_name": "캡CAP",
+  "names": [
+   "캡CAP"
+  ],
+  "addresses": [
+   "광주 동구 동명로 52 1층"
+  ],
+  "hints": [
+   "동명동"
+  ],
+  "posts": [
+   "DRHWf2mEjfw"
+  ],
+  "picked": {
+   "kakao_place_id": "2092652082",
+   "name": "캡",
+   "category": "음식점 > 카페",
+   "road_address": "전남광주통합특별시 동구 동명로 52",
+   "address": "전남광주통합특별시 동구 동명동 161-5"
+  },
+  "method": "address_exact",
+  "reasons": [
+   "name_sim=0.00"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "2092652082",
+    "name": "캡",
+    "category": "음식점 > 카페",
+    "road_address": "전남광주통합특별시 동구 동명로 52",
+    "address": "전남광주통합특별시 동구 동명동 161-5",
+    "dist_m": 6759
+   },
+   {
+    "kakao_place_id": "457883940",
+    "name": "오렌지캡",
+    "category": "서비스,산업 > 제조업 > 섬유 > 의류소품",
+    "road_address": "전북특별자치도 임실군 삼계면 봉현1길 56",
+    "address": "전북특별자치도 임실군 삼계면 봉현리 272",
+    "dist_m": 52220
+   },
+   {
+    "kakao_place_id": "581994405",
+    "name": "캡프로젝트",
+    "category": "음식점 > 카페",
+    "road_address": "대전 대덕구 중리로53번길 42",
+    "address": "대전 대덕구 중리동 378-22",
+    "dist_m": 143797
+   },
+   {
+    "kakao_place_id": "677752703",
+    "name": "아쿠아캡&동탄수족관",
+    "category": "가정,생활 > 반려동물 > 열대어,관상어 > 수족관",
+    "road_address": "경기 화성시 동탄구 동탄장지천5길 16-14",
+    "address": "경기 화성시 동탄구 장지동 956-5",
+    "dist_m": 223784
+   },
+   {
+    "kakao_place_id": "686088265",
+    "name": "피자캡",
+    "category": "음식점 > 양식 > 피자",
+    "road_address": "경기 화성시 동탄구 동탄공원로 28",
+    "address": "경기 화성시 동탄구 반송동 61-8",
+    "dist_m": 228165
+   }
+  ]
+ },
+ {
+  "search_name": "MIDNIGHT EXPRESS",
+  "names": [
+   "MIDNIGHT EXPRESS"
+  ],
+  "addresses": [],
+  "hints": [
+   "양림동"
+  ],
+  "posts": [
+   "DbP3pMrJf3h"
+  ],
+  "picked": {
+   "kakao_place_id": "303939175",
+   "name": "미드나잇익스프레스",
+   "category": "음식점 > 중식 > 중국요리",
+   "road_address": "전남광주통합특별시 남구 백서로 76",
+   "address": "전남광주통합특별시 남구 양림동 66-38"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "name_sim=0.00",
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "303939175",
+    "name": "미드나잇익스프레스",
+    "category": "음식점 > 중식 > 중국요리",
+    "road_address": "전남광주통합특별시 남구 백서로 76",
+    "address": "전남광주통합특별시 남구 양림동 66-38",
+    "dist_m": 6197
+   }
+  ]
+ },
+ {
+  "search_name": "50PAGE",
+  "names": [
+   "50PAGE"
+  ],
+  "addresses": [
+   "광주 동구 동계천로 143"
+  ],
+  "hints": [
+   "동명동"
+  ],
+  "posts": [
+   "DSuNrdpDxQX"
+  ],
+  "picked": {
+   "kakao_place_id": "825377019",
+   "name": "50페이지 광주점",
+   "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 즉석사진",
+   "road_address": "전남광주통합특별시 동구 동계천로 143",
+   "address": "전남광주통합특별시 동구 동명동 154-73"
+  },
+  "method": "address_exact",
+  "reasons": [
+   "name_sim=0.20"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "825377019",
+    "name": "50페이지 광주점",
+    "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 즉석사진",
+    "road_address": "전남광주통합특별시 동구 동계천로 143",
+    "address": "전남광주통합특별시 동구 동명동 154-73",
+    "dist_m": 6685
+   },
+   {
+    "kakao_place_id": "48212560",
+    "name": "50페이지",
+    "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 즉석사진",
+    "road_address": "서울 마포구 동교로38길 42",
+    "address": "서울 마포구 연남동 382-19",
+    "dist_m": 267424
+   }
+  ]
+ },
+ {
+  "search_name": "다르다김밥 상무점",
+  "names": [
+   "다르다김밥"
+  ],
+  "addresses": [],
+  "hints": [
+   "상무지구"
+  ],
+  "posts": [
+   "DZEeg1_neAP"
+  ],
+  "picked": {
+   "kakao_place_id": "658098869",
+   "name": "다르다김밥주먹밥 상무직영점",
+   "category": "음식점 > 한식",
+   "road_address": "전남광주통합특별시 서구 치평로 86",
+   "address": "전남광주통합특별시 서구 치평동 1184"
+  },
+  "method": "city8000_nearest:다르다김밥",
+  "reasons": [
+   "weak_method=city8000_nearest:다르다김밥"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "658098869",
+    "name": "다르다김밥주먹밥 상무직영점",
+    "category": "음식점 > 한식",
+    "road_address": "전남광주통합특별시 서구 치평로 86",
+    "address": "전남광주통합특별시 서구 치평동 1184",
+    "dist_m": 656
+   },
+   {
+    "kakao_place_id": "658098869",
+    "name": "다르다김밥주먹밥 상무직영점",
+    "category": "음식점 > 한식",
+    "road_address": "전남광주통합특별시 서구 치평로 86",
+    "address": "전남광주통합특별시 서구 치평동 1184",
+    "dist_m": 656
+   },
+   {
+    "kakao_place_id": "1221583607",
+    "name": "다르다김밥 신세계백화점 광주점",
+    "category": "음식점 > 분식",
+    "road_address": "전남광주통합특별시 서구 무진대로 932",
+    "address": "전남광주통합특별시 서구 광천동 49-1",
+    "dist_m": 2740
+   },
+   {
+    "kakao_place_id": "1221583607",
+    "name": "다르다김밥 신세계백화점 광주점",
+    "category": "음식점 > 분식",
+    "road_address": "전남광주통합특별시 서구 무진대로 932",
+    "address": "전남광주통합특별시 서구 광천동 49-1",
+    "dist_m": 2740
+   },
+   {
+    "kakao_place_id": "1284018936",
+    "name": "더다르다 김밥 광주기아챔피언스필드점",
+    "category": "음식점 > 분식",
+    "road_address": "전남광주통합특별시 북구 하남대로832번길 7",
+    "address": "전남광주통합특별시 북구 운암동 1641-5",
+    "dist_m": 3098
+   }
+  ]
+ },
+ {
+  "search_name": "수완지구 돈페",
+  "names": [
+   "수완지구 돈페"
+  ],
+  "addresses": [],
+  "hints": [
+   "수완지구"
+  ],
+  "posts": [
+   "DUnh5N_kcEl"
+  ],
+  "picked": {
+   "kakao_place_id": "26851985",
+   "name": "돈페 하남점",
+   "category": "음식점 > 일식 > 돈까스,우동",
+   "road_address": "전남광주통합특별시 광산구 용아로399번길 51",
+   "address": "전남광주통합특별시 광산구 하남동 785"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "name_sim=0.25",
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "26851985",
+    "name": "돈페 하남점",
+    "category": "음식점 > 일식 > 돈까스,우동",
+    "road_address": "전남광주통합특별시 광산구 용아로399번길 51",
+    "address": "전남광주통합특별시 광산구 하남동 785",
+    "dist_m": 4912
+   }
+  ]
+ },
+ {
+  "search_name": "소문난쭈꾸미",
+  "names": [
+   "소문난쭈꾸미"
+  ],
+  "addresses": [
+   "광주 동구 문화전당로35번길 7-1 1층"
+  ],
+  "hints": [
+   "구시청"
+  ],
+  "posts": [
+   "DSEzzYHETVn"
+  ],
+  "picked": {
+   "kakao_place_id": "1454879438",
+   "name": "소문난쭈구미",
+   "category": "음식점 > 한식 > 해물,생선",
+   "road_address": "전남광주통합특별시 동구 문화전당로35번길 9",
+   "address": "전남광주통합특별시 동구 광산동 60-3"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1454879438",
+    "name": "소문난쭈구미",
+    "category": "음식점 > 한식 > 해물,생선",
+    "road_address": "전남광주통합특별시 동구 문화전당로35번길 9",
+    "address": "전남광주통합특별시 동구 광산동 60-3",
+    "dist_m": 6163
+   },
+   {
+    "kakao_place_id": "9072855",
+    "name": "벌써소문난집",
+    "category": "음식점 > 한식 > 해물,생선",
+    "road_address": "충남 홍성군 서부면 남당항로 212",
+    "address": "충남 홍성군 서부면 남당리 452-7",
+    "dist_m": 157464
+   },
+   {
+    "kakao_place_id": "989251338",
+    "name": "소문난초량할매쭈꾸미 하단직영점",
+    "category": "음식점 > 한식 > 해물,생선",
+    "road_address": "부산 사하구 낙동남로1423번길 49",
+    "address": "부산 사하구 하단동 512-3",
+    "dist_m": 192418
+   },
+   {
+    "kakao_place_id": "732134538",
+    "name": "소문난초량할매쭈꾸미 양산점",
+    "category": "음식점 > 한식 > 해물,생선",
+    "road_address": "경남 양산시 물금읍 백호2길 75",
+    "address": "경남 양산시 물금읍 가촌리 1261-9",
+    "dist_m": 196194
+   },
+   {
+    "kakao_place_id": "2064233223",
+    "name": "소문난초량할매쭈꾸미&포차 덕천직영점",
+    "category": "음식점 > 한식 > 해물,생선",
+    "road_address": "부산 북구 덕천2길 52",
+    "address": "부산 북구 덕천동 415-7",
+    "dist_m": 196257
+   }
+  ]
+ },
+ {
+  "search_name": "아토",
+  "names": [
+   "아토"
+  ],
+  "addresses": [
+   "광주 광산구 수완로52번길 24-2"
+  ],
+  "hints": [
+   "수완지구"
+  ],
+  "posts": [
+   "DdWQRUzvsPi"
+  ],
+  "picked": {
+   "kakao_place_id": "894554305",
+   "name": "아토다이닝 상무점",
+   "category": "음식점 > 술집 > 일본식주점",
+   "road_address": "전남광주통합특별시 서구 시청로50번길 21-4",
+   "address": "전남광주통합특별시 서구 치평동 1227-8"
+  },
+  "method": "city8000_nearest:아토",
+  "reasons": [
+   "weak_method=city8000_nearest:아토"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "894554305",
+    "name": "아토다이닝 상무점",
+    "category": "음식점 > 술집 > 일본식주점",
+    "road_address": "전남광주통합특별시 서구 시청로50번길 21-4",
+    "address": "전남광주통합특별시 서구 치평동 1227-8",
+    "dist_m": 708
+   },
+   {
+    "kakao_place_id": "659715370",
+    "name": "아토헤어",
+    "category": "가정,생활 > 미용 > 미용실",
+    "road_address": "전남광주통합특별시 서구 마륵복개로 168-1",
+    "address": "전남광주통합특별시 서구 쌍촌동 890-9",
+    "dist_m": 1524
+   },
+   {
+    "kakao_place_id": "1281705306",
+    "name": "아토인테리어",
+    "category": "서비스,산업 > 건설,건축 > 인테리어",
+    "road_address": "전남광주통합특별시 북구 하남대로 603",
+    "address": "전남광주통합특별시 북구 동림동 900-72",
+    "dist_m": 1596
+   },
+   {
+    "kakao_place_id": "9894691",
+    "name": "아토마음한의원",
+    "category": "의료,건강 > 병원 > 한의원",
+    "road_address": "전남광주통합특별시 서구 금화로 90",
+    "address": "전남광주통합특별시 서구 금호동 793-1",
+    "dist_m": 3117
+   },
+   {
+    "kakao_place_id": "882793344",
+    "name": "아토왁싱",
+    "category": "가정,생활 > 미용",
+    "road_address": "전남광주통합특별시 광산구 풍영로101번안길 6",
+    "address": "전남광주통합특별시 광산구 흑석동 572",
+    "dist_m": 4494
+   }
+  ]
+ },
+ {
+  "search_name": "미미숙성참치초밥",
+  "names": [
+   "미미숙성참치초밥"
+  ],
+  "addresses": [
+   "광주 광산구 수완로74번길 11-1 1층"
+  ],
+  "hints": [
+   "수완지구"
+  ],
+  "posts": [
+   "DPyQSxFEnmV"
+  ],
+  "picked": {
+   "kakao_place_id": "346477385",
+   "name": "미미 본점",
+   "category": "음식점 > 일식 > 참치회",
+   "road_address": "전남광주통합특별시 광산구 수완로74번길 11-1",
+   "address": "전남광주통합특별시 광산구 수완동 1228"
+  },
+  "method": "address_exact",
+  "reasons": [
+   "name_sim=0.33"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "346477385",
+    "name": "미미 본점",
+    "category": "음식점 > 일식 > 참치회",
+    "road_address": "전남광주통합특별시 광산구 수완로74번길 11-1",
+    "address": "전남광주통합특별시 광산구 수완동 1228",
+    "dist_m": 4177
+   }
+  ]
+ },
+ {
+  "search_name": "담양 뚝방국수",
+  "names": [
+   "담양 뚝방국수"
+  ],
+  "addresses": [],
+  "hints": [
+   "담양"
+  ],
+  "posts": [
+   "DX4PWgySn5V"
+  ],
+  "picked": {
+   "kakao_place_id": "1599278177",
+   "name": "수바레 뚝방국수 2호점",
+   "category": "음식점 > 한식 > 국수",
+   "road_address": "전남광주통합특별시 북구 군왕로 277",
+   "address": "전남광주통합특별시 북구 각화동 359-18"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1599278177",
+    "name": "수바레 뚝방국수 2호점",
+    "category": "음식점 > 한식 > 국수",
+    "road_address": "전남광주통합특별시 북구 군왕로 277",
+    "address": "전남광주통합특별시 북구 각화동 359-18",
+    "dist_m": 8272
+   },
+   {
+    "kakao_place_id": "11957067",
+    "name": "뚝방국수",
+    "category": "음식점 > 한식 > 국수",
+    "road_address": "전남광주통합특별시 담양군 담양읍 천변5길 20",
+    "address": "전남광주통합특별시 담양군 담양읍 천변리 159-7",
+    "dist_m": 21081
+   }
+  ]
+ },
+ {
+  "search_name": "뭉클돈 첨단점",
+  "names": [
+   "뭉클돈 첨단점"
+  ],
+  "addresses": [
+   "광주 광산구 첨단중앙로152번길 6-33 1층"
+  ],
+  "hints": [
+   "첨단"
+  ],
+  "posts": [
+   "Db9PmOyTJfV"
+  ],
+  "picked": {
+   "kakao_place_id": "837473383",
+   "name": "뭉클돈 광주상무점",
+   "category": "음식점 > 한식 > 육류,고기",
+   "road_address": "전남광주통합특별시 서구 시청로20번길 13",
+   "address": "전남광주통합특별시 서구 치평동 1244-6"
+  },
+  "method": "city8000_nearest:뭉클돈",
+  "reasons": [
+   "name_sim=0.40",
+   "weak_method=city8000_nearest:뭉클돈"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "837473383",
+    "name": "뭉클돈 광주상무점",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "전남광주통합특별시 서구 시청로20번길 13",
+    "address": "전남광주통합특별시 서구 치평동 1244-6",
+    "dist_m": 1004
+   },
+   {
+    "kakao_place_id": "837473383",
+    "name": "뭉클돈 광주상무점",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "전남광주통합특별시 서구 시청로20번길 13",
+    "address": "전남광주통합특별시 서구 치평동 1244-6",
+    "dist_m": 1004
+   },
+   {
+    "kakao_place_id": "1817842924",
+    "name": "뭉클돈 수완지구본점",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "전남광주통합특별시 광산구 장신로148번길 9-14",
+    "address": "전남광주통합특별시 광산구 수완동 1464",
+    "dist_m": 4075
+   },
+   {
+    "kakao_place_id": "1817842924",
+    "name": "뭉클돈 수완지구본점",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "전남광주통합특별시 광산구 장신로148번길 9-14",
+    "address": "전남광주통합특별시 광산구 수완동 1464",
+    "dist_m": 4075
+   },
+   {
+    "kakao_place_id": "691375477",
+    "name": "뭉클 돈 용봉점",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "전남광주통합특별시 북구 저불로69번길 2",
+    "address": "전남광주통합특별시 북구 용봉동 1359-9",
+    "dist_m": 4521
+   }
+  ]
+ },
+ {
+  "search_name": "구례화엄사",
+  "names": [
+   "구례화엄사"
+  ],
+  "addresses": [
+   "전남 구례군 마산면 화엄사로 539"
+  ],
+  "hints": [
+   "구례"
+  ],
+  "posts": [
+   "DVeOuOWgQ0q"
+  ],
+  "picked": {
+   "kakao_place_id": "8664578",
+   "name": "화엄사사사자삼층석탑",
+   "category": "여행 > 관광,명소 > 문화유적 > 탑,비석",
+   "road_address": "전남광주통합특별시 구례군 마산면 화엄사로 539",
+   "address": "전남광주통합특별시 구례군 마산면 황전리 산 20-1"
+  },
+  "method": "address_multi_nearest",
+  "reasons": [
+   "weak_method=address_multi_nearest"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1535541113",
+    "name": "지리산국립공원 화엄사 제1주차장",
+    "category": "교통,수송 > 교통시설 > 주차장",
+    "road_address": "전남광주통합특별시 구례군 마산면 화엄사로 372",
+    "address": "전남광주통합특별시 구례군 마산면 황전리 520-11",
+    "dist_m": 58609
+   },
+   {
+    "kakao_place_id": "11206145",
+    "name": "화엄사계곡",
+    "category": "여행 > 관광,명소 > 계곡",
+    "road_address": null,
+    "address": "전남광주통합특별시 구례군 마산면 황전리 산 20-1",
+    "dist_m": 59399
+   },
+   {
+    "kakao_place_id": "20579003",
+    "name": "화엄사 주차장",
+    "category": "교통,수송 > 교통시설 > 주차장",
+    "road_address": null,
+    "address": "전남광주통합특별시 구례군 마산면 황전리 12-1",
+    "dist_m": 59515
+   },
+   {
+    "kakao_place_id": "8664578",
+    "name": "화엄사사사자삼층석탑",
+    "category": "여행 > 관광,명소 > 문화유적 > 탑,비석",
+    "road_address": "전남광주통합특별시 구례군 마산면 화엄사로 539",
+    "address": "전남광주통합특별시 구례군 마산면 황전리 산 20-1",
+    "dist_m": 59601
+   },
+   {
+    "kakao_place_id": "1069285931",
+    "name": "화엄사 화엄원",
+    "category": "문화,예술 > 종교 > 불교 > 절,사찰",
+    "road_address": "전남광주통합특별시 구례군 마산면 화엄사로 539",
+    "address": "전남광주통합특별시 구례군 마산면 황전리 12",
+    "dist_m": 59605
+   }
+  ]
+ },
+ {
+  "search_name": "포충사",
+  "names": [
+   "포충사"
+  ],
+  "addresses": [],
+  "hints": [
+   "원산동"
+  ],
+  "posts": [
+   "DWjETOoDIuT"
+  ],
+  "picked": {
+   "kakao_place_id": "8122499",
+   "name": "포충사",
+   "category": "여행 > 관광,명소 > 문화유적 > 사당,제단",
+   "road_address": "전남광주통합특별시 남구 포충로 767",
+   "address": "전남광주통합특별시 남구 원산동 775"
+  },
+  "method": "city8000_nearest:포충사",
+  "reasons": [
+   "weak_method=city8000_nearest:포충사"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "10220239",
+    "name": "귀빈정",
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+    "road_address": "전남광주통합특별시 남구 신만산길 55-4",
+    "address": "전남광주통합특별시 남구 원산동 490-13",
+    "dist_m": 7252
+   },
+   {
+    "kakao_place_id": "10220239",
+    "name": "귀빈정",
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+    "road_address": "전남광주통합특별시 남구 신만산길 55-4",
+    "address": "전남광주통합특별시 남구 원산동 490-13",
+    "dist_m": 7252
+   },
+   {
+    "kakao_place_id": "8122499",
+    "name": "포충사",
+    "category": "여행 > 관광,명소 > 문화유적 > 사당,제단",
+    "road_address": "전남광주통합특별시 남구 포충로 767",
+    "address": "전남광주통합특별시 남구 원산동 775",
+    "dist_m": 7717
+   },
+   {
+    "kakao_place_id": "8122499",
+    "name": "포충사",
+    "category": "여행 > 관광,명소 > 문화유적 > 사당,제단",
+    "road_address": "전남광주통합특별시 남구 포충로 767",
+    "address": "전남광주통합특별시 남구 원산동 775",
+    "dist_m": 7717
+   },
+   {
+    "kakao_place_id": "17187272",
+    "name": "포충사 관리사무소",
+    "category": "서비스,산업 > 관리,운영 > 공원관리운영",
+    "road_address": "전남광주통합특별시 남구 포충로 767",
+    "address": "전남광주통합특별시 남구 원산동 775",
+    "dist_m": 7718
+   }
+  ]
+ },
+ {
+  "search_name": "찬미돼지",
+  "names": [
+   "찬미돼지"
+  ],
+  "addresses": [],
+  "hints": [
+   "오치동"
+  ],
+  "posts": [
+   "DeIvaG7nSBx"
+  ],
+  "picked": {
+   "kakao_place_id": "1465926183",
+   "name": "찬미돼지 동천점",
+   "category": "음식점 > 한식 > 육류,고기",
+   "road_address": "전남광주통합특별시 서구 유림로98번길 9",
+   "address": "전남광주통합특별시 서구 동천동 602"
+  },
+  "method": "city8000_nearest:찬미돼지",
+  "reasons": [
+   "weak_method=city8000_nearest:찬미돼지"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1465926183",
+    "name": "찬미돼지 동천점",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "전남광주통합특별시 서구 유림로98번길 9",
+    "address": "전남광주통합특별시 서구 동천동 602",
+    "dist_m": 1726
+   },
+   {
+    "kakao_place_id": "1465926183",
+    "name": "찬미돼지 동천점",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "전남광주통합특별시 서구 유림로98번길 9",
+    "address": "전남광주통합특별시 서구 동천동 602",
+    "dist_m": 1726
+   },
+   {
+    "kakao_place_id": "438475372",
+    "name": "찬미돼지 오치점",
+    "category": "음식점 > 한식 > 육류,고기 > 삼겹살",
+    "road_address": "전남광주통합특별시 북구 안산로 28",
+    "address": "전남광주통합특별시 북구 오치동 919-18",
+    "dist_m": 5623
+   },
+   {
+    "kakao_place_id": "438475372",
+    "name": "찬미돼지 오치점",
+    "category": "음식점 > 한식 > 육류,고기 > 삼겹살",
+    "road_address": "전남광주통합특별시 북구 안산로 28",
+    "address": "전남광주통합특별시 북구 오치동 919-18",
+    "dist_m": 5623
+   },
+   {
+    "kakao_place_id": "2090249958",
+    "name": "찬미돼지",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "전남광주통합특별시 동구 학소로 126",
+    "address": "전남광주통합특별시 동구 학동 766",
+    "dist_m": 7934
+   }
+  ]
+ },
+ {
+  "search_name": "보성 코리아나그릴",
+  "names": [
+   "보성 코리아나그릴"
+  ],
+  "addresses": [],
+  "hints": [
+   "보성 벌교읍"
+  ],
+  "posts": [
+   "DbzE_-RBgTh"
+  ],
+  "picked": {
+   "kakao_place_id": "8547055",
+   "name": "코리아나돈가스전문점",
+   "category": "음식점 > 일식 > 돈까스,우동",
+   "road_address": "전남광주통합특별시 보성군 벌교읍 채동선로 234",
+   "address": "전남광주통합특별시 보성군 벌교읍 벌교리 888-8"
+  },
+  "method": "outer_unique",
+  "reasons": [
+   "name_sim=0.43",
+   "weak_method=outer_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "8547055",
+    "name": "코리아나돈가스전문점",
+    "category": "음식점 > 일식 > 돈까스,우동",
+    "road_address": "전남광주통합특별시 보성군 벌교읍 채동선로 234",
+    "address": "전남광주통합특별시 보성군 벌교읍 벌교리 888-8",
+    "dist_m": 57007
+   }
+  ]
+ },
+ {
+  "search_name": "만연에서",
+  "names": [
+   "만연에서"
+  ],
+  "addresses": [
+   "전남 화순군 화순읍 동구리 199"
+  ],
+  "hints": [
+   "화순"
+  ],
+  "posts": [
+   "DbHY3X3zJxE"
+  ],
+  "picked": {
+   "kakao_place_id": "1462569524",
+   "name": "무등산국립공원 만연탐방지원센터",
+   "category": "스포츠,레저 > 등산 > 등산정보",
+   "road_address": "전남광주통합특별시 화순군 화순읍 진각로 357-6",
+   "address": "전남광주통합특별시 화순군 화순읍 동구리 168-10"
+  },
+  "method": "addr_radius_300:만연에서",
+  "reasons": [
+   "name_sim=0.33",
+   "weak_method=addr_radius_300:만연에서"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "15148850",
+    "name": "만연저수지",
+    "category": "여행 > 관광,명소 > 저수지",
+    "road_address": null,
+    "address": "전남광주통합특별시 화순군 화순읍 동구리 32",
+    "dist_m": 15339
+   },
+   {
+    "kakao_place_id": "23942435",
+    "name": "만연식육식당",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "전남광주통합특별시 화순군 화순읍 진각로 131",
+    "address": "전남광주통합특별시 화순군 화순읍 훈리 44-31",
+    "dist_m": 16242
+   },
+   {
+    "kakao_place_id": "12597801",
+    "name": "만연골전집",
+    "category": "음식점 > 한식",
+    "road_address": "전남광주통합특별시 화순군 화순읍 광덕로 228",
+    "address": "전남광주통합특별시 화순군 화순읍 신기리 190",
+    "dist_m": 16516
+   },
+   {
+    "kakao_place_id": "25117300",
+    "name": "만연폭포",
+    "category": "여행 > 관광,명소 > 폭포",
+    "road_address": null,
+    "address": "전남광주통합특별시 화순군 화순읍 유천리",
+    "dist_m": 16551
+   },
+   {
+    "kakao_place_id": "1410572269",
+    "name": "만연세탁소",
+    "category": "가정,생활 > 세탁소",
+    "road_address": "전남광주통합특별시 화순군 화순읍 광덕로 204",
+    "address": "전남광주통합특별시 화순군 화순읍 만연리 244",
+    "dist_m": 16666
+   }
+  ]
+ },
+ {
+  "search_name": "popo",
+  "names": [
+   "popo"
+  ],
+  "addresses": [
+   "광주 동구 동계천로 137-13 1층"
+  ],
+  "hints": [
+   "동명동"
+  ],
+  "posts": [
+   "DTJVRLak5YT"
+  ],
+  "picked": {
+   "kakao_place_id": "1090847874",
+   "name": "포포",
+   "category": "음식점 > 한식",
+   "road_address": "전남광주통합특별시 동구 동계천로 137-13",
+   "address": "전남광주통합특별시 동구 동명동 154-72"
+  },
+  "method": "address_exact",
+  "reasons": [
+   "name_sim=0.00"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1090847874",
+    "name": "포포",
+    "category": "음식점 > 한식",
+    "road_address": "전남광주통합특별시 동구 동계천로 137-13",
+    "address": "전남광주통합특별시 동구 동명동 154-72",
+    "dist_m": 6678
+   },
+   {
+    "kakao_place_id": "1704951258",
+    "name": "치크포포",
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "road_address": "제주특별자치도 제주시 남성로2길 11",
+    "address": "제주특별자치도 제주시 용담일동 2822-20",
+    "dist_m": 187135
+   },
+   {
+    "kakao_place_id": "1272304497",
+    "name": "하노이포포",
+    "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+    "road_address": "부산 금정구 금강로391번길 6",
+    "address": "부산 금정구 구서동 471-21",
+    "dist_m": 203523
+   },
+   {
+    "kakao_place_id": "1541807308",
+    "name": "포포만두",
+    "category": "음식점 > 분식",
+    "road_address": "경기 화성시 병점구 병점2로 65",
+    "address": "경기 화성시 병점구 병점동 259-15",
+    "dist_m": 228687
+   },
+   {
+    "kakao_place_id": "389339616",
+    "name": "포포",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "울산 남구 달삼로 17-1",
+    "address": "울산 남구 달동 1267-17",
+    "dist_m": 229430
+   }
+  ]
+ },
+ {
+  "search_name": "국희",
+  "names": [
+   "국희"
+  ],
+  "addresses": [],
+  "hints": [
+   "상무지구"
+  ],
+  "posts": [
+   "DXwTPSwSBzY"
+  ],
+  "picked": {
+   "kakao_place_id": "1384408756",
+   "name": "국희",
+   "category": "음식점 > 카페",
+   "road_address": "전남광주통합특별시 서구 시청로 91",
+   "address": "전남광주통합특별시 서구 치평동 1210"
+  },
+  "method": "city8000_nearest:국희",
+  "reasons": [
+   "weak_method=city8000_nearest:국희"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1384408756",
+    "name": "국희",
+    "category": "음식점 > 카페",
+    "road_address": "전남광주통합특별시 서구 시청로 91",
+    "address": "전남광주통합특별시 서구 치평동 1210",
+    "dist_m": 370
+   },
+   {
+    "kakao_place_id": "1384408756",
+    "name": "국희",
+    "category": "음식점 > 카페",
+    "road_address": "전남광주통합특별시 서구 시청로 91",
+    "address": "전남광주통합특별시 서구 치평동 1210",
+    "dist_m": 370
+   },
+   {
+    "kakao_place_id": "588699908",
+    "name": "국희 상무2호점",
+    "category": "음식점 > 카페",
+    "road_address": "전남광주통합특별시 서구 상무시민로 96",
+    "address": "전남광주통합특별시 서구 치평동 1217-10",
+    "dist_m": 577
+   },
+   {
+    "kakao_place_id": "588699908",
+    "name": "국희 상무2호점",
+    "category": "음식점 > 카페",
+    "road_address": "전남광주통합특별시 서구 상무시민로 96",
+    "address": "전남광주통합특별시 서구 치평동 1217-10",
+    "dist_m": 577
+   },
+   {
+    "kakao_place_id": "497963372",
+    "name": "헤어국희",
+    "category": "가정,생활 > 미용",
+    "road_address": "경남 창원시 마산합포구 월영동로 7",
+    "address": "경남 창원시 마산합포구 해운동 42-5",
+    "dist_m": 155688
+   }
+  ]
+ },
+ {
+  "search_name": "백운커피 2호점",
+  "names": [
+   "백운커피(2호점)",
+   "백운커피2호점"
+  ],
+  "addresses": [
+   "광주 서구 경열로 103,1층"
+  ],
+  "hints": [
+   "서구",
+   "양동"
+  ],
+  "posts": [
+   "DVFrYdjEtEt",
+   "DVSsvlIEspZ"
+  ],
+  "picked": {
+   "kakao_place_id": "760299026",
+   "name": "백운커피 양동점",
+   "category": "음식점 > 카페",
+   "road_address": "전남광주통합특별시 서구 경열로 103",
+   "address": "전남광주통합특별시 서구 양동 276-37"
+  },
+  "method": "addr_radius_300:백운커피",
+  "reasons": [
+   "weak_method=addr_radius_300:백운커피"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "588589596",
+    "name": "올라레스토랑 롯데프리미엄아울렛 의왕점",
+    "category": "음식점 > 양식 > 이탈리안",
+    "road_address": "경기 의왕시 바라산로 1",
+    "address": "경기 의왕시 학의동 1039",
+    "dist_m": 247104
+   }
+  ]
+ },
+ {
+  "search_name": "여름",
+  "names": [
+   "여 름",
+   "여름"
+  ],
+  "addresses": [
+   "광주 동구 제봉로 98 2층"
+  ],
+  "hints": [
+   "동명동"
+  ],
+  "posts": [
+   "DbuihmKSsNp",
+   "DbwpJmGEtNW",
+   "DcsSzTkyabu"
+  ],
+  "picked": {
+   "kakao_place_id": "1477013440",
+   "name": "카프테일러",
+   "category": "음식점 > 술집 > 칵테일바",
+   "road_address": "전남광주통합특별시 동구 동명로25번길 4",
+   "address": "전남광주통합특별시 동구 동명동 200-195"
+  },
+  "method": "addr_radius_500:여름",
+  "reasons": [
+   "name_sim=0.00",
+   "weak_method=addr_radius_500:여름"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "27068214",
+    "name": "여름문구사",
+    "category": "여행 > 기념품판매",
+    "road_address": "제주특별자치도 제주시 구좌읍 구좌로 77",
+    "address": "제주특별자치도 제주시 구좌읍 세화리 1397-6",
+    "dist_m": 182352
+   },
+   {
+    "kakao_place_id": "27509132",
+    "name": "서면2차봄여름가을겨울아파트",
+    "category": "부동산 > 주거시설 > 아파트",
+    "road_address": "부산 부산진구 신천대로197번길 15",
+    "address": "부산 부산진구 당감동 1024",
+    "dist_m": 199928
+   },
+   {
+    "kakao_place_id": "481573922",
+    "name": "여름정원",
+    "category": "음식점 > 카페",
+    "road_address": "제주특별자치도 서귀포시 성산읍 풍천로192번길 40-5",
+    "address": "제주특별자치도 서귀포시 성산읍 신풍리 825",
+    "dist_m": 200212
+   },
+   {
+    "kakao_place_id": "23579932",
+    "name": "봄여름가을겨울아파트",
+    "category": "부동산 > 주거시설 > 아파트",
+    "road_address": "부산 동구 자성로133번길 46",
+    "address": "부산 동구 범일동 830-77",
+    "dist_m": 201177
+   },
+   {
+    "kakao_place_id": "1479586187",
+    "name": "해운대여름경찰서",
+    "category": "사회,공공기관 > 행정기관 > 경찰서",
+    "road_address": "부산 해운대구 해운대해변로 264",
+    "address": "부산 해운대구 중동 1415-48",
+    "dist_m": 210029
+   }
+  ]
+ },
+ {
+  "search_name": "여기 수완점",
+  "names": [
+   "여기 수완점"
+  ],
+  "addresses": [
+   "광주 광산구 수완로106번길 83"
+  ],
+  "hints": [
+   "수완지구"
+  ],
+  "posts": [
+   "DRKJwEDEwTA"
+  ],
+  "picked": {
+   "kakao_place_id": "940757938",
+   "name": "여기오계",
+   "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+   "road_address": "전남광주통합특별시 서구 월드컵4강로81번길 4-27",
+   "address": "전남광주통합특별시 서구 화정동 806-18"
+  },
+  "method": "city8000_nearest:여기",
+  "reasons": [
+   "name_sim=0.33",
+   "weak_method=city8000_nearest:여기"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "66869790",
+    "name": "안녕여긴키즈룸",
+    "category": "서비스,산업 > 전문대행 > 공간대여",
+    "road_address": "전남광주통합특별시 서구 내방로 212",
+    "address": "전남광주통합특별시 서구 쌍촌동 1355-3",
+    "dist_m": 1033
+   },
+   {
+    "kakao_place_id": "66869790",
+    "name": "안녕여긴키즈룸",
+    "category": "서비스,산업 > 전문대행 > 공간대여",
+    "road_address": "전남광주통합특별시 서구 내방로 212",
+    "address": "전남광주통합특별시 서구 쌍촌동 1355-3",
+    "dist_m": 1033
+   },
+   {
+    "kakao_place_id": "88609907",
+    "name": "지금 여기포차로",
+    "category": "음식점 > 한식",
+    "road_address": "전남광주통합특별시 서구 월드컵4강로181번길 23-1",
+    "address": "전남광주통합특별시 서구 쌍촌동 955-5",
+    "dist_m": 1528
+   },
+   {
+    "kakao_place_id": "940757938",
+    "name": "여기오계",
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+    "road_address": "전남광주통합특별시 서구 월드컵4강로81번길 4-27",
+    "address": "전남광주통합특별시 서구 화정동 806-18",
+    "dist_m": 2447
+   },
+   {
+    "kakao_place_id": "1368383523",
+    "name": "여기눈썹꾸미다",
+    "category": "가정,생활 > 미용",
+    "road_address": "전남광주통합특별시 북구 동운로 225",
+    "address": "전남광주통합특별시 북구 운암동 376-11",
+    "dist_m": 2588
+   }
+  ]
+ },
+ {
+  "search_name": "XOXO 핫도그",
+  "names": [
+   "XOXO 핫도그"
+  ],
+  "addresses": [
+   "광주 기아 챔피언스필드 3층 1루 / 4층 1루"
+  ],
+  "hints": [
+   "챔피언스필드"
+  ],
+  "posts": [
+   "DWTpG31j9WP"
+  ],
+  "picked": {
+   "kakao_place_id": "589453372",
+   "name": "XOXO핫도그앤커피 기아챔피언스필드 클럽라운지",
+   "category": "음식점 > 패스트푸드",
+   "road_address": "전남광주통합특별시 북구 서림로 10",
+   "address": "전남광주통합특별시 북구 임동 316"
+  },
+  "method": "city8000_nearest:XOXO 핫도그",
+  "reasons": [
+   "weak_method=city8000_nearest:XOXO 핫도그"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "589453372",
+    "name": "XOXO핫도그앤커피 기아챔피언스필드 클럽라운지",
+    "category": "음식점 > 패스트푸드",
+    "road_address": "전남광주통합특별시 북구 서림로 10",
+    "address": "전남광주통합특별시 북구 임동 316",
+    "dist_m": 3361
+   },
+   {
+    "kakao_place_id": "589453372",
+    "name": "XOXO핫도그앤커피 기아챔피언스필드 클럽라운지",
+    "category": "음식점 > 패스트푸드",
+    "road_address": "전남광주통합특별시 북구 서림로 10",
+    "address": "전남광주통합특별시 북구 임동 316",
+    "dist_m": 3361
+   },
+   {
+    "kakao_place_id": "2037596183",
+    "name": "XOXO핫도그앤커피 3층 1루",
+    "category": "음식점 > 패스트푸드",
+    "road_address": "전남광주통합특별시 북구 서림로 10",
+    "address": "전남광주통합특별시 북구 임동 316",
+    "dist_m": 3417
+   },
+   {
+    "kakao_place_id": "2037596183",
+    "name": "XOXO핫도그앤커피 3층 1루",
+    "category": "음식점 > 패스트푸드",
+    "road_address": "전남광주통합특별시 북구 서림로 10",
+    "address": "전남광주통합특별시 북구 임동 316",
+    "dist_m": 3417
+   },
+   {
+    "kakao_place_id": "2095453958",
+    "name": "엑스오엑스오 핫도그&커피",
+    "category": "음식점 > 패스트푸드",
+    "road_address": "대구 북구 엑스코로 10",
+    "address": "대구 북구 산격동 1676",
+    "dist_m": 180544
+   }
+  ]
+ }
+]

@@ -1,0 +1,414 @@
+[
+ {
+  "search_name": "원웨이인커피",
+  "reason": "1 way in 카페이고 캡션 주소와 같다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "월산근린공원",
+  "reason": "월산근린공원 안의 나눔길이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "통만두집",
+  "reason": "힌트는 여수인데 광주의 다른 만두집이 잡혔고, 후보에 여수 통만두집이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "8107807"
+ },
+ {
+  "search_name": "온유재 상무점",
+  "reason": "상무점이 아니라 첨단본점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "카페눈치 서석점",
+  "reason": "캡션 주소와 같은 눈치 조대점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "첨단 초필살구이",
+  "reason": "초필살돼지구이 광주첨단점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "새마을식당 광주첨단점",
+  "reason": "캡션은 첨단점인데 수완점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "나주곰탕 노안집",
+  "reason": "힌트는 나주곰탕거리(나주 본점)인데 광주 서구 지점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "영우해장국 수완점",
+  "reason": "캡션은 수완점인데 서구 본점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "광주시청 장미정원",
+  "reason": "시청 장미원이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "하남 마오",
+  "reason": "하남 근처의 마오 광주점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "국립극장",
+  "reason": "힌트는 서울인데 광주의 극장이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "블랙",
+  "reason": "캡션 주소는 남구 백서로인데 휴대폰 가게가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "담양 쌍희",
+  "reason": "담양의 우리밀쌍희반점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "송정연탄 신창점",
+  "reason": "캡션 주소 신창로72번길과 다른 가게가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "파세트꽁떼아",
+  "reason": "표기만 다른 파세드꽁떼아다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "상무지구 갈비연",
+  "reason": "김대중컨벤션센터 주소의 갈비연 본점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "바칼 상무점",
+  "reason": "캡션은 상무점인데 신창동 본점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "첨단 참나무장작구이",
+  "reason": "캡션 주소는 첨단인데 북구의 다른 가게가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "Myriade",
+  "reason": "동명동 미리아드 카페다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "구시포해수욕장",
+  "reason": "해수욕장이 아니라 영광의 수산물 가게가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "빛가람호수공원 빛가람전망대",
+  "reason": "전망대와 같은 주소의 관광안내소다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "김종남쭈꾸미 광주동명동점",
+  "reason": "캡션은 동명동점인데 쌍촌본점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "고창 황윤석도서관",
+  "reason": "전기차 충전소가 잡혔고, 후보에 같은 주소의 도서관이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1670784519"
+ },
+ {
+  "search_name": "거시기식당",
+  "reason": "힌트는 순천인데 광주의 다른 가게가 잡혔고, 후보에 순천 거시기식당이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "14827961"
+ },
+ {
+  "search_name": "스트릿츄러스",
+  "reason": "챔피언스필드 3층 매장이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "솔밥솥밥",
+  "reason": "캡션 주소와 같은 솔밭솥밥이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "오월어머니집",
+  "reason": "같은 주소의 도서관이 잡혔고, 후보에 오월어머니집이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "24540229"
+ },
+ {
+  "search_name": "콩새야",
+  "reason": "힌트는 강릉인데 영암의 미용실이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "담양 담빛갈비",
+  "reason": "같은 주소의 다른 상호가 잡혔고, 후보에 담양 담빛갈비가 있다.",
+  "decision": "replace",
+  "kakao_place_id": "304294777"
+ },
+ {
+  "search_name": "카페 놀",
+  "reason": "캡션 주소와 같은 카페 놀이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "상무지구 해월",
+  "reason": "철학원이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "곡성 기차마을",
+  "reason": "기차마을이 아니라 축제 항목이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "뽁식당 광주점",
+  "reason": "캡션은 동명동 광주점인데 광양점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "구절초 지방정원",
+  "reason": "정원이 아니라 축제 항목이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "초선양꼬치 쌍촌점",
+  "reason": "캡션은 쌍촌점인데 동구 본점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "동명동 우",
+  "reason": "캡션 주소와 같은 술집 우다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "뚝딱매운갈비찜",
+  "reason": "캡션은 수완지구인데 완도의 다른 가게가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "숯불에 구이구이",
+  "reason": "캡션 주소 대자로 48-2와 잡힌 매장이 630m 떨어져 다른 지점이다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "숯토리 첨단본점",
+  "reason": "캡션 주소와 같은 숯토리다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "스타벅스",
+  "reason": "지점을 특정할 수 없다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "도초수국정원",
+  "reason": "정원이 아니라 축제 항목이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "뭉클돈 첨단",
+  "reason": "캡션은 첨단인데 상무점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "해산일식",
+  "reason": "캡션 주소와 같은 해산 상무지구본점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "송산근린공원",
+  "reason": "송산공원이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "왕솥뚜껑생삼겹",
+  "reason": "캡션 주소는 상무대로인데 북구의 다른 가게가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "카페 하녹",
+  "reason": "캡션은 담양 창평면인데 동구의 다른 카페가 잡혔고, 후보에 담양 카페하녹이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "533932207"
+ },
+ {
+  "search_name": "5.18 기념공원",
+  "reason": "학생교육문화회관이 잡혔고, 후보에 5.18기념공원이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "7955344"
+ },
+ {
+  "search_name": "요아정 광주 상무점",
+  "reason": "카카오에 상무점이 없고 상무지구 근처 지점이 둘이라 특정할 수 없다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "29cm 팝업스토어",
+  "reason": "광주비엔날레 이구홈 아트숍 팝업이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "화화마라",
+  "reason": "바로 옆 주소의 화화훠궈다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "우물집 첨단점",
+  "reason": "캡션 주소와 같은 우물집이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "유스퀘어 영풍문고",
+  "reason": "캡션 주소와 같은 영풍문고 광주터미널점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "다이클로",
+  "reason": "힌트는 신창동이고 후보에 신창 지점이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "814364156"
+ },
+ {
+  "search_name": "넓은들 학원농장",
+  "reason": "같은 주소의 카페가 잡혔고, 후보에 학원농장이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "8124918"
+ },
+ {
+  "search_name": "보성 율포해변",
+  "reason": "율포해수욕장이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "HEe",
+  "reason": "캡션 주소와 같은 카페 희다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "매월동수산시장",
+  "reason": "캡션 주소와 같은 서부농수산물도매시장이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "그레이",
+  "reason": "캡션은 첨단인데 서구의 술집이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "캡CAP",
+  "reason": "캡션 주소와 같은 카페 캡이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "MIDNIGHT EXPRESS",
+  "reason": "양림동 미드나잇익스프레스다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "50PAGE",
+  "reason": "캡션 주소와 같은 50페이지다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "다르다김밥 상무점",
+  "reason": "다르다김밥 상무직영점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "수완지구 돈페",
+  "reason": "캡션은 수완지구인데 하남점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "소문난쭈꾸미",
+  "reason": "바로 옆 주소의 소문난쭈구미로 표기만 다르다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "아토",
+  "reason": "캡션은 수완지구인데 상무점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "미미숙성참치초밥",
+  "reason": "캡션 주소와 같은 미미 본점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "담양 뚝방국수",
+  "reason": "힌트는 담양인데 북구 2호점이 잡혔고, 후보에 담양 뚝방국수가 있다.",
+  "decision": "replace",
+  "kakao_place_id": "11957067"
+ },
+ {
+  "search_name": "뭉클돈 첨단점",
+  "reason": "캡션은 첨단점인데 상무점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "구례화엄사",
+  "reason": "화엄사가 아니라 경내 석탑이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "포충사",
+  "reason": "남구 포충사다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "찬미돼지",
+  "reason": "힌트는 오치동이고 후보에 오치점이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "438475372"
+ },
+ {
+  "search_name": "보성 코리아나그릴",
+  "reason": "벌교의 코리아나 돈가스 가게다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "만연에서",
+  "reason": "가게가 아니라 국립공원 탐방지원센터가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "popo",
+  "reason": "캡션 주소와 같은 포포다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "국희",
+  "reason": "상무지구의 국희 카페다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "백운커피 2호점",
+  "reason": "캡션 주소와 같은 백운커피 양동점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "여름",
+  "reason": "캡션 주소와 다른 칵테일바가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "여기 수완점",
+  "reason": "캡션은 수완점인데 서구의 다른 가게가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "XOXO 핫도그",
+  "reason": "캡션은 3층 1루 매장이고 후보에 있다.",
+  "decision": "replace",
+  "kakao_place_id": "2037596183"
+ }
+]
