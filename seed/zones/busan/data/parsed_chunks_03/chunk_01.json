@@ -342,7 +342,7 @@
 "name_as_written": "꿈꾸는 로또",
 "search_name": "꿈꾸는 로또",
 "address_raw": "부산 부산진구 동평로 84-1",
-"hint": null,
+"hint": "부산진구",
 "order": 0,
 "from": "caption",
 "confidence": "medium"
@@ -351,7 +351,7 @@
 "name_as_written": "대원슈퍼마켓",
 "search_name": "대원슈퍼마켓",
 "address_raw": "부산 수영구 수영로 524",
-"hint": null,
+"hint": "부산진구",
 "order": 1,
 "from": "caption",
 "confidence": "medium"
@@ -360,7 +360,7 @@
 "name_as_written": "롯데무역",
 "search_name": "롯데무역",
 "address_raw": "부산 영도구 꿈나무길 197 1층 복권방",
-"hint": null,
+"hint": "부산진구",
 "order": 2,
 "from": "caption",
 "confidence": "medium"
@@ -369,7 +369,7 @@
 "name_as_written": "빅세일복권방",
 "search_name": "빅세일복권방",
 "address_raw": "부산 부산진구 서면문화로 6",
-"hint": null,
+"hint": "부산진구",
 "order": 3,
 "from": "caption",
 "confidence": "medium"
@@ -413,8 +413,8 @@
 "confidence": "medium"
 }
 ],
-"needs_media": false,
-"media_reason": null,
+"needs_media": true,
+"media_reason": "캐러셀 모음 추정(캡션 장소 1개, 재판정)",
 "skip_reason": null
 },
 {
@@ -453,7 +453,7 @@
 "name_as_written": "창춘마라면관",
 "search_name": "창춘마라면관",
 "address_raw": "부산시 남구 용소로7번길 86 1층",
-"hint": null,
+"hint": "남구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -592,7 +592,7 @@
 "name_as_written": "부산도서관",
 "search_name": "부산도서관",
 "address_raw": null,
-"hint": null,
+"hint": "주례",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -601,7 +601,7 @@
 "name_as_written": "주례열린도서관",
 "search_name": "주례열린도서관",
 "address_raw": null,
-"hint": null,
+"hint": "주례",
 "order": 1,
 "from": "caption",
 "confidence": "high"
@@ -610,7 +610,7 @@
 "name_as_written": "북두칠성도서관",
 "search_name": "북두칠성도서관",
 "address_raw": null,
-"hint": null,
+"hint": "주례",
 "order": 2,
 "from": "caption",
 "confidence": "high"
@@ -619,7 +619,7 @@
 "name_as_written": "연제만화도서관",
 "search_name": "연제만화도서관",
 "address_raw": null,
-"hint": null,
+"hint": "주례",
 "order": 3,
 "from": "caption",
 "confidence": "high"
@@ -628,7 +628,7 @@
 "name_as_written": "하단도서관",
 "search_name": "하단도서관",
 "address_raw": null,
-"hint": null,
+"hint": "주례",
 "order": 4,
 "from": "caption",
 "confidence": "high"
@@ -637,7 +637,7 @@
 "name_as_written": "F1963도서관",
 "search_name": "F1963도서관",
 "address_raw": null,
-"hint": null,
+"hint": "주례",
 "order": 5,
 "from": "caption",
 "confidence": "high"
@@ -646,7 +646,7 @@
 "name_as_written": "국회부산도서관",
 "search_name": "국회부산도서관",
 "address_raw": null,
-"hint": null,
+"hint": "주례",
 "order": 6,
 "from": "caption",
 "confidence": "high"
@@ -655,7 +655,7 @@
 "name_as_written": "덕천도서관",
 "search_name": "덕천도서관",
 "address_raw": null,
-"hint": null,
+"hint": "주례",
 "order": 7,
 "from": "caption",
 "confidence": "high"
@@ -664,7 +664,7 @@
 "name_as_written": "일광도서관",
 "search_name": "일광도서관",
 "address_raw": null,
-"hint": null,
+"hint": "주례",
 "order": 8,
 "from": "caption",
 "confidence": "high"
@@ -963,7 +963,7 @@
 "name_as_written": "리움마켓",
 "search_name": "리움마켓",
 "address_raw": "부산 부산진구 서전로37번길 20",
-"hint": null,
+"hint": "부산진구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -1084,7 +1084,7 @@
 "name_as_written": "카페 만디 cafe mandi",
 "search_name": "카페만디",
 "address_raw": "부산 사하구 오작로 104-7",
-"hint": null,
+"hint": "사하",
 "order": 0,
 "from": "caption",
 "confidence": "high"

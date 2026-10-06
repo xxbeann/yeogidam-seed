@@ -185,8 +185,8 @@
 "confidence": "medium"
 }
 ],
-"needs_media": false,
-"media_reason": null,
+"needs_media": true,
+"media_reason": "캐러셀 모음 추정(캡션 장소 1개, 재판정)",
 "skip_reason": null
 },
 {
@@ -223,8 +223,8 @@
 "confidence": "high"
 }
 ],
-"needs_media": false,
-"media_reason": null,
+"needs_media": true,
+"media_reason": "캐러셀 모음 추정(캡션 장소 1개, 재판정)",
 "skip_reason": null
 },
 {
@@ -1126,8 +1126,8 @@
 "confidence": "high"
 }
 ],
-"needs_media": false,
-"media_reason": null,
+"needs_media": true,
+"media_reason": "캐러셀 모음 추정(캡션 장소 1개, 재판정)",
 "skip_reason": null
 },
 {
@@ -1271,7 +1271,7 @@
 "name_as_written": "인헤르또",
 "search_name": "인헤르또",
 "address_raw": "광주 광산구 장신로 280-14",
-"hint": null,
+"hint": "광산구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -1309,7 +1309,7 @@
 "name_as_written": "도도롱베이킹클래스",
 "search_name": "도도롱베이킹클래스",
 "address_raw": "광주 광산구 풍영로 285 상가동102호",
-"hint": null,
+"hint": "광산구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -1385,7 +1385,7 @@
 "name_as_written": "사운드오브뮤직",
 "search_name": "사운드오브뮤직",
 "address_raw": "광주 동구 서석로85번길 22",
-"hint": null,
+"hint": "동구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
