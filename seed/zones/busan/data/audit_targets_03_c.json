@@ -1,0 +1,105 @@
+[
+ {
+  "search_name": "태종대생선구이",
+  "names": [
+   "태종대생선구이"
+  ],
+  "addresses": [
+   "부산 영도구 동삼2동 1014-1"
+  ],
+  "hints": [],
+  "posts": [
+   "Dd0mY6-Dy-U"
+  ],
+  "picked": {
+   "kakao_place_id": "9700438",
+   "name": "경기도기사식당",
+   "category": "음식점 > 기사식당",
+   "road_address": "부산 영도구 태종로 829",
+   "address": "부산 영도구 동삼동 1014-1"
+  },
+  "method": "addr_radius_300:태종대생선구이",
+  "reasons": [
+   "name_sim=0.00",
+   "weak_method=addr_radius_300:태종대생선구이"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "94251088",
+    "name": "사카나",
+    "category": "음식점 > 술집 > 일본식주점",
+    "road_address": "부산 영도구 동삼로28번길 20",
+    "address": "부산 영도구 동삼동 344-11",
+    "dist_m": 11432
+   },
+   {
+    "kakao_place_id": "1529799776",
+    "name": "삼거리횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 영도구 동삼로28번길 15",
+    "address": "부산 영도구 동삼동 332-14",
+    "dist_m": 11442
+   },
+   {
+    "kakao_place_id": "231666025",
+    "name": "이유가",
+    "category": "음식점 > 한식",
+    "road_address": "부산 영도구 태종로 640",
+    "address": "부산 영도구 동삼동 349-5",
+    "dist_m": 11496
+   },
+   {
+    "kakao_place_id": "1591009777",
+    "name": "해대이모횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 영도구 태종로 709",
+    "address": "부산 영도구 동삼동 686-5",
+    "dist_m": 12023
+   },
+   {
+    "kakao_place_id": "16724186",
+    "name": "우도자리돔물회",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 영도구 태종로 704",
+    "address": "부산 영도구 동삼동 680-12",
+    "dist_m": 12044
+   }
+  ]
+ },
+ {
+  "search_name": "미니뷔페우체국",
+  "names": [
+   "미니뷔페우체국"
+  ],
+  "addresses": [
+   "부산 중구 중앙대로 63 지하1층"
+  ],
+  "hints": [
+   "중앙동"
+  ],
+  "posts": [
+   "Dd30XGTgabA"
+  ],
+  "picked": {
+   "kakao_place_id": "1664070021",
+   "name": "미니한식당",
+   "category": "음식점 > 한식",
+   "road_address": "부산 중구 중앙대로 63",
+   "address": "부산 중구 중앙동3가 1"
+  },
+  "method": "address_exact",
+  "reasons": [
+   "name_sim=0.25"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1664070021",
+    "name": "미니한식당",
+    "category": "음식점 > 한식",
+    "road_address": "부산 중구 중앙대로 63",
+    "address": "부산 중구 중앙동3가 1",
+    "dist_m": 9221
+   }
+  ]
+ }
+]

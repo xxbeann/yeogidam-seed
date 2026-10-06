@@ -1,0 +1,93 @@
+[
+ {
+  "search_name": "첨단참나무장작구이",
+  "reason": "캡션 주소는 광산구 월계동인데 picked 는 4km 떨어진 북구의 다른 가게다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "차백도 조선대점",
+  "reason": "조선대점을 찾지 못해 6km 떨어진 충장로점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "곡성 동화정원",
+  "reason": "섬진강기차마을 동화정원으로 지번 주소가 같다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "광주드론공원",
+  "reason": "캡션 주소 대촌동 46과 picked 주소가 같다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "해 꽃집",
+  "reason": "캡션 도로명 주소와 picked 주소가 같다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "광주비엔날레 29cm 팝업",
+  "reason": "29CM(이구) 팝업이고 비엔날레 주소가 같다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "빛고을국민안전체험관",
+  "reason": "후보에 같은 이름의 체험관이 있고 picked 는 같은 지번의 구내식당이다.",
+  "decision": "replace",
+  "kakao_place_id": "1162761568"
+ },
+ {
+  "search_name": "CGV",
+  "reason": "캡션 상권은 충장로인데 상무점이 잡혔고 지점을 특정할 수 없다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "요아정 서구점",
+  "reason": "요거트아이스크림의정석 광주서구점이고 쌍촌동 힌트와 맞다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "매월흑염소 본점",
+  "reason": "캡션 도로명 주소와 같다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "호텔소슬",
+  "reason": "캡션 지번 주소와 같다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "더신가",
+  "reason": "picked 가 조명 가게이고 캡션 주소 목련로 337 과 다르다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "충장의 zip",
+  "reason": "충장의집이고 캡션 지번 주소와 같다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "어나더키친 전대",
+  "reason": "어나더키친 전대점으로 이름이 맞다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "라이드올스테이",
+  "reason": "카카오에 매장이 하나뿐이다. 동명동 힌트는 캡션 첫 줄에서 붙은 것이라 검토 목록에서 다시 본다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "목포 동부시장",
+  "reason": "시장이 아니라 공영주차장이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "레드vr",
+  "reason": "레드브이알 광주점이고 캡션 지번 주소와 같다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "한옥에서",
+  "reason": "캡션 도로명 주소의 한옥스테이와 같다.",
+  "decision": "keep"
+ }
+]

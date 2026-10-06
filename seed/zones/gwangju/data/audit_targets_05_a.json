@@ -1,0 +1,270 @@
+[
+ {
+  "search_name": "첨단참나무장작구이",
+  "names": [
+   "첨단참나무장작구이"
+  ],
+  "addresses": [
+   "광주 광산구 월계동 887-5"
+  ],
+  "hints": [
+   "첨단"
+  ],
+  "posts": [
+   "DdlWJzkBCV1"
+  ],
+  "picked": {
+   "kakao_place_id": "20132103",
+   "name": "이대포땔나무집",
+   "category": "음식점 > 한식 > 육류,고기",
+   "road_address": "전남광주통합특별시 북구 중흥로 37",
+   "address": "전남광주통합특별시 북구 신안동 259-6"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "name_sim=0.17",
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "20132103",
+    "name": "이대포땔나무집",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "전남광주통합특별시 북구 중흥로 37",
+    "address": "전남광주통합특별시 북구 신안동 259-6",
+    "dist_m": 4240
+   }
+  ]
+ },
+ {
+  "search_name": "차백도 조선대점",
+  "names": [
+   "차백도 조선대점"
+  ],
+  "addresses": [],
+  "hints": [
+   "조선대"
+  ],
+  "posts": [
+   "Dd5myEvn0Uw"
+  ],
+  "picked": {
+   "kakao_place_id": "595879870",
+   "name": "차백도 광주충장로점",
+   "category": "음식점 > 카페 > 차백도",
+   "road_address": "전남광주통합특별시 동구 충장로 102-1",
+   "address": "전남광주통합특별시 동구 충장로1가 13"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "name_sim=0.33",
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "595879870",
+    "name": "차백도 광주충장로점",
+    "category": "음식점 > 카페 > 차백도",
+    "road_address": "전남광주통합특별시 동구 충장로 102-1",
+    "address": "전남광주통합특별시 동구 충장로1가 13",
+    "dist_m": 6108
+   }
+  ]
+ },
+ {
+  "search_name": "곡성 동화정원",
+  "names": [
+   "곡성 동화정원"
+  ],
+  "addresses": [
+   "광주 곡성군 곡성읍 묘천리 14-1"
+  ],
+  "hints": [
+   "곡성"
+  ],
+  "posts": [
+   "DeIqWn1hghE",
+   "DeIqWn1hghE"
+  ],
+  "picked": {
+   "kakao_place_id": "946389294",
+   "name": "섬진강기차마을 동화정원",
+   "category": "여행 > 공원",
+   "road_address": null,
+   "address": "전남광주통합특별시 곡성군 곡성읍 묘천리 14-1"
+  },
+  "method": "outer_unique",
+  "reasons": [
+   "weak_method=outer_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "946389294",
+    "name": "섬진강기차마을 동화정원",
+    "category": "여행 > 공원",
+    "road_address": null,
+    "address": "전남광주통합특별시 곡성군 곡성읍 묘천리 14-1",
+    "dist_m": 42563
+   }
+  ]
+ },
+ {
+  "search_name": "광주드론공원",
+  "names": [
+   "광주드론공원"
+  ],
+  "addresses": [
+   "광주 북구 대촌동 46"
+  ],
+  "hints": [
+   "북구"
+  ],
+  "posts": [
+   "Dd8mHOUjwZZ"
+  ],
+  "picked": {
+   "kakao_place_id": "415978637",
+   "name": "북구드론비행연습장",
+   "category": "스포츠,레저 > 스포츠시설",
+   "road_address": null,
+   "address": "전남광주통합특별시 북구 대촌동 46"
+  },
+  "method": "addr_radius_300:광주드론공원",
+  "reasons": [
+   "name_sim=0.20",
+   "weak_method=addr_radius_300:광주드론공원"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1604668232",
+    "name": "드론공원 주차장 화장실",
+    "category": "가정,생활 > 화장실",
+    "road_address": "전남광주통합특별시 북구 추암로 44",
+    "address": "전남광주통합특별시 북구 오룡동 1117",
+    "dist_m": 6688
+   },
+   {
+    "kakao_place_id": "1944169311",
+    "name": "드론공원",
+    "category": "여행 > 공원",
+    "road_address": null,
+    "address": "전남광주통합특별시 북구 오룡동 1117",
+    "dist_m": 6731
+   },
+   {
+    "kakao_place_id": "415978637",
+    "name": "북구드론비행연습장",
+    "category": "스포츠,레저 > 스포츠시설",
+    "road_address": null,
+    "address": "전남광주통합특별시 북구 대촌동 46",
+    "dist_m": 7093
+   }
+  ]
+ },
+ {
+  "search_name": "해 꽃집",
+  "names": [
+   "해"
+  ],
+  "addresses": [
+   "광주 광산구 수완로52번길 36-7"
+  ],
+  "hints": [
+   "광산구"
+  ],
+  "posts": [
+   "Dd1MejAmcmk"
+  ],
+  "picked": {
+   "kakao_place_id": "416076967",
+   "name": "해플라워",
+   "category": "가정,생활 > 꽃집,꽃배달",
+   "road_address": "전남광주통합특별시 광산구 수완로52번길 36-7",
+   "address": "전남광주통합특별시 광산구 수완동 1642"
+  },
+  "method": "address_exact",
+  "reasons": [
+   "name_sim=0.00"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "416076967",
+    "name": "해플라워",
+    "category": "가정,생활 > 꽃집,꽃배달",
+    "road_address": "전남광주통합특별시 광산구 수완로52번길 36-7",
+    "address": "전남광주통합특별시 광산구 수완동 1642",
+    "dist_m": 3888
+   },
+   {
+    "kakao_place_id": "9648798",
+    "name": "해달별화원",
+    "category": "가정,생활 > 꽃집,꽃배달",
+    "road_address": "전북특별자치도 전주시 덕진구 건산로 255",
+    "address": "전북특별자치도 전주시 덕진구 인후동1가 807-7",
+    "dist_m": 80453
+   },
+   {
+    "kakao_place_id": "6674167",
+    "name": "해뜰꽃집",
+    "category": "가정,생활 > 꽃집,꽃배달",
+    "road_address": "충남 부여군 홍산면 홍산로 38",
+    "address": "충남 부여군 홍산면 남촌리 96-10",
+    "dist_m": 117550
+   },
+   {
+    "kakao_place_id": "180468636",
+    "name": "해와꽃",
+    "category": "가정,생활 > 꽃집,꽃배달",
+    "road_address": "충북 청주시 상당구 중고개로 104",
+    "address": "충북 청주시 상당구 용암동 3157",
+    "dist_m": 173135
+   },
+   {
+    "kakao_place_id": "1346184728",
+    "name": "해와달다육",
+    "category": "가정,생활 > 꽃집,꽃배달",
+    "road_address": "경북 구미시 고아읍 들성로11길 6-65",
+    "address": "경북 구미시 고아읍 문성리 1318",
+    "dist_m": 176157
+   }
+  ]
+ },
+ {
+  "search_name": "광주비엔날레 29cm 팝업",
+  "names": [
+   "광주비엔날레X29cm팝업"
+  ],
+  "addresses": [
+   "광주 북구 용봉동 산149-2"
+  ],
+  "hints": [
+   "남구"
+  ],
+  "posts": [
+   "Ddnwoc_j2dr",
+   "DdvRSgsGDq9"
+  ],
+  "picked": {
+   "kakao_place_id": "1594346662",
+   "name": "광주비엔날레 이구홈 아트숍",
+   "category": "이슈 > 이벤트 > 팝업스토어",
+   "road_address": "전남광주통합특별시 북구 비엔날레로 111",
+   "address": "전남광주통합특별시 북구 용봉동 산 149-2"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "name_sim=0.45",
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1594346662",
+    "name": "광주비엔날레 이구홈 아트숍",
+    "category": "이슈 > 이벤트 > 팝업스토어",
+    "road_address": "전남광주통합특별시 북구 비엔날레로 111",
+    "address": "전남광주통합특별시 북구 용봉동 산 149-2",
+    "dist_m": 4200
+   }
+  ]
+ }
+]

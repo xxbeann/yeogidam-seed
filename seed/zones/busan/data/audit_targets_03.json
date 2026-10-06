@@ -1,0 +1,534 @@
+[
+ {
+  "search_name": "호텔원 광안리",
+  "names": [
+   "호텔원"
+  ],
+  "addresses": [],
+  "hints": [
+   "광안리"
+  ],
+  "posts": [
+   "DdyYVx9xl97"
+  ],
+  "picked": {
+   "kakao_place_id": "1983093259",
+   "name": "호텔1",
+   "category": "여행 > 숙박 > 호텔",
+   "road_address": "부산 수영구 광안해변로 203",
+   "address": "부산 수영구 광안동 196-3"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1983093259",
+    "name": "호텔1",
+    "category": "여행 > 숙박 > 호텔",
+    "road_address": "부산 수영구 광안해변로 203",
+    "address": "부산 수영구 광안동 196-3",
+    "dist_m": 4853
+   }
+  ]
+ },
+ {
+  "search_name": "피아크 카페",
+  "names": [
+   "P.ARK CAFE & Bakery"
+  ],
+  "addresses": [],
+  "hints": [
+   "영도"
+  ],
+  "posts": [
+   "DdtAyB9A3v0"
+  ],
+  "picked": {
+   "kakao_place_id": "770936841",
+   "name": "피아크 카페엔베이커리",
+   "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+   "road_address": "부산 영도구 해양로195번길 180",
+   "address": "부산 영도구 동삼동 201-6"
+  },
+  "method": "city12000_nearest:피아크 카페",
+  "reasons": [
+   "weak_method=city12000_nearest:피아크 카페"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "770936841",
+    "name": "피아크 카페엔베이커리",
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "road_address": "부산 영도구 해양로195번길 180",
+    "address": "부산 영도구 동삼동 201-6",
+    "dist_m": 10379
+   },
+   {
+    "kakao_place_id": "770936841",
+    "name": "피아크 카페엔베이커리",
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "road_address": "부산 영도구 해양로195번길 180",
+    "address": "부산 영도구 동삼동 201-6",
+    "dist_m": 10379
+   },
+   {
+    "kakao_place_id": "948238096",
+    "name": "피아크카페 주차장",
+    "category": "교통,수송 > 교통시설 > 주차장",
+    "road_address": null,
+    "address": "부산 영도구 동삼동 201-6",
+    "dist_m": 10393
+   },
+   {
+    "kakao_place_id": "948238096",
+    "name": "피아크카페 주차장",
+    "category": "교통,수송 > 교통시설 > 주차장",
+    "road_address": null,
+    "address": "부산 영도구 동삼동 201-6",
+    "dist_m": 10393
+   }
+  ]
+ },
+ {
+  "search_name": "스펀지 해운대",
+  "names": [
+   "해운대 스펀지"
+  ],
+  "addresses": [],
+  "hints": [],
+  "posts": [
+   "DeAxopLnAJo"
+  ],
+  "picked": {
+   "kakao_place_id": "16576459",
+   "name": "스펀지노래연습장",
+   "category": "가정,생활 > 여가시설 > 노래방",
+   "road_address": "부산 연제구 아시아드대로 80",
+   "address": "부산 연제구 거제동 1478"
+  },
+  "method": "city12000_nearest:스펀지",
+  "reasons": [
+   "name_sim=0.40",
+   "weak_method=city12000_nearest:스펀지"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "16576459",
+    "name": "스펀지노래연습장",
+    "category": "가정,생활 > 여가시설 > 노래방",
+    "road_address": "부산 연제구 아시아드대로 80",
+    "address": "부산 연제구 거제동 1478",
+    "dist_m": 1532
+   },
+   {
+    "kakao_place_id": "1455432573",
+    "name": "스펀지플러스마트",
+    "category": "가정,생활 > 슈퍼마켓",
+    "road_address": "부산 부산진구 새싹로 153",
+    "address": "부산 부산진구 연지동 375-7",
+    "dist_m": 2581
+   },
+   {
+    "kakao_place_id": "12480223",
+    "name": "고관스폰지",
+    "category": "서비스,산업 > 제조업 > 섬유 > 의류소품",
+    "road_address": "부산 부산진구 신암로 109",
+    "address": "부산 부산진구 범천동 1197-78",
+    "dist_m": 3904
+   },
+   {
+    "kakao_place_id": "16668743",
+    "name": "대림스폰지",
+    "category": "서비스,산업 > 제조업 > 화학",
+    "road_address": "부산 수영구 좌수영로117번길 3",
+    "address": "부산 수영구 망미동 209-3",
+    "dist_m": 3957
+   },
+   {
+    "kakao_place_id": "16668743",
+    "name": "대림스폰지",
+    "category": "서비스,산업 > 제조업 > 화학",
+    "road_address": "부산 수영구 좌수영로117번길 3",
+    "address": "부산 수영구 망미동 209-3",
+    "dist_m": 3957
+   }
+  ]
+ },
+ {
+  "search_name": "GPLEX 골프센터",
+  "names": [
+   "GPLEX 골프센터"
+  ],
+  "addresses": [
+   "부산 해운대구 좌동순환로8번길 90"
+  ],
+  "hints": [
+   "해운대"
+  ],
+  "posts": [
+   "Dd0qmHmz7Dp"
+  ],
+  "picked": {
+   "kakao_place_id": "813508135",
+   "name": "지플렉스 골프아카데미",
+   "category": "스포츠,레저 > 골프 > 골프연습장",
+   "road_address": "부산 해운대구 좌동순환로8번길 90",
+   "address": "부산 해운대구 중동 152"
+  },
+  "method": "address_multi_nearest",
+  "reasons": [
+   "name_sim=0.12",
+   "weak_method=address_multi_nearest"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "813508135",
+    "name": "지플렉스 골프아카데미",
+    "category": "스포츠,레저 > 골프 > 골프연습장",
+    "road_address": "부산 해운대구 좌동순환로8번길 90",
+    "address": "부산 해운대구 중동 152",
+    "dist_m": 8657
+   },
+   {
+    "kakao_place_id": "312991501",
+    "name": "지플렉스키즈골프센터",
+    "category": "스포츠,레저 > 골프 > 골프연습장",
+    "road_address": "부산 해운대구 좌동순환로8번길 90",
+    "address": "부산 해운대구 중동 152",
+    "dist_m": 8661
+   }
+  ]
+ },
+ {
+  "search_name": "용호골목시장",
+  "names": [
+   "용호골목시장"
+  ],
+  "addresses": [
+   "부산 용호골목시장 일원"
+  ],
+  "hints": [
+   "용호동"
+  ],
+  "posts": [
+   "DdlQhtAE0Bn",
+   "Dd-rudCkndN"
+  ],
+  "picked": {
+   "kakao_place_id": "2019752152",
+   "name": "용호골목시장 주차장",
+   "category": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+   "road_address": null,
+   "address": "부산 남구 용호동 497-3"
+  },
+  "method": "city12000_nearest:용호골목시장",
+  "reasons": [
+   "weak_method=city12000_nearest:용호골목시장"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "2019752152",
+    "name": "용호골목시장 주차장",
+    "category": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+    "road_address": null,
+    "address": "부산 남구 용호동 497-3",
+    "dist_m": 7706
+   },
+   {
+    "kakao_place_id": "2019752152",
+    "name": "용호골목시장 주차장",
+    "category": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+    "road_address": null,
+    "address": "부산 남구 용호동 497-3",
+    "dist_m": 7706
+   },
+   {
+    "kakao_place_id": "183638107",
+    "name": "용호골목시장",
+    "category": "가정,생활 > 시장",
+    "road_address": "부산 남구 용호로177번길 5",
+    "address": "부산 남구 용호동 494-19",
+    "dist_m": 7754
+   },
+   {
+    "kakao_place_id": "183638107",
+    "name": "용호골목시장",
+    "category": "가정,생활 > 시장",
+    "road_address": "부산 남구 용호로177번길 5",
+    "address": "부산 남구 용호동 494-19",
+    "dist_m": 7754
+   }
+  ]
+ },
+ {
+  "search_name": "삼바리 광안리",
+  "names": [
+   "삼바리"
+  ],
+  "addresses": [],
+  "hints": [
+   "광안리"
+  ],
+  "posts": [
+   "DdyYVx9xl97"
+  ],
+  "picked": {
+   "kakao_place_id": "1526912678",
+   "name": "삼바리 부산시청점",
+   "category": "음식점 > 한식 > 해물,생선 > 삼바리",
+   "road_address": "부산 연제구 신촌로 48",
+   "address": "부산 연제구 거제동 41-43"
+  },
+  "method": "city12000_nearest:삼바리",
+  "reasons": [
+   "weak_method=city12000_nearest:삼바리"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1526912678",
+    "name": "삼바리 부산시청점",
+    "category": "음식점 > 한식 > 해물,생선 > 삼바리",
+    "road_address": "부산 연제구 신촌로 48",
+    "address": "부산 연제구 거제동 41-43",
+    "dist_m": 548
+   },
+   {
+    "kakao_place_id": "1715835149",
+    "name": "삼바리 서면점",
+    "category": "음식점 > 한식 > 해물,생선 > 삼바리",
+    "road_address": "부산 부산진구 서전로10번길 24",
+    "address": "부산 부산진구 부전동 156-1",
+    "dist_m": 2901
+   },
+   {
+    "kakao_place_id": "53677095",
+    "name": "삼바리 부산동래본점",
+    "category": "음식점 > 한식 > 해물,생선 > 삼바리",
+    "road_address": "부산 동래구 명륜로129번다길 18-1",
+    "address": "부산 동래구 명륜동 551-26",
+    "dist_m": 2971
+   },
+   {
+    "kakao_place_id": "1243446144",
+    "name": "삼바리 반여점",
+    "category": "음식점 > 한식 > 해물,생선 > 삼바리",
+    "road_address": "부산 해운대구 선수촌로 110-12",
+    "address": "부산 해운대구 반여동 1215-9",
+    "dist_m": 4802
+   },
+   {
+    "kakao_place_id": "1887222765",
+    "name": "삼바리 광안점",
+    "category": "음식점 > 한식 > 해물,생선 > 삼바리",
+    "road_address": "부산 수영구 광안로61번길 55",
+    "address": "부산 수영구 민락동 174-7",
+    "dist_m": 4965
+   }
+  ]
+ },
+ {
+  "search_name": "하루와 카페",
+  "names": [
+   "하루와 카페"
+  ],
+  "addresses": [
+   "부산 부산진구 전포대로210번길 24-9 2층"
+  ],
+  "hints": [
+   "전포"
+  ],
+  "posts": [
+   "DdtP7QjAT7V"
+  ],
+  "picked": {
+   "kakao_place_id": "882125987",
+   "name": "코딩하루라운지 양우연베이커리카페",
+   "category": "음식점 > 카페",
+   "road_address": "경남 진주시 진성면 진의로257번길 25",
+   "address": "경남 진주시 진성면 가진리 371"
+  },
+  "method": "outer_unique",
+  "reasons": [
+   "weak_method=outer_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1751830079",
+    "name": "그린하루베이커리카페",
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "road_address": "경북 청도군 청도읍 새마을로 1218-6",
+    "address": "경북 청도군 청도읍 구미리 245",
+    "dist_m": 59197
+   },
+   {
+    "kakao_place_id": "882125987",
+    "name": "코딩하루라운지 양우연베이커리카페",
+    "category": "음식점 > 카페",
+    "road_address": "경남 진주시 진성면 진의로257번길 25",
+    "address": "경남 진주시 진성면 가진리 371",
+    "dist_m": 77976
+   },
+   {
+    "kakao_place_id": "2051622843",
+    "name": "하루카페",
+    "category": "음식점 > 카페",
+    "road_address": "대구 달서구 대명천로12길 6",
+    "address": "대구 달서구 성당동 273-10",
+    "dist_m": 87382
+   },
+   {
+    "kakao_place_id": "1869391124",
+    "name": "하루카페",
+    "category": "음식점 > 카페",
+    "road_address": "대구 동구 동촌로6길 3",
+    "address": "대구 동구 입석동 932-5",
+    "dist_m": 88210
+   },
+   {
+    "kakao_place_id": "1332427760",
+    "name": "하루카페",
+    "category": "음식점 > 카페",
+    "road_address": "전남광주통합특별시 순천시 연향상가길 19",
+    "address": "전남광주통합특별시 순천시 연향동 1332-7",
+    "dist_m": 143691
+   }
+  ]
+ },
+ {
+  "search_name": "CGV 경성대",
+  "names": [
+   "경성대 스파크(cgv)"
+  ],
+  "addresses": [],
+  "hints": [],
+  "posts": [
+   "DeAxopLnAJo"
+  ],
+  "picked": {
+   "kakao_place_id": "20536091",
+   "name": "CGV 대연",
+   "category": "문화,예술 > 영화,영상 > 영화관 > CGV",
+   "road_address": "부산 남구 수영로 305",
+   "address": "부산 남구 대연동 73-15"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "20536091",
+    "name": "CGV 대연",
+    "category": "문화,예술 > 영화,영상 > 영화관 > CGV",
+    "road_address": "부산 남구 수영로 305",
+    "address": "부산 남구 대연동 73-15",
+    "dist_m": 5165
+   }
+  ]
+ },
+ {
+  "search_name": "태종대생선구이",
+  "names": [
+   "태종대생선구이"
+  ],
+  "addresses": [
+   "부산 영도구 동삼2동 1014-1"
+  ],
+  "hints": [],
+  "posts": [
+   "Dd0mY6-Dy-U"
+  ],
+  "picked": {
+   "kakao_place_id": "9700438",
+   "name": "경기도기사식당",
+   "category": "음식점 > 기사식당",
+   "road_address": "부산 영도구 태종로 829",
+   "address": "부산 영도구 동삼동 1014-1"
+  },
+  "method": "addr_radius_300:태종대생선구이",
+  "reasons": [
+   "name_sim=0.00",
+   "weak_method=addr_radius_300:태종대생선구이"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "94251088",
+    "name": "사카나",
+    "category": "음식점 > 술집 > 일본식주점",
+    "road_address": "부산 영도구 동삼로28번길 20",
+    "address": "부산 영도구 동삼동 344-11",
+    "dist_m": 11432
+   },
+   {
+    "kakao_place_id": "1529799776",
+    "name": "삼거리횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 영도구 동삼로28번길 15",
+    "address": "부산 영도구 동삼동 332-14",
+    "dist_m": 11442
+   },
+   {
+    "kakao_place_id": "231666025",
+    "name": "이유가",
+    "category": "음식점 > 한식",
+    "road_address": "부산 영도구 태종로 640",
+    "address": "부산 영도구 동삼동 349-5",
+    "dist_m": 11496
+   },
+   {
+    "kakao_place_id": "1591009777",
+    "name": "해대이모횟집",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 영도구 태종로 709",
+    "address": "부산 영도구 동삼동 686-5",
+    "dist_m": 12023
+   },
+   {
+    "kakao_place_id": "16724186",
+    "name": "우도자리돔물회",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "부산 영도구 태종로 704",
+    "address": "부산 영도구 동삼동 680-12",
+    "dist_m": 12044
+   }
+  ]
+ },
+ {
+  "search_name": "미니뷔페우체국",
+  "names": [
+   "미니뷔페우체국"
+  ],
+  "addresses": [
+   "부산 중구 중앙대로 63 지하1층"
+  ],
+  "hints": [
+   "중앙동"
+  ],
+  "posts": [
+   "Dd30XGTgabA"
+  ],
+  "picked": {
+   "kakao_place_id": "1664070021",
+   "name": "미니한식당",
+   "category": "음식점 > 한식",
+   "road_address": "부산 중구 중앙대로 63",
+   "address": "부산 중구 중앙동3가 1"
+  },
+  "method": "address_exact",
+  "reasons": [
+   "name_sim=0.25"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1664070021",
+    "name": "미니한식당",
+    "category": "음식점 > 한식",
+    "road_address": "부산 중구 중앙대로 63",
+    "address": "부산 중구 중앙동3가 1",
+    "dist_m": 9221
+   }
+  ]
+ }
+]

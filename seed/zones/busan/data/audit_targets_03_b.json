@@ -1,0 +1,229 @@
+[
+ {
+  "search_name": "용호골목시장",
+  "names": [
+   "용호골목시장"
+  ],
+  "addresses": [
+   "부산 용호골목시장 일원"
+  ],
+  "hints": [
+   "용호동"
+  ],
+  "posts": [
+   "DdlQhtAE0Bn",
+   "Dd-rudCkndN"
+  ],
+  "picked": {
+   "kakao_place_id": "2019752152",
+   "name": "용호골목시장 주차장",
+   "category": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+   "road_address": null,
+   "address": "부산 남구 용호동 497-3"
+  },
+  "method": "city12000_nearest:용호골목시장",
+  "reasons": [
+   "weak_method=city12000_nearest:용호골목시장"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "2019752152",
+    "name": "용호골목시장 주차장",
+    "category": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+    "road_address": null,
+    "address": "부산 남구 용호동 497-3",
+    "dist_m": 7706
+   },
+   {
+    "kakao_place_id": "2019752152",
+    "name": "용호골목시장 주차장",
+    "category": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+    "road_address": null,
+    "address": "부산 남구 용호동 497-3",
+    "dist_m": 7706
+   },
+   {
+    "kakao_place_id": "183638107",
+    "name": "용호골목시장",
+    "category": "가정,생활 > 시장",
+    "road_address": "부산 남구 용호로177번길 5",
+    "address": "부산 남구 용호동 494-19",
+    "dist_m": 7754
+   },
+   {
+    "kakao_place_id": "183638107",
+    "name": "용호골목시장",
+    "category": "가정,생활 > 시장",
+    "road_address": "부산 남구 용호로177번길 5",
+    "address": "부산 남구 용호동 494-19",
+    "dist_m": 7754
+   }
+  ]
+ },
+ {
+  "search_name": "삼바리 광안리",
+  "names": [
+   "삼바리"
+  ],
+  "addresses": [],
+  "hints": [
+   "광안리"
+  ],
+  "posts": [
+   "DdyYVx9xl97"
+  ],
+  "picked": {
+   "kakao_place_id": "1526912678",
+   "name": "삼바리 부산시청점",
+   "category": "음식점 > 한식 > 해물,생선 > 삼바리",
+   "road_address": "부산 연제구 신촌로 48",
+   "address": "부산 연제구 거제동 41-43"
+  },
+  "method": "city12000_nearest:삼바리",
+  "reasons": [
+   "weak_method=city12000_nearest:삼바리"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1526912678",
+    "name": "삼바리 부산시청점",
+    "category": "음식점 > 한식 > 해물,생선 > 삼바리",
+    "road_address": "부산 연제구 신촌로 48",
+    "address": "부산 연제구 거제동 41-43",
+    "dist_m": 548
+   },
+   {
+    "kakao_place_id": "1715835149",
+    "name": "삼바리 서면점",
+    "category": "음식점 > 한식 > 해물,생선 > 삼바리",
+    "road_address": "부산 부산진구 서전로10번길 24",
+    "address": "부산 부산진구 부전동 156-1",
+    "dist_m": 2901
+   },
+   {
+    "kakao_place_id": "53677095",
+    "name": "삼바리 부산동래본점",
+    "category": "음식점 > 한식 > 해물,생선 > 삼바리",
+    "road_address": "부산 동래구 명륜로129번다길 18-1",
+    "address": "부산 동래구 명륜동 551-26",
+    "dist_m": 2971
+   },
+   {
+    "kakao_place_id": "1243446144",
+    "name": "삼바리 반여점",
+    "category": "음식점 > 한식 > 해물,생선 > 삼바리",
+    "road_address": "부산 해운대구 선수촌로 110-12",
+    "address": "부산 해운대구 반여동 1215-9",
+    "dist_m": 4802
+   },
+   {
+    "kakao_place_id": "1887222765",
+    "name": "삼바리 광안점",
+    "category": "음식점 > 한식 > 해물,생선 > 삼바리",
+    "road_address": "부산 수영구 광안로61번길 55",
+    "address": "부산 수영구 민락동 174-7",
+    "dist_m": 4965
+   }
+  ]
+ },
+ {
+  "search_name": "하루와 카페",
+  "names": [
+   "하루와 카페"
+  ],
+  "addresses": [
+   "부산 부산진구 전포대로210번길 24-9 2층"
+  ],
+  "hints": [
+   "전포"
+  ],
+  "posts": [
+   "DdtP7QjAT7V"
+  ],
+  "picked": {
+   "kakao_place_id": "882125987",
+   "name": "코딩하루라운지 양우연베이커리카페",
+   "category": "음식점 > 카페",
+   "road_address": "경남 진주시 진성면 진의로257번길 25",
+   "address": "경남 진주시 진성면 가진리 371"
+  },
+  "method": "outer_unique",
+  "reasons": [
+   "weak_method=outer_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "1751830079",
+    "name": "그린하루베이커리카페",
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "road_address": "경북 청도군 청도읍 새마을로 1218-6",
+    "address": "경북 청도군 청도읍 구미리 245",
+    "dist_m": 59197
+   },
+   {
+    "kakao_place_id": "882125987",
+    "name": "코딩하루라운지 양우연베이커리카페",
+    "category": "음식점 > 카페",
+    "road_address": "경남 진주시 진성면 진의로257번길 25",
+    "address": "경남 진주시 진성면 가진리 371",
+    "dist_m": 77976
+   },
+   {
+    "kakao_place_id": "2051622843",
+    "name": "하루카페",
+    "category": "음식점 > 카페",
+    "road_address": "대구 달서구 대명천로12길 6",
+    "address": "대구 달서구 성당동 273-10",
+    "dist_m": 87382
+   },
+   {
+    "kakao_place_id": "1869391124",
+    "name": "하루카페",
+    "category": "음식점 > 카페",
+    "road_address": "대구 동구 동촌로6길 3",
+    "address": "대구 동구 입석동 932-5",
+    "dist_m": 88210
+   },
+   {
+    "kakao_place_id": "1332427760",
+    "name": "하루카페",
+    "category": "음식점 > 카페",
+    "road_address": "전남광주통합특별시 순천시 연향상가길 19",
+    "address": "전남광주통합특별시 순천시 연향동 1332-7",
+    "dist_m": 143691
+   }
+  ]
+ },
+ {
+  "search_name": "CGV 경성대",
+  "names": [
+   "경성대 스파크(cgv)"
+  ],
+  "addresses": [],
+  "hints": [],
+  "posts": [
+   "DeAxopLnAJo"
+  ],
+  "picked": {
+   "kakao_place_id": "20536091",
+   "name": "CGV 대연",
+   "category": "문화,예술 > 영화,영상 > 영화관 > CGV",
+   "road_address": "부산 남구 수영로 305",
+   "address": "부산 남구 대연동 73-15"
+  },
+  "method": "core_unique",
+  "reasons": [
+   "weak_method=core_unique"
+  ],
+  "candidates": [
+   {
+    "kakao_place_id": "20536091",
+    "name": "CGV 대연",
+    "category": "문화,예술 > 영화,영상 > 영화관 > CGV",
+    "road_address": "부산 남구 수영로 305",
+    "address": "부산 남구 대연동 73-15",
+    "dist_m": 5165
+   }
+  ]
+ }
+]
