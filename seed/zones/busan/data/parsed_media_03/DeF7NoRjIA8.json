@@ -46,7 +46,7 @@
    "hint": null,
    "order": 4,
    "from": "image",
-   "confidence": "medium"
+   "confidence": "high"
   },
   {
    "name_as_written": "화명수목원",
@@ -95,7 +95,7 @@
   },
   {
    "name_as_written": "하늘빛폭포",
-   "search_name": "부산시민공원 하늘빛폭포",
+   "search_name": "부산시민공원",
    "address_raw": "부산진구 시민공원로 73",
    "hint": null,
    "order": 10,
@@ -136,14 +136,23 @@
    "hint": null,
    "order": 14,
    "from": "image",
-   "confidence": "medium"
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "대저생태공원 팜파스",
+   "search_name": "대저생태공원",
+   "address_raw": "강서구 대저1동 1-5",
+   "hint": null,
+   "order": 15,
+   "from": "image",
+   "confidence": "high"
   },
   {
    "name_as_written": "맥도생태공원",
    "search_name": "맥도생태공원",
    "address_raw": "강서구 대저2동 1200-32",
    "hint": null,
-   "order": 15,
+   "order": 16,
    "from": "image",
    "confidence": "high"
   },
@@ -152,7 +161,7 @@
    "search_name": "충렬사",
    "address_raw": "동래구 충렬대로 347",
    "hint": null,
-   "order": 16,
+   "order": 17,
    "from": "image",
    "confidence": "high"
   },
@@ -161,7 +170,7 @@
    "search_name": "회동수원지",
    "address_raw": "금정구 오륜동 352-3",
    "hint": null,
-   "order": 17,
+   "order": 18,
    "from": "image",
    "confidence": "high"
   },
@@ -170,7 +179,7 @@
    "search_name": "동래읍성",
    "address_raw": "동래구 명륜동 산48-2",
    "hint": null,
-   "order": 18,
+   "order": 19,
    "from": "image",
    "confidence": "high"
   },
@@ -179,7 +188,7 @@
    "search_name": "금강공원",
    "address_raw": "동래구 우장춘로 175-146",
    "hint": null,
-   "order": 19,
+   "order": 20,
    "from": "image",
    "confidence": "high"
   },
@@ -188,7 +197,7 @@
    "search_name": "용두산공원",
    "address_raw": "중구 용두산길 37-55",
    "hint": null,
-   "order": 20,
+   "order": 21,
    "from": "image",
    "confidence": "high"
   },
@@ -197,7 +206,7 @@
    "search_name": "장안사",
    "address_raw": "기장군 장안읍 장안리 598",
    "hint": null,
-   "order": 21,
+   "order": 22,
    "from": "image",
    "confidence": "high"
   }
