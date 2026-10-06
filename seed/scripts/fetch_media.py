@@ -17,9 +17,7 @@ def frames(url, outdir, prefix, n=12, every=2, secs=24):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-user_agent", UA, "-i", url, "-t", str(secs), "-vf", f"fps=1/{every},scale=720:-2", "-frames:v", str(n), str(outdir / f"{prefix}f%02d.jpg")], check=False, timeout=120)
     time.sleep(0.6)
 targets = json.load(open(a.list if a.list else ctx.d("needs_media")))
-posts = {}
-for f in (ctx.data / "posts").glob("*.json"):
-    for p in json.load(open(f)): posts[p["code"]] = p
+posts = ctx.load_posts()
 ok = fail = 0
 for i, t in enumerate(targets, 1):
     p = posts.get(t["code"])

@@ -40,6 +40,17 @@ class Ctx:
     def load_resolved(self):
         p = self.resolved_path(); return json.load(open(p)) if p.exists() else {}
     def save_resolved(self, res): json.dump(res, open(self.resolved_path(), "w"), ensure_ascii=False, indent=1)
+    def load_posts(self):
+        """code → 게시물. data/posts/*.json(로컬 누적, git 제외)과 이 회차 번들 data/feed-bundle{suffix}.json 을 합친다.
+        클라우드 세션에는 posts/ 가 없으므로 회차 번들만으로도 이미지 URL 을 찾을 수 있게 한다."""
+        posts = {}
+        for f in (self.data / "posts").glob("*.json"):
+            for p in json.load(open(f)): posts[p["code"]] = {**p, "handle": f.stem}
+        b = self.data / f"feed-bundle{getattr(self, 'suffix', '')}.json"
+        if b.exists():
+            for h, arr in json.load(open(b)).items():
+                for p in arr: posts.setdefault(p["code"], {**p, "handle": h})
+        return posts
     def norm_addr(self, a):
         if not a: return a
         a = a.strip()

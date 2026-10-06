@@ -10,9 +10,8 @@ def extra(ap): ap.add_argument("--all-categories", action="store_true")
 ctx, a = ctx_from_args(extra)
 FOOD_ONLY = ctx.zone.get("food_only", True) and not a.all_categories
 SEED_USER = ctx.zone["seed_user_id"]
-posts = {}
-for f in (ctx.data / "posts").glob("*.json"):
-    for p in json.load(open(f)): p["author"] = f.stem; posts[p["code"]] = p
+posts = ctx.load_posts()
+for p in posts.values(): p["author"] = p["handle"]
 merged = json.load(open(ctx.d("post_places_merged"))); resolved = ctx.load_resolved()
 MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 def og_desc(p):

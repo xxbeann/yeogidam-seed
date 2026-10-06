@@ -9,9 +9,7 @@ def to_jpeg(path):
     if path.read_bytes()[:3] == b"\xff\xd8\xff": return
     tmp = path.with_suffix(".tmp.jpg"); r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(path), "-q:v", "3", str(tmp)], capture_output=True)
     if r.returncode == 0 and tmp.exists(): tmp.replace(path)
-posts = {}
-for f in (ctx.data / "posts").glob("*.json"):
-    for p in json.load(open(f)): posts[p["code"]] = p
+posts = ctx.load_posts()
 codes = list(json.load(open(ctx.d("codes"))).keys())
 ok = skip = fail = 0
 for i, c in enumerate(codes, 1):

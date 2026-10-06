@@ -4,9 +4,7 @@
 import json, collections, hashlib, glob
 from zonelib import ctx_from_args
 ctx, a = ctx_from_args()
-posts = {}
-for f in (ctx.data / "posts").glob("*.json"):
-    for p in json.load(open(f)): posts[p["code"]] = p
+posts = ctx.load_posts()
 merged = json.load(open(ctx.d("post_places_merged")))
 seeded = set()
 for f in glob.glob(str(ctx.zone_dir / "rounds" / "*" / "seed_data.json")):
