@@ -287,7 +287,7 @@
 "name_as_written": "첨단돌솥감자탕",
 "search_name": "첨단돌솥감자탕",
 "address_raw": null,
-"hint": null,
+"hint": "동구",
 "order": 1,
 "from": "caption",
 "confidence": "high"
@@ -296,7 +296,7 @@
 "name_as_written": "담양국수",
 "search_name": "담양국수",
 "address_raw": null,
-"hint": null,
+"hint": "동구",
 "order": 2,
 "from": "caption",
 "confidence": "high"
@@ -1071,8 +1071,8 @@
 "confidence": "medium"
 }
 ],
-"needs_media": false,
-"media_reason": null,
+"needs_media": true,
+"media_reason": "캐러셀 모음 추정(캡션 장소 1개, 재판정)",
 "skip_reason": null
 },
 {

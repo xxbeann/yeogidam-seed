@@ -173,7 +173,7 @@
 "name_as_written": "박순자 녹두집",
 "search_name": "박순자 녹두집",
 "address_raw": "광주 동구 구성로204번길 26",
-"hint": null,
+"hint": "동구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -307,8 +307,8 @@
 "confidence": "high"
 }
 ],
-"needs_media": false,
-"media_reason": null,
+"needs_media": true,
+"media_reason": "캐러셀 모음 추정(캡션 장소 1개, 재판정)",
 "skip_reason": null
 },
 {
@@ -1227,8 +1227,8 @@
 "confidence": "high"
 }
 ],
-"needs_media": false,
-"media_reason": null,
+"needs_media": true,
+"media_reason": "캐러셀 모음 추정(캡션 장소 1개, 재판정)",
 "skip_reason": null
 },
 {
@@ -1486,7 +1486,7 @@
 "name_as_written": "칸세이스시",
 "search_name": "칸세이스시",
 "address_raw": "광주 서구 시청로60번길 21-6",
-"hint": null,
+"hint": "서구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -1550,7 +1550,7 @@
 "name_as_written": "산수쌈밥",
 "search_name": "산수쌈밥",
 "address_raw": null,
-"hint": null,
+"hint": "동명동",
 "order": 4,
 "from": "caption",
 "confidence": "high"
@@ -1559,7 +1559,7 @@
 "name_as_written": "진식당",
 "search_name": "진식당",
 "address_raw": null,
-"hint": null,
+"hint": "동명동",
 "order": 5,
 "from": "caption",
 "confidence": "high"
@@ -1769,7 +1769,7 @@
 "name_as_written": "영미오리탕",
 "search_name": "영미오리탕",
 "address_raw": null,
-"hint": null,
+"hint": "송정역",
 "order": 1,
 "from": "caption",
 "confidence": "high"
@@ -1778,7 +1778,7 @@
 "name_as_written": "기아챔피언스필드",
 "search_name": "기아챔피언스필드",
 "address_raw": null,
-"hint": null,
+"hint": "송정역",
 "order": 2,
 "from": "caption",
 "confidence": "high"
@@ -1796,7 +1796,7 @@
 "name_as_written": "ACC디자인호텔",
 "search_name": "ACC디자인호텔",
 "address_raw": null,
-"hint": null,
+"hint": "송정역",
 "order": 4,
 "from": "caption",
 "confidence": "high"
@@ -1805,7 +1805,7 @@
 "name_as_written": "산수쌈밥",
 "search_name": "산수쌈밥",
 "address_raw": null,
-"hint": null,
+"hint": "송정역",
 "order": 5,
 "from": "caption",
 "confidence": "high"
@@ -1823,7 +1823,7 @@
 "name_as_written": "기아타이거맥주",
 "search_name": "기아타이거맥주",
 "address_raw": null,
-"hint": null,
+"hint": "송정역",
 "order": 7,
 "from": "caption",
 "confidence": "medium"
@@ -2217,7 +2217,7 @@
 "name_as_written": "더 글램핑",
 "search_name": "더 글램핑",
 "address_raw": "광주 광산구 풍영정길 225-1",
-"hint": null,
+"hint": "광산구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -2747,7 +2747,7 @@
 "name_as_written": "가매일식",
 "search_name": "가매일식",
 "address_raw": null,
-"hint": null,
+"hint": "상무",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -2756,7 +2756,7 @@
 "name_as_written": "막동이회관",
 "search_name": "막동이회관",
 "address_raw": null,
-"hint": null,
+"hint": "상무",
 "order": 1,
 "from": "caption",
 "confidence": "high"
@@ -2774,7 +2774,7 @@
 "name_as_written": "시장국밥",
 "search_name": "시장국밥",
 "address_raw": null,
-"hint": null,
+"hint": "상무",
 "order": 3,
 "from": "caption",
 "confidence": "high"
@@ -2783,7 +2783,7 @@
 "name_as_written": "명화식육식당",
 "search_name": "명화식육식당",
 "address_raw": null,
-"hint": null,
+"hint": "상무",
 "order": 4,
 "from": "caption",
 "confidence": "high"
@@ -2792,7 +2792,7 @@
 "name_as_written": "서울곱창",
 "search_name": "서울곱창",
 "address_raw": null,
-"hint": null,
+"hint": "상무",
 "order": 5,
 "from": "caption",
 "confidence": "high"
@@ -2801,7 +2801,7 @@
 "name_as_written": "칸세이스시",
 "search_name": "칸세이스시",
 "address_raw": null,
-"hint": null,
+"hint": "상무",
 "order": 6,
 "from": "caption",
 "confidence": "high"
@@ -3350,14 +3350,14 @@
 "name_as_written": "행복담",
 "search_name": "행복담",
 "address_raw": "광주 동구 서석로85번길 2",
-"hint": null,
+"hint": "동구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
 }
 ],
-"needs_media": false,
-"media_reason": null,
+"needs_media": true,
+"media_reason": "캐러셀 모음 추정(캡션 장소 1개, 재판정)",
 "skip_reason": null
 },
 {
@@ -3929,7 +3929,7 @@
 "name_as_written": "리멤버미(@cafe.rememberme)",
 "search_name": "리멤버미",
 "address_raw": "광주 광산구 신흥동길 22 1층 카페 리멤버미",
-"hint": null,
+"hint": "광산구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -3948,7 +3948,7 @@
 "name_as_written": "재재버드",
 "search_name": "재재버드",
 "address_raw": "전남광주 동구 동계천로 165-6 1층",
-"hint": null,
+"hint": "동구",
 "order": 0,
 "from": "caption",
 "confidence": "high"

@@ -55,7 +55,7 @@
 "name_as_written": "요거트월드 광주북구점",
 "search_name": "요거트월드 광주북구점",
 "address_raw": "전남광주 북구 설죽로214번길 94",
-"hint": null,
+"hint": "북구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -403,8 +403,8 @@
 "confidence": "high"
 }
 ],
-"needs_media": false,
-"media_reason": null,
+"needs_media": true,
+"media_reason": "캐러셀 모음 추정(캡션 장소 1개, 재판정)",
 "skip_reason": null
 },
 {
@@ -574,8 +574,8 @@
 "confidence": "high"
 }
 ],
-"needs_media": false,
-"media_reason": null,
+"needs_media": true,
+"media_reason": "캐러셀 모음 추정(캡션 장소 1개, 재판정)",
 "skip_reason": null
 },
 {
@@ -707,8 +707,8 @@
 "confidence": "high"
 }
 ],
-"needs_media": false,
-"media_reason": null,
+"needs_media": true,
+"media_reason": "캐러셀 모음 추정(캡션 장소 1개, 재판정)",
 "skip_reason": null
 },
 {
@@ -1412,7 +1412,7 @@
 "name_as_written": "무등콩물",
 "search_name": "무등콩물",
 "address_raw": "전남광주 북구 면앙로155번길 6 1층",
-"hint": null,
+"hint": "북구",
 "order": 0,
 "from": "caption",
 "confidence": "high"

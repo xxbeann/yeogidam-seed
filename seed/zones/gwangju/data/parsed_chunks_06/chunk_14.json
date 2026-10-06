@@ -65,14 +65,14 @@
 "name_as_written": "동구 청년의 집(ZIP)",
 "search_name": "동구 청년의 집",
 "address_raw": "광주 광역시 동구 동계천로 85번길 6-23",
-"hint": null,
+"hint": "동구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
 }
 ],
-"needs_media": false,
-"media_reason": null,
+"needs_media": true,
+"media_reason": "캐러셀 모음 추정(캡션 장소 1개, 재판정)",
 "skip_reason": null
 },
 {
@@ -901,7 +901,7 @@
 "name_as_written": "바베큐팩토리 광주광산점",
 "search_name": "바베큐팩토리 광주광산점",
 "address_raw": "광주 광산구 하남울로12번길 16",
-"hint": null,
+"hint": "광산구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -1650,7 +1650,7 @@
 "name_as_written": "웰컴투바베큐",
 "search_name": "웰컴투바베큐",
 "address_raw": "광주 광산구 목련로382번길 28 WTB",
-"hint": null,
+"hint": "광산구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -1707,7 +1707,7 @@
 "name_as_written": "백억모싯잎송편떡집",
 "search_name": "백억모싯잎송편떡집",
 "address_raw": "광주 동구 남문로 413",
-"hint": null,
+"hint": "영광",
 "order": 0,
 "from": "caption",
 "confidence": "high"

@@ -684,7 +684,7 @@
 "name_as_written": "수담",
 "search_name": "수담",
 "address_raw": "전남광주 광산구 월계로140번길 10 1층",
-"hint": null,
+"hint": "광산구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -807,7 +807,7 @@
 "name_as_written": "물결",
 "search_name": "물결",
 "address_raw": "전남광주 동구 동명로 6",
-"hint": null,
+"hint": "동구",
 "order": 0,
 "from": "caption",
 "confidence": "high"
@@ -1609,8 +1609,8 @@
 "confidence": "high"
 }
 ],
-"needs_media": false,
-"media_reason": null,
+"needs_media": true,
+"media_reason": "캐러셀 모음 추정(캡션 장소 1개, 재판정)",
 "skip_reason": null
 },
 {
