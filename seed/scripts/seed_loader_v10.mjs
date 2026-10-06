@@ -8,7 +8,8 @@
 // --zone/--round 는 zones/<zone>/rounds/<round>/seed_data.json 을 읽고, 썸네일 경로는 zones/<zone>/ 기준으로 푼다.
 // (예전 방식 --seed <path> 도 되며 그때는 --base <dir> 로 썸네일 기준 디렉터리를 준다.)
 // 안전장치: --pipeline-version 없으면 거부. shortcode에 현재 버전 활성 캐시가 이미 있으면 건너뜀(실물 결과가 정본).
-//           여기담 계정에 같은 shortcode 릴스가 있으면 건너뜀. 기존 행은 어떤 경우에도 수정·삭제하지 않음.
+//           여기담 계정에 같은 shortcode 릴스가 있으면 건너뜀. 기존 행은 수정하거나 삭제하지 않음.
+//           예외로, 이 로더가 넣다가 응답이 끊겨 캐시 없이 남은 이번 회차 시드 릴스는 2b 단계에서 마저 채운다.
 import { createClient } from "@supabase/supabase-js";
 import Jimp from "jimp";
 import { readFileSync, existsSync } from "node:fs";
@@ -85,25 +86,52 @@ for (const r of reels.slice(0, LIMIT)) {
       processing_status: "COMPLETED", processing_version: PV, failure_reason: null, save_mode: "AUTO_SAVE", processing_token: token,
       instagram_description: r.description, instagram_author_username: author, instagram_thumbnail_url: thumbUrl, place_id: ids[0] });
     if (e1) { if (e1.code === "23505") { skip++; continue; } throw new Error(`reels: ${e1.message}`); }
-    const { data: ext, error: e2 } = await sb.from("reel_extractions").insert({ instagram_shortcode: r.shortcode, instagram_url: r.canonical_url, pipeline_version: PV, worker_reel_id: reelId,
-      processing_status: "COMPLETED", failure_reason: null, processing_token: token, cacheable: true, instagram_title: null,
-      instagram_description: r.description, instagram_author_username: author, instagram_thumbnail_url: thumbUrl }).select("id").single();
-    if (e2) throw new Error(`reel_extractions: ${e2.message}`);
-    const { error: e3 } = await sb.from("reels").update({ extraction_id: ext.id }).eq("id", reelId);
-    if (e3) throw new Error(`reels.extraction_id: ${e3.message}`);
-    const now = new Date().toISOString();
-    const { error: e4 } = await sb.from("reel_extraction_places").upsert(ids.map((pid, i) => ({ extraction_id: ext.id, place_id: pid, position: i })), { onConflict: "extraction_id,place_id", ignoreDuplicates: true });
-    if (e4) throw new Error(`reel_extraction_places: ${e4.message}`);
-    const { error: e5 } = await sb.from("reel_places").upsert(ids.map((pid, i) => ({ reel_id: reelId, place_id: pid, position: i, review_status: "SAVED", reviewed_at: now, processing_token: token })), { onConflict: "reel_id,place_id", ignoreDuplicates: true });
-    if (e5) throw new Error(`reel_places: ${e5.message}`);
-    const saves = [];
-    for (const pid of ids) { const { data: pr } = await sb.from("places").select("thumbnail_url").eq("id", pid).maybeSingle(); saves.push({ user_id: seed_user_id, place_id: pid, thumbnail_url: pr?.thumbnail_url ?? null, last_saved_at: now }); }
-    const { error: e6 } = await sb.from("saved_places").upsert(saves, { onConflict: "user_id,place_id", ignoreDuplicates: true });
-    if (e6) throw new Error(`saved_places: ${e6.message}`);
+    await finishReel(r, reelId, token, thumbUrl, ids);
     done++; if (done % 25 === 0 || done <= 5) console.log(`OK ${done}/${reels.length} ${r.shortcode} (장소 ${ids.length})`);
   } catch (e) { fail++; console.error(`reel 실패 ${r.shortcode}:`, e.message); }
 }
 console.log(`reels: 완료 ${done}, 스킵 ${skip}, 실패 ${fail}${DRY ? " (dry-run)" : ""}`);
+
+// reels 행 다음 단계: 캐시(reel_extractions) → extraction_id → 캐시 장소 → 릴스 장소 → 보관함
+async function finishReel(r, reelId, token, thumbUrl, ids) {
+  const author = normUser(r.author_username);
+  const { data: ext, error: e2 } = await sb.from("reel_extractions").insert({ instagram_shortcode: r.shortcode, instagram_url: r.canonical_url, pipeline_version: PV, worker_reel_id: reelId,
+    processing_status: "COMPLETED", failure_reason: null, processing_token: token, cacheable: true, instagram_title: null,
+    instagram_description: r.description, instagram_author_username: author, instagram_thumbnail_url: thumbUrl }).select("id").single();
+  if (e2) throw new Error(`reel_extractions: ${e2.message}`);
+  const { error: e3 } = await sb.from("reels").update({ extraction_id: ext.id }).eq("id", reelId);
+  if (e3) throw new Error(`reels.extraction_id: ${e3.message}`);
+  const now = new Date().toISOString();
+  const { error: e4 } = await sb.from("reel_extraction_places").upsert(ids.map((pid, i) => ({ extraction_id: ext.id, place_id: pid, position: i })), { onConflict: "extraction_id,place_id", ignoreDuplicates: true });
+  if (e4) throw new Error(`reel_extraction_places: ${e4.message}`);
+  const { error: e5 } = await sb.from("reel_places").upsert(ids.map((pid, i) => ({ reel_id: reelId, place_id: pid, position: i, review_status: "SAVED", reviewed_at: now, processing_token: token })), { onConflict: "reel_id,place_id", ignoreDuplicates: true });
+  if (e5) throw new Error(`reel_places: ${e5.message}`);
+  const saves = [];
+  for (const pid of ids) { const { data: pr } = await sb.from("places").select("thumbnail_url").eq("id", pid).maybeSingle(); saves.push({ user_id: seed_user_id, place_id: pid, thumbnail_url: pr?.thumbnail_url ?? null, last_saved_at: now }); }
+  const { error: e6 } = await sb.from("saved_places").upsert(saves, { onConflict: "user_id,place_id", ignoreDuplicates: true });
+  if (e6) throw new Error(`saved_places: ${e6.message}`);
+}
+
+// 2b. 보수: reels 행만 들어가고 응답이 끊겨(fetch failed) 캐시가 없는 이번 회차 시드 릴스를 마저 채운다(멱등).
+//     재실행 때 2단계는 같은 shortcode 행이 있어 건너뛰므로 여기서 처리한다. 다른 회차 행은 건드리지 않는다.
+if (!DRY) {
+  const bySc = new Map(reels.map((r) => [r.shortcode, r]));
+  const { data: orphans } = await sb.from("reels").select("id, instagram_shortcode, processing_token, instagram_thumbnail_url").eq("user_id", seed_user_id).is("extraction_id", null);
+  let finished = 0;
+  for (const o of (orphans ?? []).filter((o) => bySc.has(o.instagram_shortcode))) {
+    const r = bySc.get(o.instagram_shortcode);
+    try {
+      const { data: act } = await sb.from("reel_extractions").select("id").eq("instagram_shortcode", r.shortcode).eq("pipeline_version", PV)
+        .or("processing_status.in.(PENDING,PROCESSING),and(processing_status.eq.COMPLETED,cacheable.eq.true)").limit(1);
+      if (act && act.length) { console.warn(`활성 캐시 존재 — 마저 채우기 건너뜀 ${r.shortcode}`); continue; }
+      const ids = r.kakao_place_ids.map((k) => placeId.get(k)).filter(Boolean);
+      if (!ids.length) continue;
+      await finishReel(r, o.id, o.processing_token, o.instagram_thumbnail_url, ids);
+      finished++; console.log(`마저 채움 ${r.shortcode} (장소 ${ids.length})`);
+    } catch (e) { console.error(`마저 채우기 실패 ${r.shortcode}:`, e.message); }
+  }
+  console.log(`마저 채우기: ${finished}건`);
+}
 
 // 3. 보수: 캐시는 들어갔는데 도중에 끊겨 reel_places/saved_places가 비어 있는 시드 릴스를 채운다(멱등)
 if (!DRY) {

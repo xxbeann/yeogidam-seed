@@ -38,3 +38,4 @@ __pycache__/
 
 # 컴파일한 OCR 바이너리(swiftc 로 다시 만든다)
 seed/scripts/ocr/ocr
+seed/zones/*/data/media_fetch_failed*.json
