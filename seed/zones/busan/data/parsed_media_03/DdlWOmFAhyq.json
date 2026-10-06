@@ -1,0 +1,63 @@
+{
+ "code": "DdlWOmFAhyq",
+ "handle": "busantravel",
+ "relevant": true,
+ "places": [
+  {
+   "name_as_written": "요트탈래 울산",
+   "search_name": "요트탈래 울산",
+   "address_raw": "울산 동구 일산진11길 123",
+   "hint": "울산",
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "일산 해수욕장",
+   "search_name": "일산해수욕장",
+   "address_raw": null,
+   "hint": "울산",
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "대왕암공원",
+   "search_name": "대왕암공원",
+   "address_raw": null,
+   "hint": "울산",
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "출렁다리",
+   "search_name": "대왕암공원 출렁다리",
+   "address_raw": null,
+   "hint": "울산",
+   "order": 3,
+   "from": "image",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "슬도",
+   "search_name": "슬도",
+   "address_raw": null,
+   "hint": "울산",
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "media_read": [
+  "slide_00.jpg",
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg"
+ ],
+ "note": "숨비따라 요트투어(10/18, 10/25 두 번) 광고. 출발지 주소는 slide_00, 경유지는 slide_02에서 읽음"
+}
