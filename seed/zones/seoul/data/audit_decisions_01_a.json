@@ -1,0 +1,682 @@
+[
+ {
+  "search_name": "몬몬 성수",
+  "reason": "캡션 주소와 같은 몬자야끼 가게다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "동백가옥 연남점",
+  "reason": "캡션은 연남점(동교로 257)인데 용산 지점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "골목집",
+  "reason": "캡션 주소(도림로125길)와 다른 가게가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "키노이에",
+  "reason": "동대문 근처 중구의 키노이에다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "골든치즈 롯데백화점 명동점",
+  "reason": "롯데백화점 명동점 골든치즈가 아니라 술집이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "옥스라이브파이어그릴",
+  "reason": "힌트는 구로이고 후보에 구로 지점이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1562750039"
+ },
+ {
+  "search_name": "요미우돈교자",
+  "reason": "송리단길 지점이 카카오에 없고 충무로 지점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "dm 합정",
+  "reason": "합정 dm 가게가 아니라 서비스업 공간이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "sei kou",
+  "reason": "세이코우(sei kou) 주점으로 이름이 맞다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "TBD 한남",
+  "reason": "캡션 주소와 같은 티비디한남이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "쿠히치",
+  "reason": "용리단길의 쿠히치 용산이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "밀빛",
+  "reason": "더현대 서울 매장이 아니라 망원점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "pachinko",
+  "reason": "캡션 주소와 같은 파친코다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "아그라 잠실",
+  "reason": "캡션은 에비뉴엘이고 후보에 잠실에비뉴엘점이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "26239663"
+ },
+ {
+  "search_name": "bd버거",
+  "reason": "캡션 주소와 같은 비디버거다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "오츠커피",
+  "reason": "힌트는 용산이고 후보에 용산 오츠커피가 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1958239830"
+ },
+ {
+  "search_name": "마차이 방이동",
+  "reason": "방이동의 마차이짬뽕 방이점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "oyoyoy 연남",
+  "reason": "오이오이오이(oyoyoy) 연남점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "한국신문",
+  "reason": "신문윤리위원회가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "오케이목장",
+  "reason": "캡션 주소와 같은 OK목장이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "무한조개 용인점",
+  "reason": "같은 동네의 조개구이 무한리필로 캡션 번지 오타로 보인다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "1972송은정보리밥 본점",
+  "reason": "캡션 주소와 같은 세종 가게다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "송파 파크 하비오호텔",
+  "reason": "웨딩컨벤션이 잡혔고 후보에 호텔파크하비오가 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1805423323"
+ },
+ {
+  "search_name": "경동시장",
+  "reason": "경동시장이 아니라 한의원이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "아담치킨 강남",
+  "reason": "캡션은 강남(역삼로11길)인데 노량진점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "chikurin_seoul",
+  "reason": "캡션 주소와 같은 치쿠린 서울이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "rangman",
+  "reason": "캡션 주소와 같은 다이닝랑만이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "긴자료코",
+  "reason": "체인이라 지점을 특정할 수 없다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "돌판장",
+  "reason": "용산의 돌판장이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "포대포소곱창구이",
+  "reason": "힌트는 대전이고 후보에 대전 포대포소곱창구이가 있다.",
+  "decision": "replace",
+  "kakao_place_id": "10893325"
+ },
+ {
+  "search_name": "수유부추곱창 수유역점",
+  "reason": "같은 주소에 수유부추곱창이 후보로 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1707644695"
+ },
+ {
+  "search_name": "baekyang_isu",
+  "reason": "백양숯불갈비 이수점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "카멜커피 서촌점",
+  "reason": "카멜커피 서촌점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "oshi",
+  "reason": "캡션은 망원동인데 일산점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "문득 샤로수길점",
+  "reason": "캡션 주소와 같은 문득이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "만선 마포",
+  "reason": "캡션 주소(토정로 275)와 다른 호프가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "신주옥미",
+  "reason": "캡션은 경기 광주시인데 성수점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "경복궁",
+  "reason": "경복궁이 아니라 식당이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "함지박",
+  "reason": "힌트는 신촌이고 후보에 와우산로 함지박이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "15728551"
+ },
+ {
+  "search_name": "몽떼",
+  "reason": "네일숍이 잡혔고 남영동 근처의 카페몽떼가 후보에 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1768424156"
+ },
+ {
+  "search_name": "파도횟집 오이도",
+  "reason": "캡션 주소와 같은 파도회집이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "마포쭈꾸미",
+  "reason": "캡션 주소(을지로16길)와 다른 가게가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "코스모",
+  "reason": "코스모가 아니라 금융회사가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "수퍼플렉스",
+  "reason": "수퍼플렉스가 아니라 슈퍼마켓이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "청파",
+  "reason": "서울대입구 청파가 아니라 종로 호프가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "리치하우스",
+  "reason": "종로3가 근처의 리치하우스다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "oyoyoy 성수",
+  "reason": "캡션 주소와 같은 오이오이오이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "komfy 합정점",
+  "reason": "합정 컴피다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "동경산책",
+  "reason": "힌트는 송리단길이고 후보에 석촌호수점이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1472191836"
+ },
+ {
+  "search_name": "연남 술비",
+  "reason": "카카오에 하나뿐인 술비 연남이다(이전 주소로 보인다).",
+  "decision": "keep"
+ },
+ {
+  "search_name": "도짬뽕",
+  "reason": "도짬뽕 지점을 특정할 수 없다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "랑만 잠실",
+  "reason": "캡션 주소와 같은 다이닝랑만이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "불도장 중화요리전문점",
+  "reason": "독산동 불도장 독산점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "TAM6",
+  "reason": "캡션 주소와 같은 탐6이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "단디 잠실",
+  "reason": "송파동 단디 송리단길본점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "AMA 아마 성수",
+  "reason": "캡션은 성수(아차산로 15-8)인데 건대점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "롯데백화점 잠실점",
+  "reason": "백화점 팝업이라 주차장 입구가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "프렙",
+  "reason": "경주 프렙이 아니라 마포 학원이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "리브로가구",
+  "reason": "가구점이고 다른 지점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "땀땀 강남역점",
+  "reason": "캡션 주소와 같은 땀땀이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "심야술집 심연",
+  "reason": "캡션은 용산인데 구로 지점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "아쿠아가든 일산",
+  "reason": "캡션은 일산인데 은평 지점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "우월소곱창",
+  "reason": "남영점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "서봉수참치앤스시 안산본점",
+  "reason": "캡션 주소와 같은 서봉수참치앤스시다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "롯데월드",
+  "reason": "롯데마트가 잡혔고 후보에 롯데월드 어드벤처가 있다.",
+  "decision": "replace",
+  "kakao_place_id": "27560699"
+ },
+ {
+  "search_name": "반티엔야오카오위",
+  "reason": "성수 지점이 카카오에 없다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "산해진미",
+  "reason": "캡션은 오이도인데 강북구 가게가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "멘지",
+  "reason": "캡션은 위례인데 신촌점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "할매기름집 삼성점",
+  "reason": "캡션은 삼성점인데 홍대점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "독도쭈꾸미",
+  "reason": "서울대입구 지점이 아니라 불광점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "별미곱창",
+  "reason": "힌트는 방이먹자골목이고 후보에 송파구 오금로 본점이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1018661438"
+ },
+ {
+  "search_name": "청명칼국수",
+  "reason": "캡션은 수원 영통인데 다른 가게가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "인옥집 신정네거리본점",
+  "reason": "캡션은 신정네거리본점인데 오목교본점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "산장한우로스",
+  "reason": "캡션 주소와 같은 산장장작구이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "구들장 마곡점",
+  "reason": "캡션은 마곡점인데 구리 가게가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "관고전통시장",
+  "reason": "분식집이 잡혔고 후보에 관고전통시장이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "13725635"
+ },
+ {
+  "search_name": "태양곱창 홍대점",
+  "reason": "캡션은 홍대점인데 신촌점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "홍이네 이자카야",
+  "reason": "힌트는 범계이고 후보에 평촌 홍이네가 있다.",
+  "decision": "replace",
+  "kakao_place_id": "27436464"
+ },
+ {
+  "search_name": "빌라드블루",
+  "reason": "해방촌 빌라드블루다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "yakitori_umai",
+  "reason": "마곡 야키토리 우마이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "포러데이 팔당",
+  "reason": "주차장이 잡혔고 같은 주소에 포러데이가 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1950002781"
+ },
+ {
+  "search_name": "손정보쌈",
+  "reason": "체인이라 지점을 특정할 수 없다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "파크루안 역삼",
+  "reason": "공간대여가 잡혔고 같은 주소에 파크루안 역삼점이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "25155819"
+ },
+ {
+  "search_name": "능동미나리",
+  "reason": "힌트는 용산이고 후보에 신용산점이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "596181447"
+ },
+ {
+  "search_name": "성수족발",
+  "reason": "성수족발 자리에 다른 이름이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "CHIKURIN 홍대",
+  "reason": "치쿠린 서울이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "oyoyoy 연남점",
+  "reason": "오이오이오이 연남점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "이자카야우규 합정",
+  "reason": "캡션은 합정인데 신당동점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "와일드덕",
+  "reason": "회사가 잡혔고 약수 근처의 카페와일드덕이 후보에 있다.",
+  "decision": "replace",
+  "kakao_place_id": "861534293"
+ },
+ {
+  "search_name": "베니 닭강정",
+  "reason": "캡션 주소와 같은 강릉 닭강정이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "rooftop_urbanbeach",
+  "reason": "홍대 루프탑어반비치다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "널담은공간",
+  "reason": "서촌과 가까운 널담은공간이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "KOMFY 합정점",
+  "reason": "합정 컴피다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "신가훠궈 수원",
+  "reason": "캡션 주소와 같은 신가회전훠궈 영통점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "소문난성수감자탕",
+  "reason": "성수 소문난성수감자탕이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "코히루",
+  "reason": "힌트는 송리단길이고 후보에 송파 코히루가 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1272240792"
+ },
+ {
+  "search_name": "어베터플레이스",
+  "reason": "힌트는 신당이고 후보에 어베터플레이스 신당이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "408880202"
+ },
+ {
+  "search_name": "유소바",
+  "reason": "문래 지점이 카카오에 없다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "반지하",
+  "reason": "게임회사가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "epproom",
+  "reason": "삼각지 이피피룸이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "chikurin",
+  "reason": "캡션 주소와 같은 치쿠린 서울이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "훠궈먹고 대학로점",
+  "reason": "캡션은 대학로점인데 명동점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "소림사",
+  "reason": "힌트는 용산이고 후보에 소림사 용산점이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1241901083"
+ },
+ {
+  "search_name": "동백가옥",
+  "reason": "캡션은 연남인데 용산 지점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "haemuljum 합정",
+  "reason": "해물점 합정점이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "크레아",
+  "reason": "캡션은 하남인데 공간대여가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "오목교곱창 목동본점",
+  "reason": "캡션 주소와 다른 곱창집이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "선채",
+  "reason": "힌트는 용산이고 후보에 선채 용산이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "2141900202"
+ },
+ {
+  "search_name": "헬로시드니베이커리",
+  "reason": "신용산 헬로시드니파블로바다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "하이콴",
+  "reason": "논현 지점을 특정할 수 없다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "경기떡집",
+  "reason": "지점을 특정할 수 없다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "몽주방",
+  "reason": "힌트는 홍대이고 후보에 독막로 몽주방이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1607951300"
+ },
+ {
+  "search_name": "31월",
+  "reason": "캡션 주소와 같은 삼일월이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "진미식당",
+  "reason": "흔한 이름이라 특정할 수 없다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "oyoyoy",
+  "reason": "캡션 주소와 같은 오이오이오이 을지로다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "대전 유성백송",
+  "reason": "캡션 주소와 같은 백송한우다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "우이락",
+  "reason": "망원 지점이 카카오에 없다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "피자네버슬립스",
+  "reason": "힌트는 송리단길이고 후보에 송리단길점이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1668279018"
+ },
+ {
+  "search_name": "아마",
+  "reason": "요가원이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "주신당",
+  "reason": "힌트는 삼각지이고 후보에 주신당 용산점이 있다.",
+  "decision": "replace",
+  "kakao_place_id": "1106250087"
+ },
+ {
+  "search_name": "동백가옥 연남",
+  "reason": "캡션은 연남인데 용산 지점이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "sueuldok",
+  "reason": "노원 수을독이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "옵티마웰니스뮤지엄 강남점",
+  "reason": "약국이 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "올웨이즈어거스트",
+  "reason": "삼각지 올웨이즈어거스트로스터리다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "바르미샤브 현대프리미엄아울렛 김포점",
+  "reason": "같은 아울렛 안의 바르미샤브다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "장작집",
+  "reason": "방이 지점이 카카오에 없다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "워킹카우",
+  "reason": "신대방 근처 워킹카우다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "bar420",
+  "reason": "을지로 근처 바420이다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "양화냉삼",
+  "reason": "캡션은 당산로인데 목동 가게가 잡혔다.",
+  "decision": "drop"
+ },
+ {
+  "search_name": "oyoyoy 을지로",
+  "reason": "캡션 주소와 같은 오이오이오이 을지로다.",
+  "decision": "keep"
+ },
+ {
+  "search_name": "필동분식",
+  "reason": "같은 주소에 필동분식이 후보로 있다.",
+  "decision": "replace",
+  "kakao_place_id": "11831546"
+ }
+]
