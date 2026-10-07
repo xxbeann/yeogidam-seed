@@ -1,4 +1,4 @@
-# 시드 현황 (2026-10-06 기준, scripts/status.py 가 생성)
+# 시드 현황 (2026-10-07 기준, scripts/status.py 가 생성)
 
 zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든다. 숫자는 로컬 산출물(accounts.csv, rounds/*/seed_data.json) 기준이며 운영 DB 검증은 RUNBOOK 의 SQL 로 한다.
 
@@ -7,7 +7,8 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 | gunja | 서울 군자역 | archived | keyword | 0 | 0 | 0 | 110 | 165 | 1 | 2026-09-02 | 2026-09-02 |  |
 | gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8598 | 3863 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
 | busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2603 | 3507 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
-| **합계** | | | | 235 | 51 | 184 | 11,311 | 7,519 (zone 간 중복 제거) | | | | |
+| seoul | 서울 수도권 | active | account | 130 | 0 | 130 | 0 | 0 | 0 |  |  |  |
+| **합계** | | | | 365 | 51 | 314 | 11,311 | 7,519 (zone 간 중복 제거) | | | | |
 
 ## gunja (서울 군자역)
 
@@ -37,6 +38,13 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 | 03-refresh-1006 | 부산 3차: 적재 완료 9개 계정 증분 갱신(9/22~10/6) | 2026-10-06 | 2026-10-06 | 88 | 197 |
 
 계정: tier A 7/53, tier B 1/42, tier C 1/51, tier D 0/41 (적재완료/전체). 목록은 zones/busan/accounts.csv, 회차 기록은 collection-log.md.
+
+## seoul (서울 수도권)
+
+| 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
+|---|---|---|---|---|---|
+
+계정: tier A 0/52, tier B 0/19, tier C 0/22, tier D 0/37 (적재완료/전체). 목록은 zones/seoul/accounts.csv, 회차 기록은 collection-log.md.
 
 ---
 
