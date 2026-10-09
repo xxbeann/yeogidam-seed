@@ -511273,8 +511273,17 @@
   "posts": [
    "DaWt8ueztJO"
   ],
-  "picked": null,
-  "method": "dropped:region_fix",
+  "picked": {
+   "kakao_place_id": "520387007",
+   "name": "커피창고로",
+   "category": "음식점 > 카페",
+   "road_address": "전남광주통합특별시 목포시 평화로 51",
+   "address": "전남광주통합특별시 목포시 상동 1147-7",
+   "latitude": 34.79567620355972,
+   "longitude": 126.43064659131944,
+   "telephone": "061-284-7439"
+  },
+  "method": "region_fix:web3",
   "candidates": []
  },
  "기와 | 동구": {

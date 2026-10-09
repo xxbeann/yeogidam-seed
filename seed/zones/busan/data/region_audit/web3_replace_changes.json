@@ -1,0 +1,28 @@
+[
+ {
+  "shortcode": "DcvZqZYGrA8",
+  "round": "02-tierA-1",
+  "key": "어나더미네스",
+  "post_region": "금정구",
+  "region_key": "",
+  "new_kakao_place_id": "234742689",
+  "address_raw": "부산 금정구 수림로91번길 51",
+  "linked": true,
+  "old_kakao_place_id": "1842054292",
+  "decision": "replace",
+  "reason": "이미지에서 어나더미네스의 주소는 전포동 서전로38번길 43-13 2층이고 카카오에 같은 주소의 어나더미네스가 있어서, 뺀 연제구 지점이 아닌 전포동 매장으로 정했습니다."
+ },
+ {
+  "shortcode": "Da9FNpqD2XH",
+  "round": "02-tierA-1",
+  "key": "비엔나커피",
+  "post_region": "수영구",
+  "region_key": "",
+  "new_kakao_place_id": "668020862",
+  "address_raw": "부산 수영구 수영로618번길 85 2층",
+  "linked": true,
+  "old_kakao_place_id": "1600737682",
+  "decision": "replace",
+  "reason": "파싱 때 비엔나커피와 노든의 주소가 서로 바뀌었고, 이미지 속 비엔나커피의 주소와 호수가 카카오 비엔나커피 광안리점과 같아서 그 장소에 연결합니다."
+ }
+]

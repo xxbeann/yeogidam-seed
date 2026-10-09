@@ -82,9 +82,10 @@ for d in dec:
         pl = place_of(g, kid)
         if not pl or (FOOD_ONLY and not (pl.get("category") or "").startswith("음식점")): continue
         rk = ctx.region_of(p.get("address_raw"), p.get("hint"))
-        if pp is None and rk: keyed.append((place_key(d["key"], rk), kid))
+        if pp is None and rk and not d.get("no_key"): keyed.append((place_key(d["key"], rk), kid))   # no_key: 옛 장소를 되살린 판정(파싱 지역이 다른 가게 것이라 키에 옮기지 않는다)
         if p["shortcode"] in dropped or not p.get("loaded_round"): continue
         base = {"shortcode": p["shortcode"], "round": p["loaded_round"], "key": d["key"], "post_region": d["post_region"], "region_key": rk or "", "new_kakao_place_id": kid, "address_raw": p.get("address_raw")}
+        if kid in cur.get(p["shortcode"], []): continue   # 이미 붙어 있다(옛 장소를 되살린 판정에서 정정 때 빠지지 않았던 게시물 등)
         if p.get("linked_to_picked") and mm[d["key"]]["picked"]["kakao_place_id"] in cur.get(p["shortcode"], []):   # 같은 게시물의 다른 가게 주소가 붙어 정정에서 빠졌던 게시물: 옛 장소를 새 장소로 바꾼다
             replaces.append({**base, "linked": True, "old_kakao_place_id": mm[d["key"]]["picked"]["kakao_place_id"], "decision": "replace", "reason": d.get("reason")})
         else:   # 옛 장소가 음식점이 아니라 처음부터 붙지 않았거나, 여러 지점 게시물이라 다른 지점 정정이 옛 연결을 이미 바꾼 게시물: 맨 뒤에 덧붙인다
