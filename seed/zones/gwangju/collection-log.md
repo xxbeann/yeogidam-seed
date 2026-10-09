@@ -137,3 +137,7 @@
 검토: 검토 권장 14곳을 정콩이가 확인해 이상 없음. 검토 완료 ID 기록 후 md 삭제(05-refresh-1006 의 2곳도 함께 기록).
 적재(2026-10-06 19:04~20:45): 드라이런 1,506 통과 후 전체. 완료 1,503, 실패 3(fetch failed). 재실행으로 2건을 넣었고, 남은 DUadlGtj8rU 는 reels 행만 들어가고 응답이 끊겨 캐시 없이 남아 있었다. 로더에 2b 단계(이번 회차 시드 릴스 중 캐시 없는 행을 마저 채움)를 추가해 채웠다.
 검증 SQL: 캐시 1,506, 연결 1,953, 장소 없는 캐시 0, 캐시 없는 시드 릴스 0, 시드 썸네일 전부 스토리지. 시드 누적 v10 캐시 11,309, 시드 장소 7,529.
+
+## 2026-10-09 바로잡음: 행운분식 지점
+
+`kakao_resolved.json`의 "행운분식" 키가 광주 남구 서동 지점(842510749)으로 확정되어 있었는데, 같은 기록의 주소와 힌트는 "나주시 중앙동 50-1", "전남 나주"였다. 이 키로 확정된 게시물 11건 중 파싱 기록에 나주 주소나 나주 힌트가 있는 8건(DQvpI89D4ta, DSZiPVhj0Ml, DYYzhPPDzTS, DYYziAvgk2Z, DUFniCPkfkW, DTl4xYqkrQz, DXyZ7rMS3A5, DPxX8UZgRF6)을 나주 지점(1444276767)으로 바꿨다. 광주 분식집 목록 게시물 2건(DXyJX9eAVRs, DXyJZOnDIRF)과 구례 힌트 게시물 1건(DWSuvqvj8NH)은 남구가 맞을 수 있어 그대로 두었다. 고친 파일은 `kakao_resolved.json`(picked와 method만 manual_fix로)과 01-shared, 03-tierB-refresh, 06-tierCD 회차의 `reel_places.csv`, `seed_data.json`, `places.csv`(01과 06 회차에 나주 장소 추가)다. 운영 DB는 `reel_extraction_places`와 `reel_places`의 해당 8건을 나주 장소로 바꿔야 하며, 시드 계정 행만 있고 실사용자 행은 없다. 골든셋 채점(2026-Yeogidam `Backend/eval`)에서 드러났다.
