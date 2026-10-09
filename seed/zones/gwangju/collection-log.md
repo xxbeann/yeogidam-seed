@@ -143,3 +143,18 @@
 `kakao_resolved.json`의 "행운분식" 키가 광주 남구 서동 지점(842510749)으로 확정되어 있었는데, 같은 기록의 주소와 힌트는 "나주시 중앙동 50-1", "전남 나주"였다. 이 키로 확정된 게시물 11건 중 파싱 기록에 나주 주소나 나주 힌트가 있는 8건(DQvpI89D4ta, DSZiPVhj0Ml, DYYzhPPDzTS, DYYziAvgk2Z, DUFniCPkfkW, DTl4xYqkrQz, DXyZ7rMS3A5, DPxX8UZgRF6)을 나주 지점(1444276767)으로 바꿨다. 광주 분식집 목록 게시물 2건(DXyJX9eAVRs, DXyJZOnDIRF)과 구례 힌트 게시물 1건(DWSuvqvj8NH)은 남구가 맞을 수 있어 그대로 두었다. 고친 파일은 `kakao_resolved.json`(picked와 method만 manual_fix로)과 01-shared, 03-tierB-refresh, 06-tierCD 회차의 `reel_places.csv`, `seed_data.json`, `places.csv`(01과 06 회차에 나주 장소 추가)다. 운영 DB는 `reel_extraction_places`와 `reel_places`의 해당 8건을 나주 장소로 바꿔야 하며, 시드 계정 행만 있고 실사용자 행은 없다. 골든셋 채점(2026-Yeogidam `Backend/eval`)에서 드러났다.
 
 2026-10-10에 남겨 둔 3건을 다시 확인했다. 구례 여행 게시물 DWSuvqvj8NH는 캡션의 "들릴곳" 아래에 "행운분식 (사라다빵)"이 있고 위치 태그도 구례라 구례읍 지점(1848582878)으로 바꿨다(06-tierCD의 `reel_places.csv`, `seed_data.json`, `places.csv`). 광주 데이트 215가지 카드 2건(DXyJX9eAVRs, DXyJZOnDIRF)은 카드에 주소가 없고 광주 안에 행운분식이 남구 서동(842510749, 분식)과 북구 말바우점(1727627461, 제과) 둘이라, 카드의 칸 이름 "분식맛집"과 카카오 분류를 기준으로 남구 서동점에 그대로 두고 파싱 기록의 hint에 "남구"를 적었다(근거는 약하다). 01-shared와 03-tierB-refresh의 남구 행에 남아 있던 source_address "나주시 중앙동 50-1"은 비웠다. 운영 DB의 DWSuvqvj8NH 연결(reel_extraction_places, reel_places)은 구례 장소를 새로 넣고 바꿔야 하며 시드 계정 행만 있다. 이 사고를 계기로 장소 확정 키를 "검색 이름 | 지역"으로 나눴고(ADR 결정 8), `kakao_resolved.json`의 행운분식은 지역 없는 키(남구로 되돌림), 나주, 구례, 남구, 북구의 다섯 키로 정리했다.
+
+
+## 2026-10-10 바로잡음: 옛 이름 키의 지역 어긋남
+
+ADR 결정 8(키를 "이름 | 지역"으로 나눔) 이전에 이름만으로 확정한 줄을 점검했다. `scripts/region_mismatch.py`가 파싱 기록의 캡션 주소(없으면 시, 군, 구 힌트)와 확정 장소 주소의 시, 군, 구가 다른 줄을 뽑았고(상권 이름 "OO지구"와 도로명, 번지가 같은 행정구역 개편 건은 제외), "이름 + 그 지역"으로 카카오를 다시 찾은 후보를 붙여 Opus 서브에이전트가 묶음마다 판정했다.
+
+| 항목 | 값 |
+|---|---|
+| 어긋난 옛 키, 판정 묶음 | 426개, 476묶음 |
+| 판정 | replace 189, drop 216, keep 35, unsure 36 |
+| 반영에서 뺀 게시물 | 같은 게시물의 다른 가게 주소가 붙은 경우 2건, 후보 좌표를 못 찾은 판정 3건 |
+| 운영 DB(시드 계정 행만) | 교체 305건, 연결 제거 329건, 장소가 다 빠져 cacheable=false 로 내린 캐시 259건, 새로 넣은 장소 62곳(썸네일 없음) |
+| 실사용자 행 | 고친 캐시를 재사용한 실사용자 릴스 0건은 건드리지 않음 |
+
+판정, 반영 목록, 운영 DB 변경 전후 기록은 `data/region_audit/`(decisions_*, changes.json, db_fix_log.json)에 있고, 사람이 다시 볼 unsure 36묶음은 `data/region_audit/unsure.json`에 모았다.

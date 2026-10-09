@@ -1,0 +1,1003 @@
+[
+ {
+  "shortcode": "DTwVnWakhob",
+  "round": "01-shared-1",
+  "linked": true,
+  "key": "매니비니",
+  "post_region": "종로구",
+  "region_key": "",
+  "old_kakao_place_id": "1680283268",
+  "new_kakao_place_id": null,
+  "address_raw": "서울 종로구 율곡로10길 24 1층 매니비니",
+  "decision": "drop",
+  "reason": "게시물은 서순라길(종로구 율곡로10길 24)의 매니비니를 말하는데 확정 장소는 마포구 월드컵북로12길의 다른 매장이고, 종로구 후보도 없습니다.",
+  "reel_id": "917c7ffb-53b8-4b6f-8f1c-85e7c1eb61f3",
+  "extraction_id": "f9d4b1ba-5cff-4324-a1f4-91f4bae129ba",
+  "old_place": "fab182b9-4adb-4244-9b8f-368d696bd6b3",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "798a3702-f659-411b-88e1-1856f46b54f0",
+     0
+    ],
+    [
+     "fab182b9-4adb-4244-9b8f-368d696bd6b3",
+     1
+    ],
+    [
+     "19884122-a69a-4b95-9a43-081f34e59889",
+     2
+    ],
+    [
+     "1c074c26-bd81-4c5e-9ec3-7d8ab7954429",
+     3
+    ],
+    [
+     "141c515a-3d14-4b8c-adae-16955bb53788",
+     4
+    ],
+    [
+     "39dee5ef-549c-4ea4-a338-8c20bfc27b35",
+     5
+    ],
+    [
+     "4c2cea80-e2be-44bf-af43-c87bc7f2381f",
+     6
+    ]
+   ],
+   "after": [
+    [
+     "798a3702-f659-411b-88e1-1856f46b54f0",
+     0
+    ],
+    [
+     "19884122-a69a-4b95-9a43-081f34e59889",
+     2
+    ],
+    [
+     "1c074c26-bd81-4c5e-9ec3-7d8ab7954429",
+     3
+    ],
+    [
+     "141c515a-3d14-4b8c-adae-16955bb53788",
+     4
+    ],
+    [
+     "39dee5ef-549c-4ea4-a338-8c20bfc27b35",
+     5
+    ],
+    [
+     "4c2cea80-e2be-44bf-af43-c87bc7f2381f",
+     6
+    ]
+   ],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "798a3702-f659-411b-88e1-1856f46b54f0",
+     0
+    ],
+    [
+     "fab182b9-4adb-4244-9b8f-368d696bd6b3",
+     1
+    ],
+    [
+     "19884122-a69a-4b95-9a43-081f34e59889",
+     2
+    ],
+    [
+     "1c074c26-bd81-4c5e-9ec3-7d8ab7954429",
+     3
+    ],
+    [
+     "141c515a-3d14-4b8c-adae-16955bb53788",
+     4
+    ],
+    [
+     "39dee5ef-549c-4ea4-a338-8c20bfc27b35",
+     5
+    ],
+    [
+     "4c2cea80-e2be-44bf-af43-c87bc7f2381f",
+     6
+    ]
+   ],
+   "after": [
+    [
+     "798a3702-f659-411b-88e1-1856f46b54f0",
+     0
+    ],
+    [
+     "19884122-a69a-4b95-9a43-081f34e59889",
+     2
+    ],
+    [
+     "1c074c26-bd81-4c5e-9ec3-7d8ab7954429",
+     3
+    ],
+    [
+     "141c515a-3d14-4b8c-adae-16955bb53788",
+     4
+    ],
+    [
+     "39dee5ef-549c-4ea4-a338-8c20bfc27b35",
+     5
+    ],
+    [
+     "4c2cea80-e2be-44bf-af43-c87bc7f2381f",
+     6
+    ]
+   ],
+   "changed": true
+  },
+  "reel_place_id_before": "798a3702-f659-411b-88e1-1856f46b54f0"
+ },
+ {
+  "shortcode": "Dcqjw1sTpWt",
+  "round": "01-shared-1",
+  "linked": true,
+  "key": "왕게수산",
+  "post_region": "관악구",
+  "region_key": "",
+  "old_kakao_place_id": "1977474556",
+  "new_kakao_place_id": null,
+  "address_raw": "서울 관악구 남부순환로 1685 1층",
+  "decision": "drop",
+  "reason": "게시물은 신림의 관악구 남부순환로 1685 왕게수산을 말하는데 확정 장소는 중구 다산로의 다른 매장이고, 관악구 후보도 없습니다.",
+  "reel_id": "e1211075-b0a5-4b21-8807-711442f7cf4f",
+  "extraction_id": "ff91ddbc-8f93-4899-b143-cc77e6c53fc3",
+  "old_place": "62bc8782-edd4-44f4-a8dd-f394ebb2dd26",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "62bc8782-edd4-44f4-a8dd-f394ebb2dd26",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "62bc8782-edd4-44f4-a8dd-f394ebb2dd26",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_place_id_before": "62bc8782-edd4-44f4-a8dd-f394ebb2dd26",
+  "reel_place_id_after": null,
+  "uncached": true
+ },
+ {
+  "shortcode": "DWXpz1lEhIX",
+  "round": "01-shared-1",
+  "linked": true,
+  "key": "연하동",
+  "post_region": "강남구",
+  "region_key": "",
+  "old_kakao_place_id": "1217164101",
+  "new_kakao_place_id": null,
+  "address_raw": "서울 강남구 강남대로110길 19-1 지상1층",
+  "decision": "drop",
+  "reason": "게시물은 강남 맛집 모음에 실린 강남구 강남대로110길 19-1의 연하동을 말하는데 확정 장소는 종로구 대학로점이고, 강남구 지점 후보가 없습니다.",
+  "reel_id": "fbdafda8-ef41-461b-b09b-4aafae3ea68d",
+  "extraction_id": "d0cfb22f-b144-4bc3-970f-63f0c437a125",
+  "old_place": "58fbc5cd-e325-4c67-9b4b-94a9502bf19f",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "8b11b4c6-680d-46aa-82e2-18dc839bec01",
+     0
+    ],
+    [
+     "bd2a308c-3c2d-4cba-a196-299e10bb7e78",
+     1
+    ],
+    [
+     "81d829a7-9f38-4588-bf68-d349d341fc2e",
+     2
+    ],
+    [
+     "396884ca-044f-4a26-9675-36ae62b02b7c",
+     3
+    ],
+    [
+     "1d35f5a3-6d2f-4a7a-be30-6ce3408168d2",
+     4
+    ],
+    [
+     "6e3e9258-a0f4-4d74-a7cb-bf267f8d1687",
+     5
+    ],
+    [
+     "58fbc5cd-e325-4c67-9b4b-94a9502bf19f",
+     6
+    ]
+   ],
+   "after": [
+    [
+     "8b11b4c6-680d-46aa-82e2-18dc839bec01",
+     0
+    ],
+    [
+     "bd2a308c-3c2d-4cba-a196-299e10bb7e78",
+     1
+    ],
+    [
+     "81d829a7-9f38-4588-bf68-d349d341fc2e",
+     2
+    ],
+    [
+     "396884ca-044f-4a26-9675-36ae62b02b7c",
+     3
+    ],
+    [
+     "1d35f5a3-6d2f-4a7a-be30-6ce3408168d2",
+     4
+    ],
+    [
+     "6e3e9258-a0f4-4d74-a7cb-bf267f8d1687",
+     5
+    ]
+   ],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "8b11b4c6-680d-46aa-82e2-18dc839bec01",
+     0
+    ],
+    [
+     "bd2a308c-3c2d-4cba-a196-299e10bb7e78",
+     1
+    ],
+    [
+     "81d829a7-9f38-4588-bf68-d349d341fc2e",
+     2
+    ],
+    [
+     "396884ca-044f-4a26-9675-36ae62b02b7c",
+     3
+    ],
+    [
+     "1d35f5a3-6d2f-4a7a-be30-6ce3408168d2",
+     4
+    ],
+    [
+     "6e3e9258-a0f4-4d74-a7cb-bf267f8d1687",
+     5
+    ],
+    [
+     "58fbc5cd-e325-4c67-9b4b-94a9502bf19f",
+     6
+    ]
+   ],
+   "after": [
+    [
+     "8b11b4c6-680d-46aa-82e2-18dc839bec01",
+     0
+    ],
+    [
+     "bd2a308c-3c2d-4cba-a196-299e10bb7e78",
+     1
+    ],
+    [
+     "81d829a7-9f38-4588-bf68-d349d341fc2e",
+     2
+    ],
+    [
+     "396884ca-044f-4a26-9675-36ae62b02b7c",
+     3
+    ],
+    [
+     "1d35f5a3-6d2f-4a7a-be30-6ce3408168d2",
+     4
+    ],
+    [
+     "6e3e9258-a0f4-4d74-a7cb-bf267f8d1687",
+     5
+    ]
+   ],
+   "changed": true
+  },
+  "reel_place_id_before": "8b11b4c6-680d-46aa-82e2-18dc839bec01"
+ },
+ {
+  "shortcode": "DaRXTZszaXl",
+  "round": "01-shared-1",
+  "linked": true,
+  "key": "연하동",
+  "post_region": "마포구",
+  "region_key": "",
+  "old_kakao_place_id": "1217164101",
+  "new_kakao_place_id": "1712115871",
+  "address_raw": "서울 마포구 연남동 373-15",
+  "decision": "replace",
+  "reason": "게시물(@yeonhadong)이 말한 연어국수 가게는 마포구 연남동에 있고, 후보 연하동은 연남동을 지나는 연남로 6의 같은 이름 일식집이라 마포구 매장으로 맞습니다.",
+  "reel_id": "646fbf0d-ac9a-4b04-8d04-f3d2b11de724",
+  "extraction_id": "e636eb41-bf52-4d4b-9699-60f731fc65fd",
+  "old_place": "58fbc5cd-e325-4c67-9b4b-94a9502bf19f",
+  "new_place": "cba7f797-b215-44a6-96e2-d7f2075fa4f5",
+  "extraction_places": {
+   "before": [
+    [
+     "58fbc5cd-e325-4c67-9b4b-94a9502bf19f",
+     0
+    ]
+   ],
+   "after": [
+    [
+     "cba7f797-b215-44a6-96e2-d7f2075fa4f5",
+     0
+    ]
+   ],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "58fbc5cd-e325-4c67-9b4b-94a9502bf19f",
+     0
+    ]
+   ],
+   "after": [
+    [
+     "cba7f797-b215-44a6-96e2-d7f2075fa4f5",
+     0
+    ]
+   ],
+   "changed": true
+  },
+  "reel_place_id_before": "58fbc5cd-e325-4c67-9b4b-94a9502bf19f",
+  "reel_place_id_after": "cba7f797-b215-44a6-96e2-d7f2075fa4f5"
+ },
+ {
+  "shortcode": "Dd5u0p3EvmP",
+  "round": "01-shared-1",
+  "linked": true,
+  "key": "동해횟집",
+  "post_region": "마포구",
+  "region_key": "",
+  "old_kakao_place_id": "489689419",
+  "new_kakao_place_id": "16875601",
+  "address_raw": "서울 마포구 백범로 17",
+  "decision": "replace",
+  "reason": "확정 장소는 강남구의 다른 횟집이고, 캡션 주소 마포구 백범로 17과 도로명과 번지가 같은 후보 동해회집(회)이 게시물이 말한 가게입니다.",
+  "reel_id": "687a95dd-8041-4470-a423-f6a2f0d09530",
+  "extraction_id": "22f305bd-2055-4012-9b50-289a870bdc27",
+  "old_place": "bb13497f-43fc-42bd-9fd4-cdac6b0df1b4",
+  "new_place": "9e842be7-3884-4f65-9495-c5628ae8ec03",
+  "extraction_places": {
+   "before": [
+    [
+     "2aff1d8f-a0fe-4449-bdc7-b5e07a5568b8",
+     0
+    ],
+    [
+     "86805816-c502-4409-9569-70abb632123c",
+     1
+    ],
+    [
+     "200425d9-a716-4b75-8522-6751c11a891b",
+     2
+    ],
+    [
+     "5c0bdb88-736b-437e-aa68-d6c0912ef651",
+     3
+    ],
+    [
+     "b3bd9f5d-8382-4e64-97a4-0b3bc3163222",
+     4
+    ],
+    [
+     "01f333c3-6887-4d6c-9334-6b56bedc394d",
+     5
+    ],
+    [
+     "a9c70eb0-33cf-41f0-8b1e-54c0011b32b8",
+     6
+    ],
+    [
+     "bb13497f-43fc-42bd-9fd4-cdac6b0df1b4",
+     7
+    ]
+   ],
+   "after": [
+    [
+     "2aff1d8f-a0fe-4449-bdc7-b5e07a5568b8",
+     0
+    ],
+    [
+     "86805816-c502-4409-9569-70abb632123c",
+     1
+    ],
+    [
+     "200425d9-a716-4b75-8522-6751c11a891b",
+     2
+    ],
+    [
+     "5c0bdb88-736b-437e-aa68-d6c0912ef651",
+     3
+    ],
+    [
+     "b3bd9f5d-8382-4e64-97a4-0b3bc3163222",
+     4
+    ],
+    [
+     "01f333c3-6887-4d6c-9334-6b56bedc394d",
+     5
+    ],
+    [
+     "a9c70eb0-33cf-41f0-8b1e-54c0011b32b8",
+     6
+    ],
+    [
+     "9e842be7-3884-4f65-9495-c5628ae8ec03",
+     7
+    ]
+   ],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "2aff1d8f-a0fe-4449-bdc7-b5e07a5568b8",
+     0
+    ],
+    [
+     "86805816-c502-4409-9569-70abb632123c",
+     1
+    ],
+    [
+     "200425d9-a716-4b75-8522-6751c11a891b",
+     2
+    ],
+    [
+     "5c0bdb88-736b-437e-aa68-d6c0912ef651",
+     3
+    ],
+    [
+     "b3bd9f5d-8382-4e64-97a4-0b3bc3163222",
+     4
+    ],
+    [
+     "01f333c3-6887-4d6c-9334-6b56bedc394d",
+     5
+    ],
+    [
+     "a9c70eb0-33cf-41f0-8b1e-54c0011b32b8",
+     6
+    ],
+    [
+     "bb13497f-43fc-42bd-9fd4-cdac6b0df1b4",
+     7
+    ]
+   ],
+   "after": [
+    [
+     "2aff1d8f-a0fe-4449-bdc7-b5e07a5568b8",
+     0
+    ],
+    [
+     "86805816-c502-4409-9569-70abb632123c",
+     1
+    ],
+    [
+     "200425d9-a716-4b75-8522-6751c11a891b",
+     2
+    ],
+    [
+     "5c0bdb88-736b-437e-aa68-d6c0912ef651",
+     3
+    ],
+    [
+     "b3bd9f5d-8382-4e64-97a4-0b3bc3163222",
+     4
+    ],
+    [
+     "01f333c3-6887-4d6c-9334-6b56bedc394d",
+     5
+    ],
+    [
+     "a9c70eb0-33cf-41f0-8b1e-54c0011b32b8",
+     6
+    ],
+    [
+     "9e842be7-3884-4f65-9495-c5628ae8ec03",
+     7
+    ]
+   ],
+   "changed": true
+  },
+  "reel_place_id_before": "2aff1d8f-a0fe-4449-bdc7-b5e07a5568b8"
+ },
+ {
+  "shortcode": "DR1cOo3knWR",
+  "round": "01-shared-1",
+  "linked": true,
+  "key": "진미양꼬치",
+  "post_region": "고양시 일산동구",
+  "region_key": "",
+  "old_kakao_place_id": "977257453",
+  "new_kakao_place_id": null,
+  "address_raw": "경기 고양시 일산동구 월드고양로 19 상가동 1동 1층 209호",
+  "decision": "drop",
+  "reason": "게시물은 일산 맛집 모음에 실린 일산동구 월드고양로 19의 진미양꼬치를 말하는데 확정 장소는 영등포구의 다른 가게이고, 일산동구 후보도 없습니다.",
+  "reel_id": "d3b2c0eb-bcbf-42dc-b5a1-82efe8876dec",
+  "extraction_id": "ec5a2418-c78b-49e1-8240-47ae99133262",
+  "old_place": "c4b4f032-a3e1-4380-8992-01a65bb64c47",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "974b017e-bec2-4559-8481-a77a14903940",
+     0
+    ],
+    [
+     "d11a8653-eb7c-4a7b-9124-5bf3cadd05ed",
+     1
+    ],
+    [
+     "c4b4f032-a3e1-4380-8992-01a65bb64c47",
+     2
+    ],
+    [
+     "4f444c94-5ae9-4e26-a38c-70e5edccb499",
+     3
+    ],
+    [
+     "d9242e04-8ed7-4c22-a8bc-9ff32b67974a",
+     4
+    ],
+    [
+     "37faea70-dc91-4d54-b3e9-745a675ea294",
+     5
+    ],
+    [
+     "e633de8f-14fb-460a-9d12-cba4d04e674b",
+     6
+    ],
+    [
+     "8a5e0b27-dba8-459c-a16b-7e4bd552f2ee",
+     7
+    ],
+    [
+     "6d34b1a5-989f-492d-b654-1fae447b48de",
+     8
+    ],
+    [
+     "97134edd-acb9-4e77-b177-f93a3e6db88e",
+     9
+    ],
+    [
+     "0e548f8c-36e9-4f77-81de-25d96b6aff0f",
+     10
+    ]
+   ],
+   "after": [
+    [
+     "974b017e-bec2-4559-8481-a77a14903940",
+     0
+    ],
+    [
+     "d11a8653-eb7c-4a7b-9124-5bf3cadd05ed",
+     1
+    ],
+    [
+     "4f444c94-5ae9-4e26-a38c-70e5edccb499",
+     3
+    ],
+    [
+     "d9242e04-8ed7-4c22-a8bc-9ff32b67974a",
+     4
+    ],
+    [
+     "37faea70-dc91-4d54-b3e9-745a675ea294",
+     5
+    ],
+    [
+     "e633de8f-14fb-460a-9d12-cba4d04e674b",
+     6
+    ],
+    [
+     "8a5e0b27-dba8-459c-a16b-7e4bd552f2ee",
+     7
+    ],
+    [
+     "6d34b1a5-989f-492d-b654-1fae447b48de",
+     8
+    ],
+    [
+     "97134edd-acb9-4e77-b177-f93a3e6db88e",
+     9
+    ],
+    [
+     "0e548f8c-36e9-4f77-81de-25d96b6aff0f",
+     10
+    ]
+   ],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "974b017e-bec2-4559-8481-a77a14903940",
+     0
+    ],
+    [
+     "d11a8653-eb7c-4a7b-9124-5bf3cadd05ed",
+     1
+    ],
+    [
+     "c4b4f032-a3e1-4380-8992-01a65bb64c47",
+     2
+    ],
+    [
+     "4f444c94-5ae9-4e26-a38c-70e5edccb499",
+     3
+    ],
+    [
+     "d9242e04-8ed7-4c22-a8bc-9ff32b67974a",
+     4
+    ],
+    [
+     "37faea70-dc91-4d54-b3e9-745a675ea294",
+     5
+    ],
+    [
+     "e633de8f-14fb-460a-9d12-cba4d04e674b",
+     6
+    ],
+    [
+     "8a5e0b27-dba8-459c-a16b-7e4bd552f2ee",
+     7
+    ],
+    [
+     "6d34b1a5-989f-492d-b654-1fae447b48de",
+     8
+    ],
+    [
+     "97134edd-acb9-4e77-b177-f93a3e6db88e",
+     9
+    ],
+    [
+     "0e548f8c-36e9-4f77-81de-25d96b6aff0f",
+     10
+    ]
+   ],
+   "after": [
+    [
+     "974b017e-bec2-4559-8481-a77a14903940",
+     0
+    ],
+    [
+     "d11a8653-eb7c-4a7b-9124-5bf3cadd05ed",
+     1
+    ],
+    [
+     "4f444c94-5ae9-4e26-a38c-70e5edccb499",
+     3
+    ],
+    [
+     "d9242e04-8ed7-4c22-a8bc-9ff32b67974a",
+     4
+    ],
+    [
+     "37faea70-dc91-4d54-b3e9-745a675ea294",
+     5
+    ],
+    [
+     "e633de8f-14fb-460a-9d12-cba4d04e674b",
+     6
+    ],
+    [
+     "8a5e0b27-dba8-459c-a16b-7e4bd552f2ee",
+     7
+    ],
+    [
+     "6d34b1a5-989f-492d-b654-1fae447b48de",
+     8
+    ],
+    [
+     "97134edd-acb9-4e77-b177-f93a3e6db88e",
+     9
+    ],
+    [
+     "0e548f8c-36e9-4f77-81de-25d96b6aff0f",
+     10
+    ]
+   ],
+   "changed": true
+  },
+  "reel_place_id_before": "974b017e-bec2-4559-8481-a77a14903940"
+ },
+ {
+  "shortcode": "DUQd3tRk7Mj",
+  "round": "01-shared-1",
+  "linked": true,
+  "key": "운산국밥 신림점",
+  "post_region": "관악구",
+  "region_key": "",
+  "old_kakao_place_id": "2023402835",
+  "new_kakao_place_id": null,
+  "address_raw": "서울 관악구 신림로59길 8 1층",
+  "decision": "drop",
+  "reason": "게시물은 관악구 신림로59길 8의 운산국밥 신림점을 말하는데 확정 장소는 광명시 매장이고, 관악구 지점 후보가 없습니다.",
+  "reel_id": "a28b00dd-30d2-4ae7-aa95-d28de20536fc",
+  "extraction_id": "c568f2e4-e81c-429f-b2fd-d907b4188efb",
+  "old_place": "e11abcb8-7177-48c5-92f2-de2b0d5958bd",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "e11abcb8-7177-48c5-92f2-de2b0d5958bd",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "e11abcb8-7177-48c5-92f2-de2b0d5958bd",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_place_id_before": "e11abcb8-7177-48c5-92f2-de2b0d5958bd",
+  "reel_place_id_after": null,
+  "uncached": true
+ },
+ {
+  "shortcode": "DXd-Ce7kq7r",
+  "round": "01-shared-1",
+  "linked": true,
+  "key": "한사발포차",
+  "post_region": "중구",
+  "region_key": "",
+  "old_kakao_place_id": "1377578288",
+  "new_kakao_place_id": "86408083",
+  "address_raw": "서울 중구 퇴계로81길 7-18 1층",
+  "decision": "replace",
+  "reason": "확정 장소는 종로구 혜화점이고, 캡션 주소 중구 퇴계로81길 7-18과 도로명과 번지가 같은 후보 한사발포차 신당점이 게시물이 말한 매장입니다.",
+  "reel_id": "16d17e87-e37c-4b6c-a4c9-4eab1ee42e33",
+  "extraction_id": "c481de56-bad0-439a-952c-8b485179f105",
+  "old_place": "93469e93-8da2-43c2-a2c6-13309743cb51",
+  "new_place": "c2781f15-70ee-41bb-8b36-51ef6a664db9",
+  "extraction_places": {
+   "before": [
+    [
+     "63500535-6ab6-4523-8fb4-d0d158207334",
+     0
+    ],
+    [
+     "64f82fd1-f678-4602-9205-7a4cf797dfd3",
+     1
+    ],
+    [
+     "6d4d79a3-2a48-444d-9efd-be028e989674",
+     2
+    ],
+    [
+     "93469e93-8da2-43c2-a2c6-13309743cb51",
+     3
+    ],
+    [
+     "daa3ebe0-8c6d-4001-bf20-6f47da03f38f",
+     4
+    ],
+    [
+     "daee0101-5722-4e9f-bc4e-8aa375f57033",
+     5
+    ],
+    [
+     "5bd4fc5c-e825-4d66-96a4-74b82c06591a",
+     6
+    ],
+    [
+     "de5e51db-e2b6-4436-a295-9470a7c3dc5c",
+     7
+    ]
+   ],
+   "after": [
+    [
+     "63500535-6ab6-4523-8fb4-d0d158207334",
+     0
+    ],
+    [
+     "64f82fd1-f678-4602-9205-7a4cf797dfd3",
+     1
+    ],
+    [
+     "6d4d79a3-2a48-444d-9efd-be028e989674",
+     2
+    ],
+    [
+     "daa3ebe0-8c6d-4001-bf20-6f47da03f38f",
+     4
+    ],
+    [
+     "daee0101-5722-4e9f-bc4e-8aa375f57033",
+     5
+    ],
+    [
+     "5bd4fc5c-e825-4d66-96a4-74b82c06591a",
+     6
+    ],
+    [
+     "de5e51db-e2b6-4436-a295-9470a7c3dc5c",
+     7
+    ],
+    [
+     "c2781f15-70ee-41bb-8b36-51ef6a664db9",
+     3
+    ]
+   ],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "63500535-6ab6-4523-8fb4-d0d158207334",
+     0
+    ],
+    [
+     "64f82fd1-f678-4602-9205-7a4cf797dfd3",
+     1
+    ],
+    [
+     "6d4d79a3-2a48-444d-9efd-be028e989674",
+     2
+    ],
+    [
+     "93469e93-8da2-43c2-a2c6-13309743cb51",
+     3
+    ],
+    [
+     "daa3ebe0-8c6d-4001-bf20-6f47da03f38f",
+     4
+    ],
+    [
+     "daee0101-5722-4e9f-bc4e-8aa375f57033",
+     5
+    ],
+    [
+     "5bd4fc5c-e825-4d66-96a4-74b82c06591a",
+     6
+    ],
+    [
+     "de5e51db-e2b6-4436-a295-9470a7c3dc5c",
+     7
+    ]
+   ],
+   "after": [
+    [
+     "63500535-6ab6-4523-8fb4-d0d158207334",
+     0
+    ],
+    [
+     "64f82fd1-f678-4602-9205-7a4cf797dfd3",
+     1
+    ],
+    [
+     "6d4d79a3-2a48-444d-9efd-be028e989674",
+     2
+    ],
+    [
+     "daa3ebe0-8c6d-4001-bf20-6f47da03f38f",
+     4
+    ],
+    [
+     "daee0101-5722-4e9f-bc4e-8aa375f57033",
+     5
+    ],
+    [
+     "5bd4fc5c-e825-4d66-96a4-74b82c06591a",
+     6
+    ],
+    [
+     "de5e51db-e2b6-4436-a295-9470a7c3dc5c",
+     7
+    ],
+    [
+     "c2781f15-70ee-41bb-8b36-51ef6a664db9",
+     3
+    ]
+   ],
+   "changed": true
+  },
+  "reel_place_id_before": "63500535-6ab6-4523-8fb4-d0d158207334"
+ },
+ {
+  "shortcode": "DcF9oFtyi7h",
+  "round": "01-shared-1",
+  "linked": true,
+  "key": "와글와글베이크샵 익선",
+  "post_region": "종로구",
+  "region_key": "",
+  "old_kakao_place_id": "1621575464",
+  "new_kakao_place_id": null,
+  "address_raw": "서울 종로구 돈화문로11다길 25",
+  "decision": "drop",
+  "reason": "게시물 2건은 익선동(종로구 돈화문로11다길 25) 매장을 말하는데 확정 장소는 중구 을지로 245의 다른 매장이고, 종로구 후보가 없습니다.",
+  "reel_id": "b9953a67-03f1-4a42-988c-a4bfadf74c29",
+  "extraction_id": "32d27855-7d75-4df9-95a1-fb7bf05aeb55",
+  "old_place": "b5365f02-6455-4018-b18d-bc0aacea3a0d",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "b5365f02-6455-4018-b18d-bc0aacea3a0d",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "b5365f02-6455-4018-b18d-bc0aacea3a0d",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_place_id_before": "b5365f02-6455-4018-b18d-bc0aacea3a0d",
+  "reel_place_id_after": null,
+  "uncached": true
+ },
+ {
+  "shortcode": "DcQYQJGkkG6",
+  "round": "01-shared-1",
+  "linked": true,
+  "key": "와글와글베이크샵 익선",
+  "post_region": "종로구",
+  "region_key": "",
+  "old_kakao_place_id": "1621575464",
+  "new_kakao_place_id": null,
+  "address_raw": "서울 종로구 돈화문로11다길 25",
+  "decision": "drop",
+  "reason": "게시물 2건은 익선동(종로구 돈화문로11다길 25) 매장을 말하는데 확정 장소는 중구 을지로 245의 다른 매장이고, 종로구 후보가 없습니다.",
+  "reel_id": "4c399861-8687-4894-a80a-f652653cf161",
+  "extraction_id": "e17c4d08-ab0c-4d62-bd85-52996859d126",
+  "old_place": "b5365f02-6455-4018-b18d-bc0aacea3a0d",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "b5365f02-6455-4018-b18d-bc0aacea3a0d",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "b5365f02-6455-4018-b18d-bc0aacea3a0d",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_place_id_before": "b5365f02-6455-4018-b18d-bc0aacea3a0d",
+  "reel_place_id_after": null,
+  "uncached": true
+ }
+]

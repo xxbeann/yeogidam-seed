@@ -1,0 +1,704 @@
+[
+ {
+  "key": "수사골",
+  "picked": {
+   "kakao_place_id": "8396664",
+   "name": "수사골",
+   "category": "부동산 > 지명",
+   "road_address": null,
+   "address": "경기 포천시 내촌면 소학리"
+  },
+  "method": "outer_unique",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "남양주시",
+    "posts": [
+     {
+      "shortcode": "DW-ZuacEbVy",
+      "evidence": "address",
+      "address_raw": "경기 남양주시 오남읍 진건오남로708번길 53",
+      "hint": "오남저수지",
+      "caption": "여러분 제 요즘 취미는 힐링 장소 찾아나서기인데요 .. 요즘 찾은 힐링 장소는, 조용한 오남 저수지 둘레길을 싹 걷는 거에요. 근데 여기 주변에 은근히 대형카페랑 맛집이 많더라고요? 딱 지금 가기 좋은 오남저수지 주변 맛집 카페 모음집으로 소개해드립니다! 📍 후탄 경기 남양주시 오남읍 팔현로 81 📍 카페실버팟 경기 남양주시 오남읍 팔현로 75 2층, 3층 📍 카페 브레드포레 경기 남양주시 오남읍 진건오남로690번길 121 📍",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": false
+     }
+    ],
+    "region_candidates": []
+   }
+  ]
+ },
+ {
+  "key": "동화마을슈퍼",
+  "picked": {
+   "kakao_place_id": "988312975",
+   "name": "동화마을슈퍼",
+   "category": "가정,생활 > 슈퍼마켓",
+   "road_address": "인천 제물포구 자유공원로 101",
+   "address": "인천 제물포구 송월동3가 3-145"
+  },
+  "method": "addr_radius_300:동화마을슈퍼",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "중구",
+    "posts": [
+     {
+      "shortcode": "DU5aimokVRd",
+      "evidence": "address",
+      "address_raw": "인천 중구 자유공원로 103",
+      "hint": "인천 자유공원",
+      "caption": "45년 전통 추억의 떡꼬치!! 맛집으로 다른집과 다르게 떡이 바삭한 식감보다는 쫄깃하고 특히 사장님께서 만드신 달달한 떡꼬치 소스가 대박입니다 거기에 피카츄랑 초딩때 먹은 불량식품들도 있는데 야외 테이블에 먹고있으면 추억이 새록새록하네요 지금은 방학이라 문을 안여실때도 있구요 3월부터 새학기 시작하면 좀더 바빠지실듯요 인천나들이 갈때 들어보세요~ 근처에 차이나타운도 있답니다 📍동화마을슈퍼 📍인천 중구 자유공원로 103 #동화마",
+      "loaded_round": null,
+      "linked_to_picked": false
+     }
+    ],
+    "region_candidates": []
+   }
+  ]
+ },
+ {
+  "key": "새마을회관",
+  "picked": {
+   "kakao_place_id": "655420788",
+   "name": "새마을회관",
+   "category": "사회,공공기관 > 단체,협회",
+   "road_address": "서울 송파구 송파대로 567",
+   "address": "서울 송파구 잠실동 27"
+  },
+  "method": "core_unique",
+  "total_uses": 3,
+  "mismatch_groups": [
+   {
+    "post_region": "광진구",
+    "posts": [
+     {
+      "shortcode": "DWWWLpNk1Du",
+      "evidence": "address",
+      "address_raw": "서울 광진구 아차산로33길 15 1층",
+      "hint": "건대",
+      "caption": "이번주 건대에서 술 먹어야하는 이유입니다 #새마을회관 와 건대 놀러갔다가 엄청 싸게 먹었어요 여기가 대학교 근처라 저렴하게 판다는데 꽃게에 버터랑 마늘 잔뜩 버무려주는 꽃게구이가 18,900원이네요 대박,, 차돌육회쌈이랑 마라떡볶이도 너무 맛있게 먹었습니다👍👍 ✅새마을회관 ✅서울 광진구 아차산로33길 15 1층 #건대데이트 #건대맛집 #건대맛집추천",
+      "loaded_round": null,
+      "linked_to_picked": false
+     },
+     {
+      "shortcode": "DWocfOwE8ar",
+      "evidence": "address",
+      "address_raw": "서울 광진구 아차산로33길 15 1층",
+      "hint": "건대",
+      "caption": "쭈꾸미 맛있어서 주문했을 뿐인데.. #새마을회관 와 건대 놀러갔다가 엄청 놀라고 왔네요 쭈꾸미 맛있어서 샤브샤브도 먹어볼까 했는데 육수랑 야채만 덩그러니 나와버림.. 우린 순간 벙찌기 시작했고 어쩐지 싸더라 생각하며 끓이고 있는데 사장님이 오셔서 쭈꾸미 왕창 넣어주셨어요 가격도 착한데 넘 맛있어서 오해한 게 죄송해짐.. 마라떡볶이도 너무 맛있게 먹었습니다👍👍 ✅새마을회관 ✅서울 광진구 아차산로33길 15 1층 #건대데이트 #건",
+      "loaded_round": null,
+      "linked_to_picked": false
+     },
+     {
+      "shortcode": "DYUmI5nToYK",
+      "evidence": "address",
+      "address_raw": "서울 광진구 아차산로33길 15 1층",
+      "hint": "건대",
+      "caption": "19세 미만은 못 먹는 불닭볶음면 ㄷㄷ #새마을회관 이벤트로 육회물회가 7,900원 미친 곳 건대에서 저렴하기로 유명한 술집인데 지금 유행중인 불닭볶음면+냉면육수 조합도 육회를 올려서 팔고있네요!! 5월 가기전에 먹어야하는 꽃게도 살이랑 알이 꽉 찼으니 꼭 가보세요👍 ✅새마을회관 📍서울 광진구 아차산로33길 15 1층 #건대맛집 #건대맛집추천 #건대데이트",
+      "loaded_round": null,
+      "linked_to_picked": false
+     }
+    ],
+    "region_candidates": [
+     {
+      "kakao_place_id": "61415811",
+      "name": "새마을회관 건대점",
+      "category": "음식점 > 술집 > 호프,요리주점",
+      "road_address": "서울 광진구 아차산로33길 15",
+      "address": "서울 광진구 화양동 8-24"
+     },
+     {
+      "kakao_place_id": "19003154",
+      "name": "광진구새마을회관",
+      "category": "사회,공공기관 > 단체,협회 > 사회복지시설",
+      "road_address": "서울 광진구 능동로30길 23",
+      "address": "서울 광진구 능동 369-14"
+     },
+     {
+      "kakao_place_id": "2037560558",
+      "name": "새마을운동중앙회 광진구지회",
+      "category": "사회,공공기관 > 단체,협회",
+      "road_address": "서울 광진구 능동로30길 23",
+      "address": "서울 광진구 능동 369-14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "옵티마웰니스뮤지엄 분당점",
+  "picked": {
+   "kakao_place_id": "1829044899",
+   "name": "옵티마웰니스뮤지엄약국 분당서현점",
+   "category": "의료,건강 > 약국",
+   "road_address": "경기 성남시 분당구 분당로 55",
+   "address": "경기 성남시 분당구 서현동 266-1"
+  },
+  "method": "outer_unique",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "성암시 분당구",
+    "posts": [
+     {
+      "shortcode": "DYJqEujxHzP",
+      "evidence": "address",
+      "address_raw": "경기 성암시 분당구 서현동 266-1",
+      "hint": "서현동",
+      "caption": "요즘 떠오르는 이색데이트 코스?! 분당에 생긴 체험형 웰니스 공간인데 단순히 제품을 구매하는 공간이 아니라 개인 건강상태 기반 의약품 추천도 해주시고 영양제는 소분까지 해주셔시는데다 무료 라운지까지 있어 편하게 쉬고 가도 돼서 일단 알아두면 너무 도움될 것 같은데요 🍴#옵티마웰니스뮤지엄 분당점 📍 경기 성암시 분당구 서현동 266-1 ⏰10:00-22:00 #OptimaWellnessMuseum #옵티마웰니스뮤지엄약국 #kor",
+      "loaded_round": null,
+      "linked_to_picked": false
+     }
+    ],
+    "region_candidates": []
+   }
+  ]
+ },
+ {
+  "key": "밍차이",
+  "picked": {
+   "kakao_place_id": "1990710973",
+   "name": "밍차이",
+   "category": "음식점 > 중식 > 중국요리",
+   "road_address": "서울 동대문구 장한로23길 21",
+   "address": "서울 동대문구 장안동 384-6"
+  },
+  "method": "city15000_unique:밍차이",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "고양시 일산서구",
+    "posts": [
+     {
+      "shortcode": "DR1cOo3knWR",
+      "evidence": "address",
+      "address_raw": "경기 고양시 일산서구 킨텍스로 255 일산디엠시티 스카이뷰 103동 1층",
+      "hint": "킨텍스",
+      "caption": "제 친구가 일산에만 20년 넘게 살았는데 .. ————— ❌❌❌❌ 광고협찬 ❌❌❌❌ 일산 주민이 추천하는 찐 맛집 리스트 공유드립니다! 맛있는 순서 아니고, 랜덤으로 넣은 것이니 오해는 없길 바랍니다. ————— 더 많은 맛집 정보를 보고 싶다면 @eat_bite_gulp 팔로우!",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     }
+    ],
+    "region_candidates": [
+     {
+      "kakao_place_id": "302053116",
+      "name": "밍차이 일산",
+      "category": "음식점 > 중식 > 중국요리",
+      "road_address": "경기 고양시 일산서구 주엽로 80",
+      "address": "경기 고양시 일산서구 대화동 1050-185"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "조개백판 을왕리직영점",
+  "picked": {
+   "kakao_place_id": "1496251545",
+   "name": "조개 백판 을왕리직영점",
+   "category": "음식점 > 한식 > 해물,생선 > 조개",
+   "road_address": "인천 영종구 용유서로 314",
+   "address": "인천 영종구 을왕동 750-50"
+  },
+  "method": "outer_unique",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "중구",
+    "posts": [
+     {
+      "shortcode": "DQMNHmMEcdB",
+      "evidence": "address",
+      "address_raw": "인천 중구 을왕동 750-50 (1,2,3층)",
+      "hint": "을왕리",
+      "caption": "진짜 백판 줄까?? 이름부터 백판이니 안줄수가 ㅋㅋ 조개구이 + 숙성회 무제한에 와인,생맥주까지 100병 마셔도 된다니.. 사장님 괜찮으세여?? 요즘 방어철이라 방어 무한리필까지 된다고 하니 개꿀!! 첫판부터 백판까지 퀄리티 그대로✨ 와인·생맥주 무제한은 오픈기념이니 서두르세요 와인 두 병만 마셔도 본전 뽑는거 아시져?? 눈치 안보고 먹기 딱좋은곳 추천합니다^^ 📍 조개백판 을왕리직영점 📍인천 중구 을왕동 750-50 (1,2",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     }
+    ],
+    "region_candidates": []
+   }
+  ]
+ },
+ {
+  "key": "땀땀 서울역점",
+  "picked": {
+   "kakao_place_id": "1830627994",
+   "name": "땀땀 서울역점",
+   "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+   "road_address": "서울 중구 한강대로 405",
+   "address": "서울 중구 봉래동2가 122-11"
+  },
+  "method": "core_unique",
+  "total_uses": 3,
+  "mismatch_groups": [
+   {
+    "post_region": "용산구",
+    "posts": [
+     {
+      "shortcode": "DY9BrKQzleh",
+      "evidence": "address",
+      "address_raw": "서울 용산구 청파로 378 3층 204호",
+      "hint": "서울역",
+      "caption": "여기선 여자친구 음식 대신 가져다주지 마세요 #땀땀 성시경 맛집 찾아갔다가 싸울뻔했습니다 양이 너무 많아서 올때부터 다 흘려버림 ㅠㅠ 근데 진짜 양이 많아서 어쩔수가없다고.. 그건 둘째치고 여기 어떻게 먹는거임 국물을 먹으려해도 숟가락이 안 들어가요 면부터 꺼내먹고 육수 먹어보니 찐해서 존맛 심지오 숙주 면 육수 다 무한리필 저는 배터져서 포기 ✅땀땀 서울역점 📍서울 용산구 청파로 378 3층 204호 #서울역맛집 #서울역맛집",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     },
+     {
+      "shortcode": "DSBqU47Ew72",
+      "evidence": "address",
+      "address_raw": "서울 용산구 청파로378 3층",
+      "hint": "서울역",
+      "caption": "리필이 되는데 리필 못하는 곳... 서울역에는 면 밥 숙주 육수가 리필이 되는 쌀국수집이 있는데요 기본양이 워낙 많아 사실 대부분은 리필을 못한대요,,,ㅎㅎ 특히 곱이 꽉찬 소곱창 쌀국수는 통실한 곱창에 매콤한 국물이 너무 잘 어울려서 자꾸 생각나는 곳 🍴#땀땀 서울역점 📍서울 용산구 청파로378 3층 ⏰08:00-21:00 #서울역맛집 #용산맛집",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     },
+     {
+      "shortcode": "DSJ8EZ9E7rr",
+      "evidence": "address",
+      "address_raw": "서울 용산구 청파로 378 3층",
+      "hint": "서울역",
+      "caption": "아니 뭔가 좀 잘못됐는데요,, 리필이 되는데 리필을 못한다는,, 양이 푸짐하기로 유명한 쌀국수집입니다 나올때부터 재료 한가득 푸짐한게 곱창도 가득,, 곱도 그득 숙주랑 면도 그득,, 다 그득그득인데 또 국물이 너무 맛있어서 중독적으로 자꾸 생각나는 곳이에요 🍴#땀땀 서울역점 📍서울 용산구 청파로 378 3층 ⏰08:00-21:00 #서울역맛집 #용산맛집",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     }
+    ],
+    "region_candidates": []
+   }
+  ]
+ },
+ {
+  "key": "매니비니",
+  "picked": {
+   "kakao_place_id": "1680283268",
+   "name": "매니비니",
+   "category": "음식점 > 카페",
+   "road_address": "서울 마포구 월드컵북로12길 30",
+   "address": "서울 마포구 성산동 17-2"
+  },
+  "method": "core_unique",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "종로구",
+    "posts": [
+     {
+      "shortcode": "DTwVnWakhob",
+      "evidence": "address",
+      "address_raw": "서울 종로구 율곡로10길 24 1층 매니비니",
+      "hint": "서순라길",
+      "caption": "두친자 친구한테 공유) -비캔드(@beekend.seoul ) 📍두바이 프토 딸기 조합은 무조건임 📍서울 마포구 포은로 71-12 -매니비니(@manybini ) 📍서순라길 두쫀쿠 1황 📍서울 종로구 율곡로10길 24 1층 매니비니 -크레페보이(@crepeboyseoul ) 📍두바이 크레페를 먹을 수 있는 곳! 📍서울 종로구 자하문로13길 4-7 1층 -키토빵앗간(@ketobbang ) 📍망원 두쫀쿠는 여기로! 📍서울 마포구 ",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     }
+    ],
+    "region_candidates": []
+   }
+  ]
+ },
+ {
+  "key": "힐링힐스",
+  "picked": {
+   "kakao_place_id": "418936432",
+   "name": "힐링힐스SPA",
+   "category": "가정,생활 > 미용 > 체형관리",
+   "road_address": "서울 강서구 공항대로 186",
+   "address": "서울 강서구 마곡동 799-1"
+  },
+  "method": "core_unique",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "남양주시",
+    "posts": [
+     {
+      "shortcode": "DcLOR-Nq9Fp",
+      "evidence": "address",
+      "address_raw": "경기 남양주시 수석동 143",
+      "hint": "남양주",
+      "caption": "(공유🫶🏻) 새벽까지 운영하는 남양주 카페 5곳 🚗 🌲 힐링힐스 — 영화 감성 카페 📍 경기 남양주시 수석동 143 🥐 보나리베 — 다양한 베이커리 + 넓은 공간 📍 경기 남양주시 별내동 719-2 🌿 한강632스트릿 — 한강 근처 감성 카페 📍 경기 남양주시 수석동 133-2 🌙 달쉼카페 — 새벽 3시까지 여유롭게 📍 경기 남양주시 와부읍 안골로 59-28 🌳 시티10카페 — 힙한 분위기 + 예쁜 정원 📍 경기 남양주시 강변",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": false
+     }
+    ],
+    "region_candidates": [
+     {
+      "kakao_place_id": "1678170693",
+      "name": "힐링힐스",
+      "category": "음식점 > 카페",
+      "road_address": "경기 남양주시 강변북로632번길 57-28",
+      "address": "경기 남양주시 수석동 143"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "왕게수산",
+  "picked": {
+   "kakao_place_id": "1977474556",
+   "name": "왕게수산",
+   "category": "음식점 > 한식 > 해물,생선 > 게,대게",
+   "road_address": "서울 중구 다산로 203-1",
+   "address": "서울 중구 신당동 292-74"
+  },
+  "method": "city15000_exact:왕게수산",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "관악구",
+    "posts": [
+     {
+      "shortcode": "Dcqjw1sTpWt",
+      "evidence": "address",
+      "address_raw": "서울 관악구 남부순환로 1685 1층",
+      "hint": "신림",
+      "caption": "드디어 나왔다… 가을 활꽃게🦀 지금부터 꽃게 제대로 먹어줘야죠🔥 왕게수산에서 숫꽃게부터 게장비빔밥에 꽃게라면까지 야무지게 먹고 왔는데 살 꽉 찬 활꽃게 비주얼부터 미쳤고 게장비빔밥은 고소하고 짭조름해서 밥 한 공기 순삭🤤 마무리는 꽃게라면으로 국물까지 제대로! 근데 제일 놀라운 건 가격💸 활꽃게 1kg 28,000원 가을 꽃게철 시작하자마자 이 가격이면 꽃게 먹으러 달려가야 하는 거 아닌가요?🦀 서울에는 직영점도 4곳이니 가까",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     }
+    ],
+    "region_candidates": []
+   }
+  ]
+ },
+ {
+  "key": "연하동",
+  "picked": {
+   "kakao_place_id": "1217164101",
+   "name": "연하동 대학로점",
+   "category": "음식점 > 일식",
+   "road_address": "서울 종로구 대학로11길 43",
+   "address": "서울 종로구 명륜4가 171"
+  },
+  "method": "address_exact",
+  "total_uses": 5,
+  "mismatch_groups": [
+   {
+    "post_region": "강남구",
+    "posts": [
+     {
+      "shortcode": "DWXpz1lEhIX",
+      "evidence": "address",
+      "address_raw": "서울 강남구 강남대로110길 19-1 지상1층",
+      "hint": "강남",
+      "caption": "강남 맛집 싹 모아옴 07 -오라이 📍서울 강남구 강남대로122길 22 1층 -알부자 📍서울 강남구 강남대로98길 14 1층 알부자 -농민백암순대 📍서울 강남구 역삼로3길 20-4 -치솟 📍서울 강남구 봉은사로30길 59 지상1층 102호 -산장장작구이 📍서울 강남구 봉은사로30길 70 1층 -할매기름집 📍서울 강남구 학동로2길 56 지상1층 104호 -연하동 📍서울 강남구 강남대로110길 19-1 지상1층 출처: 네이버 이미",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     }
+    ],
+    "region_candidates": []
+   },
+   {
+    "post_region": "마포구",
+    "posts": [
+     {
+      "shortcode": "DaRXTZszaXl",
+      "evidence": "address",
+      "address_raw": "서울 마포구 연남동 373-15",
+      "hint": "연남동",
+      "caption": "📌일단저장)홍대 골목에 숨겨진, 시원하게 호로록 연어국수 📍 @yeonhadong 서울 마포구 연남동 373-15 여기 가면 무조건 시켜야 하는 메뉴가 호로록 연어국수 탱글한 면발에 신선한 연어가 듬뿍 올라가고, 시원하면서 감칠맛 나는 소바국물이 한입 먹는 순간 계속 호로록 들어가는 맛. 그리고 대왕연어초밥 입안 가득 차는 두툼한 연어가 진짜 매력. 부드럽게 녹는 식감에 한 점만 먹어도 제대로 만족감이 느껴져요. 마지막은 산더",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     }
+    ],
+    "region_candidates": [
+     {
+      "kakao_place_id": "1712115871",
+      "name": "연하동",
+      "category": "음식점 > 일식",
+      "road_address": "서울 마포구 연남로 6",
+      "address": "서울 마포구 연남동 373-15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "동해횟집",
+  "picked": {
+   "kakao_place_id": "489689419",
+   "name": "동해횟집",
+   "category": "음식점 > 한식 > 해물,생선 > 회",
+   "road_address": "서울 강남구 영동대로76길 12",
+   "address": "서울 강남구 대치동 1005-4"
+  },
+  "method": "core_unique",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "마포구",
+    "posts": [
+     {
+      "shortcode": "Dd5u0p3EvmP",
+      "evidence": "address",
+      "address_raw": "서울 마포구 백범로 17",
+      "hint": "신촌",
+      "caption": "신촌 맛집 싹 모아 옴08 -부가네얼큰이 서울 서대문구 연세로9길 22 1층 -오향미엔 서울 서대문구 연세로7안길 34-4 1층 -마라여우 서울 서대문구 연세로5가길 16 2층 -만냥하우스 서울 서대문구 성산로 402-1 -꼬숑돈까스 서울 서대문구 명물1길 2 -동해해물탕 서울 서대문구 연세로 9-5 -신촌수제비 서울 서대문구 신촌로 87-8 금은동빌딩 -동해횟집 서울 마포구 백범로 17",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     }
+    ],
+    "region_candidates": [
+     {
+      "kakao_place_id": "16875601",
+      "name": "동해회집",
+      "category": "음식점 > 한식 > 해물,생선 > 회",
+      "road_address": "서울 마포구 백범로 17",
+      "address": "서울 마포구 노고산동 31-170"
+     },
+     {
+      "kakao_place_id": "2139196791",
+      "name": "인투헤어1st",
+      "category": "가정,생활 > 미용 > 미용실",
+      "road_address": "서울 마포구 백범로 17",
+      "address": "서울 마포구 노고산동 31-170"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "진미양꼬치",
+  "picked": {
+   "kakao_place_id": "977257453",
+   "name": "진미양꼬치",
+   "category": "음식점 > 중식 > 양꼬치",
+   "road_address": "서울 영등포구 도림천로11길 1",
+   "address": "서울 영등포구 대림동 1116-15"
+  },
+  "method": "city15000_exact:진미양꼬치",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "고양시 일산동구",
+    "posts": [
+     {
+      "shortcode": "DR1cOo3knWR",
+      "evidence": "address",
+      "address_raw": "경기 고양시 일산동구 월드고양로 19 상가동 1동 1층 209호",
+      "hint": "일산",
+      "caption": "제 친구가 일산에만 20년 넘게 살았는데 .. ————— ❌❌❌❌ 광고협찬 ❌❌❌❌ 일산 주민이 추천하는 찐 맛집 리스트 공유드립니다! 맛있는 순서 아니고, 랜덤으로 넣은 것이니 오해는 없길 바랍니다. ————— 더 많은 맛집 정보를 보고 싶다면 @eat_bite_gulp 팔로우!",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     }
+    ],
+    "region_candidates": []
+   }
+  ]
+ },
+ {
+  "key": "조개원칙 구읍뱃터직영점",
+  "picked": {
+   "kakao_place_id": "267664803",
+   "name": "조개원칙",
+   "category": "음식점 > 한식 > 해물,생선 > 조개",
+   "road_address": "인천 영종구 은하수로 1",
+   "address": "인천 영종구 중산동 1956-1"
+  },
+  "method": "addr_radius_300:조개원칙 구읍뱃터",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "중구",
+    "posts": [
+     {
+      "shortcode": "DRWjq0mkaz-",
+      "evidence": "address",
+      "address_raw": "인천 중구 중산동 1956-1",
+      "hint": "영종도 구읍뱃터",
+      "caption": "절대 열지 마세요!! 대왕조개전골 넘 푸짐하지 않나요?? 2인분 주문하고 4~5명이 먹어도 된다니? 각종 조개들과 가리비 그리고 문어 등 각종 해산물을 아낌없이 넣고 끓인 끝판왕 메뉴입니다. 어묵,떡볶이,콘치즈까지 셀프바에서 무제한으로 먹을 수 있어요 큰 석화 새우 가리비등 양 많게 나오는 신메뉴 석화찜도 꼭 드셔보세요 ✔️네이버알림쿠폰 새우감자고로케 📍조개원칙구읍뱃터직영점 📍인천 중구 중산동 1956-1 #조개원칙 #조개원칙",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     }
+    ],
+    "region_candidates": []
+   }
+  ]
+ },
+ {
+  "key": "이안",
+  "picked": {
+   "kakao_place_id": "19146949",
+   "name": "이안용산프리미어아파트",
+   "category": "부동산 > 주거시설 > 아파트",
+   "road_address": "서울 용산구 청파로 213",
+   "address": "서울 용산구 문배동 3-3"
+  },
+  "method": "core_unique",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "관악구",
+    "posts": [
+     {
+      "shortcode": "DZEzWDVEt_w",
+      "evidence": "address",
+      "address_raw": "서울 관악구 봉천로 465 3층",
+      "hint": "서울대입구",
+      "caption": "제발 이거 드셔주세요,,👏🏻 진짜 신박한데 너무 맛있는 디저트 머랭 롤라드가 있는 카페에요🤎 다쿠아즈 질감 같은 머랭 시트를 얼린 요거트 크림 위에 쌓아서 딸기와 같이 먹는 디저트인데 진짜 맛있어요.. 다이어트 중이라 조금 먹을 생각이었는데.. 눈 떠보니 싹싹 다 긁어 먹었어요..😇 계절별로 올라가는 과일도 다르다고 하여 계절마다 갈거에요✌🏻 📝 #이안 📍서울 관악구 봉천로 465 3층 ⏰ 매일 12:00-23:00 #공유니_",
+      "loaded_round": null,
+      "linked_to_picked": false
+     }
+    ],
+    "region_candidates": [
+     {
+      "kakao_place_id": "163787805",
+      "name": "이안하우스",
+      "category": "부동산 > 주거시설 > 빌라,주택",
+      "road_address": "서울 관악구 남부순환로172길 22",
+      "address": "서울 관악구 신림동 1578-38"
+     },
+     {
+      "kakao_place_id": "23906325",
+      "name": "이안오피스텔",
+      "category": "부동산 > 주거시설 > 오피스텔",
+      "road_address": "서울 관악구 신림로68길 28-7",
+      "address": "서울 관악구 신림동 1419-11"
+     },
+     {
+      "kakao_place_id": "11172289",
+      "name": "관악이안치과의원",
+      "category": "의료,건강 > 병원 > 치과",
+      "road_address": "서울 관악구 은천로 23",
+      "address": "서울 관악구 봉천동 955-57"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "조아요 건대",
+  "picked": {
+   "kakao_place_id": "805219672",
+   "name": "조아요",
+   "category": "가정,생활 > 미용 > 가발",
+   "road_address": "서울 강동구 천호대로 1006",
+   "address": "서울 강동구 성내동 64-13"
+  },
+  "method": "city15000_unique:조아요",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "광진구",
+    "posts": [
+     {
+      "shortcode": "DRPUDZNEyxN",
+      "evidence": "address",
+      "address_raw": "서울 광진구 동일로22길 71 2층",
+      "hint": "건대",
+      "caption": "건대생들의 아지트 ㄷㄷ 걱정됩니다.. 📍조아요 건대 건대에 위치한 엄청 저렴한 술집인데 24시 술집이라 더 좋은 여기 ㄷㄷ 치즈랑 분모자 가득한 순살찜닭이 단돈 15,000원으로 정말 저렴한데 차돌구이 육회쌈도 18000원으로 최저가 달성한 곳이니 꼭 가보세요!! ✅조아요 ✅서울 광진구 동일로22길 71 2층 #건대맛집 #건대술집 #건대핫플 #건대데이트 #건대맛집추천",
+      "loaded_round": null,
+      "linked_to_picked": false
+     }
+    ],
+    "region_candidates": []
+   }
+  ]
+ },
+ {
+  "key": "운산국밥 신림점",
+  "picked": {
+   "kakao_place_id": "2023402835",
+   "name": "운산국밥",
+   "category": "음식점 > 한식 > 국밥",
+   "road_address": "경기 광명시 오리로856번길 23",
+   "address": "경기 광명시 철산동 397"
+  },
+  "method": "city15000_unique:운산국밥",
+  "total_uses": 1,
+  "mismatch_groups": [
+   {
+    "post_region": "관악구",
+    "posts": [
+     {
+      "shortcode": "DUQd3tRk7Mj",
+      "evidence": "address",
+      "address_raw": "서울 관악구 신림로59길 8 1층",
+      "hint": "신림",
+      "caption": "넣고 빼기를 반복해 맛있어지는 곰탕 #운산국밥 신림점 맑고 투명한 돼지육수로 토렴해주는 부드러운 고기 가득 맑은곰탕 맛집. 고기는 너무 부드러워서 입에 녹는데 특제장 올려 먹으면 더 맛있어요 ㅠ 거기다 모듬수육 주문해 술안주로 먹으면 다양한 부위가 나와서 좋습니다! ✅운산국밥 신림점 ✅서울 관악구 신림로59길 8 1층 #신림역맛집 #신림역맛집추천 #신림맛집",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     }
+    ],
+    "region_candidates": []
+   }
+  ]
+ },
+ {
+  "key": "한사발포차",
+  "picked": {
+   "kakao_place_id": "1377578288",
+   "name": "한사발포차 혜화점",
+   "category": "음식점 > 술집 > 실내포장마차 > 한사발포차",
+   "road_address": "서울 종로구 대명길 19-8",
+   "address": "서울 종로구 명륜4가 44"
+  },
+  "method": "address_multi_nearest",
+  "total_uses": 2,
+  "mismatch_groups": [
+   {
+    "post_region": "중구",
+    "posts": [
+     {
+      "shortcode": "DXd-Ce7kq7r",
+      "evidence": "address",
+      "address_raw": "서울 중구 퇴계로81길 7-18 1층",
+      "hint": "신당동",
+      "caption": "신당 맛집 싹 모아 옴 08 -연해장 📍서울 중구 다산로44길 90 1층 연해장 -진미떡볶이 📍서울 중구 다산로38길 60 -우정 📍서울 중구 퇴계로76길 55 -한사발포차 📍서울 중구 퇴계로81길 7-18 1층 -빠삐용곱창 📍서울 중구 퇴계로87길 15-6 -참숯꼼장어 📍서울 중구 다산로44길 72 -할머니순대국 📍서울 중구 퇴계로87길 3 -터미날식당 📍서울 중구 퇴계로86길 38 1층 출처: 네이버 이미지 및 AI",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     }
+    ],
+    "region_candidates": [
+     {
+      "kakao_place_id": "86408083",
+      "name": "한사발포차 신당점",
+      "category": "음식점 > 술집 > 실내포장마차 > 한사발포차",
+      "road_address": "서울 중구 퇴계로81길 7-18",
+      "address": "서울 중구 흥인동 14-28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "와글와글베이크샵 익선",
+  "picked": {
+   "kakao_place_id": "1621575464",
+   "name": "와글와글베이크샵",
+   "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+   "road_address": "서울 중구 을지로 245",
+   "address": "서울 중구 을지로6가 18-79"
+  },
+  "method": "city15000_unique:와글와글베이크샵",
+  "total_uses": 2,
+  "mismatch_groups": [
+   {
+    "post_region": "종로구",
+    "posts": [
+     {
+      "shortcode": "DcF9oFtyi7h",
+      "evidence": "address",
+      "address_raw": "서울 종로구 돈화문로11다길 25",
+      "hint": "익선동",
+      "caption": "빵이 다 채워지면 벌어지는 일.. 겉바속촉 크림 크로와글을 먹을 수 있는 곳이에요! 개인적으로 말차크림, 스트로베리 크림이 진짜 존맛ㅠ 그리고 한옥 분위기에 조경부터 공간까지 좋아서 저장해두시고 익선동 들리시면 꼭 방문해보시는 거 추천!! -와글와글베이크샵 익선 -서울 종로구 돈화문로11다길 25 #와글와글베이크샵익선 #익선동카페 #익선동베이커리 #익선동디저트 #서울베이커리카페",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     },
+     {
+      "shortcode": "DcQYQJGkkG6",
+      "evidence": "address",
+      "address_raw": "서울 종로구 돈화문로11다길 25",
+      "hint": "익선동",
+      "caption": "겉바속촉 크림 크로와글을 먹을 수 있는 곳이에요! 개인적으로 말차크림, 스트로베리 크림이 진짜 존맛ㅠ 그리고 한옥 분위기에 조경부터 공간까지 좋아서 저장해두시고 익선동 들리시면 꼭 방문해보시는 거 추천!! -와글와글베이크샵 익선 -서울 종로구 돈화문로11다길 25",
+      "loaded_round": "01-shared-1",
+      "linked_to_picked": true
+     }
+    ],
+    "region_candidates": []
+   }
+  ]
+ }
+]
