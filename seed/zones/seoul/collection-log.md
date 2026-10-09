@@ -42,3 +42,4 @@ ADR 결정 8(키를 "이름 | 지역"으로 나눔) 이전에 이름만으로 �
 - 음식점 아닌 교체 정리: 앞선 정정에서 교체한 장소가 음식점이 아닌 연결 0건(만화카페, 방탈출카페, 산 등)은 시드 규칙에 따라 뺐다(재사용을 끈 캐시 0건).
 - 보류 재판정: 서브에이전트가 `scripts/kakaomap_web.py`로 검색과 상세 조회를 해서 replace 1로 정했다. 운영 DB 반영은 교체 1, 새 장소 1곳(`scripts/apply_unsure_review.py`, `fix_place_links.mjs --changes unsure_changes.json`). 남은 human 0건은 `zones/_review/HUMAN_REVIEW.md`에 있다.
 - 새 장소 썸네일은 모두 게시물 대표 이미지로 채웠다(`scripts/fill_place_thumbs.mjs`).
+- 2차 되살리기: 1차에서 찾지 못한 6묶음을 다시 판정했다(match 2, 없음 3, 보류 1). 적재한 게시물 DW-ZuacEbVy 에 수사골송어(1027306837)를 덧붙였고, 이안(관악구 이인 카페)은 적재하지 않은 게시물이라 운영 DB 변경이 없다.

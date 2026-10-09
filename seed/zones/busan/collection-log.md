@@ -91,3 +91,6 @@ ADR 결정 8(키를 "이름 | 지역"으로 나눔) 이전에 이름만으로 �
 - 음식점 아닌 교체 정리: 앞선 정정에서 교체한 장소가 음식점이 아닌 연결 2건(만화카페, 방탈출카페, 산 등)은 시드 규칙에 따라 뺐다(재사용을 끈 캐시 1건).
 - 보류 재판정: 서브에이전트가 `scripts/kakaomap_web.py`로 검색과 상세 조회를 해서 keep 43, replace 8, split 1, drop 2, human 6로 정했다. 운영 DB 반영은 교체 10, 제거 2, 새 장소 3곳(`scripts/apply_unsure_review.py`, `fix_place_links.mjs --changes unsure_changes.json`). 남은 human 6건은 `zones/_review/HUMAN_REVIEW.md`에 있다.
 - 새 장소 썸네일은 모두 게시물 대표 이미지로 채웠다(`scripts/fill_place_thumbs.mjs`).
+- 2차 되살리기: 1차에서 찾지 못한 94묶음을 캡션 주소와 줄인 이름으로 카카오맵 웹에서 다시 찾고(`scripts/kakaomap_web_candidates2.py`) 서브에이전트가 판정했다(match 29, 음식점 아님 8, 없음 35, 보류 22). 운영 DB 에는 게시물 24개의 연결을 되살리고 처음부터 장소가 안 붙었던 게시물 9개에 새 장소를 덧붙였으며(재사용을 다시 켠 캐시 13건, 새 장소 9곳), 거제 카페 모음 게시물 DaRym7viEb0 의 미피카페는 영도구 부산점에서 거제점(703218883)으로 바꿨다(`web2_replace_fix_log.json`). 보류 22묶음 가운데 7묶음은 목록 게시물을 파싱할 때 주소가 다른 가게와 엇갈렸을 수 있어 캡션 전문으로 다시 본다.
+- 1차 보충: 1차 match 묶음에서 처음부터 안 붙었던 게시물 3개(미술공방 남포동본점, 시마 거제본점, 네오)를 덧붙였다(`web_extra_fix_log.json`).
+- 여러 지점 게시물: 정정이 연결 하나만 바꿔 빠진 지점 4곳(쉽커피 서면과 연산점, 고디바베이커리 센텀시티점, 스스키노 전포본점)을 게시물 2개에 덧붙였다(`scripts/fix_multi_branch.py`, `multi_fix_log.json`).
