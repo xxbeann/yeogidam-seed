@@ -61,20 +61,42 @@ class Ctx:
         return re.compile("(" + "|".join(map(re.escape, terms)) + ")") if terms else None
     def region_of(self, *texts):
         """게시물 한 건의 주소, 힌트(앞에 준 것부터)에서 시, 군, 구 단위 지역 토큰을 뽑는다. zone.json 의 region_terms 에 있는 말이
-        낱말 그대로이거나 시, 군, 구, 읍만 붙은 꼴("나주", "나주시", "남구", "구례읍")일 때만 인정하고("나주곰탕"은 아님), 없으면 ""."""
+        낱말 그대로이거나 행정 단위만 붙은 꼴("나주", "나주시", "남구", "구례읍", "제주특별자치도")일 때만 인정하고("나주곰탕"은 아님), 없으면 "".
+        구 이름이 여러 도시에 있는 zone 은 region_terms 에 "도시 구"("부산 중구", "울산 중구") 꼴로 적는다. 이 꼴은 도시 토큰 바로 뒤에
+        구 토큰이 올 때 잡히고, 도시 없이 구만 적힌 경우는 zone.json 의 region_default_city 가 있으면 그 도시의 구로 본다."""
         terms = self.zone.get("region_terms") or []
+        pairs = [t.split(" ", 1) for t in terms if " " in t]; singles = [t for t in terms if " " not in t]
+        default_city = self.zone.get("region_default_city")
         for t in texts:
-            for tok in re.split(r"[\s(),.\-/·]+", t or ""):
-                for r in terms:
-                    if tok == r or (tok.startswith(r) and tok[len(r):] in ("시", "군", "구", "읍")): return r
+            toks = _region_tokens(t)
+            for i, tok in enumerate(toks):
+                for city, gu in pairs:
+                    if _is_unit(tok, city) and i + 1 < len(toks) and _is_unit(toks[i + 1], gu): return f"{city} {gu}"
+                for r in singles:
+                    if _is_unit(tok, r): return r
+                if default_city:
+                    for city, gu in pairs:
+                        if city == default_city and _is_unit(tok, gu) and not (i > 0 and any(_is_unit(toks[i - 1], c) for c, _ in pairs)): return f"{city} {gu}"
         return ""
+
+UNIT_SUFFIXES = ("", "시", "군", "구", "읍", "도", "특별시", "광역시", "특별자치시", "특별자치도")
+def _is_unit(tok, name):
+    """토큰이 지역 이름 그대로이거나 행정 단위 접미사만 붙은 꼴인가. "동구리"(화순읍 동구리)나 "나주곰탕"은 아니다."""
+    return tok.startswith(name) and tok[len(name):] in UNIT_SUFFIXES
+def _region_tokens(text):
+    return [t for t in re.split(r"[\s(),.\-/·]+", text or "") if t]
 
 def place_key(name, region=""):
     """등록부와 kakao_resolved.json 의 키. 지역이 있으면 "이름 | 지역", 없으면 이름만(지역을 쓰기 전의 키와 같다)."""
     return f"{name} | {region}" if region else name
 def in_region(address, region):
-    """카카오 지번 주소의 토큰 하나가 지역 토큰으로 시작하면 같은 지역으로 본다("나주시"는 "나주", "남구"는 "남구")."""
-    return any(t.startswith(region) for t in (address or "").split())
+    """카카오 주소가 그 지역인가. 지역이 "나주", "남구"처럼 한 낱말이면 주소 토큰 하나가 그 이름이거나 행정 단위만 붙은 꼴이어야 하고
+    ("나주시", "남구"는 맞고 "동구리"는 아니다), "부산 중구"처럼 도시와 구면 도시 토큰 바로 뒤에 그 구가 와야 한다."""
+    toks = _region_tokens(address)
+    if " " in region:
+        city, gu = region.split(" ", 1)
+        return any(_is_unit(toks[i], city) and _is_unit(toks[i + 1], gu) for i in range(len(toks) - 1))
+    return any(_is_unit(t, region) for t in toks)
 
 def ctx_from_args(extra=None, need_round=True):
     a = parse_args(extra, need_round); return Ctx(a.zone, a.round), a
