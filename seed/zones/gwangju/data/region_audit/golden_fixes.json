@@ -1,0 +1,161 @@
+[
+ {
+  "shortcode": "DQZbS8KEh5R",
+  "op": "drop",
+  "old": "2091664639",
+  "key": "참붕어빵",
+  "reason": "전남대 후문 복개도로 노점이라 카카오에 없다. 붙어 있던 것은 담양읍의 다른 참붕어빵이다(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))."
+ },
+ {
+  "shortcode": "DYeQrNVx0ap",
+  "op": "drop",
+  "old": "491286604",
+  "key": "진월애 진곰탕",
+  "reason": "피부과 광고이고 곰탕집은 \"2층에\"라는 위치 안내 자막일 뿐이다(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))."
+ },
+ {
+  "shortcode": "DSEP9J9ErSZ",
+  "op": "replace",
+  "old": "982095756",
+  "new": "980900276",
+  "key": "김금자숯불갈비",
+  "reason": "캡션 주소 연양로81번길 42가 양산점 주소다."
+ },
+ {
+  "shortcode": "DUFrr0yjptQ",
+  "op": "replace",
+  "old": "63407583",
+  "new": "380455331",
+  "key": "커프커프하우스",
+  "reason": "광주 디저트 모음의 커프커프하우스(@coffcoff_house)는 동명점이다(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))."
+ },
+ {
+  "shortcode": "DUFrr0yjptQ",
+  "op": "replace",
+  "old": "94277103",
+  "new": "1664332487",
+  "key": "코모레비",
+  "reason": "광주 디저트 모음이라 순천 코모레비 로스터리가 아니라 동명동 코모레비다."
+ },
+ {
+  "shortcode": "DUFrr0yjptQ",
+  "op": "drop",
+  "old": "1387361138",
+  "key": "소쿱",
+  "reason": "소쿱 수완점은 카카오가 존재하지 않는 장소로 답한다."
+ },
+ {
+  "shortcode": "DaCA5QbSXMT",
+  "op": "add",
+  "new": "15649056",
+  "reason": "담양 국수거리(관방천 앞) 대나무국수가 영상에 나온다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DeEtA1kvD2L",
+  "op": "add",
+  "new": "27507002",
+  "reason": "캡션이 최애 과일모찌 가게로 마카리조와 등화를 소개한다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DeEtA1kvD2L",
+  "op": "add",
+  "new": "1167504950",
+  "reason": "캡션이 최애 과일모찌 가게로 마카리조와 등화를 소개한다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DQvpH3TF5CF",
+  "op": "add",
+  "new": "23578013",
+  "reason": "기차여행 코스의 천안 뚜쥬루 빵돌가마점, 대전 성심당 본점, 나주 카페파밀리에다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DQvpH3TF5CF",
+  "op": "add",
+  "new": "17733090",
+  "reason": "기차여행 코스의 천안 뚜쥬루 빵돌가마점, 대전 성심당 본점, 나주 카페파밀리에다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DQvpH3TF5CF",
+  "op": "add",
+  "new": "27551740",
+  "reason": "기차여행 코스의 천안 뚜쥬루 빵돌가마점, 대전 성심당 본점, 나주 카페파밀리에다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DQvpI89D4ta",
+  "op": "add",
+  "new": "23578013",
+  "reason": "기차여행 코스의 천안 뚜쥬루 빵돌가마점, 대전 성심당 본점, 정읍 제이포렛, 나주 카페파밀리에다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DQvpI89D4ta",
+  "op": "add",
+  "new": "17733090",
+  "reason": "기차여행 코스의 천안 뚜쥬루 빵돌가마점, 대전 성심당 본점, 정읍 제이포렛, 나주 카페파밀리에다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DQvpI89D4ta",
+  "op": "add",
+  "new": "242956793",
+  "reason": "기차여행 코스의 천안 뚜쥬루 빵돌가마점, 대전 성심당 본점, 정읍 제이포렛, 나주 카페파밀리에다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DQvpI89D4ta",
+  "op": "add",
+  "new": "27551740",
+  "reason": "기차여행 코스의 천안 뚜쥬루 빵돌가마점, 대전 성심당 본점, 정읍 제이포렛, 나주 카페파밀리에다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DP24yWlAScB",
+  "op": "add",
+  "new": "16809537",
+  "reason": "캡션이 강진 찐맛집 예향, 2차 목림과 해오름식당을 소개한다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DP24yWlAScB",
+  "op": "add",
+  "new": "1164488500",
+  "reason": "캡션이 강진 찐맛집 예향, 2차 목림과 해오름식당을 소개한다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DP24yWlAScB",
+  "op": "add",
+  "new": "13269919",
+  "reason": "캡션이 강진 찐맛집 예향, 2차 목림과 해오름식당을 소개한다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DUFrr0yjptQ",
+  "op": "add",
+  "new": "1695588329",
+  "reason": "캡션의 파티세리시그널, 오시오커피, 일이일오, Low Deep Being still, 포플러다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DUFrr0yjptQ",
+  "op": "add",
+  "new": "1583065726",
+  "reason": "캡션의 파티세리시그널, 오시오커피, 일이일오, Low Deep Being still, 포플러다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DUFrr0yjptQ",
+  "op": "add",
+  "new": "1693369512",
+  "reason": "캡션의 파티세리시그널, 오시오커피, 일이일오, Low Deep Being still, 포플러다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DUFrr0yjptQ",
+  "op": "add",
+  "new": "1296688953",
+  "reason": "캡션의 파티세리시그널, 오시오커피, 일이일오, Low Deep Being still, 포플러다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DUFrr0yjptQ",
+  "op": "add",
+  "new": "1635643136",
+  "reason": "캡션의 파티세리시그널, 오시오커피, 일이일오, Low Deep Being still, 포플러다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ },
+ {
+  "shortcode": "DaMgZlpSEDO",
+  "op": "add",
+  "new": "1485180347",
+  "reason": "캡션 10번 앵치커피(산수동)다.(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md))"
+ }
+]

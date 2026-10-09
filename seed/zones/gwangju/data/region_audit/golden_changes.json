@@ -1,0 +1,74 @@
+[
+ {
+  "shortcode": "DQZbS8KEh5R",
+  "round": "01-shared",
+  "key": "참붕어빵",
+  "post_region": "",
+  "reason": "전남대 후문 복개도로 노점이라 카카오에 없다. 붙어 있던 것은 담양읍의 다른 참붕어빵이다(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md)).",
+  "linked": true,
+  "old_kakao_place_id": "2091664639",
+  "new_kakao_place_id": null,
+  "decision": "drop",
+  "address_raw": null
+ },
+ {
+  "shortcode": "DYeQrNVx0ap",
+  "round": "02-tierA",
+  "key": "진월애 진곰탕",
+  "post_region": "",
+  "reason": "피부과 광고이고 곰탕집은 \"2층에\"라는 위치 안내 자막일 뿐이다(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md)).",
+  "linked": true,
+  "old_kakao_place_id": "491286604",
+  "new_kakao_place_id": null,
+  "decision": "drop",
+  "address_raw": null
+ },
+ {
+  "shortcode": "DSEP9J9ErSZ",
+  "round": "02-tierA",
+  "key": "김금자숯불갈비",
+  "post_region": "",
+  "reason": "캡션 주소 연양로81번길 42가 양산점 주소다.",
+  "linked": true,
+  "old_kakao_place_id": "982095756",
+  "new_kakao_place_id": "980900276",
+  "decision": "replace",
+  "address_raw": null
+ },
+ {
+  "shortcode": "DUFrr0yjptQ",
+  "round": "01-shared",
+  "key": "커프커프하우스",
+  "post_region": "",
+  "reason": "광주 디저트 모음의 커프커프하우스(@coffcoff_house)는 동명점이다(골든셋 검증(2026-Yeogidam Backend/eval/golden/verification-20261010.md)).",
+  "linked": true,
+  "old_kakao_place_id": "63407583",
+  "new_kakao_place_id": "380455331",
+  "decision": "replace",
+  "address_raw": null
+ },
+ {
+  "shortcode": "DUFrr0yjptQ",
+  "round": "01-shared",
+  "key": "코모레비",
+  "post_region": "",
+  "reason": "광주 디저트 모음이라 순천 코모레비 로스터리가 아니라 동명동 코모레비다.",
+  "linked": true,
+  "old_kakao_place_id": "94277103",
+  "new_kakao_place_id": "1664332487",
+  "decision": "replace",
+  "address_raw": null
+ },
+ {
+  "shortcode": "DUFrr0yjptQ",
+  "round": "01-shared",
+  "key": "소쿱",
+  "post_region": "",
+  "reason": "소쿱 수완점은 카카오가 존재하지 않는 장소로 답한다.",
+  "linked": true,
+  "old_kakao_place_id": "1387361138",
+  "new_kakao_place_id": null,
+  "decision": "drop",
+  "address_raw": null
+ }
+]
