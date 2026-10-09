@@ -23,6 +23,7 @@ def thumb(code, mt):
         if (d / name).exists(): return str((d / name).relative_to(ctx.zone_dir))   # zone 디렉터리 기준 상대 경로
     return None
 DUP = set(json.load(open(ctx.d("dup_drop")))) if ctx.d("dup_drop").exists() else set()
+CLOSED = set(json.load(open(ctx.data / "closed_place_ids.json"))) if (ctx.data / "closed_place_ids.json").exists() else set()   # 폐업으로 확인한 장소(카카오에는 아직 남아 있어도 붙이지 않는다)
 places, reels = {}, []
 for sc, pls in merged.items():
     if sc in DUP: continue
@@ -34,6 +35,7 @@ for sc, pls in merged.items():
         if not pk: continue
         if FOOD_ONLY and not (pk.get("category") or "").startswith("음식점"): continue
         kid = pk["kakao_place_id"]
+        if kid in CLOSED: continue
         if kid not in ids: ids.append(kid)
         if kid not in places:
             places[kid] = {k: pk[k] for k in ("kakao_place_id","name","category","road_address","address","latitude","longitude","telephone")}

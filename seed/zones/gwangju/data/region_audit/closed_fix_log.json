@@ -1,0 +1,42 @@
+[
+ {
+  "shortcode": "DY-6QCEAbhv",
+  "round": "03-tierB-refresh",
+  "linked": true,
+  "key": "데이지",
+  "post_region": "북구",
+  "region_key": "북구",
+  "old_kakao_place_id": "12670025",
+  "new_kakao_place_id": null,
+  "address_raw": null,
+  "decision": "drop",
+  "reason": "폐업(영업 종료 공지 게시물)",
+  "reel_id": "eb24a353-5349-4955-aa95-ce5a221923d0",
+  "extraction_id": "f915a010-8dee-4a7a-a2fb-0ef41fe2301e",
+  "old_place": "d63ffff8-0bf4-4427-9fd1-14adb8c27f7a",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "d63ffff8-0bf4-4427-9fd1-14adb8c27f7a",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "d63ffff8-0bf4-4427-9fd1-14adb8c27f7a",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_place_id_before": "d63ffff8-0bf4-4427-9fd1-14adb8c27f7a",
+  "reel_place_id_after": null,
+  "uncached": true
+ }
+]

@@ -165,3 +165,4 @@ ADR 결정 8(키를 "이름 | 지역"으로 나눔) 이전에 이름만으로 �
 - 음식점 아닌 교체 정리: 앞선 정정에서 교체한 장소가 음식점이 아닌 연결 6건(만화카페, 방탈출카페, 산 등)은 시드 규칙에 따라 뺐다(재사용을 끈 캐시 2건).
 - 보류 재판정: 서브에이전트가 `scripts/kakaomap_web.py`로 검색과 상세 조회를 해서 replace 17, split 2, drop 1, keep 3, human 13로 정했다. 운영 DB 반영은 교체 18, 제거 1, 새 장소 9곳(`scripts/apply_unsure_review.py`, `fix_place_links.mjs --changes unsure_changes.json`). 남은 human 13건은 `zones/_review/HUMAN_REVIEW.md`에 있다.
 - 새 장소 썸네일은 모두 게시물 대표 이미지로 채웠다(`scripts/fill_place_thumbs.mjs`).
+- 폐업 처리: 데이지더비스트로 일곡점(12670025)은 게시물 DY-6QCEAbhv 가 영업 종료를 알렸는데 카카오에는 아직 영업 중으로 남아 있어, `data/closed_place_ids.json`에 넣고 `build_seed.py`가 다음 회차부터 붙이지 않게 했다. 03-tierB-refresh 의 그 게시물 연결을 빼고 운영 DB 도 연결을 지웠다(재사용을 끈 캐시 1건, `data/region_audit/closed_fix_log.json`).
