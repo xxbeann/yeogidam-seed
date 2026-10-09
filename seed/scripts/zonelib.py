@@ -1,6 +1,6 @@
 """zone·round 공용 헬퍼. 모든 스크립트는 `--zone <id> --round <id>` 로 대상을 받는다.
 디렉터리 규칙:
-  seed/zones/<zone>/zone.json            지역 설정(중심 좌표, 주소 규칙, 상권 용어)
+  seed/zones/<zone>/zone.json            지역 설정(중심 좌표, 주소 규칙, 상권 용어, 장소 키에 붙일 시, 군, 구 토큰 region_terms)
   seed/zones/<zone>/accounts.csv         계정 레지스트리
   seed/zones/<zone>/data/                피드 원본, 청크, 파싱 결과, kakao_resolved.json, 감사 파일 (회차 접미사로 구분)
   seed/zones/<zone>/media/<code>/        게시물 이미지·프레임
@@ -59,6 +59,22 @@ class Ctx:
     def area_regex(self):
         terms = self.zone.get("area_terms") or []
         return re.compile("(" + "|".join(map(re.escape, terms)) + ")") if terms else None
+    def region_of(self, *texts):
+        """게시물 한 건의 주소, 힌트(앞에 준 것부터)에서 시, 군, 구 단위 지역 토큰을 뽑는다. zone.json 의 region_terms 에 있는 말이
+        낱말 그대로이거나 시, 군, 구, 읍만 붙은 꼴("나주", "나주시", "남구", "구례읍")일 때만 인정하고("나주곰탕"은 아님), 없으면 ""."""
+        terms = self.zone.get("region_terms") or []
+        for t in texts:
+            for tok in re.split(r"[\s(),.\-/·]+", t or ""):
+                for r in terms:
+                    if tok == r or (tok.startswith(r) and tok[len(r):] in ("시", "군", "구", "읍")): return r
+        return ""
+
+def place_key(name, region=""):
+    """등록부와 kakao_resolved.json 의 키. 지역이 있으면 "이름 | 지역", 없으면 이름만(지역을 쓰기 전의 키와 같다)."""
+    return f"{name} | {region}" if region else name
+def in_region(address, region):
+    """카카오 지번 주소의 토큰 하나가 지역 토큰으로 시작하면 같은 지역으로 본다("나주시"는 "나주", "남구"는 "남구")."""
+    return any(t.startswith(region) for t in (address or "").split())
 
 def ctx_from_args(extra=None, need_round=True):
     a = parse_args(extra, need_round); return Ctx(a.zone, a.round), a

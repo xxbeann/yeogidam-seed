@@ -25,10 +25,10 @@ seed/
 │   └── seed_loader_v10.mjs       운영 DB 적재 (v10 파이프라인 모양)
 └── zones/
     └── <zone_id>/
-        ├── zone.json             중심 좌표, 반경, 주소 규칙(통합시 접두·핵심 구·외곽 접두 여러 개), 상권 용어, 갱신 주기, 시드 계정, registry 문구
+        ├── zone.json             중심 좌표, 반경, 주소 규칙(통합시 접두·핵심 구·외곽 접두 여러 개), 상권 용어, 장소 키에 붙일 시, 군, 구 토큰(region_terms), 갱신 주기, 시드 계정, registry 문구
         ├── accounts.csv          계정 레지스트리 (handle, 팔로워, tier, 전용/광역, collect_status, collected_at, batch …)
         ├── collection-log.md     회차별 결과 기록
-        ├── data/                 피드 원본, 청크, 파싱 결과, kakao_resolved.json(확정 누적), 감사 파일, reviewed_place_ids.json
+        ├── data/                 피드 원본, 청크, 파싱 결과, kakao_resolved.json(확정 누적. 키는 "이름 | 지역", 지역이 없으면 이름만), 감사 파일, reviewed_place_ids.json
         ├── media/<code>/         게시물 이미지·프레임 (gitignore)
         └── rounds/<round_id>/    round.json(접미사·계정·날짜), seed_data.json, csv 3종, 로그, (검토 중이면) REVIEW_recommended.md
 ```

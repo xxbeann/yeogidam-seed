@@ -1,8 +1,9 @@
-"""parsed_chunks{suffix}/ + parsed_media{suffix}/ → place_registry{suffix}.json (search_name 단위 병합) + post_places_merged{suffix}.json
+"""parsed_chunks{suffix}/ + parsed_media{suffix}/ → place_registry{suffix}.json (search_name + 지역 단위 병합) + post_places_merged{suffix}.json
+지역은 게시물 자체의 address_raw, hint 에서 뽑은 시, 군, 구 토큰(zone.json 의 region_terms)이고, 없으면 빈 지역 항목에 모인다. 같은 이름이라도 지역이 다르면 다른 항목이다.
 사용: python3 scripts/build_registry.py --zone gwangju --round 04-tierC
 """
 import json, glob, collections
-from zonelib import ctx_from_args
+from zonelib import ctx_from_args, place_key
 def extra(ap): ap.add_argument("--drop-low-media", action="store_true", help="이미지 판독(OCR) 결과 중 confidence low 인 장소는 제외한다(깨진 글자로 엉뚱한 가게가 잡히는 것 방지)")
 ctx, a = ctx_from_args(extra)
 reg = collections.OrderedDict(); merged = {}
@@ -23,12 +24,13 @@ for d in entries:
     for p in sorted(d["places"], key=lambda x: x.get("order", 0)):
         k = (p.get("search_name") or p.get("name_as_written") or "").strip()
         if not k: continue
-        e = reg.setdefault(k, {"search_name": k, "names": set(), "addresses": set(), "hints": set(), "posts": []})
+        r = ctx.region_of(p.get("address_raw"), p.get("hint"))
+        e = reg.setdefault(place_key(k, r), {"search_name": k, "region": r, "names": set(), "addresses": set(), "hints": set(), "posts": []})
         e["names"].add((p.get("name_as_written") or k).strip())
         if p.get("address_raw"): e["addresses"].add(ctx.norm_addr(p["address_raw"]))
         if p.get("hint"): e["hints"].add(p["hint"].strip())
         e["posts"].append(sc)
-        merged[sc].append({"search_name": k, "name_src": p.get("name_as_written"), "address_raw": ctx.norm_addr(p.get("address_raw")), "hint": p.get("hint"), "order": p.get("order", 0), "from": p.get("from"), "confidence": p.get("confidence")})
+        merged[sc].append({"search_name": k, "region": r, "name_src": p.get("name_as_written"), "address_raw": ctx.norm_addr(p.get("address_raw")), "hint": p.get("hint"), "order": p.get("order", 0), "from": p.get("from"), "confidence": p.get("confidence")})
 out = [{**e, "names": sorted(e["names"]), "addresses": sorted(e["addresses"]), "hints": sorted(e["hints"])} for e in reg.values()]
 json.dump(out, open(ctx.d("place_registry"), "w"), ensure_ascii=False, indent=1)
 json.dump(merged, open(ctx.d("post_places_merged"), "w"), ensure_ascii=False, indent=1)

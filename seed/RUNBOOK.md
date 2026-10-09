@@ -39,7 +39,7 @@ python3 scripts/fetch_media.py --zone $Z --round $R           # needs_media 게�
 
 ```bash
 python3 scripts/build_registry.py --zone $Z --round $R
-KAKAO_REST_API_KEY=$KAKAO_REST_API_KEY python3 scripts/kakao_resolve.py --zone $Z --round $R     # 이미 확정된 이름은 건너뜀
+KAKAO_REST_API_KEY=$KAKAO_REST_API_KEY python3 scripts/kakao_resolve.py --zone $Z --round $R     # 이미 확정된 키("이름 | 지역", 지역이 없으면 이름만)는 건너뜀
 python3 scripts/build_registry.py --zone $Z --round $R && KAKAO_REST_API_KEY=$KAKAO_REST_API_KEY python3 scripts/kakao_resolve.py --zone $Z --round $R   # 판독으로 늘어난 이름
 python3 scripts/audit_matches.py --zone $Z --round $R         # data/audit_targets_<suffix>_a/b/c.json
 # 에이전트에게: 각 파일을 keep/replace/drop 으로 판정해 data/audit_decisions_<suffix>_a/b/c.json. 한 명은 address_exact 30건 표본 검증도.

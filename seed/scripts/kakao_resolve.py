@@ -1,11 +1,11 @@
 """장소 후보 → 카카오 확정. zone.json 의 중심 좌표·주소 규칙을 쓴다.
 사용: KAKAO_REST_API_KEY=... python3 scripts/kakao_resolve.py --zone gwangju --round 04-tierC
 병렬: --shard 0/4 … --shard 3/4 를 동시에 돌린 뒤 --merge-shards 로 합친다(이름 2천 개면 한 프로세스로 3시간, 4개면 50분).
-순서: 주소 도로명+번지 정합 → 핵심 권역 유일 → 외곽 권역 유일 → 주소 좌표 반경 300/500 재검색 → 중심 반경 상호 변형 검색 → 미확정
-이미 확정된 이름은 건너뛰고, 띄어쓰기·기호만 다른 이름은 확정 결과를 재사용한다.
+순서: 주소 도로명+번지 정합 → (지역이 있으면 그 지역 후보로 좁힘) → 핵심 권역 유일 → 외곽 권역 유일 → 주소 좌표 반경 300/500 재검색 → 중심 반경 상호 변형 검색 → 미확정
+키는 "이름 | 지역"(지역이 없으면 이름만). 이미 확정된 키는 건너뛰고, 띄어쓰기와 기호만 다른 키나 그 지역으로 확정된 옛 이름만 키는 확정 결과를 재사용한다.
 """
 import json, os, re, time, math, glob, urllib.request, urllib.parse
-from zonelib import ctx_from_args
+from zonelib import ctx_from_args, place_key, in_region
 def extra(ap):
     ap.add_argument("--shard", help="i/n: 등록부를 n 조각으로 나눠 i 번째만 조회하고 data/kakao_resolved.shard_i_n.json 에 쓴다(병렬 실행용)")
     ap.add_argument("--merge-shards", action="store_true", help="shard 파일들을 kakao_resolved.json 에 합치고 지운다")
@@ -57,7 +57,7 @@ def name_variants(k):
     if ns not in v: v.append(ns)
     return v
 def resolve(entry):
-    k = entry["search_name"]
+    k = entry["search_name"]; region = entry.get("region") or ""
     docs = api("search/keyword.json", query=k, size=15, sort="accuracy"); time.sleep(0.3)
     cands = [view(d) for d in docs]
     tokens = [t for t in (street_token(x) for x in entry.get("addresses", [])) if t]
@@ -65,9 +65,16 @@ def resolve(entry):
         m = [c for c in cands if any(t in ((c["road_address"] or "") + (c["address"] or "")).replace(" ", "") for t in tokens)]
         if len(m) == 1: return m[0], "address_exact", cands
         if len(m) > 1: return sorted(m, key=lambda c: c["dist_m"])[0], "address_multi_nearest", cands
-    g = [c for c in cands if is_core(c)]
+    pool = cands
+    if region:   # 게시물이 지역을 말했으면 그 지역 지점만 본다. 상위 15개에 없으면 지역 이름을 붙여 한 번 더 찾는다
+        pool = [c for c in cands if in_region(c["address"], region)]
+        if not pool:
+            docs = api("search/keyword.json", query=f"{k} {region}", size=15, sort="accuracy"); time.sleep(0.3)
+            pool = [c for c in map(view, docs) if in_region(c["address"], region)]; cands += pool
+        if not pool: region = ""; pool = cands   # 그 지역 지점이 카카오에 없으면 예전처럼 전체를 본다(감사의 region_miss 가 잡는다)
+    g = [c for c in pool if is_core(c)]
     if len(g) == 1: return g[0], "core_unique", cands
-    j = [c for c in cands if is_outer(c)]
+    j = [c for c in pool if is_outer(c)]
     if not g and len(j) == 1: return j[0], "outer_unique", cands
     for addr in entry.get("addresses", []):
         c0 = addr_coords(addr)
@@ -79,7 +86,7 @@ def resolve(entry):
                 if near: return near[0], f"addr_radius_{radius}:{name}", cands
     for name in name_variants(k):
         docs = api("search/keyword.json", query=name, x=CENTER[1], y=CENTER[0], radius=RADIUS_CITY, sort="distance", size=15); time.sleep(0.25)
-        c2 = [view(d) for d in docs]
+        c2 = [c for c in map(view, docs) if not region or in_region(c["address"], region)]
         if len(c2) == 1: return c2[0], f"city{RADIUS_CITY}_unique:{name}", cands + c2
         exact = [x for x in c2 if x["name"].replace(" ", "").startswith(name.replace(" ", ""))]
         if len(exact) == 1: return exact[0], f"city{RADIUS_CITY}_exact:{name}", cands + c2
@@ -101,11 +108,14 @@ for k0, v0 in out.items():
     if v0.get("picked"): norm_index.setdefault(nk(k0), k0)
 reused = done = 0
 for e in reg:
-    k = e["search_name"]
+    k = place_key(e["search_name"], e.get("region"))
     if k in out and out[k].get("picked"): continue
     if k in out and (out[k].get("method") or "").startswith("dropped:"): continue
     if k in out and "method" in out[k] and not out[k].get("picked") and not a.retry_unresolved: continue  # 이미 조회한 미확정 이름
     src = norm_index.get(nk(k))
+    if not src and e.get("region"):   # 지역을 붙이기 전의 옛 키(이름만)가 이미 그 지역 지점으로 확정돼 있으면 다시 조회하지 않는다
+        s0 = norm_index.get(nk(e["search_name"]))
+        if s0 and in_region(out[s0]["picked"].get("address"), e["region"]): src = s0
     if src and src != k and not e.get("addresses"):
         out[k] = mine[k] = {**e, "picked": out[src]["picked"], "method": f"reuse:{src}", "candidates": out[src].get("candidates", [])[:6]}; reused += 1; continue
     try: pick, how, cands = resolve(e)
@@ -114,5 +124,5 @@ for e in reg:
     print(("OK  " if pick else "REV ") + f"{k} -> " + (f"{pick['name']} [{how}] {pick['road_address'] or pick['address']}" if pick else f"{len(cands)} cands"), flush=True)
     if done % 25 == 0: save()
 save()
-names = {e["search_name"] for e in reg}
+names = {place_key(e["search_name"], e.get("region")) for e in reg}
 print(f"이번 회차 이름 {len(names)} / 확정 {sum(1 for k in names if out.get(k, {}).get('picked'))} / 새로 조회 {done} / 재사용 {reused} / 파일 전체 {len(out)}")

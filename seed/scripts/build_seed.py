@@ -5,7 +5,7 @@
 검토 권장 목록은 data/reviewed_place_ids.json 에 있는 ID 를 자동 제외한다.
 """
 import json, csv, datetime, re
-from zonelib import ctx_from_args
+from zonelib import ctx_from_args, place_key
 def extra(ap): ap.add_argument("--all-categories", action="store_true")
 ctx, a = ctx_from_args(extra)
 FOOD_ONLY = ctx.zone.get("food_only", True) and not a.all_categories
@@ -30,7 +30,7 @@ for sc, pls in merged.items():
     if not p: continue
     ids = []
     for pl in pls:
-        r = resolved.get(pl["search_name"]); pk = r and r.get("picked")
+        r = resolved.get(place_key(pl["search_name"], pl.get("region"))); pk = r and r.get("picked")
         if not pk: continue
         if FOOD_ONLY and not (pk.get("category") or "").startswith("음식점"): continue
         kid = pk["kakao_place_id"]
