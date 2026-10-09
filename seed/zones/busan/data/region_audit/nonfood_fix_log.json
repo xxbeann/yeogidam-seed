@@ -1,0 +1,99 @@
+[
+ {
+  "shortcode": "DbsX82hEqGE",
+  "round": "01-shared",
+  "linked": true,
+  "key": "팔공산",
+  "post_region": "군위군",
+  "region_key": "",
+  "old_kakao_place_id": "8638896",
+  "new_kakao_place_id": null,
+  "address_raw": "대구 군위군 부계면 동산리 산73",
+  "decision": "drop",
+  "reason": "교체한 장소가 음식점이 아니라 시드 규칙(음식점만)에 따라 연결을 뺀다",
+  "reel_id": "f773e082-9ae7-4d60-892c-6b5e4c79b16f",
+  "extraction_id": "4e5b5881-bc92-4f1f-9f8b-02afd47524d1",
+  "old_place": "07bf6e53-1969-4f34-9c49-4c27b0aa35e9",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "07bf6e53-1969-4f34-9c49-4c27b0aa35e9",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "07bf6e53-1969-4f34-9c49-4c27b0aa35e9",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_place_id_before": "07bf6e53-1969-4f34-9c49-4c27b0aa35e9",
+  "reel_place_id_after": null,
+  "uncached": true
+ },
+ {
+  "shortcode": "DdF0vM4AIS-",
+  "round": "02-tierA-1",
+  "linked": true,
+  "key": "팔공산",
+  "post_region": "동구",
+  "region_key": "",
+  "old_kakao_place_id": "315072668",
+  "new_kakao_place_id": null,
+  "address_raw": "대구 동구 팔공산로185길 51",
+  "decision": "drop",
+  "reason": "교체한 장소가 음식점이 아니라 시드 규칙(음식점만)에 따라 연결을 뺀다",
+  "reel_id": "2005fda7-4955-4757-b426-816fdc0fc5bf",
+  "extraction_id": "e905d1d3-aab5-4655-92f1-301d5b3351fd",
+  "old_place": "4e070949-73dc-44df-8332-a13b0617c34f",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "4e070949-73dc-44df-8332-a13b0617c34f",
+     0
+    ],
+    [
+     "93de556c-d424-4f9d-939a-7ba07732c546",
+     1
+    ]
+   ],
+   "after": [
+    [
+     "93de556c-d424-4f9d-939a-7ba07732c546",
+     1
+    ]
+   ],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "4e070949-73dc-44df-8332-a13b0617c34f",
+     0
+    ],
+    [
+     "93de556c-d424-4f9d-939a-7ba07732c546",
+     1
+    ]
+   ],
+   "after": [
+    [
+     "93de556c-d424-4f9d-939a-7ba07732c546",
+     1
+    ]
+   ],
+   "changed": true
+  },
+  "reel_place_id_before": "4e070949-73dc-44df-8332-a13b0617c34f",
+  "reel_place_id_after": "93de556c-d424-4f9d-939a-7ba07732c546"
+ }
+]

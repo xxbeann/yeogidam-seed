@@ -158,3 +158,10 @@ ADR 결정 8(키를 "이름 | 지역"으로 나눔) 이전에 이름만으로 �
 | 실사용자 행 | 고친 캐시를 재사용한 실사용자 릴스 0건은 건드리지 않음 |
 
 판정, 반영 목록, 운영 DB 변경 전후 기록은 `data/region_audit/`(decisions_*, changes.json, db_fix_log.json)에 있고, 사람이 다시 볼 unsure 36묶음은 `data/region_audit/unsure.json`에 모았다.
+
+### 2026-10-10 후속: 카카오맵 웹으로 되살리기, 보류 재판정, 음식점 아닌 교체 정리
+
+- 되살리기: 연결을 뺀 묶음을 카카오맵 웹 검색(`scripts/kakaomap_web_candidates.py`, 검색 API 에 없는 새 가게 포함)으로 다시 찾고 서브에이전트가 판정했다. 찾음 76묶음 중 음식점이 아닌 11묶음은 뺐고, 게시물 151개에 연결을 되살렸다(재사용을 다시 켠 캐시 130건, 새 장소 44곳). 반영은 `scripts/apply_web_recovery.py`, `scripts/add_place_links.mjs`.
+- 음식점 아닌 교체 정리: 앞선 정정에서 교체한 장소가 음식점이 아닌 연결 6건(만화카페, 방탈출카페, 산 등)은 시드 규칙에 따라 뺐다(재사용을 끈 캐시 2건).
+- 보류 재판정: 서브에이전트가 `scripts/kakaomap_web.py`로 검색과 상세 조회를 해서 replace 17, split 2, drop 1, keep 3, human 13로 정했다. 운영 DB 반영은 교체 18, 제거 1, 새 장소 9곳(`scripts/apply_unsure_review.py`, `fix_place_links.mjs --changes unsure_changes.json`). 남은 human 13건은 `zones/_review/HUMAN_REVIEW.md`에 있다.
+- 새 장소 썸네일은 모두 게시물 대표 이미지로 채웠다(`scripts/fill_place_thumbs.mjs`).

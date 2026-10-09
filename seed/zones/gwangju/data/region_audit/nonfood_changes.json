@@ -1,0 +1,80 @@
+[
+ {
+  "shortcode": "DTMQLPYjwj9",
+  "round": "03-tierB-refresh",
+  "linked": true,
+  "key": "머든",
+  "post_region": "서구",
+  "region_key": "서구",
+  "old_kakao_place_id": "1529253893",
+  "new_kakao_place_id": null,
+  "address_raw": "광주 서구 상무중앙로34번길 6 1층",
+  "decision": "drop",
+  "reason": "교체한 장소가 음식점이 아니라 시드 규칙(음식점만)에 따라 연결을 뺀다"
+ },
+ {
+  "shortcode": "DS7EBYFjAAN",
+  "round": "01-shared",
+  "linked": true,
+  "key": "백아산",
+  "post_region": "화순",
+  "region_key": "화순",
+  "old_kakao_place_id": "10389375",
+  "new_kakao_place_id": null,
+  "address_raw": null,
+  "decision": "drop",
+  "reason": "교체한 장소가 음식점이 아니라 시드 규칙(음식점만)에 따라 연결을 뺀다"
+ },
+ {
+  "shortcode": "DVLGPGAAVbS",
+  "round": "01-shared",
+  "linked": true,
+  "key": "룸즈에이",
+  "post_region": "광산구",
+  "region_key": "광산구",
+  "old_kakao_place_id": "1544141348",
+  "new_kakao_place_id": null,
+  "address_raw": null,
+  "decision": "drop",
+  "reason": "교체한 장소가 음식점이 아니라 시드 규칙(음식점만)에 따라 연결을 뺀다"
+ },
+ {
+  "shortcode": "DaPkrLTGHpV",
+  "round": "03-tierB-refresh",
+  "linked": true,
+  "key": "룸즈에이",
+  "post_region": "광산구",
+  "region_key": "광산구",
+  "old_kakao_place_id": "1544141348",
+  "new_kakao_place_id": null,
+  "address_raw": "광주 광산구 수완동 1096",
+  "decision": "drop",
+  "reason": "교체한 장소가 음식점이 아니라 시드 규칙(음식점만)에 따라 연결을 뺀다"
+ },
+ {
+  "shortcode": "Dd8e94lDFHX",
+  "round": "05-refresh-1006",
+  "linked": true,
+  "key": "소쇄원",
+  "post_region": "담양",
+  "region_key": "담양",
+  "old_kakao_place_id": "8453598",
+  "new_kakao_place_id": null,
+  "address_raw": null,
+  "decision": "drop",
+  "reason": "교체한 장소가 음식점이 아니라 시드 규칙(음식점만)에 따라 연결을 뺀다"
+ },
+ {
+  "shortcode": "DYYziAvgk2Z",
+  "round": "03-tierB-refresh",
+  "linked": true,
+  "key": "양떼목장",
+  "post_region": "화순",
+  "region_key": "화순",
+  "old_kakao_place_id": "27595040",
+  "new_kakao_place_id": null,
+  "address_raw": null,
+  "decision": "drop",
+  "reason": "교체한 장소가 음식점이 아니라 시드 규칙(음식점만)에 따라 연결을 뺀다"
+ }
+]

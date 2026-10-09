@@ -2,6 +2,7 @@
 // 사용 (seed/ 에서): set -a; source .env.local; set +a; export SUPABASE_URL=https://hbbrgudsbvnwuylxqlta.supabase.co
 //   node scripts/fix_place_links.mjs --zone gwangju --dry-run
 //   node scripts/fix_place_links.mjs --zone gwangju
+//   node scripts/fix_place_links.mjs --zone gwangju --changes unsure_changes.json --places unsure_new_places.json --log unsure_fix_log.json
 // 고치는 범위: 시드 계정(seed_user_id)의 reels 행과, 그 행이 만든 캐시(reel_extractions.worker_reel_id 가 그 행)만 고친다. 실사용자 행은 건드리지 않는다.
 //   replace: 캐시 장소(reel_extraction_places)와 릴스 장소(reel_places)의 옛 장소를 새 장소로 바꾸고, 새 장소를 시드 보관함(saved_places)에 넣는다.
 //   drop:    두 테이블에서 옛 장소 연결을 지운다. 남은 장소가 없으면 캐시를 cacheable=false 로 내려 실사용 요청이 파이프라인을 타게 한다.
@@ -16,7 +17,8 @@ const argv = process.argv, DRY = argv.includes("--dry-run");
 const zone = argv[argv.indexOf("--zone") + 1];
 const ROOT = new URL("../", import.meta.url).pathname, AUD = `${ROOT}zones/${zone}/data/region_audit/`;
 const seedUser = JSON.parse(readFileSync(`${ROOT}zones/${zone}/zone.json`)).seed_user_id;
-const changes = JSON.parse(readFileSync(`${AUD}changes.json`)), newPlaces = JSON.parse(readFileSync(`${AUD}new_places.json`));
+const opt = (k, d) => argv.includes(k) ? argv[argv.indexOf(k) + 1] : d;   // --changes, --places, --log 로 다른 변경 목록을 줄 수 있다(보류 재판정 등)
+const changes = JSON.parse(readFileSync(`${AUD}${opt("--changes", "changes.json")}`)), newPlaces = JSON.parse(readFileSync(`${AUD}${opt("--places", "new_places.json")}`));
 const sb = createClient(url, key);
 const st = { replace: 0, drop: 0, skip_no_reel: 0, skip_not_seed_cache: 0, skip_no_link: 0, uncached: 0, place_inserted: 0, real_user_reuse: 0 }, log = [];
 
@@ -68,5 +70,5 @@ for (const c of changes) {
     st[c.decision]++; log.push(entry);
   } catch (e) { console.error(`실패 ${c.shortcode}:`, e.message); log.push({ ...c, error: e.message }); }
 }
-if (!DRY) writeFileSync(`${AUD}db_fix_log.json`, JSON.stringify(log, null, 1));
+if (!DRY) writeFileSync(`${AUD}${opt("--log", "db_fix_log.json")}`, JSON.stringify(log, null, 1));
 console.log(`${zone}${DRY ? " (dry-run)" : ""}: ${JSON.stringify(st)}`);
