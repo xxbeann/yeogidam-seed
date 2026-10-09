@@ -17,7 +17,7 @@ J
 
 ## 1. 채집 (크롬 확장, 로그인된 인스타 세션)
 
-프로필 페이지에서 fetch/XHR 인터셉터를 심고 스크롤해 `PolarisProfilePostsTabContentQuery_connection` 요청 본문을 잡은 뒤, `username`·`after` 만 바꿔 33개씩 재전송한다(요령은 메모리 instagram-feed-harvest). 결과는 IndexedDB 에 계정 단위로 저장하고 마지막에 JSON 으로 내려받는다. 백필 계정은 12개월, 갱신 계정은 accounts.csv 의 collected_at 이후.
+인스타 페이지에 XHR 인터셉터를 심고 `history.pushState('/<계정>/')`와 popstate 로 SPA 안에서 프로필로 이동하면 `PolarisProfilePostsQuery` 요청 본문이 잡힌다(doc_id 는 바뀐다. 2026-10-07 에는 28542612348729311). 본문 variables 에서 `username`, `data.count`(33), `after` 만 바꿔 같은 헤더로 재전송하고, 응답 앞머리의 고정 게시물(최대 3개)은 날짜 판정에서 뺀다. 숨은 탭에서는 페이지 안 백그라운드 루프가 크게 느려지므로 javascript_tool 한 번에 15~20페이지씩 await 로 돌린다(45초 제한). 결과는 계정 단위로 모아 기한 컷과 중복 제거를 한 뒤 Blob 으로 내려받는다(요령은 메모리 instagram-feed-harvest). 백필 계정은 12개월, 갱신 계정은 accounts.csv 의 collected_at 이후. 공유 이력 계정 후보는 `scripts/shared_authors.py`로 운영 DB 에서 뽑는다.
 
 ## 2. 청크 만들기 → 캡션 파싱 (Sonnet 5 서브에이전트, 청크 10~13개씩)
 
@@ -34,6 +34,8 @@ python3 scripts/postprocess_chunks.py --zone $Z --round $R    # 힌트·행사�
 python3 scripts/fetch_media.py --zone $Z --round $R           # needs_media 게시물의 슬라이드·프레임
 # 에이전트에게: data/needs_media_<suffix>.json 의 게시물을 media/<code>/ 이미지로 읽어 data/parsed_media_<suffix>/<code>.json
 ```
+
+카카오 확정 전에 두 종류를 `relevant: false`(장소 비움, skip_reason 기록)로 뺀다. 해외 여행 게시물(대만, 오사카 등)은 국내 동명 지점에 잘못 붙고, 권역 밖 장소를 수십 곳 늘어놓은 전국 모음(고속도로 휴게소, 벚꽃 명소)은 엉뚱한 식당에 붙는다. 장소가 20곳 넘는 게시물과 캡션 앞부분의 해외 지명으로 골라 눈으로 확인한다.
 
 ## 4. 장소 확정 → 감사 (Opus 5, 3명) → 반영
 
