@@ -23,10 +23,10 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 
 2026-10-10 사용자 결정(data-migration 세션 기록 기준). 구글 Places 사진은 쓰지 않는다. Spring 스키마에 출처 표기 열(`photo_attribution`)이 없기 때문이다. 2026-09-29 조사(시드 장소 썸네일이 비어 있지 않아 구글 사진을 채울 이유가 없다)는 `zones/_research/client-place-fields.md` 에 있다.
 
-- Spring(RDS)으로 옮기는 장소 썸네일은 이관(data-migration)이 카카오 대표 사진으로 채운다. panel3 의 `summary.main_photo_url` 을 카카오 CDN 의 C800x400.q50 형식으로 받는데, 장소 공개 페이지의 og:image 와 같고 Spring 의 `KakaoPlaceMetaReader` 가 운영에서 받는 사진과도 같다. Spring 규칙(긴 변 640px, JPEG 품질 0.78, 긴 변 400px 미만은 버림)으로 줄여 S3 `yeogidam/place-thumbnails/{kakao_place_id}.jpg` 에 올리고 `thumbnail_source` 를 KAKAO 로 둔다. 대표 사진이 없거나 받지 못한 장소만 처음 연결된 게시물 표지(INSTAGRAM)를 쓴다.
+- Spring(RDS)으로 옮기는 장소 썸네일은 이관(data-migration)이 카카오 대표 사진으로 채운다. panel3 의 `summary.main_photo_url` 을 카카오 CDN 의 C800x400.q50 형식으로 받는데, 장소 공개 페이지의 og:image 와 같고 Spring 의 `KakaoPlaceMetaReader` 가 운영에서 받는 사진과도 같다. Spring 규칙(긴 변 640px, JPEG 품질 0.78, 긴 변 400px 미만은 버림)으로 줄여 S3 `yeogidam/prod/place-thumbnails/{kakao_place_id}.jpg` 에 올리고 `thumbnail_source` 를 KAKAO 로 둔다. 대표 사진이 없거나 받지 못한 장소만 처음 연결된 게시물 표지(INSTAGRAM)를 쓴다.
 - 표본 100곳 가운데 99곳에 대표 사진이 있었고, 시드 장소 9,279곳과 시드에 없는 실사용자 쪽 장소 520곳(모두 9,799곳)을 받는 중이다. 결과는 `data-migration/work/images/kakao.jsonl` 에 쌓이며 커밋하지 않는다.
 - 모음 게시물 장소들이 같은 표지를 공유하는 문제(부산 2,854곳, 광주 2,343곳이 2곳 이상과 같은 이미지)는 컷오버 뒤 Spring 쪽에서 풀린다. Supabase(1.1.0 앱) 쪽 표지는 그대로 둔다.
-- 결과(2026-10-10 20:08, data-migration 세션 보고): 대상 9,799곳 가운데 9,680곳의 대표 사진을 받았다(출처는 t1.kakaocdn.net 7,212곳, 네이버 블로그 2,426곳, 그 밖 42곳). 대표 사진이 없는 곳 74곳과 panel3 가 404 인 곳 45곳, 모두 119곳은 컷오버 때 처음 연결된 게시물 표지를 쓴다. 받은 9,680장은 Spring 규칙으로 줄여 S3 `yeogidam/place-thumbnails/` 에 올렸다(363MB). 게시물 표지는 시드 13,411장과 실사용자 공유 358장을 `yeogidam/instagram-thumbnails/{shortcode}.jpg` 에 올렸다(694MB, 실사용자 공유 13개는 게시물이 지워져 받지 못함). 0.7초 간격 프로세스 둘로 3시간 받는 동안 403, 429 는 없었다.
+- 결과(2026-10-10 20:08, data-migration 세션 보고): 대상 9,799곳 가운데 9,680곳의 대표 사진을 받았다(출처는 t1.kakaocdn.net 7,212곳, 네이버 블로그 2,426곳, 그 밖 42곳). 대표 사진이 없는 곳 74곳과 panel3 가 404 인 곳 45곳, 모두 119곳은 컷오버 때 처음 연결된 게시물 표지를 쓴다. 받은 9,680장은 Spring 규칙으로 줄여 S3 `yeogidam/prod/place-thumbnails/` 에 올렸다(363MB). 게시물 표지는 시드 13,411장과 실사용자 공유 358장을 `yeogidam/prod/instagram-thumbnails/{shortcode}.jpg` 에 올렸다(694MB, 실사용자 공유 13개는 게시물이 지워져 받지 못함). 0.7초 간격 프로세스 둘로 3시간 받는 동안 403, 429 는 없었다.
 - [x] 카카오에서 사라진 장소(panel3 404) 41곳을 이름과 주소로 다시 찾아 판정했다(2026-10-10, `zones/_review/kakao_404_decisions.json`). 다시 등록된 곳은 1곳(조개대표 광안본점을 같은 건물의 별관 1879065189 로 바꿈)이고, 38곳은 폐업으로 보고 연결 77개(광주 53, 부산 24)를 시드 파일에서 뺐으며 `closed_place_ids.json` 에 넣어 다음 회차부터 붙지 않게 했다. 2곳(중앙동갈비, 샤브온당 광주충장로점)은 사람 판정으로 넘겼다. 운영 DB 반영은 대기 중이고, 넣으면 장소가 다 빠지는 릴스 40개가 꺼진다(`zones/_review/DISABLED_REELS.md`).
 
 ## 4. 남은 수집
@@ -70,7 +70,7 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 ## 컷오버(Supabase → RDS)
 
 - 이관은 `woowa-prototype/data-migration/` 에서 한다. 별도 git 프로젝트이고 data-migration 세션이 맡으며, 바깥 저장소는 `.git/info/exclude` 로 이 폴더를 무시한다. 이관은 `seed/` 를 읽기만 하고, 작업 규칙은 `data-migration/CLAUDE.md` 에 있다.
-- [x] 2026-10-10 주소 거리 점검 뒤 시드 파일에 새로 붙은 장소 60곳(`zones/_review/places_added_after_photo_fetch_2.json`)의 대표 사진도 data-migration 이 받아 S3 에 올렸다. 59곳은 사진이 있고(이번에 받은 58곳과 앞서 받아 둔 1곳), 부산 뜨라레2(980091782)는 카카오에 대표 사진이 없어 컷오버 때 처음 연결된 게시물 표지를 쓴다. place-thumbnails 는 이제 9,898장이다. 네이버 확인과 사람 판정 10건을 반영해 장소가 또 생기면 그 목록만 다시 보낸다.
+- [x] 2026-10-10 주소 거리 점검 뒤 시드 파일에 새로 붙은 장소 60곳(`zones/_review/places_added_after_photo_fetch_2.json`)의 대표 사진도 data-migration 이 받아 S3 에 올렸다. 59곳은 사진이 있고(이번에 받은 58곳과 앞서 받아 둔 1곳), 부산 뜨라레2(980091782)는 카카오에 대표 사진이 없어 컷오버 때 처음 연결된 게시물 표지를 쓴다. place-thumbnails 는 이제 9,898장이다. 2026-10-10 밤 PR #329 로 S3 객체가 `yeogidam/prod/` 아래로 옮겨져 장소 사진은 `yeogidam/prod/place-thumbnails/`, 게시물 표지 13,770장은 `yeogidam/prod/instagram-thumbnails/` 에 있다. 네이버 확인과 사람 판정 10건을 반영해 장소가 또 생기면 그 목록만 다시 보낸다.
 - [ ] 컷오버 날 이관이 `zones/*/rounds/*/seed_data.json` 을 전부 다시 읽고 seed 커밋 해시와 파일별 sha256 을 남긴다. 그래서 컷오버 직전에 seed 작업 트리를 커밋해 둔다.
 - [x] 이관이 대표 사진을 받은 뒤 시드 파일에 새로 붙은 장소 165곳(`zones/_review/places_added_after_photo_fetch.json`)의 대표 사진도 받아 S3 에 올렸다(2026-10-10). 160곳은 받았고, 5곳은 카카오에 대표 사진이 없어서 컷오버 때 처음 연결된 게시물 표지를 쓰며, place-thumbnails 는 이제 9,840장이다. 사람 판정 10건을 반영해 장소가 새로 생기면 그 목록만 다시 뽑아 data-migration 에 보내고 같은 방법으로 받는다.
 - Spring 에는 시드 계정 행(reels, saved_places, reel_places 등)을 옮기지 않는다. 시드 게시물은 `source_type=SEEDED` 게시물과 media_places, places 로만 들어간다.
