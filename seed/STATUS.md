@@ -5,12 +5,12 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 | zone | 이름 | 상태 | 방식 | 계정 | 적재완료 | 대기 | 시드 릴스 | 시드 장소 | 회차 | 마지막 수집 | 마지막 적재 | 다음 갱신 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | gunja | 서울 군자역 | archived | keyword | 0 | 0 | 0 | 110 | 165 | 1 | 2026-09-02 | 2026-09-02 |  |
-| gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8543 | 4057 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
-| busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2577 | 3698 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
+| gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8510 | 4035 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
+| busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2570 | 3682 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
 | seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2182 | 1563 | 1 | 2026-10-07 | 2026-10-07 | 2026-10-14 |
-| **합계** | | | | 365 | 59 | 306 | 13,412 | 9,445 (zone 간 중복 제거) | | | | |
+| **합계** | | | | 365 | 59 | 306 | 13,372 | 9,407 (zone 간 중복 제거) | | | | |
 
-꺼 둔 시드 릴스(운영 DB 에서 분석 결과 cacheable = false, seed_data.json 에는 없음): busan 22(+DB 반영 대기 5), gwangju 56. 목록과 이유는 zones/_review/DISABLED_REELS.md.
+꺼 둔 시드 릴스(운영 DB 에서 분석 결과 cacheable = false, seed_data.json 에는 없음): busan 22(+DB 반영 대기 12), gwangju 56(+DB 반영 대기 33). 목록과 이유는 zones/_review/DISABLED_REELS.md.
 
 ## gunja (서울 군자역)
 
@@ -22,12 +22,12 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 
 | 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
 |---|---|---|---|---|---|
-| 01-shared | 광주 1차: 실사용자 공유 이력 계정 4개 | 2026-09-15 | 2026-09-15 | 1,224 | 2,090 |
-| 02-tierA | 광주 2차: tier A 13개 계정 | 2026-09-15 | 2026-09-15 | 2,742 | 1,798 |
-| 03-tierB-refresh | 광주 3차: tier B 12개 계정 + 17계정 증분 갱신 1 | 2026-09-21 | 2026-09-21 | 2,573 | 1,744 |
-| 04-gomgom | 광주 4차: gwangju__gomgom 신규 백필 + chyo.eun 증분(실패 릴스 2건 대응) | 2026-09-23 | 2026-09-23 | 258 | 246 |
+| 01-shared | 광주 1차: 실사용자 공유 이력 계정 4개 | 2026-09-15 | 2026-09-15 | 1,223 | 2,078 |
+| 02-tierA | 광주 2차: tier A 13개 계정 | 2026-09-15 | 2026-09-15 | 2,725 | 1,787 |
+| 03-tierB-refresh | 광주 3차: tier B 12개 계정 + 17계정 증분 갱신 1 | 2026-09-21 | 2026-09-21 | 2,560 | 1,738 |
+| 04-gomgom | 광주 4차: gwangju__gomgom 신규 백필 + chyo.eun 증분(실패 릴스 2건 대응) | 2026-09-23 | 2026-09-23 | 257 | 245 |
 | 05-refresh-1006 | 광주 5차: 적재 완료 29개 계정 증분 갱신(9/21~10/6), chyo.eun → chyo.eun_ 개명 반영 | 2026-10-06 | 2026-10-06 | 246 | 272 |
-| 06-tierCD | 광주 6차: tier C, D 남은 계정 12개 백필(12개월), 휴면 6개 제외 | 2026-10-06 | 2026-10-06 | 1,500 | 1,341 |
+| 06-tierCD | 광주 6차: tier C, D 남은 계정 12개 백필(12개월), 휴면 6개 제외 | 2026-10-06 | 2026-10-06 | 1,499 | 1,340 |
 
 계정: tier A 14/14, tier B 16/16, tier C 6/8, tier D 6/10 (적재완료/전체). 목록은 zones/gwangju/accounts.csv, 회차 기록은 collection-log.md.
 
@@ -35,8 +35,8 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 
 | 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
 |---|---|---|---|---|---|
-| 01-shared | 부산 1차: 실사용자 공유 이력 3개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 701 | 1,809 |
-| 02-tierA-1 | 부산 2차: tier A 팔로워 상위 6개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 1,789 | 2,650 |
+| 01-shared | 부산 1차: 실사용자 공유 이력 3개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 700 | 1,801 |
+| 02-tierA-1 | 부산 2차: tier A 팔로워 상위 6개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 1,783 | 2,640 |
 | 03-refresh-1006 | 부산 3차: 적재 완료 9개 계정 증분 갱신(9/22~10/6) | 2026-10-06 | 2026-10-06 | 87 | 197 |
 
 계정: tier A 7/53, tier B 1/42, tier C 1/51, tier D 0/41 (적재완료/전체). 목록은 zones/busan/accounts.csv, 회차 기록은 collection-log.md.
@@ -80,7 +80,7 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 - 표본 100곳 가운데 99곳에 대표 사진이 있었고, 시드 장소 9,279곳과 시드에 없는 실사용자 쪽 장소 520곳(모두 9,799곳)을 받는 중이다. 결과는 `data-migration/work/images/kakao.jsonl` 에 쌓이며 커밋하지 않는다.
 - 모음 게시물 장소들이 같은 표지를 공유하는 문제(부산 2,854곳, 광주 2,343곳이 2곳 이상과 같은 이미지)는 컷오버 뒤 Spring 쪽에서 풀린다. Supabase(1.1.0 앱) 쪽 표지는 그대로 둔다.
 - 결과(2026-10-10 20:08, data-migration 세션 보고): 대상 9,799곳 가운데 9,680곳의 대표 사진을 받았다(출처는 t1.kakaocdn.net 7,212곳, 네이버 블로그 2,426곳, 그 밖 42곳). 대표 사진이 없는 곳 74곳과 panel3 가 404 인 곳 45곳, 모두 119곳은 컷오버 때 처음 연결된 게시물 표지를 쓴다. 받은 9,680장은 Spring 규칙으로 줄여 S3 `yeogidam/place-thumbnails/` 에 올렸다(363MB). 게시물 표지는 시드 13,411장과 실사용자 공유 358장을 `yeogidam/instagram-thumbnails/{shortcode}.jpg` 에 올렸다(694MB, 실사용자 공유 13개는 게시물이 지워져 받지 못함). 0.7초 간격 프로세스 둘로 3시간 받는 동안 403, 429 는 없었다.
-- [ ] 카카오에서 사라진 장소(panel3 404): 시드 장소 41곳이 시드 연결 90개에 붙어 있다(목록 `zones/_review/kakao_404_places.json`). 하이까눌레, 카페린처럼 목록 점검에서도 상세가 나오지 않던 곳이 들어 있다. 이름과 주소로 카카오맵 웹을 다시 찾아 새 ID 로 다시 등록된 곳은 바꾸고, 폐업이면 연결을 뺀다(`scripts/apply_manual_fixes.py`).
+- [x] 카카오에서 사라진 장소(panel3 404) 41곳을 이름과 주소로 다시 찾아 판정했다(2026-10-10, `zones/_review/kakao_404_decisions.json`). 다시 등록된 곳은 1곳(조개대표 광안본점을 같은 건물의 별관 1879065189 로 바꿈)이고, 38곳은 폐업으로 보고 연결 77개(광주 53, 부산 24)를 시드 파일에서 뺐으며 `closed_place_ids.json` 에 넣어 다음 회차부터 붙지 않게 했다. 2곳(중앙동갈비, 샤브온당 광주충장로점)은 사람 판정으로 넘겼다. 운영 DB 반영은 대기 중이고, 넣으면 장소가 다 빠지는 릴스 40개가 꺼진다(`zones/_review/DISABLED_REELS.md`).
 
 ## 4. 남은 수집
 
@@ -108,11 +108,12 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
   3. `node scripts/add_place_links.mjs --zone busan --changes listaudit_add_changes.json --places listaudit_new_places.json --log listaudit_add_fix_log.json`
   3-1. 위치 태그 점검(부산): `node scripts/fix_place_links.mjs --zone busan --changes tagcheck_changes.json --places tagcheck_new_places.json --log tagcheck_fix_log.json`
   3-2. 못 찾은 이름 다시 찾기(광주, 부산, 서울): `node scripts/add_place_links.mjs --zone <zone> --changes unres_add_changes.json --places unres_new_places.json --log unres_add_fix_log.json`
+  3-3. 카카오에서 사라진 장소(광주, 부산): `node scripts/fix_place_links.mjs --zone <zone> --changes kakao404_changes.json --places kakao404_new_places.json --log kakao404_fix_log.json`
   4. 새 장소 썸네일(Supabase 1.1.0 앱용, 이관은 Supabase Storage 를 쓰지 않는다): `node scripts/fill_place_thumbs.mjs --zone <zone> --ids <새 장소 카카오 ID>`(이제 릴스 썸네일 주소를 같이 쓴다).
   5. 썸네일 복사본 정리(Supabase 1.1.0 앱용): `node scripts/dedup_place_thumbs.mjs --dry-run` 을 보고 `node scripts/dedup_place_thumbs.mjs`(약 0.71GB 줄어든다).
   6. RUNBOOK 의 검증 SQL 과 cacheable 점검(장소 없는 재사용 캐시 0, 장소 있는 꺼진 캐시는 파이프라인 캐시가 있는 2건뿐), 그리고 `python3 scripts/disabled_reels.py` 로 꺼 둔 릴스 목록을 다시 뽑는다(대기 5건이 꺼진다).
 - [x] 격자형 목록 이미지의 OCR 칸 어긋남: 부산 OCR 목록 게시물 135개를 이미지로 다시 읽어 바꾸기 21, 빼기 30, 덧붙이기 388 을 시드 파일에 반영했고(운영 DB 대기), PARSE_GUIDE 8번과 RUNBOOK 3단계에 칸 위치로 짝짓는 규칙을 넣었다(2026-10-10).
-- [ ] 옛 이름 키 지역 어긋남 점검(2026-10-10)에서 카카오맵 웹과 이미지로도 정하지 못한 8건(광주 4, 부산 4)을 사람이 판정한다. 모두 가게 인스타그램 공지나 미쉐린, 블루리본 같은 바깥 정보가 필요하다. 목록과 다시 반영하는 방법은 `zones/_review/HUMAN_REVIEW.md`.
+- [ ] 옛 이름 키 지역 어긋남 점검(2026-10-10)에서 카카오맵 웹과 이미지로도 정하지 못한 10건(광주 6, 부산 4)을 사람이 판정한다. 모두 가게 인스타그램 공지나 미쉐린, 블루리본 같은 바깥 정보가 필요하다. 목록과 다시 반영하는 방법은 `zones/_review/HUMAN_REVIEW.md`.
 
 ## 컷오버(Supabase → RDS)
 
