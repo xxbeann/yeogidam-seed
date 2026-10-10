@@ -70,7 +70,7 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 ## 컷오버(Supabase → RDS)
 
 - 이관은 `woowa-prototype/data-migration/` 에서 한다. 별도 git 프로젝트이고 data-migration 세션이 맡으며, 바깥 저장소는 `.git/info/exclude` 로 이 폴더를 무시한다. 이관은 `seed/` 를 읽기만 하고, 작업 규칙은 `data-migration/CLAUDE.md` 에 있다.
-- [ ] 2026-10-10 주소 거리 점검 뒤 시드 파일에 새로 붙은 장소 60곳(`zones/_review/places_added_after_photo_fetch_2.json`)의 대표 사진을 data-migration 이 받아 S3 에 올린다(요청함). 네이버 확인과 사람 판정 10건을 반영해 장소가 또 생기면 그 목록만 다시 보낸다.
+- [x] 2026-10-10 주소 거리 점검 뒤 시드 파일에 새로 붙은 장소 60곳(`zones/_review/places_added_after_photo_fetch_2.json`)의 대표 사진도 data-migration 이 받아 S3 에 올렸다. 59곳은 사진이 있고(이번에 받은 58곳과 앞서 받아 둔 1곳), 부산 뜨라레2(980091782)는 카카오에 대표 사진이 없어 컷오버 때 처음 연결된 게시물 표지를 쓴다. place-thumbnails 는 이제 9,898장이다. 네이버 확인과 사람 판정 10건을 반영해 장소가 또 생기면 그 목록만 다시 보낸다.
 - [ ] 컷오버 날 이관이 `zones/*/rounds/*/seed_data.json` 을 전부 다시 읽고 seed 커밋 해시와 파일별 sha256 을 남긴다. 그래서 컷오버 직전에 seed 작업 트리를 커밋해 둔다.
 - [x] 이관이 대표 사진을 받은 뒤 시드 파일에 새로 붙은 장소 165곳(`zones/_review/places_added_after_photo_fetch.json`)의 대표 사진도 받아 S3 에 올렸다(2026-10-10). 160곳은 받았고, 5곳은 카카오에 대표 사진이 없어서 컷오버 때 처음 연결된 게시물 표지를 쓰며, place-thumbnails 는 이제 9,840장이다. 사람 판정 10건을 반영해 장소가 새로 생기면 그 목록만 다시 뽑아 data-migration 에 보내고 같은 방법으로 받는다.
 - Spring 에는 시드 계정 행(reels, saved_places, reel_places 등)을 옮기지 않는다. 시드 게시물은 `source_type=SEEDED` 게시물과 media_places, places 로만 들어간다.
