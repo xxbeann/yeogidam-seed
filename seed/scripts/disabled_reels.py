@@ -115,7 +115,7 @@ cats = sorted({(s, c) for s, c, _ in cnt}, key=lambda x: (x[0] != "꺼 둠", -su
 def cell(t): return (t or "").replace("|", "/").replace("\n", " ")
 md = [f"# 꺼 둔 시드 릴스 ({datetime.date.today()} 기준)", "",
       "운영 DB 에서 시드 릴스의 미리 분석해 둔 결과(`reel_extractions`)를 `cacheable = false` 로 꺼 둔 릴스 목록이다. 지점을 바로잡다가 붙은 장소가 하나도 남지 않은 릴스를 꺼서, 사용자가 공유하면 \"장소 없음\"을 바로 보여 주지 않고 앱이 처음부터 분석하게 했다. 릴스 기록, 썸네일, 분석 결과 행은 지우지 않았다.",
-      "", "- 시드 파일(`seed_data.json`)은 장소가 없는 릴스를 빼므로 이 목록의 릴스는 시드 파일에 없다. `seed_data.json` 만 읽는 이관에는 보이지 않으니, 이관에서 이 릴스를 어떻게 다룰지는 이 목록으로 정한다.",
+      "", "- 시드 파일(`seed_data.json`)은 장소가 없는 릴스를 빼므로 이 목록의 릴스는 시드 파일에 없다. Supabase 에서 RDS 로 옮기는 이관은 이 릴스를 옮기지 않는다(2026-10-10 결정, SEEDED 게시물은 장소가 있어야 한다). 컷오버 뒤 누가 공유하면 Spring 파이프라인이 새로 분석한다.",
       "- 다시 켜기: 맞는 장소를 찾으면 `scripts/add_place_links.mjs` 로 연결을 붙인다. 정정으로 꺼 둔 결과는 이때 다시 켜진다. 같은 게시물에 재사용 중인 다른 분석 결과가 있으면 유일 인덱스(`reel_extractions_active_cache_key`) 때문에 켤 수 없다.",
       "- 다시 뽑기: 릴스를 끄거나 켠 뒤 `python3 scripts/disabled_reels.py`. 운영 DB 를 읽을 수 없으면 `disabled_reels_db.json` 스냅샷을 쓴다.",
       f"- 이번 목록의 운영 DB 기준: {source}. \"DB 반영 대기\"는 시드 파일에서는 장소가 다 빠졌지만 Supabase 가 막혀 운영 DB 에 아직 넣지 못한 변경으로, 넣으면 꺼진다.",
