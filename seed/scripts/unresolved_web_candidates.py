@@ -1,6 +1,8 @@
 """적재한 게시물에서 파싱은 했지만 카카오 장소를 정하지 못한 가게 이름을 카카오맵 웹으로 다시 찾는다(빠진 가게 되살리기).
 처음 확정은 카카오 검색 API 로만 찾아서 새 가게, 글자 인식 오타, 긴 이름, 지점명이 붙은 이름을 많이 놓쳤다.
 검색어: 이름 + 지역, 이름, 지점명과 일반어를 뗀 이름, 캡션 주소의 도로명과 번지, 동과 지번. 음식점 분류만 후보로 받는다.
+이름 비교와 검색어는 이름에 붙은 지역 낱말(정읍, 첨단, 해운대 같은)을 뗀 꼴도 쓴다. 처음에는 "허브원 정읍"이 "허브원"과 겹치지 않는다고 봐서
+광주 50개, 부산 72개 이름 묶음을 판정에서 빠뜨렸다(2026-10-10, unres2_batch_NN.json 으로 다시 판정).
 바로 정하는 경우: 이름(지점명을 뗀 이름)이 같은 음식점 후보가 캡션의 도로명과 번지 또는 지번까지 같을 때만. 나머지 이름 겹치는 후보가 있는 묶음은
 서브에이전트가 판정한다(unres_batch_NN.json → unres_decisions_NN.json).
 사용: python3 scripts/unresolved_web_candidates.py --zone gwangju → data/region_audit/unres_candidates.json, unres_auto.json, unres_batch_NN.json
@@ -8,20 +10,25 @@
 import json, glob, re, math, collections
 from zonelib import ctx_from_args, place_key
 from kakaomap_web import search
+from addrlib import CITIES
 ctx, a = ctx_from_args(need_round=False)
 AUD = ctx.data / "region_audit"; AUD.mkdir(exist_ok=True)
 STREET = re.compile(r"([가-힣A-Za-z0-9]+(?:로|길))\s*(\d+(?:-\d+)?)")
 LOT = re.compile(r"([가-힣0-9]+(?:동|가|리|읍|면))\s+(산?\d+(?:-\d+)?)")
 GENERIC = {"식당", "맛집", "카페", "본점", "직영점", "분점", "본관", "신관", "점"}
+AREA = CITIES | set(ctx.zone.get("area_terms") or []) | set(ctx.zone.get("region_terms") or []) | {"광주", "부산", "서울"}
+def strip_area(name):   # "허브원 정읍", "첨단 쿠우쿠우" 처럼 이름에 붙은 지역 낱말을 뗀다(다 지역 낱말이면 그대로 둔다)
+    toks = [t for t in (name or "").split() if not (t in AREA or (len(t) >= 3 and t[:-1] in AREA and t[-1] in "시군구동"))]
+    return " ".join(toks) or name
 BRANCH = re.compile(r"(본점|직영점|[가-힣A-Za-z0-9]+점)$")
 def norm(s): return re.sub(r"[^가-힣a-z0-9]", "", (s or "").lower())
-def core(name):
-    toks = [t for t in (name or "").split() if t not in GENERIC]
+def core(name):   # 지역 낱말, 일반어, 지점명을 뗀 가게 이름
+    toks = [t for t in strip_area(name).split() if t not in GENERIC]
     if len(toks) > 1 and BRANCH.search(toks[-1]): toks = toks[:-1]
     c = norm(" ".join(toks))
     return BRANCH.sub("", c) if len(toks) == 1 and len(BRANCH.sub("", c)) >= 2 else c
 def variants(name):
-    out = [name]
+    out = [name] + ([strip_area(name)] if strip_area(name) != name else [])
     toks = [t for t in name.split() if t not in GENERIC]
     if len(toks) > 1 and BRANCH.search(toks[-1]): out.append(" ".join(toks[:-1]))
     if len(toks) > 1: out += [t for t in toks if len(t) >= 2 and not BRANCH.search(t)][:2]

@@ -1,0 +1,486 @@
+{
+ "note": "2026-10-10 주소 거리 점검, 놓친 이름 다시 판정, 골든셋 정정 2건, 정가네 정정으로 시드 파일에 새로 붙은 장소. data-migration 이 대표 사진(165곳) 을 받은 뒤의 seed 커밋 9b228b8 과 비교했다.",
+ "count": 60,
+ "places": [
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "10060257",
+   "name": "영흥루",
+   "road_address": "전북특별자치도 정읍시 서부산업도로 308",
+   "address": "전북특별자치도 정읍시 연지동 343-42",
+   "category": "음식점 > 중식 > 중국요리"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "10440814",
+   "name": "사랑채",
+   "road_address": "경상남도 고성군 개천면 연화산1로 625",
+   "address": "경남 고성군 개천면 북평리 511-7",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "10934939",
+   "name": "한우촌 상무본점",
+   "road_address": "전남광주통합특별시 서구 쌍촌로36번길 11-2",
+   "address": "전남광주통합특별시 서구 쌍촌동 401-7",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "1147387317",
+   "name": "천원국시 양동전통시장",
+   "road_address": "전남광주통합특별시 서구 구성로33번길 3",
+   "address": "전남광주통합특별시 서구 양동 245-18",
+   "category": "음식점 > 한식 > 국수"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "1180678949",
+   "name": "79대포 광주화정점",
+   "road_address": "전남광주통합특별시 서구 군분로147번길 12",
+   "address": "전남광주통합특별시 서구 화정동 1526",
+   "category": "음식점 > 술집 > 실내포장마차"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "121776673",
+   "name": "한우촌",
+   "road_address": "전남광주통합특별시 서구 군분로 180",
+   "address": "전남광주통합특별시 서구 농성동 667-11",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "1219066769",
+   "name": "온클라우드나인 첨단점",
+   "road_address": "전남광주통합특별시 광산구 임방울대로800번길 71",
+   "address": "전남광주통합특별시 광산구 월계동 892-8",
+   "category": "음식점 > 카페"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "1250033002",
+   "name": "케주베이커리 전대상대점",
+   "road_address": "전남광주통합특별시 북구 설죽로214번길 123",
+   "address": "전남광주통합특별시 북구 용봉동 375-1",
+   "category": "음식점 > 카페 > 테마카페"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "1287598657",
+   "name": "봉선골",
+   "road_address": "전남광주통합특별시 남구 봉선로133번길 21",
+   "address": "전남광주통합특별시 남구 봉선동 478-2",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "1304385389",
+   "name": "해마루 계절음식전문",
+   "road_address": "전남광주통합특별시 남구 금당로 12-1",
+   "address": "전남광주통합특별시 남구 진월동 411-8",
+   "category": "음식점 > 한식 > 해물,생선"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "1386003428",
+   "name": "짹짹커피",
+   "road_address": "경상남도 거제시 거제중앙로8길 8",
+   "address": "경남 거제시 고현동 374",
+   "category": "음식점 > 카페"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "1390834442",
+   "name": "딱이네포차",
+   "road_address": "전남광주통합특별시 광산구 첨단강변로99번길 51",
+   "address": "전남광주통합특별시 광산구 쌍암동 694-114",
+   "category": "음식점 > 술집 > 실내포장마차"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "1511580204",
+   "name": "나루터",
+   "road_address": "부산광역시 영도구 감지해변길 81",
+   "address": "부산 영도구 동삼동 산 19-1",
+   "category": "음식점 > 한식 > 해물,생선"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "151319659",
+   "name": "어부",
+   "road_address": "부산광역시 동구 영초윗길 25",
+   "address": "부산 동구 초량동 974-4",
+   "category": "음식점 > 술집"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "155670769",
+   "name": "황금회포차광주 쌍촌점",
+   "road_address": "전남광주통합특별시 서구 상무오월로29번길 18",
+   "address": "전남광주통합특별시 서구 쌍촌동 1285-17",
+   "category": "음식점 > 술집"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "1637018375",
+   "name": "카페마리솔",
+   "road_address": "부산광역시 기장군 일광읍 일광로 290",
+   "address": "부산 기장군 일광읍 이천리 162-1",
+   "category": "음식점 > 카페 > 테마카페"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "1652945339",
+   "name": "민정한우국밥",
+   "road_address": "부산광역시 연제구 연제로42번길 39",
+   "address": "부산 연제구 연산동 1445-2",
+   "category": "음식점 > 한식 > 국밥"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "17079070",
+   "name": "오복식당",
+   "road_address": "부산광역시 중구 자갈치로23번길 6",
+   "address": "부산 중구 남포동6가 32",
+   "category": "음식점 > 한식 > 해물,생선"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "1725550801",
+   "name": "꼬들대패 광주양산점",
+   "road_address": "전남광주통합특별시 북구 양산택지로 30",
+   "address": "전남광주통합특별시 북구 양산동 1020",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "1729403732",
+   "name": "연산정",
+   "road_address": "부산광역시 연제구 연제로8번길 54",
+   "address": "부산 연제구 연산동 1607-6",
+   "category": "음식점 > 한식"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "1734705501",
+   "name": "파평옥 본점",
+   "road_address": "경상남도 거제시 아주1로 31",
+   "address": "경남 거제시 아주동 1693-21",
+   "category": "음식점 > 한식"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "1737630432",
+   "name": "무무도",
+   "road_address": "경상남도 양산시 탑골길 171",
+   "address": "경남 양산시 용당동 132-36",
+   "category": "음식점 > 카페"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "1785478263",
+   "name": "김해마포숯불갈비",
+   "road_address": "경상남도 양산시 물금읍 화합11길 32",
+   "address": "경남 양산시 물금읍 범어리 2688-8",
+   "category": "음식점 > 한식"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "1811984474",
+   "name": "베이커리와이 일광점",
+   "road_address": "부산광역시 기장군 일광읍 해빛3로 109",
+   "address": "부산 기장군 일광읍 삼성리 747-38",
+   "category": "음식점 > 간식 > 제과,베이커리"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "1836246902",
+   "name": "끌레",
+   "road_address": "부산광역시 기장군 기장읍 동암해안길 5",
+   "address": "부산 기장군 기장읍 시랑리 175-8",
+   "category": "음식점 > 양식 > 이탈리안"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "1870995031",
+   "name": "명성뒷고기 연산점",
+   "road_address": "부산광역시 연제구 중앙대로1038번길 70",
+   "address": "부산 연제구 연산동 1638-20",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "1880061906",
+   "name": "영도간판없는식당",
+   "road_address": "부산광역시 영도구 대교로2번길 46",
+   "address": "부산 영도구 봉래동3가 160",
+   "category": "음식점 > 한식 > 찌개,전골"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "2006315543",
+   "name": "정식당 부산정관본점",
+   "road_address": "부산광역시 기장군 정관읍 용수로 83",
+   "address": "부산 기장군 정관읍 용수리 636-9",
+   "category": "음식점 > 한식"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "2008674958",
+   "name": "주도락 부산동래점",
+   "road_address": "부산광역시 동래구 명륜로139번길 45",
+   "address": "부산 동래구 명륜동 551-23",
+   "category": "음식점 > 술집 > 호프,요리주점"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "2023502411",
+   "name": "골목갈비집 초량점",
+   "road_address": "부산광역시 동구 중앙대로221번길 30",
+   "address": "부산 동구 초량동 411-12",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "2030883520",
+   "name": "오소루프탑",
+   "road_address": "전남광주통합특별시 광산구 풍영철길로 12",
+   "address": "전남광주통합특별시 광산구 우산동 1363-10",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "seoul",
+   "kakao_place_id": "20328442",
+   "name": "박천순대국 장기점",
+   "road_address": "경기도 김포시 김포한강1로78번길 61-39",
+   "address": "경기 김포시 장기동 1496",
+   "category": "음식점 > 한식 > 순대"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "21359242",
+   "name": "정가네한식뷔페",
+   "road_address": "전남광주통합특별시 서구 군분2로 54",
+   "address": "전남광주통합특별시 서구 화정동 12-17",
+   "category": "음식점 > 뷔페 > 한식뷔페"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "21360849",
+   "name": "상짱",
+   "road_address": "부산광역시 중구 해관로 59-1",
+   "address": "부산 중구 중앙동4가 36-1",
+   "category": "음식점 > 일식 > 일식집"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "2142484453",
+   "name": "싸다아구찜탕",
+   "road_address": "전남광주통합특별시 서구 금부로95번길 18",
+   "address": "전남광주통합특별시 서구 쌍촌동 1254-12",
+   "category": "음식점 > 한식 > 해물,생선"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "23120813",
+   "name": "한우스지집",
+   "road_address": "부산광역시 사상구 사상로238번길 11",
+   "address": "부산 사상구 괘법동 767-9",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "24847973",
+   "name": "백족발 본점",
+   "road_address": "전남광주통합특별시 광산구 왕버들로252번길 33",
+   "address": "전남광주통합특별시 광산구 신창동 1256-1",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "25812093",
+   "name": "해운대맛집 하숙집 본점 부산애견동반식당",
+   "road_address": "부산광역시 해운대구 센텀중앙로 90",
+   "address": "부산 해운대구 재송동 1212",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "26577056",
+   "name": "소바집 본점",
+   "road_address": "전남광주통합특별시 담양군 담양읍 객사2길 11-24",
+   "address": "전남광주통합특별시 담양군 담양읍 객사리 산 206-2",
+   "category": "음식점 > 일식"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "293590699",
+   "name": "돼지전설 연제직영점",
+   "road_address": "전남광주통합특별시 북구 양일로 67",
+   "address": "전남광주통합특별시 북구 양산동 660-17",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "449078539",
+   "name": "모든날",
+   "road_address": "전남광주통합특별시 동구 서남로 28",
+   "address": "전남광주통합특별시 동구 서석동 23-4",
+   "category": "음식점"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "457198295",
+   "name": "하도가",
+   "road_address": "전남광주통합특별시 광산구 장덕로95번길 16",
+   "address": "전남광주통합특별시 광산구 장덕동 1105",
+   "category": "음식점 > 한식"
+  },
+  {
+   "zone": "seoul",
+   "kakao_place_id": "465922451",
+   "name": "화덕으로간 고등어반상 여의도점",
+   "road_address": "서울특별시 영등포구 국제금융로 86",
+   "address": "서울 영등포구 여의도동 43-4",
+   "category": "음식점"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "502409623",
+   "name": "회포 동평사거리점",
+   "road_address": "부산광역시 부산진구 동평로66번길 8",
+   "address": "부산 부산진구 당감동 362-20",
+   "category": "음식점 > 한식 > 해물,생선"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "529848786",
+   "name": "숯불에구이구이",
+   "road_address": "전남광주통합특별시 북구 대자실로 14-1",
+   "address": "전남광주통합특별시 북구 운암동 944-1",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "563745887",
+   "name": "황솔촌 운암점",
+   "road_address": "전남광주통합특별시 북구 북문대로 167",
+   "address": "전남광주통합특별시 북구 운암동 1059-4",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "62775644",
+   "name": "골목살",
+   "road_address": "부산광역시 사하구 윤공단로 74-1",
+   "address": "부산 사하구 다대동 938-11",
+   "category": "음식점 > 한식 > 육류,고기"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "661160282",
+   "name": "두꺼비오뎅 초량점",
+   "road_address": "부산광역시 동구 중앙대로251번길 28",
+   "address": "부산 동구 초량동 143-14",
+   "category": "음식점 > 술집 > 오뎅바"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "666864681",
+   "name": "다복향마라탕 동강대점",
+   "road_address": "전남광주통합특별시 북구 서양로 157",
+   "address": "전남광주통합특별시 북구 우산동 353-1",
+   "category": "음식점 > 중식 > 중국요리"
+  },
+  {
+   "zone": "seoul",
+   "kakao_place_id": "670467729",
+   "name": "불맛전문관사부간짬뽕 신림본점",
+   "road_address": "서울특별시 관악구 남부순환로 1629",
+   "address": "서울 관악구 신림동 1422-15",
+   "category": "음식점 > 중식 > 중국요리"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "680866775",
+   "name": "마카나이 일곡점",
+   "road_address": "전남광주통합특별시 북구 설죽로 517-6",
+   "address": "전남광주통합특별시 북구 일곡동 847-5",
+   "category": "음식점 > 일식"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "692435190",
+   "name": "이주막 첨단점",
+   "road_address": "전남광주통합특별시 광산구 임방울대로800번길 48",
+   "address": "전남광주통합특별시 광산구 월계동 887-5",
+   "category": "음식점"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "717317660",
+   "name": "도란도란부산",
+   "road_address": "부산광역시 부산진구 전포대로209번길 39-8",
+   "address": "부산 부산진구 전포동 683-15",
+   "category": "음식점 > 카페"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "720520938",
+   "name": "구디스파이",
+   "road_address": "전남광주통합특별시 순천시 금옥길 30",
+   "address": "전남광주통합특별시 순천시 금곡동 188-28",
+   "category": "음식점 > 카페 > 커피전문점"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "811516622",
+   "name": "마당",
+   "road_address": "전남광주통합특별시 북구 용봉택지로 51",
+   "address": "전남광주통합특별시 북구 용봉동 739-9",
+   "category": "음식점 > 카페"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "8190288",
+   "name": "개미집 본점",
+   "road_address": "부산광역시 중구 중구로30번길 21-1",
+   "address": "부산 중구 신창동2가 17-1",
+   "category": "음식점 > 한식 > 해물,생선"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "9425354",
+   "name": "짜짜루",
+   "road_address": "전북특별자치도 고창군 해리면 해리중앙로 64-2",
+   "address": "전북특별자치도 고창군 해리면 하련리 127",
+   "category": "음식점 > 중식 > 중국요리"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "94379387",
+   "name": "합천식당",
+   "road_address": "부산광역시 연제구 고분로 9",
+   "address": "부산 연제구 연산동 730-7",
+   "category": "음식점 > 한식"
+  },
+  {
+   "zone": "gwangju",
+   "kakao_place_id": "954791956",
+   "name": "소문난대왕짬뽕",
+   "road_address": "전남광주통합특별시 광산구 첨단중앙로182번길 22",
+   "address": "전남광주통합특별시 광산구 쌍암동 654-19",
+   "category": "음식점 > 중식 > 중국요리"
+  },
+  {
+   "zone": "busan",
+   "kakao_place_id": "980091782",
+   "name": "뜨라레2",
+   "road_address": "부산광역시 수영구 수영로610번길 9",
+   "address": "부산 수영구 광안동 120-166",
+   "category": "음식점 > 간식 > 제과,베이커리"
+  }
+ ]
+}

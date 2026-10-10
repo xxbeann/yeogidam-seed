@@ -1,11 +1,13 @@
 """seed_data.json 조립 → rounds/<round>/ 에 seed_data.json, reels.csv, places.csv, reel_places.csv, REVIEW_recommended.md
 사용: python3 scripts/build_seed.py --zone gwangju --round 04-tierC [--all-categories]
 규칙: 확정(picked) 장소만, 장소 0곳인 게시물 제외, zone.json 의 food_only 가 true 면 카카오 카테고리 "음식점" 만(--all-categories 로 해제).
+확정 결과에 by_address(같은 이름 키를 주소마다 따로 정한 것)가 있으면 게시물 캡션 주소에 맞는 것을 쓴다.
 썸네일: cover.jpg 우선. description 은 파이프라인의 og:description 형식으로 조립.
 검토 권장 목록은 data/reviewed_place_ids.json 에 있는 ID 를 자동 제외한다.
 """
 import json, csv, datetime, re
 from zonelib import ctx_from_args, place_key
+from addrlib import pick_for
 def extra(ap): ap.add_argument("--all-categories", action="store_true")
 ctx, a = ctx_from_args(extra)
 FOOD_ONLY = ctx.zone.get("food_only", True) and not a.all_categories
@@ -31,7 +33,7 @@ for sc, pls in merged.items():
     if not p: continue
     ids = []
     for pl in pls:
-        r = resolved.get(place_key(pl["search_name"], pl.get("region"))); pk = r and r.get("picked")
+        r = resolved.get(place_key(pl["search_name"], pl.get("region"))); pk = pick_for(r, pl.get("address_raw"))   # 주소가 다른 게시물끼리 나눠 정한 결과가 있으면 이 게시물 주소 것
         if not pk: continue
         if FOOD_ONLY and not (pk.get("category") or "").startswith("음식점"): continue
         kid = pk["kakao_place_id"]

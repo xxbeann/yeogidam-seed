@@ -55,8 +55,10 @@ KAKAO_REST_API_KEY=$KAKAO_REST_API_KEY python3 scripts/apply_audit.py --zone $Z 
 - 유일 후보와 주소 반경 후보도 이름(지점명을 뗀 이름)이 겹쳐야 고른다. 반경 검색은 정확도순으로 받는다(거리순은 같은 건물의 다른 가게가 앞에 온다).
 - 같은 이름 지점이 여럿인데 주소나 지역 단서로 하나를 못 고르면 가장 가까운 곳을 고르지 않고 미확정(`multi:`)으로 둔다. 김금자숯불갈비 동림점과 양산점처럼 같은 구 안의 다른 지점이 붙는 오류가 여기서 생겼다.
 - 검색 API 로 못 찾은 이름과 `multi:` 미확정은 카카오맵 웹으로 다시 찾는다(검색 API 에 없는 새 가게가 많다). `kakao_resolve.py` 가 이 단계까지 하고(method 가 `web:address` 나 `web:region_unique`), 그래도 남은 미확정은 감사에서 본다.
-- 확정 규칙을 고치면 `python3 scripts/resolve_regression.py` 로 예전에 틀렸던 사례(미술공방, 공장, 산마루, 김금자숯불갈비, 여백 등)가 맞게 나오는지 확인한다.
-- 이미 적재한 게시물의 못 찾은 이름은 `python3 scripts/unresolved_web_candidates.py --zone $Z` 로 훑는다(바로 정할 것은 unres_auto, 판정할 것은 unres_batch_NN).
+- 캡션에 주소가 있으면 이름으로 고르는 단계(권역 유일, 도시 반경, 웹 지역 유일)는 그 주소에서 500m(zone.json `address_guard_m`) 안의 후보만 받고, 멀면 미확정(`far:`)으로 둔다. 광주 북구 하서로 372 의 명품한우 게시물에 해남의 대동명품한우가 붙은 일이 여기서 생겼다.
+- 같은 이름 키에 서로 500m 넘게 떨어진 주소가 섞여 있으면 주소마다 따로 정해 `by_address` 에 두고, build_seed 가 게시물 주소에 맞는 것을 쓴다. 송정역 게시물 주소로 고른 모토이시 송정점이 수완지구 게시물 4개에도 붙은 일이 여기서 생겼다.
+- 확정 규칙을 고치면 `python3 scripts/resolve_regression.py` 로 예전에 틀렸던 사례(미술공방, 공장, 산마루, 김금자숯불갈비, 여백, 명품한우, 모토이시 등)가 맞게 나오는지 확인한다.
+- 이미 적재한 게시물의 못 찾은 이름은 `python3 scripts/unresolved_web_candidates.py --zone $Z` 로 훑는다(바로 정할 것은 unres_auto, 판정할 것은 unres_batch_NN). 이름에 붙은 지역 낱말("허브원 정읍", "첨단 쿠우쿠우")은 떼고 비교한다.
 
 ## 5. 조립 → 사용자 검토
 
@@ -69,6 +71,7 @@ python3 scripts/mark_reviewed.py --zone $Z --round $R         # 검토 완료 ID
 
 적재 전 점검(2026-10-10 추가). 아래에서 걸린 것은 감사처럼 판정해 `kakao_resolved.json` 이나 회차 파일에 반영한 뒤 build_seed 를 다시 돌린다.
 - 위치 태그 거리: `python3 scripts/location_tag_check.py --zone $Z` 가 가게 이름이 담긴 인스타 위치 태그와 300m 넘게 떨어진 연결을 뽑는다(같은 구 안의 다른 지점, 캡션에 주소가 없는 게시물을 잡는다).
+- 캡션 주소 거리: `KAKAO_REST_API_KEY=... python3 scripts/addr_distance_check.py --zone $Z` 가 캡션 주소(도로명과 번지, 없으면 동과 지번)를 좌표로 바꿔 붙은 장소와 300m 넘게 떨어졌거나 주소 좌표를 못 구한 연결을 뽑고, 캡션 주소 근처의 카카오맵 웹 후보를 붙인다(addrcheck_batch_NN). 판정(addrcheck_review_NN, keep, replace, drop, naver)은 `python3 scripts/review_to_fixes.py --zone $Z --name addrcheck` 로 정정 목록을 만들고 `apply_manual_fixes.py --spec addrcheck_fixes.json` 으로 넣는다. keep 으로 둔 연결은 다음 점검에서 다시 뽑지 않는다. 2026-10-10 첫 점검에서 광주 132, 부산 82, 서울 20 묶음이 걸렸다.
 - 목록 게시물 칸 수: 캡션의 "N곳"이나 번호 수, 이미지 칸 수보다 붙은 장소가 크게 적은 게시물은 이미지로 다시 읽는다.
 - 표본 원본 대조: 회차마다 무작위 20개를 캡션, 이미지, 위치 태그와 대조해 틀리게 붙은 장소와 빠진 장소를 세고 collection-log 에 비율을 남긴다(골든셋 검증 방식, 2026-10-10 광주 40건에서 12건이 틀렸다).
 

@@ -4,30 +4,30 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 
 | zone | 이름 | 상태 | 방식 | 계정 | 적재완료 | 대기 | 시드 릴스 | 시드 장소 | 회차 | 마지막 수집 | 마지막 적재 | 다음 갱신 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| gunja | 서울 군자역 | archived | keyword | 0 | 0 | 0 | 110 | 165 | 1 | 2026-09-02 | 2026-09-02 |  |
-| gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8510 | 4035 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
-| busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2570 | 3682 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
-| seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2182 | 1563 | 1 | 2026-10-07 | 2026-10-07 | 2026-10-14 |
-| **합계** | | | | 365 | 59 | 306 | 13,372 | 9,407 (zone 간 중복 제거) | | | | |
+| gunja | 서울 군자역 | archived | keyword | 0 | 0 | 0 | 110 | 160 | 1 | 2026-09-02 | 2026-09-02 |  |
+| gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8498 | 4048 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
+| busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2566 | 3701 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
+| seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2178 | 1562 | 1 | 2026-10-07 | 2026-10-07 | 2026-10-14 |
+| **합계** | | | | 365 | 59 | 306 | 13,352 | 9,433 (zone 간 중복 제거) | | | | |
 
-꺼 둔 시드 릴스(운영 DB 에서 분석 결과 cacheable = false, seed_data.json 에는 없음): busan 22(+DB 반영 대기 12), gwangju 56(+DB 반영 대기 33). 목록과 이유는 zones/_review/DISABLED_REELS.md.
+꺼 둔 시드 릴스(운영 DB 에서 분석 결과 cacheable = false, seed_data.json 에는 없음): busan 22(+DB 반영 대기 16), gwangju 56(+DB 반영 대기 45), seoul 0(+DB 반영 대기 4). 목록과 이유는 zones/_review/DISABLED_REELS.md.
 
 ## gunja (서울 군자역)
 
 | 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
 |---|---|---|---|---|---|
-| 01-keyword | 군자역 1차: 키워드 4개 검색 | 2026-09-02 | 2026-09-02 | 110 | 165 |
+| 01-keyword | 군자역 1차: 키워드 4개 검색 | 2026-09-02 | 2026-09-02 | 110 | 160 |
 
 ## gwangju (광주·전남)
 
 | 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
 |---|---|---|---|---|---|
-| 01-shared | 광주 1차: 실사용자 공유 이력 계정 4개 | 2026-09-15 | 2026-09-15 | 1,223 | 2,078 |
-| 02-tierA | 광주 2차: tier A 13개 계정 | 2026-09-15 | 2026-09-15 | 2,725 | 1,787 |
-| 03-tierB-refresh | 광주 3차: tier B 12개 계정 + 17계정 증분 갱신 1 | 2026-09-21 | 2026-09-21 | 2,560 | 1,738 |
+| 01-shared | 광주 1차: 실사용자 공유 이력 계정 4개 | 2026-09-15 | 2026-09-15 | 1,219 | 2,081 |
+| 02-tierA | 광주 2차: tier A 13개 계정 | 2026-09-15 | 2026-09-15 | 2,717 | 1,790 |
+| 03-tierB-refresh | 광주 3차: tier B 12개 계정 + 17계정 증분 갱신 1 | 2026-09-21 | 2026-09-21 | 2,560 | 1,751 |
 | 04-gomgom | 광주 4차: gwangju__gomgom 신규 백필 + chyo.eun 증분(실패 릴스 2건 대응) | 2026-09-23 | 2026-09-23 | 257 | 245 |
 | 05-refresh-1006 | 광주 5차: 적재 완료 29개 계정 증분 갱신(9/21~10/6), chyo.eun → chyo.eun_ 개명 반영 | 2026-10-06 | 2026-10-06 | 246 | 272 |
-| 06-tierCD | 광주 6차: tier C, D 남은 계정 12개 백필(12개월), 휴면 6개 제외 | 2026-10-06 | 2026-10-06 | 1,499 | 1,340 |
+| 06-tierCD | 광주 6차: tier C, D 남은 계정 12개 백필(12개월), 휴면 6개 제외 | 2026-10-06 | 2026-10-06 | 1,499 | 1,347 |
 
 계정: tier A 14/14, tier B 16/16, tier C 6/8, tier D 6/10 (적재완료/전체). 목록은 zones/gwangju/accounts.csv, 회차 기록은 collection-log.md.
 
@@ -35,9 +35,9 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 
 | 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
 |---|---|---|---|---|---|
-| 01-shared | 부산 1차: 실사용자 공유 이력 3개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 700 | 1,801 |
-| 02-tierA-1 | 부산 2차: tier A 팔로워 상위 6개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 1,783 | 2,640 |
-| 03-refresh-1006 | 부산 3차: 적재 완료 9개 계정 증분 갱신(9/22~10/6) | 2026-10-06 | 2026-10-06 | 87 | 197 |
+| 01-shared | 부산 1차: 실사용자 공유 이력 3개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 697 | 1,815 |
+| 02-tierA-1 | 부산 2차: tier A 팔로워 상위 6개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 1,783 | 2,655 |
+| 03-refresh-1006 | 부산 3차: 적재 완료 9개 계정 증분 갱신(9/22~10/6) | 2026-10-06 | 2026-10-06 | 86 | 197 |
 
 계정: tier A 7/53, tier B 1/42, tier C 1/51, tier D 0/41 (적재완료/전체). 목록은 zones/busan/accounts.csv, 회차 기록은 collection-log.md.
 
@@ -45,7 +45,7 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 
 | 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
 |---|---|---|---|---|---|
-| 01-shared-1 | 서울 1차: 실사용자 공유 이력이 가장 많은 8개 계정 백필(12개월) | 2026-10-07 | 2026-10-07 | 2,182 | 1,563 |
+| 01-shared-1 | 서울 1차: 실사용자 공유 이력이 가장 많은 8개 계정 백필(12개월) | 2026-10-07 | 2026-10-07 | 2,178 | 1,562 |
 
 계정: tier A 4/52, tier B 2/19, tier C 2/22, tier D 0/37 (적재완료/전체). 목록은 zones/seoul/accounts.csv, 회차 기록은 collection-log.md.
 
@@ -110,16 +110,22 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
   3-1. 위치 태그 점검(부산): `node scripts/fix_place_links.mjs --zone busan --changes tagcheck_changes.json --places tagcheck_new_places.json --log tagcheck_fix_log.json`
   3-2. 못 찾은 이름 다시 찾기(광주, 부산, 서울): `node scripts/add_place_links.mjs --zone <zone> --changes unres_add_changes.json --places unres_new_places.json --log unres_add_fix_log.json`
   3-3. 카카오에서 사라진 장소(광주, 부산): `node scripts/fix_place_links.mjs --zone <zone> --changes kakao404_changes.json --places kakao404_new_places.json --log kakao404_fix_log.json`
+  3-4. 캡션 주소 거리 점검(광주, 부산, 서울)과 정가네(광주): `node scripts/fix_place_links.mjs --zone <zone> --changes addrcheck_changes.json --places addrcheck_new_places.json --log addrcheck_fix_log.json` 뒤에 `add_place_links.mjs --changes addrcheck_add_changes.json`, 광주는 `misc_changes.json` 도 같은 방법으로 넣는다.
+  3-5. 지역 낱말 때문에 놓친 이름(광주, 부산)과 허브원(광주): `node scripts/add_place_links.mjs --zone <zone> --changes unres2_add_changes.json --places unres2_new_places.json --log unres2_add_fix_log.json`, 광주는 `golden2_add_changes.json` 도 넣는다. 군자 시드의 음식점 아닌 5곳은 운영 DB 에서 지우지 않는다.
   4. 새 장소 썸네일(Supabase 1.1.0 앱용, 이관은 Supabase Storage 를 쓰지 않는다): `node scripts/fill_place_thumbs.mjs --zone <zone> --ids <새 장소 카카오 ID>`(이제 릴스 썸네일 주소를 같이 쓴다).
   5. 썸네일 복사본 정리(Supabase 1.1.0 앱용): `node scripts/dedup_place_thumbs.mjs --dry-run` 을 보고 `node scripts/dedup_place_thumbs.mjs`(약 0.71GB 줄어든다).
   6. RUNBOOK 의 검증 SQL 과 cacheable 점검(장소 없는 재사용 캐시 0, 장소 있는 꺼진 캐시는 파이프라인 캐시가 있는 2건뿐), 그리고 `python3 scripts/disabled_reels.py` 로 꺼 둔 릴스 목록을 다시 뽑는다(대기 5건이 꺼진다).
 - [x] 격자형 목록 이미지의 OCR 칸 어긋남: 부산 OCR 목록 게시물 135개를 이미지로 다시 읽어 바꾸기 21, 빼기 30, 덧붙이기 388 을 시드 파일에 반영했고(운영 DB 대기), PARSE_GUIDE 8번과 RUNBOOK 3단계에 칸 위치로 짝짓는 규칙을 넣었다(2026-10-10).
+- [x] 캡션 주소 거리 점검(2026-10-10): 캡션 주소에서 300m 넘게 떨어진 연결 275개(광주 164, 부산 83, 서울 28)를 판정해 바꾸기 74, 덧붙이기 5, 빼기 27 을 시드 파일에 반영했고, 지역 낱말 때문에 놓친 이름 123묶음에서 게시물 연결 91개를 덧붙였다. 군자 시드의 음식점이 아닌 5곳(연결 6개)도 뺐다(sprint2 세션을 거친 사용자 결정, 운영 Supabase 의 군자 행은 그대로). 확정 규칙에 캡션 주소 거리 막이(`far:`)와 주소별 확정(`by_address`)을 넣었다.
+- [ ] 네이버로 확인할 31건(`zones/_review/NAVER_CHECK.md`): 판정 못 한 17건과 다시 확인할 14건이다. 크롬 확장은 naver.com 을 막아서, 네이버 검색 API(NAVER API HUB) 키를 `seed/.env.local` 의 `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` 에 넣으면 `scripts/naver_search.py` 로 확인한다. 사용자가 키를 발급하는 중이다.
 - [ ] 옛 이름 키 지역 어긋남 점검(2026-10-10)에서 카카오맵 웹과 이미지로도 정하지 못한 10건(광주 6, 부산 4)을 사람이 판정한다. 모두 가게 인스타그램 공지나 미쉐린, 블루리본 같은 바깥 정보가 필요하다. 목록과 다시 반영하는 방법은 `zones/_review/HUMAN_REVIEW.md`.
 
 ## 컷오버(Supabase → RDS)
 
 - 이관은 `woowa-prototype/data-migration/` 에서 한다. 별도 git 프로젝트이고 data-migration 세션이 맡으며, 바깥 저장소는 `.git/info/exclude` 로 이 폴더를 무시한다. 이관은 `seed/` 를 읽기만 하고, 작업 규칙은 `data-migration/CLAUDE.md` 에 있다.
-- [ ] 컷오버 날 이관이 `zones/*/rounds/*/seed_data.json` 을 전부 다시 읽고 seed 커밋 해시와 파일별 sha256 을 남긴다. 그래서 컷오버 직전에 seed 작업 트리를 커밋해 둔다. 이관이 대표 사진을 받은 뒤 시드 파일에 새로 붙은 장소 165곳(`zones/_review/places_added_after_photo_fetch.json`)은 컷오버 전에 대표 사진을 더 받아야 한다.
+- [ ] 2026-10-10 주소 거리 점검 뒤 시드 파일에 새로 붙은 장소 60곳(`zones/_review/places_added_after_photo_fetch_2.json`)의 대표 사진을 data-migration 이 받아 S3 에 올린다(요청함). 네이버 확인과 사람 판정 10건을 반영해 장소가 또 생기면 그 목록만 다시 보낸다.
+- [ ] 컷오버 날 이관이 `zones/*/rounds/*/seed_data.json` 을 전부 다시 읽고 seed 커밋 해시와 파일별 sha256 을 남긴다. 그래서 컷오버 직전에 seed 작업 트리를 커밋해 둔다.
+- [x] 이관이 대표 사진을 받은 뒤 시드 파일에 새로 붙은 장소 165곳(`zones/_review/places_added_after_photo_fetch.json`)의 대표 사진도 받아 S3 에 올렸다(2026-10-10). 160곳은 받았고, 5곳은 카카오에 대표 사진이 없어서 컷오버 때 처음 연결된 게시물 표지를 쓰며, place-thumbnails 는 이제 9,840장이다. 사람 판정 10건을 반영해 장소가 새로 생기면 그 목록만 다시 뽑아 data-migration 에 보내고 같은 방법으로 받는다.
 - Spring 에는 시드 계정 행(reels, saved_places, reel_places 등)을 옮기지 않는다. 시드 게시물은 `source_type=SEEDED` 게시물과 media_places, places 로만 들어간다.
 - [x] 꺼 둔 시드 릴스(`zones/_review/DISABLED_REELS.md`, 운영 DB 에서 `cacheable = false`)는 이관에서 옮기지 않는다(2026-10-10 data-migration 결정). 시드 파일에 없고 실사용자 공유도 없으며, SEEDED 게시물은 스키마상 SUCCEEDED 여야 해서 장소 없는 SEEDED 게시물을 둘 수 없다. 컷오버 뒤 누가 공유하면 Spring 파이프라인이 새로 분석한다.
 - [ ] 컷오버 뒤 새 회차는 RUNBOOK 6번(Supabase 적재)을 RDS 적재로 바꾼다. data-migration 의 시드 내보내기와 변환 단계를 다시 쓸 계획이다.

@@ -7,9 +7,9 @@
 """
 import json, glob, math, re, collections
 from zonelib import ctx_from_args
+from addrlib import CITIES
 ctx, a = ctx_from_args(need_round=False)
 AREA = re.compile(r"(South Korea|Korea|대한민국|특별시|광역시|특별자치|신도시|[시군구동읍면리가]$|해수욕장|해변|해안|역$|공원|시장$|거리$|마을$|섬$|산$|호수|저수지|계곡|강$|천$|대학교?$|백화점|아울렛|터미널|공항|항$|포구|전망대|캠퍼스|상가$)", re.I)
-CITIES = set("서울 부산 대구 인천 광주 대전 울산 세종 제주 서귀포 수원 성남 고양 용인 부천 안산 안양 남양주 화성 평택 의정부 시흥 파주 김포 광명 하남 구리 오산 군포 의왕 이천 양주 동두천 과천 춘천 원주 강릉 속초 동해 삼척 청주 충주 제천 천안 아산 공주 보령 서산 당진 논산 전주 군산 익산 정읍 남원 김제 고창 부안 목포 여수 순천 나주 광양 담양 곡성 구례 고흥 보성 화순 장흥 강진 해남 영암 무안 함평 영광 장성 완도 진도 신안 포항 경주 김천 안동 구미 영주 영천 상주 문경 경산 칠곡 청도 창원 진주 통영 사천 김해 밀양 거제 양산 의령 함안 창녕 고성 남해 하동 산청 함양 거창 합천 기장 해운대 서면 전포 광안리 송정 남포 동래 첨단 상무 수완 동명 양림 충장".split())
 BRANCH = re.compile(r"(본점|직영점|[가-힣A-Za-z0-9]+점)$")
 def norm(s): return re.sub(r"[^가-힣a-z0-9]", "", (s or "").lower())
 def core(name):   # 지점 이름을 뗀 가게 이름

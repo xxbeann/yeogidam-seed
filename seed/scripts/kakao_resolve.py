@@ -11,6 +11,12 @@
 - 주소 좌표 반경 검색은 정확도순으로 받는다(거리순은 같은 건물의 다른 가게가 앞에 온다).
 - 검색 API 로 못 정하면 카카오맵 웹 검색(검색 API 에 없는 새 가게가 많다)으로 한 번 더 찾는다. 이름이 겹치는 음식점이
   캡션 도로명과 번지까지 같으면 web:address, 게시물 지역에 하나뿐이면 web:region_unique 로 정하고, 아니면 미확정으로 둔다.
+캡션 주소를 지키는 규칙(2026-10-10, 주소 거리 점검에서 배운 것):
+- 캡션에 주소가 있으면 이름으로 고르는 단계(core_unique, outer_unique, city 반경, web:region_unique)는 그 주소에서 500m(zone.json 의
+  address_guard_m) 안의 후보만 받는다. 멀면 미확정(method: far:...)으로 둔다. 광주 북구 하서로 372 의 명품한우 게시물에 해남의
+  대동명품한우가 붙은 일을 막는다.
+- 같은 이름 키에 서로 500m 넘게 떨어진 주소가 섞여 있으면 주소마다 따로 정해 by_address 에 두고, build_seed 가 게시물 주소에 맞는 것을 쓴다.
+  송정역 게시물 주소로 고른 모토이시 송정점이 수완지구 게시물에도 붙은 일을 막는다.
 """
 import json, os, re, time, math, glob, urllib.request, urllib.parse
 from zonelib import ctx_from_args, place_key, in_region
@@ -34,6 +40,25 @@ OUTER_LEGACY = tuple(A.get("outer_legacy_prefixes") or ([A["outer_legacy_prefix"
 VARIANT_PATS = Z.get("name_variant_patterns") or [r"\s*(본점|직영점|\d?호점|점)$"]
 FOOD_ONLY = Z.get("food_only", True)
 BRANCH = re.compile(r"(본점|직영점|[가-힣A-Za-z0-9]+점)$")
+import addrlib
+GUARD_M = Z.get("address_guard_m", 500)   # 캡션 주소가 있으면 그 주소에서 이만큼 안의 후보만 이름으로 고른다
+_anchor = {}
+def anchors(entry):   # 게시물 주소들의 좌표(못 구한 주소는 뺀다)
+    key = tuple(entry.get("addresses") or [])
+    if key not in _anchor: _anchor[key] = [c for c in (addrlib.coords(x) for x in key) if c]
+    return _anchor[key]
+def near_caption(entry, c):   # 주소 좌표가 없으면 막지 않는다
+    an = anchors(entry)
+    return not an or any(addrlib.dist_m(float(c["latitude"]), float(c["longitude"]), x[0], x[1]) <= GUARD_M for x in an)
+def address_groups(entry):   # 주소 낱말이 다르고 서로 GUARD_M 넘게 떨어진 주소가 둘 이상이면 {낱말: 주소}(게시물 주소마다 따로 정한다)
+    groups = {}
+    for x in entry.get("addresses") or []:
+        tok = addrlib.addr_token(x)[1]
+        if tok and tok not in groups: groups[tok] = x
+    if len(groups) < 2: return {}
+    pts = [c for c in (addrlib.coords(x) for x in groups.values()) if c]
+    if len(pts) < 2 or max(addrlib.dist_m(p[0], p[1], q[0], q[1]) for p in pts for q in pts) <= GUARD_M: return {}
+    return groups
 def nnorm(s): return re.sub(r"[^가-힣a-z0-9]", "", (s or "").lower())
 def core_name(name):   # 지점명을 뗀 이름
     toks = (name or "").split()
@@ -66,7 +91,10 @@ def web_fallback(entry, region):
     sure = {c["kakao_place_id"] for c, ah, _ in hits if ah}
     if len(sure) == 1: v = web_view(sure.pop()); return (v, "web:address") if v else (None, None)
     inreg = {c["kakao_place_id"] for c, _, rh in hits if rh}
-    if region and len(inreg) == 1: v = web_view(inreg.pop()); return (v, "web:region_unique") if v else (None, None)
+    if region and len(inreg) == 1:
+        v = web_view(inreg.pop())
+        if v and near_caption(entry, v): return v, "web:region_unique"
+        return (None, "far:web:region_unique") if v else (None, None)
     return None, ("web:multi" if hits else None)
 
 def api(path, **params):
@@ -126,10 +154,15 @@ def resolve_api(entry):
             docs = api("search/keyword.json", query=f"{k} {region}", size=15, sort="accuracy"); time.sleep(0.3)
             pool = [c for c in food(map(view, docs)) if in_region(c["address"], region)]; cands += pool
         if not pool: region = ""; pool = cands   # 그 지역 지점이 카카오에 없으면 예전처럼 전체를 본다(감사의 region_miss 가 잡는다)
+    far = None   # 이름으로는 하나뿐이지만 캡션 주소에서 먼 후보(같은 이름의 다른 지점이나 다른 가게일 수 있어 고르지 않는다)
     g = [c for c in pool if is_core(c)]
-    if len(g) == 1 and name_match(k, g[0]["name"]): return g[0], "core_unique", cands
+    if len(g) == 1 and name_match(k, g[0]["name"]):
+        if near_caption(entry, g[0]): return g[0], "core_unique", cands
+        far = "core_unique"
     j = [c for c in pool if is_outer(c)]
-    if not g and len(j) == 1 and name_match(k, j[0]["name"]): return j[0], "outer_unique", cands
+    if not g and len(j) == 1 and name_match(k, j[0]["name"]):
+        if near_caption(entry, j[0]): return j[0], "outer_unique", cands
+        far = "outer_unique"
     for addr in entry.get("addresses", []):
         c0 = addr_coords(addr)
         if not c0: continue
@@ -141,11 +174,15 @@ def resolve_api(entry):
     for name in name_variants(k):
         docs = api("search/keyword.json", query=name, x=CENTER[1], y=CENTER[0], radius=RADIUS_CITY, sort="distance", size=15); time.sleep(0.25)
         c2 = [c for c in food(map(view, docs)) if not region or in_region(c["address"], region)]
-        if len(c2) == 1 and name_match(name, c2[0]["name"]): return c2[0], f"city{RADIUS_CITY}_unique:{name}", cands + c2
+        if len(c2) == 1 and name_match(name, c2[0]["name"]):
+            if near_caption(entry, c2[0]): return c2[0], f"city{RADIUS_CITY}_unique:{name}", cands + c2
+            far = far or f"city{RADIUS_CITY}_unique"; continue
         exact = [x for x in c2 if x["name"].replace(" ", "").startswith(name.replace(" ", ""))]
-        if len(exact) == 1: return exact[0], f"city{RADIUS_CITY}_exact:{name}", cands + c2
+        if len(exact) == 1:
+            if near_caption(entry, exact[0]): return exact[0], f"city{RADIUS_CITY}_exact:{name}", cands + c2
+            far = far or f"city{RADIUS_CITY}_exact"; continue
         if len(exact) > 1: return None, f"multi:city{RADIUS_CITY}:{name}", cands + c2   # 같은 이름 지점이 여럿이면 가까운 곳을 고르지 않는다
-    return None, None, cands
+    return None, (f"far:{far}" if far else None), cands
 
 reg = json.load(open(ctx.d("place_registry"))); out = ctx.load_resolved()
 shard_file = None; mine = {}
@@ -175,6 +212,13 @@ for e in reg:
     try: pick, how, cands = resolve(e)
     except Exception as ex: pick, how, cands = None, f"error:{ex}", []
     out[k] = mine[k] = {**e, "picked": pick, "method": how, "candidates": sorted(cands, key=lambda c: c["dist_m"])[:6]}; done += 1
+    groups = address_groups(e)   # 같은 이름 키의 게시물 주소가 서로 멀면 한 게시물 주소로 고른 장소를 다른 게시물에 나눠 쓰지 않는다(build_seed 가 by_address 를 쓴다)
+    if groups:
+        out[k]["by_address"] = {}
+        for tok, x in groups.items():
+            try: p2, h2, _ = resolve({**e, "addresses": [x]})
+            except Exception as ex: p2, h2 = None, f"error:{ex}"
+            out[k]["by_address"][tok] = {"picked": p2, "method": h2}
     print(("OK  " if pick else "REV ") + f"{k} -> " + (f"{pick['name']} [{how}] {pick['road_address'] or pick['address']}" if pick else f"{len(cands)} cands"), flush=True)
     if done % 25 == 0: save()
 save()
