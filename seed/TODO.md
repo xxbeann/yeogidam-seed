@@ -26,6 +26,8 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 - Spring(RDS)으로 옮기는 장소 썸네일은 이관(data-migration)이 카카오 대표 사진으로 채운다. panel3 의 `summary.main_photo_url` 을 카카오 CDN 의 C800x400.q50 형식으로 받는데, 장소 공개 페이지의 og:image 와 같고 Spring 의 `KakaoPlaceMetaReader` 가 운영에서 받는 사진과도 같다. Spring 규칙(긴 변 640px, JPEG 품질 0.78, 긴 변 400px 미만은 버림)으로 줄여 S3 `yeogidam/place-thumbnails/{kakao_place_id}.jpg` 에 올리고 `thumbnail_source` 를 KAKAO 로 둔다. 대표 사진이 없거나 받지 못한 장소만 처음 연결된 게시물 표지(INSTAGRAM)를 쓴다.
 - 표본 100곳 가운데 99곳에 대표 사진이 있었고, 시드 장소 9,279곳과 시드에 없는 실사용자 쪽 장소 520곳(모두 9,799곳)을 받는 중이다. 결과는 `data-migration/work/images/kakao.jsonl` 에 쌓이며 커밋하지 않는다.
 - 모음 게시물 장소들이 같은 표지를 공유하는 문제(부산 2,854곳, 광주 2,343곳이 2곳 이상과 같은 이미지)는 컷오버 뒤 Spring 쪽에서 풀린다. Supabase(1.1.0 앱) 쪽 표지는 그대로 둔다.
+- 결과(2026-10-10 20:08, data-migration 세션 보고): 대상 9,799곳 가운데 9,680곳의 대표 사진을 받았다(출처는 t1.kakaocdn.net 7,212곳, 네이버 블로그 2,426곳, 그 밖 42곳). 대표 사진이 없는 곳 74곳과 panel3 가 404 인 곳 45곳, 모두 119곳은 컷오버 때 처음 연결된 게시물 표지를 쓴다. 받은 9,680장은 Spring 규칙으로 줄여 S3 `yeogidam/place-thumbnails/` 에 올렸다(363MB). 게시물 표지는 시드 13,411장과 실사용자 공유 358장을 `yeogidam/instagram-thumbnails/{shortcode}.jpg` 에 올렸다(694MB, 실사용자 공유 13개는 게시물이 지워져 받지 못함). 0.7초 간격 프로세스 둘로 3시간 받는 동안 403, 429 는 없었다.
+- [ ] 카카오에서 사라진 장소(panel3 404): 시드 장소 41곳이 시드 연결 90개에 붙어 있다(목록 `zones/_review/kakao_404_places.json`). 하이까눌레, 카페린처럼 목록 점검에서도 상세가 나오지 않던 곳이 들어 있다. 이름과 주소로 카카오맵 웹을 다시 찾아 새 ID 로 다시 등록된 곳은 바꾸고, 폐업이면 연결을 뺀다(`scripts/apply_manual_fixes.py`).
 
 ## 4. 남은 수집
 

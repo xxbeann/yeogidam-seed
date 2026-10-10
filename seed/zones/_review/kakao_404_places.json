@@ -1,0 +1,865 @@
+{
+ "source": "data-migration/work/images/kakao.jsonl 의 status fail(2026-10-10 20:08)",
+ "places": [
+  {
+   "kakao_place_id": "1767731359",
+   "name": "하이킹 광주첨단점",
+   "category": "음식점 > 술집 > 호프,요리주점",
+   "road_address": "전남광주통합특별시 광산구 첨단중앙로116번길 31",
+   "address": "전남광주통합특별시 광산구 월계동 876-1",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "06-tierCD",
+     "shortcode": "DQtLelXkeLH"
+    },
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DS1J1Xuk60Q"
+    },
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DZmyd2BJlei"
+    },
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DP3NV53Ee4s"
+    },
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DTHPXL7E7fl"
+    },
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DUEt6DTDpnL"
+    },
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DT_3LggEvap"
+    },
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DXVcnStk7OY"
+    },
+    {
+     "zone": "gwangju",
+     "round": "04-gomgom",
+     "shortcode": "DURl3wVDyyc"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DSW6ckhESo8"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DXdUTdlkeoy"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DUJ-TtNAUEj"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1934348739",
+   "name": "중앙동갈비",
+   "category": "음식점 > 한식 > 육류,고기 > 갈비",
+   "road_address": "전남광주통합특별시 장성군 진원면 못재로 158",
+   "address": "전남광주통합특별시 장성군 진원면 산정리 274-4",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DVnsL7RgonL"
+    },
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DVzpy2tgPrY"
+    },
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DZMYD2cjUOV"
+    },
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DZj36lnzo4h"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DXGzU_jEjJG"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DVS71nlAF2s"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DWfbXUsBf1t"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DWxc5wkk4Dw"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DWaR1zVkdmK"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DW0k4GYkW6G"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1395960900",
+   "name": "하이까눌레",
+   "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+   "road_address": "부산 부산진구 동천로 36",
+   "address": "부산 부산진구 전포동 885-20",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DSWiC8LkmJS"
+    },
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DTwp0sJkWAl"
+    },
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DU42-W9jZcp"
+    },
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DYjeylwEpUA"
+    },
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DaCwMOyjyUW"
+    },
+    {
+     "zone": "busan",
+     "round": "02-tierA-1",
+     "shortcode": "DTzsQakExRH"
+    },
+    {
+     "zone": "busan",
+     "round": "02-tierA-1",
+     "shortcode": "DauhmEWEsNh"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1387361138",
+   "name": "소쿱 수완점",
+   "category": "음식점 > 카페",
+   "road_address": "전남광주통합특별시 광산구 수완로48번길 5",
+   "address": "전남광주통합특별시 광산구 수완동 1692",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DdV15haDasX"
+    },
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DSorOCaEnXp"
+    },
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DSrK4e7ElVV"
+    },
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DdLOItMjxD5"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DaKV2dQmmAK"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DbaI7K3Cb2_"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1299620385",
+   "name": "도깨비주점",
+   "category": "음식점 > 술집 > 호프,요리주점",
+   "road_address": "전남광주통합특별시 서구 염화로83번길 12-19",
+   "address": "전남광주통합특별시 서구 화정동 915-3",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DWlVAU0AU4m"
+    },
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DXJiaUbDwXO"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DXd6_EMDxVt"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DU4bjZbEYvf"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1560010022",
+   "name": "무한신쭈꾸미 용봉점",
+   "category": "음식점 > 한식 > 해물,생선",
+   "road_address": "전남광주통합특별시 북구 운용로95번길 25-11",
+   "address": "전남광주통합특별시 북구 용봉동 1400-2",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "Dcx7uEJxGZb"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DY1YcAoROY8"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DYT4GcczxZ7"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "751400101",
+   "name": "광명",
+   "category": "음식점 > 카페",
+   "road_address": "대전 동구 대전로 942",
+   "address": "대전 동구 삼성동 304-19",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DPG0KbDkqaL"
+    },
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DUkuGkTEuFb"
+    },
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DXrKmP9mRHE"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "702506333",
+   "name": "빠리꼬미",
+   "category": "음식점 > 양식 > 피자",
+   "road_address": "전남광주통합특별시 동구 서석로7번길 12-14",
+   "address": "전남광주통합특별시 동구 불로동 11-2",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DUZvqnZky29"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DP2dTtdDRgQ"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DT6hjFDjpmZ"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "18255442",
+   "name": "해운대다퍼주는집",
+   "category": "음식점 > 한식 > 해물,생선",
+   "road_address": "부산 해운대구 해운대해변로209번나길 12",
+   "address": "부산 해운대구 우동 654-4",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DQ8FrSejZAT"
+    },
+    {
+     "zone": "busan",
+     "round": "02-tierA-1",
+     "shortcode": "DVCn0ZWCHgK"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "433896245",
+   "name": "조개대표 광안본점",
+   "category": "음식점 > 한식 > 해물,생선 > 조개",
+   "road_address": "부산 수영구 광남로94번길 16",
+   "address": "부산 수영구 광안동 201-1",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DQ8FrSejZAT"
+    },
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DUPqSFyDoZ3"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1778799757",
+   "name": "인사불성",
+   "category": "음식점 > 한식",
+   "road_address": "부산 부산진구 서전로58번길 33",
+   "address": "부산 부산진구 전포동 306-18",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "02-tierA-1",
+     "shortcode": "DR3cZWeE_ET"
+    },
+    {
+     "zone": "busan",
+     "round": "02-tierA-1",
+     "shortcode": "DSovGceE4Zz"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1015522203",
+   "name": "우일옥",
+   "category": "음식점 > 한식 > 국밥",
+   "road_address": "전남광주통합특별시 광산구 첨단중앙로106번길 23",
+   "address": "전남광주통합특별시 광산구 월계동 888-7",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DSHGOLRE2Fl"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DRbq5d9CeM4"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1959992218",
+   "name": "지은초밥 푸른길점",
+   "category": "음식점 > 일식 > 초밥,롤",
+   "road_address": "전남광주통합특별시 동구 무등로307번길 20-40",
+   "address": "전남광주통합특별시 동구 계림동 549-14",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DPx7O1mj0Jv"
+    },
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DQGov0Zkqer"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "465817277",
+   "name": "꾀꾀로 동명점",
+   "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+   "road_address": "전남광주통합특별시 동구 동계천로 135-3",
+   "address": "전남광주통합특별시 동구 동명동 154-58",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DZv5c2RhgxW"
+    },
+    {
+     "zone": "gwangju",
+     "round": "03-tierB-refresh",
+     "shortcode": "DaMVm1JPSI8"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "822371888",
+   "name": "내음",
+   "category": "음식점 > 술집 > 호프,요리주점",
+   "road_address": "전남광주통합특별시 광산구 월계로 195-11",
+   "address": "전남광주통합특별시 광산구 월계동 892-15",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DS4b0_LDUOE"
+    },
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DXtbQTmDeVU"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "148229318",
+   "name": "강깍집 광주본점",
+   "category": "음식점 > 한식 > 육류,고기",
+   "road_address": "전남광주통합특별시 광산구 사암로216번길 38-16",
+   "address": "전남광주통합특별시 광산구 우산동 1585-5",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DXLuZjHEq01"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DbUo92kJKn8"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1365520141",
+   "name": "해탄 무안남악점",
+   "category": "음식점 > 한식 > 해탄",
+   "road_address": "전남광주통합특별시 무안군 삼향읍 대죽서로15번길 22",
+   "address": "전남광주통합특별시 무안군 삼향읍 남악리 2164",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "Db7D5llIFI1"
+    },
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DcfBHsDH2V8"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1554971823",
+   "name": "카페얌",
+   "category": "음식점 > 카페",
+   "road_address": "부산 부산진구 동성로87번길 15",
+   "address": "부산 부산진구 전포동 204-16",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DQtSJfqjZvq"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1362097602",
+   "name": "크로앙쥬 부산만덕점",
+   "category": "음식점 > 카페 > 테마카페 > 디저트카페 > 크로앙쥬",
+   "road_address": "부산 북구 덕천로276번길 16",
+   "address": "부산 북구 만덕동 835-11",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DQtSJfqjZvq"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "36798247",
+   "name": "해월목",
+   "category": "음식점 > 한식 > 육류,고기 > 삼겹살",
+   "road_address": "부산 해운대구 달맞이길 129",
+   "address": "부산 해운대구 중동 1508-23",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DQ8FrSejZAT"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1411203887",
+   "name": "느린마을양조장 부산화명점",
+   "category": "음식점 > 술집 > 호프,요리주점 > 느린마을양조장",
+   "road_address": "부산 북구 금곡대로303번길 69",
+   "address": "부산 북구 화명동 2271-1",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DVskrcwDPhW"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1214046349",
+   "name": "피스켙",
+   "category": "음식점 > 카페",
+   "road_address": "부산 강서구 명지오션시티12로 120",
+   "address": "부산 강서구 명지동 3242",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DX0uK0rDOIu"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1211302116",
+   "name": "카페린",
+   "category": "음식점 > 카페",
+   "road_address": "부산 동구 초량중로 103",
+   "address": "부산 동구 초량동 110",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "01-shared",
+     "shortcode": "DaZiIKvDlL9"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "14578605",
+   "name": "밥상",
+   "category": "음식점 > 한식",
+   "road_address": "부산 부산진구 중앙대로 673",
+   "address": "부산 부산진구 부전동 232-45",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "02-tierA-1",
+     "shortcode": "DQYyddRCkiw"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "990351635",
+   "name": "오프커스",
+   "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+   "road_address": "부산 부산진구 전포대로199번길 30",
+   "address": "부산 부산진구 전포동 685-2",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "02-tierA-1",
+     "shortcode": "DPi4II6FY4e"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1532105030",
+   "name": "싱글트레인 서면점",
+   "category": "음식점 > 카페",
+   "road_address": "부산 부산진구 중앙대로680번길 35",
+   "address": "부산 부산진구 부전동 220-12",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "02-tierA-1",
+     "shortcode": "DPhzc9zDJwe"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1351037437",
+   "name": "오지테이블 남천점",
+   "category": "음식점 > 양식",
+   "road_address": "부산 수영구 수영로 474",
+   "address": "부산 수영구 남천동 30-3",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "02-tierA-1",
+     "shortcode": "DQMA7DegFO-"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "228525347",
+   "name": "우미노라멘",
+   "category": "음식점 > 일식 > 일본식라면",
+   "road_address": "부산 수영구 민락본동로19번길 33",
+   "address": "부산 수영구 민락동 23-2",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "02-tierA-1",
+     "shortcode": "DX20AxAAWBb"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "19775115",
+   "name": "박물관 카페 알라딘",
+   "category": "음식점 > 카페 > 커피전문점",
+   "road_address": "부산 기장군 일광읍 일광로 617",
+   "address": "부산 기장군 일광읍 칠암리 62-5",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "02-tierA-1",
+     "shortcode": "DcvZqZYGrA8"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "842223348",
+   "name": "서고집 안동갈비",
+   "category": "음식점 > 한식 > 육류,고기 > 갈비",
+   "road_address": "부산 동래구 중앙대로1367번길 53",
+   "address": "부산 동래구 온천동 707-5",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "busan",
+     "round": "02-tierA-1",
+     "shortcode": "DRlA_GWk_rF"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "824040310",
+   "name": "덴푸라코에루 첨단본점",
+   "category": "음식점 > 일식",
+   "road_address": "전남광주통합특별시 광산구 첨단강변로87번길 5",
+   "address": "전남광주통합특별시 광산구 쌍암동 694-142",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DP8UCt2ExlY"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1578116926",
+   "name": "스콘스",
+   "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+   "road_address": "전남광주통합특별시 동구 동명로 41-2",
+   "address": "전남광주통합특별시 동구 동명동 177-15",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DSJrb5Wjy67"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "700554699",
+   "name": "온쿠모",
+   "category": "음식점 > 한식",
+   "road_address": "전남광주통합특별시 서구 금호운천길 102",
+   "address": "전남광주통합특별시 서구 쌍촌동 908-30",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DSOzn07jSvK"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1683020686",
+   "name": "꼬리집",
+   "category": "음식점 > 한식",
+   "road_address": "전남광주통합특별시 남구 오기원길 19",
+   "address": "전남광주통합특별시 남구 양림동 66-31",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DS4b0_LDUOE"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "396735504",
+   "name": "칼퇴근김대리 광주화정점",
+   "category": "음식점 > 술집 > 호프,요리주점 > 칼퇴근김대리",
+   "road_address": "전남광주통합특별시 서구 내방로 346",
+   "address": "전남광주통합특별시 서구 화정동 69-7",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DS69PAzj7pU"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1895575233",
+   "name": "칼퇴근김대리 광주동천점",
+   "category": "음식점 > 술집 > 호프,요리주점 > 칼퇴근김대리",
+   "road_address": "전남광주통합특별시 서구 하남대로 690",
+   "address": "전남광주통합특별시 서구 동천동 623",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DS69PAzj7pU"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "665139086",
+   "name": "젭스 전대점",
+   "category": "음식점 > 술집 > 와인바",
+   "road_address": "전남광주통합특별시 북구 자미로 58",
+   "address": "전남광주통합특별시 북구 신안동 210-5",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "01-shared",
+     "shortcode": "DVLGPGAAVbS"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "913284732",
+   "name": "참고깃간숯불갈비",
+   "category": "음식점 > 한식 > 육류,고기 > 갈비",
+   "road_address": "전남광주통합특별시 담양군 대전면 추성1로 465",
+   "address": "전남광주통합특별시 담양군 대전면 행성리 358-9",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DSbR5r1krUe"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1145489945",
+   "name": "샤브온당 광주충장로점",
+   "category": "음식점 > 샤브샤브 > 샤브온당",
+   "road_address": "전남광주통합특별시 동구 중앙로160번길 3",
+   "address": "전남광주통합특별시 동구 황금동 5-16",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DbVK8xES4O8"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "11737242",
+   "name": "롯데리아 홈플러스목포B1점",
+   "category": "음식점 > 패스트푸드 > 롯데리아",
+   "road_address": "전남광주통합특별시 목포시 영산로 313",
+   "address": "전남광주통합특별시 목포시 용당동 1087-1",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "Dc0qK6eyKTZ"
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "2068939772",
+   "name": "수암골쪽갈비 첨단점",
+   "category": "음식점 > 한식 > 육류,고기 > 수암골쪽갈비마을",
+   "road_address": "전남광주통합특별시 광산구 첨단강변로99번길 42",
+   "address": "전남광주통합특별시 광산구 쌍암동 694-47",
+   "panel3": "http_404",
+   "links": [
+    {
+     "zone": "gwangju",
+     "round": "02-tierA",
+     "shortcode": "DRwN89fCWd8"
+    }
+   ]
+  }
+ ]
+}
