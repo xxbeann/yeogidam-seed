@@ -10,6 +10,8 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 | seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2182 | 1563 | 1 | 2026-10-07 | 2026-10-07 | 2026-10-14 |
 | **합계** | | | | 365 | 59 | 306 | 13,412 | 9,445 (zone 간 중복 제거) | | | | |
 
+꺼 둔 시드 릴스(운영 DB 에서 분석 결과 cacheable = false, seed_data.json 에는 없음): busan 22(+DB 반영 대기 5), gwangju 56. 목록과 이유는 zones/_review/DISABLED_REELS.md.
+
 ## gunja (서울 군자역)
 
 | 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
@@ -70,13 +72,13 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 - [ ] `build_seed.py` 가 `rounds/<round>/unresolved_posts.json` 을 쓰게 한다. 내용은 relevant 인데 장소가 전부 미확정이라 시드에서 빠진 게시물(shortcode, handle, 장소 이름 목록, 주소·힌트).
 - [ ] 지난 회차분도 한 번 만들어 둔다. 재구성한 수는 부산 1차 302, 2차 580, 광주 1차 355, 2차 608, 3차 485, 4차 54.
 
-## 3. 시드 장소 썸네일 (구글 Places 사용 여부)
+## 3. 시드 장소 썸네일
 
-2026-09-29 조사 결과, 화면이 쓰는 필드는 이름·카테고리·주소·좌표·카카오 URL·썸네일이고 시드 장소 7,067곳은 썸네일·주소·좌표·URL·카테고리가 전부 채워져 있다(`zones/_research/client-place-fields.md`). `photo_attribution` 은 클라이언트에 렌더링 코드가 없고 `telephone` 과 `kakao_place_id` 는 API select 에 없어 화면까지 오지 않는다. 따라서 "비어서" 구글 사진을 채울 이유는 없다.
+2026-10-10 사용자 결정(data-migration 세션 기록 기준). 구글 Places 사진은 쓰지 않는다. Spring 스키마에 출처 표기 열(`photo_attribution`)이 없기 때문이다. 2026-09-29 조사(시드 장소 썸네일이 비어 있지 않아 구글 사진을 채울 이유가 없다)는 `zones/_research/client-place-fields.md` 에 있다.
 
-- [ ] 대신 볼 문제: 모음 게시물에서 나온 장소들이 같은 릴스 표지를 공유한다(부산 2,854곳, 광주 2,343곳이 2곳 이상과 같은 이미지). 보관함·지도 카드에서 다른 가게가 같은 그림으로 보인다.
-- [ ] 판단 필요: 공유가 심한 묶음(4곳 이상)에만 구글 Places 사진을 붙일지. 붙이면 `photo_attribution` 표시 의무가 생기는데 그릴 자리가 없으므로 클라이언트 작업이 함께 필요하다.
-- [ ] 참고: 구글 크레딧은 Places 전용으로 남아 있다(메모리 yeogidam-google-cloud).
+- Spring(RDS)으로 옮기는 장소 썸네일은 이관(data-migration)이 카카오 대표 사진으로 채운다. panel3 의 `summary.main_photo_url` 을 카카오 CDN 의 C800x400.q50 형식으로 받는데, 장소 공개 페이지의 og:image 와 같고 Spring 의 `KakaoPlaceMetaReader` 가 운영에서 받는 사진과도 같다. Spring 규칙(긴 변 640px, JPEG 품질 0.78, 긴 변 400px 미만은 버림)으로 줄여 S3 `yeogidam/place-thumbnails/{kakao_place_id}.jpg` 에 올리고 `thumbnail_source` 를 KAKAO 로 둔다. 대표 사진이 없거나 받지 못한 장소만 처음 연결된 게시물 표지(INSTAGRAM)를 쓴다.
+- 표본 100곳 가운데 99곳에 대표 사진이 있었고, 시드 장소 9,279곳과 시드에 없는 실사용자 쪽 장소 520곳(모두 9,799곳)을 받는 중이다. 결과는 `data-migration/work/images/kakao.jsonl` 에 쌓이며 커밋하지 않는다.
+- 모음 게시물 장소들이 같은 표지를 공유하는 문제(부산 2,854곳, 광주 2,343곳이 2곳 이상과 같은 이미지)는 컷오버 뒤 Spring 쪽에서 풀린다. Supabase(1.1.0 앱) 쪽 표지는 그대로 둔다.
 
 ## 4. 남은 수집
 
@@ -97,15 +99,24 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 - [ ] 부산 zone.json 에 `region_terms` 넣기. 후보는 부산 16개 구군(중구, 서구, 동구, 영도구, 부산진구, 동래구, 남구, 북구, 해운대구, 사하구, 금정구, 강서구, 연제구, 수영구, 사상구, 기장군)과 양산, 김해, 창원, 울산이다. 부산과 경남은 zone 자체라 넣지 않는다.
 - [ ] 서울 zone.json 에 `region_terms` 넣기. 후보는 서울 25개 구와 성남, 수원, 고양, 용인, 인천이다. 서울과 경기는 넣지 않는다.
 - [ ] 넣은 뒤 첫 회차는 지역 붙은 키를 한 번 다시 조회한다(증분 회차 약 400건, 백필 약 1,800건). 그 뒤로는 새 키가 누적된다.
+- Supabase 상태(2026-10-10): 저장 용량 초과(`exceed_storage_size_quota`, 무료 플랜 1GB 한도에 사용 1.6GB)로 REST, Storage 공개 주소, 업로드가 모두 402 를 돌려준다. 운영 1.1.0 앱의 썸네일도 같은 주소라 지금 내려오지 않는다. Pro 결제 여부는 팀이 논의 중이다.
 - [ ] Supabase 막힘이 풀리면 운영 DB 에 넣기(2026-10-10 대기분, seed/ 에서 `set -a; source .env.local; set +a; export SUPABASE_URL=https://hbbrgudsbvnwuylxqlta.supabase.co` 후 차례대로, 각 단계는 --dry-run 을 먼저 본다).
   1. `node scripts/fix_place_links.mjs --zone gwangju --changes human_changes.json --places human_new_places.json --log human_fix_log.json`, busan 도 같은 명령.
   2. `node scripts/fix_place_links.mjs --zone busan --changes listaudit_changes.json --places listaudit_new_places.json --log listaudit_fix_log.json`
   3. `node scripts/add_place_links.mjs --zone busan --changes listaudit_add_changes.json --places listaudit_new_places.json --log listaudit_add_fix_log.json`
   3-1. 위치 태그 점검(부산): `node scripts/fix_place_links.mjs --zone busan --changes tagcheck_changes.json --places tagcheck_new_places.json --log tagcheck_fix_log.json`
   3-2. 못 찾은 이름 다시 찾기(광주, 부산, 서울): `node scripts/add_place_links.mjs --zone <zone> --changes unres_add_changes.json --places unres_new_places.json --log unres_add_fix_log.json`
-  4. 새 장소 썸네일: `node scripts/fill_place_thumbs.mjs --zone <zone> --ids <새 장소 카카오 ID>`(이제 릴스 썸네일 주소를 같이 쓴다).
-  5. 썸네일 복사본 정리: `node scripts/dedup_place_thumbs.mjs --dry-run` 을 보고 `node scripts/dedup_place_thumbs.mjs`(약 0.71GB 줄어든다).
-  6. RUNBOOK 의 검증 SQL 과 cacheable 점검(장소 없는 재사용 캐시 0, 장소 있는 꺼진 캐시는 파이프라인 캐시가 있는 2건뿐).
-- [ ] 가게 이름 칸과 주소 칸이 따로 놓인 격자형 목록 이미지는 OCR 글자 순서가 칸 순서와 달라 옆 칸 주소가 붙는다. 보류 재판정(2026-10-10)에서 부산 DauhmEWEsNh, Da7Bq7jElZ_, Da9FNpqD2XH, DWsI86lDYg4, DbMh-6GkY8F, DSvzDFyCPnz, DV2EQ9clHDi 에서 확인했다. 같은 게시물의 다른 장소(금강복아구전문점, 부산돼지국밥, 소바재우재, 히떼로스터리, 커피스페이스바, 빠따슈, 차르콜, 보이브라질과 리얼브라질)도 확정이 틀렸을 수 있고 숙성고 동아대점은 빠져 있으니, 장소가 많은 목록 게시물을 이미지로 점검하고 PARSE_GUIDE 에 칸 위치로 짝짓는 규칙을 넣는다.
+  4. 새 장소 썸네일(Supabase 1.1.0 앱용, 이관은 Supabase Storage 를 쓰지 않는다): `node scripts/fill_place_thumbs.mjs --zone <zone> --ids <새 장소 카카오 ID>`(이제 릴스 썸네일 주소를 같이 쓴다).
+  5. 썸네일 복사본 정리(Supabase 1.1.0 앱용): `node scripts/dedup_place_thumbs.mjs --dry-run` 을 보고 `node scripts/dedup_place_thumbs.mjs`(약 0.71GB 줄어든다).
+  6. RUNBOOK 의 검증 SQL 과 cacheable 점검(장소 없는 재사용 캐시 0, 장소 있는 꺼진 캐시는 파이프라인 캐시가 있는 2건뿐), 그리고 `python3 scripts/disabled_reels.py` 로 꺼 둔 릴스 목록을 다시 뽑는다(대기 5건이 꺼진다).
+- [x] 격자형 목록 이미지의 OCR 칸 어긋남: 부산 OCR 목록 게시물 135개를 이미지로 다시 읽어 바꾸기 21, 빼기 30, 덧붙이기 388 을 시드 파일에 반영했고(운영 DB 대기), PARSE_GUIDE 8번과 RUNBOOK 3단계에 칸 위치로 짝짓는 규칙을 넣었다(2026-10-10).
 - [ ] 옛 이름 키 지역 어긋남 점검(2026-10-10)에서 카카오맵 웹과 이미지로도 정하지 못한 8건(광주 4, 부산 4)을 사람이 판정한다. 모두 가게 인스타그램 공지나 미쉐린, 블루리본 같은 바깥 정보가 필요하다. 목록과 다시 반영하는 방법은 `zones/_review/HUMAN_REVIEW.md`.
+
+## 컷오버(Supabase → RDS)
+
+- 이관은 `woowa-prototype/data-migration/` 에서 한다. 별도 git 프로젝트이고 data-migration 세션이 맡으며, 바깥 저장소는 `.git/info/exclude` 로 이 폴더를 무시한다. 이관은 `seed/` 를 읽기만 하고, 작업 규칙은 `data-migration/CLAUDE.md` 에 있다.
+- [ ] 컷오버 날 이관이 `zones/*/rounds/*/seed_data.json` 을 전부 다시 읽고 seed 커밋 해시와 파일별 sha256 을 남긴다. 그래서 컷오버 직전에 seed 작업 트리를 커밋해 둔다.
+- Spring 에는 시드 계정 행(reels, saved_places, reel_places 등)을 옮기지 않는다. 시드 게시물은 `source_type=SEEDED` 게시물과 media_places, places 로만 들어간다.
+- [ ] 꺼 둔 시드 릴스(`zones/_review/DISABLED_REELS.md`, 운영 DB 에서 `cacheable = false`)는 seed_data.json 에 없으므로, 이관에서 이 릴스를 어떻게 다룰지 정한다.
+- [ ] 컷오버 뒤 새 회차는 RUNBOOK 6번(Supabase 적재)을 RDS 적재로 바꾼다. data-migration 의 시드 내보내기와 변환 단계를 다시 쓸 계획이다.
 

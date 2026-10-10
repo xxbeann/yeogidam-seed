@@ -34,6 +34,12 @@ L = [f"# 시드 현황 ({today.isoformat()} 기준, scripts/status.py 가 생성
      "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
 for r in rows: L.append("| " + " | ".join(str(x) for x in r) + " |")
 L.append(f"| **합계** | | | | {tot['accounts']} | {tot['done']} | {tot['accounts']-tot['done']} | {tot['reels']:,} | {len(all_places):,} (zone 간 중복 제거) | | | | |")
+dis = SEED_ROOT / "zones" / "_review" / "disabled_reels.json"
+if dis.exists():
+    dr = json.load(open(dis))["reels"]; c = collections.Counter((r["zone"], r["status"]) for r in dr)
+    L.append("")
+    L.append("꺼 둔 시드 릴스(운영 DB 에서 분석 결과 cacheable = false, seed_data.json 에는 없음): " + ", ".join(
+        f"{z} {c.get((z, '꺼 둠'), 0)}" + (f"(+DB 반영 대기 {c[(z, 'DB 반영 대기')]})" if c.get((z, 'DB 반영 대기')) else "") for z in sorted({r['zone'] for r in dr})) + ". 목록과 이유는 zones/_review/DISABLED_REELS.md.")
 L.append("")
 for z, rounds, acc, done in detail:
     L.append(f"## {z['zone_id']} ({z['name']})\n")

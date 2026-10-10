@@ -74,6 +74,8 @@ python3 scripts/mark_reviewed.py --zone $Z --round $R         # 검토 완료 ID
 
 ## 6. 적재 (배포본 PIPELINE_VERSION 확인 후)
 
+컷오버(Supabase → RDS) 뒤에는 이 단계가 RDS 적재로 바뀐다(data-migration 의 시드 내보내기와 변환 단계, TODO 의 컷오버 절).
+
 ```bash
 set -a; source .env.local; set +a; export SUPABASE_URL=https://hbbrgudsbvnwuylxqlta.supabase.co
 node scripts/seed_loader_v10.mjs --pipeline-version 10 --zone $Z --round $R --dry-run
@@ -97,6 +99,8 @@ union all select 'thumb_not_storage', count(*) from reels where user_id = '<시�
 ## 8. 기록
 
 accounts.csv 의 collect_status/collected_at/reels_seeded/places_seeded/batch 갱신, round.json 의 collected_at/loaded_at 기입, collection-log.md 에 회차 항목 추가, `python3 scripts/status.py`.
+
+운영 DB 에서 시드 릴스의 분석 결과를 끄거나(장소가 다 빠짐) 다시 켰으면 `python3 scripts/disabled_reels.py` 로 `zones/_review/DISABLED_REELS.md` 를 다시 뽑는다.
 
 ## 버전이 오를 때
 

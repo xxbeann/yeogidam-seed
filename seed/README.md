@@ -24,6 +24,7 @@ seed/
 │   ├── mark_reviewed.py          검토 완료 ID 기록, status.py 현황판, registry_md.py 계정 레지스트리 문서
 │   └── seed_loader_v10.mjs       운영 DB 적재 (v10 파이프라인 모양)
 └── zones/
+    ├── _review/                  zone 을 걸친 검토 문서: HUMAN_REVIEW.md(사람이 판정할 장소), DISABLED_REELS.md(꺼 둔 시드 릴스, scripts/disabled_reels.py 가 생성)
     └── <zone_id>/
         ├── zone.json             중심 좌표, 반경, 주소 규칙(통합시 접두·핵심 구·외곽 접두 여러 개), 상권 용어, 장소 키에 붙일 시, 군, 구 토큰(region_terms, 여러 도시에 있는 구는 "부산 중구"처럼 도시와 묶고 도시 없이 적힌 구는 region_default_city 로 본다), 갱신 주기, 시드 계정, registry 문구
         ├── accounts.csv          계정 레지스트리 (handle, 팔로워, tier, 전용/광역, collect_status, collected_at, batch …)
@@ -32,6 +33,8 @@ seed/
         ├── media/<code>/         게시물 이미지·프레임 (gitignore)
         └── rounds/<round_id>/    round.json(접미사·계정·날짜), seed_data.json, csv 3종, 로그, (검토 중이면) REVIEW_recommended.md
 ```
+
+seed/ 밖의 `woowa-prototype/data-migration/` 은 Supabase 에서 RDS 로 옮기는 이관 작업의 별도 git 프로젝트다(data-migration 세션 담당, seed/ 는 읽기만 한다).
 
 `data/` 안의 회차별 파일은 `round.json` 의 `suffix` 로 구분된다(예: `parsed_chunks_round3/`, `place_registry_round3.json`). 새 회차는 suffix 를 `_<round_id>` 로 두면 된다.
 
