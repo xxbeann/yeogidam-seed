@@ -5,10 +5,10 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 | zone | 이름 | 상태 | 방식 | 계정 | 적재완료 | 대기 | 시드 릴스 | 시드 장소 | 회차 | 마지막 수집 | 마지막 적재 | 다음 갱신 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | gunja | 서울 군자역 | archived | keyword | 0 | 0 | 0 | 110 | 165 | 1 | 2026-09-02 | 2026-09-02 |  |
-| gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8543 | 3943 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
-| busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2577 | 3652 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
-| seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2182 | 1554 | 1 | 2026-10-07 | 2026-10-07 | 2026-10-14 |
-| **합계** | | | | 365 | 59 | 306 | 13,412 | 9,279 (zone 간 중복 제거) | | | | |
+| gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8543 | 4057 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
+| busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2577 | 3698 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
+| seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2182 | 1563 | 1 | 2026-10-07 | 2026-10-07 | 2026-10-14 |
+| **합계** | | | | 365 | 59 | 306 | 13,412 | 9,445 (zone 간 중복 제거) | | | | |
 
 ## gunja (서울 군자역)
 
@@ -20,12 +20,12 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 
 | 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
 |---|---|---|---|---|---|
-| 01-shared | 광주 1차: 실사용자 공유 이력 계정 4개 | 2026-09-15 | 2026-09-15 | 1,224 | 2,037 |
-| 02-tierA | 광주 2차: tier A 13개 계정 | 2026-09-15 | 2026-09-15 | 2,742 | 1,778 |
-| 03-tierB-refresh | 광주 3차: tier B 12개 계정 + 17계정 증분 갱신 1 | 2026-09-21 | 2026-09-21 | 2,573 | 1,707 |
+| 01-shared | 광주 1차: 실사용자 공유 이력 계정 4개 | 2026-09-15 | 2026-09-15 | 1,224 | 2,090 |
+| 02-tierA | 광주 2차: tier A 13개 계정 | 2026-09-15 | 2026-09-15 | 2,742 | 1,798 |
+| 03-tierB-refresh | 광주 3차: tier B 12개 계정 + 17계정 증분 갱신 1 | 2026-09-21 | 2026-09-21 | 2,573 | 1,744 |
 | 04-gomgom | 광주 4차: gwangju__gomgom 신규 백필 + chyo.eun 증분(실패 릴스 2건 대응) | 2026-09-23 | 2026-09-23 | 258 | 246 |
-| 05-refresh-1006 | 광주 5차: 적재 완료 29개 계정 증분 갱신(9/21~10/6), chyo.eun → chyo.eun_ 개명 반영 | 2026-10-06 | 2026-10-06 | 246 | 267 |
-| 06-tierCD | 광주 6차: tier C, D 남은 계정 12개 백필(12개월), 휴면 6개 제외 | 2026-10-06 | 2026-10-06 | 1,500 | 1,304 |
+| 05-refresh-1006 | 광주 5차: 적재 완료 29개 계정 증분 갱신(9/21~10/6), chyo.eun → chyo.eun_ 개명 반영 | 2026-10-06 | 2026-10-06 | 246 | 272 |
+| 06-tierCD | 광주 6차: tier C, D 남은 계정 12개 백필(12개월), 휴면 6개 제외 | 2026-10-06 | 2026-10-06 | 1,500 | 1,341 |
 
 계정: tier A 14/14, tier B 16/16, tier C 6/8, tier D 6/10 (적재완료/전체). 목록은 zones/gwangju/accounts.csv, 회차 기록은 collection-log.md.
 
@@ -33,9 +33,9 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 
 | 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
 |---|---|---|---|---|---|
-| 01-shared | 부산 1차: 실사용자 공유 이력 3개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 701 | 1,787 |
-| 02-tierA-1 | 부산 2차: tier A 팔로워 상위 6개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 1,789 | 2,617 |
-| 03-refresh-1006 | 부산 3차: 적재 완료 9개 계정 증분 갱신(9/22~10/6) | 2026-10-06 | 2026-10-06 | 87 | 196 |
+| 01-shared | 부산 1차: 실사용자 공유 이력 3개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 701 | 1,809 |
+| 02-tierA-1 | 부산 2차: tier A 팔로워 상위 6개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 1,789 | 2,650 |
+| 03-refresh-1006 | 부산 3차: 적재 완료 9개 계정 증분 갱신(9/22~10/6) | 2026-10-06 | 2026-10-06 | 87 | 197 |
 
 계정: tier A 7/53, tier B 1/42, tier C 1/51, tier D 0/41 (적재완료/전체). 목록은 zones/busan/accounts.csv, 회차 기록은 collection-log.md.
 
@@ -43,7 +43,7 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 
 | 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
 |---|---|---|---|---|---|
-| 01-shared-1 | 서울 1차: 실사용자 공유 이력이 가장 많은 8개 계정 백필(12개월) | 2026-10-07 | 2026-10-07 | 2,182 | 1,554 |
+| 01-shared-1 | 서울 1차: 실사용자 공유 이력이 가장 많은 8개 계정 백필(12개월) | 2026-10-07 | 2026-10-07 | 2,182 | 1,563 |
 
 계정: tier A 4/52, tier B 2/19, tier C 2/22, tier D 0/37 (적재완료/전체). 목록은 zones/seoul/accounts.csv, 회차 기록은 collection-log.md.
 
@@ -101,6 +101,8 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
   1. `node scripts/fix_place_links.mjs --zone gwangju --changes human_changes.json --places human_new_places.json --log human_fix_log.json`, busan 도 같은 명령.
   2. `node scripts/fix_place_links.mjs --zone busan --changes listaudit_changes.json --places listaudit_new_places.json --log listaudit_fix_log.json`
   3. `node scripts/add_place_links.mjs --zone busan --changes listaudit_add_changes.json --places listaudit_new_places.json --log listaudit_add_fix_log.json`
+  3-1. 위치 태그 점검(부산): `node scripts/fix_place_links.mjs --zone busan --changes tagcheck_changes.json --places tagcheck_new_places.json --log tagcheck_fix_log.json`
+  3-2. 못 찾은 이름 다시 찾기(광주, 부산, 서울): `node scripts/add_place_links.mjs --zone <zone> --changes unres_add_changes.json --places unres_new_places.json --log unres_add_fix_log.json`
   4. 새 장소 썸네일: `node scripts/fill_place_thumbs.mjs --zone <zone> --ids <새 장소 카카오 ID>`(이제 릴스 썸네일 주소를 같이 쓴다).
   5. 썸네일 복사본 정리: `node scripts/dedup_place_thumbs.mjs --dry-run` 을 보고 `node scripts/dedup_place_thumbs.mjs`(약 0.71GB 줄어든다).
   6. RUNBOOK 의 검증 SQL 과 cacheable 점검(장소 없는 재사용 캐시 0, 장소 있는 꺼진 캐시는 파이프라인 캐시가 있는 2건뿐).
