@@ -508962,24 +508962,13 @@
   "names": [
    "커피창고로"
   ],
-  "addresses": [
-   "목포시 상동 1147-7"
-  ],
+  "addresses": [],
   "hints": [],
   "posts": [
-   "DSZiPVhj0Ml"
+   "DXCF28XDmyp"
   ],
-  "picked": {
-   "kakao_place_id": "520387007",
-   "name": "커피창고로",
-   "category": "음식점 > 카페",
-   "road_address": "전남광주통합특별시 목포시 평화로 51",
-   "address": "전남광주통합특별시 목포시 상동 1147-7",
-   "latitude": 34.79567619333672,
-   "longitude": 126.4306444059819,
-   "telephone": "061-284-7439"
-  },
-  "method": "region_fix:replace",
+  "picked": null,
+  "method": "dropped:region_fix",
   "candidates": []
  },
  "커프커프하우스 | 동구": {
@@ -516899,6 +516888,158 @@
    "telephone": "062-520-6000"
   },
   "method": "region_fix:web_review",
+  "candidates": []
+ },
+ "창평국밥 | 북구": {
+  "search_name": "창평국밥",
+  "region": "북구",
+  "names": [
+   "창평국밥"
+  ],
+  "addresses": [],
+  "hints": [],
+  "posts": [
+   "DVFTtgJFo6f"
+  ],
+  "picked": null,
+  "method": "dropped:region_fix",
+  "candidates": []
+ },
+ "황금회포차 | 북구": {
+  "search_name": "황금회포차",
+  "region": "북구",
+  "names": [
+   "황금회포차"
+  ],
+  "addresses": [
+   "북구 용봉동 1387-3"
+  ],
+  "hints": [],
+  "posts": [
+   "DdV15haDasX"
+  ],
+  "picked": null,
+  "method": "dropped:region_fix",
+  "candidates": []
+ },
+ "오자미해물포차 | 서구": {
+  "search_name": "오자미해물포차",
+  "region": "서구",
+  "names": [
+   "오자미해물포차"
+  ],
+  "addresses": [
+   "광주 서구 상무민주로5번길 16"
+  ],
+  "hints": [],
+  "posts": [
+   "DPTVtzIj_Bu"
+  ],
+  "picked": {
+   "kakao_place_id": "1781754336",
+   "name": "오자미해물포차 동명점",
+   "category": "음식점 > 술집 > 실내포장마차",
+   "road_address": "전남광주통합특별시 동구 제봉로138번길 8-1",
+   "address": "전남광주통합특별시 동구 장동 56",
+   "latitude": 35.15046008612657,
+   "longitude": 126.92205069614846,
+   "telephone": null
+  },
+  "method": "region_fix:web_review",
+  "candidates": []
+ },
+ "세라젬웰카페 | 서구": {
+  "search_name": "세라젬웰카페",
+  "region": "서구",
+  "names": [
+   "세라젬웰카페"
+  ],
+  "addresses": [],
+  "hints": [],
+  "posts": [
+   "DVLGPGAAVbS"
+  ],
+  "picked": null,
+  "method": "dropped:region_fix",
+  "candidates": []
+ },
+ "양지리 | 동구": {
+  "search_name": "양지리",
+  "region": "동구",
+  "names": [
+   "양지리"
+  ],
+  "addresses": [
+   "동구 장동 58-26"
+  ],
+  "hints": [],
+  "posts": [
+   "DdV15haDasX"
+  ],
+  "picked": null,
+  "method": "dropped:region_fix",
+  "candidates": []
+ },
+ "하찌 | 남구": {
+  "search_name": "하찌",
+  "region": "남구",
+  "names": [
+   "하찌"
+  ],
+  "addresses": [],
+  "hints": [],
+  "posts": [
+   "DS4b0_LDUOE"
+  ],
+  "picked": null,
+  "method": "dropped:region_fix",
+  "candidates": []
+ },
+ "달콤테이블 | 동구": {
+  "search_name": "달콤테이블",
+  "region": "동구",
+  "names": [
+   "달콤테이블"
+  ],
+  "addresses": [
+   "광주 동구 독립로 268 롯데백화점 광주점 지하 1층"
+  ],
+  "hints": [],
+  "posts": [
+   "DYuCDXbzszB"
+  ],
+  "picked": null,
+  "method": "dropped:region_fix",
+  "candidates": []
+ },
+ "온유재스파 | 서구": {
+  "search_name": "온유재스파",
+  "region": "서구",
+  "names": [
+   "온유재스파"
+  ],
+  "addresses": [],
+  "hints": [],
+  "posts": [
+   "DVLGPGAAVbS"
+  ],
+  "picked": null,
+  "method": "dropped:region_fix",
+  "candidates": []
+ },
+ "마녀김밥 | 광산구": {
+  "search_name": "마녀김밥",
+  "region": "광산구",
+  "names": [
+   "마녀김밥"
+  ],
+  "addresses": [],
+  "hints": [],
+  "posts": [
+   "DPQtDTvCWYy"
+  ],
+  "picked": null,
+  "method": "dropped:region_fix",
   "candidates": []
  }
 }

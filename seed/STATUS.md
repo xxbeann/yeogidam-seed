@@ -5,10 +5,10 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 | zone | 이름 | 상태 | 방식 | 계정 | 적재완료 | 대기 | 시드 릴스 | 시드 장소 | 회차 | 마지막 수집 | 마지막 적재 | 다음 갱신 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | gunja | 서울 군자역 | archived | keyword | 0 | 0 | 0 | 110 | 165 | 1 | 2026-09-02 | 2026-09-02 |  |
-| gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8543 | 3944 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
-| busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2582 | 3540 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
+| gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8543 | 3943 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
+| busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2577 | 3652 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
 | seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2182 | 1554 | 1 | 2026-10-07 | 2026-10-07 | 2026-10-14 |
-| **합계** | | | | 365 | 59 | 306 | 13,417 | 9,169 (zone 간 중복 제거) | | | | |
+| **합계** | | | | 365 | 59 | 306 | 13,412 | 9,279 (zone 간 중복 제거) | | | | |
 
 ## gunja (서울 군자역)
 
@@ -20,9 +20,9 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 
 | 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
 |---|---|---|---|---|---|
-| 01-shared | 광주 1차: 실사용자 공유 이력 계정 4개 | 2026-09-15 | 2026-09-15 | 1,224 | 2,039 |
+| 01-shared | 광주 1차: 실사용자 공유 이력 계정 4개 | 2026-09-15 | 2026-09-15 | 1,224 | 2,037 |
 | 02-tierA | 광주 2차: tier A 13개 계정 | 2026-09-15 | 2026-09-15 | 2,742 | 1,778 |
-| 03-tierB-refresh | 광주 3차: tier B 12개 계정 + 17계정 증분 갱신 1 | 2026-09-21 | 2026-09-21 | 2,573 | 1,708 |
+| 03-tierB-refresh | 광주 3차: tier B 12개 계정 + 17계정 증분 갱신 1 | 2026-09-21 | 2026-09-21 | 2,573 | 1,707 |
 | 04-gomgom | 광주 4차: gwangju__gomgom 신규 백필 + chyo.eun 증분(실패 릴스 2건 대응) | 2026-09-23 | 2026-09-23 | 258 | 246 |
 | 05-refresh-1006 | 광주 5차: 적재 완료 29개 계정 증분 갱신(9/21~10/6), chyo.eun → chyo.eun_ 개명 반영 | 2026-10-06 | 2026-10-06 | 246 | 267 |
 | 06-tierCD | 광주 6차: tier C, D 남은 계정 12개 백필(12개월), 휴면 6개 제외 | 2026-10-06 | 2026-10-06 | 1,500 | 1,304 |
@@ -33,8 +33,8 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 
 | 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
 |---|---|---|---|---|---|
-| 01-shared | 부산 1차: 실사용자 공유 이력 3개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 702 | 1,766 |
-| 02-tierA-1 | 부산 2차: tier A 팔로워 상위 6개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 1,793 | 2,498 |
+| 01-shared | 부산 1차: 실사용자 공유 이력 3개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 701 | 1,787 |
+| 02-tierA-1 | 부산 2차: tier A 팔로워 상위 6개 계정 백필(12개월) | 2026-09-22 | 2026-09-22 | 1,789 | 2,617 |
 | 03-refresh-1006 | 부산 3차: 적재 완료 9개 계정 증분 갱신(9/22~10/6) | 2026-10-06 | 2026-10-06 | 87 | 196 |
 
 계정: tier A 7/53, tier B 1/42, tier C 1/51, tier D 0/41 (적재완료/전체). 목록은 zones/busan/accounts.csv, 회차 기록은 collection-log.md.
@@ -97,6 +97,13 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 - [ ] 부산 zone.json 에 `region_terms` 넣기. 후보는 부산 16개 구군(중구, 서구, 동구, 영도구, 부산진구, 동래구, 남구, 북구, 해운대구, 사하구, 금정구, 강서구, 연제구, 수영구, 사상구, 기장군)과 양산, 김해, 창원, 울산이다. 부산과 경남은 zone 자체라 넣지 않는다.
 - [ ] 서울 zone.json 에 `region_terms` 넣기. 후보는 서울 25개 구와 성남, 수원, 고양, 용인, 인천이다. 서울과 경기는 넣지 않는다.
 - [ ] 넣은 뒤 첫 회차는 지역 붙은 키를 한 번 다시 조회한다(증분 회차 약 400건, 백필 약 1,800건). 그 뒤로는 새 키가 누적된다.
+- [ ] Supabase 막힘이 풀리면 운영 DB 에 넣기(2026-10-10 대기분, seed/ 에서 `set -a; source .env.local; set +a; export SUPABASE_URL=https://hbbrgudsbvnwuylxqlta.supabase.co` 후 차례대로, 각 단계는 --dry-run 을 먼저 본다).
+  1. `node scripts/fix_place_links.mjs --zone gwangju --changes human_changes.json --places human_new_places.json --log human_fix_log.json`, busan 도 같은 명령.
+  2. `node scripts/fix_place_links.mjs --zone busan --changes listaudit_changes.json --places listaudit_new_places.json --log listaudit_fix_log.json`
+  3. `node scripts/add_place_links.mjs --zone busan --changes listaudit_add_changes.json --places listaudit_new_places.json --log listaudit_add_fix_log.json`
+  4. 새 장소 썸네일: `node scripts/fill_place_thumbs.mjs --zone <zone> --ids <새 장소 카카오 ID>`(이제 릴스 썸네일 주소를 같이 쓴다).
+  5. 썸네일 복사본 정리: `node scripts/dedup_place_thumbs.mjs --dry-run` 을 보고 `node scripts/dedup_place_thumbs.mjs`(약 0.71GB 줄어든다).
+  6. RUNBOOK 의 검증 SQL 과 cacheable 점검(장소 없는 재사용 캐시 0, 장소 있는 꺼진 캐시는 파이프라인 캐시가 있는 2건뿐).
 - [ ] 가게 이름 칸과 주소 칸이 따로 놓인 격자형 목록 이미지는 OCR 글자 순서가 칸 순서와 달라 옆 칸 주소가 붙는다. 보류 재판정(2026-10-10)에서 부산 DauhmEWEsNh, Da7Bq7jElZ_, Da9FNpqD2XH, DWsI86lDYg4, DbMh-6GkY8F, DSvzDFyCPnz, DV2EQ9clHDi 에서 확인했다. 같은 게시물의 다른 장소(금강복아구전문점, 부산돼지국밥, 소바재우재, 히떼로스터리, 커피스페이스바, 빠따슈, 차르콜, 보이브라질과 리얼브라질)도 확정이 틀렸을 수 있고 숙성고 동아대점은 빠져 있으니, 장소가 많은 목록 게시물을 이미지로 점검하고 PARSE_GUIDE 에 칸 위치로 짝짓는 규칙을 넣는다.
-- [ ] 옛 이름 키 지역 어긋남 점검(2026-10-10)에서 카카오맵 웹과 이미지로도 정하지 못한 23건(광주 14, 부산 9)을 사람이 판정한다. 목록과 다시 반영하는 방법은 `zones/_review/HUMAN_REVIEW.md`.
+- [ ] 옛 이름 키 지역 어긋남 점검(2026-10-10)에서 카카오맵 웹과 이미지로도 정하지 못한 8건(광주 4, 부산 4)을 사람이 판정한다. 모두 가게 인스타그램 공지나 미쉐린, 블루리본 같은 바깥 정보가 필요하다. 목록과 다시 반영하는 방법은 `zones/_review/HUMAN_REVIEW.md`.
 

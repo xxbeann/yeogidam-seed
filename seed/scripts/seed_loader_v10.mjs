@@ -46,20 +46,19 @@ const normUser = (u) => { if (!u) return null; const l = u.toLowerCase(); return
 { const { data, error } = await sb.from("profiles").select("id, nickname").eq("id", seed_user_id).maybeSingle(); if (error || !data) { console.error("시드 계정 조회 실패 — 중단", error?.message); process.exit(1); } console.log(`시드 계정: ${data.nickname ?? ""} ${data.id} / PIPELINE_VERSION=${PV} / ${DRY ? "DRY-RUN" : "LIVE"}`); }
 
 // 1. places upsert (기존 썸네일 보존)
-const placeId = new Map(); let pNew = 0, pKept = 0, pFail = 0;
+const placeId = new Map(), needThumb = new Set(); let pNew = 0, pKept = 0, pFail = 0;   // needThumb: 썸네일이 없는 장소(2단계에서 그 장소가 나온 릴스 썸네일 주소를 같이 쓴다)
 for (const p of places) {
   try {
     const { data: ex } = await sb.from("places").select("id, thumbnail_url").eq("kakao_place_id", p.kakao_place_id).maybeSingle();
     if (DRY) { placeId.set(p.kakao_place_id, ex?.id ?? `dry-${p.kakao_place_id}`); ex ? pKept++ : pNew++; if ((pNew + pKept) % 200 === 0) console.log(`  places 진행 ${pNew + pKept}/${places.length}`); continue; }
-    let thumb = ex?.thumbnail_url ?? null;
-    if (!thumb && p.thumbnail_file && existsSync(abs(p.thumbnail_file))) thumb = await upload(`seed/${p.kakao_place_id}-manual.jpg`, abs(p.thumbnail_file));
+    const thumb = ex?.thumbnail_url ?? null;   // 장소 썸네일을 따로 올리지 않는다(릴스 썸네일과 같은 이미지라 저장 공간만 두 배로 든다, 2026-10-10)
     const { data, error } = await sb.from("places").upsert({
       kakao_place_id: p.kakao_place_id, name: p.name, category: p.category ?? null, road_address: p.road_address ?? null, address: p.address ?? null,
       latitude: p.latitude, longitude: p.longitude, kakao_place_url: `https://map.kakao.com/link/map/${p.kakao_place_id}`, telephone: p.telephone ?? null,
       source_address: p.source_address ?? null, ...(ex?.thumbnail_url ? {} : { thumbnail_url: thumb, thumbnail_source: thumb ? "manual" : null }),
     }, { onConflict: "kakao_place_id" }).select("id").single();
     if (error) throw new Error(error.message);
-    placeId.set(p.kakao_place_id, data.id); ex ? pKept++ : pNew++; if ((pNew + pKept) % 100 === 0) console.log(`  places 진행 ${pNew + pKept}/${places.length}`);
+    placeId.set(p.kakao_place_id, data.id); if (!thumb) needThumb.add(data.id); ex ? pKept++ : pNew++; if ((pNew + pKept) % 100 === 0) console.log(`  places 진행 ${pNew + pKept}/${places.length}`);
   } catch (e) { pFail++; console.error(`place 실패 ${p.kakao_place_id} ${p.name}:`, e.message); }
 }
 console.log(`places: 신규 ${pNew}, 기존 ${pKept}, 실패 ${pFail}`);
@@ -81,6 +80,7 @@ for (const r of reels.slice(0, LIMIT)) {
 
     const reelId = randomUUID(), token = randomUUID();
     const thumbUrl = await upload(`reels/${reelId}.jpg`, abs(r.thumbnail_file));
+    await shareThumb(ids, thumbUrl);
     const author = normUser(r.author_username);
     const { error: e1 } = await sb.from("reels").insert({ id: reelId, user_id: seed_user_id, instagram_url: r.canonical_url, instagram_shortcode: r.shortcode, source: "url_input",
       processing_status: "COMPLETED", processing_version: PV, failure_reason: null, save_mode: "AUTO_SAVE", processing_token: token,
@@ -90,7 +90,17 @@ for (const r of reels.slice(0, LIMIT)) {
     done++; if (done % 25 === 0 || done <= 5) console.log(`OK ${done}/${reels.length} ${r.shortcode} (장소 ${ids.length})`);
   } catch (e) { fail++; console.error(`reel 실패 ${r.shortcode}:`, e.message); }
 }
-console.log(`reels: 완료 ${done}, 스킵 ${skip}, 실패 ${fail}${DRY ? " (dry-run)" : ""}`);
+console.log(`reels: 완료 ${done}, 스킵 ${skip}, 실패 ${fail}${DRY ? " (dry-run)" : ""} | 썸네일 없는 장소 ${needThumb.size}`);
+
+// 썸네일이 없는 장소는 그 장소가 처음 나온 릴스의 썸네일 주소를 같이 쓴다(이미 썸네일이 있으면 두지 않는다)
+async function shareThumb(ids, thumbUrl) {
+  for (const pid of ids) {
+    if (!needThumb.has(pid) || !thumbUrl) continue;
+    const { error } = await sb.from("places").update({ thumbnail_url: thumbUrl, thumbnail_source: "manual" }).eq("id", pid).is("thumbnail_url", null);
+    if (error) throw new Error(`places.thumbnail_url: ${error.message}`);
+    needThumb.delete(pid);
+  }
+}
 
 // reels 행 다음 단계: 캐시(reel_extractions) → extraction_id → 캐시 장소 → 릴스 장소 → 보관함
 async function finishReel(r, reelId, token, thumbUrl, ids) {
@@ -126,6 +136,7 @@ if (!DRY) {
       if (act && act.length) { console.warn(`활성 캐시 존재 — 마저 채우기 건너뜀 ${r.shortcode}`); continue; }
       const ids = r.kakao_place_ids.map((k) => placeId.get(k)).filter(Boolean);
       if (!ids.length) continue;
+      await shareThumb(ids, o.instagram_thumbnail_url);
       await finishReel(r, o.id, o.processing_token, o.instagram_thumbnail_url, ids);
       finished++; console.log(`마저 채움 ${r.shortcode} (장소 ${ids.length})`);
     } catch (e) { console.error(`마저 채우기 실패 ${r.shortcode}:`, e.message); }
