@@ -3,21 +3,28 @@
   python3 scripts/kakaomap_web.py search "밍차이 일산"          → ID | 이름 | 도로명 | 지번 | 분류 | 전화 (최대 10줄)
   python3 scripts/kakaomap_web.py search "밍차이" --near 킨텍스로   (주소에 그 말이 든 후보만)
   python3 scripts/kakaomap_web.py detail 1242414909              → 이름, 영업 상태, 분류, 주소, 위경도, 전화, 정보 갱신일
-요청 사이에 0.7초를 쉬고, 같은 요청은 /tmp/kakaomap_web_cache.json 에 저장해 다시 묻지 않는다.
+요청 사이에 0.7초를 쉬고, 같은 요청은 /tmp/kakaomap_web_cache.json(과 새 결과를 덧붙이는 .jsonl)에 저장해 다시 묻지 않는다.
 """
 import json, sys, time, os, fcntl, urllib.request, urllib.parse
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36"
-CACHE = "/tmp/kakaomap_web_cache.json"
+CACHE = "/tmp/kakaomap_web_cache.json"; CACHE_LOG = CACHE + "l"   # 새 결과는 줄 단위로 덧붙인다(큰 JSON 을 요청마다 다시 쓰면 느리다)
+_mem = None
+def _load():
+    global _mem
+    if _mem is None:
+        _mem = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
+        if os.path.exists(CACHE_LOG):
+            for line in open(CACHE_LOG):
+                try: k, v = json.loads(line); _mem[k] = v
+                except Exception: pass
+    return _mem
 def _cache(key, fn):
-    with open(CACHE + ".lock", "w") as lk:
-        fcntl.flock(lk, fcntl.LOCK_EX)
-        c = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
-        if key in c: return c[key]
+    m = _load()
+    if key in m: return m[key]
     v = fn(); time.sleep(0.7)
-    with open(CACHE + ".lock", "w") as lk:
-        fcntl.flock(lk, fcntl.LOCK_EX)
-        c = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
-        c[key] = v; json.dump(c, open(CACHE, "w"), ensure_ascii=False)
+    m[key] = v
+    with open(CACHE_LOG, "a") as f:
+        fcntl.flock(f, fcntl.LOCK_EX); f.write(json.dumps([key, v], ensure_ascii=False) + "\n")
     return v
 def _get(url, headers):
     for i in range(3):

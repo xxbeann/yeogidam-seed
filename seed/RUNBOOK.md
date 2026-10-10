@@ -35,6 +35,8 @@ python3 scripts/fetch_media.py --zone $Z --round $R           # needs_media 게�
 # 에이전트에게: data/needs_media_<suffix>.json 의 게시물을 media/<code>/ 이미지로 읽어 data/parsed_media_<suffix>/<code>.json
 ```
 
+목록 이미지(가게 여러 곳을 칸으로 나눈 이미지)는 맥 OCR(`scripts/ocr_media.py`)로 읽지 않고 Opus 이미지 판독으로 읽는다(PARSE_GUIDE 8). 맥 OCR 은 글자를 줄 순서로 읽어 옆 칸 주소가 붙고 꾸민 글씨를 깨뜨려서, 부산 목록 게시물 135개를 다시 보니 빠진 음식점이 388곳 나왔다(2026-10-10). 이미지 판독이 막혀 OCR 을 써야 하면, 그 회차 안에서 목록 게시물을 이미지로 다시 점검한다(listaudit 방식, `zones/busan/data/region_audit/listaudit_*`).
+
 카카오 확정 전에 두 종류를 `relevant: false`(장소 비움, skip_reason 기록)로 뺀다. 해외 여행 게시물(대만, 오사카 등)은 국내 동명 지점에 잘못 붙고, 권역 밖 장소를 수십 곳 늘어놓은 전국 모음(고속도로 휴게소, 벚꽃 명소)은 엉뚱한 식당에 붙는다. 장소가 20곳 넘는 게시물과 캡션 앞부분의 해외 지명으로 골라 눈으로 확인한다.
 
 ## 4. 장소 확정 → 감사 (Opus 5, 3명) → 반영
@@ -48,6 +50,14 @@ python3 scripts/audit_matches.py --zone $Z --round $R         # data/audit_targe
 KAKAO_REST_API_KEY=$KAKAO_REST_API_KEY python3 scripts/apply_audit.py --zone $Z --round $R
 ```
 
+확정 규칙(`kakao_resolve.py`, 2026-10-10 고침). 앱 파이프라인(2026-Yeogidam `KakaoPlaceSearcher`)과 지점 정정에서 배운 것이다.
+- 음식점 분류 후보만 본다. 같은 이름의 공방, 꽃집, 아파트가 먼저 잡혀 게시물이 장소 없이 남는 일을 막는다.
+- 유일 후보와 주소 반경 후보도 이름(지점명을 뗀 이름)이 겹쳐야 고른다. 반경 검색은 정확도순으로 받는다(거리순은 같은 건물의 다른 가게가 앞에 온다).
+- 같은 이름 지점이 여럿인데 주소나 지역 단서로 하나를 못 고르면 가장 가까운 곳을 고르지 않고 미확정(`multi:`)으로 둔다. 김금자숯불갈비 동림점과 양산점처럼 같은 구 안의 다른 지점이 붙는 오류가 여기서 생겼다.
+- 검색 API 로 못 찾은 이름과 `multi:` 미확정은 카카오맵 웹으로 다시 찾는다(검색 API 에 없는 새 가게가 많다). `kakao_resolve.py` 가 이 단계까지 하고(method 가 `web:address` 나 `web:region_unique`), 그래도 남은 미확정은 감사에서 본다.
+- 확정 규칙을 고치면 `python3 scripts/resolve_regression.py` 로 예전에 틀렸던 사례(미술공방, 공장, 산마루, 김금자숯불갈비, 여백 등)가 맞게 나오는지 확인한다.
+- 이미 적재한 게시물의 못 찾은 이름은 `python3 scripts/unresolved_web_candidates.py --zone $Z` 로 훑는다(바로 정할 것은 unres_auto, 판정할 것은 unres_batch_NN).
+
 ## 5. 조립 → 사용자 검토
 
 ```bash
@@ -56,6 +66,11 @@ python3 scripts/build_seed.py --zone $Z --round $R            # rounds/$R/seed_d
 # 검토 후: 틀린 장소는 kakao_resolved.json 에서 picked 를 비우거나 바꾸고 build_seed 를 다시 돌린다.
 python3 scripts/mark_reviewed.py --zone $Z --round $R         # 검토 완료 ID 기록, md 삭제
 ```
+
+적재 전 점검(2026-10-10 추가). 아래에서 걸린 것은 감사처럼 판정해 `kakao_resolved.json` 이나 회차 파일에 반영한 뒤 build_seed 를 다시 돌린다.
+- 위치 태그 거리: `python3 scripts/location_tag_check.py --zone $Z` 가 가게 이름이 담긴 인스타 위치 태그와 300m 넘게 떨어진 연결을 뽑는다(같은 구 안의 다른 지점, 캡션에 주소가 없는 게시물을 잡는다).
+- 목록 게시물 칸 수: 캡션의 "N곳"이나 번호 수, 이미지 칸 수보다 붙은 장소가 크게 적은 게시물은 이미지로 다시 읽는다.
+- 표본 원본 대조: 회차마다 무작위 20개를 캡션, 이미지, 위치 태그와 대조해 틀리게 붙은 장소와 빠진 장소를 세고 collection-log 에 비율을 남긴다(골든셋 검증 방식, 2026-10-10 광주 40건에서 12건이 틀렸다).
 
 ## 6. 적재 (배포본 PIPELINE_VERSION 확인 후)
 
