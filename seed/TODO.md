@@ -49,7 +49,8 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 - [ ] 서울 zone.json 에 `region_terms` 넣기. 후보는 서울 25개 구와 성남, 수원, 고양, 용인, 인천이다. 서울과 경기는 넣지 않는다.
 - [ ] 넣은 뒤 첫 회차는 지역 붙은 키를 한 번 다시 조회한다(증분 회차 약 400건, 백필 약 1,800건). 그 뒤로는 새 키가 누적된다.
 - Supabase 상태(2026-10-10): 저장 용량 초과(`exceed_storage_size_quota`, 무료 플랜 1GB 한도에 사용 1.6GB)로 REST, Storage 공개 주소, 업로드가 모두 402 를 돌려준다. 운영 1.1.0 앱의 썸네일도 같은 주소라 지금 내려오지 않는다. Pro 결제 여부는 팀이 논의 중이다.
-- [ ] Supabase 막힘이 풀리면 운영 DB 에 넣기(2026-10-10 대기분, seed/ 에서 `set -a; source .env.local; set +a; export SUPABASE_URL=https://hbbrgudsbvnwuylxqlta.supabase.co` 후 차례대로, 각 단계는 --dry-run 을 먼저 본다).
+- 운영 DB 는 Supabase 가 아니라 RDS 로 옮겨 가므로, 2026-10-10 에 시드 파일에만 반영한 정정(사람 판정, 목록 게시물 점검, 위치 태그 점검, 못 찾은 이름 다시 찾기, 카카오에서 사라진 장소)은 Supabase 에 넣지 않고 컷오버 때 이관이 seed_data.json 을 읽어 RDS 에 넣는다(2026-10-10 사용자 결정, data-migration 세션에 알림). 아래 목록은 컷오버 전에 Supabase 를 다시 써야 할 때만 쓴다.
+- [ ] (Supabase 를 다시 쓸 때만) 막힘이 풀리면 운영 DB 에 넣기(2026-10-10 대기분, seed/ 에서 `set -a; source .env.local; set +a; export SUPABASE_URL=https://hbbrgudsbvnwuylxqlta.supabase.co` 후 차례대로, 각 단계는 --dry-run 을 먼저 본다).
   1. `node scripts/fix_place_links.mjs --zone gwangju --changes human_changes.json --places human_new_places.json --log human_fix_log.json`, busan 도 같은 명령.
   2. `node scripts/fix_place_links.mjs --zone busan --changes listaudit_changes.json --places listaudit_new_places.json --log listaudit_fix_log.json`
   3. `node scripts/add_place_links.mjs --zone busan --changes listaudit_add_changes.json --places listaudit_new_places.json --log listaudit_add_fix_log.json`
@@ -65,7 +66,7 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 ## 컷오버(Supabase → RDS)
 
 - 이관은 `woowa-prototype/data-migration/` 에서 한다. 별도 git 프로젝트이고 data-migration 세션이 맡으며, 바깥 저장소는 `.git/info/exclude` 로 이 폴더를 무시한다. 이관은 `seed/` 를 읽기만 하고, 작업 규칙은 `data-migration/CLAUDE.md` 에 있다.
-- [ ] 컷오버 날 이관이 `zones/*/rounds/*/seed_data.json` 을 전부 다시 읽고 seed 커밋 해시와 파일별 sha256 을 남긴다. 그래서 컷오버 직전에 seed 작업 트리를 커밋해 둔다.
+- [ ] 컷오버 날 이관이 `zones/*/rounds/*/seed_data.json` 을 전부 다시 읽고 seed 커밋 해시와 파일별 sha256 을 남긴다. 그래서 컷오버 직전에 seed 작업 트리를 커밋해 둔다. 이관이 대표 사진을 받은 뒤 시드 파일에 새로 붙은 장소 165곳(`zones/_review/places_added_after_photo_fetch.json`)은 컷오버 전에 대표 사진을 더 받아야 한다.
 - Spring 에는 시드 계정 행(reels, saved_places, reel_places 등)을 옮기지 않는다. 시드 게시물은 `source_type=SEEDED` 게시물과 media_places, places 로만 들어간다.
 - [x] 꺼 둔 시드 릴스(`zones/_review/DISABLED_REELS.md`, 운영 DB 에서 `cacheable = false`)는 이관에서 옮기지 않는다(2026-10-10 data-migration 결정). 시드 파일에 없고 실사용자 공유도 없으며, SEEDED 게시물은 스키마상 SUCCEEDED 여야 해서 장소 없는 SEEDED 게시물을 둘 수 없다. 컷오버 뒤 누가 공유하면 Spring 파이프라인이 새로 분석한다.
 - [ ] 컷오버 뒤 새 회차는 RUNBOOK 6번(Supabase 적재)을 RDS 적재로 바꾼다. data-migration 의 시드 내보내기와 변환 단계를 다시 쓸 계획이다.
