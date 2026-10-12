@@ -1,0 +1,564 @@
+[
+ {
+  "shortcode": "DcTVz4rz_JI",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일(seed 커밋 기준)과 운영 DB 의 시드 계정 연결을 맞춘다(db_seed_diff.mjs).",
+  "old_kakao_place_id": "930253680",
+  "new_kakao_place_id": "465922451",
+  "decision": "replace",
+  "reel_id": "46cbecca-48b7-4633-a112-a166f90cbcc6",
+  "extraction_id": "1003f161-834b-43b0-abc4-c1d064fcdce0",
+  "old_place": "5595480d-40f0-47b9-9ff1-52557220aa8d",
+  "new_place": "af7a4e3e-eafa-4572-8c8a-2d856fe961aa",
+  "extraction_places": {
+   "before": [
+    [
+     "5595480d-40f0-47b9-9ff1-52557220aa8d",
+     0
+    ]
+   ],
+   "after": [
+    [
+     "af7a4e3e-eafa-4572-8c8a-2d856fe961aa",
+     0
+    ]
+   ],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "5595480d-40f0-47b9-9ff1-52557220aa8d",
+     0
+    ]
+   ],
+   "after": [
+    [
+     "af7a4e3e-eafa-4572-8c8a-2d856fe961aa",
+     0
+    ]
+   ],
+   "changed": true
+  },
+  "reel_place_id_before": "5595480d-40f0-47b9-9ff1-52557220aa8d",
+  "reel_place_id_after": "af7a4e3e-eafa-4572-8c8a-2d856fe961aa"
+ },
+ {
+  "shortcode": "DamoGmmkvlD",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일(seed 커밋 기준)과 운영 DB 의 시드 계정 연결을 맞춘다(db_seed_diff.mjs).",
+  "old_kakao_place_id": "26928724",
+  "new_kakao_place_id": "20328442",
+  "decision": "replace",
+  "reel_id": "50641617-aef4-4062-a6aa-e03914103046",
+  "extraction_id": "11e94dae-7fab-4b2d-8144-d306b85f03f2",
+  "old_place": "3319201e-dca5-4bbe-aa6d-5f4a779a1aa1",
+  "new_place": "9961f6b1-4794-4abf-a61c-76fd515ef0e4",
+  "extraction_places": {
+   "before": [
+    [
+     "33961a60-f0c6-43c1-85e9-199a9af2e857",
+     0
+    ],
+    [
+     "a3c850d4-1646-434a-b271-eb46cbe9baec",
+     1
+    ],
+    [
+     "a6b4df48-ec86-4bef-9f0d-a5c2497333b3",
+     2
+    ],
+    [
+     "4f345770-ad7f-4909-adf8-43cf3d5b5053",
+     3
+    ],
+    [
+     "cd5e888a-d899-402e-9e22-358b952f6980",
+     4
+    ],
+    [
+     "24de366a-41e3-4dc9-9b6c-214a6f33021d",
+     5
+    ],
+    [
+     "3319201e-dca5-4bbe-aa6d-5f4a779a1aa1",
+     6
+    ],
+    [
+     "7ae10eeb-dfb7-4e80-af45-6b4f4c9ad75a",
+     7
+    ]
+   ],
+   "after": [
+    [
+     "33961a60-f0c6-43c1-85e9-199a9af2e857",
+     0
+    ],
+    [
+     "a3c850d4-1646-434a-b271-eb46cbe9baec",
+     1
+    ],
+    [
+     "a6b4df48-ec86-4bef-9f0d-a5c2497333b3",
+     2
+    ],
+    [
+     "4f345770-ad7f-4909-adf8-43cf3d5b5053",
+     3
+    ],
+    [
+     "cd5e888a-d899-402e-9e22-358b952f6980",
+     4
+    ],
+    [
+     "24de366a-41e3-4dc9-9b6c-214a6f33021d",
+     5
+    ],
+    [
+     "7ae10eeb-dfb7-4e80-af45-6b4f4c9ad75a",
+     7
+    ],
+    [
+     "9961f6b1-4794-4abf-a61c-76fd515ef0e4",
+     6
+    ]
+   ],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "33961a60-f0c6-43c1-85e9-199a9af2e857",
+     0
+    ],
+    [
+     "a3c850d4-1646-434a-b271-eb46cbe9baec",
+     1
+    ],
+    [
+     "a6b4df48-ec86-4bef-9f0d-a5c2497333b3",
+     2
+    ],
+    [
+     "4f345770-ad7f-4909-adf8-43cf3d5b5053",
+     3
+    ],
+    [
+     "cd5e888a-d899-402e-9e22-358b952f6980",
+     4
+    ],
+    [
+     "24de366a-41e3-4dc9-9b6c-214a6f33021d",
+     5
+    ],
+    [
+     "3319201e-dca5-4bbe-aa6d-5f4a779a1aa1",
+     6
+    ],
+    [
+     "7ae10eeb-dfb7-4e80-af45-6b4f4c9ad75a",
+     7
+    ]
+   ],
+   "after": [
+    [
+     "33961a60-f0c6-43c1-85e9-199a9af2e857",
+     0
+    ],
+    [
+     "a3c850d4-1646-434a-b271-eb46cbe9baec",
+     1
+    ],
+    [
+     "a6b4df48-ec86-4bef-9f0d-a5c2497333b3",
+     2
+    ],
+    [
+     "4f345770-ad7f-4909-adf8-43cf3d5b5053",
+     3
+    ],
+    [
+     "cd5e888a-d899-402e-9e22-358b952f6980",
+     4
+    ],
+    [
+     "24de366a-41e3-4dc9-9b6c-214a6f33021d",
+     5
+    ],
+    [
+     "7ae10eeb-dfb7-4e80-af45-6b4f4c9ad75a",
+     7
+    ],
+    [
+     "9961f6b1-4794-4abf-a61c-76fd515ef0e4",
+     6
+    ]
+   ],
+   "changed": true
+  },
+  "reel_place_id_before": "33961a60-f0c6-43c1-85e9-199a9af2e857"
+ },
+ {
+  "shortcode": "DYuRUEFzdCE",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일에서 빠진 게시물이라 운영 DB 의 시드 계정 연결을 모두 뺀다.",
+  "old_kakao_place_id": "1254172423",
+  "new_kakao_place_id": null,
+  "decision": "drop",
+  "reel_id": "6076a929-ec68-4019-8f00-c4b086580295",
+  "extraction_id": "502717a4-a837-496d-b4bb-83b4fffa9890",
+  "old_place": "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_place_id_before": "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+  "reel_place_id_after": null,
+  "uncached": true
+ },
+ {
+  "shortcode": "DR6gGQjE1Ys",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일에서 빠진 게시물이라 운영 DB 의 시드 계정 연결을 모두 뺀다.",
+  "old_kakao_place_id": "1254172423",
+  "new_kakao_place_id": null,
+  "decision": "drop",
+  "reel_id": "6173beab-1406-49bb-83be-bd42a4e8f2aa",
+  "extraction_id": "1cf50a50-ba93-4f2f-bc75-e7a43cf600df",
+  "old_place": "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_place_id_before": "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+  "reel_place_id_after": null,
+  "uncached": true
+ },
+ {
+  "shortcode": "DZHWLwjEsuS",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일(seed 커밋 기준)과 운영 DB 의 시드 계정 연결을 맞춘다(db_seed_diff.mjs).",
+  "old_kakao_place_id": "16934945",
+  "new_kakao_place_id": null,
+  "decision": "drop",
+  "reel_id": "62f3ae87-d6f5-4f5e-ad43-ab5b3221fbce",
+  "extraction_id": "61eb939d-cf5e-4568-ad7b-b97ecc82ef60",
+  "old_place": "f551bb3f-ce48-4a6c-aee9-d1797addcfda",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "86d93426-206f-46bf-915a-14efe0e9ce90",
+     0
+    ],
+    [
+     "c69d35c9-d0e7-4c49-99e8-9a5ca3a7dbf9",
+     1
+    ],
+    [
+     "54572cd8-bb07-4b37-a677-3eb970da98ac",
+     2
+    ],
+    [
+     "21077cfe-a157-467e-b2bc-4f544fd3e6a9",
+     3
+    ],
+    [
+     "f551bb3f-ce48-4a6c-aee9-d1797addcfda",
+     4
+    ],
+    [
+     "1c43aa10-6b03-4cdb-b84d-27fb0eec03a4",
+     5
+    ],
+    [
+     "07048043-6517-409f-8636-636719861729",
+     6
+    ],
+    [
+     "65988b22-afa2-4336-9e99-917aee5d3fa4",
+     7
+    ]
+   ],
+   "after": [
+    [
+     "86d93426-206f-46bf-915a-14efe0e9ce90",
+     0
+    ],
+    [
+     "c69d35c9-d0e7-4c49-99e8-9a5ca3a7dbf9",
+     1
+    ],
+    [
+     "54572cd8-bb07-4b37-a677-3eb970da98ac",
+     2
+    ],
+    [
+     "21077cfe-a157-467e-b2bc-4f544fd3e6a9",
+     3
+    ],
+    [
+     "1c43aa10-6b03-4cdb-b84d-27fb0eec03a4",
+     5
+    ],
+    [
+     "07048043-6517-409f-8636-636719861729",
+     6
+    ],
+    [
+     "65988b22-afa2-4336-9e99-917aee5d3fa4",
+     7
+    ]
+   ],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "86d93426-206f-46bf-915a-14efe0e9ce90",
+     0
+    ],
+    [
+     "c69d35c9-d0e7-4c49-99e8-9a5ca3a7dbf9",
+     1
+    ],
+    [
+     "54572cd8-bb07-4b37-a677-3eb970da98ac",
+     2
+    ],
+    [
+     "21077cfe-a157-467e-b2bc-4f544fd3e6a9",
+     3
+    ],
+    [
+     "f551bb3f-ce48-4a6c-aee9-d1797addcfda",
+     4
+    ],
+    [
+     "1c43aa10-6b03-4cdb-b84d-27fb0eec03a4",
+     5
+    ],
+    [
+     "07048043-6517-409f-8636-636719861729",
+     6
+    ],
+    [
+     "65988b22-afa2-4336-9e99-917aee5d3fa4",
+     7
+    ]
+   ],
+   "after": [
+    [
+     "86d93426-206f-46bf-915a-14efe0e9ce90",
+     0
+    ],
+    [
+     "c69d35c9-d0e7-4c49-99e8-9a5ca3a7dbf9",
+     1
+    ],
+    [
+     "54572cd8-bb07-4b37-a677-3eb970da98ac",
+     2
+    ],
+    [
+     "21077cfe-a157-467e-b2bc-4f544fd3e6a9",
+     3
+    ],
+    [
+     "1c43aa10-6b03-4cdb-b84d-27fb0eec03a4",
+     5
+    ],
+    [
+     "07048043-6517-409f-8636-636719861729",
+     6
+    ],
+    [
+     "65988b22-afa2-4336-9e99-917aee5d3fa4",
+     7
+    ]
+   ],
+   "changed": true
+  },
+  "reel_place_id_before": "86d93426-206f-46bf-915a-14efe0e9ce90"
+ },
+ {
+  "shortcode": "DaSLZZ4zInS",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일에서 빠진 게시물이라 운영 DB 의 시드 계정 연결을 모두 뺀다.",
+  "old_kakao_place_id": "1254172423",
+  "new_kakao_place_id": null,
+  "decision": "drop",
+  "reel_id": "7e22ee8f-341b-4bf2-8383-af93957153e3",
+  "extraction_id": "8f3d14ae-a177-4c89-97b7-ee76e37275c7",
+  "old_place": "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_place_id_before": "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+  "reel_place_id_after": null,
+  "uncached": true
+ },
+ {
+  "shortcode": "DUaFGa-k1qx",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일에서 빠진 게시물이라 운영 DB 의 시드 계정 연결을 모두 뺀다.",
+  "old_kakao_place_id": "1254172423",
+  "new_kakao_place_id": null,
+  "decision": "drop",
+  "reel_id": "a74b9ba3-ab16-460a-a1c6-c81af4c41107",
+  "extraction_id": "7b9a8a4f-bb09-4f06-afc5-6fba1df1e35b",
+  "old_place": "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+  "new_place": null,
+  "extraction_places": {
+   "before": [
+    [
+     "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+     0
+    ]
+   ],
+   "after": [],
+   "changed": true
+  },
+  "reel_place_id_before": "c8defafd-bb96-4502-86f6-c8dbf7398b2e",
+  "reel_place_id_after": null,
+  "uncached": true
+ },
+ {
+  "shortcode": "DTHtyisE3EG",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일(seed 커밋 기준)과 운영 DB 의 시드 계정 연결을 맞춘다(db_seed_diff.mjs).",
+  "old_kakao_place_id": "296092503",
+  "new_kakao_place_id": "670467729",
+  "decision": "replace",
+  "reel_id": "c95a45af-469d-458a-9ebf-6c4d64ea9b96",
+  "extraction_id": "9993fed0-8ead-4134-9cd9-a576a7d8f764",
+  "old_place": "cd97067a-1003-47b3-9abc-2273318c864a",
+  "new_place": "7103a6a7-c466-4a8b-994f-0a7de61c33e3",
+  "extraction_places": {
+   "before": [
+    [
+     "cd97067a-1003-47b3-9abc-2273318c864a",
+     0
+    ]
+   ],
+   "after": [
+    [
+     "7103a6a7-c466-4a8b-994f-0a7de61c33e3",
+     0
+    ]
+   ],
+   "changed": true
+  },
+  "reel_places": {
+   "before": [
+    [
+     "cd97067a-1003-47b3-9abc-2273318c864a",
+     0
+    ]
+   ],
+   "after": [
+    [
+     "7103a6a7-c466-4a8b-994f-0a7de61c33e3",
+     0
+    ]
+   ],
+   "changed": true
+  },
+  "reel_place_id_before": "cd97067a-1003-47b3-9abc-2273318c864a",
+  "reel_place_id_after": "7103a6a7-c466-4a8b-994f-0a7de61c33e3"
+ }
+]

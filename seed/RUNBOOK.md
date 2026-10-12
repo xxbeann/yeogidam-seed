@@ -79,6 +79,10 @@ python3 scripts/mark_reviewed.py --zone $Z --round $R         # 검토 완료 ID
 
 컷오버(Supabase → RDS) 뒤에는 이 단계가 RDS 적재로 바뀐다(data-migration 의 시드 내보내기와 변환 단계, TODO 의 컷오버 절).
 
+- `--pipeline-version` 은 배포된 `save-instagram-reel` 의 PIPELINE_VERSION 과 같아야 앱이 시드 캐시를 다시 쓴다(2026-10-10 부터 11). 버전이 다르면 시드 캐시는 한 번도 쓰이지 않는다.
+- 배포본 버전이 올라가면, 배포한 사람에게 캐시 행 모양(`reel_extractions`, `reel_extraction_places` 의 열과 값 형식)이 같다는 확인을 받은 뒤 `node scripts/bump_seed_pipeline.mjs --from <옛> --to <새> --turn-on --dry-run` 을 보고 같은 명령을 `--dry-run` 없이 돌려 이미 넣은 시드 캐시를 올린다(2026-10-12 에 10 에서 11 로 올림).
+- 시드 파일을 고친 뒤 운영 DB 를 맞출 때는 `node scripts/db_seed_diff.mjs`(읽기 전용 대조) → `python3 scripts/db_sync_changes.py`(zone 마다 sync_changes.json, sync_add_changes.json, sync_new_places.json) → `fix_place_links.mjs --changes sync_changes.json --places sync_new_places.json --log sync_fix_log.json` → `add_place_links.mjs --changes sync_add_changes.json --places sync_new_places.json --log sync_add_fix_log.json`(각 단계는 --dry-run 먼저) → 새 장소 썸네일 `fill_place_thumbs.mjs --ids` → `db_seed_diff.mjs` 로 다시 대조한다. data-migration 이 Supabase 를 읽는 동안("내보내기 시작"과 "내보내기 끝" 알림 사이)에는 쓰지 않는다.
+
 ```bash
 set -a; source .env.local; set +a; export SUPABASE_URL=https://hbbrgudsbvnwuylxqlta.supabase.co
 node scripts/seed_loader_v10.mjs --pipeline-version 10 --zone $Z --round $R --dry-run

@@ -10,7 +10,7 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 | seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2178 | 1562 | 1 | 2026-10-07 | 2026-10-07 | 2026-10-14 |
 | **합계** | | | | 365 | 59 | 306 | 13,343 | 9,431 (zone 간 중복 제거) | | | | |
 
-꺼 둔 시드 릴스(운영 DB 에서 분석 결과 cacheable = false, seed_data.json 에는 없음): busan 22(+DB 반영 대기 16), gwangju 56(+DB 반영 대기 56), seoul 0(+DB 반영 대기 4). 목록과 이유는 zones/_review/DISABLED_REELS.md.
+꺼 둔 시드 릴스(운영 DB 에서 분석 결과 cacheable = false, seed_data.json 에는 없음): busan 37, gwangju 109, seoul 4. 목록과 이유는 zones/_review/DISABLED_REELS.md.
 
 ## gunja (서울 군자역)
 
@@ -101,20 +101,10 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 - [ ] 부산 zone.json 에 `region_terms` 넣기. 후보는 부산 16개 구군(중구, 서구, 동구, 영도구, 부산진구, 동래구, 남구, 북구, 해운대구, 사하구, 금정구, 강서구, 연제구, 수영구, 사상구, 기장군)과 양산, 김해, 창원, 울산이다. 부산과 경남은 zone 자체라 넣지 않는다.
 - [ ] 서울 zone.json 에 `region_terms` 넣기. 후보는 서울 25개 구와 성남, 수원, 고양, 용인, 인천이다. 서울과 경기는 넣지 않는다.
 - [ ] 넣은 뒤 첫 회차는 지역 붙은 키를 한 번 다시 조회한다(증분 회차 약 400건, 백필 약 1,800건). 그 뒤로는 새 키가 누적된다.
-- Supabase 상태(2026-10-10): 저장 용량 초과(`exceed_storage_size_quota`, 무료 플랜 1GB 한도에 사용 1.6GB)로 REST, Storage 공개 주소, 업로드가 모두 402 를 돌려준다. 운영 1.1.0 앱의 썸네일도 같은 주소라 지금 내려오지 않는다. Pro 결제 여부는 팀이 논의 중이다.
-- 운영 DB 는 Supabase 가 아니라 RDS 로 옮겨 가므로, 2026-10-10 에 시드 파일에만 반영한 정정(사람 판정, 목록 게시물 점검, 위치 태그 점검, 못 찾은 이름 다시 찾기, 카카오에서 사라진 장소)은 Supabase 에 넣지 않고 컷오버 때 이관이 seed_data.json 을 읽어 RDS 에 넣는다(2026-10-10 사용자 결정, data-migration 세션에 알림). 아래 목록은 컷오버 전에 Supabase 를 다시 써야 할 때만 쓴다.
-- [ ] (Supabase 를 다시 쓸 때만) 막힘이 풀리면 운영 DB 에 넣기(2026-10-10 대기분, seed/ 에서 `set -a; source .env.local; set +a; export SUPABASE_URL=https://hbbrgudsbvnwuylxqlta.supabase.co` 후 차례대로, 각 단계는 --dry-run 을 먼저 본다).
-  1. `node scripts/fix_place_links.mjs --zone gwangju --changes human_changes.json --places human_new_places.json --log human_fix_log.json`, busan 도 같은 명령.
-  2. `node scripts/fix_place_links.mjs --zone busan --changes listaudit_changes.json --places listaudit_new_places.json --log listaudit_fix_log.json`
-  3. `node scripts/add_place_links.mjs --zone busan --changes listaudit_add_changes.json --places listaudit_new_places.json --log listaudit_add_fix_log.json`
-  3-1. 위치 태그 점검(부산): `node scripts/fix_place_links.mjs --zone busan --changes tagcheck_changes.json --places tagcheck_new_places.json --log tagcheck_fix_log.json`
-  3-2. 못 찾은 이름 다시 찾기(광주, 부산, 서울): `node scripts/add_place_links.mjs --zone <zone> --changes unres_add_changes.json --places unres_new_places.json --log unres_add_fix_log.json`
-  3-3. 카카오에서 사라진 장소(광주, 부산): `node scripts/fix_place_links.mjs --zone <zone> --changes kakao404_changes.json --places kakao404_new_places.json --log kakao404_fix_log.json`
-  3-4. 캡션 주소 거리 점검(광주, 부산, 서울)과 정가네(광주): `node scripts/fix_place_links.mjs --zone <zone> --changes addrcheck_changes.json --places addrcheck_new_places.json --log addrcheck_fix_log.json` 뒤에 `add_place_links.mjs --changes addrcheck_add_changes.json`, 광주는 `misc_changes.json` 도 같은 방법으로 넣는다.
-  3-5. 지역 낱말 때문에 놓친 이름(광주, 부산)과 허브원(광주): `node scripts/add_place_links.mjs --zone <zone> --changes unres2_add_changes.json --places unres2_new_places.json --log unres2_add_fix_log.json`, 광주는 `golden2_add_changes.json` 도 넣는다. 군자 시드의 음식점 아닌 5곳은 운영 DB 에서 지우지 않는다.
-  4. 새 장소 썸네일(Supabase 1.1.0 앱용, 이관은 Supabase Storage 를 쓰지 않는다): `node scripts/fill_place_thumbs.mjs --zone <zone> --ids <새 장소 카카오 ID>`(이제 릴스 썸네일 주소를 같이 쓴다).
-  5. 썸네일 복사본 정리(Supabase 1.1.0 앱용): `node scripts/dedup_place_thumbs.mjs --dry-run` 을 보고 `node scripts/dedup_place_thumbs.mjs`(약 0.71GB 줄어든다).
-  6. RUNBOOK 의 검증 SQL 과 cacheable 점검(장소 없는 재사용 캐시 0, 장소 있는 꺼진 캐시는 파이프라인 캐시가 있는 2건뿐), 그리고 `python3 scripts/disabled_reels.py` 로 꺼 둔 릴스 목록을 다시 뽑는다(대기 5건이 꺼진다).
+- [x] Supabase 동기화(2026-10-12, 사용자 요청): Supabase 는 Pro 플랜으로 풀렸고(저장소 한도 100GB, 사용 1.6GB, DB 114MB), 앱은 컷오버 전까지 1~2주 더 Supabase 를 쓴다(api-migration 세션). `scripts/db_seed_diff.mjs`(읽기 전용 대조)로 시드 파일과 운영 DB 시드 계정 행의 차이를 세고, `scripts/db_sync_changes.py` 로 변경 목록(zone 마다 sync_changes.json, sync_add_changes.json, sync_new_places.json)을 만들어 `fix_place_links.mjs` 와 `add_place_links.mjs` 로 넣었다. 바꾸기 148, 빼기 111, 덧붙이기 783, 새 장소 347곳(썸네일은 모두 시드 릴스 썸네일을 같이 써서 새로 올린 파일 없음)이고, 다시 대조해 시드 파일과 같음을 확인했다. 8월 19일에 따로 넣은 옛 시드 게시물 6개(v8 캐시, 시드 파일에 원래 없음)는 건드리지 않았고, 실사용자 캐시가 먼저 있어 시드 계정 행이 없는 게시물 18개는 그대로다. 실사용자 행은 건드리지 않았다.
+- [x] 시드 캐시를 앱의 분석 버전으로 올림(2026-10-12): `save-instagram-reel` 이 2026-10-10 04:37 KST 에 PIPELINE_VERSION 11 로 재배포된 뒤 v10 시드 캐시가 한 번도 쓰이지 않아서, 배포한 러키에게 캐시 행 모양이 같다는 확인을 받고(사용자 전달) `scripts/bump_seed_pipeline.mjs --from 10 --to 11 --turn-on` 으로 시드 캐시 13,474개를 v11 로 올렸다. 같은 게시물의 v10 파이프라인 캐시와 겹쳐 꺼 두었던 2개(DSW2pMuEhZA, DU-AnaaAA39)도 v11 에서 켰다. 지금 시드 캐시는 v11 켜짐 13,324개(모두 장소 있음), 꺼짐 150개(장소 없음), 옛 v8 6개다. 앱의 PIPELINE_VERSION 이 다시 바뀌면 배포한 사람에게 캐시 행 모양을 확인한 뒤 같은 스크립트로 올린다.
+- [ ] (Supabase 를 닫을 때) 썸네일 복사본 정리: `node scripts/dedup_place_thumbs.mjs --dry-run` 을 보고 `node scripts/dedup_place_thumbs.mjs`(place-thumbnails/seed/ 약 0.68GB). 지우면 되돌리기 어렵고 Pro 플랜이라 급하지 않아 미뤘다(api-migration 세션 권고).
+- 운영 RDS 의 시드는 Supabase 를 거치지 않고 data-migration 이 로컬 시드 파일에서 넣으며(시드 계정 행은 이관하지 않음), data-migration 이 Supabase 를 읽는 동안("내보내기 시작"과 "내보내기 끝" 알림 사이)에는 Supabase 쓰기를 멈춘다.
 - [x] 격자형 목록 이미지의 OCR 칸 어긋남: 부산 OCR 목록 게시물 135개를 이미지로 다시 읽어 바꾸기 21, 빼기 30, 덧붙이기 388 을 시드 파일에 반영했고(운영 DB 대기), PARSE_GUIDE 8번과 RUNBOOK 3단계에 칸 위치로 짝짓는 규칙을 넣었다(2026-10-10).
 - [x] 캡션 주소 거리 점검(2026-10-10): 캡션 주소에서 300m 넘게 떨어진 연결 275개(광주 164, 부산 83, 서울 28)를 판정해 바꾸기 74, 덧붙이기 5, 빼기 27 을 시드 파일에 반영했고, 지역 낱말 때문에 놓친 이름 123묶음에서 게시물 연결 91개를 덧붙였다. 군자 시드의 음식점이 아닌 5곳(연결 6개)도 뺐다(sprint2 세션을 거친 사용자 결정, 운영 Supabase 의 군자 행은 그대로). 확정 규칙에 캡션 주소 거리 막이(`far:`)와 주소별 확정(`by_address`)을 넣었다.
 - [x] 네이버로 확인할 31건(`zones/_review/NAVER_CHECK.md`, 2026-10-12): 네이버 검색 API(NAVER API HUB, 키는 `seed/.env.local` 의 `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`)로 확인했다. 바뀐 건은 꽃달다 연결 하나를 뺀 것뿐이고, 다시 확인한 14건은 모두 앞선 판정이 맞았다. 크롬 확장은 naver.com 을 막으므로 네이버는 `scripts/naver_search.py` 로만 본다.

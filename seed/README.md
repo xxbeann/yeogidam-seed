@@ -11,6 +11,7 @@ seed/
 ├── zones.csv                     zone 목록 (zone_id, 이름, 방식, 상태, 시작일)
 ├── RUNBOOK.md                    한 회차를 돌리는 순서 (채집 → 파싱 → 판독 → 확정 → 감사 → 조립 → 적재 → 검증)
 ├── PARSE_GUIDE.md                캡션·이미지에서 장소를 뽑는 규칙 (서브에이전트용)
+├── SEED_CRITERIA.md              시드에 넣을 게시물과 장소를 고른 기준 (모은 범위, 뽑는 가게, 카카오 확정, 점검, 바뀐 이력)
 ├── adr-seed-account-collection.md 계정 기반 수집 결정, 갱신 주기 7일 근거, 모니터링
 ├── .env.local                    SUPABASE_SERVICE_ROLE_KEY (gitignore)
 ├── scripts/                      zone 공용 스크립트. 전부 --zone <id> --round <id> 로 대상을 받는다
@@ -22,7 +23,10 @@ seed/
 │   ├── audit_matches.py          감사 대상 추출, apply_audit.py 판정 반영
 │   ├── find_dups.py              재업로드 중복, build_seed.py 시드 조립 + 검토 목록
 │   ├── mark_reviewed.py          검토 완료 ID 기록, status.py 현황판, registry_md.py 계정 레지스트리 문서
-│   └── seed_loader_v10.mjs       운영 DB 적재 (v10 파이프라인 모양)
+│   ├── seed_loader_v10.mjs       운영 DB 적재 (v10 파이프라인 모양, --pipeline-version 은 배포본 버전과 같게)
+│   ├── db_seed_diff.mjs          시드 파일과 운영 DB 시드 계정 행 대조(읽기 전용), db_sync_changes.py 차이를 반영 목록으로
+│   ├── bump_seed_pipeline.mjs    배포본 PIPELINE_VERSION 이 오르면 시드 캐시 버전을 따라 올림
+│   └── addr_distance_check.py    캡션 주소 거리 점검(addrlib.py), review_to_fixes.py 판정을 정정 목록으로, naver_search.py 네이버 검색 API
 └── zones/
     ├── _review/                  zone 을 걸친 검토 문서: HUMAN_REVIEW.md(사람 판정 기록, 2026-10-12 완료), DISABLED_REELS.md(꺼 둔 시드 릴스, scripts/disabled_reels.py 가 생성), NAVER_CHECK.md(네이버 확인 기록, 2026-10-12 완료)
     └── <zone_id>/

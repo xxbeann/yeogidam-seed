@@ -1,0 +1,98 @@
+[
+ {
+  "shortcode": "DcTVz4rz_JI",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일(seed 커밋 기준)과 운영 DB 의 시드 계정 연결을 맞춘다(db_seed_diff.mjs).",
+  "old_kakao_place_id": "930253680",
+  "new_kakao_place_id": "465922451",
+  "decision": "replace"
+ },
+ {
+  "shortcode": "DamoGmmkvlD",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일(seed 커밋 기준)과 운영 DB 의 시드 계정 연결을 맞춘다(db_seed_diff.mjs).",
+  "old_kakao_place_id": "26928724",
+  "new_kakao_place_id": "20328442",
+  "decision": "replace"
+ },
+ {
+  "shortcode": "DYuRUEFzdCE",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일에서 빠진 게시물이라 운영 DB 의 시드 계정 연결을 모두 뺀다.",
+  "old_kakao_place_id": "1254172423",
+  "new_kakao_place_id": null,
+  "decision": "drop"
+ },
+ {
+  "shortcode": "DR6gGQjE1Ys",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일에서 빠진 게시물이라 운영 DB 의 시드 계정 연결을 모두 뺀다.",
+  "old_kakao_place_id": "1254172423",
+  "new_kakao_place_id": null,
+  "decision": "drop"
+ },
+ {
+  "shortcode": "DZHWLwjEsuS",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일(seed 커밋 기준)과 운영 DB 의 시드 계정 연결을 맞춘다(db_seed_diff.mjs).",
+  "old_kakao_place_id": "16934945",
+  "new_kakao_place_id": null,
+  "decision": "drop"
+ },
+ {
+  "shortcode": "DaSLZZ4zInS",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일에서 빠진 게시물이라 운영 DB 의 시드 계정 연결을 모두 뺀다.",
+  "old_kakao_place_id": "1254172423",
+  "new_kakao_place_id": null,
+  "decision": "drop"
+ },
+ {
+  "shortcode": "DUaFGa-k1qx",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일에서 빠진 게시물이라 운영 DB 의 시드 계정 연결을 모두 뺀다.",
+  "old_kakao_place_id": "1254172423",
+  "new_kakao_place_id": null,
+  "decision": "drop"
+ },
+ {
+  "shortcode": "DTHtyisE3EG",
+  "round": null,
+  "key": "",
+  "post_region": "",
+  "linked": true,
+  "address_raw": null,
+  "reason": "시드 파일(seed 커밋 기준)과 운영 DB 의 시드 계정 연결을 맞춘다(db_seed_diff.mjs).",
+  "old_kakao_place_id": "296092503",
+  "new_kakao_place_id": "670467729",
+  "decision": "replace"
+ }
+]

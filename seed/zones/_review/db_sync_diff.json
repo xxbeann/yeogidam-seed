@@ -1,0 +1,219 @@
+{
+ "generated": "2026-10-12T12:35:40.164Z",
+ "summary": {
+  "file_reels": 13342,
+  "db_seed_reels": 13482,
+  "file_reel_not_in_db": 18,
+  "same": 13472,
+  "add_links": 0,
+  "drop_links": 21,
+  "reels_to_add": 0,
+  "reels_to_drop": 6,
+  "cache_should_turn_on": 2,
+  "cache_should_turn_off": 6,
+  "not_own_cache": 2,
+  "reel_places_mismatch": 0,
+  "places_missing_in_db": 0,
+  "pipeline": {
+   "8": 6,
+   "10": 13474
+  }
+ },
+ "reels": [
+  {
+   "shortcode": "DZUYaH9xCQf",
+   "zone": null,
+   "reel_id": "04792036-ef84-4044-a985-3bb4fc0057c6",
+   "extraction_id": "fb87f00b-d5c4-49f4-9f16-71dc5320d029",
+   "cacheable": true,
+   "pipeline_version": 8,
+   "in_file": false,
+   "have": [
+    "977177107",
+    "2060101394",
+    "15638506",
+    "8708426",
+    "1664189231",
+    "2132611355",
+    "27384654",
+    "1420643780"
+   ],
+   "want": [],
+   "add": [],
+   "drop": [
+    "977177107",
+    "2060101394",
+    "15638506",
+    "8708426",
+    "1664189231",
+    "2132611355",
+    "27384654",
+    "1420643780"
+   ],
+   "reel_places_mismatch": false
+  },
+  {
+   "shortcode": "DSW2pMuEhZA",
+   "zone": "gwangju",
+   "reel_id": "112ba6aa-65a0-49d1-8592-69c7cfc26bf2",
+   "extraction_id": "b4739363-63a2-4712-b06b-b8937a039871",
+   "cacheable": false,
+   "pipeline_version": 10,
+   "in_file": true,
+   "have": [
+    "14902833"
+   ],
+   "want": [
+    "14902833"
+   ],
+   "add": [],
+   "drop": [],
+   "reel_places_mismatch": false
+  },
+  {
+   "shortcode": "DaVCbeMBlJz",
+   "zone": null,
+   "reel_id": "1216eebd-cc68-4317-af94-c952d66839c9",
+   "extraction_id": "11955ca9-ea8a-43c7-9313-326e8e11412d",
+   "cacheable": true,
+   "pipeline_version": 8,
+   "in_file": false,
+   "have": [
+    "685537653",
+    "1415151658"
+   ],
+   "want": [],
+   "add": [],
+   "drop": [
+    "685537653",
+    "1415151658"
+   ],
+   "reel_places_mismatch": false
+  },
+  {
+   "shortcode": "Da_d-ohyGYb",
+   "zone": null,
+   "reel_id": "6cbd4e17-286c-42b7-9981-d288db95ee5d",
+   "extraction_id": "d084705b-3714-474e-893c-95a3b54f80ea",
+   "cacheable": true,
+   "pipeline_version": 8,
+   "in_file": false,
+   "have": [
+    "207726421",
+    "1519964150",
+    "1624809693"
+   ],
+   "want": [],
+   "add": [],
+   "drop": [
+    "207726421",
+    "1519964150",
+    "1624809693"
+   ],
+   "reel_places_mismatch": false
+  },
+  {
+   "shortcode": "DcLEeXUzPjC",
+   "zone": null,
+   "reel_id": "8693857a-e65c-42c8-9c6b-378c9934b9e2",
+   "extraction_id": "1a26b40f-870d-400e-a867-d238eda90eba",
+   "cacheable": true,
+   "pipeline_version": 8,
+   "in_file": false,
+   "have": [
+    "1048550547"
+   ],
+   "want": [],
+   "add": [],
+   "drop": [
+    "1048550547"
+   ],
+   "reel_places_mismatch": false
+  },
+  {
+   "shortcode": "DauXArmzipG",
+   "zone": null,
+   "reel_id": "94afc54a-7c8e-436c-af2c-9f246507c116",
+   "extraction_id": "750356d7-fdb2-4067-8164-2a1c9b95b49d",
+   "cacheable": true,
+   "pipeline_version": 8,
+   "in_file": false,
+   "have": [
+    "321220117",
+    "2090097105",
+    "621172721"
+   ],
+   "want": [],
+   "add": [],
+   "drop": [
+    "321220117",
+    "2090097105",
+    "621172721"
+   ],
+   "reel_places_mismatch": false
+  },
+  {
+   "shortcode": "Db-v5wuIl1H",
+   "zone": null,
+   "reel_id": "9fac4ace-3152-4a12-851b-1b64217e6fbf",
+   "extraction_id": "cff7ba77-9283-4f6d-b4b7-b7ed92c757f8",
+   "cacheable": true,
+   "pipeline_version": 8,
+   "in_file": false,
+   "have": [
+    "1306563140",
+    "1992986294",
+    "1552267525",
+    "23513087"
+   ],
+   "want": [],
+   "add": [],
+   "drop": [
+    "1306563140",
+    "1992986294",
+    "1552267525",
+    "23513087"
+   ],
+   "reel_places_mismatch": false
+  },
+  {
+   "shortcode": "DU-AnaaAA39",
+   "zone": "busan",
+   "reel_id": "d5317d26-701f-4271-907d-5382d948bb25",
+   "extraction_id": "86609cd6-e01f-42d4-b5f4-3ec55622d345",
+   "cacheable": false,
+   "pipeline_version": 10,
+   "in_file": true,
+   "have": [
+    "167184500"
+   ],
+   "want": [
+    "167184500"
+   ],
+   "add": [],
+   "drop": [],
+   "reel_places_mismatch": false
+  }
+ ],
+ "file_reels_not_in_db": [
+  "DcihfB4uQZY",
+  "DdkgtPvpaUf",
+  "Dd3zlmPva1D",
+  "DcLSK2plADh",
+  "DZpUn3-RVtU",
+  "Dd32SCYTB1s",
+  "Dd513_3xf7J",
+  "DdDrOE9ktYt",
+  "DVfoYAIE3dY",
+  "DX04vVTzk3y",
+  "DZSZWW3T7Xq",
+  "DbijADZTClE",
+  "Dd5LNiCzi1n",
+  "DUP9nzxEpK_",
+  "DVPmFm2Ekjh",
+  "DdAmhS3krN2",
+  "DcvnFe4BI0W",
+  "DdBoo-VhjJo"
+ ],
+ "places_missing_in_db": []
+}

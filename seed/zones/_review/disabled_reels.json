@@ -1,37 +1,7 @@
 {
- "source": "스냅샷 2026-10-10(`disabled_reels_db.json`)",
+ "source": "운영 DB(2026-10-12)",
  "generated": "2026-10-12",
  "reels": [
-  {
-   "zone": "busan",
-   "shortcode": "DU-AnaaAA39",
-   "url": "https://www.instagram.com/p/DU-AnaaAA39/",
-   "status": "꺼 둠",
-   "category": "다른 분석 결과가 대신 쓰임",
-   "removed": [
-    "앨리스사라다 김해율하점"
-   ],
-   "introduced": [
-    "앨리스사라다"
-   ],
-   "caption": "단 이틀! 사라다빵먹고 텀블러, 에코백 받쟈 !",
-   "reason": "맞는 장소를 다시 붙였지만, 같은 게시물을 앱이 따로 분석한 결과(같은 장소)가 먼저 재사용되고 있어 이 결과는 켤 수 없다(유일 인덱스)."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DSW2pMuEhZA",
-   "url": "https://www.instagram.com/p/DSW2pMuEhZA/",
-   "status": "꺼 둠",
-   "category": "다른 분석 결과가 대신 쓰임",
-   "removed": [
-    "한우일번지식육식당X규이치"
-   ],
-   "introduced": [
-    "한우일번지식육식당 규이치 상무점"
-   ],
-   "caption": "여기선 2만원이면 투쁠 소고기 데이트 가능해요🐂‼️",
-   "reason": "맞는 장소를 다시 붙였지만, 같은 게시물을 앱이 따로 분석한 결과(같은 장소)가 먼저 재사용되고 있어 이 결과는 켤 수 없다(유일 인덱스)."
-  },
   {
    "zone": "busan",
    "shortcode": "DPTexI3EtcC",
@@ -51,6 +21,26 @@
    ],
    "caption": "이번 연휴 방문하기 좋은 가을 명소 스팟 총모음!",
    "reason": "팔공산: 음식점이 아니다. 게시물은 가을 명소인 산을 말하고 음식점이 아니어서 붙이지 않습니다."
+  },
+  {
+   "zone": "busan",
+   "shortcode": "DS8rEynlWRS",
+   "url": "https://www.instagram.com/p/DS8rEynlWRS/",
+   "status": "꺼 둠",
+   "category": "맛집이 아닌 장소",
+   "removed": [
+    "투썸플레이스 송도해수욕장점"
+   ],
+   "introduced": [
+    "해운대해수욕장",
+    "삼락생태공원",
+    "광안리해수욕장",
+    "수영사적공원",
+    "삼광사",
+    "송도해수욕장"
+   ],
+   "caption": "[2026 상반기 부산 무조건 터질듯 21🎇]",
+   "reason": "게시물은 축제 모음이고 이 칸은 송도해수욕장 일원에서 열리는 송도달집축제를 소개하는데, 축제 장소 대신 근처의 투썸플레이스 송도해수욕장점이 붙어 뺍니다. (이미지 주소: 송도해수욕장 일원, 목록 점검 16)"
   },
   {
    "zone": "busan",
@@ -99,6 +89,46 @@
   },
   {
    "zone": "busan",
+   "shortcode": "DUklN-Hkrah",
+   "url": "https://www.instagram.com/p/DUklN-Hkrah/",
+   "status": "꺼 둠",
+   "category": "맛집이 아닌 장소",
+   "removed": [
+    "카페051 문현BIFC점"
+   ],
+   "introduced": [
+    "덕스 부산",
+    "롯데백화점 부산본점",
+    "센텀시티몰",
+    "아난티 컬처클럽",
+    "삼정타워",
+    "포디움다이브"
+   ],
+   "caption": "✨부산 2월 존잼 전시&팝업 전부 알려줄게✨",
+   "reason": "이미지의 BIFC 칸은 장유재 전시가 열리는 전시장이고 카페051 문현BIFC점은 게시물 어디에도 없으며, 맞는 장소는 음식점이 아니어서 뺍니다. (이미지 주소: 부산 남구 문현동 1229-1 (BIFC), 목록 점검 03)"
+  },
+  {
+   "zone": "busan",
+   "shortcode": "DUzHoUvlJp4",
+   "url": "https://www.instagram.com/p/DUzHoUvlJp4/",
+   "status": "꺼 둠",
+   "category": "맛집이 아닌 장소",
+   "removed": [
+    "명륜진사갈비 부산명지CGV점"
+   ],
+   "introduced": [
+    "민락수변공원",
+    "CGV 부산명지",
+    "CGV 드라이브인 영도",
+    "씨네드쉐프 템퍼시네마 센텀시티",
+    "CGV 서면상상마당",
+    "시글루"
+   ],
+   "caption": "[🎬부산 이색영화관 13곳 총정리🎬]",
+   "reason": "이미지는 같은 건물 9층의 영화관 CGV 부산명지점을 소개하는데 게시물에 없는 고깃집 명륜진사갈비 부산명지CGV점이 붙어 있고, 영화관은 음식점이 아니며 지금 붙은 장소도 카카오 상세 조회에서 나오지 않아 뺍니다. (이미지 주소: 강서구 명지국제8로10번길 38 9층, 목록 점검 01)"
+  },
+  {
+   "zone": "busan",
    "shortcode": "DWdw4lHAq8Z",
    "url": "https://www.instagram.com/p/DWdw4lHAq8Z/",
    "status": "꺼 둠",
@@ -119,6 +149,26 @@
   },
   {
    "zone": "busan",
+   "shortcode": "Da6gcHzD2Yc",
+   "url": "https://www.instagram.com/p/Da6gcHzD2Yc/",
+   "status": "꺼 둠",
+   "category": "맛집이 아닌 장소",
+   "removed": [
+    "다방 연제만화도서관점"
+   ],
+   "introduced": [
+    "초록공원",
+    "광안리해수욕장",
+    "온천천 자전거대여소",
+    "청사포",
+    "영화의전당",
+    "소담공원"
+   ],
+   "caption": "[지갑 없이도 알차게 즐기는 부산 무료데이트 27곳 총정리💕]",
+   "reason": "이미지는 무료 데이트 장소로 연제만화도서관(도서관)을 소개할 뿐 카페는 나오지 않는데, 같은 건물 1층의 다방 연제만화도서관점이 붙어 있고 도서관은 음식점이 아니라 뺍니다. (이미지 주소: 연제구 연수로208번길 16, 목록 점검 01)"
+  },
+  {
+   "zone": "busan",
    "shortcode": "DbsX82hEqGE",
    "url": "https://www.instagram.com/p/DbsX82hEqGE/",
    "status": "꺼 둠",
@@ -136,6 +186,41 @@
    ],
    "caption": "하반기에 쏟아지는 부산+근교 축제 총정리🌟",
    "reason": "정정으로 바꾼 장소가 음식점이 아니어서 뺐다"
+  },
+  {
+   "zone": "busan",
+   "shortcode": "Ddcuf6xDR6M",
+   "url": "https://www.instagram.com/p/Ddcuf6xDR6M/",
+   "status": "꺼 둠",
+   "category": "맛집이 아닌 장소",
+   "removed": [
+    "투썸플레이스 송도해수욕장점"
+   ],
+   "introduced": [
+    "광안리해수욕장",
+    "삼락생태공원",
+    "신세계센텀시티",
+    "영화의전당",
+    "동래읍성 북문",
+    "동래문화회관"
+   ],
+   "caption": "🍂부산 가을이 좋은이유 33가지 총정리🍂",
+   "reason": "이미지 칸은 송도해수욕장 일원에서 열리는 부산고등어축제를 소개할 뿐 카페를 소개하지 않는데, 시드에는 근처의 투썸플레이스 송도해수욕장점이 붙어 있어 뺍니다. (이미지 주소: 부산 송도해수욕장 일원, 목록 점검 15)"
+  },
+  {
+   "zone": "busan",
+   "shortcode": "Ddngq9aBsYQ",
+   "url": "https://www.instagram.com/p/Ddngq9aBsYQ/",
+   "status": "꺼 둠",
+   "category": "맛집이 아닌 장소",
+   "removed": [
+    "단디"
+   ],
+   "introduced": [
+    "단디 전포점"
+   ],
+   "caption": "전포에 100g에 2,500원 하는 빈티지샵이 생겼다고?! 👀",
+   "reason": "캡션의 단디 전포점은 무게로 옷을 파는 빈티지 옷가게로 카카오에서도 서전로46번길 80의 의류판매점이라 음식점이 아니고, 지금 붙은 일본식주점 단디는 다른 가게라서 연결을 뺍니다."
   },
   {
    "zone": "gwangju",
@@ -231,36 +316,6 @@
    "reason": "정정으로 바꾼 장소가 음식점이 아니어서 뺐다"
   },
   {
-   "zone": "gwangju",
-   "shortcode": "DRMCS_Rkm3x",
-   "url": "https://www.instagram.com/p/DRMCS_Rkm3x/",
-   "status": "꺼 둠",
-   "category": "시드 파일에 다시 붙임",
-   "removed": [
-    "신안왕새우직판장"
-   ],
-   "introduced": [
-    "신안왕새우직판장"
-   ],
-   "caption": "@주월동, 신안왕새우직판장",
-   "reason": "운영 DB 에서는 꺼져 있지만 시드 파일에서 맞는 장소를 다시 붙였다. 이관이 seed_data.json 을 읽어 RDS 로 옮긴다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DRaxc0QkrBg",
-   "url": "https://www.instagram.com/p/DRaxc0QkrBg/",
-   "status": "꺼 둠",
-   "category": "시드 파일에 다시 붙임",
-   "removed": [
-    "신안왕새우직판장"
-   ],
-   "introduced": [
-    "신안왕새우직판장"
-   ],
-   "caption": "🦪댓글쿠폰🦪자 이쪽으로 환승하실게요 ~",
-   "reason": "운영 DB 에서는 꺼져 있지만 시드 파일에서 맞는 장소를 다시 붙였다. 이관이 seed_data.json 을 읽어 RDS 로 옮긴다."
-  },
-  {
    "zone": "busan",
    "shortcode": "DPNrdBNkURv",
    "url": "https://www.instagram.com/p/DPNrdBNkURv/",
@@ -276,6 +331,81 @@
    "reason": "푸니푸니: 게시물이 말한 신세계 센텀시티 지하 1층의 푸딩 팝업이 카카오맵에 없어 붙일 장소가 없습니다."
   },
   {
+   "zone": "busan",
+   "shortcode": "DYjOJOKxNTH",
+   "url": "https://www.instagram.com/p/DYjOJOKxNTH/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
+   "removed": [
+    "광안제일분식"
+   ],
+   "introduced": [
+    "광안제일분식"
+   ],
+   "caption": "(긴급) 전국 최초의 왁뿌 쫀득 고구마",
+   "reason": "캡션의 광안제일분식은 서면 삼정타워 5층에서 6월 11일까지 연 기간 한정 팝업이라 카카오에 없고, 지금 붙은 곳은 수영구 수영로540번길 77의 다른 매장입니다."
+  },
+  {
+   "zone": "busan",
+   "shortcode": "DZyiOYFJ3Fn",
+   "url": "https://www.instagram.com/p/DZyiOYFJ3Fn/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
+   "removed": [
+    "월리24번지"
+   ],
+   "introduced": [
+    "월리24번지"
+   ],
+   "caption": "(부산 실시간) 단 일주일만 열리는",
+   "reason": "캡션의 월리24번지는 서면 롯데백화점 지하 1층에서 일주일만 연 누가크래커 팝업이라 카카오에 없고, 지금 붙은 곳은 거제시 거제중앙로3길의 다른 매장입니다."
+  },
+  {
+   "zone": "busan",
+   "shortcode": "DbFt9v0kpQZ",
+   "url": "https://www.instagram.com/p/DbFt9v0kpQZ/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
+   "removed": [
+    "소마드로잉카페 부산서면점"
+   ],
+   "introduced": [
+    "소마"
+   ],
+   "caption": "속보))) 부산 빵순이들 서면 지하로 당장 내려가야 함;;",
+   "reason": "캡션의 소마는 롯데백화점 부산본점 지하 2층에서 7월 24일부터 2주만 연 옥수수소금빵 팝업이라 카카오에 없고, 지금 붙은 소마드로잉카페는 이름만 비슷한 다른 가게입니다."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DRwdAQXEt0D",
+   "url": "https://www.instagram.com/p/DRwdAQXEt0D/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
+   "removed": [
+    "눈치 조대점"
+   ],
+   "introduced": [
+    "카페눈치"
+   ],
+   "caption": "📍카페눈치가 올해 연말 파티 책임져버림!",
+   "reason": "게시물은 롯데백화점 광주점의 기간 한정 팝업을 소개하고 특정 매장을 적지 않았는데, 카카오에 팝업 장소가 없고 지금 붙은 눈치 조대점은 여러 매장 가운데 하나일 뿐이라서 뺍니다."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DS_oYzXkq5B",
+   "url": "https://www.instagram.com/p/DS_oYzXkq5B/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
+   "removed": [
+    "그랩앤고"
+   ],
+   "introduced": [
+    "그랩앤고"
+   ],
+   "caption": "카다이프 고봉으로 넣어주는 🍓생딸기 두바이 크레페",
+   "reason": "캡션의 그랩앤고는 롯데백화점 광주점 지하 1층에서 한 달 동안 연 기간 한정 팝업이고 카카오에 해당 매장이 없으며, 지금 붙은 동명동 그랩앤고는 다른 상설 매장이라서 PARSE_GUIDE 5번 기준에 따라 뺍니다."
+  },
+  {
    "zone": "gwangju",
    "shortcode": "DYEmYbNRv51",
    "url": "https://www.instagram.com/p/DYEmYbNRv51/",
@@ -289,6 +419,39 @@
    ],
    "caption": "진짜 충격적으로 맛있음..",
    "reason": "엄지네포장마차: 게시물은 신세계백화점 광주점 지하1층에서 5/8~5/21에만 연 기간 한정 팝업이라 카카오맵에 광주 매장이 없습니다."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DYuCDXbzszB",
+   "url": "https://www.instagram.com/p/DYuCDXbzszB/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
+   "removed": [
+    "달콤테이블",
+    "초안당"
+   ],
+   "introduced": [
+    "알럽땡",
+    "초안당",
+    "달콤테이블"
+   ],
+   "caption": "망고사고+망고떠먹케+망고요거트 모찌 등등🥭‼️",
+   "reason": "게시물의 달콤테이블은 롯데백화점 광주점의 기간 한정 팝업이고 순천 카페와 같은 브랜드라는 근거가 없어서 연결을 뺍니다. / 캡션의 초안당은 롯데백화점 광주점 지하 1층의 기간 한정 망고 팝업 매장이고 카카오에 해당 매장이 없으며, 지금 붙은 지산로 초안당은 2km 떨어진 상설 매장이라서 PARSE_GUIDE 5번 기준에 따라 뺍니다."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DaxC4Ycz-5k",
+   "url": "https://www.instagram.com/p/DaxC4Ycz-5k/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
+   "removed": [
+    "미미붕어빵"
+   ],
+   "introduced": [
+    "미미붕"
+   ],
+   "caption": "☄️빅사이즈! 요거트크림 왁뿌볼 소금빵🍒🍈🥭ᜊ♡ᜊ",
+   "reason": "캡션의 미미붕은 광주신세계백화점 지하 1층에서 일주일 동안 연 팝업이고 카카오에 해당 매장이 없으며, 지금 붙은 동명동 미미붕어빵은 4km 떨어진 상설 매장이라서 PARSE_GUIDE 5번 기준에 따라 뺍니다."
   },
   {
    "zone": "busan",
@@ -583,6 +746,36 @@
   },
   {
    "zone": "gwangju",
+   "shortcode": "DOxDbb9kpXX",
+   "url": "https://www.instagram.com/p/DOxDbb9kpXX/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
+   "removed": [
+    "대동명품한우"
+   ],
+   "introduced": [
+    "명품한우"
+   ],
+   "caption": "(*댓글이벤트) 양산동 #명품한우",
+   "reason": "캡션의 하서로 372에 있는 명품한우는 카카오에서 정육점으로 분류된 한우 선물세트 가게라 음식점으로 붙일 수 없고, 지금 붙은 대동명품한우는 해남의 다른 가게라서 뺍니다."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DOxH8Ank4DT",
+   "url": "https://www.instagram.com/p/DOxH8Ank4DT/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
+   "removed": [
+    "대동명품한우"
+   ],
+   "introduced": [
+    "명품한우"
+   ],
+   "caption": "#댓글이벤트 광주에서 제일 빨리 품절된다는 이곳?",
+   "reason": "캡션의 하서로 372에 있는 명품한우는 카카오에서 정육점으로 분류된 한우 선물세트 가게라 음식점으로 붙일 수 없고, 지금 붙은 대동명품한우는 해남의 다른 가게라서 뺍니다."
+  },
+  {
+   "zone": "gwangju",
    "shortcode": "DPGex4gkSf_",
    "url": "https://www.instagram.com/p/DPGex4gkSf_/",
    "status": "꺼 둠",
@@ -700,6 +893,21 @@
    ],
    "caption": "댓글이벤트중 본문 하단 참고❤",
    "reason": "통큰솥뚜껑닭볶음탕 광주수완점: 수완지구 먹자골목의 통큰솥뚜껑닭볶음탕 수완점이 카카오맵에 없습니다."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DPvRRCSjf03",
+   "url": "https://www.instagram.com/p/DPvRRCSjf03/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
+   "removed": [
+    "우리술과힐링"
+   ],
+   "introduced": [
+    "우리술과힐링"
+   ],
+   "caption": "광주에서 근처 어디가볼까 갈까 고민된다면?",
+   "reason": "캡션은 군서면 왕인로 476의 구림한옥스테이에서 여는 전통주 빚기 체험을 소개하는데 카카오에서 해당 주소에는 숙소와 월출도가만 있고 우리술과힐링이 없으며, 지금 붙은 장소는 7.7km 떨어진 영암읍 중앙로의 술집이라 체험 장소가 아니어서 뺍니다."
   },
   {
    "zone": "gwangju",
@@ -943,6 +1151,21 @@
   },
   {
    "zone": "gwangju",
+   "shortcode": "DSeV105iVl4",
+   "url": "https://www.instagram.com/p/DSeV105iVl4/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
+   "removed": [
+    "슈네케 하남점"
+   ],
+   "introduced": [
+    "슈네케"
+   ],
+   "caption": "어느 sentimental 연말 ~ #슈네케 에서 공방 원데이클래스 어떤데 ! 🎨👦🏻🧒🏻",
+   "reason": "캡션 주소의 풍암중앙로 41 4층에는 슈네케아트와 전화번호가 같은 공예 공방 달팽이만 있어 음식점으로 붙일 수 없고, 게시물도 공방 원데이클래스를 소개하며 지금 붙은 슈네케 하남점은 10km 떨어진 디저트카페라서 뺍니다."
+  },
+  {
+   "zone": "gwangju",
    "shortcode": "DShOx7gEsax",
    "url": "https://www.instagram.com/p/DShOx7gEsax/",
    "status": "꺼 둠",
@@ -1015,6 +1238,36 @@
    ],
    "caption": "📍1등급이상 암소 한우 9800원 실화에요?",
    "reason": "꾸석지돌판한우: 봉선동 꾸석지돌판한우(봉선2로 40 1층)가 카카오맵에 없습니다."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DUCWxm0kQ-N",
+   "url": "https://www.instagram.com/p/DUCWxm0kQ-N/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
+   "removed": [
+    "대동명품한우"
+   ],
+   "introduced": [
+    "명품한우"
+   ],
+   "caption": "여러분 저 드디어 했어요!!",
+   "reason": "캡션의 하서로 372에 있는 명품한우는 카카오에서 정육점으로 분류된 한우 선물세트 가게라 음식점으로 붙일 수 없고, 지금 붙은 대동명품한우는 해남의 다른 가게라서 뺍니다."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DUE9ph5Eo9L",
+   "url": "https://www.instagram.com/p/DUE9ph5Eo9L/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
+   "removed": [
+    "대동명품한우"
+   ],
+   "introduced": [
+    "명품한우"
+   ],
+   "caption": "(*댓글이벤트) 양산동 #명품한우 ",
+   "reason": "캡션의 하서로 372에 있는 명품한우는 카카오에서 정육점으로 분류된 한우 선물세트 가게라 음식점으로 붙일 수 없고, 지금 붙은 대동명품한우는 해남의 다른 가게라서 뺍니다."
   },
   {
    "zone": "gwangju",
@@ -1109,6 +1362,21 @@
   },
   {
    "zone": "gwangju",
+   "shortcode": "DXvQAVEBs3s",
+   "url": "https://www.instagram.com/p/DXvQAVEBs3s/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
+   "removed": [
+    "대동명품한우"
+   ],
+   "introduced": [
+    "명품한우"
+   ],
+   "caption": "#댓글이벤트 그러시군아..😅 벌써 어버이날이구나",
+   "reason": "캡션의 하서로 372에 있는 명품한우는 카카오에서 정육점으로 분류된 한우 선물세트 가게라 음식점으로 붙일 수 없고, 지금 붙은 대동명품한우는 해남의 다른 가게라서 뺍니다."
+  },
+  {
+   "zone": "gwangju",
    "shortcode": "DYMg1IaPTi5",
    "url": "https://www.instagram.com/p/DYMg1IaPTi5/",
    "status": "꺼 둠",
@@ -1175,6 +1443,81 @@
   },
   {
    "zone": "gwangju",
+   "shortcode": "Dc9-L2UvGDD",
+   "url": "https://www.instagram.com/p/Dc9-L2UvGDD/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
+   "removed": [
+    "대동명품한우"
+   ],
+   "introduced": [
+    "명품한우"
+   ],
+   "caption": "추석선물 이거 안하면 바보……..",
+   "reason": "캡션의 하서로 372에 있는 명품한우는 카카오에서 정육점으로 분류된 한우 선물세트 가게라 음식점으로 붙일 수 없고, 지금 붙은 대동명품한우는 해남의 다른 가게라서 뺍니다."
+  },
+  {
+   "zone": "seoul",
+   "shortcode": "DR6gGQjE1Ys",
+   "url": "https://www.instagram.com/p/DR6gGQjE1Ys/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
+   "removed": [
+    "킴스델리마켓"
+   ],
+   "introduced": [
+    "킴스델리마켓 롯데백화점 잠실점"
+   ],
+   "caption": "역대급 두바이 디저트입니다,,",
+   "reason": "캡션의 킴스델리마켓 롯데백화점 잠실점(올림픽로 240 지하 1층)은 카카오맵에 없고, 지금 붙은 곳은 약 1km 떨어진 송리단길 본점(백제고분로45길 13)이라 다른 지점입니다."
+  },
+  {
+   "zone": "seoul",
+   "shortcode": "DUaFGa-k1qx",
+   "url": "https://www.instagram.com/p/DUaFGa-k1qx/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
+   "removed": [
+    "킴스델리마켓"
+   ],
+   "introduced": [
+    "킴스델리마켓 롯데백화점 잠실점"
+   ],
+   "caption": "하루에 두쫀쿠 3천개 만드는 두바이 공장..",
+   "reason": "캡션의 킴스델리마켓 롯데백화점 잠실점(올림픽로 240 지하 1층)은 카카오맵에 없고, 지금 붙은 곳은 약 1km 떨어진 송리단길 본점(백제고분로45길 13)이라 다른 지점입니다."
+  },
+  {
+   "zone": "seoul",
+   "shortcode": "DYuRUEFzdCE",
+   "url": "https://www.instagram.com/p/DYuRUEFzdCE/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
+   "removed": [
+    "킴스델리마켓"
+   ],
+   "introduced": [
+    "킴스델리마켓 롯데백화점 잠실점"
+   ],
+   "caption": "빙수 시켰는데 빙수가 아님,,?",
+   "reason": "캡션의 킴스델리마켓 롯데백화점 잠실점(올림픽로 240 지하 1층)은 카카오맵에 없고, 지금 붙은 곳은 약 1km 떨어진 송리단길 본점(백제고분로45길 13)이라 다른 지점입니다."
+  },
+  {
+   "zone": "seoul",
+   "shortcode": "DaSLZZ4zInS",
+   "url": "https://www.instagram.com/p/DaSLZZ4zInS/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
+   "removed": [
+    "킴스델리마켓"
+   ],
+   "introduced": [
+    "킴스델리마켓 롯데백화점 잠실점"
+   ],
+   "caption": "드디어 잠실에서도 뚱뚱한 베이글 산도 먹을 수 있어요🥹",
+   "reason": "캡션의 킴스델리마켓 롯데백화점 잠실점(올림픽로 240 지하 1층)은 카카오맵에 없고, 지금 붙은 곳은 약 1km 떨어진 송리단길 본점(백제고분로45길 13)이라 다른 지점입니다."
+  },
+  {
+   "zone": "gwangju",
    "shortcode": "DQaoQtAERNu",
    "url": "https://www.instagram.com/p/DQaoQtAERNu/",
    "status": "꺼 둠",
@@ -1187,6 +1530,126 @@
    ],
    "caption": "여러분 쌍촌동 먹자골목에 갔다가",
    "reason": "꾸석지진짜한돈: 쌍촌동 먹자골목에 새로 생긴 꾸석지진짜한돈(상무대로868번길 25)이 카카오맵에 없습니다."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DVS71nlAF2s",
+   "url": "https://www.instagram.com/p/DVS71nlAF2s/",
+   "status": "꺼 둠",
+   "category": "폐업",
+   "removed": [
+    "중앙동갈비"
+   ],
+   "introduced": [
+    "중앙동갈비"
+   ],
+   "caption": "📍 아니... 광주에서 딱 10분 거리에",
+   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DVnsL7RgonL",
+   "url": "https://www.instagram.com/p/DVnsL7RgonL/",
+   "status": "꺼 둠",
+   "category": "폐업",
+   "removed": [
+    "중앙동갈비"
+   ],
+   "introduced": [
+    "중앙동갈비"
+   ],
+   "caption": "🔻중앙동갈비🔥 (2인 식사권 3팀) 댓글이벤트 (하단 이벤트 내용 꼭 확인)",
+   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DVzpy2tgPrY",
+   "url": "https://www.instagram.com/p/DVzpy2tgPrY/",
+   "status": "꺼 둠",
+   "category": "폐업",
+   "removed": [
+    "중앙동갈비"
+   ],
+   "introduced": [
+    "중앙동갈비"
+   ],
+   "caption": "((주목))광주 근교 장성에 무한리필 갈비집 떴음!!",
+   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DW0k4GYkW6G",
+   "url": "https://www.instagram.com/p/DW0k4GYkW6G/",
+   "status": "꺼 둠",
+   "category": "폐업",
+   "removed": [
+    "중앙동갈비"
+   ],
+   "introduced": [
+    "중앙동갈비"
+   ],
+   "caption": "🎊향구푸디 팔로워 대상 댓글이벤트 🎊 [평일 점심 성인2명 식사권 * 2명] ",
+   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DWaR1zVkdmK",
+   "url": "https://www.instagram.com/p/DWaR1zVkdmK/",
+   "status": "꺼 둠",
+   "category": "폐업",
+   "removed": [
+    "중앙동갈비"
+   ],
+   "introduced": [
+    "중앙동갈비"
+   ],
+   "caption": "🎊향구푸디 팔로워 대상 댓글이벤트 🎊 [성인2인 식사권 * 3명] 평일만 가능",
+   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DWfbXUsBf1t",
+   "url": "https://www.instagram.com/p/DWfbXUsBf1t/",
+   "status": "꺼 둠",
+   "category": "폐업",
+   "removed": [
+    "중앙동갈비"
+   ],
+   "introduced": [
+    "중앙동갈비"
+   ],
+   "caption": "초신상인데? 심지어 더 새롭게 바뀜;;",
+   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DWxc5wkk4Dw",
+   "url": "https://www.instagram.com/p/DWxc5wkk4Dw/",
+   "status": "꺼 둠",
+   "category": "폐업",
+   "removed": [
+    "중앙동갈비"
+   ],
+   "introduced": [
+    "중앙동갈비"
+   ],
+   "caption": "오픈초부터 웨이팅 난리났었던ㄷㄷㄷ",
+   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
+  },
+  {
+   "zone": "gwangju",
+   "shortcode": "DXGzU_jEjJG",
+   "url": "https://www.instagram.com/p/DXGzU_jEjJG/",
+   "status": "꺼 둠",
+   "category": "폐업",
+   "removed": [
+    "중앙동갈비"
+   ],
+   "introduced": [
+    "중앙동갈비"
+   ],
+   "caption": "(광고) ■ 장성 #중앙동갈비 ( @jungangdonggalbi )",
+   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
   },
   {
    "zone": "gwangju",
@@ -1204,533 +1667,10 @@
    "reason": "폐업"
   },
   {
-   "zone": "busan",
-   "shortcode": "DS8rEynlWRS",
-   "url": "https://www.instagram.com/p/DS8rEynlWRS/",
-   "status": "DB 반영 대기",
-   "category": "맛집이 아닌 장소",
-   "removed": [
-    "투썸플레이스 송도해수욕장점"
-   ],
-   "introduced": [
-    "해운대해수욕장",
-    "삼락생태공원",
-    "광안리해수욕장",
-    "수영사적공원",
-    "삼광사",
-    "송도해수욕장"
-   ],
-   "caption": "[2026 상반기 부산 무조건 터질듯 21🎇]",
-   "reason": "게시물은 축제 모음이고 이 칸은 송도해수욕장 일원에서 열리는 송도달집축제를 소개하는데, 축제 장소 대신 근처의 투썸플레이스 송도해수욕장점이 붙어 뺍니다. (이미지 주소: 송도해수욕장 일원, 목록 점검 16)"
-  },
-  {
-   "zone": "busan",
-   "shortcode": "DUklN-Hkrah",
-   "url": "https://www.instagram.com/p/DUklN-Hkrah/",
-   "status": "DB 반영 대기",
-   "category": "맛집이 아닌 장소",
-   "removed": [
-    "카페051 문현BIFC점"
-   ],
-   "introduced": [
-    "덕스 부산",
-    "롯데백화점 부산본점",
-    "센텀시티몰",
-    "아난티 컬처클럽",
-    "삼정타워",
-    "포디움다이브"
-   ],
-   "caption": "✨부산 2월 존잼 전시&팝업 전부 알려줄게✨",
-   "reason": "이미지의 BIFC 칸은 장유재 전시가 열리는 전시장이고 카페051 문현BIFC점은 게시물 어디에도 없으며, 맞는 장소는 음식점이 아니어서 뺍니다. (이미지 주소: 부산 남구 문현동 1229-1 (BIFC), 목록 점검 03)"
-  },
-  {
-   "zone": "busan",
-   "shortcode": "DUzHoUvlJp4",
-   "url": "https://www.instagram.com/p/DUzHoUvlJp4/",
-   "status": "DB 반영 대기",
-   "category": "맛집이 아닌 장소",
-   "removed": [
-    "명륜진사갈비 부산명지CGV점"
-   ],
-   "introduced": [
-    "민락수변공원",
-    "CGV 부산명지",
-    "CGV 드라이브인 영도",
-    "씨네드쉐프 템퍼시네마 센텀시티",
-    "CGV 서면상상마당",
-    "시글루"
-   ],
-   "caption": "[🎬부산 이색영화관 13곳 총정리🎬]",
-   "reason": "이미지는 같은 건물 9층의 영화관 CGV 부산명지점을 소개하는데 게시물에 없는 고깃집 명륜진사갈비 부산명지CGV점이 붙어 있고, 영화관은 음식점이 아니며 지금 붙은 장소도 카카오 상세 조회에서 나오지 않아 뺍니다. (이미지 주소: 강서구 명지국제8로10번길 38 9층, 목록 점검 01)"
-  },
-  {
-   "zone": "busan",
-   "shortcode": "Da6gcHzD2Yc",
-   "url": "https://www.instagram.com/p/Da6gcHzD2Yc/",
-   "status": "DB 반영 대기",
-   "category": "맛집이 아닌 장소",
-   "removed": [
-    "다방 연제만화도서관점"
-   ],
-   "introduced": [
-    "초록공원",
-    "광안리해수욕장",
-    "온천천 자전거대여소",
-    "청사포",
-    "영화의전당",
-    "소담공원"
-   ],
-   "caption": "[지갑 없이도 알차게 즐기는 부산 무료데이트 27곳 총정리💕]",
-   "reason": "이미지는 무료 데이트 장소로 연제만화도서관(도서관)을 소개할 뿐 카페는 나오지 않는데, 같은 건물 1층의 다방 연제만화도서관점이 붙어 있고 도서관은 음식점이 아니라 뺍니다. (이미지 주소: 연제구 연수로208번길 16, 목록 점검 01)"
-  },
-  {
-   "zone": "busan",
-   "shortcode": "Ddcuf6xDR6M",
-   "url": "https://www.instagram.com/p/Ddcuf6xDR6M/",
-   "status": "DB 반영 대기",
-   "category": "맛집이 아닌 장소",
-   "removed": [
-    "투썸플레이스 송도해수욕장점"
-   ],
-   "introduced": [
-    "광안리해수욕장",
-    "삼락생태공원",
-    "신세계센텀시티",
-    "영화의전당",
-    "동래읍성 북문",
-    "동래문화회관"
-   ],
-   "caption": "🍂부산 가을이 좋은이유 33가지 총정리🍂",
-   "reason": "이미지 칸은 송도해수욕장 일원에서 열리는 부산고등어축제를 소개할 뿐 카페를 소개하지 않는데, 시드에는 근처의 투썸플레이스 송도해수욕장점이 붙어 있어 뺍니다. (이미지 주소: 부산 송도해수욕장 일원, 목록 점검 15)"
-  },
-  {
-   "zone": "busan",
-   "shortcode": "Ddngq9aBsYQ",
-   "url": "https://www.instagram.com/p/Ddngq9aBsYQ/",
-   "status": "DB 반영 대기",
-   "category": "맛집이 아닌 장소",
-   "removed": [
-    "단디"
-   ],
-   "introduced": [
-    "단디 전포점"
-   ],
-   "caption": "전포에 100g에 2,500원 하는 빈티지샵이 생겼다고?! 👀",
-   "reason": "캡션의 단디 전포점은 무게로 옷을 파는 빈티지 옷가게로 카카오에서도 서전로46번길 80의 의류판매점이라 음식점이 아니고, 지금 붙은 일본식주점 단디는 다른 가게라서 연결을 뺍니다."
-  },
-  {
-   "zone": "busan",
-   "shortcode": "DYjOJOKxNTH",
-   "url": "https://www.instagram.com/p/DYjOJOKxNTH/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
-   "removed": [
-    "광안제일분식"
-   ],
-   "introduced": [
-    "광안제일분식"
-   ],
-   "caption": "(긴급) 전국 최초의 왁뿌 쫀득 고구마",
-   "reason": "캡션의 광안제일분식은 서면 삼정타워 5층에서 6월 11일까지 연 기간 한정 팝업이라 카카오에 없고, 지금 붙은 곳은 수영구 수영로540번길 77의 다른 매장입니다."
-  },
-  {
-   "zone": "busan",
-   "shortcode": "DZyiOYFJ3Fn",
-   "url": "https://www.instagram.com/p/DZyiOYFJ3Fn/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
-   "removed": [
-    "월리24번지"
-   ],
-   "introduced": [
-    "월리24번지"
-   ],
-   "caption": "(부산 실시간) 단 일주일만 열리는",
-   "reason": "캡션의 월리24번지는 서면 롯데백화점 지하 1층에서 일주일만 연 누가크래커 팝업이라 카카오에 없고, 지금 붙은 곳은 거제시 거제중앙로3길의 다른 매장입니다."
-  },
-  {
-   "zone": "busan",
-   "shortcode": "DbFt9v0kpQZ",
-   "url": "https://www.instagram.com/p/DbFt9v0kpQZ/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
-   "removed": [
-    "소마드로잉카페 부산서면점"
-   ],
-   "introduced": [
-    "소마"
-   ],
-   "caption": "속보))) 부산 빵순이들 서면 지하로 당장 내려가야 함;;",
-   "reason": "캡션의 소마는 롯데백화점 부산본점 지하 2층에서 7월 24일부터 2주만 연 옥수수소금빵 팝업이라 카카오에 없고, 지금 붙은 소마드로잉카페는 이름만 비슷한 다른 가게입니다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DRwdAQXEt0D",
-   "url": "https://www.instagram.com/p/DRwdAQXEt0D/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
-   "removed": [
-    "눈치 조대점"
-   ],
-   "introduced": [
-    "카페눈치"
-   ],
-   "caption": "📍카페눈치가 올해 연말 파티 책임져버림!",
-   "reason": "게시물은 롯데백화점 광주점의 기간 한정 팝업을 소개하고 특정 매장을 적지 않았는데, 카카오에 팝업 장소가 없고 지금 붙은 눈치 조대점은 여러 매장 가운데 하나일 뿐이라서 뺍니다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DS_oYzXkq5B",
-   "url": "https://www.instagram.com/p/DS_oYzXkq5B/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
-   "removed": [
-    "그랩앤고"
-   ],
-   "introduced": [
-    "그랩앤고"
-   ],
-   "caption": "카다이프 고봉으로 넣어주는 🍓생딸기 두바이 크레페",
-   "reason": "캡션의 그랩앤고는 롯데백화점 광주점 지하 1층에서 한 달 동안 연 기간 한정 팝업이고 카카오에 해당 매장이 없으며, 지금 붙은 동명동 그랩앤고는 다른 상설 매장이라서 PARSE_GUIDE 5번 기준에 따라 뺍니다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DYuCDXbzszB",
-   "url": "https://www.instagram.com/p/DYuCDXbzszB/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
-   "removed": [
-    "달콤테이블",
-    "초안당"
-   ],
-   "introduced": [
-    "알럽땡",
-    "초안당",
-    "달콤테이블"
-   ],
-   "caption": "망고사고+망고떠먹케+망고요거트 모찌 등등🥭‼️",
-   "reason": "게시물의 달콤테이블은 롯데백화점 광주점의 기간 한정 팝업이고 순천 카페와 같은 브랜드라는 근거가 없어서 연결을 뺍니다. / 캡션의 초안당은 롯데백화점 광주점 지하 1층의 기간 한정 망고 팝업 매장이고 카카오에 해당 매장이 없으며, 지금 붙은 지산로 초안당은 2km 떨어진 상설 매장이라서 PARSE_GUIDE 5번 기준에 따라 뺍니다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DaxC4Ycz-5k",
-   "url": "https://www.instagram.com/p/DaxC4Ycz-5k/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(기간 한정 팝업, 행사)",
-   "removed": [
-    "미미붕어빵"
-   ],
-   "introduced": [
-    "미미붕"
-   ],
-   "caption": "☄️빅사이즈! 요거트크림 왁뿌볼 소금빵🍒🍈🥭ᜊ♡ᜊ",
-   "reason": "캡션의 미미붕은 광주신세계백화점 지하 1층에서 일주일 동안 연 팝업이고 카카오에 해당 매장이 없으며, 지금 붙은 동명동 미미붕어빵은 4km 떨어진 상설 매장이라서 PARSE_GUIDE 5번 기준에 따라 뺍니다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DOxDbb9kpXX",
-   "url": "https://www.instagram.com/p/DOxDbb9kpXX/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
-   "removed": [
-    "대동명품한우"
-   ],
-   "introduced": [
-    "명품한우"
-   ],
-   "caption": "(*댓글이벤트) 양산동 #명품한우",
-   "reason": "캡션의 하서로 372에 있는 명품한우는 카카오에서 정육점으로 분류된 한우 선물세트 가게라 음식점으로 붙일 수 없고, 지금 붙은 대동명품한우는 해남의 다른 가게라서 뺍니다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DOxH8Ank4DT",
-   "url": "https://www.instagram.com/p/DOxH8Ank4DT/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
-   "removed": [
-    "대동명품한우"
-   ],
-   "introduced": [
-    "명품한우"
-   ],
-   "caption": "#댓글이벤트 광주에서 제일 빨리 품절된다는 이곳?",
-   "reason": "캡션의 하서로 372에 있는 명품한우는 카카오에서 정육점으로 분류된 한우 선물세트 가게라 음식점으로 붙일 수 없고, 지금 붙은 대동명품한우는 해남의 다른 가게라서 뺍니다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DPvRRCSjf03",
-   "url": "https://www.instagram.com/p/DPvRRCSjf03/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
-   "removed": [
-    "우리술과힐링"
-   ],
-   "introduced": [
-    "우리술과힐링"
-   ],
-   "caption": "광주에서 근처 어디가볼까 갈까 고민된다면?",
-   "reason": "캡션은 군서면 왕인로 476의 구림한옥스테이에서 여는 전통주 빚기 체험을 소개하는데 카카오에서 해당 주소에는 숙소와 월출도가만 있고 우리술과힐링이 없으며, 지금 붙은 장소는 7.7km 떨어진 영암읍 중앙로의 술집이라 체험 장소가 아니어서 뺍니다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DSeV105iVl4",
-   "url": "https://www.instagram.com/p/DSeV105iVl4/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
-   "removed": [
-    "슈네케 하남점"
-   ],
-   "introduced": [
-    "슈네케"
-   ],
-   "caption": "어느 sentimental 연말 ~ #슈네케 에서 공방 원데이클래스 어떤데 ! 🎨👦🏻🧒🏻",
-   "reason": "캡션 주소의 풍암중앙로 41 4층에는 슈네케아트와 전화번호가 같은 공예 공방 달팽이만 있어 음식점으로 붙일 수 없고, 게시물도 공방 원데이클래스를 소개하며 지금 붙은 슈네케 하남점은 10km 떨어진 디저트카페라서 뺍니다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DUCWxm0kQ-N",
-   "url": "https://www.instagram.com/p/DUCWxm0kQ-N/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
-   "removed": [
-    "대동명품한우"
-   ],
-   "introduced": [
-    "명품한우"
-   ],
-   "caption": "여러분 저 드디어 했어요!!",
-   "reason": "캡션의 하서로 372에 있는 명품한우는 카카오에서 정육점으로 분류된 한우 선물세트 가게라 음식점으로 붙일 수 없고, 지금 붙은 대동명품한우는 해남의 다른 가게라서 뺍니다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DUE9ph5Eo9L",
-   "url": "https://www.instagram.com/p/DUE9ph5Eo9L/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
-   "removed": [
-    "대동명품한우"
-   ],
-   "introduced": [
-    "명품한우"
-   ],
-   "caption": "(*댓글이벤트) 양산동 #명품한우 ",
-   "reason": "캡션의 하서로 372에 있는 명품한우는 카카오에서 정육점으로 분류된 한우 선물세트 가게라 음식점으로 붙일 수 없고, 지금 붙은 대동명품한우는 해남의 다른 가게라서 뺍니다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DXvQAVEBs3s",
-   "url": "https://www.instagram.com/p/DXvQAVEBs3s/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
-   "removed": [
-    "대동명품한우"
-   ],
-   "introduced": [
-    "명품한우"
-   ],
-   "caption": "#댓글이벤트 그러시군아..😅 벌써 어버이날이구나",
-   "reason": "캡션의 하서로 372에 있는 명품한우는 카카오에서 정육점으로 분류된 한우 선물세트 가게라 음식점으로 붙일 수 없고, 지금 붙은 대동명품한우는 해남의 다른 가게라서 뺍니다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "Dc9-L2UvGDD",
-   "url": "https://www.instagram.com/p/Dc9-L2UvGDD/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
-   "removed": [
-    "대동명품한우"
-   ],
-   "introduced": [
-    "명품한우"
-   ],
-   "caption": "추석선물 이거 안하면 바보……..",
-   "reason": "캡션의 하서로 372에 있는 명품한우는 카카오에서 정육점으로 분류된 한우 선물세트 가게라 음식점으로 붙일 수 없고, 지금 붙은 대동명품한우는 해남의 다른 가게라서 뺍니다."
-  },
-  {
-   "zone": "seoul",
-   "shortcode": "DR6gGQjE1Ys",
-   "url": "https://www.instagram.com/p/DR6gGQjE1Ys/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
-   "removed": [
-    "킴스델리마켓"
-   ],
-   "introduced": [
-    "킴스델리마켓 롯데백화점 잠실점"
-   ],
-   "caption": "역대급 두바이 디저트입니다,,",
-   "reason": "캡션의 킴스델리마켓 롯데백화점 잠실점(올림픽로 240 지하 1층)은 카카오맵에 없고, 지금 붙은 곳은 약 1km 떨어진 송리단길 본점(백제고분로45길 13)이라 다른 지점입니다."
-  },
-  {
-   "zone": "seoul",
-   "shortcode": "DUaFGa-k1qx",
-   "url": "https://www.instagram.com/p/DUaFGa-k1qx/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
-   "removed": [
-    "킴스델리마켓"
-   ],
-   "introduced": [
-    "킴스델리마켓 롯데백화점 잠실점"
-   ],
-   "caption": "하루에 두쫀쿠 3천개 만드는 두바이 공장..",
-   "reason": "캡션의 킴스델리마켓 롯데백화점 잠실점(올림픽로 240 지하 1층)은 카카오맵에 없고, 지금 붙은 곳은 약 1km 떨어진 송리단길 본점(백제고분로45길 13)이라 다른 지점입니다."
-  },
-  {
-   "zone": "seoul",
-   "shortcode": "DYuRUEFzdCE",
-   "url": "https://www.instagram.com/p/DYuRUEFzdCE/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
-   "removed": [
-    "킴스델리마켓"
-   ],
-   "introduced": [
-    "킴스델리마켓 롯데백화점 잠실점"
-   ],
-   "caption": "빙수 시켰는데 빙수가 아님,,?",
-   "reason": "캡션의 킴스델리마켓 롯데백화점 잠실점(올림픽로 240 지하 1층)은 카카오맵에 없고, 지금 붙은 곳은 약 1km 떨어진 송리단길 본점(백제고분로45길 13)이라 다른 지점입니다."
-  },
-  {
-   "zone": "seoul",
-   "shortcode": "DaSLZZ4zInS",
-   "url": "https://www.instagram.com/p/DaSLZZ4zInS/",
-   "status": "DB 반영 대기",
-   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
-   "removed": [
-    "킴스델리마켓"
-   ],
-   "introduced": [
-    "킴스델리마켓 롯데백화점 잠실점"
-   ],
-   "caption": "드디어 잠실에서도 뚱뚱한 베이글 산도 먹을 수 있어요🥹",
-   "reason": "캡션의 킴스델리마켓 롯데백화점 잠실점(올림픽로 240 지하 1층)은 카카오맵에 없고, 지금 붙은 곳은 약 1km 떨어진 송리단길 본점(백제고분로45길 13)이라 다른 지점입니다."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DVS71nlAF2s",
-   "url": "https://www.instagram.com/p/DVS71nlAF2s/",
-   "status": "DB 반영 대기",
-   "category": "폐업",
-   "removed": [
-    "중앙동갈비"
-   ],
-   "introduced": [
-    "중앙동갈비"
-   ],
-   "caption": "📍 아니... 광주에서 딱 10분 거리에",
-   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DVnsL7RgonL",
-   "url": "https://www.instagram.com/p/DVnsL7RgonL/",
-   "status": "DB 반영 대기",
-   "category": "폐업",
-   "removed": [
-    "중앙동갈비"
-   ],
-   "introduced": [
-    "중앙동갈비"
-   ],
-   "caption": "🔻중앙동갈비🔥 (2인 식사권 3팀) 댓글이벤트 (하단 이벤트 내용 꼭 확인)",
-   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DVzpy2tgPrY",
-   "url": "https://www.instagram.com/p/DVzpy2tgPrY/",
-   "status": "DB 반영 대기",
-   "category": "폐업",
-   "removed": [
-    "중앙동갈비"
-   ],
-   "introduced": [
-    "중앙동갈비"
-   ],
-   "caption": "((주목))광주 근교 장성에 무한리필 갈비집 떴음!!",
-   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DW0k4GYkW6G",
-   "url": "https://www.instagram.com/p/DW0k4GYkW6G/",
-   "status": "DB 반영 대기",
-   "category": "폐업",
-   "removed": [
-    "중앙동갈비"
-   ],
-   "introduced": [
-    "중앙동갈비"
-   ],
-   "caption": "🎊향구푸디 팔로워 대상 댓글이벤트 🎊 [평일 점심 성인2명 식사권 * 2명] ",
-   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DWaR1zVkdmK",
-   "url": "https://www.instagram.com/p/DWaR1zVkdmK/",
-   "status": "DB 반영 대기",
-   "category": "폐업",
-   "removed": [
-    "중앙동갈비"
-   ],
-   "introduced": [
-    "중앙동갈비"
-   ],
-   "caption": "🎊향구푸디 팔로워 대상 댓글이벤트 🎊 [성인2인 식사권 * 3명] 평일만 가능",
-   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DWfbXUsBf1t",
-   "url": "https://www.instagram.com/p/DWfbXUsBf1t/",
-   "status": "DB 반영 대기",
-   "category": "폐업",
-   "removed": [
-    "중앙동갈비"
-   ],
-   "introduced": [
-    "중앙동갈비"
-   ],
-   "caption": "초신상인데? 심지어 더 새롭게 바뀜;;",
-   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DWxc5wkk4Dw",
-   "url": "https://www.instagram.com/p/DWxc5wkk4Dw/",
-   "status": "DB 반영 대기",
-   "category": "폐업",
-   "removed": [
-    "중앙동갈비"
-   ],
-   "introduced": [
-    "중앙동갈비"
-   ],
-   "caption": "오픈초부터 웨이팅 난리났었던ㄷㄷㄷ",
-   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
-  },
-  {
-   "zone": "gwangju",
-   "shortcode": "DXGzU_jEjJG",
-   "url": "https://www.instagram.com/p/DXGzU_jEjJG/",
-   "status": "DB 반영 대기",
-   "category": "폐업",
-   "removed": [
-    "중앙동갈비"
-   ],
-   "introduced": [
-    "중앙동갈비"
-   ],
-   "caption": "(광고) ■ 장성 #중앙동갈비 ( @jungangdonggalbi )",
-   "reason": "카카오 장소가 사라졌고 다시 등록된 곳도 없어 폐업으로 보고 연결을 뺍니다(사람 판정(2026-10-12))."
-  },
-  {
    "zone": "gwangju",
    "shortcode": "DZMYD2cjUOV",
    "url": "https://www.instagram.com/p/DZMYD2cjUOV/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업",
    "removed": [
     "중앙동갈비"
@@ -1745,7 +1685,7 @@
    "zone": "gwangju",
    "shortcode": "DZj36lnzo4h",
    "url": "https://www.instagram.com/p/DZj36lnzo4h/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업",
    "removed": [
     "중앙동갈비"
@@ -1760,7 +1700,7 @@
    "zone": "gwangju",
    "shortcode": "DbVK8xES4O8",
    "url": "https://www.instagram.com/p/DbVK8xES4O8/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업",
    "removed": [
     "샤브온당 광주충장로점"
@@ -1775,7 +1715,7 @@
    "zone": "busan",
    "shortcode": "DQMA7DegFO-",
    "url": "https://www.instagram.com/p/DQMA7DegFO-/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "오지테이블 남천점"
@@ -1790,7 +1730,7 @@
    "zone": "busan",
    "shortcode": "DQYyddRCkiw",
    "url": "https://www.instagram.com/p/DQYyddRCkiw/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "밥상"
@@ -1805,7 +1745,7 @@
    "zone": "busan",
    "shortcode": "DR3cZWeE_ET",
    "url": "https://www.instagram.com/p/DR3cZWeE_ET/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "인사불성"
@@ -1820,7 +1760,7 @@
    "zone": "busan",
    "shortcode": "DRlA_GWk_rF",
    "url": "https://www.instagram.com/p/DRlA_GWk_rF/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "서고집 안동갈비"
@@ -1835,7 +1775,7 @@
    "zone": "busan",
    "shortcode": "DSovGceE4Zz",
    "url": "https://www.instagram.com/p/DSovGceE4Zz/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "인사불성"
@@ -1850,7 +1790,7 @@
    "zone": "busan",
    "shortcode": "DTzsQakExRH",
    "url": "https://www.instagram.com/p/DTzsQakExRH/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "하이까눌레"
@@ -1865,7 +1805,7 @@
    "zone": "busan",
    "shortcode": "DVskrcwDPhW",
    "url": "https://www.instagram.com/p/DVskrcwDPhW/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "느린마을양조장 부산화명점"
@@ -1880,7 +1820,7 @@
    "zone": "gwangju",
    "shortcode": "DP2dTtdDRgQ",
    "url": "https://www.instagram.com/p/DP2dTtdDRgQ/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "빠리꼬미"
@@ -1895,7 +1835,7 @@
    "zone": "gwangju",
    "shortcode": "DP3NV53Ee4s",
    "url": "https://www.instagram.com/p/DP3NV53Ee4s/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "하이킹 광주첨단점"
@@ -1910,7 +1850,7 @@
    "zone": "gwangju",
    "shortcode": "DPx7O1mj0Jv",
    "url": "https://www.instagram.com/p/DPx7O1mj0Jv/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "지은초밥 푸른길점"
@@ -1925,7 +1865,7 @@
    "zone": "gwangju",
    "shortcode": "DQGov0Zkqer",
    "url": "https://www.instagram.com/p/DQGov0Zkqer/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "지은초밥 푸른길점"
@@ -1940,7 +1880,7 @@
    "zone": "gwangju",
    "shortcode": "DQtLelXkeLH",
    "url": "https://www.instagram.com/p/DQtLelXkeLH/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "하이킹 광주첨단점"
@@ -1955,7 +1895,7 @@
    "zone": "gwangju",
    "shortcode": "DRbq5d9CeM4",
    "url": "https://www.instagram.com/p/DRbq5d9CeM4/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "우일옥"
@@ -1970,7 +1910,7 @@
    "zone": "gwangju",
    "shortcode": "DRwN89fCWd8",
    "url": "https://www.instagram.com/p/DRwN89fCWd8/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "수암골쪽갈비 첨단점"
@@ -1985,7 +1925,7 @@
    "zone": "gwangju",
    "shortcode": "DS1J1Xuk60Q",
    "url": "https://www.instagram.com/p/DS1J1Xuk60Q/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "하이킹 광주첨단점"
@@ -2000,7 +1940,7 @@
    "zone": "gwangju",
    "shortcode": "DSHGOLRE2Fl",
    "url": "https://www.instagram.com/p/DSHGOLRE2Fl/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "우일옥"
@@ -2015,7 +1955,7 @@
    "zone": "gwangju",
    "shortcode": "DSW6ckhESo8",
    "url": "https://www.instagram.com/p/DSW6ckhESo8/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "하이킹 광주첨단점"
@@ -2030,7 +1970,7 @@
    "zone": "gwangju",
    "shortcode": "DSbR5r1krUe",
    "url": "https://www.instagram.com/p/DSbR5r1krUe/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "참고깃간숯불갈비"
@@ -2045,7 +1985,7 @@
    "zone": "gwangju",
    "shortcode": "DSorOCaEnXp",
    "url": "https://www.instagram.com/p/DSorOCaEnXp/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "소쿱 수완점"
@@ -2060,7 +2000,7 @@
    "zone": "gwangju",
    "shortcode": "DT6hjFDjpmZ",
    "url": "https://www.instagram.com/p/DT6hjFDjpmZ/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "빠리꼬미"
@@ -2075,7 +2015,7 @@
    "zone": "gwangju",
    "shortcode": "DTHPXL7E7fl",
    "url": "https://www.instagram.com/p/DTHPXL7E7fl/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "하이킹 광주첨단점"
@@ -2090,7 +2030,7 @@
    "zone": "gwangju",
    "shortcode": "DT_3LggEvap",
    "url": "https://www.instagram.com/p/DT_3LggEvap/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "하이킹 광주첨단점"
@@ -2105,7 +2045,7 @@
    "zone": "gwangju",
    "shortcode": "DU4bjZbEYvf",
    "url": "https://www.instagram.com/p/DU4bjZbEYvf/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "도깨비주점"
@@ -2120,7 +2060,7 @@
    "zone": "gwangju",
    "shortcode": "DUEt6DTDpnL",
    "url": "https://www.instagram.com/p/DUEt6DTDpnL/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "하이킹 광주첨단점"
@@ -2135,7 +2075,7 @@
    "zone": "gwangju",
    "shortcode": "DUJ-TtNAUEj",
    "url": "https://www.instagram.com/p/DUJ-TtNAUEj/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "하이킹 광주첨단점"
@@ -2150,7 +2090,7 @@
    "zone": "gwangju",
    "shortcode": "DURl3wVDyyc",
    "url": "https://www.instagram.com/p/DURl3wVDyyc/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "하이킹 광주첨단점"
@@ -2165,7 +2105,7 @@
    "zone": "gwangju",
    "shortcode": "DWlVAU0AU4m",
    "url": "https://www.instagram.com/p/DWlVAU0AU4m/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "도깨비주점"
@@ -2180,7 +2120,7 @@
    "zone": "gwangju",
    "shortcode": "DXLuZjHEq01",
    "url": "https://www.instagram.com/p/DXLuZjHEq01/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "강깍집 광주본점"
@@ -2195,7 +2135,7 @@
    "zone": "gwangju",
    "shortcode": "DXVcnStk7OY",
    "url": "https://www.instagram.com/p/DXVcnStk7OY/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "하이킹 광주첨단점"
@@ -2210,7 +2150,7 @@
    "zone": "gwangju",
    "shortcode": "DXd6_EMDxVt",
    "url": "https://www.instagram.com/p/DXd6_EMDxVt/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "도깨비주점"
@@ -2225,7 +2165,7 @@
    "zone": "gwangju",
    "shortcode": "DXdUTdlkeoy",
    "url": "https://www.instagram.com/p/DXdUTdlkeoy/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "하이킹 광주첨단점"
@@ -2240,7 +2180,7 @@
    "zone": "gwangju",
    "shortcode": "DY1YcAoROY8",
    "url": "https://www.instagram.com/p/DY1YcAoROY8/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "무한신쭈꾸미 용봉점"
@@ -2255,7 +2195,7 @@
    "zone": "gwangju",
    "shortcode": "DYT4GcczxZ7",
    "url": "https://www.instagram.com/p/DYT4GcczxZ7/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "무한신쭈꾸미 용봉점"
@@ -2270,7 +2210,7 @@
    "zone": "gwangju",
    "shortcode": "DZmyd2BJlei",
    "url": "https://www.instagram.com/p/DZmyd2BJlei/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "하이킹 광주첨단점"
@@ -2285,7 +2225,7 @@
    "zone": "gwangju",
    "shortcode": "DZv5c2RhgxW",
    "url": "https://www.instagram.com/p/DZv5c2RhgxW/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "꾀꾀로 동명점"
@@ -2300,7 +2240,7 @@
    "zone": "gwangju",
    "shortcode": "Db7D5llIFI1",
    "url": "https://www.instagram.com/p/Db7D5llIFI1/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "해탄 무안남악점"
@@ -2315,7 +2255,7 @@
    "zone": "gwangju",
    "shortcode": "DbUo92kJKn8",
    "url": "https://www.instagram.com/p/DbUo92kJKn8/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "강깍집 광주본점"
@@ -2330,7 +2270,7 @@
    "zone": "gwangju",
    "shortcode": "Dc0qK6eyKTZ",
    "url": "https://www.instagram.com/p/Dc0qK6eyKTZ/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "롯데리아 홈플러스목포B1점"
@@ -2345,7 +2285,7 @@
    "zone": "gwangju",
    "shortcode": "DcfBHsDH2V8",
    "url": "https://www.instagram.com/p/DcfBHsDH2V8/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "해탄 무안남악점"
@@ -2360,7 +2300,7 @@
    "zone": "gwangju",
    "shortcode": "Dcx7uEJxGZb",
    "url": "https://www.instagram.com/p/Dcx7uEJxGZb/",
-   "status": "DB 반영 대기",
+   "status": "꺼 둠",
    "category": "폐업(카카오에서 장소가 사라짐)",
    "removed": [
     "무한신쭈꾸미 용봉점"
