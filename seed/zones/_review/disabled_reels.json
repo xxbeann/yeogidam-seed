@@ -250,7 +250,7 @@
    "shortcode": "DRMCS_Rkm3x",
    "url": "https://www.instagram.com/p/DRMCS_Rkm3x/",
    "status": "꺼 둠",
-   "category": "사람 판정 대기",
+   "category": "시드 파일에 다시 붙임",
    "removed": [
     "신안왕새우직판장"
    ],
@@ -258,14 +258,14 @@
     "신안왕새우직판장"
    ],
    "caption": "@주월동, 신안왕새우직판장",
-   "reason": "사람 판정 대기(HUMAN_REVIEW.md). 뺀 북구 매장은 전화번호가 달라 되돌릴 수 없고, 같은 주소의 왕새우랑굴이랑은 업종과 메뉴(왕새우, 굴)가 맞고 전화번호 끝 네 자리도 같지만 번호 전체가 달라서 같은 가게로 확정할 수 없습니다."
+   "reason": "운영 DB 에서는 꺼져 있지만 시드 파일에서 맞는 장소를 다시 붙였다. 이관이 seed_data.json 을 읽어 RDS 로 옮긴다."
   },
   {
    "zone": "gwangju",
    "shortcode": "DRaxc0QkrBg",
    "url": "https://www.instagram.com/p/DRaxc0QkrBg/",
    "status": "꺼 둠",
-   "category": "사람 판정 대기",
+   "category": "시드 파일에 다시 붙임",
    "removed": [
     "신안왕새우직판장"
    ],
@@ -273,7 +273,7 @@
     "신안왕새우직판장"
    ],
    "caption": "🦪댓글쿠폰🦪자 이쪽으로 환승하실게요 ~",
-   "reason": "사람 판정 대기(HUMAN_REVIEW.md). 뺀 북구 매장은 전화번호가 달라 되돌릴 수 없고, 같은 주소의 왕새우랑굴이랑은 업종과 메뉴(왕새우, 굴)가 맞고 전화번호 끝 네 자리도 같지만 번호 전체가 달라서 같은 가게로 확정할 수 없습니다."
+   "reason": "운영 DB 에서는 꺼져 있지만 시드 파일에서 맞는 장소를 다시 붙였다. 이관이 seed_data.json 을 읽어 RDS 로 옮긴다."
   },
   {
    "zone": "busan",

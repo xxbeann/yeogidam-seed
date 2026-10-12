@@ -5,8 +5,9 @@ spec(data/region_audit/ 아래 JSON 배열): {"shortcode", "op": "replace|drop|a
 쓰는 것: rounds/*/seed_data.json 과 csv 3종, data/region_audit/<이름>_changes.json(바꾸기와 빼기, fix_place_links.mjs 가 읽는다),
 <이름>_add_changes.json(덧붙이기, add_place_links.mjs 가 읽는다), <이름>_new_places.json. <이름>은 spec 파일 이름에서 _fixes.json 을 뺀 것이다.
 kakao_resolved.json 은 고치지 않는다(이름 키는 다른 게시물도 쓰므로 게시물 하나의 정정을 키에 옮기지 않는다).
+장소가 다 빠져 시드 파일에서 사라진 게시물에 add 를 하면, git 기록에서 그 게시물이 마지막으로 있던 회차 파일의 줄을 찾아 되살린다.
 """
-import json, os, glob, csv, datetime, time, collections, urllib.request, urllib.parse
+import json, os, glob, csv, datetime, time, collections, subprocess, urllib.request, urllib.parse
 from zonelib import ctx_from_args
 from kakaomap_web import detail as web_detail
 def extra(ap): ap.add_argument("--spec", required=True); ap.add_argument("--write", action="store_true")
@@ -25,6 +26,17 @@ def details(pid):
             "address": ((ad[0].get("address") or {}).get("address_name") if ad else None) or d.get("jibun")}
 
 spec = json.load(open(AUD / a.spec))
+restored = {}   # 시드 파일에서 빠졌다가 되살릴 게시물 → (회차, 옛 줄)
+def from_history(sc):   # 게시물이 빠진 커밋의 바로 앞 판에서 그 줄을 찾는다
+    top = subprocess.run(["git", "rev-parse", "--show-toplevel"], capture_output=True, text=True).stdout.strip()
+    for f in sorted(glob.glob(str(ctx.zone_dir / "rounds" / "*" / "seed_data.json"))):
+        rel = os.path.relpath(f, top)
+        for h in subprocess.run(["git", "-C", top, "log", "--format=%h", "-S", sc, "--", rel], capture_output=True, text=True).stdout.split():
+            old = subprocess.run(["git", "-C", top, "show", f"{h}^:{rel}"], capture_output=True, text=True)
+            if old.returncode: continue
+            r = next((x for x in json.loads(old.stdout)["reels"] if x["shortcode"] == sc), None)
+            if r: restored[sc] = (f.split("/")[-2], r); return True
+    return False
 where = {}   # 게시물 → 회차
 for f in glob.glob(str(ctx.zone_dir / "rounds" / "*" / "seed_data.json")):
     for r in json.load(open(f))["reels"]: where[r["shortcode"]] = (f.split("/")[-2], r["kakao_place_ids"])
@@ -32,6 +44,7 @@ FOOD_ONLY = ctx.zone.get("food_only", True)
 new_places, changes, adds, bad = {}, [], [], []
 for s in spec:
     sc, op = s["shortcode"], s["op"]
+    if sc not in where and op == "add" and from_history(sc): where[sc] = (restored[sc][0], [])
     if sc not in where: bad.append(f"{sc}: 시드 회차에 없음"); continue
     rid, ids = where[sc]
     old, new = str(s.get("old") or ""), str(s.get("new") or "")
@@ -58,6 +71,8 @@ for rid, cs in by_round.items():
     R = ctx.zone_dir / "rounds" / rid; sd = json.load(open(R / "seed_data.json"))
     reels = {r["shortcode"]: r for r in sd["reels"]}; places = {p["kakao_place_id"]: p for p in sd["places"]}
     for c in sorted(cs, key=lambda x: x.get("added", False)):   # 바꾸기와 빼기를 먼저, 덧붙이기는 맨 뒤에
+        if c["shortcode"] not in reels:   # 되살리는 게시물
+            r = {**restored[c["shortcode"]][1], "kakao_place_ids": []}; sd["reels"].append(r); reels[c["shortcode"]] = r; c["restored"] = True
         r = reels[c["shortcode"]]; ids = r["kakao_place_ids"]; new = c["new_kakao_place_id"]
         if c.get("added"):
             if new not in ids: ids.append(new)

@@ -98,6 +98,8 @@ for z in ZONES:
         if not off_now and not pending: continue
         if off_now and db_off[sc]["places"] > 0:
             cat, why = "다른 분석 결과가 대신 쓰임", "맞는 장소를 다시 붙였지만, 같은 게시물을 앱이 따로 분석한 결과(같은 장소)가 먼저 재사용되고 있어 이 결과는 켤 수 없다(유일 인덱스)."
+        elif off_now and sc in infile:
+            cat, why = "시드 파일에 다시 붙임", "운영 DB 에서는 꺼져 있지만 시드 파일에서 맞는 장소를 다시 붙였다. 이관이 seed_data.json 을 읽어 RDS 로 옮긴다."
         else:
             why = " / ".join(dict.fromkeys(w for w, _, _ in evs if w))[:400]
             cat = "사람 판정 대기" if "사람 판정 대기" in why else category(why)
