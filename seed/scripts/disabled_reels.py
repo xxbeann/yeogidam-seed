@@ -4,7 +4,7 @@
 사용: python3 scripts/disabled_reels.py
   운영 DB 는 SUPABASE_SERVICE_ROLE_KEY 로 PostgREST 를 읽고, 막혀 있으면 zones/_review/disabled_reels_db.json 스냅샷을 쓴다.
   꺼 둔 이유는 zones/<zone>/data/region_audit/ 의 정정 기록에서 찾는다. 시드 파일에서는 장소가 다 빠졌지만 운영 DB 에 아직 넣지 못한
-  변경(human_changes, listaudit_changes, tagcheck_changes, kakao404_changes, addrcheck_changes, misc_changes 의 빼기)으로 꺼질 릴스는 "DB 반영 대기"로 함께 적는다.
+  변경(human_changes, listaudit_changes, tagcheck_changes, kakao404_changes, addrcheck_changes, misc_changes, human2_changes 의 빼기)으로 꺼질 릴스는 "DB 반영 대기"로 함께 적는다.
 """
 import json, glob, os, re, collections, datetime, urllib.request, urllib.error, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
@@ -89,7 +89,7 @@ for z in ZONES:
         for e in load(name):
             if e.get("decision") == "drop" and not e.get("error"):
                 events[e["shortcode"]].append((label or e.get("reason") or "", e.get("old_kakao_place_id"), True))
-    for name in ("human_changes.json", "listaudit_changes.json", "tagcheck_changes.json", "kakao404_changes.json", "addrcheck_changes.json", "misc_changes.json"):   # 시드 파일에만 반영(운영 DB 대기)
+    for name in ("human_changes.json", "listaudit_changes.json", "tagcheck_changes.json", "kakao404_changes.json", "addrcheck_changes.json", "misc_changes.json", "human2_changes.json"):   # 시드 파일에만 반영(운영 DB 대기)
         for e in load(name):
             if e.get("decision") == "drop": events[e["shortcode"]].append((e.get("reason") or "", e.get("old_kakao_place_id"), False))
     for sc, evs in events.items():
