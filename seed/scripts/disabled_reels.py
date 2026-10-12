@@ -63,6 +63,9 @@ def category(text):
     if re.search(r"새로 (연|생긴)|신규 오픈|아직 (지도|카카오)", t): return "카카오맵에 없음(새로 연 가게)"
     return "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)"
 
+DECIDED = {   # 사람 판정(2026-10-12)으로 연결 없이 두기로 정한 릴스
+    "DUUlg2DgdRK": ("카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)", "사람 판정(2026-10-12): 몬스터치즈랩 기장 매장(오시리아스퀘어 3층 351호)은 카카오에 없고, 같은 호수의 카페 시랑으로 대신하지 않는다."),
+}
 out = []
 for z in ZONES:
     ctx = Ctx(z); A = ctx.data / "region_audit"; posts = ctx.load_posts()
@@ -98,6 +101,8 @@ for z in ZONES:
         if not off_now and not pending: continue
         if off_now and db_off[sc]["places"] > 0:
             cat, why = "다른 분석 결과가 대신 쓰임", "맞는 장소를 다시 붙였지만, 같은 게시물을 앱이 따로 분석한 결과(같은 장소)가 먼저 재사용되고 있어 이 결과는 켤 수 없다(유일 인덱스)."
+        elif sc in DECIDED:
+            cat, why = DECIDED[sc]
         elif off_now and sc in infile:
             cat, why = "시드 파일에 다시 붙임", "운영 DB 에서는 꺼져 있지만 시드 파일에서 맞는 장소를 다시 붙였다. 이관이 seed_data.json 을 읽어 RDS 로 옮긴다."
         else:

@@ -231,21 +231,6 @@
    "reason": "정정으로 바꾼 장소가 음식점이 아니어서 뺐다"
   },
   {
-   "zone": "busan",
-   "shortcode": "DUUlg2DgdRK",
-   "url": "https://www.instagram.com/p/DUUlg2DgdRK/",
-   "status": "꺼 둠",
-   "category": "사람 판정 대기",
-   "removed": [
-    "몬스터치즈랩 용호점"
-   ],
-   "introduced": [
-    "몬스터치즈랩"
-   ],
-   "caption": "와,,가볍게 먹을 수 있는 피자가 3500원?!🍕🍕",
-   "reason": "사람 판정 대기(HUMAN_REVIEW.md). 게시물의 몬스터치즈랩은 시랑 안에 새로 연 기장 매장이라 용호점으로 되돌릴 수 없고, 캡션이 시랑 안이라고 밝히고 시랑 계정을 달았지만 이름이 다른 시랑을 고를 전화번호나 상호 변경 근거는 없어서 사람이 정해야 합니다."
-  },
-  {
    "zone": "gwangju",
    "shortcode": "DRMCS_Rkm3x",
    "url": "https://www.instagram.com/p/DRMCS_Rkm3x/",
@@ -454,6 +439,21 @@
    ],
    "caption": "서면에서 뜨끈한 국물 생각날 때? 무조건 여기!🍲",
    "reason": "깃발집국수전골 서면점: 게시물이 말한 깃발집 국수전골 서면점이 카카오맵에 없어 붙일 장소가 없습니다."
+  },
+  {
+   "zone": "busan",
+   "shortcode": "DUUlg2DgdRK",
+   "url": "https://www.instagram.com/p/DUUlg2DgdRK/",
+   "status": "꺼 둠",
+   "category": "카카오맵에 없음(등록 안 됨, 주소에 다른 가게만 있음)",
+   "removed": [
+    "몬스터치즈랩 용호점"
+   ],
+   "introduced": [
+    "몬스터치즈랩"
+   ],
+   "caption": "와,,가볍게 먹을 수 있는 피자가 3500원?!🍕🍕",
+   "reason": "사람 판정(2026-10-12): 몬스터치즈랩 기장 매장(오시리아스퀘어 3층 351호)은 카카오에 없고, 같은 호수의 카페 시랑으로 대신하지 않는다."
   },
   {
    "zone": "busan",
