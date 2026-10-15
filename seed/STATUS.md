@@ -1,13 +1,13 @@
-# 시드 현황 (2026-10-12 기준, scripts/status.py 가 생성)
+# 시드 현황 (2026-10-15 기준, scripts/status.py 가 생성)
 
 zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든다. 숫자는 로컬 산출물(accounts.csv, rounds/*/seed_data.json) 기준이며 운영 DB 검증은 RUNBOOK 의 SQL 로 한다.
 
 | zone | 이름 | 상태 | 방식 | 계정 | 적재완료 | 대기 | 시드 릴스 | 시드 장소 | 회차 | 마지막 수집 | 마지막 적재 | 다음 갱신 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | gunja | 서울 군자역 | archived | keyword | 0 | 0 | 0 | 110 | 160 | 1 | 2026-09-02 | 2026-09-02 |  |
-| gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8489 | 4046 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
-| busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2566 | 3701 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 |
-| seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2178 | 1562 | 1 | 2026-10-07 | 2026-10-07 | 2026-10-14 |
+| gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8489 | 4046 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 (지남) |
+| busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2566 | 3701 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 (지남) |
+| seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2178 | 1562 | 1 | 2026-10-07 | 2026-10-07 | 2026-10-14 (지남) |
 | **합계** | | | | 365 | 59 | 306 | 13,343 | 9,431 (zone 간 중복 제거) | | | | |
 
 꺼 둔 시드 릴스(운영 DB 에서 분석 결과 cacheable = false, seed_data.json 에는 없음): busan 37, gwangju 109, seoul 4. 목록과 이유는 zones/_review/DISABLED_REELS.md.
@@ -118,5 +118,6 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 - [x] 이관이 대표 사진을 받은 뒤 시드 파일에 새로 붙은 장소 165곳(`zones/_review/places_added_after_photo_fetch.json`)의 대표 사진도 받아 S3 에 올렸다(2026-10-10). 160곳은 받았고, 5곳은 카카오에 대표 사진이 없어서 컷오버 때 처음 연결된 게시물 표지를 쓰며, place-thumbnails 는 이제 9,840장이다. 그 뒤 사진을 새로 받을 장소는 주소 거리 점검의 60곳이 마지막이었다(사람 판정과 네이버 확인은 2026-10-12 완료).
 - Spring 에는 시드 계정 행(reels, saved_places, reel_places 등)을 옮기지 않는다. 시드 게시물은 `source_type=SEEDED` 게시물과 media_places, places 로만 들어간다.
 - [x] 꺼 둔 시드 릴스(`zones/_review/DISABLED_REELS.md`, 운영 DB 에서 `cacheable = false`)는 이관에서 옮기지 않는다(2026-10-10 data-migration 결정). 시드 파일에 없고 실사용자 공유도 없으며, SEEDED 게시물은 스키마상 SUCCEEDED 여야 해서 장소 없는 SEEDED 게시물을 둘 수 없다. 컷오버 뒤 누가 공유하면 Spring 파이프라인이 새로 분석한다.
+- [ ] (나중에, data-migration 과 Spring 담당) S3 썸네일을 JPEG 에서 WebP 로 바꾼다(2026-10-15 사용자 결정). Supabase 썸네일 30장 실측으로 WebP 품질 78 이 합계 38% 작았다(파일별 26~56%, SSIM 중앙값 0.97). FE 의 WebP 표시 확인, Spring 썸네일 규칙 변경, RDS 썸네일 키(확장자) 갱신을 함께 하고, 이미 압축된 JPEG 가 아니라 원본(카카오 C800x400 사진, cover.jpg)에서 바로 만든다. Supabase 에는 하지 않는다(Pro 플랜, 곧 종료).
 - [ ] 컷오버 뒤 새 회차는 RUNBOOK 6번(Supabase 적재)을 RDS 적재로 바꾼다. data-migration 의 시드 내보내기와 변환 단계를 다시 쓸 계획이다.
 
