@@ -41,3 +41,6 @@ seed/scripts/ocr/ocr
 seed/zones/*/data/media_fetch_failed*.json
 seed/zones/*/data/region_audit/batch_*.json
 seed/zones/*/data/region_audit/compact_*.json
+
+# 다시 만들 수 있는 카카오 검색 캐시
+seed/zones/_usershare/data/kakao_api_cache.json

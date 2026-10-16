@@ -1,0 +1,72 @@
+"""실사용자 공유가 실패한 게시물(zones/_usershare)의 확정 결과를 시드 파일과 같은 꼴로 묶는다.
+바로 확정(auto)한 장소와 감사 판정(data/review_decisions_*.json 의 keep, replace)을 쓰고, none 이거나 판정이 없는 장소는 뺀다.
+장소가 하나도 남지 않은 게시물, 음식점이 없거나 해외인 게시물, 인스타에서 열리지 않은 게시물은 excluded.json 에 이유와 함께 적는다.
+쓰는 것: zones/_usershare/seed_data.json(시드 seed_data.json 과 같은 꼴, data-migration 이 따로 읽는다), zones/_usershare/excluded.json
+시드 회차(zones/*/rounds/*)가 아니어서 시드 집계와 Supabase 동기화 스크립트는 이 파일을 읽지 않는다.
+사용 (seed/ 에서): python3 scripts/usershare_build.py
+"""
+import glob, json, pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from kakaomap_web import detail as web_detail
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_usershare"
+DATA = ROOT / "data"
+targets = [l.split("\t") for l in (ROOT / "targets.tsv").read_text().splitlines()[1:] if l.strip()]
+posts = {p["code"]: p for p in json.load(open(DATA / "posts" / "usershare.json"))}
+parsed = {}
+for f in sorted(glob.glob(str(DATA / "parsed" / "chunk_*.json"))):
+    for e in json.load(open(f)): parsed[e["code"]] = e
+for f in sorted(glob.glob(str(DATA / "parsed_media" / "*.json"))):
+    e = json.load(open(f)); code = e.get("code") or e.get("shortcode") or pathlib.Path(f).stem; parsed[code] = {**parsed.get(code, {}), **e}
+resolved = json.load(open(DATA / "resolved.json"))
+decisions = {}
+for f in sorted(glob.glob(str(DATA / "review_decisions_*.json"))):
+    for d in json.load(open(f)): decisions[(d["code"], d["order"])] = d
+unavailable = {u["shortcode"]: u for u in json.load(open(DATA / "unavailable.json"))}
+
+def place_view(pid, cands):   # 후보에 있으면 그 값을, 없으면 카카오맵 웹 상세를 쓴다
+    for c in cands:
+        if c["kakao_place_id"] == str(pid): return c
+    d = web_detail(pid)
+    if not d or not d.get("lat"): raise SystemExit(f"카카오 장소 {pid} 를 찾지 못함")
+    return {"kakao_place_id": str(pid), "name": d["name"], "category": d.get("category"), "road_address": d.get("road_address"), "address": d.get("jibun"),
+            "latitude": float(d["lat"]), "longitude": float(d["lon"]), "telephone": d.get("tel")}
+def media_file(code):
+    d = ROOT / "media" / code
+    for n in ("cover.jpg", "0.jpg", "slide_00.jpg"):
+        if (d / n).exists(): return f"media/{code}/{n}"
+    return None
+
+reels, places, excluded = [], {}, []
+for code, status, reason in targets:
+    ex = {"shortcode": code, "status": status, "failure_reason": reason or None}
+    if code in unavailable: excluded.append({**ex, "why": unavailable[code]["why"]}); continue
+    e = parsed.get(code)
+    if not e: excluded.append({**ex, "why": "파싱 결과 없음"}); continue
+    if not e.get("relevant") or not e.get("places"): excluded.append({**ex, "why": f"먹고 마시는 가게가 없음({e.get('skip_reason') or '장소 없음'})"}); continue
+    ids, missed = [], []
+    for row in resolved.get(code, []):
+        d = decisions.get((code, row["order"]))
+        if row["auto"] and row["picked"] and not (d and d["decision"] in ("replace", "none")): pick = row["picked"]
+        elif d and d["decision"] == "keep" and row["picked"]: pick = row["picked"]
+        elif d and d["decision"] == "replace" and d.get("kakao_place_id"): pick = place_view(d["kakao_place_id"], row["candidates"])
+        else: missed.append(f"{row['search_name']}({(d or {}).get('decision') or row['method']})"); continue
+        pid = str(pick["kakao_place_id"])
+        if pid in ids: continue
+        ids.append(pid)
+        if pid not in places:
+            places[pid] = {"kakao_place_id": pid, "name": pick["name"], "category": pick.get("category"), "road_address": pick.get("road_address"), "address": pick.get("address"),
+                           "latitude": pick["latitude"], "longitude": pick["longitude"], "telephone": pick.get("telephone"), "source_address": row.get("address_raw"),
+                           "thumbnail_file": media_file(code)}
+    if not ids: excluded.append({**ex, "why": "카카오에서 장소를 확정하지 못함: " + ", ".join(missed)}); continue
+    p = posts[code]
+    reels.append({"shortcode": code, "canonical_url": f"https://www.instagram.com/{'reel' if p['media_type'] == 2 else 'p'}/{code}/", "author_username": p.get("handle"),
+                  "description": p.get("caption"), "thumbnail_file": media_file(code), "kakao_place_ids": ids, "taken_at": p.get("taken_at"), "media_type": p["media_type"],
+                  "app_failure_reason": reason or status, "unresolved_places": missed})
+out = {"seed_user_id": None, "zone": "_usershare", "round": "2026-10-16", "note": "실사용자 공유가 실패한 게시물을 시드 규칙으로 추출한 결과. 시드 회차가 아니며 data-migration 이 따로 읽는다.",
+       "places": list(places.values()), "reels": reels}
+json.dump(out, open(ROOT / "seed_data.json", "w"), ensure_ascii=False, indent=1)
+json.dump(excluded, open(ROOT / "excluded.json", "w"), ensure_ascii=False, indent=1)
+seeded = set()
+for f in glob.glob(str(ROOT.parent / "*" / "rounds" / "*" / "seed_data.json")): seeded |= {str(x["kakao_place_id"]) for x in json.load(open(f))["places"]}
+print(f"성공 {len(reels)} / 제외 {len(excluded)} / 장소 {len(places)}(시드에 없는 장소 {sum(1 for k in places if k not in seeded)})")

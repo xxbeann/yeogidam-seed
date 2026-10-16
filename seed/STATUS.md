@@ -122,5 +122,6 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 - [ ] (컷오버 전, FE) 안드로이드와 iOS 실제 기기에서 .webp 썸네일이 뜨는지 확인한다. 이관이 처음부터 .webp 키를 넣으므로 컷오버 전에 끝내야 한다. infra 는 안드로이드의 React Native 기본 Image 에 Fresco WebP 모듈이 필요할 수 있다고 봤다.
 - [ ] (BE) Spring 이 새로 만드는 썸네일(카카오 장소 사진, 게시물 표지)도 WebP 로 만든다. JDK ImageIO 에는 WebP 인코더가 없어서 운영 서버(arm64, t4g)에서 도는 libwebp 라이브러리가 필요하고, 라이브러리를 붙이기 전까지는 컷오버 뒤에 새로 생기는 썸네일이 .jpg 라서 두 형식이 섞인다. ImageIO 는 WebP 와 AVIF 를 읽지도 못해서 지금도 원본이 그런 형식으로 오면 줄이지 않고 그대로 저장한다. WebP 원본이면 카카오 사진의 긴 변 400px 검사도 건너뛰고(infra 확인), 썸네일 다운로드 요청의 Accept 에 image/avif 가 들어 있어 AVIF 로 받을 수도 있다(api-migration 확인). 두 문제를 컷오버 전에 고칠지는 사용자가 정한다.
 - [ ] (나중에) 옛 .jpg 를 지운다면 먼저 `Backend/src/main/resources/data-onboarding.sql` 의 .jpg 키 6개(게시물 표지 1개, 장소 5개)를 .webp 로 바꾼다. 공용 버킷(techcourse-project-2026)이라 수명 주기 규칙은 쓰지 않고 운영 서버의 ec2-project 역할로 지운다. 사람 IAM 계정에는 지울 권한이 없다(infra 확인).
+- [x] 실사용자 공유가 실패한 게시물 115개(data-migration 목록, 시드 계정과 시드 shortcode 제외, 게시물마다 마지막 공유 기준)를 시드 규칙으로 추출해 `zones/_usershare/seed_data.json` 에 두었다(2026-10-16, 사용자 결정). 성공 77, 제외 38(먹고 마시는 가게 없음 19, 인스타에서 열리지 않음 17, 카카오 확정 못 함 2), 장소 345곳이다. data-migration 이 시드처럼 SEEDED, extraction_version 0 으로 옮기고 공유한 사용자의 공유를 성공으로 바꾼다. 운영 Supabase 에는 쓰지 않았다(`zones/_usershare/README.md`).
 - [ ] 컷오버 뒤 새 회차는 RUNBOOK 6번(Supabase 적재)을 RDS 적재로 바꾼다. data-migration 의 시드 내보내기와 변환 단계를 다시 쓸 계획이다.
 

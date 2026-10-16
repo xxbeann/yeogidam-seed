@@ -26,8 +26,10 @@ seed/
 │   ├── seed_loader_v10.mjs       운영 DB 적재 (v10 파이프라인 모양, --pipeline-version 은 배포본 버전과 같게)
 │   ├── db_seed_diff.mjs          시드 파일과 운영 DB 시드 계정 행 대조(읽기 전용), db_sync_changes.py 차이를 반영 목록으로
 │   ├── bump_seed_pipeline.mjs    배포본 PIPELINE_VERSION 이 오르면 시드 캐시 버전을 따라 올림
-│   └── addr_distance_check.py    캡션 주소 거리 점검(addrlib.py), review_to_fixes.py 판정을 정정 목록으로, naver_search.py 네이버 검색 API
+│   ├── addr_distance_check.py    캡션 주소 거리 점검(addrlib.py), review_to_fixes.py 판정을 정정 목록으로, naver_search.py 네이버 검색 API
+│   └── usershare_*.py            실사용자 공유 실패 게시물 추출(fetch, chunks, frames, resolve, build, zones/_usershare/README.md)
 └── zones/
+    ├── _usershare/               실사용자 공유가 실패한 게시물을 시드 규칙으로 추출한 결과(seed_data.json, excluded.json). 시드 회차가 아니며 data-migration 이 따로 읽는다(2026-10-16)
     ├── _review/                  zone 을 걸친 검토 문서: HUMAN_REVIEW.md(사람 판정 기록, 2026-10-12 완료), DISABLED_REELS.md(꺼 둔 시드 릴스, scripts/disabled_reels.py 가 생성), NAVER_CHECK.md(네이버 확인 기록, 2026-10-12 완료)
     └── <zone_id>/
         ├── zone.json             중심 좌표, 반경, 주소 규칙(통합시 접두·핵심 구·외곽 접두 여러 개), 상권 용어, 장소 키에 붙일 시, 군, 구 토큰(region_terms, 여러 도시에 있는 구는 "부산 중구"처럼 도시와 묶고 도시 없이 적힌 구는 region_default_city 로 본다), 갱신 주기, 시드 계정, registry 문구

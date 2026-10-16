@@ -8,12 +8,21 @@
   python3 scripts/naver_search.py blog "대합수제비 목동로 216"  → 날짜 | 제목 | 링크 (블로그 검색, 최대 10개, 이전이나 폐업 소식 확인용)
   python3 scripts/naver_search.py naver-list --zone gwangju --name addrcheck
       → data/region_audit/<이름>_naver.json 의 naver_query 를 지역 검색과 블로그 검색으로 찾아 <이름>_naver_results.json 에 쓴다
-같은 요청은 /tmp/naver_search_cache.json 에 저장해 다시 묻지 않는다.
+같은 요청은 /tmp/naver_search_cache.json(과 새 결과를 덧붙이는 .jsonl)에 저장해 다시 묻지 않는다. 여러 프로세스가 동시에 써도 깨지지 않게 줄 단위로 잠가서 덧붙인다.
 """
-import json, os, re, sys, time, pathlib, urllib.request, urllib.parse
+import json, os, re, sys, time, fcntl, pathlib, urllib.request, urllib.parse
 SEED = pathlib.Path(__file__).resolve().parent.parent
-CACHE = "/tmp/naver_search_cache.json"
-_cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
+CACHE = "/tmp/naver_search_cache.json"; CACHE_LOG = CACHE + "l"
+def _load_cache():
+    c = {}
+    try: c = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
+    except Exception: c = {}   # 예전 방식(파일 전체 다시 쓰기)이 동시에 쓰다 깨진 파일이면 버린다
+    if os.path.exists(CACHE_LOG):
+        for line in open(CACHE_LOG):
+            try: k, v = json.loads(line); c[k] = v
+            except Exception: pass
+    return c
+_cache = _load_cache()
 def _env():
     env = dict(os.environ)
     if (SEED / ".env.local").exists():
@@ -38,7 +47,8 @@ def _get(kind, query, display):
         except Exception: time.sleep(1.5 * (i + 1))
     else: return None
     time.sleep(0.12); _cache[key] = items
-    json.dump(_cache, open(CACHE, "w"), ensure_ascii=False)
+    with open(CACHE_LOG, "a") as f:
+        fcntl.flock(f, fcntl.LOCK_EX); f.write(json.dumps([key, items], ensure_ascii=False) + "\n")
     return items
 def local(query):   # 지역 검색: 이름, 분류, 주소, 전화, 좌표(mapx, mapy 는 경도와 위도에 10^7 을 곱한 값)
     rows = _get("local", query, 5)
