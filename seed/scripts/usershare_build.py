@@ -3,14 +3,17 @@
 장소가 하나도 남지 않은 게시물, 음식점이 없거나 해외인 게시물, 인스타에서 열리지 않은 게시물은 excluded.json 에 이유와 함께 적는다.
 쓰는 것: zones/_usershare/seed_data.json(시드 seed_data.json 과 같은 꼴, data-migration 이 따로 읽는다), zones/_usershare/excluded.json
 시드 회차(zones/*/rounds/*)가 아니어서 시드 집계와 Supabase 동기화 스크립트는 이 파일을 읽지 않는다.
-사용 (seed/ 에서): python3 scripts/usershare_build.py
+카카오맵 웹에서 온 장소는 검색 API 꼴(시도부터 쓴 지번, 층을 뺀 도로명)로 맞춘다(kakao_form.py, KAKAO_REST_API_KEY 필요, 2026-10-17).
+사용 (seed/ 에서): KAKAO_REST_API_KEY=... python3 scripts/usershare_build.py
 """
 import glob, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kakaomap_web import detail as web_detail
+import kakao_form
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_usershare"
 DATA = ROOT / "data"
+kakao_form.use_cache(DATA / "kakao_api_cache.json")
 targets = [l.split("\t") for l in (ROOT / "targets.tsv").read_text().splitlines()[1:] if l.strip()]
 posts = {p["code"]: p for p in json.load(open(DATA / "posts" / "usershare.json"))}
 parsed = {}
@@ -55,9 +58,9 @@ for code, status, reason in targets:
         if pid in ids: continue
         ids.append(pid)
         if pid not in places:
-            places[pid] = {"kakao_place_id": pid, "name": pick["name"], "category": pick.get("category"), "road_address": pick.get("road_address"), "address": pick.get("address"),
-                           "latitude": pick["latitude"], "longitude": pick["longitude"], "telephone": pick.get("telephone"), "source_address": row.get("address_raw"),
-                           "thumbnail_file": media_file(code)}
+            places[pid] = kakao_form.api_form({"kakao_place_id": pid, "name": pick["name"], "category": pick.get("category"), "road_address": pick.get("road_address"), "address": pick.get("address"),
+                                               "latitude": pick["latitude"], "longitude": pick["longitude"], "telephone": pick.get("telephone"), "source_address": row.get("address_raw"),
+                                               "thumbnail_file": media_file(code)})
     if not ids: excluded.append({**ex, "why": "카카오에서 장소를 확정하지 못함: " + ", ".join(missed)}); continue
     p = posts[code]
     reels.append({"shortcode": code, "canonical_url": f"https://www.instagram.com/{'reel' if p['media_type'] == 2 else 'p'}/{code}/", "author_username": p.get("handle"),
@@ -67,6 +70,7 @@ out = {"seed_user_id": None, "zone": "_usershare", "round": "2026-10-16", "note"
        "places": list(places.values()), "reels": reels}
 json.dump(out, open(ROOT / "seed_data.json", "w"), ensure_ascii=False, indent=1)
 json.dump(excluded, open(ROOT / "excluded.json", "w"), ensure_ascii=False, indent=1)
+kakao_form.save_cache()
 seeded = set()
 for f in glob.glob(str(ROOT.parent / "*" / "rounds" / "*" / "seed_data.json")): seeded |= {str(x["kakao_place_id"]) for x in json.load(open(f))["places"]}
 print(f"성공 {len(reels)} / 제외 {len(excluded)} / 장소 {len(places)}(시드에 없는 장소 {sum(1 for k in places if k not in seeded)})")

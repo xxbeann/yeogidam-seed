@@ -5,12 +5,13 @@ Supabase 가 찾은 장소는 감사가 틀렸다고 봐도 바꾸지 않고 dis
 인스타에서 열리지 않은 게시물은 다시 분석하지 못해 Supabase 장소만 두고 reanalyzed: false 로 적는다.
 입력: supabase_found.tsv, data/compare.json(userpartial_compare.py), data/check_decisions_*.json(감사), data/supabase_places.json, data/resolved.json, data/posts/usershare.json
 쓰는 것: zones/_userpartial/seed_data.json (시드 회차가 아니어서 시드 집계와 Supabase 동기화 스크립트는 읽지 않는다. data-migration 이 따로 읽는다)
-KAKAO_REST_API_KEY 가 있으면 카카오맵 웹에서 온 장소(지번에 시도가 없고 도로명에 층이 붙음)를 검색 API 꼴로 맞춘다(시드 파일과 같은 꼴).
+KAKAO_REST_API_KEY 가 있으면 카카오맵 웹에서 온 장소(지번에 시도가 없고 도로명에 층이 붙음)를 검색 API 꼴로 맞춘다(kakao_form.py).
 사용 (seed/ 에서): KAKAO_REST_API_KEY=... python3 scripts/userpartial_build.py
 """
-import collections, glob, json, os, pathlib, re, sys, time, urllib.parse, urllib.request
+import collections, glob, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kakaomap_web import detail as web_detail
+import kakao_form
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_userpartial"
 DATA = ROOT / "data"
@@ -29,26 +30,8 @@ decisions = {}
 for f in sorted(glob.glob(str(DATA / "check_decisions_*.json"))):
     for d in json.load(open(f)): decisions[d["key"]] = d
 
-KEY = os.environ.get("KAKAO_REST_API_KEY")
-CACHE_F = DATA / "kakao_api_cache.json"
-_cache = json.load(open(CACHE_F)) if CACHE_F.exists() else {}
-SIDO = ("서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "경기", "강원", "충북", "충남", "전북", "전남", "경북", "경남", "제주")
-def api_doc(pid, name, lat, lon):   # 검색 API 에서 같은 장소 번호를 찾는다(usershare_resolve.py 와 같은 캐시 파일)
-    if not KEY: return None
-    k = "search/keyword.json?" + urllib.parse.urlencode({"query": name, "x": lon, "y": lat, "radius": 300, "size": 15, "sort": "accuracy"})
-    if k not in _cache:
-        try:
-            req = urllib.request.Request(f"https://dapi.kakao.com/v2/local/{k}", headers={"Authorization": f"KakaoAK {KEY}"})
-            _cache[k] = json.load(urllib.request.urlopen(req, timeout=15)).get("documents", []); time.sleep(0.2)
-        except Exception: return None
-    return next((d for d in _cache[k] if str(d["id"]) == pid), None)
-def api_form(p):   # 카카오맵 웹에서 온 장소를 검색 API 꼴로 맞추고, API 에 없으면 지번 앞에 도로명의 시도와 시군구만 붙인다
-    if not p.get("address") or p["address"].startswith(SIDO): return p
-    d = api_doc(p["kakao_place_id"], p["name"], p["latitude"], p["longitude"])
-    if d: return {**p, "name": d["place_name"], "category": d.get("category_name") or p.get("category"), "road_address": d.get("road_address_name") or None,
-                  "address": d.get("address_name") or None, "latitude": float(d["y"]), "longitude": float(d["x"]), "telephone": d.get("phone") or p.get("telephone")}
-    region = [t for t in (p.get("road_address") or "").split()[:3] if t in SIDO or re.search(r"(시|도|군|구)$", t)]
-    return {**p, "address": " ".join(region + [p["address"]]) if region else p["address"]}
+kakao_form.use_cache(DATA / "kakao_api_cache.json")
+api_form = kakao_form.api_form
 def media_file(code):
     d = ROOT / "media" / code
     for n in ("cover.jpg", "0.jpg", "slide_00.jpg"):
@@ -117,7 +100,7 @@ out = {"seed_user_id": None, "zone": "_userpartial", "round": "2026-10-17",
        "note": "운영 Supabase 가 장소를 일부만 찾은 실사용자 게시물을 시드 규칙으로 다시 분석한 결과. kakao_place_ids 는 Supabase 가 찾은 장소와 새로 찾은 장소(new_place_ids)를 게시물 순서대로 모두 담는다. 시드 회차가 아니며 data-migration 이 따로 읽는다.",
        "places": list(places.values()), "reels": reels}
 json.dump(out, open(ROOT / "seed_data.json", "w"), ensure_ascii=False, indent=1)
-json.dump(_cache, open(CACHE_F, "w"), ensure_ascii=False)
+kakao_form.save_cache()
 for w in warn: print("주의", w)
 n_new = sum(len(r["new_place_ids"]) for r in reels); n_un = collections.Counter(u["reason_code"] for r in reels for u in r["unresolved_places"])
 print(f"게시물 {len(reels)}(다시 분석 {sum(r['reanalyzed'] for r in reels)}) / Supabase 장소 {sum(len(r['supabase_place_ids']) for r in reels)} / 새로 찾은 장소 {n_new}"
