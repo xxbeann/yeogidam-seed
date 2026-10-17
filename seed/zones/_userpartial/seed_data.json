@@ -1793,6 +1793,18 @@
    "thumbnail_file": "media/DcStv5kmr8r/slide_00.jpg"
   },
   {
+   "kakao_place_id": "1970583761",
+   "name": "덴토",
+   "category": "서비스,산업",
+   "road_address": "대구 중구 봉산문화2길 42-5",
+   "address": "대구 중구 봉산동 136-50",
+   "latitude": 35.863909348115776,
+   "longitude": 128.59737301070962,
+   "telephone": null,
+   "source_address": "대구 중구 봉산문화2길 42-5 1층",
+   "thumbnail_file": "media/DcStv5kmr8r/slide_00.jpg"
+  },
+  {
    "kakao_place_id": "301257573",
    "name": "모벨",
    "category": "음식점 > 카페",
@@ -1910,6 +1922,18 @@
    "longitude": 126.726887868481,
    "telephone": "032-514-4668",
    "source_address": "인천 부평구 시장로51번길 7 성심떡집",
+   "thumbnail_file": "media/DcfFuqCAWTK/slide_00.jpg"
+  },
+  {
+   "kakao_place_id": "1819146531",
+   "name": "서울떡집",
+   "category": "서비스,산업 > 식품 > 식품가공,제조",
+   "road_address": "인천 미추홀구 신기길29번길 5-1",
+   "address": "인천 미추홀구 주안동 1343-53",
+   "latitude": 37.44690280420589,
+   "longitude": 126.6771138023562,
+   "telephone": null,
+   "source_address": "인천 미추홀구 신기길29번길 5-1 1층 일부",
    "thumbnail_file": "media/DcfFuqCAWTK/slide_00.jpg"
   },
   {
@@ -3394,17 +3418,7 @@
      "reason": "블로그로 찾은 주소 용산구 녹사평대로 230 1층(간판 베를리너 커리부어스트, 창문 NO MERCY WURST)에 등록된 카카오 장소가 없고, 노머시 부어스트, 노머씨 부어스트, 영문 이름, 간판 이름으로 카카오맵 웹과 네이버 지역 검색을 해도 나오지 않습니다."
     }
    ],
-   "disputed": [
-    {
-     "supabase_place_id": "427663504",
-     "supabase_name": "찰리스그로서리",
-     "post_place": "찰리스그로서리",
-     "suggested_kakao_place_id": null,
-     "suggested_name": null,
-     "reason_code": "not_food",
-     "reason": "영상 1번 찰리스그로서리(아이스크림 추천)와 같은 가게이지만 카카오에는 가정,생활 > 식품판매 분류로만 등록돼 있고 음식점으로 등록된 항목이 없어서, 시드 규칙으로는 고르지 않습니다."
-    }
-   ],
+   "disputed": [],
    "taken_at": 1785549608,
    "media_type": 2,
    "reanalyzed": true,
@@ -3560,17 +3574,7 @@
      "reason": "검색 API와 카카오맵 웹에서 유락, 유락커피, 카페유락과 캡션 주소 동인동3가 271-120(태평로51길 8-19)으로 찾아도 같은 건물의 서점 야행성동물만 나오고, 네이버 블로그에서 유락은 야행성동물과 함께 운영하는 카페로 나옵니다."
     }
    ],
-   "disputed": [
-    {
-     "supabase_place_id": "2063947509",
-     "supabase_name": "일글책",
-     "post_place": "일글책",
-     "suggested_kakao_place_id": null,
-     "suggested_name": null,
-     "reason_code": "not_food",
-     "reason": "앱이 고른 일글책(2063947509)은 캡션 주소 대봉동 741-10의 같은 가게가 맞지만 카카오 분류가 서점이고 네이버에도 독립서점으로 올라 있어 시드 규칙으로는 고르지 않습니다."
-    }
-   ],
+   "disputed": [],
    "taken_at": 1787139619,
    "media_type": 8,
    "reanalyzed": true,
@@ -3626,6 +3630,7 @@
    "kakao_place_ids": [
     "301997777",
     "1287314417",
+    "1970583761",
     "301257573",
     "995250019",
     "1316421438",
@@ -3641,19 +3646,14 @@
    "new_place_ids": [
     "301997777",
     "1287314417",
+    "1970583761",
     "301257573",
     "995250019",
     "1441663328",
     "91251877",
     "483191941"
    ],
-   "unresolved_places": [
-    {
-     "name": "덴토",
-     "reason_code": "not_food",
-     "reason": "캡션 주소 봉산문화2길 42-5의 카카오 덴토(1970583761)는 네이버에서 브런치카페로 나오지만 카카오 분류가 서비스,산업이고, 같은 주소의 오버더클라우드(음식점 > 카페)는 6월까지 블로그에 나온 다른 가게라서 둘 다 고르지 않았습니다."
-    }
-   ],
+   "unresolved_places": [],
    "disputed": [],
    "taken_at": 1787294389,
    "media_type": 8,
@@ -3689,6 +3689,7 @@
    "kakao_place_ids": [
     "10875945",
     "8423061",
+    "1819146531",
     "24375078",
     "21226721",
     "1362696710",
@@ -3702,35 +3703,11 @@
     "767653842"
    ],
    "new_place_ids": [
+    "1819146531",
     "21226721"
    ],
-   "unresolved_places": [
-    {
-     "name": "서울떡집",
-     "reason_code": "not_food",
-     "reason": "캡션과 슬라이드 주소(미추홀구 신기길29번길 5-1, 신기시장)에 카카오 '서울떡집'(1819146531)이 있지만 분류가 '서비스,산업 > 식품 > 식품가공,제조'이고 같은 주소에 음식점 분류로 등록된 장소가 없어서 고르지 않습니다."
-    }
-   ],
-   "disputed": [
-    {
-     "supabase_place_id": "10875945",
-     "supabase_name": "풍년떡집",
-     "post_place": "풍년떡집",
-     "suggested_kakao_place_id": null,
-     "suggested_name": null,
-     "reason_code": "not_food",
-     "reason": "앱이 고른 풍년떡집은 캡션과 슬라이드의 주소(부평구 시장로51번길 4)와 같은 가게이지만 카카오 분류가 '서비스,산업 > 식품 > 식품가공,제조'이고 같은 주소에 음식점 분류로 등록된 장소가 없어서 시드 규칙으로는 고르지 않습니다."
-    },
-    {
-     "supabase_place_id": "8423061",
-     "supabase_name": "성심떡집",
-     "post_place": "성심떡집",
-     "suggested_kakao_place_id": null,
-     "suggested_name": null,
-     "reason_code": "not_food",
-     "reason": "앱이 고른 성심떡집은 캡션 주소(부평구 시장로51번길 7)와 같고 슬라이드 간판의 514-4668도 카카오 전화번호와 같은 가게이지만 카카오 분류가 '서비스,산업 > 식품 > 식품가공,제조'이고 같은 주소에 음식점 분류 장소가 없어서 시드 규칙으로는 고르지 않습니다."
-    }
-   ],
+   "unresolved_places": [],
+   "disputed": [],
    "taken_at": 1787709615,
    "media_type": 8,
    "reanalyzed": true,
