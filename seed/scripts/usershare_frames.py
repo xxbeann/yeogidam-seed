@@ -4,8 +4,8 @@
 서명 URL 은 받은 뒤 하루쯤 지나면 만료되므로 usershare_fetch.py 직후에 돌린다.
 사용 (seed/ 에서): python3 scripts/usershare_frames.py [--only CODE ...]
 """
-import argparse, json, pathlib, subprocess, time
-ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_usershare"
+import argparse, json, os, pathlib, subprocess, time
+ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / os.environ.get("USERSHARE_ZONE", "_usershare")   # 다른 목록은 USERSHARE_ZONE=_userpartial 처럼 zone 을 바꿔 돌린다
 UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
 ap = argparse.ArgumentParser(); ap.add_argument("--only", nargs="*"); a = ap.parse_args()
 def frames(url, outdir, prefix, n, every, secs):

@@ -16,7 +16,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import addrlib
 from kakaomap_web import search as web_search, detail as web_detail
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_usershare"
+ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / os.environ.get("USERSHARE_ZONE", "_usershare")   # 다른 목록은 USERSHARE_ZONE=_userpartial 처럼 zone 을 바꿔 돌린다
 DATA = ROOT / "data"
 ap = argparse.ArgumentParser(); ap.add_argument("--batch", type=int, default=25); a = ap.parse_args()
 KEY = os.environ.get("KAKAO_REST_API_KEY"); assert KEY, "KAKAO_REST_API_KEY 필요"

@@ -1,0 +1,2934 @@
+{
+ "CH6m2I_hunY": {
+  "reanalyzed": false,
+  "relevant": false,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1205716619",
+   "2099000605"
+  ],
+  "rows": [],
+  "supabase_unmatched": [
+   "1205716619",
+   "2099000605"
+  ]
+ },
+ "CLlr9DwlWdk": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "890992896"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "한량석쇠 종로점",
+    "name_as_written": "한량석쇠 종로점",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 1,
+    "search_name": "인사동마늘보쌈",
+    "name_as_written": "인사동마늘보쌈",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "890992896",
+    "seed_method": "national_unique",
+    "seed_auto": false,
+    "supabase_pick": "890992896"
+   },
+   {
+    "order": 2,
+    "search_name": "오죽이네",
+    "name_as_written": "오죽이네",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 3,
+    "search_name": "수정식당",
+    "name_as_written": "수정식당",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 4,
+    "search_name": "뚝배기집",
+    "name_as_written": "뚝배기집",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 5,
+    "search_name": "배수사",
+    "name_as_written": "배수사",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": null
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "Cc685Fvrxia": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1444848888",
+   "502958473",
+   "805171541",
+   "1658636377",
+   "1831188739",
+   "1173298899",
+   "237307227",
+   "1907694932"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "르빵드파파",
+    "name_as_written": "르빵드파파",
+    "address_raw": "서울 마포구 성미산로23길 46 1층",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "far",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 1,
+    "search_name": "마가렛",
+    "name_as_written": "마가렛",
+    "address_raw": "서울 마포구 성미산로29길 10 1층",
+    "kind": "same",
+    "seed_pick": "1444848888",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1444848888"
+   },
+   {
+    "order": 2,
+    "search_name": "레이어드 연남",
+    "name_as_written": "레이어드연남",
+    "address_raw": "서울 마포구 성미산로 161-4",
+    "kind": "same",
+    "seed_pick": "502958473",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "502958473"
+   },
+   {
+    "order": 3,
+    "search_name": "청수당공명",
+    "name_as_written": "청수당공명",
+    "address_raw": "서울 마포구 성미산로 152 청수당공명",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 4,
+    "search_name": "연남동벚꽃집",
+    "name_as_written": "연남동벚꽃집",
+    "address_raw": "서울 마포구 동교로29길 50",
+    "kind": "same",
+    "seed_pick": "805171541",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "805171541"
+   },
+   {
+    "order": 5,
+    "search_name": "대충유원지",
+    "name_as_written": "대충유원지",
+    "address_raw": "서울 마포구 월드컵북로6길 37",
+    "kind": "same",
+    "seed_pick": "1658636377",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1658636377"
+   },
+   {
+    "order": 6,
+    "search_name": "포라운지",
+    "name_as_written": "포라운지",
+    "address_raw": "서울특별시 마포구 양화로21길 37 3층/ 4층 루프탑",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 7,
+    "search_name": "브래디스커피바",
+    "name_as_written": "브래디스커피바",
+    "address_raw": "서울 마포구 성미산로23안길 23 2층",
+    "kind": "same",
+    "seed_pick": "1173298899",
+    "seed_method": "web:address",
+    "seed_auto": true,
+    "supabase_pick": "1173298899"
+   },
+   {
+    "order": 8,
+    "search_name": "연남방앗간",
+    "name_as_written": "연남방앗간",
+    "address_raw": "서울 마포구 동교로29길 34",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "far",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 9,
+    "search_name": "벌스가든",
+    "name_as_written": "벌스가든",
+    "address_raw": "서울 마포구 성미산로23길 44 벌스가든",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": null
+   }
+  ],
+  "supabase_unmatched": [
+   "1831188739",
+   "237307227",
+   "1907694932"
+  ]
+ },
+ "Ctqhn8qS5yh": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "150112363",
+   "1978319271",
+   "26628252",
+   "91157184",
+   "1222640163",
+   "730524741",
+   "705827517",
+   "1876658997"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "옥된장",
+    "name_as_written": "옥된장",
+    "address_raw": "경기 성남시 분당구 판교역로 184 1층 102-2호",
+    "kind": "same",
+    "seed_pick": "150112363",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "150112363"
+   },
+   {
+    "order": 1,
+    "search_name": "아나바스시앤누들",
+    "name_as_written": "아나바스시앤누들",
+    "address_raw": "경기 성남시 분당구 대왕판교로606번길 58",
+    "kind": "same",
+    "seed_pick": "1978319271",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1978319271"
+   },
+   {
+    "order": 2,
+    "search_name": "라디오베이",
+    "name_as_written": "라디오베이",
+    "address_raw": "경기 성남시 분당구 판교역로192번길 12 판교미래에셋센터 2층",
+    "kind": "same",
+    "seed_pick": "26628252",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "26628252"
+   },
+   {
+    "order": 3,
+    "search_name": "리스카페",
+    "name_as_written": "리스카페",
+    "address_raw": "경기 성남시 분당구 판교역로2번길 29 1층",
+    "kind": "same",
+    "seed_pick": "91157184",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "91157184"
+   },
+   {
+    "order": 4,
+    "search_name": "목탄장",
+    "name_as_written": "목탄장",
+    "address_raw": "경기 성남시 분당구 분당내곡로 155 Kcc웰츠타워 102호",
+    "kind": "same",
+    "seed_pick": "1222640163",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1222640163"
+   },
+   {
+    "order": 5,
+    "search_name": "비앙또아",
+    "name_as_written": "비앙또아",
+    "address_raw": "경기 성남시 분당구 동판교로177번길 25 아브뉴프랑 1층 127호",
+    "kind": "same",
+    "seed_pick": "730524741",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "730524741"
+   },
+   {
+    "order": 6,
+    "search_name": "일로이",
+    "name_as_written": "일로이",
+    "address_raw": "경기 성남시 분당구 판교공원로1길 12 1층",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 7,
+    "search_name": "플링크 판교점",
+    "name_as_written": "플링크 판교점",
+    "address_raw": "경기 성남시 분당구 판교역로 166 1층 12호",
+    "kind": "same",
+    "seed_pick": "705827517",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "705827517"
+   },
+   {
+    "order": 8,
+    "search_name": "제이스팟",
+    "name_as_written": "제이스팟",
+    "address_raw": "경기 성남시 분당구 판교역로 152 알파돔타워3동 3층",
+    "kind": "same",
+    "seed_pick": "1876658997",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1876658997"
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "CwY5O4FM3Cn": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1094403128",
+   "194181119",
+   "730524741",
+   "15738374",
+   "14589499",
+   "91157184",
+   "26081200",
+   "27178420"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "오사이초밥",
+    "name_as_written": "오마카세 오사이초밥",
+    "address_raw": "성남시 분당구 판교역로 180",
+    "kind": "same",
+    "seed_pick": "1094403128",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1094403128"
+   },
+   {
+    "order": 1,
+    "search_name": "안안",
+    "name_as_written": "안안",
+    "address_raw": "분당구 운중로138번길 28-4",
+    "kind": "same",
+    "seed_pick": "194181119",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "194181119"
+   },
+   {
+    "order": 2,
+    "search_name": "비앙또아",
+    "name_as_written": "비앙또아",
+    "address_raw": "성남시 분당구 동판교로177번길 25",
+    "kind": "same",
+    "seed_pick": "730524741",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "730524741"
+   },
+   {
+    "order": 3,
+    "search_name": "방아깐",
+    "name_as_written": "방아깐",
+    "address_raw": "성남시 분당구 판교공원로1길 55",
+    "kind": "same",
+    "seed_pick": "15738374",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "15738374"
+   },
+   {
+    "order": 4,
+    "search_name": "라비떼",
+    "name_as_written": "라비떼",
+    "address_raw": "성남 분당구 판교공원로3길 18",
+    "kind": "same",
+    "seed_pick": "14589499",
+    "seed_method": "caption_address_300",
+    "seed_auto": true,
+    "supabase_pick": "14589499"
+   },
+   {
+    "order": 5,
+    "search_name": "리스카페",
+    "name_as_written": "리스카페",
+    "address_raw": "성남시 분당구 판교역로2번길 29",
+    "kind": "same",
+    "seed_pick": "91157184",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "91157184"
+   },
+   {
+    "order": 6,
+    "search_name": "암돼지와 꽃등심",
+    "name_as_written": "암돼지와 꽃등심",
+    "address_raw": "성남시 분당구 운중로166번길 4-14",
+    "kind": "same",
+    "seed_pick": "26081200",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "26081200"
+   },
+   {
+    "order": 7,
+    "search_name": "이가네양꼬치",
+    "name_as_written": "이가네양꼬치",
+    "address_raw": "성남시 분당구 분당내곡로 155",
+    "kind": "same",
+    "seed_pick": "27178420",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "27178420"
+   },
+   {
+    "order": 8,
+    "search_name": "홍박사생고기",
+    "name_as_written": "홍박사생고기",
+    "address_raw": "성남시 수정구 달래내로 14",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "far",
+    "seed_auto": false,
+    "supabase_pick": null
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DMKOXM8RM8c": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "282328816",
+   "266569400",
+   "1024619416",
+   "186054313",
+   "347760332",
+   "659749618",
+   "739373855"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "포스트노빌즈",
+    "name_as_written": "포스트 노 빌즈",
+    "address_raw": "서울 마포구 망원로2길 82 1층 포스트노빌즈",
+    "kind": "same",
+    "seed_pick": "282328816",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "282328816"
+   },
+   {
+    "order": 1,
+    "search_name": "기글",
+    "name_as_written": "기글",
+    "address_raw": "서울 마포구 희우정로 82-1 1층",
+    "kind": "new_auto",
+    "seed_pick": "973295033",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": null
+   },
+   {
+    "order": 2,
+    "search_name": "필리커피",
+    "name_as_written": "필리커피",
+    "address_raw": "서울 마포구 월드컵로25길 26 101동 1-021, 022호",
+    "kind": "same",
+    "seed_pick": "266569400",
+    "seed_method": "caption_address_300",
+    "seed_auto": true,
+    "supabase_pick": "266569400"
+   },
+   {
+    "order": 3,
+    "search_name": "HHSS HOUSE",
+    "name_as_written": "HHSS HOUSE",
+    "address_raw": "서울 마포구 월드컵로 113 3층 303호",
+    "kind": "new_review",
+    "seed_pick": "1357554900",
+    "seed_method": "address_exact_other_name",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 4,
+    "search_name": "카나모노룸",
+    "name_as_written": "카나모노룸",
+    "address_raw": "서울 마포구 방울내로5길 38 1층 102호",
+    "kind": "same",
+    "seed_pick": "1024619416",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1024619416"
+   },
+   {
+    "order": 5,
+    "search_name": "차차",
+    "name_as_written": "차차",
+    "address_raw": "서울 마포구 월드컵로 133 2층 차차",
+    "kind": "same",
+    "seed_pick": "186054313",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "186054313"
+   },
+   {
+    "order": 6,
+    "search_name": "모을",
+    "name_as_written": "모을",
+    "address_raw": "서울 마포구 월드컵로19길 71 1, 2, 3층",
+    "kind": "same",
+    "seed_pick": "347760332",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "347760332"
+   },
+   {
+    "order": 7,
+    "search_name": "Uig",
+    "name_as_written": "Uig",
+    "address_raw": "서울 마포구 망원로3길 7",
+    "kind": "same",
+    "seed_pick": "659749618",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "659749618"
+   },
+   {
+    "order": 8,
+    "search_name": "파사도 망원",
+    "name_as_written": "파사도 망원",
+    "address_raw": "서울 마포구 포은로6길 9 파사도 망원",
+    "kind": "same",
+    "seed_pick": "739373855",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "739373855"
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DRjkcdJkg4C": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "100755563",
+   "1815052432",
+   "1791830911",
+   "174778252",
+   "1469290862",
+   "735898829",
+   "7907275",
+   "1327613685",
+   "12747379",
+   "2044587542",
+   "27050439",
+   "1734048185",
+   "1565367501",
+   "1375080913",
+   "1147571189",
+   "15884436",
+   "270914334",
+   "11833883",
+   "97228163",
+   "312947795",
+   "1816811797",
+   "19351143",
+   "759733511",
+   "2007100531",
+   "27129003",
+   "512316559",
+   "8550495",
+   "21306205",
+   "1720612210",
+   "809371128",
+   "26875724",
+   "8440821",
+   "18074322",
+   "27025622",
+   "21344837",
+   "651104505",
+   "24073852",
+   "7867106",
+   "1662626352"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "가겐by최준호",
+    "name_as_written": "가겐by최준호",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "100755563",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "100755563"
+   },
+   {
+    "order": 1,
+    "search_name": "소수헌",
+    "name_as_written": "소수헌",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "512316559",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "512316559"
+   },
+   {
+    "order": 2,
+    "search_name": "하네",
+    "name_as_written": "하네",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "1815052432"
+   },
+   {
+    "order": 3,
+    "search_name": "모수 서울",
+    "name_as_written": "모수서울",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1791830911",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1791830911"
+   },
+   {
+    "order": 4,
+    "search_name": "소울다이닝",
+    "name_as_written": "소울다이닝",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "one_outside_region",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 5,
+    "search_name": "호빈",
+    "name_as_written": "호빈",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "174778252"
+   },
+   {
+    "order": 6,
+    "search_name": "스와니예",
+    "name_as_written": "스와니예",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1469290862",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1469290862"
+   },
+   {
+    "order": 7,
+    "search_name": "홍보각",
+    "name_as_written": "홍보각",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "735898829"
+   },
+   {
+    "order": 8,
+    "search_name": "봉래헌",
+    "name_as_written": "봉래헌",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "7907275",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "7907275"
+   },
+   {
+    "order": 9,
+    "search_name": "제로컴플렉스",
+    "name_as_written": "제로컴플렉스",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1327613685",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1327613685"
+   },
+   {
+    "order": 10,
+    "search_name": "정식당",
+    "name_as_written": "정식당",
+    "address_raw": null,
+    "kind": "supabase_differs",
+    "seed_pick": "32439301",
+    "seed_method": "web:region_unique",
+    "seed_auto": false,
+    "supabase_pick": "12747379"
+   },
+   {
+    "order": 11,
+    "search_name": "이타닉가든",
+    "name_as_written": "이타닉가든",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "2044587542",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "2044587542"
+   },
+   {
+    "order": 12,
+    "search_name": "온지음레스토랑",
+    "name_as_written": "온지음레스토랑",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": "27050439"
+   },
+   {
+    "order": 13,
+    "search_name": "강민철레스토랑",
+    "name_as_written": "강민철레스토랑",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1734048185",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1734048185"
+   },
+   {
+    "order": 14,
+    "search_name": "쵸이닷",
+    "name_as_written": "쵸이닷",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1565367501",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1565367501"
+   },
+   {
+    "order": 15,
+    "search_name": "미토우",
+    "name_as_written": "미토우",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1375080913",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1375080913"
+   },
+   {
+    "order": 16,
+    "search_name": "세븐스도어",
+    "name_as_written": "세븐스도어",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1147571189",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1147571189"
+   },
+   {
+    "order": 17,
+    "search_name": "비스트로드욘트빌",
+    "name_as_written": "비스트로드욘트빌",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "15884436",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "15884436"
+   },
+   {
+    "order": 18,
+    "search_name": "라미띠에",
+    "name_as_written": "라미띠에",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "270914334",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "270914334"
+   },
+   {
+    "order": 19,
+    "search_name": "더그린테이블",
+    "name_as_written": "더그린테이블",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "11833883",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "11833883"
+   },
+   {
+    "order": 20,
+    "search_name": "미피아체",
+    "name_as_written": "미피아체",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "97228163",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "97228163"
+   },
+   {
+    "order": 21,
+    "search_name": "무오키",
+    "name_as_written": "무오키",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "312947795",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "312947795"
+   },
+   {
+    "order": 22,
+    "search_name": "벽제갈비 더청담",
+    "name_as_written": "벽제갈비더청담",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1816811797",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1816811797"
+   },
+   {
+    "order": 23,
+    "search_name": "삼원가든",
+    "name_as_written": "삼원가든",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "19351143"
+   },
+   {
+    "order": 24,
+    "search_name": "명월관",
+    "name_as_written": "명월관",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "759733511"
+   },
+   {
+    "order": 25,
+    "search_name": "솔밤",
+    "name_as_written": "솔밤",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "2007100531",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "2007100531"
+   },
+   {
+    "order": 26,
+    "search_name": "알라프리마",
+    "name_as_written": "알라프리마",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "27129003",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "27129003"
+   },
+   {
+    "order": 27,
+    "search_name": "아리아께",
+    "name_as_written": "아리아께",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "8550495",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "8550495"
+   },
+   {
+    "order": 28,
+    "search_name": "스시조",
+    "name_as_written": "스시조",
+    "address_raw": null,
+    "kind": "supabase_differs",
+    "seed_pick": "1576236086",
+    "seed_method": "web:region_unique",
+    "seed_auto": false,
+    "supabase_pick": "21306205"
+   },
+   {
+    "order": 29,
+    "search_name": "본앤브레드",
+    "name_as_written": "본앤브레드",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "1720612210"
+   },
+   {
+    "order": 30,
+    "search_name": "레스쁘아",
+    "name_as_written": "레스쁘아",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "809371128"
+   },
+   {
+    "order": 31,
+    "search_name": "권숙수",
+    "name_as_written": "권숙수",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "26875724",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "26875724"
+   },
+   {
+    "order": 32,
+    "search_name": "팔선",
+    "name_as_written": "팔선",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "8440821"
+   },
+   {
+    "order": 33,
+    "search_name": "파씨오네",
+    "name_as_written": "파씨오네",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "18074322",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "18074322"
+   },
+   {
+    "order": 34,
+    "search_name": "도원",
+    "name_as_written": "도원",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "27025622"
+   },
+   {
+    "order": 35,
+    "search_name": "도림",
+    "name_as_written": "도림",
+    "address_raw": null,
+    "kind": "supabase_differs",
+    "seed_pick": "11678657",
+    "seed_method": "web:region_unique",
+    "seed_auto": false,
+    "supabase_pick": "21344837"
+   },
+   {
+    "order": 36,
+    "search_name": "고료리켄",
+    "name_as_written": "고료리켄",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "651104505",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "651104505"
+   },
+   {
+    "order": 37,
+    "search_name": "밍글스",
+    "name_as_written": "밍글스",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "24073852",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "24073852"
+   },
+   {
+    "order": 38,
+    "search_name": "콘티넨탈",
+    "name_as_written": "콘티넨탈",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "7867106",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "7867106"
+   },
+   {
+    "order": 39,
+    "search_name": "다이닝마",
+    "name_as_written": "다이닝마",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1662626352",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1662626352"
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DWyAnDLgec8": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "776967629"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "메이타왕",
+    "name_as_written": "메이타왕",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 1,
+    "search_name": "하츠베이커리",
+    "name_as_written": "하츠베이커리",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "776967629",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "776967629"
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DZpc3fTA0ql": {
+  "reanalyzed": false,
+  "relevant": false,
+  "skip_reason": null,
+  "supabase_ids": [
+   "26545925",
+   "2142374128",
+   "979822323",
+   "137501721"
+  ],
+  "rows": [],
+  "supabase_unmatched": [
+   "26545925",
+   "2142374128",
+   "979822323",
+   "137501721"
+  ]
+ },
+ "DZpgLgWiV9-": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "181384436",
+   "18508179",
+   "2141862994",
+   "1994078626"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "방콕테이블",
+    "name_as_written": "방콕테이블",
+    "address_raw": "서울 용산구 신흥로 54",
+    "kind": "new_auto",
+    "seed_pick": "1572937056",
+    "seed_method": "web:address",
+    "seed_auto": true,
+    "supabase_pick": null
+   },
+   {
+    "order": 1,
+    "search_name": "오파또",
+    "name_as_written": "오파또",
+    "address_raw": "서울 용산구 신흥로12길 4 1층",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 2,
+    "search_name": "해방식당",
+    "name_as_written": "해방식당",
+    "address_raw": "서울 용산구 신흥로22길 5",
+    "kind": "same",
+    "seed_pick": "181384436",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "181384436"
+   },
+   {
+    "order": 3,
+    "search_name": "면마루",
+    "name_as_written": "면마루",
+    "address_raw": "서울 용산구 신흥로 86",
+    "kind": "same",
+    "seed_pick": "18508179",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "18508179"
+   },
+   {
+    "order": 4,
+    "search_name": "팟카파우",
+    "name_as_written": "팟카파우",
+    "address_raw": "서울 용산구 신흥로 97-6 2층",
+    "kind": "same",
+    "seed_pick": "2141862994",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "2141862994"
+   },
+   {
+    "order": 5,
+    "search_name": "미들맨션",
+    "name_as_written": "미들맨션",
+    "address_raw": "서울 용산구 소월로20길 22",
+    "kind": "same",
+    "seed_pick": "1994078626",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1994078626"
+   },
+   {
+    "order": 6,
+    "search_name": "H5NG",
+    "name_as_written": "H5NG",
+    "address_raw": "서울 용산구 신흥로 95-17",
+    "kind": "new_review",
+    "seed_pick": "2087065941",
+    "seed_method": "address_exact_other_name",
+    "seed_auto": false,
+    "supabase_pick": null
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "Da4hQryzt3r": {
+  "reanalyzed": false,
+  "relevant": false,
+  "skip_reason": null,
+  "supabase_ids": [
+   "815913780",
+   "833131995"
+  ],
+  "rows": [],
+  "supabase_unmatched": [
+   "815913780",
+   "833131995"
+  ]
+ },
+ "Da69eLYk4mP": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1733612467",
+   "113539217"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "이치서울",
+    "name_as_written": "이치서울",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "1733612467"
+   },
+   {
+    "order": 1,
+    "search_name": "FCC",
+    "name_as_written": "FCC",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 2,
+    "search_name": "아이스베리",
+    "name_as_written": "아이스베리",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 3,
+    "search_name": "윤숲 후르츠산도",
+    "name_as_written": "윤숲 후르츠산도",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": "1775568752",
+    "seed_method": "national_unique",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 4,
+    "search_name": "힙힙허레이",
+    "name_as_written": "힙힙허레이",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "113539217",
+    "seed_method": "national_unique",
+    "seed_auto": false,
+    "supabase_pick": "113539217"
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "Db21BKhBUCu": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "817239283",
+   "1391388004",
+   "1774099622",
+   "2027326801"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "비발라",
+    "name_as_written": "비발라",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "one_outside_region",
+    "seed_auto": false,
+    "supabase_pick": "817239283"
+   },
+   {
+    "order": 1,
+    "search_name": "푸페또클럽",
+    "name_as_written": "푸페또클럽",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "one_outside_region",
+    "seed_auto": false,
+    "supabase_pick": "1391388004"
+   },
+   {
+    "order": 2,
+    "search_name": "크레페보이",
+    "name_as_written": "크레페보이",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "one_outside_region",
+    "seed_auto": false,
+    "supabase_pick": "1774099622"
+   }
+  ],
+  "supabase_unmatched": [
+   "2027326801"
+  ]
+ },
+ "Db7gE49k8Cu": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1589516319",
+   "897675548",
+   "1379912121",
+   "1812233031"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "신창동커피",
+    "name_as_written": "신창동커피",
+    "address_raw": "부산광역시 중구 광복로49번길 15 2층",
+    "kind": "same",
+    "seed_pick": "1589516319",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1589516319"
+   },
+   {
+    "order": 1,
+    "search_name": "넉아웃",
+    "name_as_written": "넉아웃",
+    "address_raw": "부산광역시 부산진구 동천로 91-4 넉아웃",
+    "kind": "same",
+    "seed_pick": "897675548",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "897675548"
+   },
+   {
+    "order": 2,
+    "search_name": "카페그루빙",
+    "name_as_written": "카페그루빙",
+    "address_raw": "부산 부산진구 동성로25번길 27-4 1층",
+    "kind": "new_auto",
+    "seed_pick": "1558326664",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": null
+   },
+   {
+    "order": 3,
+    "search_name": "산애카페",
+    "name_as_written": "산애카페",
+    "address_raw": "부산 부산진구 전포대로190번길 19 1층",
+    "kind": "same",
+    "seed_pick": "1379912121",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1379912121"
+   },
+   {
+    "order": 4,
+    "search_name": "모티버",
+    "name_as_written": "모티버",
+    "address_raw": "부산 부산진구 서전로58번길 8 2층",
+    "kind": "same",
+    "seed_pick": "1812233031",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1812233031"
+   },
+   {
+    "order": 5,
+    "search_name": "서면 고메",
+    "name_as_written": "서면 고메",
+    "address_raw": "부산 부산진구 서전로46번길 90 메리온시티 1층 카페 gourmet",
+    "kind": "new_auto",
+    "seed_pick": "27233911",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": null
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "Dbet3yRBiW2": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "427663504",
+   "31233323",
+   "1336828273"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "찰리스그로서리",
+    "name_as_written": "찰리스그로서리",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": "427663504"
+   },
+   {
+    "order": 1,
+    "search_name": "블레스브런치바",
+    "name_as_written": "블레스브런치바",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "31233323"
+   },
+   {
+    "order": 2,
+    "search_name": "오파토",
+    "name_as_written": "오파토",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "1336828273"
+   },
+   {
+    "order": 3,
+    "search_name": "노머시부어스트",
+    "name_as_written": "노머시부어스트",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": null
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DbnOvBbsetQ": {
+  "reanalyzed": false,
+  "relevant": false,
+  "skip_reason": null,
+  "supabase_ids": [
+   "25859440",
+   "457395048",
+   "1604821076",
+   "1652917002",
+   "1155708376",
+   "966411971"
+  ],
+  "rows": [],
+  "supabase_unmatched": [
+   "25859440",
+   "457395048",
+   "1604821076",
+   "1652917002",
+   "1155708376",
+   "966411971"
+  ]
+ },
+ "DcA8VmzEQ1s": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1138836880",
+   "684936409",
+   "1515998544",
+   "879583853",
+   "1999815633",
+   "1657634396"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "바이닐바이브",
+    "name_as_written": "바이닐바이브",
+    "address_raw": "경북 경주시 첨성로81번길 29 2층",
+    "kind": "same",
+    "seed_pick": "1138836880",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1138836880"
+   },
+   {
+    "order": 1,
+    "search_name": "스컹크웍스",
+    "name_as_written": "스컹크웍스",
+    "address_raw": "경북 경주시 포석로 1058-3",
+    "kind": "same",
+    "seed_pick": "684936409",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "684936409"
+   },
+   {
+    "order": 2,
+    "search_name": "포워드",
+    "name_as_written": "포워드",
+    "address_raw": "경북 경주시 통일로 109-4",
+    "kind": "same",
+    "seed_pick": "1515998544",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1515998544"
+   },
+   {
+    "order": 3,
+    "search_name": "청수당",
+    "name_as_written": "청수당",
+    "address_raw": "경북 경주시 첨성로81번길 21-1",
+    "kind": "new_auto",
+    "seed_pick": "154069571",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": null
+   },
+   {
+    "order": 4,
+    "search_name": "노경보차라파",
+    "name_as_written": "노경보차라파",
+    "address_raw": "경북 경주시 망성2길 133-64",
+    "kind": "same",
+    "seed_pick": "879583853",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "879583853"
+   },
+   {
+    "order": 5,
+    "search_name": "브레스커피웍스",
+    "name_as_written": "브레스커피웍스",
+    "address_raw": "경북 경주시 보불로 204-8",
+    "kind": "same",
+    "seed_pick": "1999815633",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1999815633"
+   },
+   {
+    "order": 6,
+    "search_name": "엘로우",
+    "name_as_written": "엘로우",
+    "address_raw": "경북 경주시 경감로 375-16",
+    "kind": "same",
+    "seed_pick": "1657634396",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1657634396"
+   },
+   {
+    "order": 7,
+    "search_name": "커피명가 보스케",
+    "name_as_written": "커피명가 보스케",
+    "address_raw": "경북 경주시 현곡면 용담로 477-57",
+    "kind": "new_auto",
+    "seed_pick": "1522671175",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": null
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DcF4Wj7zQQW": {
+  "reanalyzed": true,
+  "relevant": false,
+  "skip_reason": "PC방 소개 게시물, 먹고 마시는 가게 없음",
+  "supabase_ids": [
+   "20589200"
+  ],
+  "rows": [],
+  "supabase_unmatched": [
+   "20589200"
+  ]
+ },
+ "DcOGjGsoNnw": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "2063947509",
+   "607492534",
+   "1818487833",
+   "1279428587",
+   "1444053770",
+   "361967376",
+   "233178896",
+   "2094134752",
+   "972240699",
+   "474278877",
+   "255654632",
+   "1929851167",
+   "190961620",
+   "1094631862"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "일글책",
+    "name_as_written": "일글책",
+    "address_raw": "중구 대봉동 741-10",
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": "2063947509"
+   },
+   {
+    "order": 1,
+    "search_name": "썬빌로우",
+    "name_as_written": "썬빌로우",
+    "address_raw": "중구 삼덕동3가 315-6",
+    "kind": "same",
+    "seed_pick": "607492534",
+    "seed_method": "caption_address_300",
+    "seed_auto": true,
+    "supabase_pick": "607492534"
+   },
+   {
+    "order": 2,
+    "search_name": "목하",
+    "name_as_written": "목하",
+    "address_raw": "북구 동천동 929-4",
+    "kind": "new_auto",
+    "seed_pick": "1091076030",
+    "seed_method": "web:address",
+    "seed_auto": true,
+    "supabase_pick": null
+   },
+   {
+    "order": 3,
+    "search_name": "로파이",
+    "name_as_written": "로파이",
+    "address_raw": "중구 동인동3가 325-8",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "far",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 4,
+    "search_name": "뉴번",
+    "name_as_written": "뉴번",
+    "address_raw": "중구 남산동 242-11",
+    "kind": "same",
+    "seed_pick": "1818487833",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1818487833"
+   },
+   {
+    "order": 5,
+    "search_name": "카마멜라",
+    "name_as_written": "카마멜라",
+    "address_raw": "중구 삼덕동3가 274-3",
+    "kind": "same",
+    "seed_pick": "1279428587",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1279428587"
+   },
+   {
+    "order": 6,
+    "search_name": "소니에베이글 혁신도시",
+    "name_as_written": "소니에베이글 혁신도시",
+    "address_raw": "동구 각산동 1071-8",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 7,
+    "search_name": "어보브",
+    "name_as_written": "어보브",
+    "address_raw": "달서구 성당동 695-32",
+    "kind": "same",
+    "seed_pick": "1444053770",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1444053770"
+   },
+   {
+    "order": 8,
+    "search_name": "목영커피바",
+    "name_as_written": "목영커피바",
+    "address_raw": "중구 공평동 70-3",
+    "kind": "same",
+    "seed_pick": "361967376",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "361967376"
+   },
+   {
+    "order": 9,
+    "search_name": "므프레",
+    "name_as_written": "므프레",
+    "address_raw": "동구 율하동 1410",
+    "kind": "same",
+    "seed_pick": "233178896",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "233178896"
+   },
+   {
+    "order": 10,
+    "search_name": "핖",
+    "name_as_written": "핖",
+    "address_raw": "수성구 수성동1가 113-16",
+    "kind": "same",
+    "seed_pick": "2094134752",
+    "seed_method": "address_exact_other_name",
+    "seed_auto": false,
+    "supabase_pick": "2094134752"
+   },
+   {
+    "order": 11,
+    "search_name": "잔걸음",
+    "name_as_written": "잔걸음",
+    "address_raw": "중구 삼덕동3가 266-1",
+    "kind": "same",
+    "seed_pick": "972240699",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "972240699"
+   },
+   {
+    "order": 12,
+    "search_name": "까페페르보이",
+    "name_as_written": "까페페르보이",
+    "address_raw": "수성구 시지동 45-5",
+    "kind": "same",
+    "seed_pick": "474278877",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "474278877"
+   },
+   {
+    "order": 13,
+    "search_name": "플리웍스",
+    "name_as_written": "플리웍스",
+    "address_raw": "수성구 범어동 252-2",
+    "kind": "same",
+    "seed_pick": "255654632",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "255654632"
+   },
+   {
+    "order": 14,
+    "search_name": "캣냅",
+    "name_as_written": "캣냅",
+    "address_raw": "중구 대봉동 16-4",
+    "kind": "same",
+    "seed_pick": "1929851167",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1929851167"
+   },
+   {
+    "order": 15,
+    "search_name": "실재계",
+    "name_as_written": "실재계",
+    "address_raw": "중구 동문동 19-4",
+    "kind": "same",
+    "seed_pick": "190961620",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "190961620"
+   },
+   {
+    "order": 16,
+    "search_name": "번드시",
+    "name_as_written": "번드시",
+    "address_raw": "중구 공평동 82-2",
+    "kind": "same",
+    "seed_pick": "1094631862",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1094631862"
+   },
+   {
+    "order": 17,
+    "search_name": "유락",
+    "name_as_written": "유락",
+    "address_raw": "중구 동인동3가 271-120",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "far",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 18,
+    "search_name": "섭스커피",
+    "name_as_written": "섭스커피",
+    "address_raw": "남구 이천동 161-12",
+    "kind": "new_auto",
+    "seed_pick": "553448819",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": null
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DcS83WgpYoP": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1332347295",
+   "269563514"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "데이릿 용산점",
+    "name_as_written": "데이릿 용산점",
+    "address_raw": "서울 용산구 한강대로44길 6 2층",
+    "kind": "same",
+    "seed_pick": "1332347295",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1332347295"
+   },
+   {
+    "order": 1,
+    "search_name": "옥탑방 야옹이",
+    "name_as_written": "옥탑방 야옹이",
+    "address_raw": "서울 용산구 한강대로40가길 6 5층 401호",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "far",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 2,
+    "search_name": "컴컴 commcomm",
+    "name_as_written": "컴컴 commcomm",
+    "address_raw": "서울 용산구 한강대로44길 14",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": null
+   }
+  ],
+  "supabase_unmatched": [
+   "269563514"
+  ]
+ },
+ "DcStv5kmr8r": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1316421438",
+   "1656159553"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "mijo 미조",
+    "name_as_written": "mijo 미조",
+    "address_raw": "대구 동구 동부로34길 18 1층 mijo",
+    "kind": "new_auto",
+    "seed_pick": "301997777",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": null
+   },
+   {
+    "order": 1,
+    "search_name": "키치치커피",
+    "name_as_written": "키치치커피",
+    "address_raw": "대구 중구 서성로16길 37",
+    "kind": "new_auto",
+    "seed_pick": "1287314417",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": null
+   },
+   {
+    "order": 2,
+    "search_name": "덴토",
+    "name_as_written": "덴토",
+    "address_raw": "대구 중구 봉산문화2길 42-5 1층",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 3,
+    "search_name": "모벨",
+    "name_as_written": "모벨",
+    "address_raw": "대구 중구 동덕로36길 116-2 1층",
+    "kind": "new_auto",
+    "seed_pick": "301257573",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": null
+   },
+   {
+    "order": 4,
+    "search_name": "페이지커피하우스",
+    "name_as_written": "페이지커피하우스",
+    "address_raw": "대구 중구 경상감영길 210 2층",
+    "kind": "new_auto",
+    "seed_pick": "995250019",
+    "seed_method": "web:address",
+    "seed_auto": true,
+    "supabase_pick": null
+   },
+   {
+    "order": 5,
+    "search_name": "녹사평",
+    "name_as_written": "녹사평",
+    "address_raw": "대구 중구 동성로2길 18-5 1층",
+    "kind": "same",
+    "seed_pick": "1316421438",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1316421438"
+   },
+   {
+    "order": 6,
+    "search_name": "카페 에르브",
+    "name_as_written": "카페 에르브",
+    "address_raw": "대구 중구 종로 88 1층",
+    "kind": "same",
+    "seed_pick": "1656159553",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1656159553"
+   },
+   {
+    "order": 7,
+    "search_name": "보바룸",
+    "name_as_written": "보바룸",
+    "address_raw": "대구 중구 서성로14길 71",
+    "kind": "new_auto",
+    "seed_pick": "1441663328",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": null
+   },
+   {
+    "order": 8,
+    "search_name": "죽은 시인의 사회",
+    "name_as_written": "죽은 시인의 사회",
+    "address_raw": "대구 중구 동덕로30길 106 2층",
+    "kind": "new_auto",
+    "seed_pick": "91251877",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": null
+   },
+   {
+    "order": 9,
+    "search_name": "RT5",
+    "name_as_written": "RT5",
+    "address_raw": "대구 서구 달구벌대로 1769-7 판매시설 1004호",
+    "kind": "new_review",
+    "seed_pick": "483191941",
+    "seed_method": "address_exact_other_name",
+    "seed_auto": false,
+    "supabase_pick": null
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "Dc_VFG3TUTy": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1487839963"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "정할머니명주간장게장",
+    "name_as_written": "정할머니명주간장게장",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "one_outside_region",
+    "seed_auto": false,
+    "supabase_pick": "1487839963"
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DcfFuqCAWTK": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "10875945",
+   "8423061",
+   "24375078",
+   "1362696710",
+   "767653842"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "풍년떡집",
+    "name_as_written": "풍년떡집",
+    "address_raw": "인천 부평구 시장로51번길 4",
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "far",
+    "seed_auto": false,
+    "supabase_pick": "10875945"
+   },
+   {
+    "order": 1,
+    "search_name": "성심떡집",
+    "name_as_written": "성심떡집",
+    "address_raw": "인천 부평구 시장로51번길 7 성심떡집",
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "far",
+    "seed_auto": false,
+    "supabase_pick": "8423061"
+   },
+   {
+    "order": 2,
+    "search_name": "서울떡집",
+    "name_as_written": "서울떡집",
+    "address_raw": "인천 미추홀구 신기길29번길 5-1 1층 일부",
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 3,
+    "search_name": "보리누름떡",
+    "name_as_written": "보리누름떡",
+    "address_raw": "인천 연수구 송도문화로28번길 28 글로벌 캠퍼스 푸르지오 상가 204동 128호",
+    "kind": "same",
+    "seed_pick": "24375078",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "24375078"
+   },
+   {
+    "order": 4,
+    "search_name": "종로떡집",
+    "name_as_written": "종로떡집",
+    "address_raw": "인천 서해구 가정로380번길 10-4",
+    "kind": "new_auto",
+    "seed_pick": "21226721",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": null
+   },
+   {
+    "order": 5,
+    "search_name": "해송기정",
+    "name_as_written": "해송기정",
+    "address_raw": "인천 남동구 호구포로810번길 45 1층 해송기정 인천본점",
+    "kind": "same",
+    "seed_pick": "1362696710",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1362696710"
+   },
+   {
+    "order": 6,
+    "search_name": "개항로인절미",
+    "name_as_written": "개항로인절미",
+    "address_raw": "인천 제물포구 율목동 53-1",
+    "kind": "same",
+    "seed_pick": "767653842",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "767653842"
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DcijQSCxvJn": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1107844606"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "연필",
+    "name_as_written": "연필",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1107844606",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1107844606"
+   },
+   {
+    "order": 1,
+    "search_name": "피읖",
+    "name_as_written": "피읖",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": null
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DckbdqFpK7O": {
+  "reanalyzed": false,
+  "relevant": false,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1972688101"
+  ],
+  "rows": [],
+  "supabase_unmatched": [
+   "1972688101"
+  ]
+ },
+ "DclARIyvcpA": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "81791583",
+   "156479135"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "케아 잠실점",
+    "name_as_written": "케아 잠실점",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "far",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 1,
+    "search_name": "크레뮤클럽",
+    "name_as_written": "크레뮤클럽",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "81791583",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "81791583"
+   }
+  ],
+  "supabase_unmatched": [
+   "156479135"
+  ]
+ },
+ "Dd4AqRuJP_n": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1228245299"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "소유김밥",
+    "name_as_written": "소유김밥",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": "1166876591",
+    "seed_method": "web:region_unique",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 1,
+    "search_name": "정화",
+    "name_as_written": "정화",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1228245299",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1228245299"
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DdGXNv7xQRz": {
+  "reanalyzed": false,
+  "relevant": false,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1429121422",
+   "1215578619",
+   "1252548664",
+   "1656201006",
+   "27495682",
+   "1915089772"
+  ],
+  "rows": [],
+  "supabase_unmatched": [
+   "1429121422",
+   "1215578619",
+   "1252548664",
+   "1656201006",
+   "27495682",
+   "1915089772"
+  ]
+ },
+ "Ddd7_e1BYVH": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "150620854",
+   "1610996112"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "정돈",
+    "name_as_written": "정돈",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "150620854",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "150620854"
+   },
+   {
+    "order": 1,
+    "search_name": "리사르커피",
+    "name_as_written": "리사르커피",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1610996112",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1610996112"
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DdhAD7UGII-": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "12455856",
+   "1633961142",
+   "27178420",
+   "22614451",
+   "20400283"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "호치원 숯불구이 판교본점",
+    "name_as_written": "호치원 숯불구이 판교본점",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 1,
+    "search_name": "감미옥",
+    "name_as_written": "감미옥",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "12455856"
+   },
+   {
+    "order": 2,
+    "search_name": "킨파",
+    "name_as_written": "킨파",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1633961142",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1633961142"
+   },
+   {
+    "order": 3,
+    "search_name": "이가네 양꼬치",
+    "name_as_written": "이가네 양꼬치",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "27178420"
+   },
+   {
+    "order": 4,
+    "search_name": "최가 돈까스",
+    "name_as_written": "최가 돈까스",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "22614451",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "22614451"
+   },
+   {
+    "order": 5,
+    "search_name": "뽀빠이",
+    "name_as_written": "뽀빠이",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": "14712461",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 6,
+    "search_name": "서현실비 본점",
+    "name_as_written": "서현실비 본점",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "20400283"
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "Ddin_vqE5VE": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "710973478",
+   "285155093",
+   "720520938",
+   "816774228",
+   "1473599772",
+   "2030581742",
+   "960660637",
+   "369616430",
+   "1326690716",
+   "146201688",
+   "1378718812",
+   "1795448015",
+   "1365212314",
+   "1286373279",
+   "1852176363",
+   "321170261",
+   "211566968",
+   "761342899",
+   "1430651972",
+   "810071828",
+   "1443924309",
+   "1173719600",
+   "13250744",
+   "459267599",
+   "2135419629",
+   "1712726500",
+   "26574861",
+   "1617779479",
+   "1553425474",
+   "1359047440",
+   "2146407837",
+   "1307260991",
+   "577252926",
+   "536976342",
+   "1946189409",
+   "24634634",
+   "32304119"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "공원카페",
+    "name_as_written": "공원카페",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "710973478",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "710973478"
+   },
+   {
+    "order": 1,
+    "search_name": "에그밀",
+    "name_as_written": "에그밀",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "285155093",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "285155093"
+   },
+   {
+    "order": 2,
+    "search_name": "구디스파이",
+    "name_as_written": "구디스파이",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "multi",
+    "seed_auto": false,
+    "supabase_pick": "720520938"
+   },
+   {
+    "order": 3,
+    "search_name": "버터앙굼",
+    "name_as_written": "버터앙굼",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "816774228",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "816774228"
+   },
+   {
+    "order": 4,
+    "search_name": "유가루하우스",
+    "name_as_written": "유가루하우스",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1473599772",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1473599772"
+   },
+   {
+    "order": 5,
+    "search_name": "딱다구리커피",
+    "name_as_written": "딱다구리커피",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "2030581742",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "2030581742"
+   },
+   {
+    "order": 6,
+    "search_name": "메조네뜨",
+    "name_as_written": "메조네뜨",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "960660637",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "960660637"
+   },
+   {
+    "order": 7,
+    "search_name": "루트하우스",
+    "name_as_written": "루트하우스",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "369616430",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "369616430"
+   },
+   {
+    "order": 8,
+    "search_name": "프롬다운타운 로스터스",
+    "name_as_written": "프롬다운타운 로스터스",
+    "address_raw": null,
+    "kind": "new_review",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": null
+   },
+   {
+    "order": 9,
+    "search_name": "맑음제과",
+    "name_as_written": "맑음제과",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1326690716",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1326690716"
+   },
+   {
+    "order": 10,
+    "search_name": "이런날",
+    "name_as_written": "이런날",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "146201688",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "146201688"
+   },
+   {
+    "order": 11,
+    "search_name": "엔드 투 앤드",
+    "name_as_written": "엔드 투 앤드",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1378718812",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1378718812"
+   },
+   {
+    "order": 12,
+    "search_name": "미엘케이커리",
+    "name_as_written": "미엘케이커리",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1795448015",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1795448015"
+   },
+   {
+    "order": 13,
+    "search_name": "위크리브",
+    "name_as_written": "위크리브",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1365212314",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1365212314"
+   },
+   {
+    "order": 14,
+    "search_name": "모도상점",
+    "name_as_written": "모도상점",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1286373279",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1286373279"
+   },
+   {
+    "order": 15,
+    "search_name": "콜드버터베이크샵",
+    "name_as_written": "콜드버터베이크샵",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1852176363",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1852176363"
+   },
+   {
+    "order": 16,
+    "search_name": "젬젬 디저트샵",
+    "name_as_written": "젬젬 디저트샵",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "321170261",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "321170261"
+   },
+   {
+    "order": 17,
+    "search_name": "몰리하우스 연남",
+    "name_as_written": "몰리하우스 연남",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "211566968",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "211566968"
+   },
+   {
+    "order": 18,
+    "search_name": "슬로우모션 커피바",
+    "name_as_written": "슬로우모션 커피바",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "761342899",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "761342899"
+   },
+   {
+    "order": 19,
+    "search_name": "백금당 구월점",
+    "name_as_written": "백금당 구월점",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1430651972",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1430651972"
+   },
+   {
+    "order": 20,
+    "search_name": "온고잉 서촌",
+    "name_as_written": "온고잉 서촌",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": "810071828"
+   },
+   {
+    "order": 21,
+    "search_name": "비캔드",
+    "name_as_written": "비캔드",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1443924309",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1443924309"
+   },
+   {
+    "order": 22,
+    "search_name": "누크녹 연남점",
+    "name_as_written": "누크녹 연남점",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1173719600",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1173719600"
+   },
+   {
+    "order": 23,
+    "search_name": "이에이 카페",
+    "name_as_written": "이에이 카페",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "13250744",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "13250744"
+   },
+   {
+    "order": 24,
+    "search_name": "오롯이",
+    "name_as_written": "오롯이",
+    "address_raw": null,
+    "kind": "supabase_differs",
+    "seed_pick": "764613676",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "459267599"
+   },
+   {
+    "order": 25,
+    "search_name": "더 1939",
+    "name_as_written": "더 1939",
+    "address_raw": null,
+    "kind": "supabase_only",
+    "seed_pick": null,
+    "seed_method": "none",
+    "seed_auto": false,
+    "supabase_pick": "2135419629"
+   },
+   {
+    "order": 26,
+    "search_name": "모닝트리",
+    "name_as_written": "모닝트리",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1712726500",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1712726500"
+   },
+   {
+    "order": 27,
+    "search_name": "모모나인",
+    "name_as_written": "모모나인",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "26574861",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "26574861"
+   },
+   {
+    "order": 28,
+    "search_name": "카페 일산지",
+    "name_as_written": "카페 일산지",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1617779479",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1617779479"
+   },
+   {
+    "order": 29,
+    "search_name": "오누테",
+    "name_as_written": "오누테 ONUTE",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1553425474",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1553425474"
+   },
+   {
+    "order": 30,
+    "search_name": "마들젠",
+    "name_as_written": "마들젠",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1359047440",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1359047440"
+   },
+   {
+    "order": 31,
+    "search_name": "카페버킷리스트",
+    "name_as_written": "카페버킷리스트",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "2146407837",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "2146407837"
+   },
+   {
+    "order": 32,
+    "search_name": "고유",
+    "name_as_written": "고유",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1307260991",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1307260991"
+   },
+   {
+    "order": 33,
+    "search_name": "구스타프 커피",
+    "name_as_written": "구스타프 커피",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "577252926",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "577252926"
+   },
+   {
+    "order": 34,
+    "search_name": "러프러프",
+    "name_as_written": "러프러프",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "536976342",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "536976342"
+   },
+   {
+    "order": 35,
+    "search_name": "공간태리",
+    "name_as_written": "공간태리",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "1946189409",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "1946189409"
+   },
+   {
+    "order": 36,
+    "search_name": "샹배베이커리 본점",
+    "name_as_written": "샹배베이커리 본점",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "24634634",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "24634634"
+   },
+   {
+    "order": 37,
+    "search_name": "런 아모크",
+    "name_as_written": "런 아모크",
+    "address_raw": null,
+    "kind": "same",
+    "seed_pick": "32304119",
+    "seed_method": "region_unique",
+    "seed_auto": false,
+    "supabase_pick": "32304119"
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DeRGDAxPlUg": {
+  "reanalyzed": true,
+  "relevant": false,
+  "skip_reason": "기간 한정 팝업(떡지순례, 롯데백화점 잠실점 B1F, 10.9~10.15)이고 참여 떡집(봄날엔, 육구방앗간, 백년화편, 대흥떡집, 창원생과방, 모락절미, 영도다리떡방)의 매장 위치가 캡션에 없음",
+  "supabase_ids": [
+   "1916899480",
+   "899516180",
+   "18310200",
+   "8891210",
+   "26432196",
+   "299165617"
+  ],
+  "rows": [],
+  "supabase_unmatched": [
+   "1916899480",
+   "899516180",
+   "18310200",
+   "8891210",
+   "26432196",
+   "299165617"
+  ]
+ },
+ "DeVVoZRFN6X": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "128897144"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "구름도원 합정 본점",
+    "name_as_written": "구름도원 합정 본점",
+    "address_raw": "서울 마포구 잔다리로 43 B1층",
+    "kind": "same",
+    "seed_pick": "128897144",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "128897144"
+   }
+  ],
+  "supabase_unmatched": []
+ },
+ "DedubjHk7Le": {
+  "reanalyzed": true,
+  "relevant": false,
+  "skip_reason": "해외",
+  "supabase_ids": [
+   "1642739129",
+   "15850195"
+  ],
+  "rows": [],
+  "supabase_unmatched": [
+   "1642739129",
+   "15850195"
+  ]
+ },
+ "Degg1dYsQ0g": {
+  "reanalyzed": true,
+  "relevant": true,
+  "skip_reason": null,
+  "supabase_ids": [
+   "1717847014"
+  ],
+  "rows": [
+   {
+    "order": 0,
+    "search_name": "미쁘동 연남본점",
+    "name_as_written": "미쁘동 연남본점",
+    "address_raw": "서울 마포구 동교로38길 33-21 2층",
+    "kind": "supabase_differs",
+    "seed_pick": "1087043762",
+    "seed_method": "address_exact",
+    "seed_auto": true,
+    "supabase_pick": "1717847014"
+   }
+  ],
+  "supabase_unmatched": []
+ }
+}

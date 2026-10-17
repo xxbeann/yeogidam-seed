@@ -1,0 +1,47 @@
+# 실사용자 공유에서 장소를 일부만 찾은 게시물 다시 분석 (2026-10-17)
+
+운영 Supabase 가 분석에는 성공했지만 장소를 일부만 찾은(cacheable=false) 실사용자 게시물을 시드 규칙으로 다시 분석한다. 사용자 결정(data-migration 결정 5-1)에 따라 이런 게시물은 성공으로 옮기되, Supabase 가 못 찾은 가게도 찾아 게시물의 장소를 모두 채운다. 카카오맵에 정말 없는 가게는 이유를 적고 못 찾은 채로 둔다. data-migration 이 `seed_data.json` 을 따로 읽는다. 이번 작업은 운영 Supabase 를 읽지도 쓰지도 않았고, 결과로 운영 Supabase 를 고칠지(분석 결과 표만 고칠지, 회원의 공유 장소와 보관함까지 고칠지)는 사용자가 결과 숫자를 보고 정한다.
+
+## 대상
+
+`supabase_found.tsv` 에는 data-migration 목록(`data-migration/work/lists/real_partial_shortcodes.tsv`, 10월 17일 읽기)을 그대로 옮겼다. 시드 밖 실사용자 게시물 가운데 성공한 분석이 일부만 찾은 것뿐인 35개를 담았고, 열은 shortcode, Supabase 가 찾은 카카오 장소 번호(순서대로), 실패한 시도도 있는지(Y, 2개)다. Supabase 가 찾은 장소는 199곳(서로 다른 장소 196곳)이고, 사용자 ID 는 들어 있지 않다. `targets.tsv` 에는 같은 목록을 usershare_* 스크립트가 읽는 꼴(shortcode, status, failure_reason)로 바꿔 두었다.
+
+## 순서 (seed/ 에서)
+
+1. `USERSHARE_ZONE=_userpartial python3 scripts/usershare_fetch.py` 뒤에 `usershare_frames.py`, `usershare_chunks.py --size 18` 을 같은 zone 으로 돌린다. `_usershare` 와 같은 방법으로 인스타 공개 페이지를 로그인 없이 읽는다.
+2. 캡션 파싱(Sonnet 2개)이 `data/parsed/chunk_NN.json` 을 쓰고, 캡션에 상호가 없는 판교 목록 게시물 2개는 이미지 판독(Opus)이 `data/parsed_media/<code>.json`(git 제외)을 쓴다.
+3. `python3 scripts/userpartial_supabase.py` 가 Supabase 가 찾은 장소의 이름, 분류, 주소를 카카오맵 웹 상세에서 받아 `data/supabase_places.json` 에 쓴다.
+4. `USERSHARE_ZONE=_userpartial KAKAO_REST_API_KEY=... python3 scripts/usershare_resolve.py` 가 게시물의 가게를 모두 시드 규칙으로 다시 찾는다(`data/resolved.json`).
+5. `python3 scripts/userpartial_compare.py --batch 16 --verify-same DRjkcdJkg4C` 가 가게마다 시드가 고른 장소와 Supabase 장소를 짝짓고(`data/compare.json`), 서로 다르거나 새로 찾았거나 못 찾은 것을 감사 대상(`data/check_batch_NN.json`)으로 고른다. 캡션 지역이 "서울"뿐이고 슬라이드에 주소가 있는 블루리본 게시물은 시드와 Supabase 가 같다고 본 26곳도 다시 보게 했다(`data/check_batch_same.json`).
+6. 감사(Opus 7개)가 `data/check_decisions_NN.json`, `data/check_decisions_same.json` 을 쓴다.
+7. `KAKAO_REST_API_KEY=... python3 scripts/userpartial_build.py` 가 `seed_data.json` 을 쓴다.
+
+## 결과 모양
+
+`seed_data.json` 은 `_usershare` 와 같은 places, reels 꼴이고, reels 에 아래 칸을 더했다.
+
+- kakao_place_ids: Supabase 가 찾은 장소와 새로 찾은 장소를 게시물 순서대로 모두 담는다.
+- supabase_place_ids: Supabase 가 찾은 장소를 목록 순서대로 담는다(같은 게시물 안의 중복은 뺐다).
+- new_place_ids: 새로 찾은 장소를 담는다.
+- unresolved_places: 끝내 못 찾은 가게와 이유(reason_code, reason)를 담는다.
+- disputed: 감사가 시드 규칙으로 틀렸다고 본 Supabase 장소와 이유를 담고, 맞는 장소를 찾았으면 suggested_kakao_place_id 에 적는다. 여기 적은 Supabase 장소도 kakao_place_ids 에서는 빼지 않았다.
+- reanalyzed: 인스타에서 열리지 않아 다시 분석하지 못한 게시물이면 false 이고, 그런 게시물에는 Supabase 장소만 둔다.
+- also_failed_attempt: 실패한 분석 시도도 있는 게시물이면 true 다.
+
+reason_code 로는 not_on_kakao(카카오맵에 없음), closed(폐업이나 이전), not_food(카카오 분류가 음식점이 아님), ambiguous_branch(같은 이름 지점이 여럿인데 가를 단서가 없음), not_in_post(게시물에 없는 가게), popup(기간 한정 팝업), overseas(해외 게시물에 국내의 같은 이름 가게가 붙음), different_place(감사가 다른 카카오 장소를 맞다고 봄)를 쓴다.
+
+## 결과 (2026-10-17)
+
+- 35개 가운데 29개를 다시 분석했다. 나머지 6개는 인스타에서 두 번 열어도 열리지 않아 Supabase 장소 21곳만 그대로 두었다.
+- 다시 분석한 29개에서 가게 213곳을 읽었다. Supabase 와 시드가 같은 장소를 고른 131곳은 캡션 주소(61곳)나 지역 안에 하나뿐인 같은 이름 음식점(67곳 등)으로 정해졌고, 감사로 넘긴 97곳과 다시 본 26곳은 Opus 가 판정했다(다시 본 26곳은 모두 맞았다).
+- 게시물 18개에서 장소 38곳을 새로 찾았고, 모두 카카오 음식점 분류다. 다시 분석한 29개 가운데 21개는 소개한 가게를 모두 채웠다.
+- 끝내 못 찾은 가게는 12곳으로, 폐업이나 이전이 6곳(한량석쇠 종로점, 르빵드파파, 청수당공명, 연남방앗간, 벌스가든, 일로이), 카카오맵에 없는 곳이 3곳(포라운지, 노머시부어스트, 유락), 카카오 분류가 음식점이 아닌 곳이 3곳(옥탑방 야옹이, 덴토, 서울떡집)이다.
+- Supabase 장소 199곳 가운데 23곳(게시물 13개)은 감사가 시드 규칙으로 틀렸다고 봤다. 음식점 분류가 아닌 곳 8곳(서점, 사진관, 주차장, 소품숍, 공방, 식품판매, 떡 제조 2), 게시물에 없는 가게 5곳, 팝업 게시물의 참여 브랜드 매장 4곳, 다른 지점 3곳(롯데호텔부산 도림 대신 더그랜드롯데 서울 도림, 김천 오롯이 대신 강릉 주문진 오롯이, 미쁘동 연남2호점 대신 연남본점), 해외 게시물 2곳, 지점 단서가 없는 곳 1곳(구디스파이)이다.
+- 장소는 모두 233곳이고, 시드에 이미 있는 장소가 24곳, `_usershare` 에 이미 있는 장소가 4곳이다. 카카오맵 웹에서 받은 장소는 검색 API 꼴(시도부터 쓴 지번, 층을 뺀 도로명)로 맞췄다.
+
+## 판단이 갈릴 수 있는 것
+
+- 떡집 3곳(풍년떡집, 성심떡집, 서울떡집)은 가게는 맞지만 카카오 분류가 식품가공, 제조라 뺐다(`_usershare` 의 떡집 4곳과 같은 판단). 북카페 일글책, 브런치카페 덴토(카카오 분류 서비스,산업), 아이스크림을 파는 식품점 찰리스그로서리도 카카오 분류 때문에 빠졌다.
+- 떡지순례 팝업 게시물(DeRGDAxPlUg)에 참여한 떡집 4곳은 실제 매장이 맞지만 팝업 규칙으로 뺐다. 대흥떡집은 카카오에 같은 이름 가게가 세 곳 있어 어느 곳인지 가를 단서도 없다.
+- 오죽이네(종로3가 본점, 신관, 3호점)는 사진 출처 블로그와 게시 시기로 본점을 골랐고, 메이타왕(성수 스토어와 크래프트)은 영상 속 입간판으로 스토어를 골랐다. 더 엄격하게 보면 둘 다 지점 단서가 없는 것으로 볼 수 있다.
+- 홍박사생고기는 같은 주소, 같은 전화번호의 금토한우로, 가게 이름 RT5 는 카카오 이름 알티파이브로, 소울다이닝은 카카오 이름 소울로 정했다.

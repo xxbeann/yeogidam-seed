@@ -2,8 +2,8 @@
 쓰는 것: zones/_usershare/data/chunks/chunk_NN.json, 인스타에서 열리지 않은 게시물은 data/unavailable.json(결과에서 빠진다).
 사용 (seed/ 에서): python3 scripts/usershare_chunks.py [--size 60]
 """
-import argparse, datetime, json, pathlib, shutil
-ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_usershare"
+import argparse, datetime, json, os, pathlib, shutil
+ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / os.environ.get("USERSHARE_ZONE", "_usershare")   # 다른 목록은 USERSHARE_ZONE=_userpartial 처럼 zone 을 바꿔 돌린다
 ap = argparse.ArgumentParser(); ap.add_argument("--size", type=int, default=60); a = ap.parse_args()
 targets = [l.split("\t") for l in (ROOT / "targets.tsv").read_text().splitlines()[1:] if l.strip()]
 posts = {p["code"]: p for p in json.load(open(ROOT / "data" / "posts" / "usershare.json"))}

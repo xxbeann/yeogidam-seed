@@ -5,9 +5,9 @@
          zones/_usershare/media/<code>/ 의 이미지(사진 0.jpg, 캐러셀 slide_NN.jpg, 영상 cover.jpg).
 사용 (seed/ 에서): python3 scripts/usershare_fetch.py [--only CODE ...] [--no-media]
 """
-import argparse, json, pathlib, re, time, urllib.parse, urllib.request
+import argparse, json, os, pathlib, re, time, urllib.parse, urllib.request
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_usershare"
+ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / os.environ.get("USERSHARE_ZONE", "_usershare")   # 다른 목록은 USERSHARE_ZONE=_userpartial 처럼 zone 을 바꿔 돌린다
 OUT = ROOT / "data" / "posts" / "usershare.json"
 MEDIA = ROOT / "media"
 UA = "Mozilla/5.0"

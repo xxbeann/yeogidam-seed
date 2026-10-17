@@ -1,0 +1,192 @@
+[
+ {
+  "key": "Dc_VFG3TUTy#0",
+  "code": "Dc_VFG3TUTy",
+  "order": 0,
+  "kakao_place_id": "1487839963",
+  "name": "정할머니 명주간장게장",
+  "none_reason": null,
+  "supabase_ok": true,
+  "reason": "캡션의 '정할머니명주간장게장'과 #영종도맛집에 맞는 가게는 카카오와 네이버 모두 인천 영종구 을왕동(용유서로172번길 28)의 한 곳뿐이라 앱 선택이 맞습니다."
+ },
+ {
+  "key": "DcfFuqCAWTK#0",
+  "code": "DcfFuqCAWTK",
+  "order": 0,
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "not_food",
+  "supabase_ok": false,
+  "reason": "앱이 고른 풍년떡집은 캡션과 슬라이드의 주소(부평구 시장로51번길 4)와 같은 가게이지만 카카오 분류가 '서비스,산업 > 식품 > 식품가공,제조'이고 같은 주소에 음식점 분류로 등록된 장소가 없어서 시드 규칙으로는 고르지 않습니다."
+ },
+ {
+  "key": "DcfFuqCAWTK#1",
+  "code": "DcfFuqCAWTK",
+  "order": 1,
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "not_food",
+  "supabase_ok": false,
+  "reason": "앱이 고른 성심떡집은 캡션 주소(부평구 시장로51번길 7)와 같고 슬라이드 간판의 514-4668도 카카오 전화번호와 같은 가게이지만 카카오 분류가 '서비스,산업 > 식품 > 식품가공,제조'이고 같은 주소에 음식점 분류 장소가 없어서 시드 규칙으로는 고르지 않습니다."
+ },
+ {
+  "key": "DcfFuqCAWTK#2",
+  "code": "DcfFuqCAWTK",
+  "order": 2,
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "not_food",
+  "supabase_ok": null,
+  "reason": "캡션과 슬라이드 주소(미추홀구 신기길29번길 5-1, 신기시장)에 카카오 '서울떡집'(1819146531)이 있지만 분류가 '서비스,산업 > 식품 > 식품가공,제조'이고 같은 주소에 음식점 분류로 등록된 장소가 없어서 고르지 않습니다."
+ },
+ {
+  "key": "DcfFuqCAWTK#4",
+  "code": "DcfFuqCAWTK",
+  "order": 4,
+  "kakao_place_id": "21226721",
+  "name": "종로떡집",
+  "none_reason": null,
+  "supabase_ok": null,
+  "reason": "캡션과 슬라이드의 주소(서해구 가정로380번길 10-4)에 있는 음식점 > 간식 > 떡,한과 분류의 종로떡집이고 카카오 상세도 영업 중이라 시드 스크립트 선택이 맞습니다."
+ },
+ {
+  "key": "DcijQSCxvJn#1",
+  "code": "DcijQSCxvJn",
+  "order": 1,
+  "kakao_place_id": "1354916497",
+  "name": "피읖 제페니즈다이닝",
+  "none_reason": null,
+  "supabase_ok": null,
+  "reason": "캡션이 군자 동네 가게로 소개하고 영상에 'pi_eup (피읖)'과 회 요리가 나오는데, 군자역 근처 광진구 능동로 327-1의 피읖 제페니즈다이닝이 군자 지역의 유일한 피읖이고 네이버 블로그도 '군자역 피읖 제페니즈다이닝'으로 부릅니다."
+ },
+ {
+  "key": "DclARIyvcpA#0",
+  "code": "DclARIyvcpA",
+  "order": 0,
+  "kakao_place_id": "480657290",
+  "name": "케아",
+  "none_reason": null,
+  "supabase_ok": null,
+  "reason": "카카오와 네이버에 케아라는 음식점은 송리단길(송파구 백제고분로41길 21)의 스페인 음식점 한 곳뿐이고 블로그도 '잠실 케아'로 부르며, 1.2km 떨어진 위치 태그는 가게 주소가 아니라 '잠실'이라는 넓은 지역 태그라서 송파동 케아로 정합니다."
+ },
+ {
+  "key": "DclARIyvcpA#sb156479135",
+  "code": "DclARIyvcpA",
+  "order": null,
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "not_food",
+  "supabase_ok": false,
+  "reason": "앱이 고른 아티스트존은 캡션에 나오는 'LP판으로 나만의 시계 만들기' 체험 공방(카카오 분류 문화,예술 > 미술,공예)이라 먹고 마시는 가게가 아니므로 고르지 않습니다."
+ },
+ {
+  "key": "Dd4AqRuJP_n#0",
+  "code": "Dd4AqRuJP_n",
+  "order": 0,
+  "kakao_place_id": "1166876591",
+  "name": "소유김밥",
+  "none_reason": null,
+  "supabase_ok": null,
+  "reason": "영상 속 간판의 전화번호 02-2244-4922가 카카오 소유김밥(동대문구 장한로32길 27, 장안동)과 같고, 카카오와 네이버에 소유김밥은 장한평 근처 한 곳뿐입니다."
+ },
+ {
+  "key": "DdhAD7UGII-#0",
+  "code": "DdhAD7UGII-",
+  "order": 0,
+  "kakao_place_id": "1697635283",
+  "name": "호지원",
+  "none_reason": null,
+  "supabase_ok": null,
+  "reason": "슬라이드 주소 성남시 수정구 시흥동 85-1에 카카오 '호지원'(설개로 8, 음식점 > 한식)이 있고 네이버 지역 검색에 같은 주소의 '호지원 숯불구이 판교본점'이 나오며, 블로그도 같은 소고기 숯불구이 가게를 '호치원 숯불구이 판교 본점'과 '호지원 숯불구이 판교본점'으로 함께 적어서 한 글자만 다르게 적힌 같은 가게로 봅니다."
+ },
+ {
+  "key": "DdhAD7UGII-#1",
+  "code": "DdhAD7UGII-",
+  "order": 1,
+  "kakao_place_id": "12455856",
+  "name": "감미옥 본점",
+  "none_reason": null,
+  "supabase_ok": true,
+  "reason": "슬라이드에 적힌 감미옥 주소 분당구 야탑동 537-7이 앱이 고른 감미옥 본점의 주소와 같습니다."
+ },
+ {
+  "key": "DdhAD7UGII-#3",
+  "code": "DdhAD7UGII-",
+  "order": 3,
+  "kakao_place_id": "27178420",
+  "name": "이가네양꼬치 판교본점",
+  "none_reason": null,
+  "supabase_ok": true,
+  "reason": "슬라이드에 적힌 이가네 양꼬치 주소 분당구 삼평동 657이 앱이 고른 이가네양꼬치 판교본점의 주소와 같습니다."
+ },
+ {
+  "key": "DdhAD7UGII-#5",
+  "code": "DdhAD7UGII-",
+  "order": 5,
+  "kakao_place_id": "14712461",
+  "name": "뽀빠이",
+  "none_reason": null,
+  "supabase_ok": null,
+  "reason": "슬라이드에 적힌 주소 분당구 서현동 95와 간판의 '뽀빠이 분식 제1호 분당점'이 카카오 뽀빠이(돌마로 481, 서현동 95, 음식점 > 분식)와 맞고 카카오 상세도 영업 중입니다."
+ },
+ {
+  "key": "DdhAD7UGII-#6",
+  "code": "DdhAD7UGII-",
+  "order": 6,
+  "kakao_place_id": "20400283",
+  "name": "서현실비",
+  "none_reason": null,
+  "supabase_ok": true,
+  "reason": "슬라이드에 적힌 서현실비 본점 주소 분당구 서현동 274-4가 앱이 고른 서현실비의 주소와 같고, 야탑, 정자, 죽전 지점은 다른 주소입니다."
+ },
+ {
+  "key": "Ddin_vqE5VE#2",
+  "code": "Ddin_vqE5VE",
+  "order": 2,
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "ambiguous_branch",
+  "supabase_ok": false,
+  "reason": "순천에 구디스파이(금곡동 금옥길 30)와 구디스파이 오천점(풍덕동 풍덕새길 28) 두 곳이 영업 중인데 캡션은 '전남광주 순천'만 적고 슬라이드에도 지점 단서가 없어서, 앱이 단서 없이 금곡동 가게를 고른 것으로 봅니다."
+ },
+ {
+  "key": "Ddin_vqE5VE#8",
+  "code": "Ddin_vqE5VE",
+  "order": 8,
+  "kakao_place_id": "1118576973",
+  "name": "프롬다운타운",
+  "none_reason": null,
+  "supabase_ok": null,
+  "reason": "카카오에는 광산구 수완동(수완로10번길 53)의 카페 '프롬다운타운'으로 등록돼 있고, 네이버 지역 검색에 같은 주소의 '프롬다운타운 로스터스'가 있으며 블로그도 같은 가게를 수완지구 고구마맛탕 휘낭시에 맛집으로 소개합니다."
+ },
+ {
+  "key": "Ddin_vqE5VE#20",
+  "code": "Ddin_vqE5VE",
+  "order": 20,
+  "kakao_place_id": "810071828",
+  "name": "온고잉ongoing",
+  "none_reason": null,
+  "supabase_ok": true,
+  "reason": "앱이 고른 온고잉ongoing은 서촌(종로구 통인동, 자하문로 49-1)의 카페로 네이버에서 '온고잉 서촌'으로 나오고 블로그에 고구마브륄레 후기가 있으며, 종로구에 다른 온고잉 음식점은 없습니다."
+ },
+ {
+  "key": "Ddin_vqE5VE#24",
+  "code": "Ddin_vqE5VE",
+  "order": 24,
+  "kakao_place_id": "764613676",
+  "name": "오롯이",
+  "none_reason": null,
+  "supabase_ok": false,
+  "reason": "캡션은 강원 강릉시, 슬라이드는 '삼교리 동네에서 자란 고구마로 만든 디저트'라고 적어서 강릉시 주문진읍 삼교리의 카페 오롯이가 맞고, 앱이 고른 경북 김천시 오롯이는 다른 지역의 가게입니다."
+ },
+ {
+  "key": "Ddin_vqE5VE#25",
+  "code": "Ddin_vqE5VE",
+  "order": 25,
+  "kakao_place_id": "2135419629",
+  "name": "THE 1939",
+  "none_reason": null,
+  "supabase_ok": true,
+  "reason": "캡션의 '더 1939, 강원 춘천시'는 춘천시 남산면 강촌로 63의 카페 THE 1939와 같고 춘천에 같은 이름 가게가 하나뿐이며 블로그에 군고구마 브륄레 후기가 있어서 앱 선택이 맞습니다."
+ }
+]
