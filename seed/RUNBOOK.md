@@ -15,6 +15,8 @@ cat > zones/$Z/rounds/$R/round.json <<'J'
 J
 ```
 
+`loaded_at` 은 출시 뒤(2026-10-19 부터) 회차를 커밋하는 날 그 날짜를 넣는다(6번). 같은 게시물이나 장소가 여러 회차에 있으면 data-migration 은 `loaded_at` 이 늦은 회차의 값을 쓰므로, 비워 두면 새 회차가 옛 회차에 밀린다.
+
 ## 1. 채집 (크롬 확장, 로그인된 인스타 세션)
 
 인스타 페이지에 XHR 인터셉터를 심고 `history.pushState('/<계정>/')`와 popstate 로 SPA 안에서 프로필로 이동하면 `PolarisProfilePostsQuery` 요청 본문이 잡힌다(doc_id 는 바뀐다. 2026-10-07 에는 28542612348729311). 본문 variables 에서 `username`, `data.count`(33), `after` 만 바꿔 같은 헤더로 재전송하고, 응답 앞머리의 고정 게시물(최대 3개)은 날짜 판정에서 뺀다. 숨은 탭에서는 페이지 안 백그라운드 루프가 크게 느려지므로 javascript_tool 한 번에 15~20페이지씩 await 로 돌린다(45초 제한). 결과는 계정 단위로 모아 기한 컷과 중복 제거를 한 뒤 Blob 으로 내려받는다(요령은 메모리 instagram-feed-harvest). 백필 계정은 12개월, 갱신 계정은 accounts.csv 의 collected_at 이후. 공유 이력 계정 후보는 `scripts/shared_authors.py`로 운영 DB 에서 뽑는다.
@@ -75,9 +77,18 @@ python3 scripts/mark_reviewed.py --zone $Z --round $R         # 검토 완료 ID
 - 목록 게시물 칸 수: 캡션의 "N곳"이나 번호 수, 이미지 칸 수보다 붙은 장소가 크게 적은 게시물은 이미지로 다시 읽는다.
 - 표본 원본 대조: 회차마다 무작위 20개를 캡션, 이미지, 위치 태그와 대조해 틀리게 붙은 장소와 빠진 장소를 세고 collection-log 에 비율을 남긴다(골든셋 검증 방식, 2026-10-10 광주 40건에서 12건이 틀렸다).
 
-## 6. 적재 (배포본 PIPELINE_VERSION 확인 후)
+## 6. 적재 (출시 뒤, 2026-10-19 부터)
 
-컷오버(Supabase → RDS) 뒤에는 이 단계가 RDS 적재로 바뀐다(data-migration 의 시드 내보내기와 변환 단계, TODO 의 컷오버 절).
+2026-10-19 에 1.1.x 앱을 막고 Supabase 저장 함수를 내렸고, data-migration 의 마지막 Supabase 내보내기(07:02 UTC)도 끝났다. 그래서 시드를 고치거나 새 회차를 넣을 때 Supabase 는 읽지도 쓰지도 않고, 시드 파일을 운영 RDS 와 S3 에만 맞춘다(사용자 지시, data-migration 이 전함).
+
+1. seed-data 가 시드를 고치거나 새 회차를 만들어 커밋하고 올린 뒤, 커밋 번호와 바뀐 게시물과 장소를 data-migration 에 알린다. 새 회차는 커밋하는 날 `round.json` 의 `loaded_at` 에 그 날짜를 넣는다.
+2. data-migration 이 새 장소의 카카오 사진과 필요한 게시물 표지를 받아 S3(`yeogidam/prod/place-thumbnails/{카카오ID}.webp`, `yeogidam/prod/instagram-thumbnails/{shortcode}.webp`)에 올린다.
+3. data-migration 이 마지막 내보내기를 기준으로 시드만 새로 읽는 보충 실행(final=1)으로 운영 RDS 에 넣고, 검증 33개를 본 뒤 결과를 알린다.
+4. 실사용자 결과(`zones/_usershare`, `zones/_userpartial`)처럼 회원 보관함이 바뀌는 변경은 사용자가 확인한 뒤 넣는다.
+
+이제 하지 않는 일은 Supabase 시드 캐시 적재(`seed_loader_v10.mjs`), Supabase 장소 사진 주소 넣기(`set_place_thumbs_s3.mjs`, `fill_place_thumbs.mjs`), Supabase 시드 행 맞추기(`db_seed_diff.mjs` 부터 `add_place_links.mjs` 까지), 배포본 버전에 맞춘 시드 캐시 올리기(`bump_seed_pipeline.mjs`), data-migration 의 내보내기 시작과 끝 알림이다.
+
+### 출시 전 Supabase 적재 (2026-10-19 까지, 기록)
 
 - `--pipeline-version` 은 배포된 `save-instagram-reel` 의 PIPELINE_VERSION 과 같아야 앱이 시드 캐시를 다시 쓴다(2026-10-10 부터 11). 버전이 다르면 시드 캐시는 한 번도 쓰이지 않는다.
 - 배포본 버전이 올라가면, 배포한 사람에게 캐시 행 모양(`reel_extractions`, `reel_extraction_places` 의 열과 값 형식)이 같다는 확인을 받은 뒤 `node scripts/bump_seed_pipeline.mjs --from <옛> --to <새> --turn-on --dry-run` 을 보고 같은 명령을 `--dry-run` 없이 돌려 이미 넣은 시드 캐시를 올린다(2026-10-12 에 10 에서 11 로 올림).
@@ -92,7 +103,9 @@ node scripts/seed_loader_v10.mjs --pipeline-version 10 --zone $Z --round $R
 
 메모리가 부족해 세션 감시가 끊기면 로더를 분리해 돌린다: `(nohup node --max-old-space-size=512 scripts/seed_loader_v10.mjs ... > zones/$Z/rounds/$R/load_full.log 2>&1 < /dev/null &)`. 재실행하면 들어간 것은 건너뛴다.
 
-## 7. 검증 SQL (기대값은 build_seed 출력)
+## 7. 검증 SQL (출시 전 Supabase 적재 기준, 기대값은 build_seed 출력)
+
+출시 뒤에는 data-migration 의 보충 실행 검증 33개로 확인한다(6번).
 
 ```sql
 with r as (select e.id, x.id reel_id from reel_extractions e join reels x on x.id = e.worker_reel_id
@@ -105,10 +118,10 @@ union all select 'thumb_not_storage', count(*) from reels where user_id = '<시�
 
 ## 8. 기록
 
-accounts.csv 의 collect_status/collected_at/reels_seeded/places_seeded/batch 갱신, round.json 의 collected_at/loaded_at 기입, collection-log.md 에 회차 항목 추가, `python3 scripts/status.py`.
+accounts.csv 의 collect_status/collected_at/reels_seeded/places_seeded/batch 갱신, round.json 의 collected_at/loaded_at 기입(출시 뒤에는 loaded_at 을 커밋하는 날 넣는다), collection-log.md 에 회차 항목 추가(운영 RDS 에 들어간 batch 번호와 시각은 data-migration 알림을 보고 적는다), `python3 scripts/status.py`.
 
-운영 DB 에서 시드 릴스의 분석 결과를 끄거나(장소가 다 빠짐) 다시 켰으면 `python3 scripts/disabled_reels.py` 로 `zones/_review/DISABLED_REELS.md` 를 다시 뽑는다.
+출시 전에 운영 Supabase 에서 시드 릴스의 분석 결과를 끄거나(장소가 다 빠짐) 다시 켰으면 `python3 scripts/disabled_reels.py` 로 `zones/_review/DISABLED_REELS.md` 를 다시 뽑는다.
 
-## 버전이 오를 때
+## 버전이 오를 때 (출시 전 Supabase 기준, 기록)
 
 재사용 판정은 reel_extractions.pipeline_version 기준이다. 새 버전 배포 후 시드 계정의 reel_extractions 와 reels 의 버전을 함께 UPDATE 한다(zones/gunja/RUNBOOK.md 맨 아래 SQL).

@@ -23,11 +23,11 @@ seed/
 │   ├── audit_matches.py          감사 대상 추출, apply_audit.py 판정 반영
 │   ├── find_dups.py              재업로드 중복, build_seed.py 시드 조립 + 검토 목록
 │   ├── mark_reviewed.py          검토 완료 ID 기록, status.py 현황판, registry_md.py 계정 레지스트리 문서
-│   ├── seed_loader_v10.mjs       운영 DB 적재 (v10 파이프라인 모양, --pipeline-version 은 배포본 버전과 같게)
-│   ├── set_place_thumbs_s3.mjs   적재 전에 회차 장소 썸네일을 S3 카카오 사진으로 먼저 넣기(게시물 사진이 가게 사진이 아닐 때, 2026-10-19)
-│   ├── db_seed_diff.mjs          시드 파일과 운영 DB 시드 계정 행 대조(읽기 전용), db_sync_changes.py 차이를 반영 목록으로
-│   ├── supabase_sync_rds.mjs     data-migration 이 준 운영 RDS 차이 목록을 운영 Supabase 에 반영(실사용자 행, 2026-10-17 사용자 결정, --dry-run 과 --verify)
-│   ├── bump_seed_pipeline.mjs    배포본 PIPELINE_VERSION 이 오르면 시드 캐시 버전을 따라 올림
+│   ├── seed_loader_v10.mjs       운영 DB 적재 (v10 파이프라인 모양, --pipeline-version 은 배포본 버전과 같게) [출시 전에만 씀, 2026-10-19 부터 Supabase 에 쓰지 않는다]
+│   ├── set_place_thumbs_s3.mjs   적재 전에 회차 장소 썸네일을 S3 카카오 사진으로 먼저 넣기(게시물 사진이 가게 사진이 아닐 때, 2026-10-19) [출시 전에만 씀, 2026-10-19 부터 Supabase 에 쓰지 않는다]
+│   ├── db_seed_diff.mjs          시드 파일과 운영 DB 시드 계정 행 대조(읽기 전용), db_sync_changes.py 차이를 반영 목록으로 [출시 전에만 씀, 2026-10-19 부터 Supabase 에 쓰지 않는다]
+│   ├── supabase_sync_rds.mjs     data-migration 이 준 운영 RDS 차이 목록을 운영 Supabase 에 반영(실사용자 행, 2026-10-17 사용자 결정, --dry-run 과 --verify) [출시 전에만 씀, 2026-10-19 부터 Supabase 에 쓰지 않는다]
+│   ├── bump_seed_pipeline.mjs    배포본 PIPELINE_VERSION 이 오르면 시드 캐시 버전을 따라 올림 [출시 전에만 씀, 2026-10-19 부터 Supabase 에 쓰지 않는다]
 │   ├── addr_distance_check.py    캡션 주소 거리 점검(addrlib.py), review_to_fixes.py 판정을 정정 목록으로, naver_search.py 네이버 검색 API
 │   ├── usershare_*.py            실사용자 공유 실패 게시물 추출(fetch, chunks, frames, resolve, build, zones/_usershare/README.md), USERSHARE_ZONE 으로 다른 목록에도 쓴다
 │   ├── userpartial_*.py          실사용자 공유에서 장소를 일부만 찾은 게시물 다시 분석(supabase, compare, build, zones/_userpartial/README.md), kakao_form.py 웹 상세 장소를 검색 API 꼴로
