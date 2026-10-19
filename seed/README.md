@@ -24,6 +24,7 @@ seed/
 │   ├── find_dups.py              재업로드 중복, build_seed.py 시드 조립 + 검토 목록
 │   ├── mark_reviewed.py          검토 완료 ID 기록, status.py 현황판, registry_md.py 계정 레지스트리 문서
 │   ├── seed_loader_v10.mjs       운영 DB 적재 (v10 파이프라인 모양, --pipeline-version 은 배포본 버전과 같게)
+│   ├── set_place_thumbs_s3.mjs   적재 전에 회차 장소 썸네일을 S3 카카오 사진으로 먼저 넣기(게시물 사진이 가게 사진이 아닐 때, 2026-10-19)
 │   ├── db_seed_diff.mjs          시드 파일과 운영 DB 시드 계정 행 대조(읽기 전용), db_sync_changes.py 차이를 반영 목록으로
 │   ├── supabase_sync_rds.mjs     data-migration 이 준 운영 RDS 차이 목록을 운영 Supabase 에 반영(실사용자 행, 2026-10-17 사용자 결정, --dry-run 과 --verify)
 │   ├── bump_seed_pipeline.mjs    배포본 PIPELINE_VERSION 이 오르면 시드 캐시 버전을 따라 올림
