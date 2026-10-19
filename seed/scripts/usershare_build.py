@@ -1,5 +1,6 @@
 """실사용자 공유가 실패한 게시물(zones/_usershare)의 확정 결과를 시드 파일과 같은 꼴로 묶는다.
 바로 확정(auto)한 장소와 감사 판정(data/review_decisions_*.json 의 keep, replace)을 쓰고, none 이거나 판정이 없는 장소는 뺀다.
+앱 2.0.0 기준으로 더한 음식점이 아닌 장소(appstd.py, data/appstd_resolved.json 과 data/appstd_decisions*.json)도 게시물 순서 자리에 끼워 넣는다(2026-10-19).
 장소가 하나도 남지 않은 게시물, 음식점이 없거나 해외인 게시물, 인스타에서 열리지 않은 게시물은 excluded.json 에 이유와 함께 적는다.
 쓰는 것: zones/_usershare/seed_data.json(시드 seed_data.json 과 같은 꼴, data-migration 이 따로 읽는다), zones/_usershare/excluded.json
 시드 회차(zones/*/rounds/*)가 아니어서 시드 집계와 Supabase 동기화 스크립트는 이 파일을 읽지 않는다.
@@ -10,6 +11,7 @@ import glob, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kakaomap_web import detail as web_detail
 import kakao_form
+import appstd
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_usershare"
 DATA = ROOT / "data"
@@ -26,6 +28,7 @@ decisions = {}
 for f in sorted(glob.glob(str(DATA / "review_decisions_*.json"))):
     for d in json.load(open(f)): decisions[(d["code"], d["order"])] = d
 unavailable = {u["shortcode"]: u for u in json.load(open(DATA / "unavailable.json"))}
+adds, add_missed = appstd.load(DATA)   # 앱 2.0.0 기준으로 더한 장소(appstd_resolve.py, 2026-10-19)
 
 def place_view(pid, cands):   # 후보에 있으면 그 값을, 없으면 카카오맵 웹 상세를 쓴다
     for c in cands:
@@ -46,7 +49,7 @@ for code, status, reason in targets:
     if code in unavailable: excluded.append({**ex, "why": unavailable[code]["why"]}); continue
     e = parsed.get(code)
     if not e: excluded.append({**ex, "why": "파싱 결과 없음"}); continue
-    if not e.get("relevant") or not e.get("places"): excluded.append({**ex, "why": f"먹고 마시는 가게가 없음({e.get('skip_reason') or '장소 없음'})"}); continue
+    if (not e.get("relevant") or not e.get("places")) and code not in adds: excluded.append({**ex, "why": f"먹고 마시는 가게가 없음({e.get('skip_reason') or '장소 없음'})"}); continue
     ids, missed = [], []
     for row in resolved.get(code, []):
         d = decisions.get((code, row["order"]))
@@ -61,6 +64,12 @@ for code, status, reason in targets:
             places[pid] = kakao_form.api_form({"kakao_place_id": pid, "name": pick["name"], "category": pick.get("category"), "road_address": pick.get("road_address"), "address": pick.get("address"),
                                                "latitude": pick["latitude"], "longitude": pick["longitude"], "telephone": pick.get("telephone"), "source_address": row.get("address_raw"),
                                                "thumbnail_file": media_file(code)})
+    for x in adds.get(code, []):
+        if x["kakao_place_id"] in places: continue
+        pick = appstd.view(x) if x["candidate"] else place_view(x["kakao_place_id"], [])
+        places[x["kakao_place_id"]] = kakao_form.api_form({**pick, "source_address": x["address_raw"], "thumbnail_file": media_file(code)})
+    ids = appstd.insert(ids, adds.get(code, []))
+    missed += [f"{m['name']}({m['reason_code']})" for m in add_missed.get(code, [])]
     if not ids: excluded.append({**ex, "why": "카카오에서 장소를 확정하지 못함: " + ", ".join(missed)}); continue
     p = posts[code]
     reels.append({"shortcode": code, "canonical_url": f"https://www.instagram.com/{'reel' if p['media_type'] == 2 else 'p'}/{code}/", "author_username": p.get("handle"),

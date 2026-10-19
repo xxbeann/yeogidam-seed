@@ -1,0 +1,1010 @@
+[
+ {
+  "zone": "_usershare",
+  "code": "DbadvAEk23o",
+  "missing": [
+   {
+    "name_as_written": "IWLT SEOUL",
+    "search_name": "IWLT SEOUL",
+    "type": "카페",
+    "address_raw": null,
+    "hint": "광진구 군자",
+    "phone": null,
+    "from": "image",
+    "evidence": "(06) IWLT SEOUL 대구 수성못에서 올라온 LP 감성 카페",
+    "after_kakao_place_id": "243685934",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "연필",
+    "search_name": "연필",
+    "type": "카페",
+    "address_raw": null,
+    "hint": "광진구 군자",
+    "phone": null,
+    "from": "image",
+    "evidence": "(07) 연필 주문 시 연필로 메뉴를 체크해 전달하는 카페",
+    "after_kakao_place_id": "243685934",
+    "confidence": "high"
+   }
+  ],
+  "note": "슬라이드는 (01)~(14) 14곳이고 캡션에 없는 (06) IWLT SEOUL 과 (07) 연필이 매매코사메(05) 다음에 나옴. 나머지 12곳은 current 와 같음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DeTzFq-D0jc",
+  "missing": [
+   {
+    "name_as_written": "마루이네일",
+    "search_name": "마루이네일",
+    "type": "네일숍",
+    "address_raw": "서울 관악구 남부순환로224길 5 (서울대입구역 인근)",
+    "hint": "관악구",
+    "phone": null,
+    "from": "image",
+    "evidence": "마루이네일 서울 관악구 남부순환로224길 5",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "라푼네일",
+    "search_name": "라푼네일",
+    "type": "네일숍",
+    "address_raw": "경기 하남시 미사강변중앙로 190 (미사역 인근)",
+    "hint": "하남시",
+    "phone": null,
+    "from": "image",
+    "evidence": "라푼네일 경기 하남시 미사강변중앙로 190",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "코코루네일",
+    "search_name": "코코루네일",
+    "type": "네일숍",
+    "address_raw": "서울 용산구 녹사평대로46길 23 (녹사평역 인근)",
+    "hint": "용산구",
+    "phone": null,
+    "from": "image",
+    "evidence": "코코루네일 서울 용산구 녹사평대로46길 23",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "네일 드 리솜",
+    "search_name": "네일 드 리솜",
+    "type": "네일숍",
+    "address_raw": "경기 군포시 산본로343번길 7 (산본역 인근)",
+    "hint": "군포시",
+    "phone": null,
+    "from": "image",
+    "evidence": "네일 드 리솜 경기 군포시 산본로343번길 7",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "아니즈네일",
+    "search_name": "아니즈네일",
+    "type": "네일숍",
+    "address_raw": "서울 마포구 와우산로 162-14 (홍대입구역 인근)",
+    "hint": "마포구",
+    "phone": null,
+    "from": "image",
+    "evidence": "아니즈네일 서울 마포구 와우산로 162-14",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "하드킴네일",
+    "search_name": "하드킴네일",
+    "type": "네일숍",
+    "address_raw": "인천 미추홀구 학익로80번길 11 (인하대역 인근)",
+    "hint": "미추홀구",
+    "phone": null,
+    "from": "image",
+    "evidence": "하드킴네일 인천 미추홀구 학익로80번길 11",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "하츠하네일",
+    "search_name": "하츠하네일",
+    "type": "네일숍",
+    "address_raw": "서울 강서구 곰달래로27길 44 (까치산역 인근)",
+    "hint": "강서구",
+    "phone": null,
+    "from": "image",
+    "evidence": "하츠하네일 서울 강서구 곰달래로27길 44",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "506nail room",
+    "search_name": "506nail room",
+    "type": "네일숍",
+    "address_raw": "서울 마포구 와우산로11길 9-7 (상수역 인근)",
+    "hint": "마포구",
+    "phone": null,
+    "from": "image",
+    "evidence": "506nail room 서울 마포구 와우산로11길 9-7",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "도프네일",
+    "search_name": "도프네일",
+    "type": "네일숍",
+    "address_raw": "경기 안양시 만안구 병목안로 20 (안양역 인근)",
+    "hint": "안양시 만안구",
+    "phone": null,
+    "from": "image",
+    "evidence": "도프네일 경기 안양시 만안구 병목안로 20",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "르미네일",
+    "search_name": "르미네일",
+    "type": "네일숍",
+    "address_raw": "마포구 월드컵로3길 31-30 (합정역 인근)",
+    "hint": "마포구",
+    "phone": null,
+    "from": "image",
+    "evidence": "르미네일 마포구 월드컵로3길 31-30",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "네일수아베",
+    "search_name": "네일수아베",
+    "type": "네일숍",
+    "address_raw": "서울 강서구 공항대로 190 (마곡역 인근)",
+    "hint": "강서구",
+    "phone": null,
+    "from": "image",
+    "evidence": "네일수아베 서울 강서구 공항대로 190",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "파츠샵",
+    "search_name": "파츠샵",
+    "type": "네일숍",
+    "address_raw": "경기 수원시 팔달구 정조로 842-16 (수원역 인근)",
+    "hint": "수원시 팔달구",
+    "phone": null,
+    "from": "image",
+    "evidence": "파츠샵 경기 수원시 팔달구 정조로 842-16",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "밀라노나나",
+    "search_name": "밀라노나나",
+    "type": "네일숍",
+    "address_raw": "서울 마포구 월드컵로21길 39 (망원역 인근)",
+    "hint": "마포구",
+    "phone": null,
+    "from": "image",
+    "evidence": "밀라노나나 서울 마포구 월드컵로21길 39",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "네일블리진",
+    "search_name": "네일블리진",
+    "type": "네일숍",
+    "address_raw": "부산 연제구 중앙대로 1039-1 (시청역 인근)",
+    "hint": "연제구",
+    "phone": null,
+    "from": "image",
+    "evidence": "네일블리진 부산 연제구 중앙대로 1039-1",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   }
+  ],
+  "note": "네일아트 참고 이미지마다 네일숍 이름, 인스타 계정, 주소를 붙인 네일숍 모음 14곳(slide_01~14)"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DabgA8SErAj",
+  "missing": [],
+  "note": "집 레시피, GS25 상품, 뉴욕 피클 브랜드 영상뿐이고 출처 계정은 사진 출처라 장소 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DSlrhYhk4Wn",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DaEmESXhkun",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DbHo7KfPaTp",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcVaTEdRMyP",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcgfAoIBZ-i",
+  "missing": [],
+  "note": "노량진 컵냉면 가게는 일화로만 나오고, 영상 뒤 '계룡산 묵사랑(공주)' 현수막은 부모님 가게 배경이라 뺌"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DdlEXydSHkx",
+  "missing": [
+   {
+    "name_as_written": "동탄여울공원",
+    "search_name": "동탄여울공원",
+    "type": "공원",
+    "address_raw": null,
+    "hint": "동탄",
+    "phone": null,
+    "from": "caption",
+    "evidence": "📍 동탄여울공원 돗자리 펴고 피크닉까지 즐기면 코스 완성!",
+    "after_kakao_place_id": "507628050",
+    "confidence": "high"
+   }
+  ]
+ },
+ {
+  "zone": "_usershare",
+  "code": "Debf_5Fp9eb",
+  "missing": [],
+  "note": "방송 편지 영상이라 장소 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "Db9tsBrj-OS",
+  "missing": [],
+  "note": "이미지 44칸은 current 42곳, 소부당, 익산농협 칸이고, 익산농협은 '익산 내 농협마트에서 구매'라 특정 매장이 아니어서 뺌"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DbAoq36TUHc",
+  "missing": [],
+  "note": "집에서 끓인 라면 레시피 영상이라 장소 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DCEOgagiy6W",
+  "missing": [],
+  "note": "'부산 여기저기' 물떡 사진 모음이고 사진 출처 계정만 있어 장소 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DNzEHoK5kZu",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DZ9zOx8PG6v",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "Db3BEFsCQE7",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DbsI9T5GHUG",
+  "missing": [],
+  "note": "이미지 15곳이 모두 current 에 있음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DeL2nS6kz5S",
+  "missing": [],
+  "note": "일본 가챠 상품 소개라 장소 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "B_RbNiXn6pl",
+  "missing": [],
+  "note": "이미지 8곳은 current 5곳(노란문은 오션문)과 already_unresolved 3곳"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DapxH5DvWRs",
+  "missing": [],
+  "note": "종로 보쌈집은 원조 소개로만 나옴"
+ },
+ {
+  "zone": "_usershare",
+  "code": "Dcln493ytox",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DaVJqj4vDXA",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DbvK_3kGd-l",
+  "missing": [],
+  "note": "이미지 7곳이 모두 current 에 있고 표지의 건국대학교는 배경 사진임"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcivMPThIiP",
+  "missing": [],
+  "note": "대법원은 길 안내 기준점임"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DYMX2DaEY6P",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "Db-x9TPyXpY",
+  "missing": [],
+  "note": "영상은 초이라멘만 나오고 동대문역은 길 안내 기준점임"
+ },
+ {
+  "zone": "_usershare",
+  "code": "Ddh-slVhY96",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DTVOVjYj4xH",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DaFH-K2N22u",
+  "missing": [],
+  "note": "수유 커피문화사는 '2호점인 문화산도'를 소개하려고 1호점으로만 언급해서 뺌"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcLHs68xJeh",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DdENhyahBDU",
+  "missing": [
+   {
+    "name_as_written": "긴자료코",
+    "search_name": "긴자료코",
+    "type": "음식점",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "from": "caption",
+    "evidence": "📍#긴자료코",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   }
+  ],
+  "note": "지점 단서가 없음(캡션 '가까운 긴자료코 지점 검색', 영상에는 본사 불만 접수 스티커 010-7925-3462 뿐). status 의 이전 확정 실패(none)와 같은 이름"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DNwx_dB5O8i",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcLFsrTz6kb",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcvdBrzGRO6",
+  "missing": [],
+  "note": "일본 로맨스 만화 순위라 장소 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "Dd3EzTTEwl4",
+  "missing": [],
+  "note": "해외(토론토 등) 릴스 사례 소개, 장소 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DdyZ8kHmEys",
+  "missing": [],
+  "note": "간판 옆 안내판에 고봉당 용산점"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DKfIurETb9F",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DbulFw2D7He",
+  "missing": [],
+  "note": "슬라이드 15곳 모두 저장됨. 패트릭커피하우스 슬라이드 주소는 대구 중구 종로 87, 저장 주소는 서성로14길 82"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DSWLweOCTe_",
+  "missing": [],
+  "note": "슬라이드 12곳 모두 저장됨"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DYuDy63JL5-",
+  "missing": [],
+  "note": "프레임 자막은 부산역 근처 신발원뿐"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DbDNEf9PiI3",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcCvHjmkiAJ",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcYUTbZAwS9",
+  "missing": [],
+  "note": "구글 타임라인 지도에 도시 단위 이동(대전, 일본)만 나오고 장소 이름이 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "Dd53FXNvh2I",
+  "missing": [],
+  "note": "영상 전체가 집에서 배달 밀면과 만두를 먹는 장면, 상호 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DeJgozsgQU9",
+  "missing": [],
+  "note": "헤어 상품 공구 광고, 장소 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DHkq4NTvNaN",
+  "missing": [],
+  "note": "캡션 11곳 모두 저장 또는 미확정에 있음. 육장 캡션 주소(월드컵로19길 74 어쩌다가게 지하 2층)와 저장 주소(포은로 75)가 다름"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DebOMYwkj4m",
+  "missing": [
+   {
+    "name_as_written": "손기정 문화 도서관",
+    "search_name": "손기정문화도서관",
+    "type": "도서관",
+    "address_raw": "서울 중구 손기정로 101-3",
+    "hint": "서울 중구",
+    "phone": null,
+    "from": "image",
+    "evidence": "손기정 문화 도서관 서울 중구 손기정로 101-3",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "만리재 비스트로",
+    "search_name": "만리재비스트로",
+    "type": "음식점",
+    "address_raw": null,
+    "hint": "서울, 손기정 문화 도서관 근처",
+    "phone": null,
+    "from": "image",
+    "evidence": "손기정 문화 도서관 근처 추천 가게 ✦만리재 비스트로",
+    "after_kakao_place_id": null,
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "어이어",
+    "search_name": "어이어",
+    "type": "카페",
+    "address_raw": null,
+    "hint": "서울, 손기정 문화 도서관 근처",
+    "phone": null,
+    "from": "image",
+    "evidence": "손기정 문화 도서관 근처 추천 가게 ✦어이어",
+    "after_kakao_place_id": null,
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "정독 도서관",
+    "search_name": "정독도서관",
+    "type": "도서관",
+    "address_raw": "서울 종로구 북촌로 5길 28",
+    "hint": "서울 종로구",
+    "phone": null,
+    "from": "image",
+    "evidence": "정독 도서관 서울 종로구 북촌로 5길 28",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "삼청동 수제비",
+    "search_name": "삼청동수제비",
+    "type": "음식점",
+    "address_raw": null,
+    "hint": "서울 삼청동, 정독 도서관 근처",
+    "phone": null,
+    "from": "image",
+    "evidence": "정독 도서관 근처 추천 가게 ✦삼청동 수제비",
+    "after_kakao_place_id": null,
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "아티스트 베이커리",
+    "search_name": "아티스트베이커리",
+    "type": "베이커리",
+    "address_raw": null,
+    "hint": "서울, 정독 도서관 근처",
+    "phone": null,
+    "from": "image",
+    "evidence": "정독 도서관 근처 추천 가게 ✦아티스트 베이커리",
+    "after_kakao_place_id": null,
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "오동 숲속도서관",
+    "search_name": "오동숲속도서관",
+    "type": "도서관",
+    "address_raw": "서울 화랑로 13가길 110-10",
+    "hint": "서울, 오동근린공원",
+    "phone": null,
+    "from": "image",
+    "evidence": "오동 숲속도서관 서울 화랑로 13가길 110-10",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "1944두툼",
+    "search_name": "1944두툼",
+    "type": "음식점",
+    "address_raw": null,
+    "hint": "서울, 오동 숲속도서관 근처",
+    "phone": null,
+    "from": "image",
+    "evidence": "오동 숲속도서관 근처 추천 가게 ✦1944두툼",
+    "after_kakao_place_id": null,
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "카페바이트미",
+    "search_name": "카페바이트미",
+    "type": "카페",
+    "address_raw": null,
+    "hint": "서울, 오동 숲속도서관 근처",
+    "phone": null,
+    "from": "image",
+    "evidence": "오동 숲속도서관 근처 추천 가게 ✦카페바이트미",
+    "after_kakao_place_id": null,
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "다산 성곽도서관",
+    "search_name": "다산성곽도서관",
+    "type": "도서관",
+    "address_raw": "서울 중구 동호로 17길 173",
+    "hint": "서울 중구",
+    "phone": null,
+    "from": "image",
+    "evidence": "다산 성곽도서관 서울 중구 동호로 17길 173",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "남산미수",
+    "search_name": "남산미수",
+    "type": "음식점",
+    "address_raw": null,
+    "hint": "서울, 다산 성곽도서관 근처",
+    "phone": null,
+    "from": "image",
+    "evidence": "다산 성곽도서관 근처 추천 가게 ✦남산미수",
+    "after_kakao_place_id": null,
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "엘까페씨또바",
+    "search_name": "엘까페씨또바",
+    "type": "카페",
+    "address_raw": null,
+    "hint": "서울, 다산 성곽도서관 근처",
+    "phone": null,
+    "from": "image",
+    "evidence": "다산 성곽도서관 근처 추천 가게 ✦엘까페씨또바",
+    "after_kakao_place_id": null,
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "청계천, 책 읽는 맑은 냇가",
+    "search_name": "청계천",
+    "type": "하천, 행사장",
+    "address_raw": "서울 종로구 창신동 청계천 일대 (모전교~광동교)",
+    "hint": "서울 종로구",
+    "phone": null,
+    "from": "image",
+    "evidence": "청계천, 책 읽는 맑은 냇가 금,토,일 11:00~18:00",
+    "after_kakao_place_id": null,
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "한사발포차 종각점",
+    "search_name": "한사발포차 종각점",
+    "type": "술집",
+    "address_raw": null,
+    "hint": "서울 종각, 청계천 근처",
+    "phone": null,
+    "from": "image",
+    "evidence": "청계천 근처 추천 가게 ✦한사발포차 종각점",
+    "after_kakao_place_id": null,
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "에이크로리즘 안국카페",
+    "search_name": "에이크로리즘 안국",
+    "type": "카페",
+    "address_raw": null,
+    "hint": "서울 안국, 청계천 근처",
+    "phone": null,
+    "from": "image",
+    "evidence": "청계천 근처 추천 가게 ✦에이크로리즘 안국카페",
+    "after_kakao_place_id": null,
+    "confidence": "medium"
+   }
+  ],
+  "note": "서울 도서관 추천 5(슬라이드), 도서관마다 근처 추천 가게 2곳. 청계천은 야외 독서 행사가 열리는 곳이라 행사장으로 적음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "CgMCR3zrqLG",
+  "missing": [
+   {
+    "name_as_written": "버터풀앤크리멀러스 판교 파미어스몰점",
+    "search_name": "버터풀앤크리멀러스 판교파미어스몰점",
+    "type": "베이커리",
+    "address_raw": "성남시 수정구 창업로 18 파미어스몰 1층 107-1",
+    "hint": "성남시 수정구",
+    "phone": null,
+    "from": "caption",
+    "evidence": "#버터풀앤크리멀러스 #판교 파미어스몰점",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   }
+  ],
+  "note": "예전 카카오 확정에서 못 찾음(none), 폐업 가능성 있음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DIu31SdvtW_",
+  "missing": [],
+  "note": "타크 캡션 주소(대사관로5길 19)와 저장 주소(이태원로42길 28-4)가 다름"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DWdnskCgYpj",
+  "missing": [
+   {
+    "name_as_written": "송화산시도삭면",
+    "search_name": "송화산시도삭면",
+    "type": "음식점",
+    "address_raw": "아차산로30길 33",
+    "hint": "서울",
+    "phone": null,
+    "from": "image",
+    "evidence": "송화산시도삭면 아차산로30길 33",
+    "after_kakao_place_id": "7818113",
+    "confidence": "medium"
+   }
+  ],
+  "note": "슬라이드 36곳 모두 저장됨. 다만 저장된 송화산시도삭면 2호점(아차산로30길 39)은 슬라이드 주소(33)와 다른 지점. 골목집 슬라이드 주소(도림로139가길 11-1)와 저장된 문래골목집(도림로125길 34)이 다름. 대련집 슬라이드 주소(대학로9길 12)는 정돈 주소를 잘못 옮긴 것으로 보임"
+ },
+ {
+  "zone": "_usershare",
+  "code": "Db0Djf4P55Y",
+  "missing": [],
+  "note": "영상 번호 1~5(조일호+호록호록, 대정양곱창, 동래밀면, 종가집돼지국밥, 스시키쿠 회전초밥) 모두 저장 또는 미확정에 있음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DbinyADjwLn",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DeBK0Ofn0uq",
+  "missing": [],
+  "note": "마블 캐릭터 소개, 장소 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DZceT7aCUqg",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcdLda6CkMB",
+  "missing": [],
+  "note": "도시 단위 이동 지도와 해외 사진뿐, 장소 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DeD6UqWx9Jo",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "Da7T85sGYbI",
+  "missing": [],
+  "note": "블로거 소개, 장소 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DbcOi6bkmJl",
+  "missing": [],
+  "note": "슬라이드는 VACA LOUNGE 한 곳, 광안리는 지역 이름"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcIo4ZakaEl",
+  "missing": [],
+  "note": "슬라이드는 bagetti 한 곳, 소금집은 파스트라미 브랜드라 뺌"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DX53uzpn_aX",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DanBFiINdBu",
+  "missing": [
+   {
+    "name_as_written": "이호테우해변",
+    "search_name": "이호테우해변",
+    "type": "해변, 행사장",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "from": "caption",
+    "evidence": "실시간 제주 이호테우해변의 낭만 포차",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   }
+  ],
+  "note": "이호테우해변포차는 26.06.21~26.09.06 기간 한정 포차라 열리는 해변만 적음(위치 태그도 이호테우해변)"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcyUxu2mdaY",
+  "missing": [],
+  "note": "인플루언서 채널 운영 팁, 장소 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DZhN5yGzhyi",
+  "missing": [],
+  "note": "김해 장유는 예전 영업지라 뺌"
+ },
+ {
+  "zone": "_usershare",
+  "code": "Dbk0bhrxjg1",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "Dd9H19oA7Jf",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "Cvi8GC2Abp2",
+  "missing": [
+   {
+    "name_as_written": "우월소곱창 신도림 본점",
+    "search_name": "우월소곱창 신도림본점",
+    "type": "음식점",
+    "address_raw": null,
+    "hint": "신도림",
+    "phone": null,
+    "from": "caption",
+    "evidence": "우월소곱창은 신도림에도 본점이 있으니 꼭 드셔보세요",
+    "after_kakao_place_id": "826560438",
+    "confidence": "medium"
+   }
+  ],
+  "note": "게시물 본문은 마포직영점, 신도림 본점은 함께 추천한 다른 지점"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DavJWxRmRRO",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "CxSKPXspg8G",
+  "missing": [],
+  "note": "위치 태그 동대문역사문화공원역은 길 안내 기준점"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DdgbscPEqby",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DM2szphBYQ-",
+  "missing": [],
+  "note": "빠진 장소 없음. 이미지 주소가 저장 장소와 다름: 굴다리소곱창 청파로 269-1(저장 한강대로 321-1), 5to7 망원로 48(꽃추장과 같은 주소로 적힘)"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DHpyW8Bv3eB",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DUp5l4oD-pU",
+  "missing": [],
+  "note": "캡션의 판교 테크원타워는 가게 주소의 건물이라 적지 않음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DbD9NCgB91k",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DbsDflRMjB5",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcWE1IMBuSa",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcvyAcLTtyU",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DdlL3OuS7Nt",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcM9VZ4BL5E",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DIBcOA_zCRf",
+  "missing": [
+   {
+    "name_as_written": "더 현대",
+    "search_name": "더현대",
+    "type": "백화점(행사장)",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "from": "caption",
+    "evidence": "비틀즈 타코 지금 더 현대에도 팝업 중이래요",
+    "after_kakao_place_id": "925152010",
+    "confidence": "low"
+   }
+  ],
+  "note": "더현대 지점 표기 없음(더현대 서울, 대구 등). 2025-04 팝업이라 지금은 끝났을 수 있음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DSYwiQVkwjY",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "Db-tSlUodpE",
+  "missing": [],
+  "note": "틈새라면 제품 먹방 영상이라 장소 없음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DbSKVJXxP9c",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "Dce_FTujmE3",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DHKb1lpNjLO",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DbAp29PpUm0",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DdgFfMITOHs",
+  "missing": [],
+  "note": "캡션의 페이지날은 같은 자리의 옛 가게라 적지 않음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DBdeFIYPC1p",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DazmHOqTsqS",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcGK6wbmXJg",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "C7lgAUtyeum",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DacMtxOkTze",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DbHY3X3zJxE",
+  "missing": [],
+  "note": "동구리호수공원은 카페 위치 설명(쪽에 있는)이라 적지 않음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DWgDmMsES1v",
+  "missing": [],
+  "note": "캡션의 경주는 분위기 비교라 적지 않음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "Db2hv4UxjMu",
+  "missing": [],
+  "note": "캡션의 명동 불닭오믈렛은 비교로만 말한 곳이라 적지 않음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "Dck6x0zzwW9",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DYmSXXLTtSn",
+  "missing": []
+ },
+ {
+  "zone": "_usershare",
+  "code": "DcsgyNqJyxk",
+  "missing": [],
+  "note": "캡션의 롯데백화점은 길 안내 기준점(옆 골목)이라 적지 않음"
+ },
+ {
+  "zone": "_usershare",
+  "code": "DeiMjCxD3La",
+  "missing": [],
+  "note": "연예인 방송 뉴스라 장소 없음"
+ }
+]

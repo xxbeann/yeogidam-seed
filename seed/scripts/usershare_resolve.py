@@ -18,7 +18,6 @@ from kakaomap_web import search as web_search, detail as web_detail
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / os.environ.get("USERSHARE_ZONE", "_usershare")   # 다른 목록은 USERSHARE_ZONE=_userpartial 처럼 zone 을 바꿔 돌린다
 DATA = ROOT / "data"
-ap = argparse.ArgumentParser(); ap.add_argument("--batch", type=int, default=25); a = ap.parse_args()
 KEY = os.environ.get("KAKAO_REST_API_KEY"); assert KEY, "KAKAO_REST_API_KEY 필요"
 GUARD_M = 500
 CACHE_F = DATA / "kakao_api_cache.json"
@@ -48,7 +47,8 @@ def name_match(query, cand_name):
 def name_variants(k):
     v = [k, re.sub(r"\s*(본점|직영점|\d?호점|[가-힣A-Za-z0-9]+점)$", "", k).strip(), k.replace(" ", "")]
     return [x for x in dict.fromkeys(v) if x]
-def is_food(c): return (c.get("category") or "").startswith("음식점")
+FOOD_ONLY = True   # appstd_resolve.py 는 False 로 바꿔 앱 2.0.0 처럼 장소 유형을 가리지 않고 찾는다(2026-10-19)
+def is_food(c): return not FOOD_ONLY or (c.get("category") or "").startswith("음식점")
 def view(d):
     return {"kakao_place_id": str(d["id"]), "name": d["place_name"], "category": d.get("category_name"), "road_address": d.get("road_address_name") or None,
             "address": d.get("address_name") or None, "latitude": float(d["y"]), "longitude": float(d["x"]), "telephone": d.get("phone") or None, "via": "api"}
@@ -127,7 +127,7 @@ def resolve(p, post):
     W = {}
     for q in [name] + ([f"{name} {(strong + soft)[0]}"] if strong or soft else []):
         for c in web_search(q):
-            if (c.get("category") or "").startswith("음식점") and name_match(name, c["name"]) and c["kakao_place_id"] not in cands: W.setdefault(c["kakao_place_id"], c)
+            if is_food(c) and name_match(name, c["name"]) and c["kakao_place_id"] not in cands: W.setdefault(c["kakao_place_id"], c)
     if tok:
         wa = [k for k, c in W.items() if tok in addr_of(c).replace(" ", "")]
         if len(wa) == 1:
@@ -152,32 +152,34 @@ def load_parsed():
         out[code] = {**out.get(code, {}), **e, "code": code, "media_read_done": True}
     return out
 
-posts = {p["code"]: p for p in json.load(open(DATA / "posts" / "usershare.json"))}
-parsed = load_parsed()
-resolved, review, audit = {}, [], []
-for code, e in parsed.items():
-    if not e.get("relevant") or not e.get("places"): continue
-    rows = []
-    for p in sorted(e["places"], key=lambda x: x.get("order", 0)):
-        if not p.get("search_name"): continue
-        try: r = resolve(p, posts.get(code, {}))
-        except Exception as ex: r = {"picked": None, "method": f"error:{ex}", "auto": False, "candidates": []}
-        r["candidates"] = sorted(r["candidates"], key=lambda c: (not c.get("name_match"), min((c.get("dist_m") or {}).values() or [10**8])))[:8]
-        row = {"order": p.get("order", 0), "name_as_written": p.get("name_as_written"), "search_name": p["search_name"], "address_raw": p.get("address_raw"),
-               "hint": p.get("hint"), "phone": p.get("phone"), "from": p.get("from"), "confidence": p.get("confidence"), **r}
-        rows.append(row)
-        pk = row["picked"]
-        print(("OK  " if row["auto"] else "REV ") + f"{code} {p['search_name']} -> " + (f"{pk['name']} [{row['method']}] {pk.get('road_address') or pk.get('address')}" if pk else f"[{row['method']}] 후보 {len(row['candidates'])}"), flush=True)
-        item = {"code": code, "order": row["order"], "url": f"https://www.instagram.com/p/{code}/", "caption": (posts.get(code, {}).get("caption") or "")[:1500],
-                "location_tag": posts.get(code, {}).get("location"), "place": {k: row[k] for k in ("name_as_written", "search_name", "address_raw", "hint", "phone", "from", "confidence")},
-                "proposed": row["picked"], "method": row["method"], "candidates": row["candidates"], "anchors": row.get("anchors")}
-        (audit if row["auto"] else review).append(item)
-    resolved[code] = rows
-json.dump(_cache, open(CACHE_F, "w"), ensure_ascii=False); addrlib.save_cache()
-json.dump(resolved, open(DATA / "resolved.json", "w"), ensure_ascii=False, indent=1)
-for f in glob.glob(str(DATA / "review_batch_*.json")): os.remove(f)
-for i in range(0, len(review), a.batch):
-    json.dump(review[i:i + a.batch], open(DATA / f"review_batch_{i // a.batch:02d}.json", "w"), ensure_ascii=False, indent=1)
-json.dump(audit, open(DATA / "audit_auto.json", "w"), ensure_ascii=False, indent=1)   # 바로 확정한 것도 감사가 모두 다시 본다(대상이 적어 표본 대신 전수)
-n = sum(len(v) for v in resolved.values()); auto = sum(1 for v in resolved.values() for r in v if r["auto"])
-print(f"게시물 {len(resolved)} / 장소 {n} / 바로 확정 {auto} / 감사 {len(review)} → review_batch {(len(review) + a.batch - 1) // a.batch}개")
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(); ap.add_argument("--batch", type=int, default=25); a = ap.parse_args()
+    posts = {p["code"]: p for p in json.load(open(DATA / "posts" / "usershare.json"))}
+    parsed = load_parsed()
+    resolved, review, audit = {}, [], []
+    for code, e in parsed.items():
+        if not e.get("relevant") or not e.get("places"): continue
+        rows = []
+        for p in sorted(e["places"], key=lambda x: x.get("order", 0)):
+            if not p.get("search_name"): continue
+            try: r = resolve(p, posts.get(code, {}))
+            except Exception as ex: r = {"picked": None, "method": f"error:{ex}", "auto": False, "candidates": []}
+            r["candidates"] = sorted(r["candidates"], key=lambda c: (not c.get("name_match"), min((c.get("dist_m") or {}).values() or [10**8])))[:8]
+            row = {"order": p.get("order", 0), "name_as_written": p.get("name_as_written"), "search_name": p["search_name"], "address_raw": p.get("address_raw"),
+                   "hint": p.get("hint"), "phone": p.get("phone"), "from": p.get("from"), "confidence": p.get("confidence"), **r}
+            rows.append(row)
+            pk = row["picked"]
+            print(("OK  " if row["auto"] else "REV ") + f"{code} {p['search_name']} -> " + (f"{pk['name']} [{row['method']}] {pk.get('road_address') or pk.get('address')}" if pk else f"[{row['method']}] 후보 {len(row['candidates'])}"), flush=True)
+            item = {"code": code, "order": row["order"], "url": f"https://www.instagram.com/p/{code}/", "caption": (posts.get(code, {}).get("caption") or "")[:1500],
+                    "location_tag": posts.get(code, {}).get("location"), "place": {k: row[k] for k in ("name_as_written", "search_name", "address_raw", "hint", "phone", "from", "confidence")},
+                    "proposed": row["picked"], "method": row["method"], "candidates": row["candidates"], "anchors": row.get("anchors")}
+            (audit if row["auto"] else review).append(item)
+        resolved[code] = rows
+    json.dump(_cache, open(CACHE_F, "w"), ensure_ascii=False); addrlib.save_cache()
+    json.dump(resolved, open(DATA / "resolved.json", "w"), ensure_ascii=False, indent=1)
+    for f in glob.glob(str(DATA / "review_batch_*.json")): os.remove(f)
+    for i in range(0, len(review), a.batch):
+        json.dump(review[i:i + a.batch], open(DATA / f"review_batch_{i // a.batch:02d}.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(audit, open(DATA / "audit_auto.json", "w"), ensure_ascii=False, indent=1)   # 바로 확정한 것도 감사가 모두 다시 본다(대상이 적어 표본 대신 전수)
+    n = sum(len(v) for v in resolved.values()); auto = sum(1 for v in resolved.values() for r in v if r["auto"])
+    print(f"게시물 {len(resolved)} / 장소 {n} / 바로 확정 {auto} / 감사 {len(review)} → review_batch {(len(review) + a.batch - 1) // a.batch}개")

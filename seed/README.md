@@ -30,7 +30,8 @@ seed/
 │   ├── bump_seed_pipeline.mjs    배포본 PIPELINE_VERSION 이 오르면 시드 캐시 버전을 따라 올림
 │   ├── addr_distance_check.py    캡션 주소 거리 점검(addrlib.py), review_to_fixes.py 판정을 정정 목록으로, naver_search.py 네이버 검색 API
 │   ├── usershare_*.py            실사용자 공유 실패 게시물 추출(fetch, chunks, frames, resolve, build, zones/_usershare/README.md), USERSHARE_ZONE 으로 다른 목록에도 쓴다
-│   └── userpartial_*.py          실사용자 공유에서 장소를 일부만 찾은 게시물 다시 분석(supabase, compare, build, zones/_userpartial/README.md), kakao_form.py 웹 상세 장소를 검색 API 꼴로
+│   ├── userpartial_*.py          실사용자 공유에서 장소를 일부만 찾은 게시물 다시 분석(supabase, compare, build, zones/_userpartial/README.md), kakao_form.py 웹 상세 장소를 검색 API 꼴로
+│   └── appstd_resolve.py         실사용자 공유 결과에서 앱 2.0.0 기준(장소 유형 제한 없음)으로 빠진 장소를 카카오로 확정(2026-10-19), appstd.py 가 두 조립 스크립트에서 게시물 순서 자리에 끼운다
 └── zones/
     ├── _usershare/               실사용자 공유가 실패한 게시물을 시드 규칙으로 추출한 결과(seed_data.json, excluded.json). 시드 회차가 아니며 data-migration 이 따로 읽는다(2026-10-16)
     ├── _userpartial/             운영 Supabase 가 장소를 일부만 찾은 실사용자 게시물을 시드 규칙으로 다시 분석한 결과(seed_data.json). 시드 회차가 아니며 data-migration 이 따로 읽는다(2026-10-17)

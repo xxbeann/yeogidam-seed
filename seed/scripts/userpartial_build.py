@@ -2,6 +2,7 @@
 게시물마다 kakao_place_ids 에 Supabase 가 찾은 장소와 시드 규칙으로 새로 찾은 장소를 게시물 순서대로 모두 넣는다.
 Supabase 가 찾은 장소는 감사가 틀렸다고 봐도 바꾸지 않고 disputed 에 감사가 고른 장소와 이유를 적는다(사용자가 숫자를 보고 정한다).
 새로 찾은 장소는 new_place_ids, 끝내 못 찾은 가게는 unresolved_places 에 이유(reason_code, reason)와 함께 적는다.
+앱 2.0.0 기준으로 더한 음식점이 아닌 장소(appstd.py, data/appstd_resolved.json 과 data/appstd_decisions*.json)도 게시물 순서 자리에 끼워 넣는다(2026-10-19).
 인스타에서 열리지 않은 게시물은 다시 분석하지 못해 Supabase 장소만 두고 reanalyzed: false 로 적는다.
 입력: supabase_found.tsv, data/compare.json(userpartial_compare.py), data/check_decisions_*.json(감사), data/supabase_places.json, data/resolved.json, data/posts/usershare.json
 쓰는 것: zones/_userpartial/seed_data.json (시드 회차가 아니어서 시드 집계와 Supabase 동기화 스크립트는 읽지 않는다. data-migration 이 따로 읽는다)
@@ -12,6 +13,7 @@ import collections, glob, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kakaomap_web import detail as web_detail
 import kakao_form
+import appstd
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_userpartial"
 DATA = ROOT / "data"
@@ -31,6 +33,7 @@ for f in sorted(glob.glob(str(DATA / "check_decisions_*.json"))):
     for d in json.load(open(f)): decisions[d["key"]] = d
 
 kakao_form.use_cache(DATA / "kakao_api_cache.json")
+adds, add_missed = appstd.load(DATA)   # 앱 2.0.0 기준으로 더한 장소(appstd_resolve.py, 2026-10-19)
 api_form = kakao_form.api_form
 def media_file(code):
     d = ROOT / "media" / code
@@ -86,6 +89,12 @@ for code, sbids in SB.items():
     entries.sort(key=lambda e: e[0])
     ids = list(dict.fromkeys(e[1] for e in entries))
     new_ids = [pid for pid in dict.fromkeys(e[1] for e in entries if e[2] == "new") if pid not in sbids]
+    for x in adds.get(code, []):
+        if x["kakao_place_id"] not in places and x["candidate"]: places[x["kakao_place_id"]] = api_form({**appstd.view(x), "source_address": x["address_raw"], "thumbnail_file": media_file(code)})
+        src_addr.setdefault(x["kakao_place_id"], x["address_raw"])
+    ids = appstd.insert(ids, adds.get(code, []))
+    new_ids = [pid for pid in ids if pid not in sbids and (pid in new_ids or any(x["kakao_place_id"] == pid for x in adds.get(code, [])))]
+    unresolved += add_missed.get(code, [])
     for pid in ids:
         if pid not in places: places[pid] = place_detail(code, pid, src_addr.get(pid))
     for pid in new_ids:

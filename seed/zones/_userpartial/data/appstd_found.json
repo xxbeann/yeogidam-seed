@@ -1,0 +1,416 @@
+[
+ {
+  "zone": "_userpartial",
+  "code": "Db21BKhBUCu",
+  "missing": [
+   {
+    "name_as_written": "오토포토",
+    "search_name": "오토포토",
+    "type": "포토부스",
+    "address_raw": null,
+    "hint": "서촌",
+    "phone": null,
+    "from": "caption",
+    "evidence": "📍오토포토 @autofoto_official",
+    "after_kakao_place_id": "817239283",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "ofr",
+    "search_name": "ofr",
+    "type": "서점(편집숍)",
+    "address_raw": null,
+    "hint": "서촌",
+    "phone": null,
+    "from": "video",
+    "evidence": "번외로 시간되면 ofr 미라벨은 꼭 들러봐!",
+    "after_kakao_place_id": "2027326801",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "미라벨",
+    "search_name": "미라벨",
+    "type": "소품샵",
+    "address_raw": null,
+    "hint": "서촌",
+    "phone": null,
+    "from": "video",
+    "evidence": "번외로 시간되면 ofr 미라벨은 꼭 들러봐!",
+    "after_kakao_place_id": "2027326801",
+    "confidence": "medium"
+   }
+  ],
+  "note": "영상 자막에서 오토포토와 오토마티코(사진관)가 따로 나오고, 끝에 '번외로 시간되면 ofr 미라벨은 꼭 들러봐!'와 '라이프 스타일 편집 소품숍들'로 두 가게를 권함"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "Dc_VFG3TUTy",
+  "missing": [
+   {
+    "name_as_written": "통큰게장",
+    "search_name": "통큰게장",
+    "type": "음식점",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "from": "caption",
+    "evidence": "저번에 추천한 통큰게장 가시고",
+    "after_kakao_place_id": "1487839963",
+    "confidence": "medium"
+   }
+  ],
+  "note": "통큰게장은 '모두 간장게장을 좋아하면 저번에 추천한 통큰게장 가시고'로 다른 경우에 가라고 권한 가게이고 지역 단서가 없음(영상 자막 '인천공항 근처 게장맛집 (2)'의 (1)편 가게로 보이나 원문에 지역이 없어 hint 를 비움)"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DWyAnDLgec8",
+  "missing": [],
+  "note": "커피창고는 에그타르트 비교로만 나옴"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DRjkcdJkg4C",
+  "missing": [
+   {
+    "name_as_written": "도림",
+    "search_name": "도림",
+    "type": "음식점(중식)",
+    "address_raw": "서울 중구 을지로 30 메인타워 37F",
+    "hint": "중구",
+    "phone": null,
+    "from": "image",
+    "evidence": "도림 서울 중구 을지로 30 메인타워 37F",
+    "after_kakao_place_id": "27025622",
+    "confidence": "high"
+   }
+  ],
+  "note": "current 의 도림(21344837)은 롯데호텔부산 지점인데 이미지 칸의 도림은 서울 을지로 30 메인타워 37층이라 서울 지점을 따로 적음. 나머지 39곳은 이미지 주소와 current 주소가 맞음"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "Dbet3yRBiW2",
+  "missing": []
+ },
+ {
+  "zone": "_userpartial",
+  "code": "CwY5O4FM3Cn",
+  "missing": [],
+  "note": "이미지 9곳이 모두 current 에 있음(홍박사생고기는 같은 주소의 금토한우)"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "Db7gE49k8Cu",
+  "missing": []
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DdhAD7UGII-",
+  "missing": [],
+  "note": "이미지 7곳이 모두 current 에 있음(호치원 숯불구이 판교본점은 같은 주소의 호지원)"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DcS83WgpYoP",
+  "missing": [],
+  "note": "영상도 데이릿, 옥탑방 야옹이, 모노카의 다락방, 컴컴 네 곳뿐"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DcF4Wj7zQQW",
+  "missing": [
+   {
+    "name_as_written": "볼트나인 PC카페",
+    "search_name": "볼트나인 PC카페",
+    "type": "PC방",
+    "address_raw": "전남광주 북구 우치로100번길 41",
+    "hint": "광주 북구",
+    "phone": null,
+    "from": "caption",
+    "evidence": "🏡 볼트나인 PC카페 / 전남광주 북구 우치로100번길 41",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "북구청용봉천 공영주차장",
+    "search_name": "북구청용봉천 공영주차장",
+    "type": "주차장",
+    "address_raw": null,
+    "hint": "광주 북구",
+    "phone": null,
+    "from": "caption",
+    "evidence": "🚗 북구청용봉천 공영주차장 · 미스머리방 노상 공영주차장",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "미스머리방 노상 공영주차장",
+    "search_name": "미스머리방 노상공영주차장",
+    "type": "주차장",
+    "address_raw": null,
+    "hint": "광주 북구",
+    "phone": null,
+    "from": "caption",
+    "evidence": "미스머리방 노상 공영주차장 · 효죽 공영주차장 이용",
+    "after_kakao_place_id": null,
+    "confidence": "medium"
+   }
+  ],
+  "note": "본체 PC방이 빠지고 주차장(효죽)만 저장돼 있음. 질러노래방은 길 안내 기준점, 고피자는 파는 브랜드라 뺌"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DcijQSCxvJn",
+  "missing": [
+   {
+    "name_as_written": "군자동 주민센터/도서관",
+    "search_name": "군자동주민센터",
+    "type": "도서관, 주민센터",
+    "address_raw": null,
+    "hint": "군자동",
+    "phone": null,
+    "from": "caption",
+    "evidence": "📍군자동 주민센터/도서관 연필 바로 맞은 편",
+    "after_kakao_place_id": "1107844606",
+    "confidence": "high"
+   }
+  ],
+  "note": "영상 간판에 주민센터와 도서관이 한 건물로 나옴, 카카오에 도서관이 따로 있으면 도서관이 더 맞음"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DedubjHk7Le",
+  "missing": [],
+  "note": "슬라이드 10곳 모두 해외(파리, 빈, 런던, 밀라노, 바르셀로나, 도쿄, 싱가포르, 마라케시, 리마, 호바트). 저장된 루체(구미)와 오데뜨과자점(창원)은 Bar Luce(밀라노)와 Odette(싱가포르)를 국내 동명 가게에 잘못 붙인 것이라 빼야 함"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "Ctqhn8qS5yh",
+  "missing": [],
+  "note": "슬라이드 9곳이 저장 8곳과 미확정 일로이로 맞음. 판교 도서관은 길 안내 기준점"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DcfFuqCAWTK",
+  "missing": []
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DZpgLgWiV9-",
+  "missing": [
+   {
+    "name_as_written": "해방촌신흥시장",
+    "search_name": "해방촌신흥시장",
+    "type": "시장",
+    "address_raw": null,
+    "hint": "서울 용산구 해방촌",
+    "phone": null,
+    "from": "location_tag",
+    "evidence": "위치 태그 해방촌신흥시장, #신흥시장맛집",
+    "after_kakao_place_id": "2087065941",
+    "confidence": "low"
+   }
+  ],
+  "note": "맛집 7곳은 모두 저장됨. 신흥시장은 위치 태그와 해시태그에만 나와 지역 표시일 수 있음"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "Degg1dYsQ0g",
+  "missing": [
+   {
+    "name_as_written": "미쁘동 연남본점",
+    "search_name": "미쁘동 연남본점",
+    "type": "음식점",
+    "address_raw": "서울 마포구 동교로38길 33-21 2층",
+    "hint": "연남동",
+    "phone": null,
+    "from": "caption",
+    "evidence": "✅미쁘동 연남본점 서울 마포구 동교로38길 33-21 2층",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   }
+  ],
+  "note": "저장된 미쁘동 연남2호점(동교로38길 33-20)은 캡션의 연남본점(33-21)과 다른 지점, 영상에 미쁘동 2F since 2019 현수막"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DclARIyvcpA",
+  "missing": [
+   {
+    "name_as_written": "석촌호수",
+    "search_name": "석촌호수",
+    "type": "호수공원",
+    "address_raw": null,
+    "hint": "잠실",
+    "phone": null,
+    "from": "video",
+    "evidence": "18:55 석촌호수 산책하며 거위 먹이도 주고",
+    "after_kakao_place_id": "156479135",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "서령",
+    "search_name": "서령",
+    "type": "음식점(평양냉면)",
+    "address_raw": null,
+    "hint": "잠실",
+    "phone": null,
+    "from": "video",
+    "evidence": "20:11 평양냉면 한 그릇씩 뚝딱 [📍서령]",
+    "after_kakao_place_id": "156479135",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "롯데월드몰",
+    "search_name": "롯데월드몰",
+    "type": "쇼핑몰",
+    "address_raw": null,
+    "hint": "잠실",
+    "phone": null,
+    "from": "caption",
+    "evidence": "더우니까 마무리는 롯데월드몰 구경",
+    "after_kakao_place_id": "156479135",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "한정선",
+    "search_name": "한정선",
+    "type": "음식점",
+    "address_raw": null,
+    "hint": "잠실",
+    "phone": null,
+    "from": "video",
+    "evidence": "21:03 마무리는 한정선 신상 먹기",
+    "after_kakao_place_id": "156479135",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "송파여성문화회관",
+    "search_name": "송파여성문화회관 주차장",
+    "type": "주차장",
+    "address_raw": null,
+    "hint": "잠실",
+    "phone": null,
+    "from": "caption",
+    "evidence": "주차는 📍송파여성문화회관 추천드립니다",
+    "after_kakao_place_id": "156479135",
+    "confidence": "high"
+   }
+  ],
+  "note": "서령, 한정선은 지점 표기 없음. 한정선 프레임에 에비뉴엘, 면세점 안내판이 보여 롯데월드몰 안으로 보임"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DcStv5kmr8r",
+  "missing": []
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DcOGjGsoNnw",
+  "missing": []
+ },
+ {
+  "zone": "_userpartial",
+  "code": "Dd4AqRuJP_n",
+  "missing": []
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DcA8VmzEQ1s",
+  "missing": []
+ },
+ {
+  "zone": "_userpartial",
+  "code": "Ddd7_e1BYVH",
+  "missing": [
+   {
+    "name_as_written": "탄천",
+    "search_name": "탄천",
+    "type": "하천 산책로",
+    "address_raw": null,
+    "hint": "정자동",
+    "phone": null,
+    "from": "caption",
+    "evidence": "커피 들고 탄천 산책으로 마무리",
+    "after_kakao_place_id": "1610996112",
+    "confidence": "medium"
+   }
+  ],
+  "note": "탄천은 여러 시군을 지나는 하천이라 정자동 구간으로 확정 필요. 마지막 프레임 광화문은 다음 편 예고라 적지 않음"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DeRGDAxPlUg",
+  "missing": [
+   {
+    "name_as_written": "롯데백화점 잠실점",
+    "search_name": "롯데백화점 잠실점",
+    "type": "백화점(행사장)",
+    "address_raw": null,
+    "hint": "잠실",
+    "phone": null,
+    "from": "caption",
+    "evidence": "롯데백화점 잠실점 B1F, #떡지순례 팝업",
+    "after_kakao_place_id": "26432196",
+    "confidence": "high"
+   }
+  ],
+  "note": "떡 브랜드 7곳은 팝업 입점 브랜드의 상품 소개라 적지 않음. 저장된 베테랑칼국수는 원문에 없는 이름(백화점 줄에서 잡힌 것으로 보임)"
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DeVVoZRFN6X",
+  "missing": [
+   {
+    "name_as_written": "롯데월드몰",
+    "search_name": "롯데월드몰",
+    "type": "쇼핑몰(행사장)",
+    "address_raw": "서울 송파구 올림픽로 300, 롯데월드몰 B1",
+    "hint": "잠실",
+    "phone": null,
+    "from": "caption",
+    "evidence": "🍓#구름도원 잠실 롯데월드몰 팝업",
+    "after_kakao_place_id": null,
+    "confidence": "high"
+   }
+  ]
+ },
+ {
+  "zone": "_userpartial",
+  "code": "Cc685Fvrxia",
+  "missing": []
+ },
+ {
+  "zone": "_userpartial",
+  "code": "DMKOXM8RM8c",
+  "missing": []
+ },
+ {
+  "zone": "_userpartial",
+  "code": "CLlr9DwlWdk",
+  "missing": []
+ },
+ {
+  "zone": "_userpartial",
+  "code": "Da69eLYk4mP",
+  "missing": []
+ },
+ {
+  "zone": "_userpartial",
+  "code": "Ddin_vqE5VE",
+  "missing": [
+   {
+    "name_as_written": "오롯이",
+    "search_name": "오롯이",
+    "type": "디저트",
+    "address_raw": null,
+    "hint": "강원 강릉시",
+    "phone": null,
+    "from": "caption",
+    "evidence": "❻ 오롯이, 강원 강릉시",
+    "after_kakao_place_id": "13250744",
+    "confidence": "high"
+   }
+  ],
+  "note": "저장된 오롯이(459267599)는 경북 김천시라 캡션의 강원 강릉시와 다른 곳. 나머지 37곳은 저장 장소와 지역이 맞음(위크리브, 미엘케이커리는 캡션에 두 번 나옴)"
+ }
+]
