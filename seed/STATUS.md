@@ -1,4 +1,4 @@
-# 시드 현황 (2026-10-15 기준, scripts/status.py 가 생성)
+# 시드 현황 (2026-10-19 기준, scripts/status.py 가 생성)
 
 zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든다. 숫자는 로컬 산출물(accounts.csv, rounds/*/seed_data.json) 기준이며 운영 DB 검증은 RUNBOOK 의 SQL 로 한다.
 
@@ -7,8 +7,8 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 | gunja | 서울 군자역 | archived | keyword | 0 | 0 | 0 | 110 | 160 | 1 | 2026-09-02 | 2026-09-02 |  |
 | gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8489 | 4046 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 (지남) |
 | busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2566 | 3701 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 (지남) |
-| seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2178 | 1562 | 1 | 2026-10-07 | 2026-10-07 | 2026-10-14 (지남) |
-| **합계** | | | | 365 | 59 | 306 | 13,343 | 9,431 (zone 간 중복 제거) | | | | |
+| seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2179 | 1572 | 2 | 2026-10-19 | 2026-10-19 | 2026-10-26 |
+| **합계** | | | | 365 | 59 | 306 | 13,344 | 9,441 (zone 간 중복 제거) | | | | |
 
 꺼 둔 시드 릴스(운영 DB 에서 분석 결과 cacheable = false, seed_data.json 에는 없음): busan 37, gwangju 109, seoul 4. 목록과 이유는 zones/_review/DISABLED_REELS.md.
 
@@ -45,8 +45,8 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 
 | 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
 |---|---|---|---|---|---|
-| 01-shared-1 | 서울 1차: 실사용자 공유 이력이 가장 많은 8개 계정 백필(12개월) | 2026-10-07 | 2026-10-07 | 2,178 | 1,562 |
-| 02-yeogidamm-promo | 서울 2차: 여기담 공식 계정(@yeogidamm) 홍보 게시물 1개(성시경 먹을텐데 서울 맛집 10곳) | 2026-10-19 | 2026-10-19 | 1 | 10 |
+| 01-shared-1 | 서울 1차: 실사용자 공유 이력이 가장 많은 8개 계정 백필(12개월) | 2026-10-07 | 2026-10-07 | 2,178 | 1,564 |
+| 02-yeogidamm-promo | 서울 2차: 여기담 공식 계정(@yeogidamm)이 올린 홍보 게시물 1개(성시경 먹을텐데 서울 맛집 10곳) | 2026-10-19 | 2026-10-19 | 1 | 10 |
 
 계정: tier A 4/52, tier B 2/19, tier C 2/22, tier D 0/37 (적재완료/전체). 목록은 zones/seoul/accounts.csv, 회차 기록은 collection-log.md.
 
@@ -123,7 +123,7 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 - [ ] (컷오버 전, FE) 안드로이드와 iOS 실제 기기에서 .webp 썸네일이 뜨는지 확인한다. 이관이 처음부터 .webp 키를 넣으므로 컷오버 전에 끝내야 한다. infra 는 안드로이드의 React Native 기본 Image 에 Fresco WebP 모듈이 필요할 수 있다고 봤다.
 - [ ] (BE) Spring 이 새로 만드는 썸네일(카카오 장소 사진, 게시물 표지)도 WebP 로 만든다. JDK ImageIO 에는 WebP 인코더가 없어서 운영 서버(arm64, t4g)에서 도는 libwebp 라이브러리가 필요하고, 라이브러리를 붙이기 전까지는 컷오버 뒤에 새로 생기는 썸네일이 .jpg 라서 두 형식이 섞인다. ImageIO 는 WebP 와 AVIF 를 읽지도 못해서 지금도 원본이 그런 형식으로 오면 줄이지 않고 그대로 저장한다. WebP 원본이면 카카오 사진의 긴 변 400px 검사도 건너뛰고(infra 확인), 썸네일 다운로드 요청의 Accept 에 image/avif 가 들어 있어 AVIF 로 받을 수도 있다(api-migration 확인). 두 문제를 컷오버 전에 고칠지는 사용자가 정한다.
 - [ ] (나중에) 옛 .jpg 를 지운다면 먼저 `Backend/src/main/resources/data-onboarding.sql` 의 .jpg 키 6개(게시물 표지 1개, 장소 5개)를 .webp 로 바꾼다. 공용 버킷(techcourse-project-2026)이라 수명 주기 규칙은 쓰지 않고 운영 서버의 ec2-project 역할로 지운다. 사람 IAM 계정에는 지울 권한이 없다(infra 확인).
-- [x] 실사용자 공유가 실패한 게시물 115개(data-migration 목록, 시드 계정과 시드 shortcode 제외, 게시물마다 마지막 공유 기준)를 시드 규칙으로 추출해 `zones/_usershare/seed_data.json` 에 두었다(2026-10-16, 사용자 결정). 성공 77, 제외 38(먹고 마시는 가게 없음 19, 인스타에서 열리지 않음 17, 카카오 확정 못 함 2), 장소 350곳이다(2026-10-17 사용자 결정으로 카카오 분류가 음식점이 아닌 떡집 4곳과 조일호를 더함). data-migration 이 시드처럼 SEEDED, extraction_version 0 으로 옮기고 공유한 사용자의 공유를 성공으로 바꾼다. 운영 Supabase 에는 쓰지 않았다(`zones/_usershare/README.md`).
+- [x] 실사용자 공유가 실패한 게시물 115개(data-migration 목록, 시드 계정과 시드 shortcode 제외, 게시물마다 마지막 공유 기준)를 시드 규칙으로 추출해 `zones/_usershare/seed_data.json` 에 두었다(2026-10-16, 사용자 결정). 성공 77, 제외 38(먹고 마시는 가게 없음 19, 인스타에서 열리지 않음 17, 카카오 확정 못 함 2), 장소 350곳이다(2026-10-17 사용자 결정으로 카카오 분류가 음식점이 아닌 떡집 4곳과 조일호를 더함). data-migration 이 시드처럼 SEEDED, extraction_version 0 으로 옮기고 공유한 사용자의 공유를 성공으로 바꾼다. 운영 Supabase 에는 쓰지 않았다(`zones/_usershare/README.md`). 2026-10-19 에 data-migration 이 넘긴 실패 게시물 3개(1.1.x 분석이 음식점만 받아 실패한 국내 장소 게시물)를 사용자 결정으로 카카오 분류와 상관없이 더해 대상 118개, 성공 80, 장소 354곳이 됐다(샤또드설곡, 갤러리아백화점 WEST점과 EAST점, 더마구).
 - [x] 실사용자 공유에서 운영 Supabase 가 장소를 일부만 찾은 게시물 35개(data-migration 목록)를 시드 규칙으로 다시 분석해 `zones/_userpartial/seed_data.json` 에 두었다(2026-10-17, 사용자 결정 5-1). 29개를 다시 분석해 새 장소 40곳(게시물 18개)을 찾았고, 끝내 못 찾은 가게 10곳은 이유와 함께 적었으며, 인스타에서 열리지 않은 6개는 Supabase 장소만 두었다. Supabase 장소 199곳은 모두 남기되 감사가 시드 규칙으로 틀렸다고 본 19곳은 disputed 에 따로 적었다(`zones/_userpartial/README.md`).
 - [x] 실사용자 공유 재분석 결과(`_usershare`, `_userpartial`)를 운영 Supabase 에도 반영해 운영 RDS 와 같게 맞췄다(2026-10-17 13:32 UTC, 사용자 결정으로 CLAUDE.md 의 실사용자 행 규칙에 대한 예외다). data-migration 이 운영 RDS 보정 뒤 만든 차이 목록(`data-migration/work/supabase_sync/20261017T132433Z`, 회원 id 가 있어 work/ 밖으로 옮기지 않는다)을 `scripts/supabase_sync_rds.mjs` 로 썼다. 공유 144개를 완료로 바꾸고, 보관 407개, 연결 678개, 장소 304곳을 넣고, 옛 윤숲 보관 15개를 후르츠산도점으로 정리하고, 대표 사진이 빈 공유 2개에 S3 표지를 넣었다. 쓴 뒤 검증에서 빠지거나 다른 행은 0이었다.
 - [ ] 컷오버 뒤 새 회차는 RUNBOOK 6번(Supabase 적재)을 RDS 적재로 바꾼다. data-migration 의 시드 내보내기와 변환 단계를 다시 쓸 계획이다.

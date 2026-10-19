@@ -32946,5 +32946,159 @@
     }
    ]
   }
+ ],
+ "Denqto7j5ia": [
+  {
+   "order": 0,
+   "name_as_written": "샤또드설곡",
+   "search_name": "샤또드설곡",
+   "address_raw": "경기도 가평군 설악면 봉미산안길 212-9",
+   "hint": "가평",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.6168434242275,
+     "lng": 127.540432012217
+    }
+   ],
+   "picked": null,
+   "method": "manual_nonfood_1019",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1325731650",
+     "name": "샤또드설곡",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "경기 가평군 설악면 봉미산안길 212-9",
+     "address": "경기 가평군 설악면 설곡리 72-4",
+     "latitude": 37.6168460764046,
+     "longitude": 127.540423423272,
+     "telephone": "010-7237-7687",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    }
+   ]
+  }
+ ],
+ "DeqR2zfk8YA": [
+  {
+   "order": 0,
+   "name_as_written": "갤러리아명품관 서관",
+   "search_name": "갤러리아명품관 서관",
+   "address_raw": "서울 강남구 압구정로 343",
+   "hint": "압구정",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5284754434309,
+     "lng": 127.040052671773
+    }
+   ],
+   "picked": null,
+   "method": "manual_nonfood_1019",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "11268763",
+     "name": "갤러리아백화점 WEST점",
+     "category": "가정,생활 > 백화점 > 갤러리아백화점",
+     "road_address": "서울 강남구 압구정로 343",
+     "address": "서울 강남구 압구정동 494",
+     "latitude": 37.52842774945761,
+     "longitude": 127.04014394421372,
+     "telephone": "1544-6600",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 10
+     }
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "갤러리아명품관 동관",
+   "search_name": "갤러리아명품관 동관",
+   "address_raw": "서울 강남구 압구정로 407",
+   "hint": "압구정",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.527918187812,
+     "lng": 127.041831709947
+    }
+   ],
+   "picked": null,
+   "method": "manual_nonfood_1019",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "9766149",
+     "name": "갤러리아백화점 EAST점",
+     "category": "가정,생활 > 백화점 > 갤러리아백화점",
+     "road_address": "서울 강남구 압구정로 407",
+     "address": "서울 강남구 압구정동 515",
+     "latitude": 37.52797664522159,
+     "longitude": 127.0418814074669,
+     "telephone": "1544-6600",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 8
+     }
+    }
+   ]
+  }
+ ],
+ "DeL4UWQElS9": [
+  {
+   "order": 0,
+   "name_as_written": "더마구",
+   "search_name": "더마구",
+   "address_raw": "경기도 양평군 서종면 사랑제길 11-107",
+   "hint": "양평",
+   "phone": "031-774-1000",
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5959988259895,
+     "lng": 127.358338904761
+    }
+   ],
+   "picked": null,
+   "method": "manual_nonfood_1019",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "119541048",
+     "name": "더마구",
+     "category": "문화,예술 > 문화시설",
+     "road_address": "경기 양평군 서종면 사랑제길 11-107",
+     "address": "경기 양평군 서종면 문호리 244-1",
+     "latitude": 37.595773542574705,
+     "longitude": 127.3577272675968,
+     "telephone": "0503-7153-2453",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 59
+     }
+    }
+   ]
+  }
  ]
 }
