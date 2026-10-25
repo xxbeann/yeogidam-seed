@@ -19,7 +19,7 @@ J
 
 ## 1. 채집 (크롬 확장, 로그인된 인스타 세션)
 
-인스타 페이지에 XHR 인터셉터를 심고 `history.pushState('/<계정>/')`와 popstate 로 SPA 안에서 프로필로 이동하면 `PolarisProfilePostsQuery` 요청 본문이 잡힌다(doc_id 는 바뀐다. 2026-10-07 에는 28542612348729311). 본문 variables 에서 `username`, `data.count`(33), `after` 만 바꿔 같은 헤더로 재전송하고, 응답 앞머리의 고정 게시물(최대 3개)은 날짜 판정에서 뺀다. 숨은 탭에서는 페이지 안 백그라운드 루프가 크게 느려지므로 javascript_tool 한 번에 15~20페이지씩 await 로 돌린다(45초 제한). 결과는 계정 단위로 모아 기한 컷과 중복 제거를 한 뒤 Blob 으로 내려받는다(요령은 메모리 instagram-feed-harvest). 백필 계정은 12개월, 갱신 계정은 accounts.csv 의 collected_at 이후. 공유 이력 계정 후보는 `scripts/shared_authors.py`로 운영 DB 에서 뽑는다.
+인스타 페이지에 XHR 인터셉터를 심고 `history.pushState('/<계정>/')`와 popstate 로 SPA 안에서 프로필로 이동하면 `PolarisProfilePostsQuery` 요청 본문이 잡힌다(doc_id 는 바뀐다. 2026-10-07 에는 28542612348729311). 본문 variables 에서 `username`, `data.count`(33), `after` 만 바꿔 같은 헤더로 재전송하고, 응답 앞머리의 고정 게시물(최대 3개)은 날짜 판정에서 뺀다. 숨은 탭에서는 페이지 안 백그라운드 루프가 크게 느려지므로 javascript_tool 한 번에 15~20페이지씩 await 로 돌린다(45초 제한). 결과는 계정 단위로 모아 기한 컷과 중복 제거를 한 뒤 Blob 으로 내려받는다(요령은 메모리 instagram-feed-harvest). 백필 계정은 12개월, 갱신 계정은 accounts.csv 의 collected_at 이후. 공유 이력 계정 후보는 `scripts/shared_authors.py`로 뽑았는데, 출시 전 Supabase 에 남은 2026-10-19 까지의 공유만 읽고 Supabase 가 멈추면(2026-11-10 Free 전환 뒤) 돌지 않는다. 출시 뒤 공유 이력은 운영 RDS 에 있다.
 
 ## 2. 청크 만들기 → 캡션 파싱 (Sonnet 5 서브에이전트, 청크 10~13개씩)
 
@@ -79,11 +79,11 @@ python3 scripts/mark_reviewed.py --zone $Z --round $R         # 검토 완료 ID
 
 ## 6. 적재 (출시 뒤, 2026-10-19 부터)
 
-2026-10-19 에 1.1.x 앱을 막고 Supabase 저장 함수를 내렸고, data-migration 의 마지막 Supabase 내보내기(07:02 UTC)도 끝났다. 그래서 시드를 고치거나 새 회차를 넣을 때 Supabase 는 읽지도 쓰지도 않고, 시드 파일을 운영 RDS 와 S3 에만 맞춘다(사용자 지시, data-migration 이 전함).
+2026-10-19 에 1.1.x 앱을 막고 Supabase 저장 함수를 내렸고, data-migration 의 마지막 Supabase 내보내기(07:02 UTC)도 끝났다. 그래서 시드를 고치거나 새 회차를 넣을 때 Supabase 는 읽지도 쓰지도 않고, 시드 파일을 운영 RDS 와 S3 에만 맞춘다(사용자 지시, data-migration 이 전함). 2026-10-25 에 사용자가 Supabase Storage 의 place-thumbnails 버킷을 지웠고, 2026-11-10 에 Free 플랜으로 내리면 7일 동안 활동이 적은 프로젝트가 자동으로 멈춰 Supabase 를 읽거나 쓰는 스크립트는 모두 실패한다(api-migration 이 전함).
 
 1. seed-data 가 시드를 고치거나 새 회차를 만들어 커밋하고 올린 뒤, 커밋 번호와 바뀐 게시물과 장소를 data-migration 에 알린다. 새 회차는 커밋하는 날 `round.json` 의 `loaded_at` 에 그 날짜를 넣는다.
 2. data-migration 이 새 장소의 카카오 사진과 필요한 게시물 표지를 받아 S3(`yeogidam/prod/place-thumbnails/{카카오ID}.webp`, `yeogidam/prod/instagram-thumbnails/{shortcode}.webp`)에 올린다.
-3. data-migration 이 마지막 내보내기를 기준으로 시드만 새로 읽는 보충 실행(final=1)으로 운영 RDS 에 넣고, 검증 33개를 본 뒤 결과를 알린다.
+3. data-migration 이 마지막 내보내기(`--supabase-from 20261019T070246Z`)를 기준으로 시드만 새로 읽는 보충 실행(final=1)으로 운영 RDS 에 넣고, 검증 33개를 본 뒤 결과를 알린다. 보충 실행은 Supabase 를 읽지 않아서 Supabase 가 멈춘 뒤에도 돌아간다.
 4. 실사용자 결과(`zones/_usershare`, `zones/_userpartial`)처럼 회원 보관함이 바뀌는 변경은 사용자가 확인한 뒤 넣는다.
 
 이제 하지 않는 일은 Supabase 시드 캐시 적재(`seed_loader_v10.mjs`), Supabase 장소 사진 주소 넣기(`set_place_thumbs_s3.mjs`, `fill_place_thumbs.mjs`), Supabase 시드 행 맞추기(`db_seed_diff.mjs` 부터 `add_place_links.mjs` 까지), 배포본 버전에 맞춘 시드 캐시 올리기(`bump_seed_pipeline.mjs`), data-migration 의 내보내기 시작과 끝 알림이다.
