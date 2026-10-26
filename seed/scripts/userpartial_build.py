@@ -7,6 +7,7 @@ Supabase 가 찾은 장소는 감사가 틀렸다고 봐도 바꾸지 않고 dis
 입력: supabase_found.tsv, data/compare.json(userpartial_compare.py), data/check_decisions_*.json(감사), data/supabase_places.json, data/resolved.json, data/posts/usershare.json
 쓰는 것: zones/_userpartial/seed_data.json (시드 회차가 아니어서 시드 집계와 Supabase 동기화 스크립트는 읽지 않는다. data-migration 이 따로 읽는다)
 KAKAO_REST_API_KEY 가 있으면 카카오맵 웹에서 온 장소(지번에 시도가 없고 도로명에 층이 붙음)를 검색 API 꼴로 맞춘다(kakao_form.py).
+사용자가 빼기로 한 Supabase 장소(data/remove_decisions.json, 2026-10-26)는 kakao_place_ids 에서 빼고 removed_place_ids 에 적는다. data-migration 이 게시물 연결과 회원 보관함에서도 뺀다.
 사용 (seed/ 에서): KAKAO_REST_API_KEY=... python3 scripts/userpartial_build.py
 """
 import collections, glob, json, pathlib, sys
@@ -31,6 +32,7 @@ posts = {p["code"]: p for p in json.load(open(DATA / "posts" / "usershare.json")
 decisions = {}
 for f in sorted(glob.glob(str(DATA / "check_decisions_*.json"))):
     for d in json.load(open(f)): decisions[d["key"]] = d
+REMOVE = {(d["code"], str(d["kakao_place_id"])): d for d in json.load(open(DATA / "remove_decisions.json"))} if (DATA / "remove_decisions.json").exists() else {}
 
 kakao_form.use_cache(DATA / "kakao_api_cache.json")
 adds, add_missed = appstd.load(DATA)   # 앱 2.0.0 기준으로 더한 장소(appstd_resolve.py, 2026-10-19)
@@ -95,6 +97,10 @@ for code, sbids in SB.items():
     ids = appstd.insert(ids, adds.get(code, []))
     new_ids = [pid for pid in ids if pid not in sbids and (pid in new_ids or any(x["kakao_place_id"] == pid for x in adds.get(code, [])))]
     unresolved += add_missed.get(code, [])
+    removed = [pid for pid in ids if (code, pid) in REMOVE]   # 사용자가 빼기로 한 장소(2026-10-26)
+    ids = [pid for pid in ids if (code, pid) not in REMOVE]
+    for x in disputed:
+        if (code, str(x["supabase_place_id"])) in REMOVE: x["removed"] = REMOVE[(code, str(x["supabase_place_id"]))]["decided"]
     for pid in ids:
         if pid not in places: places[pid] = place_detail(code, pid, src_addr.get(pid))
     for pid in new_ids:
@@ -104,7 +110,7 @@ for code, sbids in SB.items():
     reels.append({"shortcode": code, "canonical_url": f"https://www.instagram.com/{'reel' if mt == 2 else 'p'}/{code}/", "author_username": post.get("handle"),
                   "description": post.get("caption"), "thumbnail_file": media_file(code), "kakao_place_ids": ids, "supabase_place_ids": sbids, "new_place_ids": new_ids,
                   "unresolved_places": unresolved, "disputed": disputed, "taken_at": post.get("taken_at"), "media_type": mt,
-                  "reanalyzed": cmp["reanalyzed"], "also_failed_attempt": code in ALSO_FAILED})
+                  "reanalyzed": cmp["reanalyzed"], "also_failed_attempt": code in ALSO_FAILED, **({"removed_place_ids": removed} if removed else {})})
 out = {"seed_user_id": None, "zone": "_userpartial", "round": "2026-10-17",
        "note": "운영 Supabase 가 장소를 일부만 찾은 실사용자 게시물을 시드 규칙으로 다시 분석한 결과. kakao_place_ids 는 Supabase 가 찾은 장소와 새로 찾은 장소(new_place_ids)를 게시물 순서대로 모두 담는다. 시드 회차가 아니며 data-migration 이 따로 읽는다.",
        "places": list(places.values()), "reels": reels}

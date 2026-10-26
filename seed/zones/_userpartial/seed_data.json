@@ -905,18 +905,6 @@
    "thumbnail_file": "media/DRjkcdJkg4C/slide_00.jpg"
   },
   {
-   "kakao_place_id": "21344837",
-   "name": "롯데호텔부산 도림",
-   "category": "음식점 > 중식 > 중국요리",
-   "road_address": "부산 부산진구 가야대로 772",
-   "address": "부산 부산진구 부전동 503-15",
-   "latitude": 35.156791362814,
-   "longitude": 129.05641460694,
-   "telephone": "051-810-6340",
-   "source_address": null,
-   "thumbnail_file": "media/DRjkcdJkg4C/slide_00.jpg"
-  },
-  {
    "kakao_place_id": "651104505",
    "name": "고료리켄",
    "category": "음식점 > 일식",
@@ -2741,18 +2729,6 @@
    "thumbnail_file": "media/Ddin_vqE5VE/slide_00.jpg"
   },
   {
-   "kakao_place_id": "459267599",
-   "name": "오롯이",
-   "category": "음식점 > 카페",
-   "road_address": "경북 김천시 구름다리3길 12-12",
-   "address": "경북 김천시 평화동 14-22",
-   "latitude": 36.1253619119652,
-   "longitude": 128.117058188018,
-   "telephone": "054-436-8857",
-   "source_address": null,
-   "thumbnail_file": "media/Ddin_vqE5VE/slide_00.jpg"
-  },
-  {
    "kakao_place_id": "2135419629",
    "name": "THE 1939",
    "category": "음식점 > 카페",
@@ -3005,30 +2981,6 @@
    "thumbnail_file": "media/DeVVoZRFN6X/slide_00.jpg"
   },
   {
-   "kakao_place_id": "1642739129",
-   "name": "루체",
-   "category": "음식점 > 술집",
-   "road_address": "경북 구미시 인동34길 27",
-   "address": "경북 구미시 진평동 98-10",
-   "latitude": 36.0921045394956,
-   "longitude": 128.431263393506,
-   "telephone": null,
-   "source_address": null,
-   "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg"
-  },
-  {
-   "kakao_place_id": "15850195",
-   "name": "오데뜨과자점",
-   "category": "음식점 > 간식 > 제과,베이커리",
-   "road_address": "경남 창원시 성산구 가음로13번길 33",
-   "address": "경남 창원시 성산구 남양동 8",
-   "latitude": 35.2130760929342,
-   "longitude": 128.700981768099,
-   "telephone": null,
-   "source_address": null,
-   "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg"
-  },
-  {
    "kakao_place_id": "1087043762",
    "name": "미쁘동",
    "category": "음식점 > 일식",
@@ -3037,18 +2989,6 @@
    "latitude": 37.5621016631213,
    "longitude": 126.926190830908,
    "telephone": "070-4242-1881",
-   "source_address": "서울 마포구 동교로38길 33-21 2층",
-   "thumbnail_file": "media/Degg1dYsQ0g/cover.jpg"
-  },
-  {
-   "kakao_place_id": "1717847014",
-   "name": "미쁘동 연남2호점",
-   "category": "음식점 > 일식",
-   "road_address": "서울 마포구 동교로38길 33-20",
-   "address": "서울 마포구 연남동 384-8",
-   "latitude": 37.5620549187546,
-   "longitude": 126.926362915683,
-   "telephone": "070-8803-1881",
    "source_address": "서울 마포구 동교로38길 33-21 2층",
    "thumbnail_file": "media/Degg1dYsQ0g/cover.jpg"
   }
@@ -3356,7 +3296,6 @@
     "18074322",
     "27025622",
     "10357384",
-    "21344837",
     "651104505",
     "24073852",
     "7867106",
@@ -3416,13 +3355,17 @@
      "suggested_kakao_place_id": "10357384",
      "suggested_name": "더그랜드롯데 서울 도림",
      "reason_code": "different_place",
-     "reason": "슬라이드의 도림 칸 주소가 서울 중구 을지로 30 메인타워 37F라서 카카오 더그랜드롯데 서울 도림(을지로 30 메인타워 37층)이 맞고, 앱이 고른 롯데호텔부산 도림과 시드 스크립트가 고른 잠실 롯데호텔 월드의 도림 더 칸톤 테이블은 모두 다른 지점입니다."
+     "reason": "슬라이드의 도림 칸 주소가 서울 중구 을지로 30 메인타워 37F라서 카카오 더그랜드롯데 서울 도림(을지로 30 메인타워 37층)이 맞고, 앱이 고른 롯데호텔부산 도림과 시드 스크립트가 고른 잠실 롯데호텔 월드의 도림 더 칸톤 테이블은 모두 다른 지점입니다.",
+     "removed": "2026-10-26 사용자 결정"
     }
    ],
    "taken_at": 1764237640,
    "media_type": 8,
    "reanalyzed": true,
-   "also_failed_attempt": false
+   "also_failed_attempt": false,
+   "removed_place_ids": [
+    "21344837"
+   ]
   },
   {
    "shortcode": "DWyAnDLgec8",
@@ -4155,7 +4098,6 @@
     "1173719600",
     "13250744",
     "764613676",
-    "459267599",
     "2135419629",
     "1712726500",
     "26574861",
@@ -4231,13 +4173,17 @@
      "suggested_kakao_place_id": "764613676",
      "suggested_name": "오롯이",
      "reason_code": "different_place",
-     "reason": "캡션은 강원 강릉시, 슬라이드는 '삼교리 동네에서 자란 고구마로 만든 디저트'라고 적어서 강릉시 주문진읍 삼교리의 카페 오롯이가 맞고, 앱이 고른 경북 김천시 오롯이는 다른 지역의 가게입니다."
+     "reason": "캡션은 강원 강릉시, 슬라이드는 '삼교리 동네에서 자란 고구마로 만든 디저트'라고 적어서 강릉시 주문진읍 삼교리의 카페 오롯이가 맞고, 앱이 고른 경북 김천시 오롯이는 다른 지역의 가게입니다.",
+     "removed": "2026-10-26 사용자 결정"
     }
    ],
    "taken_at": 1789975728,
    "media_type": 8,
    "reanalyzed": true,
-   "also_failed_attempt": false
+   "also_failed_attempt": false,
+   "removed_place_ids": [
+    "459267599"
+   ]
   },
   {
    "shortcode": "DeRGDAxPlUg",
@@ -4356,10 +4302,7 @@
    "author_username": "_tripgoing",
    "description": "세계에서 가장 아름다운 박물관 속 카페·레스토랑 10곳을 모았습니다.🖼️ 파리의 옛 궁전을 품은 공간부터 마라케시의 정원 카페, 강을 바라보는 다이닝까지 저마다 다른 분위기를 자랑하는데요. 작품을 본 뒤 커피 한 잔을 즐기거나 근사한 식사까지 이어갈 수 있어 공간 자체가 또 하나의 볼거리입니다. 일부는 입장권이 필요하니 방문 전 이용 방법과 운영 시간을 확인해 보세요. 다음 해외여행에서 뮤지엄 투어를 계획 중이라면 저장해 두고 참고해 보세요.☑️\n\n📸 각 사진 내 표시",
    "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg",
-   "kakao_place_ids": [
-    "1642739129",
-    "15850195"
-   ],
+   "kakao_place_ids": [],
    "supabase_place_ids": [
     "1642739129",
     "15850195"
@@ -4374,7 +4317,8 @@
      "suggested_kakao_place_id": null,
      "suggested_name": null,
      "reason_code": "overseas",
-     "reason": "게시물은 파리, 빈, 런던, 밀라노, 바르셀로나, 도쿄, 싱가포르, 마라케시, 리마, 호바트의 박물관 카페와 레스토랑 10곳 모음이고, 앱이 고른 구미 진평동 술집 '루체'는 slide_04 의 밀라노 폰다치오네 프라다 카페 'Bar Luce'에 이름만 같은 국내 가게를 붙인 것입니다."
+     "reason": "게시물은 파리, 빈, 런던, 밀라노, 바르셀로나, 도쿄, 싱가포르, 마라케시, 리마, 호바트의 박물관 카페와 레스토랑 10곳 모음이고, 앱이 고른 구미 진평동 술집 '루체'는 slide_04 의 밀라노 폰다치오네 프라다 카페 'Bar Luce'에 이름만 같은 국내 가게를 붙인 것입니다.",
+     "removed": "2026-10-26 사용자 결정"
     },
     {
      "supabase_place_id": "15850195",
@@ -4383,13 +4327,18 @@
      "suggested_kakao_place_id": null,
      "suggested_name": null,
      "reason_code": "overseas",
-     "reason": "게시물은 해외 박물관 카페와 레스토랑 10곳 모음이고, 앱이 고른 창원 남양동 빵집 '오데뜨과자점'은 slide_07 의 싱가포르 내셔널 갤러리 레스토랑 'Odette'에 이름만 비슷한 국내 가게를 붙인 것입니다."
+     "reason": "게시물은 해외 박물관 카페와 레스토랑 10곳 모음이고, 앱이 고른 창원 남양동 빵집 '오데뜨과자점'은 slide_07 의 싱가포르 내셔널 갤러리 레스토랑 'Odette'에 이름만 비슷한 국내 가게를 붙인 것입니다.",
+     "removed": "2026-10-26 사용자 결정"
     }
    ],
    "taken_at": 1791958813,
    "media_type": 8,
    "reanalyzed": true,
-   "also_failed_attempt": false
+   "also_failed_attempt": false,
+   "removed_place_ids": [
+    "1642739129",
+    "15850195"
+   ]
   },
   {
    "shortcode": "Degg1dYsQ0g",
@@ -4398,8 +4347,7 @@
    "description": "연어 좋아하는 친구에게 이 영상을 보내주세요👀*광고\n\n.\n\n회가 산처럼 쌓인 카이센동에 연어알까지 듬뿍.\n두툼한 회를 김에 올리고 토핑까지 얹으면 한입부터 입안 가득🧡\n\n참치·연어·연어알·딱새우 등 9가지 재료가 들어가는 \n미쁘동부터 연어국수, 작은 화로에 나오는 대게딱지장까지… \n\n대게딱지장은 밥에 쏟아 넣고 슥슥 비벼 먹고\n카이센동은 밥 조금 남겨육수를 요청하면 \n오차즈케로 마무리할 수 있음\n\n햇살 들어오는 창가에 앉아서 \n연남동 구경하며 먹는 분위기까지 좋은 연남맛집\n\n.\n\n✅미쁘동 연남본점\n서울 마포구 동교로38길 33-21 2층\n\n✅더 많은 맛집은\n@reneve__\n@reneve__\n@reneve__\n\nA seafood feast in Yeonnam-dong 🧡\nFrom generously piled kaisendon to salmon noodles and crab innards with crab meat served on a small grill. Save a little rice from your kaisendon and ask for broth to finish with ochazuke. Grab a sunny window seat and bring your seafood-loving friend!\n\n#연남동맛집 #연남동데이트 #홍대맛집 #카이센동 #연어맛집",
    "thumbnail_file": "media/Degg1dYsQ0g/cover.jpg",
    "kakao_place_ids": [
-    "1087043762",
-    "1717847014"
+    "1087043762"
    ],
    "supabase_place_ids": [
     "1717847014"
@@ -4416,13 +4364,17 @@
      "suggested_kakao_place_id": "1087043762",
      "suggested_name": "미쁘동",
      "reason_code": "different_place",
-     "reason": "캡션의 '미쁘동 연남본점, 서울 마포구 동교로38길 33-21 2층'과 카카오 미쁘동(070-4242-1881)의 주소가 층까지 같고 네이버 지역 검색도 연남본점을 같은 주소로 싣고 있으며 영상 속 현수막의 '2F'도 맞는 반면, 앱이 고른 미쁘동 연남2호점은 16m 떨어진 33-20 지하1층의 다른 지점(070-8803-1881)입니다."
+     "reason": "캡션의 '미쁘동 연남본점, 서울 마포구 동교로38길 33-21 2층'과 카카오 미쁘동(070-4242-1881)의 주소가 층까지 같고 네이버 지역 검색도 연남본점을 같은 주소로 싣고 있으며 영상 속 현수막의 '2F'도 맞는 반면, 앱이 고른 미쁘동 연남2호점은 16m 떨어진 33-20 지하1층의 다른 지점(070-8803-1881)입니다.",
+     "removed": "2026-10-26 사용자 결정"
     }
    ],
    "taken_at": 1792052465,
    "media_type": 2,
    "reanalyzed": true,
-   "also_failed_attempt": false
+   "also_failed_attempt": false,
+   "removed_place_ids": [
+    "1717847014"
+   ]
   }
  ]
 }
