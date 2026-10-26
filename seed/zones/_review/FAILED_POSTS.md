@@ -64,6 +64,21 @@
 | 19 | [Da7T85sGYbI](https://www.instagram.com/p/Da7T85sGYbI/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 블로거 소개 게시물, 소개한 장소 없음 | _usershare 10-16 |
 | 7 | [CgMCR3zrqLG](https://www.instagram.com/p/CgMCR3zrqLG/) | PLACE_NOT_MATCHED | 카카오에 없음 | 버터풀앤크리멀러스 판교 파미어스몰점: 카카오에 없음 | _usershare 10-16 |
 
+## 새로 생긴 실패만 보기
+
+이미 이유를 적은 게시물을 빼고 실패 게시물을 조회한다. 결과가 0줄이면 새로 생긴 실패가 없고, 줄이 나오면 그 게시물을 보고 아래 순서로 문서를 다시 만든다. 문서를 다시 만들면 이 조회문의 번호 목록도 함께 바뀐다.
+
+```sql
+SELECT m.id AS media_id, m.media_shortcode, m.failure_reason, m.created_at,
+       COUNT(DISTINCT sm.id) AS shares, MAX(sm.created_at) AS last_shared_at
+FROM media m
+LEFT JOIN shared_media sm ON sm.media_id = m.id
+WHERE m.extraction_status = 'FAILED'
+  AND m.id NOT IN (16536, 16534, 16529, 16520, 16508, 16467, 16466, 16461, 227, 226, 222, 221, 219, 218, 210, 209, 204, 203, 202, 200, 188, 183, 175, 167, 163, 158, 153, 152, 146, 122, 101, 99, 97, 55, 40, 21, 19, 7)
+GROUP BY m.id
+ORDER BY m.created_at DESC;
+```
+
 ## 다시 만드는 법
 
 운영 RDS 에서 아래 조회문을 돌려 media_id, media_shortcode, failure_reason 세 칸을 `zones/_review/rds_failed.tsv` 에 붙이고 `python3 scripts/failed_posts.py` 를 돌린다.
