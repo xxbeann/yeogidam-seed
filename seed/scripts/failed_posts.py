@@ -1,0 +1,89 @@
+"""운영 RDS 에 실패로 남은 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 한 문서로 모은다 → zones/_review/FAILED_POSTS.md
+입력: zones/_review/rds_failed.tsv(운영 RDS 의 실패 게시물 조회 결과 중 media_id, shortcode, failure_reason 세 칸, 사용자가 조회해 붙인 값)
+이유는 seed 파일에서 찾는다: zones/_usershare/excluded.json(2026-10-16), zones/_rdsfailed/excluded.json(2026-10-26, 같은 게시물이면 이쪽이 이긴다),
+zones/_userpartial/seed_data.json 에서 장소를 모두 뺀 게시물(removed_place_ids, 2026-10-26). 이유가 흐린 게시물은 zones/_review/failed_posts_notes.json 에 덧붙인다.
+이유가 없는 게시물은 "아직 보지 않음"으로 따로 적는다. 새 실패가 생기면 FAILED_POSTS.md 맨 아래 조회문을 돌려 rds_failed.tsv 를 바꾸고 다시 돌린다.
+사용 (seed/ 에서): python3 scripts/failed_posts.py
+"""
+import collections, json, pathlib, re
+
+ZONES = pathlib.Path(__file__).resolve().parent.parent / "zones"
+REVIEW = ZONES / "_review"
+rows = [l.split("\t")[:3] for l in (REVIEW / "rds_failed.tsv").read_text().splitlines()[1:] if l.strip()]
+notes = json.load(open(REVIEW / "failed_posts_notes.json")) if (REVIEW / "failed_posts_notes.json").exists() else {}
+NONE_KO = {"closed": "폐업", "not_on_kakao": "카카오에 없음", "ambiguous_branch": "같은 이름 지점이 여럿이라 정할 수 없음", "moved_unknown": "옮긴 곳을 못 찾음"}
+
+def none_reasons(zone, code):   # 감사가 none 으로 둔 이유(closed, not_on_kakao, ambiguous_branch ...)
+    out = []
+    for f in sorted((ZONES / zone / "data").glob("review_decisions_*.json")):
+        for d in json.load(open(f)):
+            if d.get("code") == code and d.get("decision") == "none" and d.get("none_reason") and d["none_reason"] not in out: out.append(d["none_reason"])
+    return out
+
+why = {}   # shortcode → (이유 원문, 감사가 none 으로 둔 이유, 본 곳)
+for zone, day in (("_usershare", "10-16"), ("_rdsfailed", "10-26")):
+    for e in json.load(open(ZONES / zone / "excluded.json")): why[e["shortcode"]] = (e["why"], none_reasons(zone, e["shortcode"]), f"{zone} {day}")
+for r in json.load(open(ZONES / "_userpartial" / "seed_data.json"))["reels"]:
+    if r.get("removed_place_ids") and not r["kakao_place_ids"]:
+        gone = [d for d in r.get("disputed") or [] if d.get("removed")]
+        names = ", ".join(d["supabase_name"] for d in gone)
+        lead = "해외 게시물인데 " if gone and all(d.get("reason_code") == "overseas" for d in gone) else ""
+        why[r["shortcode"]] = (f"{lead}1.1.x 앱이 붙인 국내 가게({names})를 사용자 결정으로 빼서 장소가 남지 않음", [], "_userpartial 10-26")
+
+def category(text, nr):
+    if "지워짐" in text: return "지워진 게시물"
+    if "closed" in nr: return "폐업"
+    if "not_on_kakao" in nr or "not_on_kakao" in text: return "카카오에 없음"
+    if "ambiguous_branch" in nr or "ambiguous_branch" in text: return "지점을 정할 수 없음"
+    if re.search(r"상품|굿즈|공구|패션|제품", text): return "상품 소개"
+    if "해외" in text: return "해외"
+    if re.search(r"레시피|집에서", text): return "레시피와 집밥"
+    if "기간 한정" in text: return "기간 한정 행사"
+    if "DM" in text: return "장소 이름을 적지 않음"
+    return "장소가 없는 글(뉴스, 정보, 일상)"
+
+def detail(text, nr):
+    nr = nr + [c for c in re.findall(r"\((closed|not_on_kakao|ambiguous_branch|moved_unknown)\)", text) if c not in nr]
+    text = text.replace("먹고 마시는 가게가 없음", "소개한 장소가 없음").replace("먹고 마시는 가게 없음", "소개한 장소 없음")
+    for pre in ("소개한 장소가 없음(", "먹고 마시는 가게가 없음("):   # 10-16 의 "먹고 마시는 가게가 없음"은 10-19 앱 2.0.0 기준으로 다시 봐도 장소가 없었다
+        if text.startswith(pre) and text.endswith(")"): return text[len(pre):-1]
+    if text.startswith("카카오에서 장소를 확정하지 못함: "):
+        names = list(dict.fromkeys(re.sub(r"\([a-z_]+\)$", "", x).strip() for x in text.split(": ", 1)[1].split(", ")))
+        return f"{', '.join(names)}: {', '.join(NONE_KO.get(n, n) for n in nr) or '카카오에서 확정하지 못함'}"
+    return text
+
+table, missing, cats = [], [], collections.Counter()
+for mid, code, reason in rows:
+    if code not in why: missing.append((mid, code, reason)); continue
+    text, nr, seen = why[code]
+    cat = category(text, nr); cats[cat] += 1
+    d = notes.get(code) or detail(text, nr)
+    table.append(f"| {mid} | [{code}](https://www.instagram.com/p/{code}/) | {reason} | {cat} | {d.replace('|', '/').replace('·', ', ')} | {seen} |")
+
+out = [f"# 운영 RDS 에 실패로 남은 게시물 ({len(rows)}개)", "",
+       "운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 "
+       "`rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.", "",
+       "서버 실패 사유에서 PLACE_NOT_EXTRACTED 는 서버가 게시물에서 장소 이름을 뽑지 못했다는 뜻이고, PLACE_NOT_MATCHED 는 뽑은 이름을 카카오에서 맞추지 못했다는 뜻이다. "
+       "2026-10-16 에 본 게시물의 \"먹고 마시는 가게가 없음\"은 10-19 에 앱 2.0.0 기준(장소 종류 제한 없음)으로 다시 봐도 장소가 없어서 \"소개한 장소가 없음\"으로 적는다.", "",
+       "## 분류별 개수", "", "| 분류 | 게시물 |", "|---|---|"]
+out += [f"| {c} | {n} |" for c, n in cats.most_common()]
+out += ["", "카카오에 없음과 지점을 정할 수 없음은 카카오에 가게가 새로 올라오거나 지점 단서가 생기면 다시 볼 수 있다. 나머지는 게시물에 국내 장소가 없어서 서버가 실패로 둔 판단이 맞다."]
+out += ["", "## 게시물별 이유", "", "| media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |", "|---|---|---|---|---|---|"] + table
+if missing:
+    out += ["", "## 아직 보지 않은 게시물", "", "seed 에 이유가 없는 실패 게시물이다. `_rdsfailed` 와 같은 순서로 추출한다.", "", "| media_id | 게시물 | 서버 실패 사유 |", "|---|---|---|"]
+    out += [f"| {m} | [{c}](https://www.instagram.com/p/{c}/) | {r} |" for m, c, r in missing]
+out += ["", "## 다시 만드는 법", "",
+        "운영 RDS 에서 아래 조회문을 돌려 media_id, media_shortcode, failure_reason 세 칸을 `zones/_review/rds_failed.tsv` 에 붙이고 `python3 scripts/failed_posts.py` 를 돌린다.", "",
+        "```sql",
+        "SELECT m.id AS media_id, m.media_shortcode, m.failure_reason, m.source_type, m.created_at,",
+        "       COUNT(DISTINCT sm.id) AS shares, COUNT(DISTINCT sm.member_id) AS members, COUNT(DISTINCT r.id) AS reports,",
+        "       MAX(sm.created_at) AS last_shared_at",
+        "FROM media m",
+        "LEFT JOIN shared_media sm ON sm.media_id = m.id",
+        "LEFT JOIN shared_media_reports r ON r.shared_media_id = sm.id",
+        "WHERE m.extraction_status = 'FAILED'",
+        "GROUP BY m.id",
+        "ORDER BY m.created_at DESC;",
+        "```", ""]
+(REVIEW / "FAILED_POSTS.md").write_text("\n".join(out))
+print(f"실패 게시물 {len(rows)} / 이유 있음 {len(table)} / 아직 보지 않음 {len(missing)} / {dict(cats.most_common())}")

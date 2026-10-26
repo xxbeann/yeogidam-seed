@@ -1,0 +1,81 @@
+# 운영 RDS 에 실패로 남은 게시물 (38개)
+
+운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
+
+서버 실패 사유에서 PLACE_NOT_EXTRACTED 는 서버가 게시물에서 장소 이름을 뽑지 못했다는 뜻이고, PLACE_NOT_MATCHED 는 뽑은 이름을 카카오에서 맞추지 못했다는 뜻이다. 2026-10-16 에 본 게시물의 "먹고 마시는 가게가 없음"은 10-19 에 앱 2.0.0 기준(장소 종류 제한 없음)으로 다시 봐도 장소가 없어서 "소개한 장소가 없음"으로 적는다.
+
+## 분류별 개수
+
+| 분류 | 게시물 |
+|---|---|
+| 장소가 없는 글(뉴스, 정보, 일상) | 12 |
+| 해외 | 9 |
+| 상품 소개 | 7 |
+| 레시피와 집밥 | 4 |
+| 폐업 | 1 |
+| 기간 한정 행사 | 1 |
+| 장소 이름을 적지 않음 | 1 |
+| 지점을 정할 수 없음 | 1 |
+| 지워진 게시물 | 1 |
+| 카카오에 없음 | 1 |
+
+카카오에 없음과 지점을 정할 수 없음은 카카오에 가게가 새로 올라오거나 지점 단서가 생기면 다시 볼 수 있다. 나머지는 게시물에 국내 장소가 없어서 서버가 실패로 둔 판단이 맞다.
+
+## 게시물별 이유
+
+| media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |
+|---|---|---|---|---|---|
+| 16536 | [De6SHjHiTPR](https://www.instagram.com/p/De6SHjHiTPR/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 축구 뉴스(레알 마드리드 선수 기사)이고 소개한 장소가 없음 | _rdsfailed 10-26 |
+| 16534 | [DeNw17fsqNY](https://www.instagram.com/p/DeNw17fsqNY/) | PLACE_NOT_EXTRACTED | 상품 소개 | 장소 이름이 게시물에 없음(카고 팬츠 상품 소개 사진 한 장이고 캡션, 위치 태그, 계정 태그가 모두 없음) | _rdsfailed 10-26 |
+| 16529 | [C92E4cwsJLs](https://www.instagram.com/p/C92E4cwsJLs/) | PLACE_NOT_MATCHED | 폐업 | 섬타르 서울숲점: 폐업 | _rdsfailed 10-26 |
+| 16520 | [DdS2z-gto7p](https://www.instagram.com/p/DdS2z-gto7p/) | PLACE_NOT_EXTRACTED | 상품 소개 | 미국 미니소의 핑구 굿즈 상품 소개(해외, 브랜드 상품 리뷰) | _rdsfailed 10-26 |
+| 16508 | [Ddw0rTXTQ6d](https://www.instagram.com/p/Ddw0rTXTQ6d/) | PLACE_NOT_MATCHED | 해외 | 일본 도쿄 맛집 소개(해외)이고 캡션에 상호가 없음 | _rdsfailed 10-26 |
+| 16467 | [DbvCErjTIHn](https://www.instagram.com/p/DbvCErjTIHn/) | PLACE_NOT_EXTRACTED | 레시피와 집밥 | 레몬버터파스타 요리 레시피이고 소개한 장소가 없음 | _rdsfailed 10-26 |
+| 16466 | [DdlN1c4Tn06](https://www.instagram.com/p/DdlN1c4Tn06/) | PLACE_NOT_EXTRACTED | 레시피와 집밥 | 크림카레 새우파스타 요리 레시피이고 소개한 장소가 없음(위치 태그는 도시 이름인 서울) | _rdsfailed 10-26 |
+| 16461 | [DeXObXDJFti](https://www.instagram.com/p/DeXObXDJFti/) | PLACE_NOT_EXTRACTED | 해외 | 일본 교토 온천 소개(해외)이고 캡션에 상호가 없음 | _rdsfailed 10-26 |
+| 227 | [DelH6osk22Z](https://www.instagram.com/p/DelH6osk22Z/) | PLACE_NOT_EXTRACTED | 해외 | 북유럽 겨울 여행지 8곳 모음(해외) | _rdsfailed 10-26 |
+| 226 | [DeL2nS6kz5S](https://www.instagram.com/p/DeL2nS6kz5S/) | PLACE_NOT_EXTRACTED | 상품 소개 | 일본 가챠 상품 소개 | _usershare 10-16 |
+| 222 | [DejhtJUk85g](https://www.instagram.com/p/DejhtJUk85g/) | PLACE_NOT_MATCHED | 해외 | 홋카이도 료칸 8곳 모음(해외) | _rdsfailed 10-26 |
+| 221 | [DeJgozsgQU9](https://www.instagram.com/p/DeJgozsgQU9/) | PLACE_NOT_EXTRACTED | 상품 소개 | 헤어케어 상품 공구 광고 | _usershare 10-16 |
+| 219 | [DeiMjCxD3La](https://www.instagram.com/p/DeiMjCxD3La/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 연예인 방송 뉴스 | _usershare 10-16 |
+| 218 | [Dei6KKMGVJZ](https://www.instagram.com/p/Dei6KKMGVJZ/) | PLACE_NOT_EXTRACTED | 기간 한정 행사 | 향수 박람회 어코드 서울 안내(기간 한정 행사)이고 캡션이 행사장을 소개하지 않음(계정 태그에 sfactory_seongsu 가 있음) | _rdsfailed 10-26 |
+| 210 | [DedubjHk7Le](https://www.instagram.com/p/DedubjHk7Le/) | PLACE_NOT_EXTRACTED | 해외 | 해외 게시물인데 1.1.x 앱이 붙인 국내 가게(루체, 오데뜨과자점)를 사용자 결정으로 빼서 장소가 남지 않음 | _userpartial 10-26 |
+| 209 | [Ded7wl3E_Cd](https://www.instagram.com/p/Ded7wl3E_Cd/) | PLACE_NOT_EXTRACTED | 해외 | 오스트리아 비엔나 크리스마스 마켓 소개(해외, 기간 한정 행사) | _rdsfailed 10-26 |
+| 204 | [DeBK0Ofn0uq](https://www.instagram.com/p/DeBK0Ofn0uq/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 마블 캐릭터 소개 | _usershare 10-16 |
+| 203 | [Debf_5Fp9eb](https://www.instagram.com/p/Debf_5Fp9eb/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 방송 콘텐츠 편지 영상 | _usershare 10-16 |
+| 202 | [Debd8BIE-sJ](https://www.instagram.com/p/Debd8BIE-sJ/) | PLACE_NOT_EXTRACTED | 해외 | 해외 겨울 여행지 8곳 모음(해외) | _rdsfailed 10-26 |
+| 200 | [DdyV6RID_XW](https://www.instagram.com/p/DdyV6RID_XW/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 숙소 이름이 게시물에 없음(댓글 DM 으로만 안내) | _rdsfailed 10-26 |
+| 188 | [DdRdYoeirLX](https://www.instagram.com/p/DdRdYoeirLX/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 천체 사진(블루 말머리 성운) 게시물이고 장소가 없음 | _rdsfailed 10-26 |
+| 183 | [DdnlgszJ-1f](https://www.instagram.com/p/DdnlgszJ-1f/) | PLACE_NOT_EXTRACTED | 해외 | 일본 나가노 신사 축제 영상(해외, 기간 한정 행사) | _rdsfailed 10-26 |
+| 175 | [DdENhyahBDU](https://www.instagram.com/p/DdENhyahBDU/) | PLACE_NOT_MATCHED | 지점을 정할 수 없음 | 긴자료코: 같은 이름 지점이 여럿이라 정할 수 없음 | _usershare 10-16 |
+| 167 | [Dd8KUL1Td0p](https://www.instagram.com/p/Dd8KUL1Td0p/) | PLACE_NOT_EXTRACTED | 해외 | 일본 게시물(해외)이고 캡션에 장소 정보가 없음 | _rdsfailed 10-26 |
+| 163 | [Dd53FXNvh2I](https://www.instagram.com/p/Dd53FXNvh2I/) | PLACE_NOT_EXTRACTED | 레시피와 집밥 | 상호 없음: 캡션, 표지, 영상 65.8초 전체에 가게 이름이 없고 배달 밀면과 만두를 집에서 먹는 장면과 동네 위치 태그(신불당동)만 있음 | _usershare 10-16 |
+| 158 | [Dd3EzTTEwl4](https://www.instagram.com/p/Dd3EzTTEwl4/) | PLACE_NOT_MATCHED | 장소가 없는 글(뉴스, 정보, 일상) | 릴스 콘텐츠 트렌드 마케팅 글 | _usershare 10-16 |
+| 153 | [DcyUxu2mdaY](https://www.instagram.com/p/DcyUxu2mdaY/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 인플루언서 채널 운영 팁 | _usershare 10-16 |
+| 152 | [DcYUTbZAwS9](https://www.instagram.com/p/DcYUTbZAwS9/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 구글 타임라인 영상 일상 글 | _usershare 10-16 |
+| 146 | [DcvdBrzGRO6](https://www.instagram.com/p/DcvdBrzGRO6/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 로맨스 만화 랭킹 | _usershare 10-16 |
+| 122 | [DcLi7ipyN4G](https://www.instagram.com/p/DcLi7ipyN4G/) | PLACE_NOT_EXTRACTED | 지워진 게시물 | 인스타에서 지워짐(로그아웃 페이지가 열리지 않고, 로그인한 크롬에서도 Media not found) | _rdsfailed 10-26 |
+| 101 | [DCEOgagiy6W](https://www.instagram.com/p/DCEOgagiy6W/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 부산 길거리 음식 물떡을 소개하지만 가게 이름 없이 '부산 여기저기'라고만 적혀 있음 | _usershare 10-16 |
+| 99 | [DcdLda6CkMB](https://www.instagram.com/p/DcdLda6CkMB/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 여행 크리에이터 이동 거리 기사 | _usershare 10-16 |
+| 97 | [DcddkAeyRn3](https://www.instagram.com/p/DcddkAeyRn3/) | PLACE_NOT_EXTRACTED | 상품 소개 | 에이블리 상의 패션 소개(온라인 상품)이고 장소가 없음 | _rdsfailed 10-26 |
+| 55 | [DbAoq36TUHc](https://www.instagram.com/p/DbAoq36TUHc/) | PLACE_NOT_EXTRACTED | 레시피와 집밥 | 라면 레시피 영상, 가게 아님 | _usershare 10-16 |
+| 40 | [Db-tSlUodpE](https://www.instagram.com/p/Db-tSlUodpE/) | PLACE_NOT_EXTRACTED | 상품 소개 | 틈새라면 제품 먹방 영상, 가게 아님 | _usershare 10-16 |
+| 21 | [DabgA8SErAj](https://www.instagram.com/p/DabgA8SErAj/) | PLACE_NOT_MATCHED | 상품 소개 | 소개한 장소 없음: 집 레시피 유행, 편의점 상품, 해외 피클 브랜드 영상만 있고 태그 계정은 사진 출처임 | _usershare 10-16 |
+| 19 | [Da7T85sGYbI](https://www.instagram.com/p/Da7T85sGYbI/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 블로거 소개 게시물, 소개한 장소 없음 | _usershare 10-16 |
+| 7 | [CgMCR3zrqLG](https://www.instagram.com/p/CgMCR3zrqLG/) | PLACE_NOT_MATCHED | 카카오에 없음 | 버터풀앤크리멀러스 판교 파미어스몰점: 카카오에 없음 | _usershare 10-16 |
+
+## 다시 만드는 법
+
+운영 RDS 에서 아래 조회문을 돌려 media_id, media_shortcode, failure_reason 세 칸을 `zones/_review/rds_failed.tsv` 에 붙이고 `python3 scripts/failed_posts.py` 를 돌린다.
+
+```sql
+SELECT m.id AS media_id, m.media_shortcode, m.failure_reason, m.source_type, m.created_at,
+       COUNT(DISTINCT sm.id) AS shares, COUNT(DISTINCT sm.member_id) AS members, COUNT(DISTINCT r.id) AS reports,
+       MAX(sm.created_at) AS last_shared_at
+FROM media m
+LEFT JOIN shared_media sm ON sm.media_id = m.id
+LEFT JOIN shared_media_reports r ON r.shared_media_id = sm.id
+WHERE m.extraction_status = 'FAILED'
+GROUP BY m.id
+ORDER BY m.created_at DESC;
+```
