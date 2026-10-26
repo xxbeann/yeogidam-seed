@@ -83,8 +83,9 @@ python3 scripts/mark_reviewed.py --zone $Z --round $R         # 검토 완료 ID
 
 1. seed-data 가 시드를 고치거나 새 회차를 만들어 커밋하고 올린 뒤, 커밋 번호와 바뀐 게시물과 장소를 data-migration 에 알린다. 새 회차는 커밋하는 날 `round.json` 의 `loaded_at` 에 그 날짜를 넣는다.
 2. data-migration 이 새 장소의 카카오 사진과 필요한 게시물 표지를 받아 S3(`yeogidam/prod/place-thumbnails/{카카오ID}.webp`, `yeogidam/prod/instagram-thumbnails/{shortcode}.webp`)에 올린다.
-3. data-migration 이 마지막 내보내기(`--supabase-from 20261019T070246Z`)를 기준으로 시드만 새로 읽는 보충 실행(final=1)으로 운영 RDS 에 넣고, 검증 33개를 본 뒤 결과를 알린다. 보충 실행은 Supabase 를 읽지 않아서 Supabase 가 멈춘 뒤에도 돌아간다.
-4. 실사용자 결과(`zones/_usershare`, `zones/_userpartial`)처럼 회원 보관함이 바뀌는 변경은 사용자가 확인한 뒤 넣는다.
+3. data-migration 이 마지막 내보내기(`--supabase-from work/export/20261019T070246Z`)를 기준으로 시드만 새로 읽는 보충 실행(final=1)으로 운영 RDS 에 넣고, 검증(2026-10-26 batch 9 부터 38개, 전에는 33개)을 본 뒤 결과를 알린다. 보충 실행은 Supabase 를 읽지 않아서 Supabase 가 멈춘 뒤에도 돌아간다.
+4. 실사용자 결과(`zones/_usershare`, `zones/_userpartial`, `zones/_rdsfailed`)처럼 회원 보관함이 바뀌는 변경은 사용자가 확인한 뒤 넣는다. 운영에 실패로 이미 있는 게시물을 시드 결과로 바꾸는 일은 data-migration 의 `sql/25_convert_failed.sql` 이 맡는다(2026-10-26).
+5. 운영에 들어간 장소를 빼야 하면 seed 파일에서 먼저 빼고(`_userpartial` 은 `data/remove_decisions.json` 과 `removed_place_ids`), data-migration 이 운영 RDS 에서 지운다. 운영 RDS 만 손으로 고치면 다음 보충 실행이 seed 파일과 마지막 내보내기에서 지운 행을 다시 넣을 수 있다.
 
 이제 하지 않는 일은 Supabase 시드 캐시 적재(`seed_loader_v10.mjs`), Supabase 장소 사진 주소 넣기(`set_place_thumbs_s3.mjs`, `fill_place_thumbs.mjs`), Supabase 시드 행 맞추기(`db_seed_diff.mjs` 부터 `add_place_links.mjs` 까지), 배포본 버전에 맞춘 시드 캐시 올리기(`bump_seed_pipeline.mjs`), data-migration 의 내보내기 시작과 끝 알림이다.
 
@@ -105,7 +106,7 @@ node scripts/seed_loader_v10.mjs --pipeline-version 10 --zone $Z --round $R
 
 ## 7. 검증 SQL (출시 전 Supabase 적재 기준, 기대값은 build_seed 출력)
 
-출시 뒤에는 data-migration 의 보충 실행 검증 33개로 확인한다(6번).
+출시 뒤에는 data-migration 의 보충 실행 검증(2026-10-26 부터 38개)으로 확인한다(6번).
 
 ```sql
 with r as (select e.id, x.id reel_id from reel_extractions e join reels x on x.id = e.worker_reel_id

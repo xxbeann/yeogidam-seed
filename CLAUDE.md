@@ -26,7 +26,7 @@
 
 2026-10-19 출시 뒤로 앱은 운영 RDS 를 쓰고, Supabase 는 읽지도 쓰지도 않는다(2026-10-26 사용자 결정으로 고침).
 
-- 시드는 seed-data 가 커밋하고 바뀐 게시물과 장소를 알리면, data-migration 세션이 시드만 새로 읽는 보충 실행(final=1)으로 운영 RDS 에 넣고 검증 33개로 맞춘다(`seed/RUNBOOK.md` 6번). seed-data 는 운영 RDS 와 S3 에 직접 쓰지 않는다.
+- 시드는 seed-data 가 커밋하고 바뀐 게시물과 장소를 알리면, data-migration 세션이 시드만 새로 읽는 보충 실행(final=1)으로 운영 RDS 에 넣고 data-migration 의 검증으로 맞춘다(`seed/RUNBOOK.md` 6번). seed-data 는 운영 RDS 와 S3 에 직접 쓰지 않는다.
 - 회원 공유나 보관함처럼 실사용자 행이 바뀌는 변경은 data-migration 이 드라이런 숫자를 사용자에게 보여 확인을 받은 뒤 넣는다. 운영 RDS 를 손으로 고치면 다음 보충 실행이 seed 파일과 마지막 내보내기에서 지운 행을 다시 넣을 수 있으므로, seed 파일을 먼저 고친다.
 - 군자 시드 게시물을 지우지 않고, 테이블 스키마를 바꾸지 않는다.
 - `scripts/seed_loader_v10.mjs` 를 비롯한 Supabase 스크립트는 출시 전 기록이며, 2026-11-10 Free 전환 뒤 프로젝트가 멈추면 돌지 않는다.
