@@ -80,6 +80,24 @@ HAVING MAX(sm.created_at) > '2026-10-26 04:23:47.379209'
 ORDER BY last_shared_at DESC;
 ```
 
+## 게시물은 성공인데 회원 공유만 실패로 남은 것
+
+다른 회원의 공유로 게시물이 나중에 성공해도, 먼저 실패한 회원의 공유 행은 실패로 남는다. 같은 회원이 같은 게시물을 다시 공유해 성공한 기록이 없는 공유만 아래 조회문에 나오고, 그 회원은 장소를 받지 못한 채 실패만 보고 있다. 줄이 나오면 data-migration 이 공유를 성공으로 바꾸고 보관함에 게시물 장소를 넣는다(2026-10-26 사용자 결정, 첫 대상 3건).
+
+```sql
+SELECT sm.id AS shared_media_id, sm.member_id, m.id AS media_id, m.media_shortcode,
+       sm.failure_reason AS share_reason, sm.created_at AS shared_at,
+       (SELECT COUNT(*) FROM media_places mp WHERE mp.media_id = m.id) AS places
+FROM shared_media sm
+JOIN media m ON m.id = sm.media_id
+WHERE sm.extraction_status = 'FAILED'
+  AND m.extraction_status = 'SUCCEEDED'
+  AND NOT EXISTS (SELECT 1 FROM shared_media s2
+                  WHERE s2.member_id = sm.member_id AND s2.media_id = sm.media_id
+                    AND s2.extraction_status = 'SUCCEEDED')
+ORDER BY sm.created_at DESC;
+```
+
 ## 다시 만드는 법
 
 운영 RDS 에서 아래 조회문을 돌려 media_id, media_shortcode, failure_reason 세 칸을 `zones/_review/rds_failed.tsv` 에 붙이고 `python3 scripts/failed_posts.py` 를 돌린다.
