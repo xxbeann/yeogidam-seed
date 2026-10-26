@@ -8,7 +8,7 @@ ap = argparse.ArgumentParser(); ap.add_argument("--size", type=int, default=60);
 targets = [l.split("\t") for l in (ROOT / "targets.tsv").read_text().splitlines()[1:] if l.strip()]
 posts = {p["code"]: p for p in json.load(open(ROOT / "data" / "posts" / "usershare.json"))}
 rows, gone = [], []
-for code, status, reason in targets:
+for code, status, reason, *_ in targets:
     p = posts.get(code)
     if not p or p.get("caption") is None and not p.get("image_url"):
         gone.append({"shortcode": code, "status": status, "failure_reason": reason or None, "why": "인스타 공개 페이지에서 열리지 않음(지워졌거나 비공개)"}); continue

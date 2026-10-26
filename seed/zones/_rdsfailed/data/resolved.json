@@ -1,0 +1,6084 @@
+{
+ "C92E4cwsJLs": [
+  {
+   "order": 0,
+   "name_as_written": "섬타르 서울숲점",
+   "search_name": "섬타르 서울숲점",
+   "address_raw": "서울 성동구 서울숲2길 24-8 1, 2층",
+   "hint": "서울 성동구 성수동 서울숲",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5468139758381,
+     "lng": 127.041036565448
+    },
+    {
+     "kind": "location_tag",
+     "lat": 37.545052260186,
+     "lng": 127.04040320251
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "성동구"
+   ],
+   "region_soft": [
+    "성수동",
+    "서울숲"
+   ],
+   "picked": null,
+   "method": "far",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "289528770",
+     "name": "섬타르 종로광화문점",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 종로구 종로 33",
+     "address": "서울 종로구 청진동 70",
+     "latitude": 37.5708701057159,
+     "longitude": 126.981198029609,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5914,
+      "location_tag": 5956
+     }
+    },
+    {
+     "kakao_place_id": "1207320787",
+     "name": "섬타르 제주공항점",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "제주특별자치도 제주시 다랑곶1길 9",
+     "address": "제주특별자치도 제주시 노형동 1280-1",
+     "latitude": 33.4875803056988,
+     "longitude": 126.478231964387,
+     "telephone": "064-744-4467",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 454228,
+      "location_tag": 454027
+     }
+    },
+    {
+     "kakao_place_id": "635805766",
+     "name": "섬타르 신제주점",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "제주특별자치도 제주시 연동6길 5",
+     "address": "제주특별자치도 제주시 연동 263-2",
+     "latitude": 33.4855109769623,
+     "longitude": 126.489446282784,
+     "telephone": "064-745-4467",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 454344,
+      "location_tag": 454143
+     }
+    }
+   ]
+  }
+ ],
+ "Db4zSnkB0qJ": [
+  {
+   "order": 0,
+   "name_as_written": "노아이디어피자 이수본점",
+   "search_name": "노아이디어피자 이수본점",
+   "address_raw": "서울 동작구 사당동 83-2",
+   "hint": "서울 동작구 사당동 이수역",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.489820228085,
+     "lng": 126.981644427242
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "동작구"
+   ],
+   "region_soft": [
+    "사당동"
+   ],
+   "picked": {
+    "kakao_place_id": "781307229",
+    "name": "노아이디어피자",
+    "category": "음식점 > 양식 > 피자",
+    "road_address": "서울 동작구 동작대로33가길 5",
+    "address": "서울 동작구 사당동 83-2",
+    "latitude": 37.48972508188872,
+    "longitude": 126.98164580741323,
+    "telephone": "070-8810-0174",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 11
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "781307229",
+     "name": "노아이디어피자",
+     "category": "음식점 > 양식 > 피자",
+     "road_address": "서울 동작구 동작대로33가길 5",
+     "address": "서울 동작구 사당동 83-2",
+     "latitude": 37.48972508188872,
+     "longitude": 126.98164580741323,
+     "telephone": "070-8810-0174",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 11
+     }
+    },
+    {
+     "kakao_place_id": "316267817",
+     "name": "노아이디어피자 신사점",
+     "category": "음식점 > 양식 > 피자",
+     "road_address": "서울 강남구 강남대로152길 65",
+     "address": "서울 강남구 신사동 540-20",
+     "latitude": 37.5189625293487,
+     "longitude": 127.024332862917,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4968
+     }
+    },
+    {
+     "kakao_place_id": "1181591304",
+     "name": "노아이디어피자 목동직영점",
+     "category": "음식점 > 양식 > 피자",
+     "road_address": "서울 양천구 신목로 53",
+     "address": "서울 양천구 신정동 88-5",
+     "latitude": 37.52026744689777,
+     "longitude": 126.8724094881916,
+     "telephone": "070-8830-5898",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 10213
+     }
+    },
+    {
+     "kakao_place_id": "786356016",
+     "name": "노아이디어피자 노원점",
+     "category": "음식점 > 양식 > 피자",
+     "road_address": "서울 노원구 동일로 1345",
+     "address": "서울 노원구 상계동 763-6",
+     "latitude": 37.64870536282,
+     "longitude": 127.061868700468,
+     "telephone": "02-6053-9595",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 19030
+     }
+    },
+    {
+     "kakao_place_id": "940385853",
+     "name": "노아이디어피자 부산대점",
+     "category": "음식점 > 양식 > 피자",
+     "road_address": "부산 금정구 장전로12번길 23",
+     "address": "부산 금정구 장전동 293-72",
+     "latitude": 35.228822664160376,
+     "longitude": 129.0877820512166,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 314267
+     }
+    }
+   ]
+  }
+ ],
+ "De0xN6Fkz7Z": [
+  {
+   "order": 0,
+   "name_as_written": "그랜드 머큐어 임피리얼 팰리스 서울 강남 카페 델마르",
+   "search_name": "카페 델마르",
+   "address_raw": "서울 강남구 논현동 248-7",
+   "hint": "서울 강남구 논현동 학동역",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5138368137549,
+     "lng": 127.035966648819
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "강남구"
+   ],
+   "region_soft": [
+    "논현동"
+   ],
+   "picked": {
+    "kakao_place_id": "21551188",
+    "name": "델마르",
+    "category": "음식점 > 카페",
+    "road_address": "서울 강남구 언주로 640",
+    "address": "서울 강남구 논현동 248-7",
+    "latitude": 37.5140166781384,
+    "longitude": 127.035887783822,
+    "telephone": "02-3440-8123",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 21
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "21551188",
+     "name": "델마르",
+     "category": "음식점 > 카페",
+     "road_address": "서울 강남구 언주로 640",
+     "address": "서울 강남구 논현동 248-7",
+     "latitude": 37.5140166781384,
+     "longitude": 127.035887783822,
+     "telephone": "02-3440-8123",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 21
+     }
+    },
+    {
+     "kakao_place_id": "1844963116",
+     "name": "카페델마르",
+     "category": "음식점 > 카페",
+     "road_address": "전남광주통합특별시 목포시 해양대학로 77",
+     "address": "전남광주통합특별시 목포시 죽교동 465-150",
+     "latitude": 34.78881272005152,
+     "longitude": 126.36604396454196,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 308918
+     }
+    },
+    {
+     "kakao_place_id": "1276095602",
+     "name": "델마르커피",
+     "category": "음식점 > 카페",
+     "road_address": "경남 사천시 용현면 주문길 421",
+     "address": "경남 사천시 용현면 주문리 891-1",
+     "latitude": 35.00076030579765,
+     "longitude": 128.039897945014,
+     "telephone": "010-5513-9056",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 293576
+     }
+    }
+   ]
+  }
+ ],
+ "DetVEHpSRqK": [
+  {
+   "order": 0,
+   "name_as_written": "쑥고개사우나 24시 찜질방",
+   "search_name": "쑥고개사우나",
+   "address_raw": "서울 관악구 쑥고개로 9",
+   "hint": "서울 관악구 신림",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.47757146738,
+     "lng": 126.938123877388
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "관악구"
+   ],
+   "region_soft": [
+    "쑥고개로",
+    "신림"
+   ],
+   "picked": {
+    "kakao_place_id": "26412021",
+    "name": "쑥고개사우나 24시찜질방",
+    "category": "가정,생활 > 목욕탕,사우나 > 찜질방",
+    "road_address": "서울 관악구 쑥고개로 9",
+    "address": "서울 관악구 신림동 94-208",
+    "latitude": 37.47757101663863,
+    "longitude": 126.9381234255363,
+    "telephone": "02-888-8845",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "caption_address_300",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "26412021",
+     "name": "쑥고개사우나 24시찜질방",
+     "category": "가정,생활 > 목욕탕,사우나 > 찜질방",
+     "road_address": "서울 관악구 쑥고개로 9",
+     "address": "서울 관악구 신림동 94-208",
+     "latitude": 37.47757101663863,
+     "longitude": 126.9381234255363,
+     "telephone": "02-888-8845",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1085475440",
+     "name": "쑥고개사우나 이발소",
+     "category": "가정,생활 > 이발소",
+     "road_address": "서울 관악구 쑥고개로 9",
+     "address": "서울 관악구 신림동 94-208",
+     "latitude": 37.47757101663863,
+     "longitude": 126.9381234255363,
+     "telephone": "02-888-8845",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
+ ],
+ "DeglieYFD-9": [
+  {
+   "order": 0,
+   "name_as_written": "아베베 베이커리 서울",
+   "search_name": "아베베베이커리 서울",
+   "address_raw": "서울 종로구 청계천로 201 1, 2, 3층",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5695463288204,
+     "lng": 126.999943855435
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "청계천로"
+   ],
+   "picked": {
+    "kakao_place_id": "803688018",
+    "name": "아베베베이커리 서울",
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "road_address": "서울 종로구 청계천로 201",
+    "address": "서울 종로구 예지동 269-27",
+    "latitude": 37.5695381297673,
+    "longitude": 126.999943402662,
+    "telephone": "010-5365-7206",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "803688018",
+     "name": "아베베베이커리 서울",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "서울 종로구 청계천로 201",
+     "address": "서울 종로구 예지동 269-27",
+     "latitude": 37.5695381297673,
+     "longitude": 126.999943402662,
+     "telephone": "010-5365-7206",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "시애틀커피하우스 청계천점",
+   "search_name": "시애틀커피하우스 청계천점",
+   "address_raw": "서울 종로구 수표로 83 1층 101호",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5687426123799,
+     "lng": 126.989366039295
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "수표로"
+   ],
+   "picked": {
+    "kakao_place_id": "921223644",
+    "name": "시애틀커피하우스",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "서울 종로구 수표로 83",
+    "address": "서울 종로구 관수동 154-1",
+    "latitude": 37.5687429728291,
+    "longitude": 126.989366605211,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "921223644",
+     "name": "시애틀커피하우스",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "서울 종로구 수표로 83",
+     "address": "서울 종로구 관수동 154-1",
+     "latitude": 37.5687429728291,
+     "longitude": 126.989366605211,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "492735630",
+     "name": "시애틀커피하우스 종로3가역점",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "서울 종로구 종로 125",
+     "address": "서울 종로구 종로3가 18",
+     "latitude": 37.5706793881329,
+     "longitude": 126.991544228705,
+     "telephone": "070-8835-9356",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 289
+     }
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "부빙",
+   "search_name": "부빙",
+   "address_raw": "서울 종로구 창의문로 136 부빙",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5927746538404,
+     "lng": 126.96544134109
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "창의문로",
+    "부빙"
+   ],
+   "picked": {
+    "kakao_place_id": "20459372",
+    "name": "부빙",
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "road_address": "서울 종로구 창의문로 136",
+    "address": "서울 종로구 부암동 254-2",
+    "latitude": 37.5927570754853,
+    "longitude": 126.965410550705,
+    "telephone": "02-394-8288",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 3
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "20459372",
+     "name": "부빙",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 종로구 창의문로 136",
+     "address": "서울 종로구 부암동 254-2",
+     "latitude": 37.5927570754853,
+     "longitude": 126.965410550705,
+     "telephone": "02-394-8288",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3
+     }
+    },
+    {
+     "kakao_place_id": "1464651629",
+     "name": "부빙 북촌점",
+     "category": "음식점 > 카페",
+     "road_address": "서울 종로구 북촌로7길 3-4",
+     "address": "서울 종로구 가회동 141",
+     "latitude": 37.5800931805677,
+     "longitude": 126.984612408025,
+     "telephone": "02-747-8288",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2200
+     }
+    },
+    {
+     "kakao_place_id": "393221490",
+     "name": "부빙",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 마포구 성미산로 155",
+     "address": "서울 마포구 연남동 240-23",
+     "latitude": 37.5645560807958,
+     "longitude": 126.923522852935,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4847
+     }
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "파티스리 데시데",
+   "search_name": "파티스리 데시데",
+   "address_raw": "서울 종로구 삼청로 22-31 1층",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5778297265265,
+     "lng": 126.9805010742
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "삼청로"
+   ],
+   "picked": {
+    "kakao_place_id": "1320230164",
+    "name": "파티스리 데시데",
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "road_address": "서울 종로구 삼청로 22-31",
+    "address": "서울 종로구 사간동 41",
+    "latitude": 37.5778301770483,
+    "longitude": 126.980501187289,
+    "telephone": "02-733-9092",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1320230164",
+     "name": "파티스리 데시데",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 종로구 삼청로 22-31",
+     "address": "서울 종로구 사간동 41",
+     "latitude": 37.5778301770483,
+     "longitude": 126.980501187289,
+     "telephone": "02-733-9092",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "name_as_written": "쭈악쭈악 서순라길",
+   "search_name": "쭈악쭈악 서순라길",
+   "address_raw": "서울 종로구 율곡로10길 77",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5740498348106,
+     "lng": 126.991605655653
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1367618688",
+    "name": "쭈악쭈악",
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "road_address": "서울 종로구 율곡로10길 77",
+    "address": "서울 종로구 권농동 187-10",
+    "latitude": 37.57402478702659,
+    "longitude": 126.99160384724104,
+    "telephone": "02-1544-4223",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 3
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1367618688",
+     "name": "쭈악쭈악",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "서울 종로구 율곡로10길 77",
+     "address": "서울 종로구 권농동 187-10",
+     "latitude": 37.57402478702659,
+     "longitude": 126.99160384724104,
+     "telephone": "02-1544-4223",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3
+     }
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "name_as_written": "하이웨스트 익선",
+   "search_name": "하이웨스트 익선",
+   "address_raw": "서울 종로구 돈화문로11다길 18",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5731322825305,
+     "lng": 126.990683064504
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "2084457534",
+    "name": "하이웨스트 익선",
+    "category": "음식점 > 카페",
+    "road_address": "서울 종로구 돈화문로11다길 18",
+    "address": "서울 종로구 돈의동 13",
+    "latitude": 37.573123722235565,
+    "longitude": 126.99067231156042,
+    "telephone": "116",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "2084457534",
+     "name": "하이웨스트 익선",
+     "category": "음식점 > 카페",
+     "road_address": "서울 종로구 돈화문로11다길 18",
+     "address": "서울 종로구 돈의동 13",
+     "latitude": 37.573123722235565,
+     "longitude": 126.99067231156042,
+     "telephone": "116",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    }
+   ]
+  },
+  {
+   "order": 6,
+   "name_as_written": "로로로디저트",
+   "search_name": "로로로디저트",
+   "address_raw": "서울 종로구 자하문로5길 11 1층",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5776090612955,
+     "lng": 126.971195525402
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "693104857",
+    "name": "로로로디저트",
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "road_address": "서울 종로구 자하문로5길 11",
+    "address": "서울 종로구 체부동 136",
+    "latitude": 37.577607529356854,
+    "longitude": 126.97119450713052,
+    "telephone": "0502-5553-2425",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "693104857",
+     "name": "로로로디저트",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 종로구 자하문로5길 11",
+     "address": "서울 종로구 체부동 136",
+     "latitude": 37.577607529356854,
+     "longitude": 126.97119450713052,
+     "telephone": "0502-5553-2425",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  },
+  {
+   "order": 7,
+   "name_as_written": "푸노야 서순라점",
+   "search_name": "푸노야 서순라점",
+   "address_raw": "서울 종로구 돈화문로 67",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5745031513348,
+     "lng": 126.990748777392
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "돈화문로"
+   ],
+   "picked": {
+    "kakao_place_id": "1006323071",
+    "name": "푸노야 서순라점",
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "road_address": "서울 종로구 돈화문로 67",
+    "address": "서울 종로구 와룡동 171-1",
+    "latitude": 37.5745031513614,
+    "longitude": 126.990749116998,
+    "telephone": "010-5508-9040",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1006323071",
+     "name": "푸노야 서순라점",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 종로구 돈화문로 67",
+     "address": "서울 종로구 와룡동 171-1",
+     "latitude": 37.5745031513614,
+     "longitude": 126.990749116998,
+     "telephone": "010-5508-9040",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1893621796",
+     "name": "푸노야",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 종로구 북촌로 22",
+     "address": "서울 종로구 재동 49-6",
+     "latitude": 37.5787453945362,
+     "longitude": 126.985407409848,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 666
+     }
+    },
+    {
+     "kakao_place_id": "580130749",
+     "name": "푸노야",
+     "category": "음식점 > 카페",
+     "road_address": "서울 마포구 손기정로 5",
+     "address": "서울 마포구 아현동 699",
+     "latitude": 37.557763684176486,
+     "longitude": 126.96072649787136,
+     "telephone": "0507-1340-9165",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3235
+     }
+    },
+    {
+     "kakao_place_id": "17743908",
+     "name": "푸노 키즈복싱 풍무관",
+     "category": "스포츠,레저 > 복싱,권투 > 복싱,권투장",
+     "road_address": "경기 김포시 풍무로 110",
+     "address": "경기 김포시 풍무동 109-13",
+     "latitude": 37.6052195185083,
+     "longitude": 126.722654158896,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 23868
+     }
+    },
+    {
+     "kakao_place_id": "115232394",
+     "name": "푸노복싱 사우점",
+     "category": "스포츠,레저 > 복싱,권투 > 복싱,권투장",
+     "road_address": "경기 김포시 사우중로 77",
+     "address": "경기 김포시 북변동 824",
+     "latitude": 37.6215891917598,
+     "longitude": 126.720219150698,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 24402
+     }
+    }
+   ]
+  },
+  {
+   "order": 8,
+   "name_as_written": "미라보쇼콜라",
+   "search_name": "미라보쇼콜라",
+   "address_raw": "서울 종로구 자하문로5길 6",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5778050771461,
+     "lng": 126.97139956245
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "26436728",
+    "name": "미라보쇼콜라",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "서울 종로구 자하문로5길 6",
+    "address": "서울 종로구 체부동 88-2",
+    "latitude": 37.5777985899396,
+    "longitude": 126.971399338516,
+    "telephone": "02-720-8652",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "26436728",
+     "name": "미라보쇼콜라",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "서울 종로구 자하문로5길 6",
+     "address": "서울 종로구 체부동 88-2",
+     "latitude": 37.5777985899396,
+     "longitude": 126.971399338516,
+     "telephone": "02-720-8652",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    }
+   ]
+  }
+ ],
+ "DZ_corEEwOe": [
+  {
+   "order": 0,
+   "name_as_written": "서대문 한식뷔페",
+   "search_name": "서대문 한식뷔페",
+   "address_raw": "서울 서대문구 연희로 251 2층",
+   "hint": "서울 서대문구 연희동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "medium",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5794963470871,
+     "lng": 126.935876529442
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "서대문구"
+   ],
+   "region_soft": [
+    "연희로",
+    "연희동"
+   ],
+   "picked": {
+    "kakao_place_id": "937519118",
+    "name": "서대문한식뷔페",
+    "category": "음식점 > 뷔페 > 한식뷔페",
+    "road_address": "서울 서대문구 연희로 251",
+    "address": "서울 서대문구 연희동 169-14",
+    "latitude": 37.5794965274702,
+    "longitude": 126.935876868917,
+    "telephone": "02-374-2004",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "937519118",
+     "name": "서대문한식뷔페",
+     "category": "음식점 > 뷔페 > 한식뷔페",
+     "road_address": "서울 서대문구 연희로 251",
+     "address": "서울 서대문구 연희동 169-14",
+     "latitude": 37.5794965274702,
+     "longitude": 126.935876868917,
+     "telephone": "02-374-2004",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1983925670",
+     "name": "통큰한식부페",
+     "category": "음식점 > 뷔페 > 한식뷔페",
+     "road_address": "서울 서대문구 증가로 131",
+     "address": "서울 서대문구 남가좌동 345-2",
+     "latitude": 37.5772805108073,
+     "longitude": 126.923025317712,
+     "telephone": "070-8150-0629",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1159
+     }
+    },
+    {
+     "kakao_place_id": "23298030",
+     "name": "레몬",
+     "category": "음식점 > 뷔페 > 한식뷔페",
+     "road_address": "서울 서대문구 연희로10길 78",
+     "address": "서울 서대문구 연희동 339-4",
+     "latitude": 37.5638105666936,
+     "longitude": 126.933279115196,
+     "telephone": "02-326-1379",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1759
+     }
+    },
+    {
+     "kakao_place_id": "2042760119",
+     "name": "뚱이네한식뷔페 3호점",
+     "category": "음식점 > 뷔페 > 한식뷔페",
+     "road_address": "서울 서대문구 증가로30길 29-2",
+     "address": "서울 서대문구 북가좌동 337-10",
+     "latitude": 37.5842106661651,
+     "longitude": 126.913502305609,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 2040
+     }
+    },
+    {
+     "kakao_place_id": "2033639453",
+     "name": "연남정 본점",
+     "category": "음식점 > 뷔페 > 한식뷔페",
+     "road_address": "서울 마포구 연남로 79",
+     "address": "서울 마포구 연남동 364-25",
+     "latitude": 37.56589989747935,
+     "longitude": 126.91877319460804,
+     "telephone": "02-322-0102",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 2135
+     }
+    },
+    {
+     "kakao_place_id": "1282938833",
+     "name": "엘림식당",
+     "category": "음식점 > 뷔페 > 한식뷔페",
+     "road_address": "서울 은평구 응암로22길 5-4",
+     "address": "서울 은평구 응암동 427-107",
+     "latitude": 37.5940082395965,
+     "longitude": 126.918835502822,
+     "telephone": "02-355-1044",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 2204
+     }
+    },
+    {
+     "kakao_place_id": "873937452",
+     "name": "본가백반부페함바전문",
+     "category": "음식점 > 한식",
+     "road_address": "서울 서대문구 홍은중앙로 75-4",
+     "address": "서울 서대문구 홍은동 11-393",
+     "latitude": 37.59802888845358,
+     "longitude": 126.94641359949806,
+     "telephone": "02-396-1358",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 2260
+     }
+    },
+    {
+     "kakao_place_id": "450265319",
+     "name": "한식부페",
+     "category": "음식점 > 뷔페 > 한식뷔페",
+     "road_address": "서울 은평구 증산로15길 6",
+     "address": "서울 은평구 신사동 339-11",
+     "latitude": 37.5889291968781,
+     "longitude": 126.912324977008,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 2325
+     }
+    }
+   ]
+  }
+ ],
+ "DeatNZXn3B3": [
+  {
+   "order": 0,
+   "name_as_written": "온달 소갈비와 제철음식",
+   "search_name": "온달 소갈비와 제철음식",
+   "address_raw": "서울 서대문구 증가로 28 1층",
+   "hint": "서울 서대문구 연희동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5707237084519,
+     "lng": 126.930591438051
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "서대문구"
+   ],
+   "region_soft": [
+    "증가로",
+    "연희동"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DeLXVeDO7gz": [
+  {
+   "order": 0,
+   "name_as_written": "혜화 나누미떡볶이",
+   "search_name": "혜화 나누미떡볶이",
+   "address_raw": null,
+   "hint": "서울 혜화",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울"
+   ],
+   "region_soft": [
+    "혜화"
+   ],
+   "picked": null,
+   "method": "one_outside_region",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "10199904",
+     "name": "나누미떡볶이 성대본점",
+     "category": "음식점 > 분식 > 떡볶이",
+     "road_address": "서울 종로구 성균관로 9-1",
+     "address": "서울 종로구 명륜2가 225",
+     "latitude": 37.58370174345993,
+     "longitude": 126.99791682343135,
+     "telephone": "02-747-0881",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "이수 애플하우스",
+   "search_name": "이수 애플하우스",
+   "address_raw": null,
+   "hint": "서울 이수",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울"
+   ],
+   "region_soft": [
+    "이수"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "10587024",
+     "name": "애플하우스 이수",
+     "category": "음식점 > 분식 > 떡볶이",
+     "road_address": "서울 동작구 동작대로27다길 29",
+     "address": "서울 동작구 사당동 138-4",
+     "latitude": 37.4862749512195,
+     "longitude": 126.98057475807556,
+     "telephone": "02-595-1629",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "압구정 쌍둥이네",
+   "search_name": "압구정 쌍둥이네",
+   "address_raw": null,
+   "hint": "서울 압구정",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울"
+   ],
+   "region_soft": [
+    "압구정"
+   ],
+   "picked": {
+    "kakao_place_id": "13311756",
+    "name": "쌍둥이네",
+    "category": "음식점 > 분식",
+    "road_address": "서울 강남구 압구정로29길 72-1",
+    "address": "서울 강남구 압구정동 454",
+    "latitude": 37.53227838778755,
+    "longitude": 127.02859005840386,
+    "telephone": "02-547-1690",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "13311756",
+     "name": "쌍둥이네",
+     "category": "음식점 > 분식",
+     "road_address": "서울 강남구 압구정로29길 72-1",
+     "address": "서울 강남구 압구정동 454",
+     "latitude": 37.53227838778755,
+     "longitude": 127.02859005840386,
+     "telephone": "02-547-1690",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "홍대 조폭떡볶이",
+   "search_name": "홍대 조폭떡볶이",
+   "address_raw": null,
+   "hint": "서울 홍대",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울"
+   ],
+   "region_soft": [
+    "홍대"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1260873032",
+     "name": "홍대조폭떡볶이",
+     "category": "음식점 > 분식 > 떡볶이",
+     "road_address": "서울 마포구 와우산로29길 26",
+     "address": "서울 마포구 서교동 328-18",
+     "latitude": 37.5552690731955,
+     "longitude": 126.928584390234,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "19382069",
+     "name": "홍대조폭떡볶이 홍대2호점",
+     "category": "음식점 > 분식 > 떡볶이",
+     "road_address": "서울 마포구 홍익로6길 38",
+     "address": "서울 마포구 동교동 164-17",
+     "latitude": 37.5558796368221,
+     "longitude": 126.923761463926,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "name_as_written": "성남미금 영심이",
+   "search_name": "성남 미금 영심이",
+   "address_raw": null,
+   "hint": "성남 미금",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "성남",
+    "미금"
+   ],
+   "picked": {
+    "kakao_place_id": "912953998",
+    "name": "영심이 미금점",
+    "category": "음식점 > 분식",
+    "road_address": "경기 성남시 분당구 성남대로 165",
+    "address": "경기 성남시 분당구 금곡동 161",
+    "latitude": 37.3506190017449,
+    "longitude": 127.10848598013219,
+    "telephone": "031-782-4090",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "912953998",
+     "name": "영심이 미금점",
+     "category": "음식점 > 분식",
+     "road_address": "경기 성남시 분당구 성남대로 165",
+     "address": "경기 성남시 분당구 금곡동 161",
+     "latitude": 37.3506190017449,
+     "longitude": 127.10848598013219,
+     "telephone": "031-782-4090",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "21687397",
+     "name": "영심이떡볶이&김밥 분당구미점",
+     "category": "음식점 > 분식 > 떡볶이",
+     "road_address": "경기 성남시 분당구 미금로 48",
+     "address": "경기 성남시 분당구 구미동 205-1",
+     "latitude": 37.3377545854003,
+     "longitude": 127.116506613774,
+     "telephone": "031-711-6364",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "C1tA-Y3p2_V": [
+  {
+   "order": 0,
+   "name_as_written": "아우름클리닉",
+   "search_name": "아우름클리닉",
+   "address_raw": "서울시 서초구 강남대로 429",
+   "hint": "서울 서초구",
+   "phone": "02-594-0080",
+   "from": "location_tag",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5007943673082,
+     "lng": 127.025772945159
+    },
+    {
+     "kind": "location_tag",
+     "lat": 37.515,
+     "lng": 127.016
+    }
+   ],
+   "region_strong": [
+    "서울시",
+    "서초구",
+    "서울"
+   ],
+   "region_soft": [
+    "강남대로"
+   ],
+   "picked": {
+    "kakao_place_id": "18412092",
+    "name": "아우름의원",
+    "category": "의료,건강 > 병원 > 피부과",
+    "road_address": "서울 서초구 강남대로 429",
+    "address": "서울 서초구 서초동 1305-8",
+    "latitude": 37.5008033718449,
+    "longitude": 127.0257982806,
+    "telephone": "02-594-0080",
+    "via": "api",
+    "name_match": false,
+    "dist_m": {
+     "caption_address": 2,
+     "location_tag": 1800
+    }
+   },
+   "method": "address_exact_other_name",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "18412092",
+     "name": "아우름의원",
+     "category": "의료,건강 > 병원 > 피부과",
+     "road_address": "서울 서초구 강남대로 429",
+     "address": "서울 서초구 서초동 1305-8",
+     "latitude": 37.5008033718449,
+     "longitude": 127.0257982806,
+     "telephone": "02-594-0080",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 2,
+      "location_tag": 1800
+     }
+    }
+   ]
+  }
+ ],
+ "DANBPtqP-wN": [
+  {
+   "order": 0,
+   "name_as_written": "방목 2호점",
+   "search_name": "방목 2호점",
+   "address_raw": "서울 성북구 삼선교로11길 18",
+   "hint": "서울 성북구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5886023066145,
+     "lng": 127.009794402338
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "성북구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1455206744",
+    "name": "방목 2호점",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "서울 성북구 삼선교로11길 18",
+    "address": "서울 성북구 삼선동2가 11",
+    "latitude": 37.5886460038663,
+    "longitude": 127.009805164306,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 5
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1455206744",
+     "name": "방목 2호점",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "서울 성북구 삼선교로11길 18",
+     "address": "서울 성북구 삼선동2가 11",
+     "latitude": 37.5886460038663,
+     "longitude": 127.009805164306,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5
+     }
+    },
+    {
+     "kakao_place_id": "1965759429",
+     "name": "방목",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "서울 성북구 동소문로6길 20-23",
+     "address": "서울 성북구 동소문동2가 132",
+     "latitude": 37.587964115070235,
+     "longitude": 127.00759949913108,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 206
+     }
+    },
+    {
+     "kakao_place_id": "12430857",
+     "name": "제주방목흑도야지",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "서울 용산구 이촌로29길 9",
+     "address": "서울 용산구 한강로3가 40-80",
+     "latitude": 37.524382129038244,
+     "longitude": 126.95950074418414,
+     "telephone": "02-790-7133",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 8405
+     }
+    },
+    {
+     "kakao_place_id": "16735769",
+     "name": "솔밭제주방목돼지",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "서울 강서구 강서로5나길 12",
+     "address": "서울 강서구 화곡동 904-11",
+     "latitude": 37.52872092594461,
+     "longitude": 126.84756581777769,
+     "telephone": "02-2699-9793",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 15774
+     }
+    },
+    {
+     "kakao_place_id": "21292836",
+     "name": "제주방목흑돼지 신갈점",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "경기 용인시 기흥구 기흥로 24",
+     "address": "경기 용인시 기흥구 구갈동 377-3",
+     "latitude": 37.278299192510005,
+     "longitude": 127.11620180369515,
+     "telephone": "031-281-5556",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 35760
+     }
+    },
+    {
+     "kakao_place_id": "21346016",
+     "name": "언제나방목닭식당",
+     "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+     "road_address": "충북 제천시 백운면 덕동로 192",
+     "address": "충북 제천시 백운면 덕동리 101-1",
+     "latitude": 37.2003403375879,
+     "longitude": 127.981613002912,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 96095
+     }
+    },
+    {
+     "kakao_place_id": "25371971",
+     "name": "찰방목골",
+     "category": "여행 > 관광,명소 > 계곡",
+     "road_address": null,
+     "address": "강원특별자치도 원주시 신림면 금창리",
+     "latitude": 37.2442253311899,
+     "longitude": 128.032225965069,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 98080
+     }
+    },
+    {
+     "kakao_place_id": "21335841",
+     "name": "방목흑돼지촌식당",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "대전 중구 동서대로1439번길 28",
+     "address": "대전 중구 중촌동 395-18",
+     "latitude": 36.3372791542075,
+     "longitude": 127.414433610531,
+     "telephone": "042-254-1615",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 143710
+     }
+    }
+   ]
+  }
+ ],
+ "DKI0dAcSBqK": [
+  {
+   "order": 0,
+   "name_as_written": "잊힐리야 연남",
+   "search_name": "잊힐리야 연남",
+   "address_raw": "서울 마포구 연남동 387-14",
+   "hint": "서울 마포구 연남동 홍대입구역",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5627639104695,
+     "lng": 126.92549748904
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [
+    "연남동"
+   ],
+   "picked": {
+    "kakao_place_id": "831247871",
+    "name": "잊힐리야 연남",
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "road_address": "서울 마포구 동교로 262-8",
+    "address": "서울 마포구 연남동 387-14",
+    "latitude": 37.5627589542847,
+    "longitude": 126.925496362131,
+    "telephone": "02-6404-4966",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "831247871",
+     "name": "잊힐리야 연남",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 마포구 동교로 262-8",
+     "address": "서울 마포구 연남동 387-14",
+     "latitude": 37.5627589542847,
+     "longitude": 126.925496362131,
+     "telephone": "02-6404-4966",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    }
+   ]
+  }
+ ],
+ "DLBsP8Wy81F": [
+  {
+   "order": 0,
+   "name_as_written": "규카츠정 용산점",
+   "search_name": "규카츠정 용산점",
+   "address_raw": "서울특별시 한강대로52길 29-10 1층",
+   "hint": "서울 용산",
+   "phone": "0507-1462-1608",
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5316175429546,
+     "lng": 126.973112797665
+    }
+   ],
+   "region_strong": [
+    "서울"
+   ],
+   "region_soft": [
+    "용산"
+   ],
+   "picked": {
+    "kakao_place_id": "458434613",
+    "name": "규카츠정 용산점",
+    "category": "음식점 > 일식",
+    "road_address": "서울 용산구 한강대로52길 29-10",
+    "address": "서울 용산구 한강로1가 221-2",
+    "latitude": 37.531612045585,
+    "longitude": 126.973107255909,
+    "telephone": "070-8211-1343",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "458434613",
+     "name": "규카츠정 용산점",
+     "category": "음식점 > 일식",
+     "road_address": "서울 용산구 한강대로52길 29-10",
+     "address": "서울 용산구 한강로1가 221-2",
+     "latitude": 37.531612045585,
+     "longitude": 126.973107255909,
+     "telephone": "070-8211-1343",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    },
+    {
+     "kakao_place_id": "599468505",
+     "name": "규카츠정 연남점",
+     "category": "음식점 > 일식 > 일식집",
+     "road_address": "서울 마포구 동교로 266-11",
+     "address": "서울 마포구 연남동 228-3",
+     "latitude": 37.5629187302678,
+     "longitude": 126.925972710335,
+     "telephone": "02-332-5009",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5421
+     }
+    },
+    {
+     "kakao_place_id": "437242735",
+     "name": "규카츠정 압구정로데오점",
+     "category": "음식점 > 일식 > 돈까스,우동",
+     "road_address": "서울 강남구 도산대로49길 34",
+     "address": "서울 강남구 신사동 656-23",
+     "latitude": 37.525142762858,
+     "longitude": 127.037188423401,
+     "telephone": "02-545-3176",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5696
+     }
+    },
+    {
+     "kakao_place_id": "747388662",
+     "name": "규카츠정 성수점",
+     "category": "음식점 > 일식",
+     "road_address": "서울 성동구 아차산로 96",
+     "address": "서울 성동구 성수동2가 314-6",
+     "latitude": 37.54455870536792,
+     "longitude": 127.05495238148269,
+     "telephone": "02-499-5009",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 7358
+     }
+    },
+    {
+     "kakao_place_id": "1297744371",
+     "name": "규카츠정 마곡점",
+     "category": "음식점 > 일식",
+     "road_address": "서울 강서구 공항대로 227",
+     "address": "서울 강서구 마곡동 774-4",
+     "latitude": 37.5596304323173,
+     "longitude": 126.83281102991,
+     "telephone": "070-5110-3522",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 12756
+     }
+    },
+    {
+     "kakao_place_id": "230608442",
+     "name": "규카츠정 판교점",
+     "category": "음식점 > 일식",
+     "road_address": "경기 성남시 분당구 판교역로 231",
+     "address": "경기 성남시 분당구 삼평동 680",
+     "latitude": 37.401324013913076,
+     "longitude": 127.10864938584024,
+     "telephone": "070-4323-6201",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 18788
+     }
+    },
+    {
+     "kakao_place_id": "1562212340",
+     "name": "규카츠정 행리단길점",
+     "category": "음식점 > 일식 > 돈까스,우동",
+     "road_address": "경기 수원시 팔달구 화서문로 38",
+     "address": "경기 수원시 팔달구 신풍동 57",
+     "latitude": 37.284996266309754,
+     "longitude": 127.01211118514628,
+     "telephone": "070-8657-3607",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 27639
+     }
+    },
+    {
+     "kakao_place_id": "653793149",
+     "name": "규카츠정",
+     "category": "음식점 > 일식 > 돈까스,우동",
+     "road_address": "대전 서구 대덕대로241번길 20",
+     "address": "대전 서구 둔산동 1022",
+     "latitude": 36.3544800133569,
+     "longitude": 127.378256581695,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 135753
+     }
+    }
+   ]
+  }
+ ],
+ "DNnVcTfzk7g": [
+  {
+   "order": 0,
+   "name_as_written": "기요한",
+   "search_name": "기요한",
+   "address_raw": "서울 마포구 동교로12길 3 1층",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5541013158909,
+     "lng": 126.91242928368
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "736634882",
+    "name": "기요한",
+    "category": "음식점 > 일식",
+    "road_address": "서울 마포구 동교로12길 3",
+    "address": "서울 마포구 서교동 480-6",
+    "latitude": 37.5541130077847,
+    "longitude": 126.912400864,
+    "telephone": "02-332-5485",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 3
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "736634882",
+     "name": "기요한",
+     "category": "음식점 > 일식",
+     "road_address": "서울 마포구 동교로12길 3",
+     "address": "서울 마포구 서교동 480-6",
+     "latitude": 37.5541130077847,
+     "longitude": 126.912400864,
+     "telephone": "02-332-5485",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3
+     }
+    },
+    {
+     "kakao_place_id": "83284735",
+     "name": "기요항 기요한 부산역점",
+     "category": "음식점 > 일식",
+     "road_address": "부산 동구 중앙대로214번길 7-7",
+     "address": "부산 동구 초량동 1200-14",
+     "latitude": 35.1165213067231,
+     "longitude": 129.041526806493,
+     "telephone": "051-442-5767",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 331394
+     }
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "포썸",
+   "search_name": "포썸",
+   "address_raw": "서울 마포구 희우정로 77 상가동 106호 마포한강 아이파크",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5531729682225,
+     "lng": 126.902698099648
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [
+    "희우정로",
+    "상가동",
+    "마포한강",
+    "아이파크"
+   ],
+   "picked": {
+    "kakao_place_id": "1296705695",
+    "name": "포썸",
+    "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+    "road_address": "서울 마포구 희우정로 77",
+    "address": "서울 마포구 망원동 521",
+    "latitude": 37.552895978358535,
+    "longitude": 126.90343813534368,
+    "telephone": "070-4413-0915",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 72
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1296705695",
+     "name": "포썸",
+     "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+     "road_address": "서울 마포구 희우정로 77",
+     "address": "서울 마포구 망원동 521",
+     "latitude": 37.552895978358535,
+     "longitude": 126.90343813534368,
+     "telephone": "070-4413-0915",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 72
+     }
+    },
+    {
+     "kakao_place_id": "35020760",
+     "name": "포썸플레이스",
+     "category": "가정,생활 > 반려동물",
+     "road_address": "서울 마포구 성미산로 194-7",
+     "address": "서울 마포구 연남동 227-19",
+     "latitude": 37.5625063317939,
+     "longitude": 126.926385108189,
+     "telephone": "070-7543-4957",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2332
+     }
+    },
+    {
+     "kakao_place_id": "27191770",
+     "name": "포썸컴퍼니",
+     "category": "서비스,산업 > 마케팅",
+     "road_address": "서울 영등포구 당산로41길 11",
+     "address": "서울 영등포구 당산동4가 80",
+     "latitude": 37.5308595271161,
+     "longitude": 126.898299623185,
+     "telephone": "02-2672-2908",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2511
+     }
+    },
+    {
+     "kakao_place_id": "1976022877",
+     "name": "포썸무브먼트",
+     "category": "서비스,산업 > 디자인",
+     "road_address": "서울 마포구 대흥로6길 8",
+     "address": "서울 마포구 용강동 494-85",
+     "latitude": 37.54272465011,
+     "longitude": 126.938507525627,
+     "telephone": "0507-1319-6014",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3364
+     }
+    },
+    {
+     "kakao_place_id": "843250339",
+     "name": "포썸",
+     "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+     "road_address": "서울 성북구 동소문로 125",
+     "address": "서울 성북구 동선동4가 111-1",
+     "latitude": 37.5941518686256,
+     "longitude": 127.018221284961,
+     "telephone": "02-921-3061",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 11154
+     }
+    },
+    {
+     "kakao_place_id": "2090979561",
+     "name": "포썸골프",
+     "category": "스포츠,레저 > 스포츠용품 > 골프용품",
+     "road_address": "서울 강남구 강남대로118길 45",
+     "address": "서울 강남구 논현동 181-9",
+     "latitude": 37.5074670148827,
+     "longitude": 127.026669188384,
+     "telephone": "1577-9055",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 12056
+     }
+    },
+    {
+     "kakao_place_id": "1933209181",
+     "name": "포썸노래클럽",
+     "category": "가정,생활 > 유흥시설 > 유흥주점",
+     "road_address": "경기 부천시 원미구 부일로199번길 21",
+     "address": "경기 부천시 원미구 상동 414-1",
+     "latitude": 37.4894154169599,
+     "longitude": 126.751837436015,
+     "telephone": "010-2868-7674",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 15076
+     }
+    },
+    {
+     "kakao_place_id": "1013243468",
+     "name": "포썸노래방",
+     "category": "가정,생활 > 여가시설 > 노래방",
+     "road_address": "서울 광진구 아차산로49길 29",
+     "address": "서울 광진구 구의동 252-18",
+     "latitude": 37.538193002437005,
+     "longitude": 127.0842381394206,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 16092
+     }
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "피자 포르짜 망원본점",
+   "search_name": "피자포르짜 망원본점",
+   "address_raw": "서울 마포구 망원로6길 57 1층",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5544803557495,
+     "lng": 126.904068382249
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "683256489",
+    "name": "피자포르짜",
+    "category": "음식점 > 양식 > 피자",
+    "road_address": "서울 마포구 망원로6길 57",
+    "address": "서울 마포구 망원동 399-7",
+    "latitude": 37.55445968274339,
+    "longitude": 126.90401895266125,
+    "telephone": "02-3144-4688",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 5
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "683256489",
+     "name": "피자포르짜",
+     "category": "음식점 > 양식 > 피자",
+     "road_address": "서울 마포구 망원로6길 57",
+     "address": "서울 마포구 망원동 399-7",
+     "latitude": 37.55445968274339,
+     "longitude": 126.90401895266125,
+     "telephone": "02-3144-4688",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5
+     }
+    },
+    {
+     "kakao_place_id": "2055623300",
+     "name": "피자포르짜그란데",
+     "category": "음식점 > 양식 > 이탈리안",
+     "road_address": "경기 용인시 기흥구 기흥단지로 64-5",
+     "address": "경기 용인시 기흥구 고매동 410-2",
+     "latitude": 37.22629584404779,
+     "longitude": 127.10620616358432,
+     "telephone": "031-287-4688",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 40628
+     }
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "진성만두 망원시장점",
+   "search_name": "진성만두 망원시장점",
+   "address_raw": "서울 마포구 월드컵로13길 9 1층 2호",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5555868459179,
+     "lng": 126.909750991276
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "547879736",
+    "name": "진성만두 망원본점",
+    "category": "음식점 > 분식",
+    "road_address": "서울 마포구 월드컵로13길 9",
+    "address": "서울 마포구 망원동 378-1",
+    "latitude": 37.55555261574912,
+    "longitude": 126.90976110499653,
+    "telephone": "02-323-2443",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 4
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "547879736",
+     "name": "진성만두 망원본점",
+     "category": "음식점 > 분식",
+     "road_address": "서울 마포구 월드컵로13길 9",
+     "address": "서울 마포구 망원동 378-1",
+     "latitude": 37.55555261574912,
+     "longitude": 126.90976110499653,
+     "telephone": "02-323-2443",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4
+     }
+    },
+    {
+     "kakao_place_id": "436756597",
+     "name": "진성만두 용두점",
+     "category": "음식점 > 분식",
+     "road_address": "서울 동대문구 왕산로22길 30",
+     "address": "서울 동대문구 용두동 105-27",
+     "latitude": 37.5767053577463,
+     "longitude": 127.033282423651,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 11138
+     }
+    },
+    {
+     "kakao_place_id": "1228089283",
+     "name": "진성만두 아차산점",
+     "category": "음식점 > 분식",
+     "road_address": "서울 광진구 천호대로129길 16",
+     "address": "서울 광진구 구의동 52-15",
+     "latitude": 37.5526186340048,
+     "longitude": 127.090674453256,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 15952
+     }
+    },
+    {
+     "kakao_place_id": "16418709",
+     "name": "진성칼국수보쌈",
+     "category": "음식점 > 한식 > 국수 > 칼국수",
+     "road_address": "서울 강남구 삼성로133길 3",
+     "address": "서울 강남구 청담동 47",
+     "latitude": 37.51964585510584,
+     "longitude": 127.04920687851137,
+     "telephone": "02-511-8157",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 12929
+     }
+    },
+    {
+     "kakao_place_id": "1379436443",
+     "name": "진성밥상",
+     "category": "음식점 > 한식",
+     "road_address": "서울 동대문구 답십리로66길 63",
+     "address": "서울 동대문구 장안동 392-1",
+     "latitude": 37.56983888099767,
+     "longitude": 127.06715866720846,
+     "telephone": "010-3575-5465",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 13965
+     }
+    },
+    {
+     "kakao_place_id": "16056896",
+     "name": "진성손만두찐빵",
+     "category": "음식점 > 분식",
+     "road_address": "서울 성북구 돌곶이로 21",
+     "address": "서울 성북구 석관동 323-3",
+     "latitude": 37.60644763309112,
+     "longitude": 127.06122099771217,
+     "telephone": "070-7543-7663",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 14496
+     }
+    },
+    {
+     "kakao_place_id": "19736338",
+     "name": "노작진성아구찜 동탄본점",
+     "category": "음식점 > 한식 > 해물,생선 > 아구",
+     "road_address": "경기 화성시 동탄구 노작로1길 14",
+     "address": "경기 화성시 동탄구 반송동 124-14",
+     "latitude": 37.1959348478073,
+     "longitude": 127.081313081261,
+     "telephone": "031-613-9143",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 42768
+     }
+    },
+    {
+     "kakao_place_id": "27094000",
+     "name": "진성참숯석갈비 병천수제순대 본점",
+     "category": "음식점 > 한식 > 육류,고기 > 갈비",
+     "road_address": "충남 천안시 동남구 목천읍 충절로 1166",
+     "address": "충남 천안시 동남구 목천읍 운전리 220-3",
+     "latitude": 36.769333282994,
+     "longitude": 127.236993988225,
+     "telephone": "041-565-2227",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 92111
+     }
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "name_as_written": "희옥",
+   "search_name": "희옥",
+   "address_raw": "서울 마포구 월드컵로19길 74 어쩌다가게 102호",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5543449025345,
+     "lng": 126.906954093486
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [
+    "어쩌다가게"
+   ],
+   "picked": {
+    "kakao_place_id": "291532086",
+    "name": "희옥",
+    "category": "음식점 > 일식 > 일본식라면",
+    "road_address": "서울 마포구 월드컵로19길 74",
+    "address": "서울 마포구 망원동 57-194",
+    "latitude": 37.55433769867013,
+    "longitude": 126.9069593083376,
+    "telephone": "010-4083-2666",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "291532086",
+     "name": "희옥",
+     "category": "음식점 > 일식 > 일본식라면",
+     "road_address": "서울 마포구 월드컵로19길 74",
+     "address": "서울 마포구 망원동 57-194",
+     "latitude": 37.55433769867013,
+     "longitude": 126.9069593083376,
+     "telephone": "010-4083-2666",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    },
+    {
+     "kakao_place_id": "646848765",
+     "name": "돈카츠희옥",
+     "category": "음식점 > 일식 > 돈까스,우동",
+     "road_address": "부산 중구 광복로97번길 21",
+     "address": "부산 중구 동광동2가 12-4",
+     "latitude": 35.10045784208737,
+     "longitude": 129.03477933272487,
+     "telephone": "051-242-4146",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 332824
+     }
+    },
+    {
+     "kakao_place_id": "25400758",
+     "name": "희옥들",
+     "category": "여행 > 관광,명소 > 계곡",
+     "road_address": null,
+     "address": "전남광주통합특별시 진도군 의신면 옥대리",
+     "latitude": 34.439559085342,
+     "longitude": 126.288716304713,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 350783
+     }
+    },
+    {
+     "kakao_place_id": "888103164",
+     "name": "희옥정육점",
+     "category": "가정,생활 > 식품판매 > 정육점",
+     "road_address": "제주특별자치도 제주시 구좌읍 구좌로 33-7",
+     "address": "제주특별자치도 제주시 구좌읍 세화리 1521-1",
+     "latitude": 33.52384359373719,
+     "longitude": 126.85480493894445,
+     "telephone": "064-783-2523",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 448196
+     }
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "name_as_written": "땡초곱창",
+   "search_name": "땡초곱창",
+   "address_raw": "서울 마포구 포은로 118",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5575406833996,
+     "lng": 126.904513543341
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [
+    "포은로"
+   ],
+   "picked": {
+    "kakao_place_id": "8951764",
+    "name": "땡초곱창 망원점",
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "road_address": "서울 마포구 포은로 118",
+    "address": "서울 마포구 망원동 423-20",
+    "latitude": 37.557534276722684,
+    "longitude": 126.90450166798544,
+    "telephone": "02-322-6007",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "8951764",
+     "name": "땡초곱창 망원점",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "서울 마포구 포은로 118",
+     "address": "서울 마포구 망원동 423-20",
+     "latitude": 37.557534276722684,
+     "longitude": 126.90450166798544,
+     "telephone": "02-322-6007",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    },
+    {
+     "kakao_place_id": "1092731902",
+     "name": "땡초곱창 삼선교점",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "서울 성북구 삼선교로 33",
+     "address": "서울 성북구 삼선동2가 106-1",
+     "latitude": 37.58825319737314,
+     "longitude": 127.00948355942693,
+     "telephone": "070-4274-9292",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 9861
+     }
+    },
+    {
+     "kakao_place_id": "8933257",
+     "name": "땡초곱창",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "서울 중구 퇴계로87길 54",
+     "address": "서울 중구 황학동 1218",
+     "latitude": 37.5679901464513,
+     "longitude": 127.021040190782,
+     "telephone": "02-2234-1240",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 10336
+     }
+    },
+    {
+     "kakao_place_id": "1503919051",
+     "name": "땡초곱창",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "서울 구로구 서해안로 2124",
+     "address": "서울 구로구 항동 238-1",
+     "latitude": 37.4816722269945,
+     "longitude": 126.82539730432,
+     "telephone": "02-2066-8287",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 10948
+     }
+    },
+    {
+     "kakao_place_id": "502270294",
+     "name": "땡초곱창",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "서울 도봉구 도봉로153길 63",
+     "address": "서울 도봉구 방학동 645-11",
+     "latitude": 37.6698834001704,
+     "longitude": 127.039909446914,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 17271
+     }
+    },
+    {
+     "kakao_place_id": "1331743992",
+     "name": "땡초곱창&막창",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "경기 김포시 초당로61번길 20-11",
+     "address": "경기 김포시 장기동 1958-7",
+     "latitude": 37.645184925306,
+     "longitude": 126.673864355282,
+     "telephone": "031-984-3002",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 22536
+     }
+    },
+    {
+     "kakao_place_id": "15617397",
+     "name": "왕십리돈곱창전문점",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "경기 부천시 오정구 성오로124번길 57",
+     "address": "경기 부천시 오정구 원종동 218-5",
+     "latitude": 37.5248105781594,
+     "longitude": 126.803091136392,
+     "telephone": "032-676-3664",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 9654
+     }
+    },
+    {
+     "kakao_place_id": "12324131",
+     "name": "삽다리곱창",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "서울 성동구 상원길 17",
+     "address": "서울 성동구 성수동1가 11",
+     "latitude": 37.5455686302724,
+     "longitude": 127.049029279993,
+     "telephone": "02-468-9985",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 12809
+     }
+    }
+   ]
+  },
+  {
+   "order": 6,
+   "name_as_written": "만복기사식당불백전문",
+   "search_name": "만복기사식당 불백전문",
+   "address_raw": "서울 마포구 희우정로 121",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5552842000369,
+     "lng": 126.899912881618
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [
+    "희우정로"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 7,
+   "name_as_written": "프로그",
+   "search_name": "프로그",
+   "address_raw": "서울 마포구 포은로 61",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5528119921071,
+     "lng": 126.906329720168
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [
+    "포은로"
+   ],
+   "picked": {
+    "kakao_place_id": "1972048471",
+    "name": "프로그",
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "road_address": "서울 마포구 포은로 61",
+    "address": "서울 마포구 망원동 394-91",
+    "latitude": 37.5528055049362,
+    "longitude": 126.9063297282863,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1972048471",
+     "name": "프로그",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 마포구 포은로 61",
+     "address": "서울 마포구 망원동 394-91",
+     "latitude": 37.5528055049362,
+     "longitude": 126.9063297282863,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    },
+    {
+     "kakao_place_id": "11963394",
+     "name": "레드프로그",
+     "category": "서비스,산업 > 디자인 > 편집디자인",
+     "road_address": "서울 마포구 잔다리로 110",
+     "address": "서울 마포구 서교동 458-26",
+     "latitude": 37.55686078845,
+     "longitude": 126.914502711117,
+     "telephone": "02-324-8986",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 850
+     }
+    },
+    {
+     "kakao_place_id": "9446730",
+     "name": "프로그",
+     "category": "가정,생활 > 패션 > 패션잡화점",
+     "road_address": "서울 마포구 성미산로 67",
+     "address": "서울 마포구 성산동 231-16",
+     "latitude": 37.5599501171984,
+     "longitude": 126.915490639198,
+     "telephone": "02-336-8877",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1132
+     }
+    },
+    {
+     "kakao_place_id": "1160119313",
+     "name": "프로그",
+     "category": "가정,생활 > 패션 > 패션잡화점",
+     "road_address": "서울 마포구 와우산로 81",
+     "address": "서울 마포구 서교동 362-2",
+     "latitude": 37.55172027931459,
+     "longitude": 126.92321796924197,
+     "telephone": "1661-2807",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1494
+     }
+    },
+    {
+     "kakao_place_id": "2091896279",
+     "name": "레이지프로그",
+     "category": "음식점 > 양식",
+     "road_address": "서울 마포구 연남로 8",
+     "address": "서울 마포구 연남동 373-12",
+     "latitude": 37.5606078866241,
+     "longitude": 126.9234793526,
+     "telephone": "0503-7153-5311",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1743
+     }
+    },
+    {
+     "kakao_place_id": "13041695",
+     "name": "디지털프로그",
+     "category": "서비스,산업 > 인터넷,IT > 소프트웨어",
+     "road_address": "서울 서대문구 연세로 50",
+     "address": "서울 서대문구 창천동 83-64",
+     "latitude": 37.56092320076803,
+     "longitude": 126.93548986351738,
+     "telephone": "070-7167-7918",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2724
+     }
+    },
+    {
+     "kakao_place_id": "15955908",
+     "name": "프로그씨엔에스",
+     "category": "서비스,산업 > 인터넷,IT > 소프트웨어",
+     "road_address": "서울 강서구 까치산로 182",
+     "address": "서울 강서구 화곡동 1167",
+     "latitude": 37.5533018094563,
+     "longitude": 126.853843101779,
+     "telephone": "070-4070-8440",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4627
+     }
+    },
+    {
+     "kakao_place_id": "1772485989",
+     "name": "프로그랑스",
+     "category": "가정,생활 > 미용 > 화장품",
+     "road_address": "서울 용산구 효창원로66길 2",
+     "address": "서울 용산구 효창동 5-80",
+     "latitude": 37.5406325611673,
+     "longitude": 126.962145346095,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5104
+     }
+    }
+   ]
+  },
+  {
+   "order": 8,
+   "name_as_written": "다다랩",
+   "search_name": "다다랩",
+   "address_raw": "서울 마포구 월드컵로15길 17 지하",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5561101272013,
+     "lng": 126.908789623365
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [
+    "지하"
+   ],
+   "picked": null,
+   "method": "far",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "798968874",
+     "name": "다다랩",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "서울 서대문구 성산로 384-2",
+     "address": "서울 서대문구 연희동 344-99",
+     "latitude": 37.56268833290757,
+     "longitude": 126.93085570851093,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2078
+     }
+    },
+    {
+     "kakao_place_id": "17604881",
+     "name": "다다디자인랩학원",
+     "category": "교육,학문 > 학원",
+     "road_address": "서울 마포구 양화로8길 14",
+     "address": "서울 마포구 서교동 394-68",
+     "latitude": 37.5500251536101,
+     "longitude": 126.916085778283,
+     "telephone": "02-338-0048",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 934
+     }
+    }
+   ]
+  }
+ ],
+ "DR0qNvHEpe6": [
+  {
+   "order": 0,
+   "name_as_written": "동경산책 석촌호수점",
+   "search_name": "동경산책 석촌호수점",
+   "address_raw": "서울 송파구 백제고분로45길 15",
+   "hint": "서울 송파구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5095775719368,
+     "lng": 127.109658562422
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1472191836",
+    "name": "동경산책 석촌호수점",
+    "category": "음식점 > 일식",
+    "road_address": "서울 송파구 백제고분로45길 15",
+    "address": "서울 송파구 송파동 42",
+    "latitude": 37.509552693445215,
+    "longitude": 127.1096701757376,
+    "telephone": "02-421-6066",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 3
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1472191836",
+     "name": "동경산책 석촌호수점",
+     "category": "음식점 > 일식",
+     "road_address": "서울 송파구 백제고분로45길 15",
+     "address": "서울 송파구 송파동 42",
+     "latitude": 37.509552693445215,
+     "longitude": 127.1096701757376,
+     "telephone": "02-421-6066",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3
+     }
+    },
+    {
+     "kakao_place_id": "1134840393",
+     "name": "동경산책 성신여대점",
+     "category": "음식점 > 일식",
+     "road_address": "서울 성북구 보문로34길 45",
+     "address": "서울 성북구 동선동1가 54",
+     "latitude": 37.5908452753805,
+     "longitude": 127.01791250152574,
+     "telephone": "02-923-2666",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 12128
+     }
+    },
+    {
+     "kakao_place_id": "1884948997",
+     "name": "동경산책 서울대입구점",
+     "category": "음식점 > 일식",
+     "road_address": "서울 관악구 관악로14길 30",
+     "address": "서울 관악구 봉천동 1604-8",
+     "latitude": 37.478870389484776,
+     "longitude": 126.954200297992,
+     "telephone": "0502-5551-5218",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 14134
+     }
+    }
+   ]
+  }
+ ],
+ "DV-3uqQEdPQ": [
+  {
+   "order": 0,
+   "name_as_written": "문화식당",
+   "search_name": "문화식당 성수점",
+   "address_raw": null,
+   "hint": "성수",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "성수"
+   ],
+   "picked": {
+    "kakao_place_id": "1452193831",
+    "name": "문화식당",
+    "category": "음식점 > 한식",
+    "road_address": "서울 성동구 성수일로4길 45",
+    "address": "서울 성동구 성수동2가 310-21",
+    "latitude": 37.5423013181902,
+    "longitude": 127.053829373707,
+    "telephone": "02-465-9007",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1452193831",
+     "name": "문화식당",
+     "category": "음식점 > 한식",
+     "road_address": "서울 성동구 성수일로4길 45",
+     "address": "서울 성동구 성수동2가 310-21",
+     "latitude": 37.5423013181902,
+     "longitude": 127.053829373707,
+     "telephone": "02-465-9007",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "485306026",
+     "name": "문화식당",
+     "category": "음식점 > 양식 > 이탈리안",
+     "road_address": "서울 성북구 혜화로 88",
+     "address": "서울 성북구 성북동 122-7",
+     "latitude": 37.59276573378276,
+     "longitude": 126.99818832243847,
+     "telephone": "02-763-4644",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "8345838",
+     "name": "문화식당",
+     "category": "음식점 > 한식",
+     "road_address": "강원특별자치도 영월군 영월읍 단종로 19",
+     "address": "강원특별자치도 영월군 영월읍 영흥리 959-28",
+     "latitude": 37.1852101836061,
+     "longitude": 128.46807434992368,
+     "telephone": "033-374-1123",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "618256499",
+     "name": "문화식당",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 중구 퇴계로 434-1",
+     "address": "서울 중구 신당동 140-3",
+     "latitude": 37.5654927944146,
+     "longitude": 127.019835162171,
+     "telephone": "02-3298-6933",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "8984962",
+     "name": "문화식당",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "경북 영덕군 영해면 예주2길 33",
+     "address": "경북 영덕군 영해면 성내리 667-2",
+     "latitude": 36.53829518019517,
+     "longitude": 129.40783439861417,
+     "telephone": "054-733-2513",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "8984274",
+     "name": "문화식당",
+     "category": "음식점 > 한식 > 국수",
+     "road_address": "강원특별자치도 강릉시 토성로123번길 6",
+     "address": "강원특별자치도 강릉시 용강동 31-2",
+     "latitude": 37.7545029358051,
+     "longitude": 128.890421485524,
+     "telephone": "033-646-2664",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "16670480",
+     "name": "문화식당",
+     "category": "음식점 > 기사식당",
+     "road_address": "경남 창원시 마산합포구 문화남7길 28",
+     "address": "경남 창원시 마산합포구 청계동 1-3",
+     "latitude": 35.1855967806437,
+     "longitude": 128.557602545493,
+     "telephone": "055-245-5606",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "13624233",
+     "name": "문화식당",
+     "category": "음식점 > 한식 > 해물,생선 > 추어",
+     "road_address": "전남광주통합특별시 완도군 완도읍 청해진남로24번길 32",
+     "address": "전남광주통합특별시 완도군 완도읍 군내리 1343",
+     "latitude": 34.3152212329501,
+     "longitude": 126.754069436923,
+     "telephone": "061-552-1233",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "DXGloCagU5z": [
+  {
+   "order": 0,
+   "name_as_written": "진청유점",
+   "search_name": "진청유점",
+   "address_raw": "서울 마포구 동교로46길 27 1층",
+   "hint": "서울 마포구 연남동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5622769734162,
+     "lng": 126.926297276972
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [
+    "연남동"
+   ],
+   "picked": {
+    "kakao_place_id": "645262533",
+    "name": "진청유점",
+    "category": "음식점 > 한식",
+    "road_address": "서울 마포구 동교로46길 27",
+    "address": "서울 마포구 연남동 385-3",
+    "latitude": 37.5622774237728,
+    "longitude": 126.926297050161,
+    "telephone": "0502-5551-5498",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "645262533",
+     "name": "진청유점",
+     "category": "음식점 > 한식",
+     "road_address": "서울 마포구 동교로46길 27",
+     "address": "서울 마포구 연남동 385-3",
+     "latitude": 37.5622774237728,
+     "longitude": 126.926297050161,
+     "telephone": "0502-5551-5498",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "696001947",
+     "name": "대경참기름 진청유점",
+     "category": "가정,생활 > 식품판매",
+     "road_address": "경남 김해시 진영읍 진영로 156-1",
+     "address": "경남 김해시 진영읍 진영리 249-80",
+     "latitude": 35.30315622928583,
+     "longitude": 128.73010265739586,
+     "telephone": "055-343-2903",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 298554
+     }
+    }
+   ]
+  }
+ ],
+ "DXJPkn4jpBn": [
+  {
+   "order": 0,
+   "name_as_written": "이다 IDA",
+   "search_name": "이다 IDA",
+   "address_raw": "서울 종로구 서순라길 153",
+   "hint": "서울 종로구 서순라길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5770242057287,
+     "lng": 126.991713886327
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "서순라길"
+   ],
+   "picked": {
+    "kakao_place_id": "1664149279",
+    "name": "이다",
+    "category": "음식점 > 양식",
+    "road_address": "서울 종로구 서순라길 153",
+    "address": "서울 종로구 권농동 141-5",
+    "latitude": 37.577016096745986,
+    "longitude": 126.9917133211954,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1664149279",
+     "name": "이다",
+     "category": "음식점 > 양식",
+     "road_address": "서울 종로구 서순라길 153",
+     "address": "서울 종로구 권농동 141-5",
+     "latitude": 37.577016096745986,
+     "longitude": 126.9917133211954,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    },
+    {
+     "kakao_place_id": "21325581",
+     "name": "이다",
+     "category": "가정,생활 > 유흥시설 > 유흥주점",
+     "road_address": "서울 종로구 종로46길 33",
+     "address": "서울 종로구 창신동 438-14",
+     "latitude": 37.5701719874818,
+     "longitude": 127.010228357571,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1801
+     }
+    },
+    {
+     "kakao_place_id": "8379118",
+     "name": "이다",
+     "category": "서비스,산업 > 디자인 > 광고디자인",
+     "road_address": "경기 평택시 조개터로6번길 31-7",
+     "address": "경기 평택시 합정동 929-12",
+     "latitude": 36.987526305976786,
+     "longitude": 127.1028461016867,
+     "telephone": "031-656-0512",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 66282
+     }
+    },
+    {
+     "kakao_place_id": "21209537",
+     "name": "이다",
+     "category": "서비스,산업 > 전문대행",
+     "road_address": "제주특별자치도 제주시 동고산로 47",
+     "address": "제주특별자치도 제주시 이도이동 1134-27",
+     "latitude": 33.49946356731345,
+     "longitude": 126.53586776238245,
+     "telephone": "064-752-2225",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 455274
+     }
+    },
+    {
+     "kakao_place_id": "17151445",
+     "name": "이다엔터테인먼트",
+     "category": "문화,예술 > 공연,연극 > 공연기획",
+     "road_address": "서울 종로구 대학로12길 83",
+     "address": "서울 종로구 동숭동 1-142",
+     "latitude": 37.580250888375865,
+     "longitude": 127.00400766558616,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1141
+     }
+    },
+    {
+     "kakao_place_id": "20946358",
+     "name": "이다헤어샵",
+     "category": "가정,생활 > 미용 > 미용실",
+     "road_address": "서울 종로구 혜화로3길 19",
+     "address": "서울 종로구 명륜2가 4",
+     "latitude": 37.586118222844995,
+     "longitude": 126.9992187835343,
+     "telephone": "010-3013-2813",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1208
+     }
+    },
+    {
+     "kakao_place_id": "1104583617",
+     "name": "이다유통",
+     "category": "가정,생활 > 패션 > 의류판매",
+     "road_address": "서울 종로구 율곡로 지하 308",
+     "address": "서울 종로구 종로6가 287-1",
+     "latitude": 37.5704099075131,
+     "longitude": 127.009544686299,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1735
+     }
+    },
+    {
+     "kakao_place_id": "11945917",
+     "name": "이다커뮤니케이션즈",
+     "category": "서비스,산업 > 인터넷,IT > 소프트웨어",
+     "road_address": "서울 종로구 경희궁1길 1",
+     "address": "서울 종로구 신문로2가 1-153",
+     "latitude": 37.57069159653487,
+     "longitude": 126.97161939351298,
+     "telephone": "02-338-1715",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1906
+     }
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "헤리티지 클럽",
+   "search_name": "헤리티지 클럽",
+   "address_raw": "서울 종로구 서순라길 75",
+   "hint": "서울 종로구 서순라길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5737841896329,
+     "lng": 126.992468391069
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "서순라길"
+   ],
+   "picked": {
+    "kakao_place_id": "1163285034",
+    "name": "헤리티지클럽",
+    "category": "음식점 > 카페",
+    "road_address": "서울 종로구 서순라길 75",
+    "address": "서울 종로구 봉익동 1-1",
+    "latitude": 37.5737680621419,
+    "longitude": 126.992473260339,
+    "telephone": "0507-1338-9658",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 2
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1163285034",
+     "name": "헤리티지클럽",
+     "category": "음식점 > 카페",
+     "road_address": "서울 종로구 서순라길 75",
+     "address": "서울 종로구 봉익동 1-1",
+     "latitude": 37.5737680621419,
+     "longitude": 126.992473260339,
+     "telephone": "0507-1338-9658",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2
+     }
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "서울집시",
+   "search_name": "서울집시",
+   "address_raw": "서울 종로구 서순라길 107",
+   "hint": "서울 종로구 서순라길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5750342569077,
+     "lng": 126.991539321401
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "서순라길"
+   ],
+   "picked": {
+    "kakao_place_id": "1191323603",
+    "name": "서울집시 서순라길점",
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "road_address": "서울 종로구 서순라길 107",
+    "address": "서울 종로구 권농동 182-6",
+    "latitude": 37.57502488769612,
+    "longitude": 126.99155505767519,
+    "telephone": "02-743-1212",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 2
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1191323603",
+     "name": "서울집시 서순라길점",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 종로구 서순라길 107",
+     "address": "서울 종로구 권농동 182-6",
+     "latitude": 37.57502488769612,
+     "longitude": 126.99155505767519,
+     "telephone": "02-743-1212",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2
+     }
+    },
+    {
+     "kakao_place_id": "846866336",
+     "name": "서울집시 퍼멘테리아 서촌",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 종로구 자하문로 62",
+     "address": "서울 종로구 효자동 25",
+     "latitude": 37.5816025141611,
+     "longitude": 126.971103529785,
+     "telephone": "070-4110-1948",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1943
+     }
+    },
+    {
+     "kakao_place_id": "788172544",
+     "name": "서울집시 한남점",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 용산구 이태원로42길 28-4",
+     "address": "서울 용산구 한남동 683-63",
+     "latitude": 37.5358768414672,
+     "longitude": 127.000384688842,
+     "telephone": "070-8865-1948",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4423
+     }
+    },
+    {
+     "kakao_place_id": "45961266",
+     "name": "집시",
+     "category": "음식점 > 술집",
+     "road_address": "서울 용산구 보광로60길 9",
+     "address": "서울 용산구 이태원동 127-17",
+     "latitude": 37.53405039409932,
+     "longitude": 126.99468916063552,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4566
+     }
+    },
+    {
+     "kakao_place_id": "71525552",
+     "name": "서울집시 양조장",
+     "category": "서비스,산업 > 식품 > 음료,주류제조 > 주류제조",
+     "road_address": "경기 광주시 초월읍 동막골길 289-11",
+     "address": "경기 광주시 초월읍 학동리 31",
+     "latitude": 37.3927481892619,
+     "longitude": 127.339623429226,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 36799
+     }
+    },
+    {
+     "kakao_place_id": "633176459",
+     "name": "집시포차 혜화점",
+     "category": "음식점 > 술집 > 실내포장마차",
+     "road_address": "서울 종로구 성균관로 21",
+     "address": "서울 종로구 명륜2가 138-1",
+     "latitude": 37.5845216320441,
+     "longitude": 126.997180887748,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1166
+     }
+    },
+    {
+     "kakao_place_id": "452112054",
+     "name": "집시포차",
+     "category": "음식점 > 술집 > 실내포장마차",
+     "road_address": "서울 중구 퇴계로42길 5",
+     "address": "서울 중구 필동2가 54",
+     "latitude": 37.5614579550016,
+     "longitude": 126.996862582483,
+     "telephone": "02-2266-0309",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1581
+     }
+    },
+    {
+     "kakao_place_id": "1575946438",
+     "name": "협동조합집시",
+     "category": "서비스,산업 > 건설,건축 > 시공업체",
+     "road_address": "서울 마포구 잔다리로 48",
+     "address": "서울 마포구 서교동 372-2",
+     "latitude": 37.5525461539409,
+     "longitude": 126.918672257199,
+     "telephone": "02-6925-7471",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 6892
+     }
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "퀸즈가드",
+   "search_name": "퀸즈가드",
+   "address_raw": "서울 종로구 서순라길 115 1-2층",
+   "hint": "서울 종로구 서순라길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5754071716085,
+     "lng": 126.991442603371
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "서순라길"
+   ],
+   "picked": {
+    "kakao_place_id": "920564302",
+    "name": "퀸즈가드",
+    "category": "음식점 > 술집",
+    "road_address": "서울 종로구 서순라길 115",
+    "address": "서울 종로구 권농동 172",
+    "latitude": 37.5754032972803,
+    "longitude": 126.991441811389,
+    "telephone": "010-8448-8626",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "920564302",
+     "name": "퀸즈가드",
+     "category": "음식점 > 술집",
+     "road_address": "서울 종로구 서순라길 115",
+     "address": "서울 종로구 권농동 172",
+     "latitude": 37.5754032972803,
+     "longitude": 126.991441811389,
+     "telephone": "010-8448-8626",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1894905880",
+     "name": "퀸즈가드자산운용",
+     "category": "금융,보험 > 금융서비스 > 자산관리,자산운용",
+     "road_address": "서울 영등포구 여의공원로 101",
+     "address": "서울 영등포구 여의도동 12",
+     "latitude": 37.5292666397529,
+     "longitude": 126.924890481301,
+     "telephone": "02-784-9004",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 7794
+     }
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "name_as_written": "도시바 서순라길점",
+   "search_name": "도시바 서순라길점",
+   "address_raw": "서울 종로구 서순라길 137 도시바 서순라길점",
+   "hint": "서울 종로구 서순라길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5763224023089,
+     "lng": 126.991449064524
+    },
+    {
+     "kind": "location_tag",
+     "lat": 37.57753,
+     "lng": 126.9918
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "서순라길",
+    "도시바",
+    "서순라길점"
+   ],
+   "picked": {
+    "kakao_place_id": "579491778",
+    "name": "도시바 서순라길점",
+    "category": "음식점 > 퓨전요리",
+    "road_address": "서울 종로구 서순라길 137",
+    "address": "서울 종로구 권농동 163-4",
+    "latitude": 37.57632231208647,
+    "longitude": 126.99144736645971,
+    "telephone": "0503-7152-1690",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0,
+     "location_tag": 138
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "579491778",
+     "name": "도시바 서순라길점",
+     "category": "음식점 > 퓨전요리",
+     "road_address": "서울 종로구 서순라길 137",
+     "address": "서울 종로구 권농동 163-4",
+     "latitude": 37.57632231208647,
+     "longitude": 126.99144736645971,
+     "telephone": "0503-7152-1690",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0,
+      "location_tag": 138
+     }
+    },
+    {
+     "kakao_place_id": "27447559",
+     "name": "도시바글로벌커머스솔루션즈코리아",
+     "category": "서비스,산업 > 인터넷,IT > 소프트웨어",
+     "road_address": "서울 중구 을지로 50",
+     "address": "서울 중구 을지로2가 198",
+     "latitude": 37.56563744242743,
+     "longitude": 126.98332502998373,
+     "telephone": "02-3279-0001",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1387,
+      "location_tag": 1519
+     }
+    },
+    {
+     "kakao_place_id": "10312994",
+     "name": "도시바엘리베이터코리아",
+     "category": "서비스,산업 > 제조업 > 전기,전자 > 자동화장치",
+     "road_address": "서울 중구 을지로 6",
+     "address": "서울 중구 을지로1가 192-11",
+     "latitude": 37.5653628858209,
+     "longitude": 126.979205035015,
+     "telephone": "02-771-7490",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1628,
+      "location_tag": 1750
+     }
+    },
+    {
+     "kakao_place_id": "1267389627",
+     "name": "도시바 HDD고객지원센터",
+     "category": "가정,생활 > 전자제품 > 전자제품서비스센터 > 컴퓨터수리",
+     "road_address": "서울 용산구 청파로 74",
+     "address": "서울 용산구 한강로3가 16-9",
+     "latitude": 37.53278849268861,
+     "longitude": 126.95955276857651,
+     "telephone": "02-701-3133",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5598,
+      "location_tag": 5730
+     }
+    },
+    {
+     "kakao_place_id": "174936494",
+     "name": "도시바외장하드디스크복구AS데이터복구센터",
+     "category": "가정,생활 > 전자제품 > 전자제품서비스센터 > 컴퓨터수리",
+     "road_address": "서울 강남구 언주로134길 6",
+     "address": "서울 강남구 논현동 115-22",
+     "latitude": 37.5164358004369,
+     "longitude": 127.036126482522,
+     "telephone": "1533-5038",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 7737,
+      "location_tag": 7837
+     }
+    },
+    {
+     "kakao_place_id": "26928123",
+     "name": "도시바일렉트로닉스코리아",
+     "category": "서비스,산업 > 제조업 > 전기,전자",
+     "road_address": "서울 강남구 영동대로 517",
+     "address": "서울 강남구 삼성동 159",
+     "latitude": 37.5131312264243,
+     "longitude": 127.059780593958,
+     "telephone": "02-3484-4323",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 9256,
+      "location_tag": 9338
+     }
+    },
+    {
+     "kakao_place_id": "1624079022",
+     "name": "도시바에너시스",
+     "category": "서비스,산업 > 건설,건축 > 시공업체",
+     "road_address": "서울 서초구 효령로23길 45",
+     "address": "서울 서초구 방배동 919-12",
+     "latitude": 37.4823317191724,
+     "longitude": 126.992895121915,
+     "telephone": "02-584-3030",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 10452,
+      "location_tag": 10586
+     }
+    },
+    {
+     "kakao_place_id": "126580344",
+     "name": "도시바 외장하드복구AS서비스센터",
+     "category": "가정,생활 > 전자제품 > 전자제품서비스센터 > 컴퓨터수리",
+     "road_address": "서울 관악구 광신1길 11",
+     "address": "서울 관악구 신림동 345-6",
+     "latitude": 37.4674936212601,
+     "longitude": 126.929211697248,
+     "telephone": "1533-5038",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 13288,
+      "location_tag": 13423
+     }
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "name_as_written": "비틀비틀, 비틀스타코",
+   "search_name": "비틀비틀 비틀스타코",
+   "address_raw": "서울 종로구 서순라길 89-7 1층 비틀비틀, 비틀스타코",
+   "hint": "서울 종로구 서순라길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5742035750413,
+     "lng": 126.992046445959
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "서순라길",
+    "비틀비틀",
+    "비틀스타코"
+   ],
+   "picked": {
+    "kakao_place_id": "925152010",
+    "name": "비틀비틀,비틀스타코 서순라점",
+    "category": "음식점 > 양식 > 멕시칸,브라질",
+    "road_address": "서울 종로구 서순라길 89-7",
+    "address": "서울 종로구 권농동 189-2",
+    "latitude": 37.5742032146494,
+    "longitude": 126.992046445997,
+    "telephone": "02-6053-4747",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "925152010",
+     "name": "비틀비틀,비틀스타코 서순라점",
+     "category": "음식점 > 양식 > 멕시칸,브라질",
+     "road_address": "서울 종로구 서순라길 89-7",
+     "address": "서울 종로구 권농동 189-2",
+     "latitude": 37.5742032146494,
+     "longitude": 126.992046445997,
+     "telephone": "02-6053-4747",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1197168663",
+     "name": "비틀비틀 비틀스타코 더현대서울점",
+     "category": "음식점 > 양식 > 멕시칸,브라질",
+     "road_address": "서울 영등포구 여의대로 108",
+     "address": "서울 영등포구 여의도동 22",
+     "latitude": 37.52569649551099,
+     "longitude": 126.92864426646781,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 7767
+     }
+    },
+    {
+     "kakao_place_id": "911674917",
+     "name": "비틀비틀비틀스타코 제주점",
+     "category": "음식점 > 양식 > 멕시칸,브라질",
+     "road_address": "제주특별자치도 제주시 구좌읍 해맞이해안로 617-3",
+     "address": "제주특별자치도 제주시 구좌읍 행원리 581",
+     "latitude": 33.5570220127282,
+     "longitude": 126.809923666551,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 446994
+     }
+    },
+    {
+     "kakao_place_id": "832632653",
+     "name": "비틀스타코",
+     "category": "음식점 > 양식 > 멕시칸,브라질",
+     "road_address": "제주특별자치도 제주시 애월읍 애월로1길 24-9",
+     "address": "제주특별자치도 제주시 애월읍 애월리 2527-3",
+     "latitude": 33.4632637628383,
+     "longitude": 126.309728256428,
+     "telephone": "070-4154-1155",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 461263
+     }
+    }
+   ]
+  },
+  {
+   "order": 6,
+   "name_as_written": "순라길 비비",
+   "search_name": "서순라길 비비",
+   "address_raw": "서울 종로구 서순라길 55 서순라길 비비",
+   "hint": "서울 종로구 서순라길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5729647679896,
+     "lng": 126.993008436931
+    },
+    {
+     "kind": "location_tag",
+     "lat": 37.57753,
+     "lng": 126.9918
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "서순라길",
+    "비비"
+   ],
+   "picked": {
+    "kakao_place_id": "876123982",
+    "name": "순라길 예카페&비비",
+    "category": "음식점 > 양식",
+    "road_address": "서울 종로구 서순라길 55",
+    "address": "서울 종로구 봉익동 12-4",
+    "latitude": 37.57296170436468,
+    "longitude": 126.99300424882217,
+    "telephone": "02-3672-1599",
+    "via": "api",
+    "name_match": false,
+    "dist_m": {
+     "caption_address": 1,
+     "location_tag": 519
+    }
+   },
+   "method": "address_exact_other_name",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "2051163950",
+     "name": "비비",
+     "category": "가정,생활 > 패션 > 보석,귀금속",
+     "road_address": "서울 종로구 돈화문로6가길 16",
+     "address": "서울 종로구 봉익동 141-1",
+     "latitude": 37.5715444285963,
+     "longitude": 126.992828924937,
+     "telephone": "02-747-1433",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 159,
+      "location_tag": 672
+     }
+    },
+    {
+     "kakao_place_id": "12048999",
+     "name": "비비",
+     "category": "가정,생활 > 패션 > 의류판매",
+     "road_address": "서울 중구 남대문로 67",
+     "address": "서울 중구 남대문로2가 123",
+     "latitude": 37.5635108541367,
+     "longitude": 126.981722796533,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1447,
+      "location_tag": 1794
+     }
+    },
+    {
+     "kakao_place_id": "876123982",
+     "name": "순라길 예카페&비비",
+     "category": "음식점 > 양식",
+     "road_address": "서울 종로구 서순라길 55",
+     "address": "서울 종로구 봉익동 12-4",
+     "latitude": 37.57296170436468,
+     "longitude": 126.99300424882217,
+     "telephone": "02-3672-1599",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1,
+      "location_tag": 519
+     }
+    },
+    {
+     "kakao_place_id": "76571697",
+     "name": "비비아울렛",
+     "category": "스포츠,레저 > 스포츠용품",
+     "road_address": "서울 중구 을지로 139",
+     "address": "서울 중구 을지로3가 230-1",
+     "latitude": 37.56659980373221,
+     "longitude": 126.9934983532264,
+     "telephone": "02-2278-8803",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 709,
+      "location_tag": 1225
+     }
+    },
+    {
+     "kakao_place_id": "928754640",
+     "name": "비비테일러",
+     "category": "가정,생활 > 패션 > 의류판매 > 남성의류,양복",
+     "road_address": "서울 중구 을지로35길 52",
+     "address": "서울 중구 방산동 4-32",
+     "latitude": 37.5689912140211,
+     "longitude": 127.001645838552,
+     "telephone": "02-2272-7475",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 880,
+      "location_tag": 1286
+     }
+    },
+    {
+     "kakao_place_id": "345750722",
+     "name": "비비샘플실",
+     "category": "서비스,산업 > 제조업 > 섬유 > 의류",
+     "road_address": "서울 종로구 종로 251",
+     "address": "서울 종로구 종로5가 8-4",
+     "latitude": 37.5713291684851,
+     "longitude": 127.005750427227,
+     "telephone": "010-3941-3790",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1138,
+      "location_tag": 1410
+     }
+    },
+    {
+     "kakao_place_id": "373284400",
+     "name": "비비소비자협동조합",
+     "category": "사회,공공기관 > 단체,협회",
+     "road_address": "서울 종로구 종로 19",
+     "address": "서울 종로구 청진동 146",
+     "latitude": 37.5707563667856,
+     "longitude": 126.979901958073,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1181,
+      "location_tag": 1291
+     }
+    },
+    {
+     "kakao_place_id": "290926909",
+     "name": "비비돈가스",
+     "category": "음식점 > 일식 > 돈까스,우동",
+     "road_address": "서울 종로구 종로1길 42",
+     "address": "서울 종로구 수송동 146-1",
+     "latitude": 37.5739547564638,
+     "longitude": 126.979080388709,
+     "telephone": "02-398-5949",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1232,
+      "location_tag": 1189
+     }
+    }
+   ]
+  }
+ ],
+ "Dae2F06TLB5": [
+  {
+   "order": 0,
+   "name_as_written": "청사초롱",
+   "search_name": "청사초롱",
+   "address_raw": "서울 강동구 진황도로 4",
+   "hint": "서울 강동구 천호역",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5400543533144,
+     "lng": 127.128149915998
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "강동구"
+   ],
+   "region_soft": [
+    "진황도로"
+   ],
+   "picked": {
+    "kakao_place_id": "16648082",
+    "name": "청사초롱",
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "road_address": "서울 강동구 진황도로 4",
+    "address": "서울 강동구 천호동 408-11",
+    "latitude": 37.5400528518278,
+    "longitude": 127.128122078525,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 2
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "16648082",
+     "name": "청사초롱",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 강동구 진황도로 4",
+     "address": "서울 강동구 천호동 408-11",
+     "latitude": 37.5400528518278,
+     "longitude": 127.128122078525,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2
+     }
+    },
+    {
+     "kakao_place_id": "15560140",
+     "name": "청사초롱",
+     "category": "음식점 > 한식",
+     "road_address": "서울 광진구 천호대로141길 10-11",
+     "address": "서울 광진구 광장동 245-16",
+     "latitude": 37.54619617765539,
+     "longitude": 127.10293540803512,
+     "telephone": "02-455-1229",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2326
+     }
+    },
+    {
+     "kakao_place_id": "16040732",
+     "name": "청사초롱",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 강동구 상암로 427",
+     "address": "서울 강동구 상일동 458-6",
+     "latitude": 37.54591757129325,
+     "longitude": 127.17012310123306,
+     "telephone": "02-3427-1599",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3758
+     }
+    },
+    {
+     "kakao_place_id": "2127345870",
+     "name": "청사초롱",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 노원구 동일로230다길 75",
+     "address": "서울 노원구 상계동 1007-1",
+     "latitude": 37.67462236106187,
+     "longitude": 127.0577788597563,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 16197
+     }
+    },
+    {
+     "kakao_place_id": "8599593",
+     "name": "청사초롱",
+     "category": "음식점 > 일식 > 일식집",
+     "road_address": "경기 의정부시 청사로6번길 7-18",
+     "address": "경기 의정부시 신곡동 764-1",
+     "latitude": 37.74996494484779,
+     "longitude": 127.0716783314076,
+     "telephone": "031-840-2300",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 23865
+     }
+    },
+    {
+     "kakao_place_id": "569822626",
+     "name": "청사초롱콜라텍",
+     "category": "가정,생활 > 유흥시설 > 나이트,클럽",
+     "road_address": "서울 구로구 경인로 192",
+     "address": "서울 구로구 오류동 47-1",
+     "latitude": 37.495254754935324,
+     "longitude": 126.8426039602153,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 25672
+     }
+    },
+    {
+     "kakao_place_id": "10851942",
+     "name": "청사초롱",
+     "category": "가정,생활 > 유흥시설 > 나이트,클럽",
+     "road_address": "경기 수원시 팔달구 정조로796번길 21",
+     "address": "경기 수원시 팔달구 남수동 105-8",
+     "latitude": 37.278909005505916,
+     "longitude": 127.01793754343473,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 30626
+     }
+    },
+    {
+     "kakao_place_id": "10853331",
+     "name": "청사초롱",
+     "category": "여행 > 숙박 > 민박",
+     "road_address": "강원특별자치도 양구군 동면 약수터길 90-6",
+     "address": "강원특별자치도 양구군 동면 후곡리 263-10",
+     "latitude": 38.1674169275071,
+     "longitude": 128.056416792213,
+     "telephone": "033-482-5712",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 107277
+     }
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "우리집국수집",
+   "search_name": "우리집국수집",
+   "address_raw": "서울 중구 동호로12길 21",
+   "hint": "서울 중구 약수역",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5562472058824,
+     "lng": 127.010916252996
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "중구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "20945164",
+    "name": "우리집국수집",
+    "category": "음식점 > 한식 > 국수",
+    "road_address": "서울 중구 동호로12길 21",
+    "address": "서울 중구 신당동 381-4",
+    "latitude": 37.55624612474401,
+    "longitude": 127.01091568696555,
+    "telephone": "010-4802-9650",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "20945164",
+     "name": "우리집국수집",
+     "category": "음식점 > 한식 > 국수",
+     "road_address": "서울 중구 동호로12길 21",
+     "address": "서울 중구 신당동 381-4",
+     "latitude": 37.55624612474401,
+     "longitude": 127.01091568696555,
+     "telephone": "010-4802-9650",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "354454059",
+     "name": "우리집국수",
+     "category": "음식점 > 한식 > 국수",
+     "road_address": "경기 안산시 상록구 석호로3길 11",
+     "address": "경기 안산시 상록구 본오동 787-2",
+     "latitude": 37.2942309414355,
+     "longitude": 126.871213298093,
+     "telephone": "031-418-4272",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 31639
+     }
+    },
+    {
+     "kakao_place_id": "739556655",
+     "name": "우리집국수",
+     "category": "음식점 > 한식 > 국수",
+     "road_address": "전남광주통합특별시 광산구 사암로279번길 13",
+     "address": "전남광주통합특별시 광산구 월곡동 535-3",
+     "latitude": 35.169434196974,
+     "longitude": 126.808303332114,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 266021
+     }
+    },
+    {
+     "kakao_place_id": "837997789",
+     "name": "우리집국수",
+     "category": "음식점 > 한식 > 국수",
+     "road_address": "경북 경주시 내남면 틈수골길 1-1",
+     "address": "경북 경주시 내남면 용장리 751-1",
+     "latitude": 35.7601951616286,
+     "longitude": 129.206182605314,
+     "telephone": "054-748-5454",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 279680
+     }
+    },
+    {
+     "kakao_place_id": "437620283",
+     "name": "우리집국수",
+     "category": "음식점 > 한식 > 국수",
+     "road_address": "경남 창원시 마산합포구 중앙서2길 26",
+     "address": "경남 창원시 마산합포구 완월동 309-1",
+     "latitude": 35.1952454954832,
+     "longitude": 128.562776738591,
+     "telephone": "055-221-3773",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 297015
+     }
+    },
+    {
+     "kakao_place_id": "15310211",
+     "name": "우리집칼국수",
+     "category": "음식점 > 한식 > 국수 > 칼국수",
+     "road_address": "서울 중구 마른내로 155-1",
+     "address": "서울 중구 광희동1가 98",
+     "latitude": 37.5648384093803,
+     "longitude": 127.005455640597,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1070
+     }
+    },
+    {
+     "kakao_place_id": "21402525",
+     "name": "우리집칼국수",
+     "category": "음식점 > 한식 > 국수 > 칼국수",
+     "road_address": "서울 성북구 안암로3길 39",
+     "address": "서울 성북구 보문동7가 10",
+     "latitude": 37.5805821142274,
+     "longitude": 127.02284153066,
+     "telephone": "02-928-2735",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 2903
+     }
+    },
+    {
+     "kakao_place_id": "24027083",
+     "name": "우리집칼국수",
+     "category": "음식점 > 한식 > 국수 > 칼국수",
+     "road_address": "서울 강북구 도봉로10다길 10",
+     "address": "서울 강북구 미아동 54-126",
+     "latitude": 37.6144069640313,
+     "longitude": 127.031387346204,
+     "telephone": "02-988-6730",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 6714
+     }
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "그늘",
+   "search_name": "그늘",
+   "address_raw": "서울 마포구 독막로3길 33-3",
+   "hint": "서울 마포구 합정역",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5498149602922,
+     "lng": 126.917119887644
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "188458331",
+    "name": "그늘",
+    "category": "음식점 > 한식",
+    "road_address": "서울 마포구 독막로3길 33-3",
+    "address": "서울 마포구 서교동 395-69",
+    "latitude": 37.549815050716,
+    "longitude": 126.917120340203,
+    "telephone": "0502-5551-1079",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "188458331",
+     "name": "그늘",
+     "category": "음식점 > 한식",
+     "road_address": "서울 마포구 독막로3길 33-3",
+     "address": "서울 마포구 서교동 395-69",
+     "latitude": 37.549815050716,
+     "longitude": 126.917120340203,
+     "telephone": "0502-5551-1079",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1431866019",
+     "name": "그늘",
+     "category": "서비스,산업 > 전문대행 > 공간대여",
+     "road_address": "서울 마포구 월드컵북로5가길 8-17",
+     "address": "서울 마포구 서교동 448-13",
+     "latitude": 37.5564737974635,
+     "longitude": 126.917653941913,
+     "telephone": "0507-1360-5452",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 742
+     }
+    },
+    {
+     "kakao_place_id": "409216928",
+     "name": "나무그늘",
+     "category": "부동산 > 주거시설 > 빌라,주택",
+     "road_address": "서울 마포구 성산로4안길 38",
+     "address": "서울 마포구 성산동 81-95",
+     "latitude": 37.56294488215093,
+     "longitude": 126.91040300132067,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1575
+     }
+    },
+    {
+     "kakao_place_id": "107911253",
+     "name": "그늘건축공방",
+     "category": "서비스,산업 > 건설,건축",
+     "road_address": "서울 서대문구 성산로24길 35",
+     "address": "서울 서대문구 신촌동 2-125",
+     "latitude": 37.5679915183067,
+     "longitude": 126.948311853813,
+     "telephone": "02-392-5199",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3412
+     }
+    },
+    {
+     "kakao_place_id": "707958431",
+     "name": "그늘로요가",
+     "category": "스포츠,레저 > 요가,필라테스 > 요가원",
+     "road_address": "서울 마포구 매봉산로2길 45",
+     "address": "서울 마포구 상암동 21-3",
+     "latitude": 37.57745059666478,
+     "longitude": 126.8957627254604,
+     "telephone": "010-4198-3042",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3604
+     }
+    },
+    {
+     "kakao_place_id": "362307258",
+     "name": "나무그늘 롯데백화점영등포점",
+     "category": "음식점 > 샐러드",
+     "road_address": "서울 영등포구 경인로 846",
+     "address": "서울 영등포구 영등포동 618-496",
+     "latitude": 37.5161400425504,
+     "longitude": 126.907286142903,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3844
+     }
+    },
+    {
+     "kakao_place_id": "23282712",
+     "name": "로뎀나무그늘아래",
+     "category": "음식점 > 카페",
+     "road_address": "서울 은평구 가좌로7다길 10",
+     "address": "서울 은평구 응암동 699-29",
+     "latitude": 37.5850068809439,
+     "longitude": 126.918188612138,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3914
+     }
+    },
+    {
+     "kakao_place_id": "122292058",
+     "name": "그늘",
+     "category": "서비스,산업",
+     "road_address": "서울 용산구 원효로53길 27",
+     "address": "서울 용산구 용문동 12-2",
+     "latitude": 37.5369428806606,
+     "longitude": 126.961881319658,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4198
+     }
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "동학",
+   "search_name": "동학",
+   "address_raw": "서울 노원구 공릉로51길 6",
+   "hint": "서울 노원구 공릉역",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.6290361050237,
+     "lng": 127.07653161381
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "노원구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "16329163",
+    "name": "동학",
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "road_address": "서울 노원구 공릉로51길 6",
+    "address": "서울 노원구 공릉동 439-15",
+    "latitude": 37.6290390796039,
+    "longitude": 127.07652957773378,
+    "telephone": "010-8686-7283",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "16329163",
+     "name": "동학",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 노원구 공릉로51길 6",
+     "address": "서울 노원구 공릉동 439-15",
+     "latitude": 37.6290390796039,
+     "longitude": 127.07652957773378,
+     "telephone": "010-8686-7283",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "16586253",
+     "name": "동학",
+     "category": "음식점 > 한식",
+     "road_address": "서울 종로구 창경궁로31길 4",
+     "address": "서울 종로구 명륜2가 167-6",
+     "latitude": 37.5837594220768,
+     "longitude": 126.999112384951,
+     "telephone": "02-3675-2224",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 8477
+     }
+    },
+    {
+     "kakao_place_id": "16044048",
+     "name": "동학주점",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 관악구 대학5길 29",
+     "address": "서울 관악구 신림동 244-62",
+     "latitude": 37.4693743512114,
+     "longitude": 126.939521747237,
+     "telephone": "02-872-6107",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 21473
+     }
+    },
+    {
+     "kakao_place_id": "8282979",
+     "name": "동학중학교",
+     "category": "교육,학문 > 학교 > 중학교",
+     "road_address": "경기 화성시 병점구 영통로27번길 60",
+     "address": "경기 화성시 병점구 반월동 184-8",
+     "latitude": 37.233104216439,
+     "longitude": 127.05803972915,
+     "telephone": "031-204-6227",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 44056
+     }
+    },
+    {
+     "kakao_place_id": "7844265",
+     "name": "동학초등학교",
+     "category": "교육,학문 > 학교 > 초등학교",
+     "road_address": "경기 화성시 병점구 영통로27번길 46",
+     "address": "경기 화성시 병점구 반월동 165-2",
+     "latitude": 37.23302344484382,
+     "longitude": 127.05920825859101,
+     "telephone": "031-205-0235",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 44061
+     }
+    },
+    {
+     "kakao_place_id": "13101920",
+     "name": "동학농민혁명기념공원",
+     "category": "여행 > 공원",
+     "road_address": null,
+     "address": "충북 보은군 보은읍 성족리 46",
+     "latitude": 36.51446262667773,
+     "longitude": 127.75853578243465,
+     "telephone": "043-540-3214",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 137916
+     }
+    },
+    {
+     "kakao_place_id": "21308434",
+     "name": "동학산장",
+     "category": "여행 > 숙박 > 호텔",
+     "road_address": "충남 공주시 반포면 동학사1로 266-4",
+     "address": "충남 공주시 반포면 학봉리 735-2",
+     "latitude": 36.3593524673267,
+     "longitude": 127.238258497157,
+     "telephone": "042-825-4301",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 141911
+     }
+    },
+    {
+     "kakao_place_id": "27576722",
+     "name": "계룡산동학식당",
+     "category": "음식점 > 한식",
+     "road_address": "충남 공주시 반포면 천장이길 2",
+     "address": "충남 공주시 반포면 학봉리 794-8",
+     "latitude": 36.35799630430763,
+     "longitude": 127.23684385183489,
+     "telephone": "041-825-4060",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 142048
+     }
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "name_as_written": "존앤마크",
+   "search_name": "존앤마크",
+   "address_raw": "서울 종로구 종로44길 92",
+   "hint": "서울 종로구 동묘앞역",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5706754497052,
+     "lng": 127.015347959835
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1652807218",
+    "name": "존앤마크",
+    "category": "음식점 > 중식",
+    "road_address": "서울 종로구 종로44길 92",
+    "address": "서울 종로구 창신동 403-4",
+    "latitude": 37.570672386136,
+    "longitude": 127.01534943076,
+    "telephone": "02-747-5003",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1652807218",
+     "name": "존앤마크",
+     "category": "음식점 > 중식",
+     "road_address": "서울 종로구 종로44길 92",
+     "address": "서울 종로구 창신동 403-4",
+     "latitude": 37.570672386136,
+     "longitude": 127.01534943076,
+     "telephone": "02-747-5003",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "name_as_written": "몽주막",
+   "search_name": "몽주막",
+   "address_raw": "서울 마포구 독막로9길 12",
+   "hint": "서울 마포구 상수역",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.548833129266,
+     "lng": 126.919841534344
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DbmM1_ZyAzC": [
+  {
+   "order": 0,
+   "name_as_written": "아리꿀꿀꽈배기",
+   "search_name": "아리꿀꿀꽈배기",
+   "address_raw": null,
+   "hint": "송파구 방이시장",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "송파구"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1216486247",
+     "name": "아리꿀꿀찹쌀꽈배기",
+     "category": "음식점 > 간식 > 도넛",
+     "road_address": "서울 송파구 가락로 245",
+     "address": "서울 송파구 방이동 136-5",
+     "latitude": 37.51015744464354,
+     "longitude": 127.11790396517283,
+     "telephone": "02-6487-0102",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "Dc0MR4VTrL8": [
+  {
+   "order": 0,
+   "name_as_written": "요리주점 결",
+   "search_name": "요리주점 결",
+   "address_raw": "전남광주 광산구 수완로106번길 83 1층 요리주점 결",
+   "hint": "광주 광산구 수완지구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.1919263196542,
+     "lng": 126.831961393048
+    }
+   ],
+   "region_strong": [
+    "광산구",
+    "광주",
+    "수완지구"
+   ],
+   "region_soft": [
+    "전남광주",
+    "요리주점"
+   ],
+   "picked": {
+    "kakao_place_id": "2119157883",
+    "name": "요리주점결",
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "road_address": "전남광주통합특별시 광산구 수완로106번길 83",
+    "address": "전남광주통합특별시 광산구 수완동 1351",
+    "latitude": 35.1919265906698,
+    "longitude": 126.83196183169,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "2119157883",
+     "name": "요리주점결",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "전남광주통합특별시 광산구 수완로106번길 83",
+     "address": "전남광주통합특별시 광산구 수완동 1351",
+     "latitude": 35.1919265906698,
+     "longitude": 126.83196183169,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1135336266",
+     "name": "결",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "강원특별자치도 강릉시 옥천로 66-13",
+     "address": "강원특별자치도 강릉시 옥천동 209-2",
+     "latitude": 37.7603882686365,
+     "longitude": 128.898592445244,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 340140
+     }
+    }
+   ]
+  }
+ ],
+ "DcslCNOhlct": [
+  {
+   "order": 0,
+   "name_as_written": "덕클 잠실점",
+   "search_name": "덕클 잠실점",
+   "address_raw": "서울 송파구 올림픽로32길 45 102호",
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5128541829574,
+     "lng": 127.111179355525
+    },
+    {
+     "kind": "location_tag",
+     "lat": 37.504005980815,
+     "lng": 127.09479680539
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "1742681270",
+    "name": "덕클 잠실점",
+    "category": "음식점 > 중식",
+    "road_address": "서울 송파구 올림픽로32길 45",
+    "address": "서울 송파구 방이동 99-22",
+    "latitude": 37.5128543631579,
+    "longitude": 127.111179355792,
+    "telephone": "070-7537-2243",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0,
+     "location_tag": 1748
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1742681270",
+     "name": "덕클 잠실점",
+     "category": "음식점 > 중식",
+     "road_address": "서울 송파구 올림픽로32길 45",
+     "address": "서울 송파구 방이동 99-22",
+     "latitude": 37.5128543631579,
+     "longitude": 127.111179355792,
+     "telephone": "070-7537-2243",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0,
+      "location_tag": 1748
+     }
+    },
+    {
+     "kakao_place_id": "1761663064",
+     "name": "덕클 남양주점",
+     "category": "음식점 > 중식",
+     "road_address": "경기 남양주시 두물로39번길 20",
+     "address": "경기 남양주시 별내동 963",
+     "latitude": 37.65758041459719,
+     "longitude": 127.12842689547615,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 16164,
+      "location_tag": 17332
+     }
+    },
+    {
+     "kakao_place_id": "1384517812",
+     "name": "덕클 망원점",
+     "category": "음식점 > 중식",
+     "road_address": "서울 마포구 동교로9길 23",
+     "address": "서울 마포구 망원동 379-10",
+     "latitude": 37.55489425487063,
+     "longitude": 126.91011273356565,
+     "telephone": "02-336-1021",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 18335,
+      "location_tag": 17241
+     }
+    },
+    {
+     "kakao_place_id": "385027808",
+     "name": "덕클 구미점",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "경북 구미시 신시로12길 20-1",
+     "address": "경북 구미시 송정동 467-14",
+     "latitude": 36.115923432095,
+     "longitude": 128.341960705305,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 190081,
+      "location_tag": 190129
+     }
+    },
+    {
+     "kakao_place_id": "247057686",
+     "name": "덕클 대구삼덕점",
+     "category": "음식점 > 중식",
+     "road_address": "대구 중구 달구벌대로443길 29",
+     "address": "대구 중구 삼덕동2가 228-15",
+     "latitude": 35.864232278838,
+     "longitude": 128.605257349085,
+     "telephone": "0507-1365-1877",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 226606,
+      "location_tag": 226680
+     }
+    },
+    {
+     "kakao_place_id": "425925304",
+     "name": "덕클",
+     "category": "음식점 > 중식",
+     "road_address": "울산 중구 신기4길 18",
+     "address": "울산 중구 태화동 472-4",
+     "latitude": 35.5504702480886,
+     "longitude": 129.296248087806,
+     "telephone": "010-7136-4794",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 292777,
+      "location_tag": 293032
+     }
+    },
+    {
+     "kakao_place_id": "1138308172",
+     "name": "덕클 삼산점",
+     "category": "음식점 > 한식",
+     "road_address": "울산 남구 돋질로251번길 33",
+     "address": "울산 남구 삼산동 1509-11",
+     "latitude": 35.5463578953489,
+     "longitude": 129.331117015399,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 295205,
+      "location_tag": 295472
+     }
+    },
+    {
+     "kakao_place_id": "1030467506",
+     "name": "덕클 울산일산지점",
+     "category": "음식점 > 퓨전요리 > 퓨전중식",
+     "road_address": "울산 동구 대학길 151",
+     "address": "울산 동구 일산동 580-29",
+     "latitude": 35.4975176296658,
+     "longitude": 129.42591099209,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 304971,
+      "location_tag": 305255
+     }
+    }
+   ]
+  }
+ ],
+ "Ddu3R9fyt9q": [
+  {
+   "order": 0,
+   "name_as_written": "섭식당 2호점",
+   "search_name": "섭식당 2호점",
+   "address_raw": "서울 마포구 양화로6길 10 2층",
+   "hint": "서울 마포구 합정",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5493340295294,
+     "lng": 126.914746464014
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [
+    "합정"
+   ],
+   "picked": {
+    "kakao_place_id": "606366442",
+    "name": "섭식당 2호점",
+    "category": "음식점 > 일식",
+    "road_address": "서울 마포구 양화로6길 10",
+    "address": "서울 마포구 합정동 414-13",
+    "latitude": 37.5493340296928,
+    "longitude": 126.914746690342,
+    "telephone": "010-8540-2865",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "606366442",
+     "name": "섭식당 2호점",
+     "category": "음식점 > 일식",
+     "road_address": "서울 마포구 양화로6길 10",
+     "address": "서울 마포구 합정동 414-13",
+     "latitude": 37.5493340296928,
+     "longitude": 126.914746690342,
+     "telephone": "010-8540-2865",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1400900579",
+     "name": "섭식당 1호점",
+     "category": "음식점 > 일식",
+     "road_address": "서울 마포구 양화로3길 10",
+     "address": "서울 마포구 합정동 383-23",
+     "latitude": 37.549357087347495,
+     "longitude": 126.91179194900177,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 260
+     }
+    },
+    {
+     "kakao_place_id": "1538224735",
+     "name": "방춘자볶곱 문래2호점",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "서울 영등포구 도림로141다길 11",
+     "address": "서울 영등포구 문래동4가 32-2",
+     "latitude": 37.5145061446113,
+     "longitude": 126.891013687206,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 4402
+     }
+    },
+    {
+     "kakao_place_id": "1519844904",
+     "name": "우기식당 바다점",
+     "category": "음식점 > 한식 > 해물,생선",
+     "road_address": "서울 용산구 한강대로54길 14",
+     "address": "서울 용산구 한강로2가 28-1",
+     "latitude": 37.5325678306015,
+     "longitude": 126.972339831836,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 5409
+     }
+    },
+    {
+     "kakao_place_id": "2041745668",
+     "name": "우기식당",
+     "category": "음식점 > 한식 > 해물,생선 > 회",
+     "road_address": "서울 중구 충무로5길 18",
+     "address": "서울 중구 을지로3가 302-7",
+     "latitude": 37.5653545213519,
+     "longitude": 126.99179837251478,
+     "telephone": "070-8836-5754",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 7022
+     }
+    },
+    {
+     "kakao_place_id": "2090580330",
+     "name": "하얀집 2호점",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 중구 퇴계로42길 10",
+     "address": "서울 중구 필동2가 34-1",
+     "latitude": 37.561326403052384,
+     "longitude": 126.99662943256266,
+     "telephone": "02-2264-2944",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 7340
+     }
+    },
+    {
+     "kakao_place_id": "958159132",
+     "name": "우기식당 바다점",
+     "category": "음식점 > 한식 > 해물,생선 > 회",
+     "road_address": "서울 강남구 강남대로 520",
+     "address": "서울 강남구 논현동 164",
+     "latitude": 37.50873007435869,
+     "longitude": 127.02310124478362,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 10568
+     }
+    },
+    {
+     "kakao_place_id": "21232071",
+     "name": "감초식당",
+     "category": "음식점 > 한식",
+     "road_address": "서울 동대문구 약령서길 32",
+     "address": "서울 동대문구 제기동 892-128",
+     "latitude": 37.57971738621976,
+     "longitude": 127.03632119077804,
+     "telephone": "02-962-4570",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 11236
+     }
+    }
+   ]
+  }
+ ],
+ "DeJihlokzkG": [
+  {
+   "order": 0,
+   "name_as_written": "명계옥",
+   "search_name": "명계옥",
+   "address_raw": "고양시 일산동구 무궁화로 32-21 109호",
+   "hint": "고양시 일산동구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.6620338407333,
+     "lng": 126.769420150725
+    }
+   ],
+   "region_strong": [
+    "고양시",
+    "일산동구"
+   ],
+   "region_soft": [
+    "무궁화로"
+   ],
+   "picked": {
+    "kakao_place_id": "18272410",
+    "name": "명계옥",
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리 > 삼계탕",
+    "road_address": "경기 고양시 일산동구 무궁화로 32-21",
+    "address": "경기 고양시 일산동구 장항동 776-1",
+    "latitude": 37.66191655306345,
+    "longitude": 126.76952251461191,
+    "telephone": "031-903-3318",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 16
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "18272410",
+     "name": "명계옥",
+     "category": "음식점 > 한식 > 육류,고기 > 닭요리 > 삼계탕",
+     "road_address": "경기 고양시 일산동구 무궁화로 32-21",
+     "address": "경기 고양시 일산동구 장항동 776-1",
+     "latitude": 37.66191655306345,
+     "longitude": 126.76952251461191,
+     "telephone": "031-903-3318",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 16
+     }
+    },
+    {
+     "kakao_place_id": "27270123",
+     "name": "명계옥 중산점",
+     "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+     "road_address": "경기 고양시 일산동구 고양대로 757",
+     "address": "경기 고양시 일산동구 중산동 1694",
+     "latitude": 37.68269533971571,
+     "longitude": 126.7801316655539,
+     "telephone": "031-977-1110",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2483
+     }
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "벽돌집",
+   "search_name": "벽돌집",
+   "address_raw": "고양시 일산서구 호수로856번길 65-17",
+   "hint": "고양시 일산서구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.6736262686059,
+     "lng": 126.748558397056
+    }
+   ],
+   "region_strong": [
+    "고양시",
+    "일산서구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "27107642",
+    "name": "벽돌집",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "경기 고양시 일산서구 호수로856번길 65-17",
+    "address": "경기 고양시 일산서구 대화동 2252-3",
+    "latitude": 37.673615283290516,
+    "longitude": 126.74856149463501,
+    "telephone": "031-924-8877",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "27107642",
+     "name": "벽돌집",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "경기 고양시 일산서구 호수로856번길 65-17",
+     "address": "경기 고양시 일산서구 대화동 2252-3",
+     "latitude": 37.673615283290516,
+     "longitude": 126.74856149463501,
+     "telephone": "031-924-8877",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    },
+    {
+     "kakao_place_id": "9862552",
+     "name": "벽돌집",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "경기 고양시 일산동구 탄중로431번길 30-22",
+     "address": "경기 고양시 일산동구 중산동 1594-4",
+     "latitude": 37.6851637507728,
+     "longitude": 126.778066714817,
+     "telephone": "031-916-1700",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2896
+     }
+    },
+    {
+     "kakao_place_id": "215060850",
+     "name": "라파밀리아",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "인천 강화군 양도면 해안서로 590-11",
+     "address": "인천 강화군 양도면 건평리 570-4",
+     "latitude": 37.68217189615152,
+     "longitude": 126.39692275216906,
+     "telephone": "1833-9306",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 30961
+     }
+    },
+    {
+     "kakao_place_id": "342304420",
+     "name": "마실호텔",
+     "category": "여행 > 숙박 > 여관,모텔",
+     "road_address": "경기 오산시 오산로 271-5",
+     "address": "경기 오산시 오산동 466-3",
+     "latitude": 37.151347169570904,
+     "longitude": 127.06819838729503,
+     "telephone": "031-373-3652",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 64573
+     }
+    },
+    {
+     "kakao_place_id": "78828269",
+     "name": "김미화마을",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "경기 용인시 처인구 원삼면 보개원삼로 1528",
+     "address": "경기 용인시 처인구 원삼면 목신리 375-3",
+     "latitude": 37.131791353990444,
+     "longitude": 127.31104595869262,
+     "telephone": "010-6657-5453",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 78093
+     }
+    },
+    {
+     "kakao_place_id": "543120380",
+     "name": "세이지힐 오토캠핑장",
+     "category": "여행 > 숙박 > 야영,캠핑장 > 오토캠핑장",
+     "road_address": "강원특별자치도 홍천군 남면 남노일로 479-24",
+     "address": "강원특별자치도 홍천군 남면 제곡리 145-17",
+     "latitude": 37.644214765918676,
+     "longitude": 127.77000959565744,
+     "telephone": "033-432-8259",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 89976
+     }
+    },
+    {
+     "kakao_place_id": "8118984",
+     "name": "프로방스펜션",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "경기 안성시 죽산면 용설호수길 134",
+     "address": "경기 안성시 죽산면 용설리 270-4",
+     "latitude": 37.05463448706341,
+     "longitude": 127.45140655005726,
+     "telephone": "031-676-9904",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 92713
+     }
+    },
+    {
+     "kakao_place_id": "2056164636",
+     "name": "칠갑산황토펜션",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "충남 청양군 대치면 주전로 284-9",
+     "address": "충남 청양군 대치면 주정리 50-16",
+     "latitude": 36.45957954334564,
+     "longitude": 126.84477286138971,
+     "telephone": "010-3280-5553",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 135265
+     }
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "하림각",
+   "search_name": "하림각",
+   "address_raw": "고양시 일산서구 중앙로 1493",
+   "hint": "고양시 일산서구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.6725441503776,
+     "lng": 126.75400628186
+    }
+   ],
+   "region_strong": [
+    "고양시",
+    "일산서구"
+   ],
+   "region_soft": [
+    "중앙로"
+   ],
+   "picked": {
+    "kakao_place_id": "10006709",
+    "name": "하림각",
+    "category": "음식점 > 중식 > 중국요리",
+    "road_address": "경기 고양시 일산서구 중앙로 1493",
+    "address": "경기 고양시 일산서구 주엽동 138",
+    "latitude": 37.67222217453923,
+    "longitude": 126.7553218670426,
+    "telephone": "031-912-9922",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 121
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "10006709",
+     "name": "하림각",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "경기 고양시 일산서구 중앙로 1493",
+     "address": "경기 고양시 일산서구 주엽동 138",
+     "latitude": 37.67222217453923,
+     "longitude": 126.7553218670426,
+     "telephone": "031-912-9922",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 121
+     }
+    },
+    {
+     "kakao_place_id": "16277043",
+     "name": "하림각",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "인천 서해구 서달로123번길 12-12",
+     "address": "인천 서해구 석남동 486",
+     "latitude": 37.5107706528658,
+     "longitude": 126.677467747592,
+     "telephone": "032-572-6441",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 19211
+     }
+    },
+    {
+     "kakao_place_id": "7989941",
+     "name": "하림각",
+     "category": "음식점 > 중식",
+     "road_address": "서울 종로구 자하문로 255",
+     "address": "서울 종로구 부암동 188",
+     "latitude": 37.597080116362164,
+     "longitude": 126.96272484746255,
+     "telephone": "02-396-2442",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 20204
+     }
+    },
+    {
+     "kakao_place_id": "16909554",
+     "name": "하림각",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "인천 부평구 경인로1012번길 22",
+     "address": "인천 부평구 부평동 623-38",
+     "latitude": 37.4861183373209,
+     "longitude": 126.731905339481,
+     "telephone": "032-525-2990",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 20821
+     }
+    },
+    {
+     "kakao_place_id": "380544742",
+     "name": "하림각",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "경기 포천시 소흘읍 죽엽산로 66",
+     "address": "경기 포천시 소흘읍 이가팔리 456-6",
+     "latitude": 37.8241413565086,
+     "longitude": 127.154160833866,
+     "telephone": "031-543-2898",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 39012
+     }
+    },
+    {
+     "kakao_place_id": "11209275",
+     "name": "하림각",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "경기 남양주시 진접읍 광릉내로 91",
+     "address": "경기 남양주시 진접읍 팔야리 797-15",
+     "latitude": 37.74565186480982,
+     "longitude": 127.20421512904261,
+     "telephone": "031-527-4076",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 40430
+     }
+    },
+    {
+     "kakao_place_id": "9553474",
+     "name": "하림각",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "강원특별자치도 춘천시 신북읍 신북로 34",
+     "address": "강원특별자치도 춘천시 신북읍 율문리 318-31",
+     "latitude": 37.9283631898645,
+     "longitude": 127.751837590328,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 92169
+     }
+    },
+    {
+     "kakao_place_id": "9543632",
+     "name": "하림각",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "강원특별자치도 영월군 주천면 주천로72번길 6",
+     "address": "강원특별자치도 영월군 주천면 주천리 1142-12",
+     "latitude": 37.26954963867349,
+     "longitude": 128.26713410636327,
+     "telephone": "033-373-8080",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 140851
+     }
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "서울파전닭갈비",
+   "search_name": "서울파전닭갈비",
+   "address_raw": "고양시 일산동구 무궁화로 43-33",
+   "hint": "고양시 일산동구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.66465319841,
+     "lng": 126.767325255755
+    }
+   ],
+   "region_strong": [
+    "고양시",
+    "일산동구"
+   ],
+   "region_soft": [
+    "무궁화로"
+   ],
+   "picked": {
+    "kakao_place_id": "16548450",
+    "name": "서울파전닭갈비",
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+    "road_address": "경기 고양시 일산동구 무궁화로 43-33",
+    "address": "경기 고양시 일산동구 장항동 731",
+    "latitude": 37.6647505048572,
+    "longitude": 126.76741698317247,
+    "telephone": "031-911-9477",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 14
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "16548450",
+     "name": "서울파전닭갈비",
+     "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+     "road_address": "경기 고양시 일산동구 무궁화로 43-33",
+     "address": "경기 고양시 일산동구 장항동 731",
+     "latitude": 37.6647505048572,
+     "longitude": 126.76741698317247,
+     "telephone": "031-911-9477",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 14
+     }
+    },
+    {
+     "kakao_place_id": "16795104",
+     "name": "신풍파전닭갈비",
+     "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+     "road_address": "서울 영등포구 신풍로10길 2-16",
+     "address": "서울 영등포구 신길동 3711",
+     "latitude": 37.4997813574531,
+     "longitude": 126.910736369754,
+     "telephone": "02-832-5989",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 22267
+     }
+    },
+    {
+     "kakao_place_id": "466617959",
+     "name": "조선닭갈비파전",
+     "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+     "road_address": "서울 동대문구 전농로 64",
+     "address": "서울 동대문구 답십리동 258-8",
+     "latitude": 37.5705008592618,
+     "longitude": 127.057390436838,
+     "telephone": "02-6104-6484",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 27610
+     }
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "name_as_written": "갯마을세꼬시",
+   "search_name": "갯마을세꼬시",
+   "address_raw": "고양시 일산서구 중앙로 1493",
+   "hint": "고양시 일산서구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.6725441503776,
+     "lng": 126.75400628186
+    }
+   ],
+   "region_strong": [
+    "고양시",
+    "일산서구"
+   ],
+   "region_soft": [
+    "중앙로"
+   ],
+   "picked": {
+    "kakao_place_id": "16710945",
+    "name": "갯마을세꼬시",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "경기 고양시 일산서구 중앙로 1493",
+    "address": "경기 고양시 일산서구 주엽동 138",
+    "latitude": 37.67205113100978,
+    "longitude": 126.75539043861512,
+    "telephone": "031-813-1888",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 134
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "16710945",
+     "name": "갯마을세꼬시",
+     "category": "음식점 > 한식 > 해물,생선 > 회",
+     "road_address": "경기 고양시 일산서구 중앙로 1493",
+     "address": "경기 고양시 일산서구 주엽동 138",
+     "latitude": 37.67205113100978,
+     "longitude": 126.75539043861512,
+     "telephone": "031-813-1888",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 134
+     }
+    },
+    {
+     "kakao_place_id": "10123316",
+     "name": "갯마을",
+     "category": "음식점 > 한식 > 해물,생선",
+     "road_address": "인천 계양구 도두리로6번길 14",
+     "address": "인천 계양구 작전동 900-5",
+     "latitude": 37.53283922857262,
+     "longitude": 126.73444333974132,
+     "telephone": "032-549-9377",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 15630
+     }
+    },
+    {
+     "kakao_place_id": "8019862",
+     "name": "갯마을횟집식당",
+     "category": "음식점 > 한식 > 해물,생선 > 회",
+     "road_address": "충남 당진시 석문면 석문해안로 208",
+     "address": "충남 당진시 석문면 교로리 100-62",
+     "latitude": 37.0338971891574,
+     "longitude": 126.545022963059,
+     "telephone": "041-352-4774",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 73377
+     }
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "name_as_written": "대화황소곱창구이",
+   "search_name": "대화황소곱창구이",
+   "address_raw": "고양시 일산서구 호수로838번길 74-1 1층",
+   "hint": "고양시 일산서구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.6728314130753,
+     "lng": 126.751913325172
+    }
+   ],
+   "region_strong": [
+    "고양시",
+    "일산서구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1714575290",
+    "name": "대화황소곱창구이",
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "road_address": "경기 고양시 일산서구 호수로838번길 74-1",
+    "address": "경기 고양시 일산서구 대화동 2243",
+    "latitude": 37.67282591071829,
+    "longitude": 126.75191028300911,
+    "telephone": "031-911-8292",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1714575290",
+     "name": "대화황소곱창구이",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "경기 고양시 일산서구 호수로838번길 74-1",
+     "address": "경기 고양시 일산서구 대화동 2243",
+     "latitude": 37.67282591071829,
+     "longitude": 126.75191028300911,
+     "telephone": "031-911-8292",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    }
+   ]
+  },
+  {
+   "order": 6,
+   "name_as_written": "이조가마솥설렁탕",
+   "search_name": "이조가마솥설렁탕",
+   "address_raw": "고양시 일산서구 호수로856번길 7-17",
+   "hint": "고양시 일산서구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.67131987875,
+     "lng": 126.746967960882
+    }
+   ],
+   "region_strong": [
+    "고양시",
+    "일산서구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "21261142",
+    "name": "이조가마솥설렁탕",
+    "category": "음식점 > 한식 > 설렁탕",
+    "road_address": "경기 고양시 일산서구 호수로856번길 7-17",
+    "address": "경기 고양시 일산서구 대화동 2304-5",
+    "latitude": 37.671321597165125,
+    "longitude": 126.74697101546413,
+    "telephone": "031-917-8757",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "21261142",
+     "name": "이조가마솥설렁탕",
+     "category": "음식점 > 한식 > 설렁탕",
+     "road_address": "경기 고양시 일산서구 호수로856번길 7-17",
+     "address": "경기 고양시 일산서구 대화동 2304-5",
+     "latitude": 37.671321597165125,
+     "longitude": 126.74697101546413,
+     "telephone": "031-917-8757",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "14550001",
+     "name": "이조가마솥설렁탕",
+     "category": "음식점 > 한식 > 설렁탕",
+     "road_address": "서울 은평구 연서로 58",
+     "address": "서울 은평구 역촌동 22-62",
+     "latitude": 37.604243271843,
+     "longitude": 126.91594337478,
+     "telephone": "02-382-0272",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 16644
+     }
+    }
+   ]
+  },
+  {
+   "order": 7,
+   "name_as_written": "주엽연탄갈비",
+   "search_name": "주엽연탄갈비",
+   "address_raw": "고양시 일산서구 강성로 147",
+   "hint": "고양시 일산서구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.6717739867284,
+     "lng": 126.759374564085
+    }
+   ],
+   "region_strong": [
+    "고양시",
+    "일산서구"
+   ],
+   "region_soft": [
+    "강성로"
+   ],
+   "picked": {
+    "kakao_place_id": "21253637",
+    "name": "주엽연탄갈비",
+    "category": "음식점 > 한식 > 육류,고기 > 갈비",
+    "road_address": "경기 고양시 일산서구 강성로 147",
+    "address": "경기 고양시 일산서구 주엽동 18-1",
+    "latitude": 37.671721785787355,
+    "longitude": 126.75953444201869,
+    "telephone": "031-922-4343",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 15
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "21253637",
+     "name": "주엽연탄갈비",
+     "category": "음식점 > 한식 > 육류,고기 > 갈비",
+     "road_address": "경기 고양시 일산서구 강성로 147",
+     "address": "경기 고양시 일산서구 주엽동 18-1",
+     "latitude": 37.671721785787355,
+     "longitude": 126.75953444201869,
+     "telephone": "031-922-4343",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 15
+     }
+    }
+   ]
+  },
+  {
+   "order": 8,
+   "name_as_written": "베다니맷돌막국수",
+   "search_name": "베다니맷돌막국수",
+   "address_raw": "고양시 일산서구 호수로856번길 56-2",
+   "hint": "고양시 일산서구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.6727572315855,
+     "lng": 126.749469044282
+    }
+   ],
+   "region_strong": [
+    "고양시",
+    "일산서구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "71957699",
+    "name": "베다니맷돌막국수",
+    "category": "음식점 > 한식 > 국수 > 칼국수",
+    "road_address": "경기 고양시 일산서구 호수로856번길 56-2",
+    "address": "경기 고양시 일산서구 대화동 2268",
+    "latitude": 37.67274952493487,
+    "longitude": 126.74944628664171,
+    "telephone": "031-925-2017",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 2
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "71957699",
+     "name": "베다니맷돌막국수",
+     "category": "음식점 > 한식 > 국수 > 칼국수",
+     "road_address": "경기 고양시 일산서구 호수로856번길 56-2",
+     "address": "경기 고양시 일산서구 대화동 2268",
+     "latitude": 37.67274952493487,
+     "longitude": 126.74944628664171,
+     "telephone": "031-925-2017",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2
+     }
+    }
+   ]
+  }
+ ]
+}

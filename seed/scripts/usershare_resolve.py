@@ -47,8 +47,14 @@ def name_match(query, cand_name):
 def name_variants(k):
     v = [k, re.sub(r"\s*(본점|직영점|\d?호점|[가-힣A-Za-z0-9]+점)$", "", k).strip(), k.replace(" ", "")]
     return [x for x in dict.fromkeys(v) if x]
-FOOD_ONLY = True   # appstd_resolve.py 는 False 로 바꿔 앱 2.0.0 처럼 장소 유형을 가리지 않고 찾는다(2026-10-19)
+FOOD_ONLY = os.environ.get("USERSHARE_ALL_TYPES") != "1"   # 1 이면 앱 2.0.0 처럼 장소 유형을 가리지 않고 찾는다(2026-10-26 _rdsfailed). appstd_resolve.py 는 import 뒤 False 로 바꾼다(2026-10-19)
 def is_food(c): return not FOOD_ONLY or (c.get("category") or "").startswith("음식점")
+SUB = re.compile(r"(주차장|화장실|정문|후문|입구(?!역)|출구|매표소|안내소|관리사무소|정류장|승강장|ATM|충전소|흡연|주차타워)")   # appstd_resolve.py 의 doubt 와 같은 막이
+def inside_doubt(search_name, pk):   # 유형을 가리지 않으면 큰 장소 이름으로 그 안이나 옆의 가게가 잡히므로(롯데월드몰 → 버거집 롯데월드몰점) 바로 확정하지 않는다
+    name, q = nnorm(pk["name"]), nnorm(core_name(search_name))
+    if SUB.search(pk["name"]) and not SUB.search(search_name): return "sub_facility"
+    if q and re.fullmatch(".+" + re.escape(q) + r"\d*호?점", name): return "store_inside"
+    return None
 def view(d):
     return {"kakao_place_id": str(d["id"]), "name": d["place_name"], "category": d.get("category_name"), "road_address": d.get("road_address_name") or None,
             "address": d.get("address_name") or None, "latitude": float(d["y"]), "longitude": float(d["x"]), "telephone": d.get("phone") or None, "via": "api"}
@@ -164,6 +170,8 @@ if __name__ == "__main__":
             if not p.get("search_name"): continue
             try: r = resolve(p, posts.get(code, {}))
             except Exception as ex: r = {"picked": None, "method": f"error:{ex}", "auto": False, "candidates": []}
+            why = inside_doubt(p["search_name"], r["picked"]) if not FOOD_ONLY and r.get("auto") and r.get("picked") else None
+            if why: r = {**r, "auto": False, "method": f"{r['method']}+{why}"}
             r["candidates"] = sorted(r["candidates"], key=lambda c: (not c.get("name_match"), min((c.get("dist_m") or {}).values() or [10**8])))[:8]
             row = {"order": p.get("order", 0), "name_as_written": p.get("name_as_written"), "search_name": p["search_name"], "address_raw": p.get("address_raw"),
                    "hint": p.get("hint"), "phone": p.get("phone"), "from": p.get("from"), "confidence": p.get("confidence"), **r}

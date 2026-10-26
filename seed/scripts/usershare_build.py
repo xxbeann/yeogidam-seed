@@ -6,14 +6,18 @@
 시드 회차(zones/*/rounds/*)가 아니어서 시드 집계와 Supabase 동기화 스크립트는 이 파일을 읽지 않는다.
 카카오맵 웹에서 온 장소는 검색 API 꼴(시도부터 쓴 지번, 층을 뺀 도로명)로 맞춘다(kakao_form.py, KAKAO_REST_API_KEY 필요, 2026-10-17).
 사용 (seed/ 에서): KAKAO_REST_API_KEY=... python3 scripts/usershare_build.py
+운영 RDS 실패 게시물(zones/_rdsfailed, 2026-10-26)은 USERSHARE_ZONE=_rdsfailed USERSHARE_ALL_TYPES=1 로 돌린다. targets.tsv 에 media_id 와 group 칸이 있으면 결과에도 적는다.
 """
-import glob, json, pathlib, sys
+import glob, json, os, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kakaomap_web import detail as web_detail
 import kakao_form
 import appstd
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_usershare"
+ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / os.environ.get("USERSHARE_ZONE", "_usershare")
+ALL_TYPES = os.environ.get("USERSHARE_ALL_TYPES") == "1"   # 앱 2.0.0 처럼 장소 유형을 가리지 않은 결과(제외 이유 문구만 다르다)
+ROUND, NOTE = {"_rdsfailed": ("2026-10-26", "운영 RDS 에서 실패 상태인 실사용자 공유 게시물을 앱 2.0.0 기준(장소 유형 제한 없음)으로 추출한 결과. 시드 회차가 아니며 data-migration 이 따로 읽는다.")}.get(
+    ROOT.name, ("2026-10-16", "실사용자 공유가 실패한 게시물을 시드 규칙으로 추출한 결과. 시드 회차가 아니며 data-migration 이 따로 읽는다."))
 DATA = ROOT / "data"
 kakao_form.use_cache(DATA / "kakao_api_cache.json")
 targets = [l.split("\t") for l in (ROOT / "targets.tsv").read_text().splitlines()[1:] if l.strip()]
@@ -44,12 +48,13 @@ def media_file(code):
     return None
 
 reels, places, excluded = [], {}, []
-for code, status, reason in targets:
-    ex = {"shortcode": code, "status": status, "failure_reason": reason or None}
+for code, status, reason, *rest in targets:
+    extra = {"rds_media_id": int(rest[0]), "group": rest[5]} if len(rest) >= 6 else {}   # _rdsfailed: media_id, created_at, shares, members, reports, group
+    ex = {"shortcode": code, "status": status, "failure_reason": reason or None, **extra}
     if code in unavailable: excluded.append({**ex, "why": unavailable[code]["why"]}); continue
     e = parsed.get(code)
     if not e: excluded.append({**ex, "why": "파싱 결과 없음"}); continue
-    if (not e.get("relevant") or not e.get("places")) and code not in adds: excluded.append({**ex, "why": f"먹고 마시는 가게가 없음({e.get('skip_reason') or '장소 없음'})"}); continue
+    if (not e.get("relevant") or not e.get("places")) and code not in adds: excluded.append({**ex, "why": f"{'소개한 장소가 없음' if ALL_TYPES else '먹고 마시는 가게가 없음'}({e.get('skip_reason') or '장소 없음'})"}); continue
     ids, missed = [], []
     for row in resolved.get(code, []):
         d = decisions.get((code, row["order"]))
@@ -74,9 +79,8 @@ for code, status, reason in targets:
     p = posts[code]
     reels.append({"shortcode": code, "canonical_url": f"https://www.instagram.com/{'reel' if p['media_type'] == 2 else 'p'}/{code}/", "author_username": p.get("handle"),
                   "description": p.get("caption"), "thumbnail_file": media_file(code), "kakao_place_ids": ids, "taken_at": p.get("taken_at"), "media_type": p["media_type"],
-                  "app_failure_reason": reason or status, "unresolved_places": missed})
-out = {"seed_user_id": None, "zone": "_usershare", "round": "2026-10-16", "note": "실사용자 공유가 실패한 게시물을 시드 규칙으로 추출한 결과. 시드 회차가 아니며 data-migration 이 따로 읽는다.",
-       "places": list(places.values()), "reels": reels}
+                  "app_failure_reason": reason or status, "unresolved_places": missed, **extra})
+out = {"seed_user_id": None, "zone": ROOT.name, "round": ROUND, "note": NOTE, "places": list(places.values()), "reels": reels}
 json.dump(out, open(ROOT / "seed_data.json", "w"), ensure_ascii=False, indent=1)
 json.dump(excluded, open(ROOT / "excluded.json", "w"), ensure_ascii=False, indent=1)
 kakao_form.save_cache()
