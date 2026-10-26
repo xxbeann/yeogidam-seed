@@ -2,8 +2,8 @@
 입력: zones/_review/rds_failed.tsv(운영 RDS 의 실패 게시물 조회 결과 중 media_id, shortcode, failure_reason 세 칸, 사용자가 조회해 붙인 값)
 이유는 seed 파일에서 찾는다: zones/_usershare/excluded.json(2026-10-16), zones/_rdsfailed/excluded.json(2026-10-26, 같은 게시물이면 이쪽이 이긴다),
 zones/_userpartial/seed_data.json 에서 장소를 모두 뺀 게시물(removed_place_ids, 2026-10-26). 이유가 흐린 게시물은 zones/_review/failed_posts_notes.json 에 덧붙인다.
-이유가 없는 게시물은 "아직 보지 않음"으로 따로 적는다. FAILED_POSTS.md 의 "새로 생긴 실패만 보기" 조회문은 이유를 적은 media_id 를 빼고 조회하므로,
-결과가 나오면 맨 아래 조회문으로 rds_failed.tsv 를 바꾸고 다시 돌린다.
+이유가 없는 게시물은 "아직 보지 않음"으로 따로 적는다. FAILED_POSTS.md 의 "새로 생긴 실패만 보기" 조회문은 failed_posts_checked.json 의 시각 뒤에 공유가 들어온
+실패 게시물만 보여 준다. 결과가 나오면 맨 아래 조회문으로 rds_failed.tsv 를 바꾸고 checked_until 을 옮긴 뒤 다시 돌린다.
 사용 (seed/ 에서): python3 scripts/failed_posts.py
 """
 import collections, json, pathlib, re
@@ -73,18 +73,20 @@ out += ["", "## 게시물별 이유", "", "| media_id | 게시물 | 서버 실�
 if missing:
     out += ["", "## 아직 보지 않은 게시물", "", "seed 에 이유가 없는 실패 게시물이다. `_rdsfailed` 와 같은 순서로 추출한다.", "", "| media_id | 게시물 | 서버 실패 사유 |", "|---|---|---|"]
     out += [f"| {m} | [{c}](https://www.instagram.com/p/{c}/) | {r} |" for m, c, r in missing]
-seen_ids = ", ".join(r[0] for r in rows if r[1] in why)
+checked = json.load(open(REVIEW / "failed_posts_checked.json"))["checked_until"]   # 이 시각까지 들어온 실패 공유는 이유를 적었다
 out += ["", "## 새로 생긴 실패만 보기", "",
-        "이미 이유를 적은 게시물을 빼고 실패 게시물을 조회한다. 결과가 0줄이면 새로 생긴 실패가 없고, 줄이 나오면 그 게시물을 보고 아래 순서로 문서를 다시 만든다. 문서를 다시 만들면 이 조회문의 번호 목록도 함께 바뀐다.", "",
+        f"{checked} 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.",
+        "줄이 나오면 먼저 위 표에 있는 게시물인지 본다. 이미 본 실패 게시물을 다른 회원이 다시 공유한 경우에도 나오기 때문이다. 새 게시물을 보고 나면 "
+        "`zones/_review/failed_posts_checked.json` 의 checked_until 을 결과에서 가장 늦은 공유 시각으로 바꾸고 문서를 다시 만든다.", "",
         "```sql",
         "SELECT m.id AS media_id, m.media_shortcode, m.failure_reason, m.created_at,",
         "       COUNT(DISTINCT sm.id) AS shares, MAX(sm.created_at) AS last_shared_at",
         "FROM media m",
-        "LEFT JOIN shared_media sm ON sm.media_id = m.id",
+        "JOIN shared_media sm ON sm.media_id = m.id",
         "WHERE m.extraction_status = 'FAILED'",
-        f"  AND m.id NOT IN ({seen_ids})",
         "GROUP BY m.id",
-        "ORDER BY m.created_at DESC;",
+        f"HAVING MAX(sm.created_at) > '{checked}'",
+        "ORDER BY last_shared_at DESC;",
         "```"]
 out += ["", "## 다시 만드는 법", "",
         "운영 RDS 에서 아래 조회문을 돌려 media_id, media_shortcode, failure_reason 세 칸을 `zones/_review/rds_failed.tsv` 에 붙이고 `python3 scripts/failed_posts.py` 를 돌린다.", "",

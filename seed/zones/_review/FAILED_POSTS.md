@@ -66,17 +66,18 @@
 
 ## 새로 생긴 실패만 보기
 
-이미 이유를 적은 게시물을 빼고 실패 게시물을 조회한다. 결과가 0줄이면 새로 생긴 실패가 없고, 줄이 나오면 그 게시물을 보고 아래 순서로 문서를 다시 만든다. 문서를 다시 만들면 이 조회문의 번호 목록도 함께 바뀐다.
+2026-10-26 04:23:47.379209 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
+줄이 나오면 먼저 위 표에 있는 게시물인지 본다. 이미 본 실패 게시물을 다른 회원이 다시 공유한 경우에도 나오기 때문이다. 새 게시물을 보고 나면 `zones/_review/failed_posts_checked.json` 의 checked_until 을 결과에서 가장 늦은 공유 시각으로 바꾸고 문서를 다시 만든다.
 
 ```sql
 SELECT m.id AS media_id, m.media_shortcode, m.failure_reason, m.created_at,
        COUNT(DISTINCT sm.id) AS shares, MAX(sm.created_at) AS last_shared_at
 FROM media m
-LEFT JOIN shared_media sm ON sm.media_id = m.id
+JOIN shared_media sm ON sm.media_id = m.id
 WHERE m.extraction_status = 'FAILED'
-  AND m.id NOT IN (16536, 16534, 16529, 16520, 16508, 16467, 16466, 16461, 227, 226, 222, 221, 219, 218, 210, 209, 204, 203, 202, 200, 188, 183, 175, 167, 163, 158, 153, 152, 146, 122, 101, 99, 97, 55, 40, 21, 19, 7)
 GROUP BY m.id
-ORDER BY m.created_at DESC;
+HAVING MAX(sm.created_at) > '2026-10-26 04:23:47.379209'
+ORDER BY last_shared_at DESC;
 ```
 
 ## 다시 만드는 법
