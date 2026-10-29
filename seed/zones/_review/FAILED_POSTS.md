@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (38개)
+# 운영 RDS 에 실패로 남은 게시물 (42개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -8,12 +8,12 @@
 
 | 분류 | 게시물 |
 |---|---|
-| 장소가 없는 글(뉴스, 정보, 일상) | 12 |
+| 장소가 없는 글(뉴스, 정보, 일상) | 13 |
 | 해외 | 9 |
-| 상품 소개 | 7 |
+| 상품 소개 | 8 |
 | 레시피와 집밥 | 4 |
-| 폐업 | 1 |
-| 기간 한정 행사 | 1 |
+| 기간 한정 행사 | 2 |
+| 폐업 | 2 |
 | 장소 이름을 적지 않음 | 1 |
 | 지점을 정할 수 없음 | 1 |
 | 지워진 게시물 | 1 |
@@ -25,6 +25,10 @@
 
 | media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |
 |---|---|---|---|---|---|
+| 16621 | [De86Jx0mRZ1](https://www.instagram.com/p/De86Jx0mRZ1/) | PLACE_NOT_MATCHED | 기간 한정 행사 | 성수 기간 한정 팝업 8곳 모음이고 상시 영업하는 장소를 소개하지 않음 | _rdsfailed 10-29 |
+| 16607 | [Ddm1Ejuz9Pg](https://www.instagram.com/p/Ddm1Ejuz9Pg/) | PLACE_NOT_EXTRACTED | 상품 소개 | 토마토콩피 집 요리 레시피이고 만토바 올리브오일(브랜드 제품) 소개라 소개한 장소가 없음(계정 태그 mantova_korea 는 브랜드 계정) | _rdsfailed 10-29 |
+| 16604 | [Dc-h-29jyQ0](https://www.instagram.com/p/Dc-h-29jyQ0/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 꽃 사진 11장과 캡션 어디에도 꽃을 찍은 장소(공원, 수목원, 카페 등)의 이름이 없음 | _rdsfailed 10-29 |
+| 16594 | [DHr4D1HSeix](https://www.instagram.com/p/DHr4D1HSeix/) | PLACE_NOT_MATCHED | 폐업 | 고스트멜로우 성수: 폐업 | _rdsfailed 10-29 |
 | 16536 | [De6SHjHiTPR](https://www.instagram.com/p/De6SHjHiTPR/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 축구 뉴스(레알 마드리드 선수 기사)이고 소개한 장소가 없음 | _rdsfailed 10-26 |
 | 16534 | [DeNw17fsqNY](https://www.instagram.com/p/DeNw17fsqNY/) | PLACE_NOT_EXTRACTED | 상품 소개 | 장소 이름이 게시물에 없음(카고 팬츠 상품 소개 사진 한 장이고 캡션, 위치 태그, 계정 태그가 모두 없음) | _rdsfailed 10-26 |
 | 16529 | [C92E4cwsJLs](https://www.instagram.com/p/C92E4cwsJLs/) | PLACE_NOT_MATCHED | 폐업 | 섬타르 서울숲점: 폐업 | _rdsfailed 10-26 |
@@ -66,7 +70,7 @@
 
 ## 새로 생긴 실패만 보기
 
-2026-10-26 04:23:47.379209 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
+2026-10-28 14:12:21.135624 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
 줄이 나오면 먼저 위 표에 있는 게시물인지 본다. 이미 본 실패 게시물을 다른 회원이 다시 공유한 경우에도 나오기 때문이다. 새 게시물을 보고 나면 `zones/_review/failed_posts_checked.json` 의 checked_until 을 결과에서 가장 늦은 공유 시각으로 바꾸고 문서를 다시 만든다.
 
 ```sql
@@ -76,7 +80,7 @@ FROM media m
 JOIN shared_media sm ON sm.media_id = m.id
 WHERE m.extraction_status = 'FAILED'
 GROUP BY m.id
-HAVING MAX(sm.created_at) > '2026-10-26 04:23:47.379209'
+HAVING MAX(sm.created_at) > '2026-10-28 14:12:21.135624'
 ORDER BY last_shared_at DESC;
 ```
 

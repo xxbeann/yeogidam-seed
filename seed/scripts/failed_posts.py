@@ -1,6 +1,6 @@
 """운영 RDS 에 실패로 남은 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 한 문서로 모은다 → zones/_review/FAILED_POSTS.md
 입력: zones/_review/rds_failed.tsv(운영 RDS 의 실패 게시물 조회 결과 중 media_id, shortcode, failure_reason 세 칸, 사용자가 조회해 붙인 값)
-이유는 seed 파일에서 찾는다: zones/_usershare/excluded.json(2026-10-16), zones/_rdsfailed/excluded.json(2026-10-26, 같은 게시물이면 이쪽이 이긴다),
+이유는 seed 파일에서 찾는다: zones/_usershare/excluded.json(2026-10-16), zones/_rdsfailed/excluded.json(2026-10-26 부터 회차마다 round 칸이 있다, 같은 게시물이면 이쪽이 이긴다),
 zones/_userpartial/seed_data.json 에서 장소를 모두 뺀 게시물(removed_place_ids, 2026-10-26). 이유가 흐린 게시물은 zones/_review/failed_posts_notes.json 에 덧붙인다.
 이유가 없는 게시물은 "아직 보지 않음"으로 따로 적는다. FAILED_POSTS.md 의 "새로 생긴 실패만 보기" 조회문은 failed_posts_checked.json 의 시각 뒤에 공유가 들어온
 실패 게시물만 보여 준다. 결과가 나오면 맨 아래 조회문으로 rds_failed.tsv 를 바꾸고 checked_until 을 옮긴 뒤 다시 돌린다.
@@ -23,7 +23,8 @@ def none_reasons(zone, code):   # 감사가 none 으로 둔 이유(closed, not_o
 
 why = {}   # shortcode → (이유 원문, 감사가 none 으로 둔 이유, 본 곳)
 for zone, day in (("_usershare", "10-16"), ("_rdsfailed", "10-26")):
-    for e in json.load(open(ZONES / zone / "excluded.json")): why[e["shortcode"]] = (e["why"], none_reasons(zone, e["shortcode"]), f"{zone} {day}")
+    for e in json.load(open(ZONES / zone / "excluded.json")):   # _rdsfailed 는 회차마다 본 날이 달라서 round 칸(2026-10-29 부터)을 쓴다
+        why[e["shortcode"]] = (e["why"], none_reasons(zone, e["shortcode"]), f"{zone} {(e.get('round') or '')[5:] or day}")
 for r in json.load(open(ZONES / "_userpartial" / "seed_data.json"))["reels"]:
     if r.get("removed_place_ids") and not r["kakao_place_ids"]:
         gone = [d for d in r.get("disputed") or [] if d.get("removed")]
