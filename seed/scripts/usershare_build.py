@@ -7,6 +7,7 @@
 카카오맵 웹에서 온 장소는 검색 API 꼴(시도부터 쓴 지번, 층을 뺀 도로명)로 맞춘다(kakao_form.py, KAKAO_REST_API_KEY 필요, 2026-10-17).
 사용 (seed/ 에서): KAKAO_REST_API_KEY=... python3 scripts/usershare_build.py
 운영 RDS 실패 게시물(zones/_rdsfailed, 2026-10-26)은 USERSHARE_ZONE=_rdsfailed USERSHARE_ALL_TYPES=1 로 돌린다. targets.tsv 에 media_id 와 group 칸이 있으면 결과에도 적는다.
+같은 zone 에 회차를 이어 붙이면(2026-10-29) targets.tsv 의 round 칸을 게시물마다 결과의 round 로 적는다.
 """
 import glob, json, os, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -49,7 +50,7 @@ def media_file(code):
 
 reels, places, excluded = [], {}, []
 for code, status, reason, *rest in targets:
-    extra = {"rds_media_id": int(rest[0]), "group": rest[5]} if len(rest) >= 6 else {}   # _rdsfailed: media_id, created_at, shares, members, reports, group
+    extra = {"rds_media_id": int(rest[0]), "group": rest[5], **({"round": rest[6]} if len(rest) >= 7 else {})} if len(rest) >= 6 else {}   # _rdsfailed: media_id, created_at, shares, members, reports, group, round
     ex = {"shortcode": code, "status": status, "failure_reason": reason or None, **extra}
     if code in unavailable: excluded.append({**ex, "why": unavailable[code]["why"]}); continue
     e = parsed.get(code)

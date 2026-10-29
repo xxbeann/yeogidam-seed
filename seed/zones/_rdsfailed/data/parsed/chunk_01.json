@@ -1,0 +1,114 @@
+[
+ {
+  "code": "Ded13_UBGvI",
+  "handle": "ham2_ni__",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "산리지 성수점",
+    "search_name": "산리지 성수점",
+    "address_raw": "서울 성동구 연무장길 37-22 지1층",
+    "hint": "서울 성동구 성수",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DHr4D1HSeix",
+  "handle": "ruri.food",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "고스트멜로우 성수",
+    "search_name": "고스트멜로우 성수",
+    "address_raw": "서울 성동구 서울숲2길 14-8 1층",
+    "hint": "서울 성동구 성수동 서울숲",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "Dc-h-29jyQ0",
+  "handle": "today_chalkak",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "캡션이 '같은 꽃, 다른 시선' 11자뿐이고 위치 태그와 계정 태그도 없어서 슬라이드 11장을 봐야 꽃을 찍은 장소나 가게 이름이 있는지 알 수 있음(장소 글자가 없으면 relevant false)",
+  "skip_reason": null
+ },
+ {
+  "code": "Ddm1Ejuz9Pg",
+  "handle": "__chalna.home",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "토마토콩피 집 요리 레시피이고 만토바 올리브오일(브랜드 제품) 소개라 소개한 장소가 없음(계정 태그 mantova_korea 는 브랜드 계정)"
+ },
+ {
+  "code": "De86Jx0mRZ1",
+  "handle": "seongsu_guide",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "성수 기간 한정 팝업 8곳 모음(카드캡터 체리 카페, 전과자, 짱구는 못말려 전시회, 빵력장터, 위액트 입양파티, 봉주호두x이봉주, 롬앤 10주년, 리바이포유 10주년)이고 행사가 열리는 상설 장소를 소개하지 않음(위치 태그 성수동은 동네 이름)"
+ },
+ {
+  "code": "DYJMffFTCdP",
+  "handle": "siniya_s2",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "갈비탕 식당을 소개하는데 캡션에 상호가 없고 주소는 댓글에 적는다고만 함, 지역 단서는 해시태그의 평택, 화성, 향남뿐(위치 태그는 경기도), 계정 태그 sulujeong_garden 은 영문 계정명이라 한글 상호를 정할 수 없어 후보로 넣지 않음, 영상 화면의 상호 자막이나 간판을 봐야 함",
+  "skip_reason": null
+ },
+ {
+  "code": "DZkTj9FD7sS",
+  "handle": "kiki__today",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "오내찜",
+    "search_name": "오내찜",
+    "address_raw": "경기 평택시 함박산9길 47",
+    "hint": "경기 평택시 고덕 함박산",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DerMNObJnNC",
+  "handle": "eunsil5317",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "텍사스바베큐 파이어우드 리버사이드점",
+    "search_name": "텍사스바베큐 파이어우드 리버사이드점",
+    "address_raw": "경기 평택시 오성면 오성서로 311 1층",
+    "hint": "경기 평택시 오성면",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ }
+]
