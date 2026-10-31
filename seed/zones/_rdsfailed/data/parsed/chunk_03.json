@@ -1,0 +1,76 @@
+[
+ {
+  "code": "DeRSn2Fg930",
+  "handle": "9starplus",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "최근 연무(스모그)를 주제로 한 중국어 영상 캡션이고 소개한 장소가 없음(위치 태그와 계정 태그도 없음)"
+ },
+ {
+  "code": "DVczPBrD1nb",
+  "handle": "gwangjin_nolja",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "클라이밍파크",
+    "search_name": "클라이밍파크",
+    "address_raw": "서울 성동구 성수동2가 273-34",
+    "hint": "서울 성동구 성수동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DSHfMZFiQCY",
+  "handle": "zinoo_travel",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "캡션은 홍대, 연남동 실내데이트로 다녀온 곳을 알려 준다고만 하고 상호가 하나도 없으며(장소는 댓글에 '실내데이트'를 남기면 네이버지도 링크로 보내 준다고 함), 위치 태그와 계정 태그도 없어서 캐러셀 18칸(영상 16개)의 화면과 자막에서 상호를 읽어야 함. 지역은 홍대와 연남동(캡션 본문과 해시태그 #홍대데이트 #연남동데이트)이고, 앱 2.0.0 기준이라 식당 말고 방탈출, 보드게임 카페, 공방 같은 실내 놀거리도 모두 뽑아야 함",
+  "skip_reason": null
+ },
+ {
+  "code": "CrIewXWuLEU",
+  "handle": "eat.tem_magazine",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "문래동멘",
+    "search_name": "문래동멘",
+    "address_raw": "문래동2가 49-23",
+    "hint": "영등포 문래동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "De5dhcjIfbm",
+  "handle": "cat.boss___",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "영어로 쓴 AI 고양이 영상 캡션(#aicat #funnycat)이고 소개한 장소가 없음(계정 태그 mmgnoah 는 업체로 볼 단서가 없음)"
+ },
+ {
+  "code": "DeaVvXfgQ7L",
+  "handle": "outrebizarre_",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "캡션이 비어 있고 위치 태그와 계정 태그도 없어서 사진 1장을 봐야 장소가 있는지 알 수 있음(장소 글자가 없으면 relevant false)",
+  "skip_reason": null
+ }
+]
