@@ -1,26 +1,48 @@
--- 운영 실패 게시물 하나에 seed-data가 찾은 장소를 손으로 채운다(2026-10-31 정콩 결정, DfEwP0iAQF8 온오쿠리가 처음).
--- 캠퍼스 밖이라 ssh와 내보내기를 못 쓸 때 SSM 셸에서 돌리려고 만들었다. 20_apply.sql과 25_convert_failed.sql이 한 실행에서
--- 하는 일을 게시물 하나에 대해 하고, 같은 기록(mg_batch, map_place, map_media, mg_place_found_at, mg_conv_*)을 남겨
--- 40_rollback.sql(@batch = 이 실행의 batch)로 되돌릴 수 있다.
---
--- 직접 돌리지 않고 fill_one/make_fill.py로 만든다. 스크립트가 앞에 연결 콜레이션과 @shortcode, @media_id, @seed_commit, @note를
--- 붙이고, 아래 fo_places의 VALUES 자리(PLACE_ROWS)에 seed 파일의 장소를 순서대로 채운다.
+-- 운영 실패 게시물을 seed-data가 찾은 장소로 채우는 batch 하나를 만든다(2026-11-01 정콩 결정: 데이터 클렌징으로 운영에 넣는 일은
+-- 게시물 수와 상관없이 한 번에 batch 하나로 넣고, batch 번호로 무엇을 넣었는지 팀이 함께 관리한다).
+-- 직접 돌리지 않고 batch/make_batch.py로 만든다. 스크립트가 맨 앞에 연결 콜레이션과 @seed_commit, @note를 붙이고, 아래 다섯 절을
+-- 이어 붙이며, check 절과 apply 절은 게시물마다 @shortcode와 @media_id를 앞에 붙여 되풀이한다. PLACE_ROWS 자리에는 seed 파일의
+-- 장소를 게시물마다 순서대로 채운다.
+-- 20_apply.sql과 25_convert_failed.sql이 하는 일을 이 게시물들에 대해 하고, 같은 기록(mg_batch, map_place, map_media,
+-- mg_place_found_at, mg_conv_*)을 남겨 40_rollback.sql(@batch = 이 batch)로 되돌릴 수 있다.
 --
 -- 규칙은 25_convert_failed.sql과 같다.
 -- - 게시물은 SEEDED, 성공, 버전 0이다. 캡션, 작성자, 표지는 운영 값을 그대로 둔다(Spring이 메타데이터를 먼저 저장한다).
--- - 장소가 운영에 없으면 넣고, 만든 시각은 이 게시물의 첫 공유 시각(공유가 없으면 게시물 시각)이다. 사진은 Spring이 카카오
+-- - 장소가 운영에 없으면 넣고, 만든 시각은 그 게시물의 첫 공유 시각(공유가 없으면 게시물 시각)이다. 사진은 Spring이 카카오
 --   사진을 못 찾을 때처럼 게시물 표지(INSTAGRAM)를 쓴다. 운영에 이미 있으면 그 행을 그대로 쓴다.
 -- - 게시물의 장소는 seed 순서대로 넣는다.
--- - 그 게시물의 실패 공유는 모두 성공과 버전 0이고, 공유한 회원의 보관함에 장소를 모두 넣고(이미 있으면 그대로) 공유마다 잇는다.
+-- - 게시물의 실패 공유는 모두 성공과 버전 0이고, 공유한 회원의 보관함에 장소를 모두 넣고(이미 있으면 그대로) 공유마다 잇는다.
 --   보관 시각은 그 회원이 그 게시물을 마지막으로 공유한 시각이다.
--- 확인이 하나라도 어긋나면 쓰기 전에 멈춘다. 다시 돌리면 게시물이 실패가 아니어서 첫 확인에서 멈춘다.
--- 넣었는지는 ROW_COUNT()로 보지 않는다(--show-warnings가 SHOW WARNINGS를 끼워 -1이 된다).
+-- 모든 게시물의 확인이 끝나기 전에는 쓰지 않고, 쓰기는 트랜잭션 하나다. 다시 돌리면 게시물이 실패가 아니어서 첫 확인에서 멈춘다.
+-- 넣었는지는 ROW_COUNT()로 보지 않는다(--show-warnings가 SHOW WARNINGS를 끼워 -1이 된다). 임시 테이블은 한 쿼리에서 두 번 읽지 않는다.
+
+-- ==== head ====
 SET time_zone = '+00:00';
 SET SESSION sql_mode = 'STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION';
 USE {{STAGE}};
-
 SET @seed_commit = NULLIF(@seed_commit, '');
 
+DROP TEMPORARY TABLE IF EXISTS fo_all;
+CREATE TEMPORARY TABLE fo_all
+(
+    media_id         BIGINT          NOT NULL,
+    ord              INT             NOT NULL,
+    kakao_place_id   VARCHAR(64)     NOT NULL,
+    name             VARCHAR(255)    NOT NULL,
+    category         VARCHAR(100),
+    land_lot_address VARCHAR(255)    NOT NULL,
+    road_address     VARCHAR(255),
+    latitude         DECIMAL(13, 10) NOT NULL,
+    longitude        DECIMAL(13, 10) NOT NULL,
+    kakao_place_url  VARCHAR(2048),
+    telephone        VARCHAR(30),
+    PRIMARY KEY (media_id, ord),
+    UNIQUE KEY (media_id, kakao_place_id)
+);
+INSERT INTO fo_all (media_id, ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude,
+                    kakao_place_url, telephone)
+VALUES
+{{PLACE_ROWS}};
 DROP TEMPORARY TABLE IF EXISTS fo_places;
 CREATE TEMPORARY TABLE fo_places
 (
@@ -37,15 +59,14 @@ CREATE TEMPORARY TABLE fo_places
     existed          TINYINT         NOT NULL DEFAULT 0,
     place_id         BIGINT
 );
-INSERT INTO fo_places (ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude, kakao_place_url,
-                       telephone)
-VALUES
-{{PLACE_ROWS}};
 
-SELECT IF(@shortcode IS NOT NULL AND @media_id IS NOT NULL AND @note IS NOT NULL AND (SELECT COUNT(*) FROM fo_places) > 0, 'ok',
-          (SELECT 'stop' UNION SELECT 'set variables and places')) AS assert_variables;
+SELECT IF(@note IS NOT NULL AND (SELECT COUNT(*) FROM fo_all) > 0, 'ok',
+          (SELECT 'stop' UNION SELECT 'set note and places')) AS assert_variables;
 SELECT IF((SELECT finished_at IS NOT NULL FROM mg_batch WHERE id = (SELECT MAX(id) FROM mg_batch)), 'ok',
           (SELECT 'stop' UNION SELECT 'last batch not finished')) AS assert_last_batch;
+
+-- ==== check ====
+SELECT @shortcode AS checking, @media_id AS media_id;
 SELECT IF(EXISTS (SELECT 1 FROM {{TARGET}}.media WHERE id = @media_id AND media_shortcode = @shortcode
                                                    AND extraction_status = 'FAILED'), 'ok',
           (SELECT 'stop' UNION SELECT 'media is not this failed shortcode')) AS assert_media;
@@ -53,9 +74,13 @@ SELECT IF(NOT EXISTS (SELECT 1 FROM {{TARGET}}.media_places WHERE media_id = @me
           (SELECT 'stop' UNION SELECT 'media already has places')) AS assert_no_places;
 SELECT IF(NOT EXISTS (SELECT 1 FROM {{TARGET}}.shared_media WHERE media_id = @media_id AND extraction_status = 'EXTRACTING'), 'ok',
           (SELECT 'stop' UNION SELECT 'share is extracting again')) AS assert_not_extracting;
-SELECT IF(NOT EXISTS (SELECT 1 FROM map_place mm JOIN fo_places f ON f.kakao_place_id = mm.kakao_place_id WHERE mm.gone = 1), 'ok',
+SELECT IF(EXISTS (SELECT 1 FROM fo_all WHERE media_id = @media_id), 'ok',
+          (SELECT 'stop' UNION SELECT 'no places for this media')) AS assert_has_places;
+SELECT IF(NOT EXISTS (SELECT 1 FROM map_place mm JOIN fo_all f ON f.kakao_place_id = mm.kakao_place_id
+                      WHERE f.media_id = @media_id AND mm.gone = 1), 'ok',
           (SELECT 'stop' UNION SELECT 'map_place row is gone')) AS assert_map_place;
 
+-- ==== begin ====
 CREATE TABLE IF NOT EXISTS mg_conv_media
 (
     batch_id          INT          NOT NULL,
@@ -96,12 +121,24 @@ START TRANSACTION;
 INSERT INTO mg_batch (kind, final, export_stamp, seed_commit, read_started_at, note)
 VALUES ('delta', 1, NULL, @seed_commit, NULL, @note);
 SET @b = LAST_INSERT_ID();
+SET @places_new = 0;
+SET @places_existing = 0;
+
+-- ==== apply ====
+DELETE FROM fo_places;
+INSERT INTO fo_places (ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude, kakao_place_url,
+                       telephone)
+SELECT ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude, kakao_place_url, telephone
+FROM fo_all
+WHERE media_id = @media_id;
 SET @first_at = COALESCE((SELECT MIN(created_at) FROM {{TARGET}}.shared_media WHERE media_id = @media_id),
                          (SELECT created_at FROM {{TARGET}}.media WHERE id = @media_id));
 
 -- 1. 장소
 UPDATE fo_places f
 SET f.existed = EXISTS (SELECT 1 FROM {{TARGET}}.places p WHERE p.kakao_place_id = f.kakao_place_id);
+SET @places_new = @places_new + (SELECT COUNT(*) FROM fo_places WHERE existed = 0);
+SET @places_existing = @places_existing + (SELECT COUNT(*) FROM fo_places WHERE existed = 1);
 INSERT INTO {{TARGET}}.places (kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude,
                                kakao_place_url, telephone, thumbnail_key, thumbnail_source, created_at)
 SELECT f.kakao_place_id, f.name, f.category, f.land_lot_address, f.road_address, f.latitude, f.longitude, f.kakao_place_url,
@@ -211,28 +248,24 @@ FROM {{TARGET}}.shared_media_saved_places l
 JOIN {{TARGET}}.shared_media s ON s.id = l.shared_media_id
 WHERE l.id > @link_before AND s.media_id = @media_id;
 
+-- ==== tail ====
 UPDATE mg_batch SET finished_at = CURRENT_TIMESTAMP(6) WHERE id = @b;
 COMMIT;
 
--- 결과. 임시 테이블은 한 쿼리에서 두 번 읽을 수 없어서 수를 먼저 변수에 담는다.
-SET @places_new = (SELECT COUNT(*) FROM fo_places WHERE existed = 0);
-SET @places_existing = (SELECT COUNT(*) FROM fo_places WHERE existed = 1);
+-- 결과
 SELECT @b AS batch_id, @places_new AS places_new, @places_existing AS places_existing,
        (SELECT COUNT(*) FROM mg_conv_media WHERE batch_id = @b) AS media_converted,
        (SELECT COUNT(*) FROM mg_conv_row WHERE batch_id = @b AND table_name = 'media_places') AS media_places_new,
        (SELECT COUNT(*) FROM mg_conv_share WHERE batch_id = @b) AS shares_converted,
        (SELECT COUNT(*) FROM mg_conv_row WHERE batch_id = @b AND table_name = 'saved_places') AS saved_new,
        (SELECT COUNT(*) FROM mg_conv_row WHERE batch_id = @b AND table_name = 'links') AS links_new;
-SELECT x.id AS media_id, x.media_shortcode, x.source_type, x.extraction_status, x.failure_reason, x.extraction_version,
+SELECT x.id AS media_id, x.media_shortcode, x.source_type, x.extraction_status, x.extraction_version,
+       (SELECT COUNT(*) FROM {{TARGET}}.media_places mp WHERE mp.media_id = x.id) AS places,
+       (SELECT COUNT(*) FROM {{TARGET}}.shared_media s WHERE s.media_id = x.id) AS shares,
+       (SELECT COUNT(*) FROM {{TARGET}}.shared_media s WHERE s.media_id = x.id AND s.extraction_status = 'SUCCEEDED') AS shares_succeeded,
        x.thumbnail_key IS NOT NULL AS has_thumbnail
-FROM {{TARGET}}.media x WHERE x.id = @media_id;
-SELECT f.ord, p.id AS place_id, p.kakao_place_id, p.name, IF(f.existed = 1, 'existing', 'new') AS place_row, p.thumbnail_source
-FROM fo_places f JOIN {{TARGET}}.places p ON p.id = f.place_id
-ORDER BY f.ord;
-SELECT s.id AS shared_media_id, s.member_id, s.extraction_status, s.created_at,
-       (SELECT COUNT(*) FROM {{TARGET}}.shared_media_saved_places l WHERE l.shared_media_id = s.id) AS links
-FROM {{TARGET}}.shared_media s
-WHERE s.media_id = @media_id
-ORDER BY s.id;
+FROM {{TARGET}}.media x
+JOIN mg_conv_media v ON v.batch_id = @b AND v.media_id = x.id
+ORDER BY x.id;
 SELECT (SELECT COUNT(*) FROM {{TARGET}}.media WHERE extraction_status = 'FAILED') AS failed_media_now,
        (SELECT COUNT(*) FROM {{TARGET}}.shared_media WHERE extraction_status = 'FAILED') AS failed_shares_now;
