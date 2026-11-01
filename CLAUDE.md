@@ -32,6 +32,13 @@
 - `scripts/seed_loader_v10.mjs` 를 비롯한 Supabase 스크립트는 출시 전 기록이며, 2026-11-10 Free 전환 뒤 프로젝트가 멈추면 돌지 않는다.
 - `seed/.env.local`의 키(Supabase service_role, 카카오, 네이버)는 출력하거나 커밋하지 않는다.
 
+## data-migration 폴더(2026-11-01부터 이 저장소)
+
+`data-migration/`은 운영 RDS에 시드를 넣고 실패 게시물을 채우는 SQL과 스크립트다. 작업 규칙은 `data-migration/CLAUDE.md`, 절차는 `data-migration/README.md`와 노션 「Data Cleansing」에 있다.
+
+- 운영 앱 서버 접속 값은 커밋하지 않는 `data-migration/local.env`에 둔다. 덤프, 내보내기, 사진(`data-migration/work/`)과 `data-migration/supabase/`는 개인 정보라 커밋하지 않는다.
+- 2026-11-01 전 기록(커밋 49개)은 운영 서버 주소와 회원 이름이 남아 있어 이 저장소에 옮기지 않았다.
+
 ## 커밋
 
 커밋 메시지에 Co-Authored-By, Claude-Session, "Generated with" 줄을 넣지 않는다. 문서와 커밋 메시지는 한국어로 쓴다.

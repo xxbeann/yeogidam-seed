@@ -1,0 +1,12 @@
+# 받은 이미지, Supabase에서 내보낸 파일, 생성한 SQL. 개인정보와 큰 파일이 들어가므로 커밋하지 않는다.
+work/
+
+# 시스템
+.DS_Store
+__pycache__/
+
+# Supabase CLI가 연결 상태를 남기는 폴더(make_image_lists.py, export_data.py가 쓴다)
+supabase/
+
+# 운영 앱 서버 접속 정보(run_sql.py가 읽는다)
+local.env

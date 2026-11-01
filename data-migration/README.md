@@ -1,0 +1,193 @@
+# data-migration
+
+운영 Supabase의 실사용자 데이터와 woowa-prototype 시드 데이터를 운영 RDS MySQL(2026-Yeogidam be-dev의 Spring 스키마)로 옮기는 data migration 작업이다. 지금은 썸네일 이미지 단계가 들어 있고, 데이터 내보내기와 변환 SQL은 앞으로 더한다. 작업 규칙은 `CLAUDE.md`에, 계획과 결정은 https://claude.ai/artifact/QkWTTAW98PHdfEsYvegrRy 에 있다.
+
+## 운영 앱 서버 접속
+
+운영 앱 서버 주소와 키 파일은 저장소에 적지 않는다. `run_sql.py`(그리고 그것을 쓰는 `upload_thumbnails.py`, `user-mail/`, `user-report/run.sh`)는 data-migration/의 `local.env`(커밋하지 않음)나 같은 이름의 환경 변수에서 접속 값을 읽는다. 값은 노션 Infra 「AWS 인스턴스 접속」에 있다.
+
+```bash
+cd woowa-prototype/data-migration
+umask 077
+cat > local.env <<'EOF'
+YEOGIDAM_SSH_TARGET=ec2-user@<운영 앱 서버 주소>
+YEOGIDAM_SSH_KEY=~/.ssh/<키 파일>
+EOF
+```
+
+22번 포트는 캠퍼스와 VPN에서만 열린다. 밖에서는 AWS 콘솔 Session Manager로 같은 서버에 들어가 `fill_one/make_fill.py`가 찍는 명령을 붙여 넣는다.
+
+## 썸네일 이미지 단계
+
+필요한 것은 macOS(`sips`), `cwebp`(`brew install webp`), Python 3(표준 라이브러리만), supabase CLI 로그인(목록 만들기), 운영 앱 서버 접속 설정(아래 「운영 앱 서버 접속」)과 캠퍼스나 VPN 회선(올리기)이다. 썸네일은 WebP로 만들어 올린다(2026-10-15 결정). 두 스크립트 모두 `--format jpeg`를 주면 10월 10일의 JPEG 규칙으로 돌아간다.
+
+```bash
+cd woowa-prototype/data-migration
+python3 make_image_lists.py                                    # work/lists/: 인스타그램 shortcode, 카카오 장소 id
+python3 fetch_images.py instagram work/lists/instagram_shortcodes.txt
+python3 fetch_images.py kakao work/lists/kakao_place_ids.txt   # 약 9,800곳이면 한 프로세스로 6시간쯤
+python3 prepare_thumbnails.py                                  # work/thumbs/의 .webp, work/thumbnails-webp.tsv
+python3 upload_thumbnails.py                                   # 올릴 것만 센다
+python3 upload_thumbnails.py --only place --max-files 20 --apply       # 20장으로 시험
+python3 upload_thumbnails.py --apply                           # 나머지 전부
+python3 upload_thumbnails.py --verify                          # S3와 로컬을 대조하고 공개 주소를 열어 본다
+```
+
+- 모든 단계는 다시 돌려도 된다. 받은 이미지, 만든 썸네일, 올린 키를 기록해 두고 새 항목만 처리한다.
+- 카카오 받기가 오래 걸리면 목록을 둘로 나눠 프로세스 둘로 돌린다. 2026-10-10에는 0.7초 간격 두 프로세스로 약 3시간이 걸렸고 403이나 429는 없었다.
+- 결과 파일은 셋이다.
+  - `work/images/<kind>.jsonl`: id별 받은 결과(ok, none, fail과 이유). id마다 마지막 줄이 유효하다.
+  - `work/thumbnails-webp.tsv`: S3 키별 처리 결과(ok, rejected_small, missing_source, error, pending). 10월 10일 JPEG의 결과는 `work/thumbnails.tsv`에 남아 있다.
+  - `work/upload/uploaded_keys.txt`: 올린 키.
+
+## 컷오버 날
+
+시드 파일과 실사용자 공유는 컷오버 전까지 바뀌므로, 위 순서를 처음부터 다시 돌려 새로 생긴 게시물과 장소의 이미지만 보충한다. 데이터 단계(내보내기, 변환 SQL, 검증 SQL)는 아직 없다.
+
+## 새 시드 장소만 보충하기
+
+seed 세션이 새 장소 목록(예: `../seed/zones/_review/places_added_after_photo_fetch.json`)을 보내면 목록의 장소만 받아 올린다. 목록 파일은 JSON의 `kakao_place_id`를 한 줄에 하나씩 적어 `work/lists/`에 만든다. 2026-10-10에는 21시에 165곳, 22시 40분에 60곳을 이렇게 보충했다.
+
+```bash
+python3 fetch_images.py kakao work/lists/kakao_place_ids_added_1010.txt
+python3 prepare_thumbnails.py --only kakao
+python3 upload_thumbnails.py --only place            # 올릴 것만 센다
+python3 upload_thumbnails.py --only place --apply
+python3 upload_thumbnails.py --only place --verify
+```
+
+## 데이터 옮기기 (2026-10-17 리허설 통과)
+
+내보내기는 운영 Supabase를 읽기만 하고, SQL은 세 단계로 나뉜다. 원본 표(`raw_*`)에는 Supabase 행과 시드 파일을 그대로 담고, `sql/10_build.sql`이 결정 1~10의 규칙으로 운영 모양의 중간 표(`t_*`)를 만들며, `sql/20_apply.sql`이 자연키로 붙이거나 새로 넣고 대응 표(`map_*`)에 기록한다. 작업용 DB는 `yeogidam_migration`이고 앱 계정(`yeogidam_app`)은 볼 수 없다.
+
+```bash
+# 로컬 리허설(실행 날 운영을 비운 뒤와 같은 상태에서 시작)
+./rehearsal/up.sh                                   # MySQL 8.4, schema.sql, data-onboarding.sql
+python3 export_data.py                              # work/export/<시각>/staging.sql (개인정보, 커밋하지 않음)
+python3 run_sql.py --env rehearsal work/export/<시각>/staging.sql sql/00_init.sql
+python3 run_sql.py --env rehearsal --set final=0 sql/10_build.sql
+python3 run_sql.py --env rehearsal --set kind=main --set final=0 --set note=메모 sql/20_apply.sql
+python3 run_sql.py --env rehearsal sql/30_verify.sql            # 마지막 줄 failed가 0
+python3 run_sql.py --env rehearsal --set batch=<번호> sql/40_rollback.sql   # 늦은 실행부터 하나씩
+# 보충 실행 시험: rehearsal/simulate_review.sql(운영 DB), rehearsal/simulate_supabase_changes.sql(작업용 DB) 뒤에
+# 10_build.sql과 20_apply.sql(kind=delta)을 돌리고 rehearsal/check_delta.sql로 기대값을 본다.
+```
+
+운영 실행 날에는 같은 파일을 `--env prod --cnf /home/ec2-user/yeogidam-migration/my.cnf`로 보낸다. 서버의 클라이언트는 MariaDB 10.5라 `run_sql.py`가 `--ssl`을 붙이고, 접속 파일과 덤프는 서버 홈의 700 폴더(`~/yeogidam-migration`, /tmp는 메모리 위의 tmpfs라 쓰지 않는다)에 둔다. 운영 쓰기와 S3 지우기는 정콩님 지시 뒤에만 한다. 전체 순서는 `rehearsal/dress.sh`가 로컬에서 그대로 돌린다.
+
+1. 점검(읽기만): `sql/01_precheck.sql`. 열, 제약, CHECK, 인덱스 해시를 리허설 DB와 맞춘다(2026-10-17 모두 같음).
+2. 비우기 직전 덤프: `mysqldump --defaults-extra-file=<접속 파일> --ssl --single-transaction --no-tablespaces --hex-blob --default-character-set=utf8mb4 yeogidam`(`--databases`를 빼서 CREATE DATABASE와 USE가 들어가지 않는다). 같은 덤프를 RDS의 `yeogidam_prewipe`에 되살려 둔다(팀원 기록 다시 넣기와 결정 3 보완에 쓰고, 끝나면 지운다).
+3. `00_init.sql`, `07_snapshot_prewipe.sql`(비우기 전 운영의 로그인 수단), `05_before_wipe.sql`(회원 번호 최댓값).
+4. 비우기: Backend `schema.sql`(`--use-target`), `06_after_wipe.sql`, `.webp` 키 판 `data-onboarding.sql`(#418, `--use-target`).
+5. seed-data에 내보내기 시작을 알리고 `export_data.py`, 끝을 알린다. 그날 새로 생긴 사진을 보충하고 `staging.sql`, `10_build.sql`, `20_apply.sql`(kind=main), `30_verify.sql`을 돌린다.
+6. 팀원 기록: `50_restore_prewipe.sql`, `convert_restored_thumbnails.py --apply`(Spring JPEG를 WebP로 바꿔 올리고 키를 고친다), `30_verify.sql`. 이 단계만 되돌릴 때는 `55_undo_restore.sql`.
+7. 검증 직후 덤프를 하나 더 남기고, `cleanup_s3.py --cnf <접속 파일> --apply`로 행이 가리키지 않는 객체를 지운다(data migration WebP는 남긴다). 온보딩 JPEG 6장은 2026-10-17에 개발 DB를 고친 뒤 지웠다.
+8. `yeogidam_prewipe`를 지우고 접속 파일을 지운다. 덤프는 출시 뒤 안정될 때까지 둔다.
+9. 보충 실행은 3번의 `00_init.sql`부터 비우기와 6번을 빼고 `kind=delta`로 돌리며, 마지막 보충만 `final=1`이다.
+
+### 보정 보충 실행(2026-10-17 결정 11~15)
+
+본 실행 뒤 운영 값을 검토해 정한 규칙(시드 게시물의 실패 공유, 온보딩 정리, 만든 시각, 음식점이 아닌 가게)은 `10_build.sql`과 `20_apply.sql`에 들어 있어서 보충 실행 한 번으로 운영에 들어간다. 온보딩 게시물 행은 붙인 행이라 data migration이 고치지 않으므로, 고친 `data-onboarding.sql`(Backend #420)을 다시 넣고 `60_after_onboarding_seed.sql`로 Spring이 만든 온보딩 공유와 해시를 맞춘다.
+
+```bash
+python3 export_data.py                                              # 온보딩 장소는 --onboarding-ref(기본 origin/be-dev)에서 읽는다
+python3 run_sql.py --env prod --cnf <접속 파일> work/export/<시각>/staging.sql
+python3 run_sql.py --env prod --cnf <접속 파일> --set final=0 sql/10_build.sql
+python3 run_sql.py --env prod --cnf <접속 파일> --set kind=delta --set final=0 --set note=fix-review sql/20_apply.sql
+git -C ../../2026-Yeogidam show 'origin/chore/#419:Backend/src/main/resources/data-onboarding.sql' > <임시 파일>
+python3 run_sql.py --env prod --cnf <접속 파일> --use-target <임시 파일>
+python3 run_sql.py --env prod --cnf <접속 파일> sql/60_after_onboarding_seed.sql
+python3 run_sql.py --env prod --cnf <접속 파일> sql/30_verify.sql           # 33개, failed 0
+python3 run_sql.py --env prod --cnf <접속 파일> --set kind=delta --set final=0 --set note=fix-rerun sql/20_apply.sql   # 새 행 0
+```
+
+- 로컬에서는 `./rehearsal/replay_fix.sh work/export/<새 시각>`이 옛 규칙(c0ad0f4)으로 본 실행과 팀원 기록 다시 넣기를 돌리고 `simulate_review.sql`로 심사 기간을 흉내 낸 뒤 위 순서를 돈다. 2026-10-17에 검증 33개 통과와 두 번째 실행 0행을 확인했다.
+- `30_verify.sql`은 2.0.0 사용자가 지우거나 바꾼 행(대응 표의 gone, 해시가 다른 행)을 기대값에서 빼고 따로 센다.
+- `20_apply.sql`은 보충 실행으로 장소가 더해진 게시물 가운데 data migration이 넣은 행만 있는 게시물의 장소 행을 다시 넣어 시드 순서를 맞추고, 장소 별칭으로 쓰지 않게 된 장소를 가리키는 행이 없으면 지운다.
+
+### 시드 게시물만 먼저 넣기(2026-10-19)
+
+출시 날 보충 실행을 기다리지 않고 새 시드 회차만 운영에 넣을 때 쓴다. Supabase를 다시 읽으면 그동안 쌓인 실사용자 공유도 함께 들어가므로, 마지막으로 운영에 넣은 내보내기의 Supabase 행을 그대로 쓰고 시드 파일과 S3 키 목록만 새로 읽는다(`--supabase-from`). 시드 계정이 그 내보내기 때와 같아야 한다.
+
+```bash
+python3 fetch_images.py kakao work/lists/<S3에 사진이 없는 장소>.txt
+python3 prepare_thumbnails.py --only kakao && python3 prepare_thumbnails.py --only seed
+python3 upload_thumbnails.py                        # 올릴 것이 새로 만든 사진 수와 같은지 본다
+python3 upload_thumbnails.py --apply
+python3 export_data.py --supabase-from work/export/<마지막으로 넣은 시각>
+python3 run_sql.py --env prod --cnf <접속 파일> work/export/<새 시각>/staging.sql
+python3 run_sql.py --env prod --cnf <접속 파일> --set final=0 sql/10_build.sql
+python3 run_sql.py --env prod --cnf <접속 파일> sql/15_check_new.sql      # existing_media_id가 비어 있어야 한다
+python3 run_sql.py --env prod --cnf <접속 파일> --set kind=delta --set final=0 --set note=<메모> sql/20_apply.sql
+python3 run_sql.py --env prod --cnf <접속 파일> sql/30_verify.sql
+```
+
+- 운영에 같은 shortcode가 이미 있으면(2.0.0에서 누가 먼저 공유했으면) `20_apply.sql`은 그 행을 붙이기만 하고 시드 값과 장소를 넣지 않는다. `15_check_new.sql`의 `existing_media_id`가 비어 있지 않으면 넣기 전에 정한다.
+- 아직 Supabase에 적재하지 않은 회차는 `round.json`에 `loaded_at`이 없을 수 있어서, 내보내기와 썸네일 만들기는 없는 값을 빈 값으로 본다.
+- 2026-10-19 리허설: batch 4 내보내기(20261017T133605Z) 위에 공식 계정 게시물 DeqXY22kqZ8(seed b616f6c)을 더하니 장소 8, 게시물 1, 게시물의 장소 10만 들어갔다. 검증 33개를 통과했고, 다시 돌리면 0행이었으며, `40_rollback.sql`로 되돌린 뒤 다시 넣어도 같았다.
+- 2026-10-19 04:53 UTC 운영 batch 5로 같은 게시물을 넣었다. 리허설과 같은 행 수였고 검증 33개를 통과했다.
+- 출시 뒤(Supabase를 더 읽지 않음)에는 마지막 내보내기(20261019T070246Z)를 `--supabase-from`으로 주고 `final=1`로 넣는다. 2026-10-19 batch 7로 실패 게시물 3개를 seed-data 결과로 바꿀 때 이렇게 했다.
+
+### 출시 뒤 시드 반영(2026-10-19 정콩 지시)
+
+2.0.0 출시 날 1.1.x를 막고 마지막 내보내기(20261019T070246Z)를 끝냈으므로 이제 Supabase는 읽지도 쓰지도 않는다. 시드가 바뀌면 seed-data와 data-migration 두 세션만 주고받아 RDS와 S3를 맞춘다.
+
+1. seed-data가 시드를 고쳐 커밋하고 커밋 번호와 바뀐 게시물과 장소를 알린다. 새 회차는 `round.json`의 `loaded_at`에 커밋한 날을 적는다. 비워 두면 같은 게시물이나 장소가 있는 옛 회차에 밀린다.
+2. 새 장소의 카카오 사진과 필요한 게시물 표지를 받아 S3에 올린다(위 「시드 게시물만 먼저 넣기」의 사진 단계).
+3. `--supabase-from work/export/20261019T070246Z`로 내보내고, 로컬 리허설에서 바뀌는 양을 본 뒤 운영에 `final=1`로 넣고 검증 33개를 본다.
+4. 실사용자 결과(`_usershare`, `_userpartial`)처럼 회원 보관함이 바뀌는 변경은 리허설 숫자를 정콩님께 보이고 확인을 받은 뒤 넣는다.
+
+Supabase 시드 캐시 적재, Supabase 장소 사진 주소 넣기, 내보내기 시작과 끝 알림은 하지 않는다. 운영 Supabase를 RDS와 같게 맞추던 결정 15도 끝났다.
+
+### 운영 실패 게시물 바꾸기와 잘못 붙은 장소 빼기(2026-10-26 정콩 결정)
+
+seed-data가 운영 RDS에서 실패로 남은 게시물 41개를 앱 2.0.0 기준으로 다시 뽑았고(seed 04b64fa, `../seed/zones/_rdsfailed`, 성공 22개와 장소 59곳), 1.1.x 앱이 잘못 붙인 장소 5곳을 `_userpartial`의 장소 목록에서 빼 `removed_place_ids`에 적었다(seed fad9374). 정콩님 결정은 batch 8처럼 성공한 게시물을 공유한 회원의 공유를 성공으로 바꾸고 보관과 연결을 넣는 것, 잘못 붙은 장소는 그 게시물의 장소와 그 게시물 공유의 연결, 다른 공유와 이어져 있지 않은 보관에서 빼는 것이다.
+
+- `_rdsfailed` 게시물은 운영에 모두 실패로 있다. `20_apply.sql`은 data migration이 넣은 게시물(C 묶음 15개)과 그 Supabase 공유만 바꾸고, Spring이 만든 실패 게시물(B 묶음 7개), Spring이 만든 공유, 그 공유를 한 회원의 보관과 연결은 `25_convert_failed.sql`이 바꾼다. 바꾸기 전 값과 넣은 행은 `mg_conv_*`에 남는다.
+- `10_build.sql`은 `_rdsfailed`를 `_usershare`와 같은 규칙으로 읽고, 잘못 붙은 장소를 게시물의 장소, 그 게시물 공유의 연결, 공유한 회원의 보관에서 뺀다(다른 공유와 이어진 보관은 둔다). 장소가 모두 빠진 DedubjHk7Le는 실패(PLACE_NOT_EXTRACTED)다. 그래서 다음 보충 실행도 지운 행을 되살리지 않는다.
+- 운영의 잘못 붙은 장소는 `70_wrong_places_check.sql`(읽기만)로 지울 행을 보고 `71_wrong_places_fix.sql`(한 트랜잭션, 지운 행과 바꾼 값은 작업용 DB의 `mg_fix_backup`에 JSON)로 뺀다. 2.0.0 공유로 생긴 연결과 보관도 같은 규칙으로 뺀다.
+- 표지 13장은 로그아웃 페이지가 열리지 않아(나이 제한으로 보임) seed-data가 로그인한 크롬으로 받은 파일(`seed_data.json`의 `thumbnail_file`)을 `work/images/instagram/`에 복사하고 `instagram.jsonl`에 `source: seed_rdsfailed`로 적었다. 다시 받지 않는다.
+
+```bash
+python3 fetch_images.py kakao work/lists/rdsfailed_kakao_ids.txt      # S3에 사진이 없는 46곳(2026-10-26 모두 ok)
+python3 prepare_thumbnails.py --only kakao && python3 prepare_thumbnails.py --only instagram
+python3 upload_thumbnails.py                                         # 올릴 것이 59(장소 46, 표지 13)인지 본다
+python3 upload_thumbnails.py --only place --max-files 20 --apply && python3 upload_thumbnails.py --apply
+python3 upload_thumbnails.py --verify
+# 서버 ~/yeogidam-migration에 덤프 둘(앱 DB, 작업용 DB)을 남긴 뒤
+python3 run_sql.py --env prod --cnf <접속 파일> sql/70_wrong_places_check.sql     # 숫자를 정콩님께 보인다
+python3 run_sql.py --env prod --cnf <접속 파일> sql/71_wrong_places_fix.sql
+python3 export_data.py --supabase-from work/export/20261019T070246Z
+python3 run_sql.py --env prod --cnf <접속 파일> work/export/<새 시각>/staging.sql
+python3 run_sql.py --env prod --cnf <접속 파일> --set final=1 sql/10_build.sql
+python3 run_sql.py --env prod --cnf <접속 파일> sql/16_check_convert.sql          # 숫자를 정콩님께 보인다
+python3 run_sql.py --env prod --cnf <접속 파일> --set kind=delta --set final=1 --set note=rdsfailed sql/20_apply.sql
+python3 run_sql.py --env prod --cnf <접속 파일> sql/25_convert_failed.sql
+python3 run_sql.py --env prod --cnf <접속 파일> sql/30_verify.sql                 # 38개, failed 0
+```
+
+- 로컬 리허설은 `rehearsal/replay_rdsfailed.sh work/rehearsal/export-1026`이다. 출시 뒤 운영에만 생긴 Spring 행(B 묶음 3개, 2.0.0 공유)은 `rehearsal/simulate_rdsfailed.sql`이 흉내 낸다. 2026-10-26 리허설에서 잘못 붙은 장소는 게시물의 장소 5, 연결 3, 보관 3, 실패로 바뀐 게시물과 공유 1씩이었고, 실패 게시물 22개는 장소 46곳, 게시물의 장소 59(C 41, B 18), 공유 34건, 보관 64(회원 9명), 연결 93이 바뀌거나 들어갔다. 검증 38개를 통과했고 다시 돌리면 0행이었다.
+- 2026-10-26 운영 실행(정콩 지시, 캠퍼스 회선): 사진 59장(장소 46, 표지 13)을 올려 data migration WebP는 24,296장이 됐다. 07:18 UTC 덤프 둘(`before-rdsfailed-20261026T071830Z.sql`, `stage-before-rdsfailed-20261026T071830Z.sql`) 뒤 `71_wrong_places_fix.sql`로 게시물의 장소 5, 연결 2, 보관 2를 지우고 DedubjHk7Le 게시물과 공유 1건을 실패로 바꿨다. 내보내기 20261026T072118Z(seed fad9374)로 batch 9(장소 46, 게시물의 장소 41, 보관 42, 연결 64)와 `25_convert_failed.sql`(게시물 7, 게시물의 장소 18, 공유 11, 보관 22, 연결 28)을 넣었고 검증 38개를 통과했다. 22개 게시물이 SEEDED 성공이고 공유 33건이 성공, 회원 9명에게 보관 64곳이 더해졌다. 운영: 게시물 13,882, 장소 10,676, 게시물의 장소 27,173, 공유 816, 보관 1,640, 연결 1,932, 회원 93, 제보 12. 서버 접속 파일은 shred로 지웠고, 10-25 디스크 정리로 옛 덤프 열두 개가 없어 서버에는 이번 덤프 둘만 있다.
+- 같은 날 정콩 결정으로 게시물은 성공인데 그 회원의 공유가 모두 실패인 공유(성공한 실사용자 게시물의 실패 공유 56건 가운데 같은 회원의 성공 공유가 없는 3건, shared_media 222, 440, 442)도 성공으로 바꾸고 게시물의 장소를 보관과 연결로 넣었다. 운영에서 바로 바꾸면 다음 `20_apply.sql`이 `t_shares`의 실패 값으로 되돌리므로 `10_build.sql`에 규칙(`t_lone_failed`, `t_saved`와 `t_links`의 origin lonefail)을 더했고, 확인 SQL은 `17_check_lone_failed.sql`이다. `20_apply.sql` 5절은 이제 보충으로 바꾸는 공유의 바꾸기 전 값을 `mg_conv_share`에 남기고 `40_rollback.sql`이 그 값으로 되돌린다. 09:26 UTC 덤프 둘(`before-lonefail-20261026T092610Z.sql`, `stage-before-lonefail-20261026T092610Z.sql`) 뒤 batch 10(보관 15, 연결 17, 공유 3건 성공)을 넣었고 검증 38개를 통과했다. 운영: 공유 816, 보관 1,655, 연결 1,949, 회원 94. 같은 회원의 성공 공유가 있는 실패 공유 53건은 이력으로 둔다.
+- 2026-10-29 10-29 회차(정콩 지시, 캠퍼스 회선): FAILED_POSTS 기준 시각(10-26 04:23:47 UTC) 뒤 실패 게시물 8개를 seed-data가 다시 뽑아 4개가 성공했다(seed 12b4581, B_spring, 장소 4곳 가운데 새 장소 3곳). 새 장소 사진 3장은 정콩이 `!`로 올렸다(자동 모드가 사진 받기와 올리기를 막음). 게시물 표지는 Spring이 만든 .jpg를 그대로 쓴다(`25_convert_failed.sql`이 기존 키를 남긴다). 내보내기 20261029T035842Z로 운영 덤프에서 시작하는 리허설(`rehearsal/replay_on_prod_copy.sh`)을 먼저 돌려 같은 숫자와 다시 돌림 0행을 봤다. 04:08 UTC 덤프 둘(`before-rdsfailed1029-20261029T040815Z.sql`, `stage-before-rdsfailed1029-20261029T040815Z.sql`) 뒤 batch 11(장소 3, 게시물 4개 붙이기)과 `25_convert_failed.sql`(게시물 4, 게시물의 장소 4, 공유 4, 보관 4, 회원 2, 연결 4)을 넣었고 검증 38개를 통과했다. 뒤 조회에서 기준 시각 뒤 실패 게시물은 seed-data가 뺀 4개뿐이고, 같은 회원의 성공 공유가 없는 실패 공유는 0건이었다. 운영: 게시물 13,976, 장소 10,903, 공유 919, 보관 1,960, 연결 2,279, 회원 97.
+- 2026-10-31 SSM 수동 채우기(정콩 지시, 캠퍼스 밖): 실패 게시물 DfEwP0iAQF8(media 16702, PROCESSING_FAILED)에 온오쿠리(979382691)를 넣었다. 실패 원인은 캡션 단계 Gemini Interactions가 돌려준 400 `too_many_tool_calls`이고, 이 가게는 카카오 검색 API에 없어 Gemini가 성공했어도 PLACE_NOT_MATCHED였을 것이다. ssh와 내보내기를 쓸 수 없어 게시물 하나와 장소 하나를 채우는 `sql/26_fill_one_failed.sql`을 새로 만들었다. 20_apply.sql과 25_convert_failed.sql이 하는 일을 그 게시물에만 하고, 같은 기록(mg_batch, map_place, map_media, mg_place_found_at, mg_conv_*)을 남겨 `40_rollback.sql`로 되돌릴 수 있다. 장소 값은 seed-data가 카카오맵 웹에서 읽어 주었고, 장소 사진은 Spring이 카카오 사진을 못 찾을 때처럼 게시물 표지(INSTAGRAM)를 쓴다. 리허설에서 새 장소, 이미 있는 장소, 다시 돌리기, 되돌리기를 확인했다. 이때 `--show-warnings`가 SHOW WARNINGS를 끼워 ROW_COUNT()가 -1이 되는 문제를 찾아 넣기 전 존재 확인으로 바꿨다. `run_sql.py --render-only`로 만든 파일을 gzip과 base64 한 줄로 바꿔 정콩이 SSM 셸에 붙였고 sha256으로 확인했다. 첫 실행은 확인 단계에서 ERROR 1267로 멈췄는데(쓰기 없음), 서버 mysql 클라이언트가 `utf8mb4_general_ci`로 붙어 앞에 붙인 문자열 @변수와 운영 열(`utf8mb4_0900_ai_ci`)이 어긋났기 때문이다. 앞에 `SET NAMES utf8mb4 COLLATE utf8mb4_0900_ai_ci;`를 붙여 다시 돌렸고, `run_sql.py`는 이제 @변수 앞에 이 줄을 늘 넣는다. 14:55 UTC 덤프 둘(`before-batch12-20261031T145544Z.sql`, `stage-before-batch12-20261031T145544Z.sql`) 뒤 batch 12(새 장소 17300, 게시물 1, 게시물의 장소 1, 공유 1, 보관 1, 연결 1)를 넣었다. 실행 뒤 운영 실패 게시물은 48개, 실패 공유는 113건이다. seed-data는 같은 게시물을 `zones/_rdsfailed` 2026-10-31 회차로 seed에 적었다(seed f25f172, 운영 mg_batch 12의 seed_commit은 비어 있다). 다음 내보내기에서 이 게시물은 `25_convert_failed.sql`의 done이고 장소는 map_place(inserted 1, batch 12)와 mg_place_found_at이 있어 `20_apply.sql`이 바꿀 행이 없다고 코드로 확인했으며, 다음 보충 리허설에서 0행인지 본다.
+- 2026-11-01 SSM 수동 채우기 두 번째(정콩 지시, 캠퍼스 밖): 10-29 회차 기준 시각 뒤 실패 게시물을 운영 로그(ERROR 「미디어 장소 추출에 실패했습니다」)로 찾고 정콩의 읽기 조회로 확인했다. 후보 7개 가운데 16703 DcYa4dOymYR은 다시 추출되어 성공했고, 남은 6개를 seed-data가 2026-11-01 회차로 다시 뽑아 1개가 성공했다(DSHfMZFiQCY, media 16686, 홍대와 연남동 실내 데이트 장소 14곳, seed fcb47d3에 정콩 결정으로 도토리캐리커쳐 연남본점을 더한 4cf9c81). 나머지 5개(16679, 16692는 폐업, 16664, 16693, 16694는 밈과 광고)는 excluded.json에 들어가 운영에서 실패로 남는다. `sql/26_fill_one_failed.sql`을 장소 여러 곳을 seed 순서대로 넣도록 넓히고, seed 파일에서 SSM용 SQL과 base64 한 줄을 만드는 `fill_one/make_fill.py`를 더했다(맨 앞에 연결 콜레이션 줄을 넣는다). 리허설에서 이미 있는 장소와 이미 보관한 장소가 섞인 경우까지 확인했다. 덤프 둘(`before-batch13-*`, `stage-before-batch13-*`) 뒤 batch 13(새 장소 11, 운영에 있던 장소 3, 게시물 1, 게시물의 장소 14, 공유 1, 보관 11, 연결 14)을 넣었다. 실행 뒤 운영 실패 게시물은 47개(10-29 회차 뒤 42개에 이번 제외 5개), 실패 공유는 112건이다. FAILED_POSTS 기준 시각은 10-31 회차 공유 시각 2026-10-31 06:08:07.980038 UTC로 옮기길 seed-data에 권했다.
+- `40_rollback.sql`은 `25_convert_failed.sql`이 바꾼 행과 이 실행이 넣은 보관과 연결을 되돌린다. `20_apply.sql`이 같은 실행에서 바꾼 C 묶음 게시물과 공유의 상태, 게시물의 장소는 되돌리지 않으므로 실행 전 덤프로 돌린다(batch 7, 8과 같다).
+
+## 2026-10-17 결정 7 사진 보충
+
+- seed-data가 실사용자 공유가 실패한 게시물을 시드 규칙으로 다시 뽑아(`../seed/zones/_usershare/seed_data.json`) 새로 생긴 장소 286곳의 카카오 사진과 표지 2장을 WebP로 더 올렸다. 카카오 대표 사진이 없는 5곳은 게시물 표지를 쓴다.
+- 목록은 `work/lists/usershare_kakao_ids.txt`와 `usershare_covers.txt`이고, 받기, 만들기, 올리기는 위 명령을 그대로 썼다. data migration WebP는 모두 23,887장이다.
+
+## 2026-10-15 WebP 결과
+
+- 10월 10일 JPEG와 같은 원본에서 cwebp 품질 75로 23,599장을 만들어 같은 두 폴더에 `.webp` 키로 올렸다. 인스타그램 표지 13,701장(시드 13,342, 실사용자 359), 카카오 장소 사진 9,898장이다.
+- 해상도는 JPEG와 모두 같고, 크기는 1,061MB에서 705MB로 34% 줄었다. 표본 240장을 무손실 기준과 비교한 SSIM은 JPEG보다 조금 높았다.
+- 변환은 8개 작업자로 6분, 올리기는 5분 남짓 걸렸다. JPEG 23,670개는 지우지 않고 그대로 둔다.
+
+## 2026-10-10 결과
+
+- 2026-10-10 밤 PR #329에 맞춰 객체가 `yeogidam/prod/` 아래로 옮겨졌다. 옮긴 뒤 올린 23,668개를 공개 주소로 모두 확인했다.
+- `yeogidam/prod/instagram-thumbnails/`: 13,770장. 시드 표지 13,411장, 인스타그램에서 다시 받은 실사용자 공유 표지 358장, 군자역 온보딩 게시물 표지 1장이다. 지워진 게시물 13개는 받지 못했다. 정정 뒤 시드(seed 커밋 48be49f)의 게시물 13,351개는 모두 표지가 있다.
+- `yeogidam/prod/place-thumbnails/`: 9,898장. 밤에 새 시드 장소를 두 번 보충했다(21시 165곳 중 160곳, 22시 40분 60곳 중 58곳, 60곳 중 1곳은 이미 있었음). 대표 사진이 없는 장소 80곳과 panel3가 404인 장소 45곳은 받지 못했고, 404 중 39곳은 seed 정정으로 시드에서 빠졌다. 지금 data migration 대상 9,951곳 중 사진이 없는 85곳은 컷오버 때 처음 연결된 게시물 표지 키로 대신한다.
+- 결과 보고서: https://claude.ai/artifact/Cq5SM7ZtjFSdFDBK9DWcmJ
