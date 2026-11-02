@@ -8,6 +8,7 @@
 - SQL은 `START TRANSACTION READ ONLY` 안의 SELECT만 쓴다. INSERT, UPDATE, DELETE, DDL은 쓰지 않는다.
 - 이메일, 닉네임, provider_user_id, image_url, IP, shared_url은 꺼내지 않는다. 계정은 해시(h_src, h_id)나 member id로만 적는다.
 - 닉네임은 정콩이 해당 세션에서 직접 승인했을 때만 `run.sh nick`으로 화면에 찍는다. 저장소, 리포트, 메모리에는 남기지 않는다.
+- 최근 공유가 얼마나 늘었는지만 볼 때는 `./user-report/run.sh shares`(기본 14일, `shares 30`처럼 날 수를 줄 수 있다)로 날짜별 공유 수와 최근 7일, 그 앞 7일, 누적을 화면에 찍는다. 팀과 내부 계정(accounts.tsv의 internal)은 「팀 포함」 칸에만 세고, 고정 테스터와 사용성 테스트 참가자는 「팀 제외」에 들어간다. 성공과 실패는 지금 상태라 batch로 채운 공유는 성공으로 센다(2026-11-02 정콩 요청).
 - 받은 행과 만든 표는 `work/user-report/<조회 시각>/`에 둔다. `work/`는 커밋하지 않고, 파일 권한은 600이다.
 - 접속 파일은 정콩이 운영 앱 서버에 만든 `~/yeogidam-migration/my.cnf` 하나만 쓴다. 내용은 읽거나 찍지 않고, 정콩이 지우라고 하면 `shred -u`로 지운다.
 
@@ -115,7 +116,7 @@
 
 | 파일 | 하는 일 |
 |---|---|
-| `run.sh` | `pull`은 01 ~ 05 SQL을 운영 앱 서버의 mysql로 보내 TSV로 받고, `nick`은 승인받은 닉네임 조회를 화면에 찍는다 |
+| `run.sh` | `pull`은 01 ~ 05 SQL을 운영 앱 서버의 mysql로 보내 TSV로 받고, `nick`은 승인받은 닉네임 조회를, `shares`는 날짜별 공유 수(sql/91_daily_shares.sql)를 화면에 찍는다 |
 | `sql/01_meta.sql` ~ `05_supabase_status.sql` | 조회 시각, 회원, 공유, 제보, Supabase 시절 공유 상태를 읽는다 |
 | `sql/07_shares_ext.sql` ~ `09_saved.sql` | 공유 당시 상태, 게시물 장소, 지금 보관함을 읽는다(마케팅 실험 점검) |
 | `event_1026.py` | 에타 이벤트 앞뒤 기간 집계 |

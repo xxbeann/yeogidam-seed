@@ -2,6 +2,7 @@
 # 유저 데이터 리포트용 운영 조회. 읽기 전용 SQL만 보낸다(README 「실행」).
 #   user-report/run.sh pull              01~05를 돌려 work/user-report/<시각>/raw/에 TSV로 받는다
 #   user-report/run.sh nick 1154,1155    닉네임을 화면에 찍는다(정콩이 그 세션에서 직접 승인했을 때만, 파일로 남기지 않는다)
+#   user-report/run.sh shares [날 수]     최근 날짜별 공유 수와 최근 7일, 그 앞 7일을 화면에 찍는다(기본 14일, 팀과 내부 계정은 따로 셈)
 # 운영 앱 서버에 ssh로 들어가 그곳의 mysql 클라이언트로 보내므로 캠퍼스나 VPN 회선이어야 한다.
 # 접속 정보는 정콩이 서버에 만든 ~/yeogidam-migration/my.cnf만 쓰고, 그 내용은 읽거나 찍지 않는다.
 set -euo pipefail
@@ -31,6 +32,12 @@ case "${1:-}" in
     [[ "$ids" =~ ^[0-9]+(,[0-9]+)*$ ]] || { echo "member id는 숫자와 쉼표만 씁니다." >&2; exit 1; }
     { echo "SET @ids = '$ids';"; cat "$HERE/sql/90_nicknames.sql"; } | "${SSH[@]}" "$MYSQL --table"
     ;;
+  shares)
+    days="${2:-14}"
+    [[ "$days" =~ ^[0-9]+$ ]] && (( days >= 1 )) || { echo "날 수는 1 이상의 숫자로 씁니다." >&2; exit 1; }
+    team="$(awk -F'\t' 'NR==1{for(i=1;i<=NF;i++) if($i=="kind") k=i; next} $k=="internal"{printf "%s%s", sep, $1; sep=","}' "$HERE/accounts.tsv")"
+    { echo "SET @team = '$team'; SET @days = $days;"; cat "$HERE/sql/91_daily_shares.sql"; } | "${SSH[@]}" "$MYSQL --table"
+    ;;
   *)
-    sed -n '2,6p' "$0"; exit 1 ;;
+    sed -n '2,7p' "$0"; exit 1 ;;
 esac
