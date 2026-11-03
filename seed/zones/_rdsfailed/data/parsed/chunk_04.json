@@ -1,0 +1,122 @@
+[
+ {
+  "code": "Dc8QNbGPdgH",
+  "handle": "sujin_zip._",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "독채 수영장과 개별 바베큐장이 있는 숙소 한 곳을 소개하지만 캡션에 숙소 이름과 지역이 없고(댓글을 남기면 DM 으로만 알려 준다고 함, 해시태그에도 지역 단서가 없음), 위치 태그와 계정 태그도 없어서 영상 화면의 자막이나 간판에 숙소 이름이나 지역이 나오는지 봐야 함(장소 글자가 없으면 relevant false)",
+  "skip_reason": null
+ },
+ {
+  "code": "DeIq-vTTgSc",
+  "handle": "hannippls",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "아롱이네",
+    "search_name": "아롱이네",
+    "address_raw": "경기 평택시 통복시장2로9번길 3-1",
+    "hint": "경기 평택시 통복시장",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DfGH62PE0q8",
+  "handle": "prompt_what",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "AI 모델(Gemini 4 Carbon)의 성능과 가격을 비교한 뉴스 캐러셀이고 소개한 장소가 없음(위치 태그와 계정 태그도 없음)"
+ },
+ {
+  "code": "DfM8h6AT2FY",
+  "handle": "hebe_kyum",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "캡션이 10월 제주도 생일 여행 소감 두 줄뿐이고 상호와 주소가 없으며 위치 태그와 계정 태그도 없어서, 영상 화면의 자막이나 간판에 방문한 장소 이름이 나오는지 봐야 함(지역은 제주도뿐이고, 장소 글자가 없으면 relevant false)",
+  "skip_reason": null
+ },
+ {
+  "code": "DcB7ff-uvYZ",
+  "handle": "epoxy_omh",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "에폭시 테이블 제작 공예 영상(영어 캡션)이고 소개한 장소가 없음(위치 태그와 계정 태그도 없음)"
+ },
+ {
+  "code": "DchUTeiytOR",
+  "handle": "heo.jinny.gogo",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "프라이빗 자쿠지와 건식 사우나가 있는 신축 한옥 스파 숙소 한 곳을 소개하지만 캡션에 숙소 이름과 지역이 없고(아무 댓글이나 남기면 DM 으로만 알려 준다고 함, 해시태그에도 지역 단서가 없음), 위치 태그와 계정 태그도 없어서 영상 화면의 자막이나 간판에 숙소 이름이나 지역이 나오는지 봐야 함(장소 글자가 없으면 relevant false)",
+  "skip_reason": null
+ },
+ {
+  "code": "De8KKqtALfs",
+  "handle": "glw.my_",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "일본 오사카 숙소(unito OSAKA Shinsaibashi West) 소개이고 해외 장소라서 뽑지 않음(위치 태그 Osaka, Japan, 계정 태그 unito_official 도 해외 숙소 계정)"
+ },
+ {
+  "code": "Dee4VgjzanB",
+  "handle": "good_djdj",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "일본 오사카 숙소(도톤보리 크리스탈 엑스, Doutonbori Crystal Exe) 소개이고 해외 장소라서 뽑지 않음(위치 태그 Osaka, Japan)"
+ },
+ {
+  "code": "De_Yv2DyGu4",
+  "handle": "hoonstafork_yamang",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "부안수산",
+    "search_name": "부안수산",
+    "address_raw": "서울 동작구 노들로 688 1층 활어80호 부안수산",
+    "hint": "서울 동작구 노량진",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DfO3FS2hSDf",
+  "handle": "__ssuni_",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "첨단 더휴엠",
+    "search_name": "더휴엠",
+    "address_raw": "전남광주 광산구 첨단중앙로152번길 17-13",
+    "hint": "광주 광산구 첨단",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ }
+]

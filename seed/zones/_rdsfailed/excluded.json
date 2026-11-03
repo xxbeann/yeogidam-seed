@@ -250,5 +250,68 @@
   "group": "B_spring",
   "round": "2026-11-01",
   "why": "소개한 장소가 없음(캡션, 위치 태그, 계정 태그가 없고 사진은 안경을 쓰고 담배를 문 개를 찍은 밈 사진이라 장소를 알 글자가 없음)"
+ },
+ {
+  "shortcode": "Dc8QNbGPdgH",
+  "status": "FAILED",
+  "failure_reason": "PROCESSING_FAILED",
+  "rds_media_id": 16713,
+  "group": "B_spring",
+  "round": "2026-11-03",
+  "why": "소개한 장소가 없음(숙소 이름과 예약 링크를 DM 으로만 알려 주고, 캡션과 영상 어디에도 숙소 이름과 지역이 없음)"
+ },
+ {
+  "shortcode": "DfGH62PE0q8",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_EXTRACTED",
+  "rds_media_id": 16722,
+  "group": "B_spring",
+  "round": "2026-11-03",
+  "why": "소개한 장소가 없음(구글 AI 모델 Gemini 4 Carbon 출시 소식 카드뉴스이고 캡션과 10칸 어디에도 장소가 없음)"
+ },
+ {
+  "shortcode": "DfM8h6AT2FY",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_EXTRACTED",
+  "rds_media_id": 16737,
+  "group": "B_spring",
+  "round": "2026-11-03",
+  "why": "소개한 장소가 없음(제주 독채 숙소 한 곳을 둘러보는 영상인데 숙소 이름이 캡션과 화면 어디에도 없고, 화면 글자는 제목 'JEJU 제주도' 뿐임)"
+ },
+ {
+  "shortcode": "DcB7ff-uvYZ",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_EXTRACTED",
+  "rds_media_id": 16742,
+  "group": "B_spring",
+  "round": "2026-11-03",
+  "why": "소개한 장소가 없음(에폭시 레진 테이블 제작 영상이고 캡션과 프레임에 장소 이름이 없음)"
+ },
+ {
+  "shortcode": "DchUTeiytOR",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_EXTRACTED",
+  "rds_media_id": 16744,
+  "group": "B_spring",
+  "round": "2026-11-03",
+  "why": "소개한 장소가 없음(숙소 정보를 DM 으로만 알려 주고, 캡션과 영상 어디에도 숙소 이름과 지역이 없음)"
+ },
+ {
+  "shortcode": "De8KKqtALfs",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_MATCHED",
+  "rds_media_id": 16748,
+  "group": "B_spring",
+  "round": "2026-11-03",
+  "why": "소개한 장소가 없음(일본 오사카 숙소(unito OSAKA Shinsaibashi West) 소개이고 해외 장소라서 뽑지 않음(위치 태그 Osaka, Japan, 계정 태그 unito_official 도 해외 숙소 계정))"
+ },
+ {
+  "shortcode": "Dee4VgjzanB",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_MATCHED",
+  "rds_media_id": 16749,
+  "group": "B_spring",
+  "round": "2026-11-03",
+  "why": "소개한 장소가 없음(일본 오사카 숙소(도톤보리 크리스탈 엑스, Doutonbori Crystal Exe) 소개이고 해외 장소라서 뽑지 않음(위치 태그 Osaka, Japan))"
  }
 ]
