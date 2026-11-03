@@ -8061,5 +8061,171 @@
     }
    ]
   }
+ ],
+ "De6l8a2GDl-": [
+  {
+   "order": 0,
+   "name_as_written": "카페키",
+   "search_name": "카페 키",
+   "address_raw": "경기 수원시 팔달구 화서문로 31번길 22",
+   "hint": "경기 수원시 팔달구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.2859412131502,
+     "lng": 127.010902796606
+    }
+   ],
+   "region_strong": [
+    "경기",
+    "수원시",
+    "팔달구"
+   ],
+   "region_soft": [
+    "화서문로"
+   ],
+   "picked": {
+    "kakao_place_id": "1472897233",
+    "name": "키",
+    "category": "음식점 > 카페",
+    "road_address": "경기 수원시 팔달구 화서문로31번길 22",
+    "address": "경기 수원시 팔달구 장안동 109-1",
+    "latitude": 37.2859415735969,
+    "longitude": 127.010902458352,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1472897233",
+     "name": "키",
+     "category": "음식점 > 카페",
+     "road_address": "경기 수원시 팔달구 화서문로31번길 22",
+     "address": "경기 수원시 팔달구 장안동 109-1",
+     "latitude": 37.2859415735969,
+     "longitude": 127.010902458352,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1892823830",
+     "name": "카페키플링",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "서울 영등포구 도신로24길 6-1",
+     "address": "서울 영등포구 신길동 362-19",
+     "latitude": 37.506802784053,
+     "longitude": 126.902616489257,
+     "telephone": "02-848-8307",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 26356
+     }
+    },
+    {
+     "kakao_place_id": "1851513923",
+     "name": "카페 키노겐",
+     "category": "음식점 > 카페",
+     "road_address": "서울 마포구 마포대로4다길 17",
+     "address": "서울 마포구 마포동 349-15",
+     "latitude": 37.53630702909189,
+     "longitude": 126.94436462469231,
+     "telephone": "02-706-7713",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 28453
+     }
+    },
+    {
+     "kakao_place_id": "73830258",
+     "name": "카페키티츄",
+     "category": "음식점 > 카페",
+     "road_address": "울산 남구 거마로13번길 3",
+     "address": "울산 남구 옥동 1403-9",
+     "latitude": 35.5355213826351,
+     "longitude": 129.295358783431,
+     "telephone": "0502-5552-5007",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 282250
+     }
+    },
+    {
+     "kakao_place_id": "561125231",
+     "name": "미르키카페",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "경기 수원시 영통구 권선로882번길 43-23",
+     "address": "경기 수원시 영통구 신동 934-10",
+     "latitude": 37.2477344352796,
+     "longitude": 127.043461567996,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 5133
+     }
+    },
+    {
+     "kakao_place_id": "400448256",
+     "name": "키이스케이프 강남 더오름",
+     "category": "음식점 > 카페 > 테마카페",
+     "road_address": "서울 강남구 테헤란로6길 30",
+     "address": "서울 강남구 역삼동 827-37",
+     "latitude": 37.4966142182906,
+     "longitude": 127.03109824138642,
+     "telephone": "010-3776-6082",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 23494
+     }
+    },
+    {
+     "kakao_place_id": "178470979",
+     "name": "블럭카페 브릭키",
+     "category": "가정,생활 > 유아 > 놀이시설 > 키즈카페",
+     "road_address": "서울 동작구 흑석한강로 27",
+     "address": "서울 동작구 흑석동 336",
+     "latitude": 37.5032418126723,
+     "longitude": 126.964946356917,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 24501
+     }
+    },
+    {
+     "kakao_place_id": "1667222987",
+     "name": "키헤이커피",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "서울 강남구 봉은사로78길 15",
+     "address": "서울 강남구 삼성동 119-17",
+     "latitude": 37.511820712107,
+     "longitude": 127.05319443359,
+     "telephone": "0507-1469-1252",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 25393
+     }
+    }
+   ]
+  }
  ]
 }
