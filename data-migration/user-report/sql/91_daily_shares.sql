@@ -15,9 +15,9 @@ WHERE m.media_shortcode <> 'Db4gRWqkuUg'
 GROUP BY DATE(s.created_at)
 ORDER BY `날짜`;
 
--- 최근 7일(오늘 포함)과 그 앞 7일, 누적(팀 제외)
+-- 최근 7일(오늘 포함)과 직전 7일, 누적(팀 제외)
 SELECT SUM(s.created_at >= CURDATE() - INTERVAL 6 DAY) AS `최근 7일`,
-       SUM(s.created_at >= CURDATE() - INTERVAL 13 DAY AND s.created_at < CURDATE() - INTERVAL 6 DAY) AS `그 앞 7일`,
+       SUM(s.created_at >= CURDATE() - INTERVAL 13 DAY AND s.created_at < CURDATE() - INTERVAL 6 DAY) AS `직전 7일`,
        COUNT(*) AS `누적`
 FROM yeogidam.shared_media s
 JOIN yeogidam.media m ON m.id = s.media_id

@@ -2,7 +2,7 @@
 # 유저 데이터 리포트용 운영 조회. 읽기 전용 SQL만 보낸다(README 「실행」).
 #   user-report/run.sh pull              01~05를 돌려 work/user-report/<시각>/raw/에 TSV로 받는다
 #   user-report/run.sh nick 1154,1155    닉네임을 화면에 찍는다(정콩이 그 세션에서 직접 승인했을 때만, 파일로 남기지 않는다)
-#   user-report/run.sh shares [날 수]     최근 날짜별 공유 수와 최근 7일, 그 앞 7일을 화면에 찍는다(기본 14일, 팀과 내부 계정은 따로 셈)
+#   user-report/run.sh shares [날 수]     최근 날짜별 공유 수와 최근 7일, 직전 7일을 화면에 찍는다(기본 14일, 팀과 내부 계정은 따로 셈)
 # 운영 앱 서버에 ssh로 들어가 그곳의 mysql 클라이언트로 보내므로 캠퍼스나 VPN 회선이어야 한다.
 # 접속 정보는 정콩이 서버에 만든 ~/yeogidam-migration/my.cnf만 쓰고, 그 내용은 읽거나 찍지 않는다.
 set -euo pipefail
