@@ -8227,5 +8227,63 @@
     }
    ]
   }
+ ],
+ "DfTY0IhhRwm": [
+  {
+   "order": 0,
+   "name_as_written": "팀홀튼 밴프 타운 성수점",
+   "search_name": "팀홀튼 밴프 타운 성수점",
+   "address_raw": "서울 성동구 아차산로9길 8",
+   "hint": "서울 성동구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5447608658296,
+     "lng": 127.058198896433
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "성동구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "720425122",
+    "name": "팀홀튼 밴프타운성수점",
+    "category": "음식점 > 카페 > 커피전문점 > 팀홀튼",
+    "road_address": "서울 성동구 아차산로9길 8",
+    "address": "서울 성동구 성수동2가 277-135",
+    "latitude": 37.5447607756739,
+    "longitude": 127.05819900952,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "720425122",
+     "name": "팀홀튼 밴프타운성수점",
+     "category": "음식점 > 카페 > 커피전문점 > 팀홀튼",
+     "road_address": "서울 성동구 아차산로9길 8",
+     "address": "서울 성동구 성수동2가 277-135",
+     "latitude": 37.5447607756739,
+     "longitude": 127.05819900952,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
  ]
 }

@@ -5891,5 +5891,61 @@
     "lng": 127.010902796606
    }
   ]
+ },
+ {
+  "code": "DfTY0IhhRwm",
+  "order": 0,
+  "url": "https://www.instagram.com/p/DfTY0IhhRwm/",
+  "caption": "새로오픈한 성수동의 캐나다 밴프타운 팀홀튼 추천메뉴 TOP3\n🍁🍁🍁🍁\n\n이번에 성수동에 새로오픈한\n성수동의 캐나다 벤프라고 불리는 팀홀튼에서 \n꼭 먹어야하는 메뉴 3가지 빠르게 알려드릴게요\n\n첫번째는 캐나다 감자튀김 푸틴인데요\n치즈와 그레이비소스를 곁들여서 짭쪼름하니 맛있어서 \n간단하게 먹기 진짜 좋더라고요\n\n두번째는 이 비버테일 \n비버꼬리를 닮은 반죽을 튀겨서\n그 위에 토핑을 올려주시는데\n바삭한 반죽에 달달한 토핑이 진짜 맛있더라고요\n\n마지막으로는 이 도넛이 진짜 쫀득하면서 퐁신한게\n손이 계속해서 가는데\n\n여기 베이커리 종류도 다양하고\n실내 인테리어도 진짜 감각적인데\n한층 올라가면 캠핑감성 가득한 루프탑까지 좋으니까\n저장하고 가보시는거 추천드려요\n\n📍 @timhortons.kr \n  팀홀튼 밴프 타운 성수점 ( 서울 성동구 아차산로9길 8 )\n\n🕖 08 : 00 - 22 : 00\n\n#팀홀튼 #성수동카페 #성수카페 #성수동맛집 #성수맛집",
+  "location_tag": null,
+  "place": {
+   "name_as_written": "팀홀튼 밴프 타운 성수점",
+   "search_name": "팀홀튼 밴프 타운 성수점",
+   "address_raw": "서울 성동구 아차산로9길 8",
+   "hint": "서울 성동구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high"
+  },
+  "proposed": {
+   "kakao_place_id": "720425122",
+   "name": "팀홀튼 밴프타운성수점",
+   "category": "음식점 > 카페 > 커피전문점 > 팀홀튼",
+   "road_address": "서울 성동구 아차산로9길 8",
+   "address": "서울 성동구 성수동2가 277-135",
+   "latitude": 37.5447607756739,
+   "longitude": 127.05819900952,
+   "telephone": null,
+   "via": "api",
+   "name_match": true,
+   "dist_m": {
+    "caption_address": 0
+   }
+  },
+  "method": "address_exact",
+  "candidates": [
+   {
+    "kakao_place_id": "720425122",
+    "name": "팀홀튼 밴프타운성수점",
+    "category": "음식점 > 카페 > 커피전문점 > 팀홀튼",
+    "road_address": "서울 성동구 아차산로9길 8",
+    "address": "서울 성동구 성수동2가 277-135",
+    "latitude": 37.5447607756739,
+    "longitude": 127.05819900952,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   }
+  ],
+  "anchors": [
+   {
+    "kind": "caption_address",
+    "lat": 37.5447608658296,
+    "lng": 127.058198896433
+   }
+  ]
  }
 ]
