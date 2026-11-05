@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (54개)
+# 운영 RDS 에 실패로 남은 게시물 (58개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -8,8 +8,8 @@
 
 | 분류 | 게시물 |
 |---|---|
-| 장소가 없는 글(뉴스, 정보, 일상) | 18 |
-| 해외 | 11 |
+| 장소가 없는 글(뉴스, 정보, 일상) | 19 |
+| 해외 | 14 |
 | 상품 소개 | 9 |
 | 폐업 | 4 |
 | 레시피와 집밥 | 4 |
@@ -25,6 +25,10 @@
 
 | media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |
 |---|---|---|---|---|---|
+| 16823 | [DfUJWZXo8Gv](https://www.instagram.com/p/DfUJWZXo8Gv/) | PLACE_NOT_MATCHED | 해외 | 대만 타이베이 과일 치즈모찌 가게(菓酪格格御糬點心所) 소개이고 해외 장소라서 뽑지 않음(위치 태그 「대만, 타이베이」, 캡션 주소 「No. 213號, Minsheng W Rd, Datong District, Taipei City, 103」, 가격을 NT 로 표기) | _rdsfailed 11-05 |
+| 16822 | [DfAC5iKpw84](https://www.instagram.com/p/DfAC5iKpw84/) | PLACE_NOT_EXTRACTED | 해외 | 대만 타이베이 만두집(꿔티에와 비빔 우육면) 소개이고 해외 장소라서 뽑지 않음(위치 태그 「타이베이 시」, 캡션의 #대만여행과 대만달러 가격 표기, 가게 이름과 위치는 팔로우하고 댓글에 「만두꼭」을 남기면 DM 으로만 알려 준다고 함) | _rdsfailed 11-05 |
+| 16820 | [DfMMk8lpA4q](https://www.instagram.com/p/DfMMk8lpA4q/) | PLACE_NOT_EXTRACTED | 해외 | 대만 타이베이 시장 볶음밥 가게 소개이고 해외 장소라서 뽑지 않음(위치 태그 「台灣.台北市」, 캡션의 #대만여행과 타이베이 표기, 가게 이름과 위치는 팔로우하고 댓글에 「시장볶음밥」을 남기면 DM 으로만 알려 준다고 함) | _rdsfailed 11-05 |
+| 16802 | [DfBMugby4aX](https://www.instagram.com/p/DfBMugby4aX/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 캡션은 인도네시아어 명언 한 줄과 해시태그(#udangronggeng #lobster #reels), 멘션 @sorotan 뿐이고, 영상은 갯가재로 보이는 갑각류가 든 페트병 상자를 시멘트 바닥에 쏟는 장면이며, 간판, 메뉴판, 자막, 워터마크가 없어 장소 이름이 화면과 캡션 어디에도 없음 | _rdsfailed 11-05 |
 | 16749 | [Dee4VgjzanB](https://www.instagram.com/p/Dee4VgjzanB/) | PLACE_NOT_MATCHED | 해외 | 일본 오사카 숙소(도톤보리 크리스탈 엑스, Doutonbori Crystal Exe) 소개이고 해외 장소라서 뽑지 않음(위치 태그 Osaka, Japan) | _rdsfailed 11-03 |
 | 16748 | [De8KKqtALfs](https://www.instagram.com/p/De8KKqtALfs/) | PLACE_NOT_MATCHED | 해외 | 일본 오사카 숙소(unito OSAKA Shinsaibashi West) 소개이고 해외 장소라서 뽑지 않음(위치 태그 Osaka, Japan, 계정 태그 unito_official 도 해외 숙소 계정) | _rdsfailed 11-03 |
 | 16744 | [DchUTeiytOR](https://www.instagram.com/p/DchUTeiytOR/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 숙소 정보를 DM 으로만 알려 주고, 캡션과 영상 어디에도 숙소 이름과 지역이 없음 | _rdsfailed 11-03 |
@@ -82,7 +86,7 @@
 
 ## 새로 생긴 실패만 보기
 
-2026-11-04 05:37:43.175518 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
+2026-11-05 06:53:58.055976 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
 줄이 나오면 먼저 위 표에 있는 게시물인지 본다. 이미 본 실패 게시물을 다른 회원이 다시 공유한 경우에도 나오기 때문이다. 새 게시물을 보고 나면 `zones/_review/failed_posts_checked.json` 의 checked_until 을 결과에서 가장 늦은 공유 시각으로 바꾸고 문서를 다시 만든다.
 
 ```sql
@@ -92,7 +96,7 @@ FROM media m
 JOIN shared_media sm ON sm.media_id = m.id
 WHERE m.extraction_status = 'FAILED'
 GROUP BY m.id
-HAVING MAX(sm.created_at) > '2026-11-04 05:37:43.175518'
+HAVING MAX(sm.created_at) > '2026-11-05 06:53:58.055976'
 ORDER BY last_shared_at DESC;
 ```
 
