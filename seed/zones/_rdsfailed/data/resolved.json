@@ -8285,5 +8285,68 @@
     }
    ]
   }
+ ],
+ "DfSQPRRPZvM": [
+  {
+   "order": 0,
+   "name_as_written": "남해 담해",
+   "search_name": "담해",
+   "address_raw": "경남 남해군 창선면 흥선로 903-28",
+   "hint": "경남 남해군",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 34.8829600666185,
+     "lng": 128.057997995998
+    }
+   ],
+   "region_strong": [
+    "경남",
+    "남해군"
+   ],
+   "region_soft": [
+    "창선면",
+    "흥선로"
+   ],
+   "picked": {
+    "kakao_place_id": "905363169",
+    "name": "남해 프라이빗 풀빌라 담해",
+    "category": "여행 > 숙박 > 펜션",
+    "road_address": "경남 남해군 창선면 흥선로 903-28",
+    "address": "창선면 가인리 18-27",
+    "latitude": 34.88303086855534,
+    "longitude": 128.05806518852398,
+    "telephone": "02-899-7475",
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 10
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "905363169",
+     "name": "남해 프라이빗 풀빌라 담해",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "경남 남해군 창선면 흥선로 903-28",
+     "address": "창선면 가인리 18-27",
+     "latitude": 34.88303086855534,
+     "longitude": 128.05806518852398,
+     "telephone": "02-899-7475",
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 10
+     }
+    }
+   ]
+  }
  ]
 }
