@@ -8513,5 +8513,65 @@
     }
    ]
   }
+ ],
+ "DfYmf32RI45": [
+  {
+   "order": 0,
+   "name_as_written": "누들스트릿",
+   "search_name": "누들스트릿",
+   "address_raw": "부산 부산진구 동천로108번길 11 1층 104호",
+   "hint": "부산 부산진구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.158513707858,
+     "lng": 129.063172751874
+    }
+   ],
+   "region_strong": [
+    "부산",
+    "부산진구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1217489016",
+    "name": "누들스트릿",
+    "category": "음식점 > 중식",
+    "road_address": "부산 부산진구 동천로108번길 11",
+    "address": "전포동 662-6",
+    "latitude": 35.158514775750305,
+    "longitude": 129.0631735469786,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1217489016",
+     "name": "누들스트릿",
+     "category": "음식점 > 중식",
+     "road_address": "부산 부산진구 동천로108번길 11",
+     "address": "전포동 662-6",
+     "latitude": 35.158514775750305,
+     "longitude": 129.0631735469786,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
  ]
 }
