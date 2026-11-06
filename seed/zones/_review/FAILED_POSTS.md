@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (62개)
+# 운영 RDS 에 실패로 남은 게시물 (63개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -8,7 +8,7 @@
 
 | 분류 | 게시물 |
 |---|---|
-| 장소가 없는 글(뉴스, 정보, 일상) | 20 |
+| 장소가 없는 글(뉴스, 정보, 일상) | 21 |
 | 해외 | 16 |
 | 상품 소개 | 10 |
 | 폐업 | 4 |
@@ -25,6 +25,7 @@
 
 | media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |
 |---|---|---|---|---|---|
+| 16881 | [DfZXbXmHSDq](https://www.instagram.com/p/DfZXbXmHSDq/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 개발자 취업 준비생에게 회사 기술 블로그를 근거로 다음 프로젝트를 제안하는 서비스(원티드 AI Championship 2026 TOP 20) 소개이고 가게나 장소 이름이 캡션과 슬라이드 어디에도 없음(캡션은 111개 회사 기술 블로그 조사와 필자 표기, 프로필 링크 안내, 해시태그 #SYDE #사이드프로젝트뿐이고 위치 태그와 계정 태그가 없으며, 슬라이드 10장은 표지, SYDE blog 글 「Refactor.me 1편」 화면 7장, 글쓴이 소개, @syde.kr 로고뿐이라 가게 간판, 상호, 주소가 나오지 않음) | _rdsfailed 11-06-5 |
 | 16851 | [DZwsWjmRoki](https://www.instagram.com/p/DZwsWjmRoki/) | PLACE_NOT_MATCHED | 해외 | 일본 후쿠오카 돼지 스테이크 카페(카페 하르모, Cafe&Dining ハルモ 天神今泉公園前店) 소개이고 해외 장소라서 뽑지 않음(위치 태그 「福岡市中央区今泉」, 캡션 주소 「Fukuoka, Chuo Ward, Imaizumi, 1-7-21」, 해시태그 #후쿠오카 #후쿠오카맛집 #일본여행) | _rdsfailed 11-06 |
 | 16847 | [DdT3SBAzrOP](https://www.instagram.com/p/DdT3SBAzrOP/) | PLACE_NOT_MATCHED | 해외 | 대만 신베이시 두부모찌 가게(寶桂的店 豆腐麻糬) 소개이고 해외 장소라서 뽑지 않음(캡션의 매장 표기 「寶桂的店 豆腐麻糬」, 캡션 주소 「No. 116號, Shenkeng St, Shenkeng District, New Taipei City」, 해시태그 #대만맛집 #대만여행 #대만야시장) | _rdsfailed 11-06 |
 | 16841 | [DfWSwNOPMg6](https://www.instagram.com/p/DfWSwNOPMg6/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 캡션은 「손도 못씻는데 왜 백만원일까」 한 줄과 「by Higgsfield」 표기, 해시태그 다섯 개(#softwareengineer #fyp #developerlife #programmingmemes #개발자)뿐이고, 영상은 「POV: 개발자가 고급 호텔을 안가는 이유」 자막 아래 헤드폰을 쓴 남자가 노출 콘크리트 세면대에서 천장에 매달린 물방울 모양 수전 밑에 손을 내밀거나 수전을 잡아 보는 장면이며, 간판, 상호, 워터마크, 주소가 없어 호텔 이름을 비롯한 장소 이름이 화면과 캡션 어디에도 없음 | _rdsfailed 11-06 |
@@ -90,7 +91,7 @@
 
 ## 새로 생긴 실패만 보기
 
-2026-11-06 12:38:04.490026 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
+2026-11-06 12:48:57.253443 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
 줄이 나오면 먼저 위 표에 있는 게시물인지 본다. 이미 본 실패 게시물을 다른 회원이 다시 공유한 경우에도 나오기 때문이다. 새 게시물을 보고 나면 `zones/_review/failed_posts_checked.json` 의 checked_until 을 결과에서 가장 늦은 공유 시각으로 바꾸고 문서를 다시 만든다.
 
 ```sql
@@ -100,7 +101,7 @@ FROM media m
 JOIN shared_media sm ON sm.media_id = m.id
 WHERE m.extraction_status = 'FAILED'
 GROUP BY m.id
-HAVING MAX(sm.created_at) > '2026-11-06 12:38:04.490026'
+HAVING MAX(sm.created_at) > '2026-11-06 12:48:57.253443'
 ORDER BY last_shared_at DESC;
 ```
 
