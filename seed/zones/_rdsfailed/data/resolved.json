@@ -8348,5 +8348,170 @@
     }
    ]
   }
+ ],
+ "DfTZu41K2ta": [
+  {
+   "order": 0,
+   "name_as_written": "투웨이",
+   "search_name": "투웨이",
+   "address_raw": "대전 서구 관저중로64번길 58",
+   "hint": "대전 서구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 36.2973580526005,
+     "lng": 127.338519445788
+    }
+   ],
+   "region_strong": [
+    "대전",
+    "서구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1800605798",
+    "name": "투웨이",
+    "category": "음식점 > 패스트푸드",
+    "road_address": "대전 서구 관저중로64번길 58",
+    "address": "관저동 1536",
+    "latitude": 36.29735805325599,
+    "longitude": 127.33851922313613,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1800605798",
+     "name": "투웨이",
+     "category": "음식점 > 패스트푸드",
+     "road_address": "대전 서구 관저중로64번길 58",
+     "address": "관저동 1536",
+     "latitude": 36.29735805325599,
+     "longitude": 127.33851922313613,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1855074213",
+     "name": "투웨이버거 치폴레 괴정",
+     "category": "음식점 > 양식 > 햄버거",
+     "road_address": "대전 서구 계룡로 616",
+     "address": "대전 서구 괴정동 423-4",
+     "latitude": 36.339634408984146,
+     "longitude": 127.39047313157477,
+     "telephone": "0507-1313-4999",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 6616
+     }
+    },
+    {
+     "kakao_place_id": "985243723",
+     "name": "투웨이버거 치폴레",
+     "category": "음식점 > 양식 > 햄버거",
+     "road_address": "대전 유성구 궁동로18번길 89",
+     "address": "대전 유성구 궁동 6-34",
+     "latitude": 36.36284087869592,
+     "longitude": 127.3523938041122,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 7387
+     }
+    },
+    {
+     "kakao_place_id": "2128070806",
+     "name": "투웨이버거 The Grill",
+     "category": "음식점 > 양식 > 햄버거",
+     "road_address": "대전 중구 동서대로1365번길 6",
+     "address": "대전 중구 목동 122-3",
+     "latitude": 36.331360709100494,
+     "longitude": 127.40958857724895,
+     "telephone": "042-223-6380",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 7406
+     }
+    },
+    {
+     "kakao_place_id": "1694309904",
+     "name": "투웨이피자 대흥점",
+     "category": "음식점 > 양식 > 피자",
+     "road_address": "대전 중구 대종로 447",
+     "address": "대전 중구 대흥동 177",
+     "latitude": 36.3246727812799,
+     "longitude": 127.427934662447,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 8568
+     }
+    },
+    {
+     "kakao_place_id": "739256878",
+     "name": "투웨이퍼스트",
+     "category": "부동산 > 주거시설 > 빌라,주택",
+     "road_address": "대전 동구 계족로489번길 32",
+     "address": "대전 동구 용전동 41-6",
+     "latitude": 36.3556803011642,
+     "longitude": 127.430973158621,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 10519
+     }
+    },
+    {
+     "kakao_place_id": "460129982",
+     "name": "투웨이레드",
+     "category": "음식점 > 패스트푸드",
+     "road_address": "대전 동구 충정로 108",
+     "address": "대전 동구 가양동 167-20",
+     "latitude": 36.34438774579503,
+     "longitude": 127.45194002447502,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 11428
+     }
+    },
+    {
+     "kakao_place_id": "2023284836",
+     "name": "투웨이버거 더레드",
+     "category": "음식점 > 양식",
+     "road_address": "대전 유성구 전민로58번길 62",
+     "address": "대전 유성구 전민동 370-1",
+     "latitude": 36.39775311188494,
+     "longitude": 127.40365751371331,
+     "telephone": "042-863-6760",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 12596
+     }
+    }
+   ]
+  }
  ]
 }
