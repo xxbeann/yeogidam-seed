@@ -8573,5 +8573,65 @@
     }
    ]
   }
+ ],
+ "Dd5yFpiTcwk": [
+  {
+   "order": 0,
+   "name_as_written": "태용불고기",
+   "search_name": "태용불고기",
+   "address_raw": "서울 용산구 한강대로15길 33-20",
+   "hint": "서울 용산구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5259103031267,
+     "lng": 126.961889988454
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "용산구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1599557691",
+    "name": "태용불고기용산",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "서울 용산구 한강대로15길 33-20",
+    "address": "한강로3가 40-499",
+    "latitude": 37.52591642092711,
+    "longitude": 126.96186204254592,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 3
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1599557691",
+     "name": "태용불고기용산",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "서울 용산구 한강대로15길 33-20",
+     "address": "한강로3가 40-499",
+     "latitude": 37.52591642092711,
+     "longitude": 126.96186204254592,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3
+     }
+    }
+   ]
+  }
  ]
 }
