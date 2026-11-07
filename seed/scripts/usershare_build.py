@@ -8,8 +8,10 @@
 사용 (seed/ 에서): KAKAO_REST_API_KEY=... python3 scripts/usershare_build.py
 운영 RDS 실패 게시물(zones/_rdsfailed, 2026-10-26)은 USERSHARE_ZONE=_rdsfailed USERSHARE_ALL_TYPES=1 로 돌린다. targets.tsv 에 media_id 와 group 칸이 있으면 결과에도 적는다.
 같은 zone 에 회차를 이어 붙이면(2026-10-29) targets.tsv 의 round 칸을 게시물마다 결과의 round 로 적는다.
+파싱한 장소 항목에 opening_hours, menus 키가 있거나 data/place_info_*.json 판정이 있으면(2026-11-07 회차부터, Flyway V6) 장소 항목에 두 키를 옮긴다.
+판정 파일 값을 먼저 쓰고, 형식은 조회 API PR #610 꼴(요일 MONDAY~SUNDAY, 시각 HH:mm, 메뉴 이름과 원 단위 정수 가격)인지 검사한다. 두 키가 없는 지난 회차 장소에는 키를 만들지 않는다.
 """
-import glob, json, os, pathlib, sys
+import glob, json, os, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kakaomap_web import detail as web_detail
 import kakao_form
@@ -34,6 +36,32 @@ for f in sorted(glob.glob(str(DATA / "review_decisions_*.json"))):
     for d in json.load(open(f)): decisions[(d["code"], d["order"])] = d
 unavailable = {u["shortcode"]: u for u in json.load(open(DATA / "unavailable.json"))}
 adds, add_missed = appstd.load(DATA)   # 앱 2.0.0 기준으로 더한 장소(appstd_resolve.py, 2026-10-19)
+infos = {}   # 감사가 캡션과 영상을 합쳐 정한 영업시간과 메뉴(2026-11-07)
+for f in sorted(glob.glob(str(DATA / "place_info_*.json"))):
+    for d in json.load(open(f)): infos[(d["code"], d["order"])] = d
+DAYS = ("MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY")
+CLOCK = re.compile(r"(?:[01]\d|2[0-3]):[0-5]\d|24:00")   # 24:00 은 #610 이 표기를 정할 때까지 적힌 그대로 둔다(data-migration 이 batch 에서 거른다)
+
+def place_info(code, order):   # 판정 파일 값, 없으면 파싱한 장소 항목 값. 두 키가 모두 없으면 None
+    src = infos.get((code, order)) or next((x for x in (parsed.get(code) or {}).get("places", []) if x.get("order") == order), None)
+    if not src or ("opening_hours" not in src and "menus" not in src): return None
+    hours, menus = src.get("opening_hours"), src.get("menus")
+    where = f"{code} order {order}"
+    if hours is not None:
+        if not isinstance(hours, list) or not hours: raise SystemExit(f"{where}: opening_hours 는 요일 목록이거나 null 이어야 함")
+        days = [d.get("dayOfWeek") for d in hours]
+        if any(d not in DAYS for d in days) or len(set(days)) != len(days): raise SystemExit(f"{where}: 요일 이름이 틀렸거나 겹침 {days}")
+        for d in hours:
+            if not isinstance(d.get("periods"), list): raise SystemExit(f"{where}: {d['dayOfWeek']} 의 periods 는 목록이어야 함(휴무는 [])")
+            for p in d["periods"]:
+                if not (CLOCK.fullmatch(p.get("opensAt") or "") and CLOCK.fullmatch(p.get("closesAt") or "")): raise SystemExit(f"{where}: 시각은 HH:mm 이어야 함 {p}")
+        hours = sorted(hours, key=lambda d: DAYS.index(d["dayOfWeek"]))
+    if menus is not None:
+        if not isinstance(menus, list) or not menus: raise SystemExit(f"{where}: menus 는 메뉴 목록이거나 null 이어야 함")
+        for m in menus:
+            if not (isinstance(m.get("name"), str) and m["name"].strip()) or not (m.get("price") is None or type(m["price"]) is int): raise SystemExit(f"{where}: 메뉴는 이름과 정수 가격(모르면 null)이어야 함 {m}")
+        menus = [{"name": m["name"].strip(), "price": m.get("price")} for m in menus]
+    return {"opening_hours": hours, "menus": menus}
 
 def place_view(pid, cands):   # 후보에 있으면 그 값을, 없으면 카카오맵 웹 상세를 쓴다
     for c in cands:
@@ -70,6 +98,9 @@ for code, status, reason, *rest in targets:
             places[pid] = kakao_form.api_form({"kakao_place_id": pid, "name": pick["name"], "category": pick.get("category"), "road_address": pick.get("road_address"), "address": pick.get("address"),
                                                "latitude": pick["latitude"], "longitude": pick["longitude"], "telephone": pick.get("telephone"), "source_address": row.get("address_raw"),
                                                "thumbnail_file": media_file(code)})
+        info = place_info(code, row["order"])
+        for k, v in (info or {}).items():   # 같은 장소가 앞 게시물에서 값을 받았으면 그 값을 둔다
+            if places[pid].get(k) is None: places[pid][k] = v
     for x in adds.get(code, []):
         if x["kakao_place_id"] in places: continue
         pick = appstd.view(x) if x["candidate"] else place_view(x["kakao_place_id"], [])
@@ -87,4 +118,5 @@ json.dump(excluded, open(ROOT / "excluded.json", "w"), ensure_ascii=False, inden
 kakao_form.save_cache()
 seeded = set()
 for f in glob.glob(str(ROOT.parent / "*" / "rounds" / "*" / "seed_data.json")): seeded |= {str(x["kakao_place_id"]) for x in json.load(open(f))["places"]}
-print(f"성공 {len(reels)} / 제외 {len(excluded)} / 장소 {len(places)}(시드에 없는 장소 {sum(1 for k in places if k not in seeded)})")
+print(f"성공 {len(reels)} / 제외 {len(excluded)} / 장소 {len(places)}(시드에 없는 장소 {sum(1 for k in places if k not in seeded)})"
+      f" / 영업시간 {sum(1 for p in places.values() if p.get('opening_hours'))}, 메뉴 {sum(1 for p in places.values() if p.get('menus'))}")

@@ -25,6 +25,14 @@ ask-anything 이 옮긴 목록에는 16407 이 `DZ_corEEw0e`(숫자 0)로 적혀
 
 `data/posts/`(서명 URL), `media/`, `data/parsed_media/` 는 git 에 넣지 않는다.
 
+## 영업시간과 메뉴 (2026-11-07 회차부터)
+
+정콩이 2026-11-07 에 Flyway V6(PR #608)이 운영 `places` 에 더하는 `opening_hours`, `menus` 를 seed-data 와 data-migration 이 나눠 채우기로 정했다(data-migration 이 전함). 다음 회차부터 seed-data 는 게시물의 캡션과 영상에 나온 영업시간과 메뉴를 읽어 `seed_data.json` 장소 항목에 두 키로 적고, data-migration 은 V6 이 운영에 들어간 뒤 `make_batch.py` 로 새 장소에 넣으며 이미 있던 장소는 컬럼이 비어 있을 때만 채운다.
+
+- 형식과 읽는 규칙은 `PARSE_GUIDE.md` 13번에 있다. 요일은 MONDAY~SUNDAY, 시각은 `HH:mm`, 휴무는 빈 `periods`, 메뉴는 이름과 원 단위 정수 가격(모르면 `null`)이고, 게시물에 없는 값은 `null` 이다.
+- 캡션 값은 캡션 파싱(Sonnet)이 `data/parsed/chunk_NN.json` 의 장소 항목에 적고, 영상과 사진에서 읽어 합친 값은 감사(Opus)가 `data/place_info_<회차>.json` 에 적는다. `usershare_build.py` 는 판정 파일 값을 먼저 써서 장소 항목에 옮기고, 형식이 틀리면 게시물과 순서를 알려 주며 멈춘다.
+- 10-26 부터 11-06-5 까지의 지난 회차 장소에는 두 키를 만들지 않는다. 키가 없는 장소는 값을 읽지 않은 장소이고, 키가 있는데 `null` 이면 게시물에 값이 없었던 장소다.
+
 ## 결과 (2026-10-26)
 
 대상 41개에서 22개가 성공하고 19개가 빠졌으며, 장소 59곳을 찾았다. 57곳은 음식점이고, 쑥고개사우나 24시찜질방과 아우름의원은 앱 2.0.0 기준이라 넣었다. 시드 회차, `_usershare`, `_userpartial` 어디에도 없는 장소는 47곳이다.
