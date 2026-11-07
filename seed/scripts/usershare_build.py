@@ -40,7 +40,7 @@ infos = {}   # 감사가 캡션과 영상을 합쳐 정한 영업시간과 메�
 for f in sorted(glob.glob(str(DATA / "place_info_*.json"))):
     for d in json.load(open(f)): infos[(d["code"], d["order"])] = d
 DAYS = ("MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY")
-CLOCK = re.compile(r"(?:[01]\d|2[0-3]):[0-5]\d|24:00")   # 24:00 은 #610 이 표기를 정할 때까지 적힌 그대로 둔다(data-migration 이 batch 에서 거른다)
+CLOCK = re.compile(r"(?:[01]\d|2[0-3]):[0-5]\d")   # #610 표기(2026-11-07 정콩 결정): 24:00 은 closesAt 에만, 24시간 영업은 00:00~24:00, closesAt 이 opensAt 보다 이르면 다음 날 닫음
 
 def place_info(code, order):   # 판정 파일 값, 없으면 파싱한 장소 항목 값. 두 키가 모두 없으면 None
     src = infos.get((code, order)) or next((x for x in (parsed.get(code) or {}).get("places", []) if x.get("order") == order), None)
@@ -54,12 +54,13 @@ def place_info(code, order):   # 판정 파일 값, 없으면 파싱한 장소 �
         for d in hours:
             if not isinstance(d.get("periods"), list): raise SystemExit(f"{where}: {d['dayOfWeek']} 의 periods 는 목록이어야 함(휴무는 [])")
             for p in d["periods"]:
-                if not (CLOCK.fullmatch(p.get("opensAt") or "") and CLOCK.fullmatch(p.get("closesAt") or "")): raise SystemExit(f"{where}: 시각은 HH:mm 이어야 함 {p}")
+                o, c = p.get("opensAt") or "", p.get("closesAt") or ""
+                if not (CLOCK.fullmatch(o) and (CLOCK.fullmatch(c) or c == "24:00")) or o == c: raise SystemExit(f"{where}: 시각은 HH:mm(24:00 은 closesAt 에만)이고 여는 시각과 닫는 시각이 달라야 함 {p}")
         hours = sorted(hours, key=lambda d: DAYS.index(d["dayOfWeek"]))
     if menus is not None:
         if not isinstance(menus, list) or not menus: raise SystemExit(f"{where}: menus 는 메뉴 목록이거나 null 이어야 함")
         for m in menus:
-            if not (isinstance(m.get("name"), str) and m["name"].strip()) or not (m.get("price") is None or type(m["price"]) is int): raise SystemExit(f"{where}: 메뉴는 이름과 정수 가격(모르면 null)이어야 함 {m}")
+            if not (isinstance(m.get("name"), str) and m["name"].strip()) or not (m.get("price") is None or (type(m["price"]) is int and m["price"] >= 0)): raise SystemExit(f"{where}: 메뉴는 이름과 0 이상의 정수 가격(모르면 null)이어야 함 {m}")
         menus = [{"name": m["name"].strip(), "price": m.get("price")} for m in menus]
     return {"opening_hours": hours, "menus": menus}
 
