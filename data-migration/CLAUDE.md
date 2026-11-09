@@ -16,7 +16,7 @@ data-migration은 운영 Supabase의 실사용자 데이터와 woowa-prototype �
 
 ## 안전 규칙
 
-- 운영 Supabase는 읽기만 한다(`supabase db query --linked`). 쓰기, RPC 호출, Storage 변경은 하지 않는다.
+- 운영 Supabase는 2026-11-09에 정콩이 운영과 개발 프로젝트를 지워 더 읽을 수 없다. Supabase 쪽 원본은 마지막 내보내기 `work/export/20261019T070246Z`뿐이라 지우지 않는다(프로젝트가 있을 때는 `supabase db query --linked`로 읽기만 했고 쓰기, RPC 호출, Storage 변경은 하지 않았다).
 - 운영 RDS와 개발 DB에는 사용자가 명시적으로 지시하기 전까지 연결하지 않는다.
 - S3는 `techcourse-project-2026` 버킷의 `yeogidam/prod/`(운영 프로필 경로, PR #329) 아래에만 쓰고, 이미 있는 키는 덮지 않는다. 우테코 프로젝트들이 같이 쓰는 버킷이라 다른 접두사는 건드리지 않는다. 실제 올리기는 사용자 확인 뒤에 하고, 올릴 때는 `upload_thumbnails.py`만 쓴다. 2026-10-10 첫 업로드에서 macOS tar가 `._` 부속 파일 13,769개를 같이 올려 지운 적이 있다. 예외로 2026-10-17에 정콩 지시로 `yeogidam/dev/`의 Spring JPEG 32장(표지 11, 장소 21)을 WebP로 바꿔 올리고, 정콩이 개발 DB 키 32개(media 11, places 21)를 고친 뒤 JPEG를 지웠다. 지운 JPEG의 로컬 사본은 `work/dev_webp/jpg/`, 지운 목록은 `work/dev_webp/deleted_jpg.txt`에 있다. 개발 Spring도 #400 전까지 새 썸네일을 JPEG로 만든다.
 - 운영 앱 서버(접속 값은 커밋하지 않는 `local.env`의 `YEOGIDAM_SSH_TARGET`, `YEOGIDAM_SSH_KEY`이고, 원래 값은 노션 Infra 「AWS 인스턴스 접속」에 있다)에서는 S3 올리기와 확인만 한다. `/opt/yeogidam/backend.env`, `github-runner` 계정, 컨테이너는 건드리지 않는다. 서버 디스크가 작아서(남은 공간 약 2GB, `/tmp`는 메모리 위의 456MB) 큰 파일은 나눠 보내고 올린 뒤 바로 지운다. 22번 포트는 캠퍼스와 VPN에서만 열려 있다. 밖에서는 AWS 콘솔의 EC2 → 인스턴스 → 연결 → Session Manager(웹)로 같은 서버의 셸을 열 수 있고(`ssm-user`, 같은 인스턴스 역할이라 `aws s3` 명령이 된다), 객체가 있는지는 노트북에서 공개 주소 HEAD로도 볼 수 있다. Session Manager 웹 셸로는 노트북 파일을 `tar`로 흘려보낼 수 없으므로, 밖에서 올려야 하면 옮기는 방법을 먼저 사용자와 정한다.
