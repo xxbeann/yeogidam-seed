@@ -1,0 +1,1247 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-09T20:32:58+09:00",
+ "scope": "zones/_placeinfo 감사가 게시물에 다른 가게가 붙은 것으로 본 연결 11개(이름은 같고 주소만 달라 가르지 못한 7곳은 뺌)",
+ "rules": [
+  "correct 는 캡션이 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았으면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 이번 11개에는 없었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 빈 칸만 캡션으로 채우며(#610 형식), evidence 에 열마다 출처를 적었다."
+ ],
+ "items": [
+  {
+   "wrong_place_id": 16403,
+   "shortcode": "Dbrkyh7E8yb",
+   "media_id": 16401,
+   "correct": {
+    "kakao_place_id": "1657202685",
+    "name": "수라면옥 연희점",
+    "address": "서울 서대문구 연희동 89-31",
+    "road_address": "서울 서대문구 연희로25길 81",
+    "latitude": 37.5700739620071,
+    "longitude": 126.932703023245,
+    "category": "음식점 > 한식 > 냉면",
+    "telephone": "02-336-2257",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "우거지국밥",
+      "price": 11000
+     },
+     {
+      "name": "회냉면",
+      "price": 13000
+     },
+     {
+      "name": "비빔냉면",
+      "price": 13000
+     },
+     {
+      "name": "물냉면",
+      "price": 13000
+     },
+     {
+      "name": "만두(5개)",
+      "price": 10000
+     },
+     {
+      "name": "떡만두국",
+      "price": 11000
+     },
+     {
+      "name": "불고기전골",
+      "price": 15000
+     },
+     {
+      "name": "철판불고기",
+      "price": 15000
+     },
+     {
+      "name": "수라비빔밥",
+      "price": 14000
+     },
+     {
+      "name": "도가니탕",
+      "price": 15000
+     },
+     {
+      "name": "철판불고기+냉면 SET",
+      "price": 19000
+     },
+     {
+      "name": "불고기전골+만두2개 SET",
+      "price": 18000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1657202685",
+     "menus": "https://place.map.kakao.com/1657202685"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션은 연희맛로 근처 냉면집 세 곳 가운데 하나로 수라면옥을 들었고, 카카오에서 서울의 수라면옥은 연희맛로에서 약 300m 떨어진 연희점(연희로25길 81) 하나뿐이며 영업 중입니다."
+  },
+  {
+   "wrong_place_id": 16724,
+   "shortcode": "DcbRbPvOzuq",
+   "media_id": 16522,
+   "correct": {
+    "kakao_place_id": "1635709108",
+    "name": "덤버거 마곡점",
+    "address": "서울 강서구 마곡동 774-3",
+    "road_address": "서울 강서구 공항대로 219",
+    "latitude": 37.5596347024728,
+    "longitude": 126.832010840835,
+    "category": "음식점 > 양식 > 햄버거",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "02:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "DUMB 감자튀김 M (M)",
+      "price": 3500
+     },
+     {
+      "name": "통다리살 치킨 1조각",
+      "price": 4500
+     },
+     {
+      "name": "[한정수량] DUMB 치킨텐더 6개",
+      "price": 10000
+     },
+     {
+      "name": "[한정수량] DUMB 치킨텐더 3개",
+      "price": 5500
+     },
+     {
+      "name": "해쉬브라운 4개",
+      "price": 7000
+     },
+     {
+      "name": "해쉬브라운 2개",
+      "price": 4000
+     },
+     {
+      "name": "스위트 콘샐러드",
+      "price": 2500
+     },
+     {
+      "name": "DUMB 코울슬로",
+      "price": 3500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1635709108",
+     "menus": "https://place.map.kakao.com/1635709108"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션의 매장명이 「덤버거 마곡」이고, 카카오에서 마곡의 덤버거는 공항대로 219 의 마곡점 하나뿐이며 영업 중입니다."
+  },
+  {
+   "wrong_place_id": 16894,
+   "shortcode": "DTFoGFmEjAM",
+   "media_id": 16566,
+   "correct": {
+    "kakao_place_id": "1880615586",
+    "name": "코스모",
+    "address": "서울 용산구 한강로3가 40-453",
+    "road_address": "서울 용산구 한강대로15길 9-17",
+    "latitude": 37.52519244304682,
+    "longitude": 126.96321089248187,
+    "category": "음식점 > 한식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:20",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:20",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:20",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:20",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:20",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "01:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "산토리하이볼",
+      "price": 8000
+     },
+     {
+      "name": "수이진하이볼",
+      "price": 9000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1880615586",
+     "menus": "https://place.map.kakao.com/1880615586"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션은 용산역 1번 출구에서 525m 거리의 한식주점 코스모(#코스모서울)이고, 카카오맵 웹의 코스모(한강대로15길 9-17)는 용산역 1호선 1번 출구에서 직선 약 450m이며 네이버 지역 검색에서 같은 주소의 가게가 인스타 cosmo_seoul_official 을 걸어 두어 같은 가게로 봤습니다(검색 API 에 없어 주소와 좌표는 카카오맵 웹 상세 값입니다)."
+  },
+  {
+   "wrong_place_id": 16907,
+   "shortcode": "DSANRoaEnqw",
+   "media_id": 16568,
+   "correct": {
+    "kakao_place_id": "2082360167",
+    "name": "비바쌀롱",
+    "address": "서울 용산구 용산동2가 1-58",
+    "road_address": "서울 용산구 소월로20길 36",
+    "latitude": 37.54501205161467,
+    "longitude": 126.9851808831326,
+    "category": "서비스,산업 > 건설,건축 > 인테리어",
+    "telephone": "02-333-7575",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2082360167",
+     "menus": null
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션의 비바쌀롱 주소가 소월로20길 36 이고, 카카오맵 웹에 같은 주소의 비바쌀롱(분류는 인테리어, 네이버 지역 검색으로는 장난감 가게)이 영업 중입니다(검색 API 에 없어 주소와 좌표는 카카오맵 웹 상세 값입니다)."
+  },
+  {
+   "wrong_place_id": 16912,
+   "shortcode": "DetHVnlsufD",
+   "media_id": 16572,
+   "correct": {
+    "kakao_place_id": "1889338999",
+    "name": "라온식탁",
+    "address": "경기 성남시 분당구 백현동 562",
+    "road_address": "경기 성남시 분당구 판교역로10번길 26",
+    "latitude": 37.38590281726043,
+    "longitude": 127.11177076642095,
+    "category": "음식점 > 양식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "크림파스타",
+      "price": null
+     },
+     {
+      "name": "파스타",
+      "price": null
+     },
+     {
+      "name": "해산물토마토",
+      "price": null
+     },
+     {
+      "name": "새우로제파스타",
+      "price": null
+     },
+     {
+      "name": "봉골레파스타",
+      "price": null
+     },
+     {
+      "name": "라구파스타",
+      "price": null
+     },
+     {
+      "name": "봉골레",
+      "price": null
+     },
+     {
+      "name": "오일",
+      "price": null
+     },
+     {
+      "name": "뇨끼",
+      "price": null
+     },
+     {
+      "name": "새우로제",
+      "price": null
+     },
+     {
+      "name": "마르게리따",
+      "price": null
+     },
+     {
+      "name": "루꼴라",
+      "price": null
+     },
+     {
+      "name": "트러플풍기",
+      "price": null
+     },
+     {
+      "name": "루꼴라프로슈토",
+      "price": null
+     },
+     {
+      "name": "콰트로치즈",
+      "price": null
+     },
+     {
+      "name": "리코타",
+      "price": null
+     },
+     {
+      "name": "구운채소샐러드",
+      "price": null
+     },
+     {
+      "name": "샐러드",
+      "price": null
+     },
+     {
+      "name": "리코타치즈",
+      "price": null
+     },
+     {
+      "name": "부채살스테이크",
+      "price": null
+     },
+     {
+      "name": "뽀모도로파스타",
+      "price": null
+     },
+     {
+      "name": "수비드부채살스테이크",
+      "price": null
+     },
+     {
+      "name": "스테이크",
+      "price": null
+     },
+     {
+      "name": "트러플감자",
+      "price": null
+     },
+     {
+      "name": "토마토주스",
+      "price": null
+     },
+     {
+      "name": "스튜",
+      "price": null
+     },
+     {
+      "name": "우동",
+      "price": null
+     },
+     {
+      "name": "계란탕",
+      "price": null
+     },
+     {
+      "name": "새우",
+      "price": null
+     },
+     {
+      "name": "치즈",
+      "price": null
+     },
+     {
+      "name": "오뎅",
+      "price": null
+     },
+     {
+      "name": "해산물",
+      "price": null
+     },
+     {
+      "name": "메로",
+      "price": null
+     },
+     {
+      "name": "크림뇨끼",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1889338999",
+     "menus": "https://place.map.kakao.com/1889338999"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션은 백현동 주민이 고른 판교의 새 화덕피자집 라온식탁이고, 카카오맵 웹에 백현동 562(판교역로10번길 26)의 양식 라온식탁(네이버 이름은 라온식탁 판교점)이 영업 중이며 판교에는 다른 라온식탁이 없습니다(검색 API 에 없어 주소와 좌표는 카카오맵 웹 상세 값입니다)."
+  },
+  {
+   "wrong_place_id": 16930,
+   "shortcode": "CyIGincSOL8",
+   "media_id": 16597,
+   "correct": null,
+   "already_linked": null,
+   "reason": "캡션의 누데이크는 성수이로7길 26 1층 매장인데, 카카오 검색 API, 카카오맵 웹, 네이버 지역 검색 어디에도 성수이로7길 26 의 누데이크가 없고 카카오맵 웹에서 같은 주소에는 뉴에라캡코리아 성수점이 있어 문을 닫은 것으로 보입니다. 성수에 남은 누데이크는 잘못 붙은 뚝섬로 433 의 티 하우스뿐이라 옳은 가게를 정하지 않았습니다."
+  },
+  {
+   "wrong_place_id": 17105,
+   "shortcode": "DZrf2bLSq32",
+   "media_id": 16668,
+   "correct": null,
+   "already_linked": null,
+   "reason": "캡션의 이수 우미노식탁은 네이버 블로그로 확인한 사당로30길 158 2층(사당역과 이수역 사이) 매장인데, 카카오 검색 API, 카카오맵 웹, 네이버 지역 검색에 모두 없고 카카오에서 같은 주소에 2026년 11월 가오픈한 숙성회 술집 탄어(1810022889)가 들어서 있어 문을 닫았거나 바뀐 것으로 보여 정하지 않았습니다."
+  },
+  {
+   "wrong_place_id": 17413,
+   "shortcode": "DfR_bXzyhj1",
+   "media_id": 16818,
+   "correct": {
+    "kakao_place_id": "1513537160",
+    "name": "아토",
+    "address": "전남광주통합특별시 광산구 수완동 1660",
+    "road_address": "전남광주통합특별시 광산구 수완로52번길 24-2",
+    "latitude": 35.19002193225925,
+    "longitude": 126.82995426314835,
+    "category": "음식점 > 일식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "사시미 (중)",
+      "price": 33000
+     },
+     {
+      "name": "스시",
+      "price": 25000
+     },
+     {
+      "name": "사시미 (대)",
+      "price": 50000
+     },
+     {
+      "name": "단품스시",
+      "price": null
+     },
+     {
+      "name": "카이센동",
+      "price": 25000
+     },
+     {
+      "name": "계절튀김",
+      "price": 15000
+     },
+     {
+      "name": "새우튀김",
+      "price": 15000
+     },
+     {
+      "name": "돈까스",
+      "price": 18000
+     },
+     {
+      "name": "메로구이",
+      "price": 22000
+     },
+     {
+      "name": "우동",
+      "price": 15000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1513537160",
+     "menus": "https://place.map.kakao.com/1513537160"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션은 수완지구 초밥집 아토(#아토스시)이고, 카카오맵 웹에 수완동 1660(수완로52번길 24-2)의 일식 아토가 사시미, 스시, 카이센동 메뉴로 영업 중이며 광산구에 다른 아토 음식점이 없습니다(검색 API 에 없어 주소와 좌표는 카카오맵 웹 상세 값입니다)."
+  },
+  {
+   "wrong_place_id": 17466,
+   "shortcode": "DfWm0fnkwOP",
+   "media_id": 16862,
+   "correct": {
+    "kakao_place_id": "220597413",
+    "name": "몽탄",
+    "address": "서울 용산구 한강로1가 251-1",
+    "road_address": "서울 용산구 백범로99길 50",
+    "latitude": 37.53599611679934,
+    "longitude": 126.97224578759753,
+    "category": "음식점 > 한식 > 육류,고기",
+    "telephone": "02-794-8592",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "우대갈비(280g)",
+      "price": 37000
+     },
+     {
+      "name": "짚불항정살(150g)",
+      "price": 18000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/220597413",
+     "menus": "https://place.map.kakao.com/220597413"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션 순위 목록의 ➌ 칸이 몽탄이고 게시물이 서울 맛집 모음이라, 카카오에서 서울에 하나뿐인 몽탄(용산구 백범로99길 50)으로 정했으며 다른 몽탄 음식점은 제주 지점 두 곳뿐입니다."
+  },
+  {
+   "wrong_place_id": 17693,
+   "shortcode": "DcpX7SAytwm",
+   "media_id": 16984,
+   "correct": {
+    "kakao_place_id": "1175785970",
+    "name": "사계",
+    "address": "서울 용산구 한강로1가 245-5",
+    "road_address": "서울 용산구 한강대로 158",
+    "latitude": 37.53296145148279,
+    "longitude": 126.97184639881826,
+    "category": "음식점 > 술집",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "시사모구이",
+      "price": null
+     },
+     {
+      "name": "치즈감자전",
+      "price": null
+     },
+     {
+      "name": "오징어통찜",
+      "price": null
+     },
+     {
+      "name": "꼬불이오뎅",
+      "price": null
+     },
+     {
+      "name": "야채봉오뎅",
+      "price": null
+     },
+     {
+      "name": "해물오뎅",
+      "price": null
+     },
+     {
+      "name": "땡초오뎅",
+      "price": null
+     },
+     {
+      "name": "해물찜",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1175785970",
+     "menus": "https://place.map.kakao.com/1175785970"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션의 사계 주소가 한강대로 158 1층이고, 카카오맵 웹에 같은 주소의 술집 사계가 오뎅 메뉴로 영업 중입니다(검색 API 에 없어 주소와 좌표는 카카오맵 웹 상세 값입니다)."
+  },
+  {
+   "wrong_place_id": 16839,
+   "shortcode": "Da-cXW8BegI",
+   "media_id": 16987,
+   "correct": {
+    "kakao_place_id": "1073426061",
+    "name": "죠죠 용산점",
+    "address": "서울 용산구 한강로2가 249-1",
+    "road_address": "서울 용산구 한강대로 135",
+    "latitude": 37.531606755098466,
+    "longitude": 126.9698545597837,
+    "category": "음식점 > 일식",
+    "telephone": "070-7537-3140",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "죠죠 오코노미야끼",
+      "price": 17000
+     },
+     {
+      "name": "시그니처SET (2인)",
+      "price": 39000
+     },
+     {
+      "name": "카라이 야끼소바",
+      "price": 14000
+     },
+     {
+      "name": "몬자야끼 2인",
+      "price": 39500
+     },
+     {
+      "name": "카이센 오코노미야끼",
+      "price": 15000
+     },
+     {
+      "name": "죠죠 야끼소바",
+      "price": 14000
+     },
+     {
+      "name": "돈페이야끼",
+      "price": 9000
+     },
+     {
+      "name": "폭포테이토",
+      "price": 7000
+     },
+     {
+      "name": "버터새우구이",
+      "price": 15000
+     },
+     {
+      "name": "명란교자",
+      "price": 8000
+     },
+     {
+      "name": "시오 야끼소바",
+      "price": 14000
+     },
+     {
+      "name": "시그니처 3인",
+      "price": 52000
+     },
+     {
+      "name": "라이스 2인",
+      "price": 36000
+     },
+     {
+      "name": "베이직 야끼소바",
+      "price": 10000
+     },
+     {
+      "name": "철판 해물구이",
+      "price": 16000
+     },
+     {
+      "name": "야끼 볶음밥",
+      "price": 12000
+     },
+     {
+      "name": "시오 볶음밥",
+      "price": 12000
+     },
+     {
+      "name": "명란 몬자야끼",
+      "price": 19500
+     },
+     {
+      "name": "먹물 몬자야끼",
+      "price": 19500
+     },
+     {
+      "name": "부타 (돼지) 치즈 오코노미야끼",
+      "price": 15000
+     },
+     {
+      "name": "카라시 돈페이야끼",
+      "price": 10000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1073426061",
+     "menus": "https://place.map.kakao.com/1073426061"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션은 신용산 맛집 목록에서 죠죠를 용산의 오꼬노미야끼 맛집으로 소개했고, 카카오에서 용산구의 죠죠는 신용산역 4호선 1번 출구에서 약 200m 떨어진 한강대로 135 의 용산점 하나뿐이며 영업 중입니다."
+  }
+ ]
+}
