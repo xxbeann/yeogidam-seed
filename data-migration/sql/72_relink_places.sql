@@ -14,6 +14,10 @@
 --   merge: 옳은 장소를 이미 보관했으면 연결을 있던 보관으로 옮기고, 잘못 붙은 장소 보관은 남은 연결이 없을 때만 지운다.
 --   drop: 옳은 장소를 못 찾았거나 이미 붙어 있으면 70, 71과 같은 규칙으로 연결과 보관을 뺀다.
 -- - 장소가 하나도 남지 않는 성공 게시물과 그 성공 공유는 실패(PLACE_NOT_MATCHED)로 바꾼다. 장소 행(places)은 지우지 않는다.
+-- - 새로 붙이기(ADD_ROWS, 2026-11-10 정콩 결정으로 서촌과 성수 게시물에 소개한 가게를 붙인다): 게시물의 기존 연결을 이번에 모두
+--   빼는 게시물에만 붙이고, 칸 순서(ord)대로 넣어 id 순서가 칸 순서가 된다. 장소가 운영에 없으면 바꾸기와 같이 넣고, 지우지 않은
+--   성공 공유의 회원마다 보관(없을 때만, 시각은 그 회원의 마지막 공유)과 공유 연결을 batch(26)처럼 만든다. 붙이는 게시물은 실패로
+--   바꾸지 않는다.
 -- 확인이 끝나기 전에는 쓰지 않고, 쓰기는 트랜잭션 하나다. 바꾸거나 지우거나 넣은 행은 작업용 DB의 mg_fix_backup에 원래 값(JSON)을
 -- 남긴다. 작업 표(rl_*)는 작업용 DB의 보통 표라 한 쿼리에서 여러 번 읽을 수 있고, 끝에서 지운다.
 
@@ -22,7 +26,7 @@ SET time_zone = '+00:00';
 SET SESSION sql_mode = 'STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION';
 USE {{STAGE}};
 
-DROP TABLE IF EXISTS rl_input, rl_target, rl_saved, rl_links, rl_empty, rl_del;
+DROP TABLE IF EXISTS rl_input, rl_target, rl_saved, rl_links, rl_empty, rl_del, rl_add, rl_add_need;
 CREATE TABLE rl_input
 (
     shortcode              VARCHAR(64)  NOT NULL,
@@ -67,12 +71,48 @@ SET t.action = IF(t.correct_kakao_place_id IS NULL
                       OR EXISTS (SELECT 1 FROM {{TARGET}}.media_places mp WHERE mp.media_id = t.media_id AND mp.place_id = t.correct_place_id),
                   'drop', 'replace');
 
+-- 새로 붙일 칸: 게시물과 장소를 찾고, 운영에 없는 장소는 place_new로 표시한다.
+CREATE TABLE rl_add
+(
+    shortcode        VARCHAR(64)     NOT NULL,
+    ord              INT             NOT NULL,
+    kakao_place_id   VARCHAR(64)     NOT NULL,
+    name             VARCHAR(255)    NOT NULL,
+    category         VARCHAR(100),
+    land_lot_address VARCHAR(255)    NOT NULL,
+    road_address     VARCHAR(255),
+    latitude         DECIMAL(13, 10) NOT NULL,
+    longitude        DECIMAL(13, 10) NOT NULL,
+    telephone        VARCHAR(30),
+    opening_hours    JSON,
+    menus            JSON,
+    media_id         BIGINT,
+    place_id         BIGINT,
+    place_new        TINYINT         NOT NULL DEFAULT 0,
+    PRIMARY KEY (shortcode, ord),
+    UNIQUE KEY uk_rl_add_place (shortcode, kakao_place_id)
+);
+{{ADD_ROWS}}
+UPDATE rl_add a JOIN {{TARGET}}.media m ON m.media_shortcode = a.shortcode SET a.media_id = m.id;
+UPDATE rl_add a JOIN {{TARGET}}.places c ON c.kakao_place_id = a.kakao_place_id SET a.place_id = c.id;
+UPDATE rl_add SET place_new = (place_id IS NULL);
+CREATE TABLE rl_add_need
+(
+    member_id     BIGINT      NOT NULL,
+    place_id      BIGINT      NOT NULL,
+    ord           INT         NOT NULL,
+    last_saved_at DATETIME(6) NOT NULL,
+    existed       TINYINT     NOT NULL,
+    PRIMARY KEY (member_id, place_id)
+);
+
 CREATE TABLE rl_empty (media_id BIGINT NOT NULL PRIMARY KEY);
 INSERT INTO rl_empty (media_id)
 SELECT DISTINCT t.media_id
 FROM rl_target t
 WHERE NOT EXISTS (SELECT 1 FROM {{TARGET}}.media_places mp
-                  WHERE mp.media_id = t.media_id AND mp.id NOT IN (SELECT d.mp_id FROM rl_target d WHERE d.action = 'drop'));
+                  WHERE mp.media_id = t.media_id AND mp.id NOT IN (SELECT d.mp_id FROM rl_target d WHERE d.action = 'drop'))
+  AND NOT EXISTS (SELECT 1 FROM rl_add a WHERE a.media_id = t.media_id);
 
 -- other_live는 같은 잘못 붙은 장소를 같은 옳은 장소로 바꾸는(또는 같이 빼는) 다른 게시물의 공유는 세지 않는다. 그런 공유만 있으면
 -- 한 보관 행을 한 번 바꾸면 되기 때문이다.
@@ -157,6 +197,14 @@ SELECT IF(NOT EXISTS (SELECT 1 FROM rl_empty e JOIN {{TARGET}}.media x ON x.id =
           (SELECT 'stop' UNION SELECT 'seeded media would lose all places')) AS assert_not_seeded;
 SELECT IF(NOT EXISTS (SELECT 1 FROM rl_saved WHERE rule <> 'update' AND folder_links > 0), 'ok',
           (SELECT 'stop' UNION SELECT 'folder links would be lost')) AS assert_folders;
+-- 붙이는 게시물은 운영에 있는 앱 추출 성공 게시물이고 추출 중인 공유가 없어야 하며, 기존 연결은 이번에 모두 빠져야 한다(칸 순서).
+SELECT IF(NOT EXISTS (SELECT 1 FROM rl_add a LEFT JOIN {{TARGET}}.media x ON x.id = a.media_id
+                      WHERE x.id IS NULL OR x.extraction_status <> 'SUCCEEDED' OR x.source_type <> 'EXTRACTED'
+                         OR EXISTS (SELECT 1 FROM {{TARGET}}.shared_media s WHERE s.media_id = x.id AND s.extraction_status = 'EXTRACTING')),
+          'ok', (SELECT 'stop' UNION SELECT 'add media missing or not extracted')) AS assert_add_media;
+SELECT IF(NOT EXISTS (SELECT 1 FROM rl_add a JOIN {{TARGET}}.media_places mp ON mp.media_id = a.media_id
+                      WHERE mp.id NOT IN (SELECT d.mp_id FROM rl_target d WHERE d.action = 'drop')), 'ok',
+          (SELECT 'stop' UNION SELECT 'add media keeps other links')) AS assert_add_order;
 
 -- 미리 보기: 짝마다 할 일과, 보관함 규칙마다 바뀌는 보관 수
 SELECT x.media_shortcode AS shortcode, t.wrong_place_id, LEFT(w.name, 16) AS wrong_name, t.action,
@@ -174,6 +222,11 @@ FROM rl_target GROUP BY action, correct_new ORDER BY action, correct_new;
 SELECT rule, COUNT(*) AS saved_rows, COUNT(DISTINCT member_id) AS members, SUM(other_deleted) AS other_deleted_links,
        SUM(folder_links) AS folder_links
 FROM rl_saved GROUP BY rule ORDER BY rule;
+SELECT a.shortcode, COUNT(*) AS adds, SUM(a.place_new) AS new_places,
+       (SELECT COUNT(*) FROM {{TARGET}}.media_places mp WHERE mp.media_id = a.media_id) AS places_now,
+       (SELECT COUNT(*) FROM {{TARGET}}.shared_media s
+        WHERE s.media_id = a.media_id AND s.extraction_status = 'SUCCEEDED' AND s.deleted_at IS NULL) AS live_shares
+FROM rl_add a GROUP BY a.shortcode, a.media_id ORDER BY a.shortcode;
 SELECT (SELECT COUNT(*) FROM rl_links) AS links_to_move_or_drop,
        (SELECT COUNT(*) FROM rl_empty) AS media_to_failed,
        (SELECT COUNT(*) FROM {{TARGET}}.shared_media s JOIN rl_empty e ON e.media_id = s.media_id
@@ -195,8 +248,10 @@ SELECT IF(@fix IS NOT NULL AND NOT EXISTS (SELECT 1 FROM mg_fix_backup WHERE fix
 
 START TRANSACTION;
 -- 고치는 동안 Spring이 같은 게시물과 공유를 바꾸지 못하게 행을 잠근다.
-SELECT COUNT(*) INTO @locked_media FROM {{TARGET}}.media WHERE id IN (SELECT media_id FROM rl_target) FOR UPDATE;
-SELECT COUNT(*) INTO @locked_shares FROM {{TARGET}}.shared_media WHERE media_id IN (SELECT media_id FROM rl_target) FOR UPDATE;
+SELECT COUNT(*) INTO @locked_media FROM {{TARGET}}.media
+WHERE id IN (SELECT media_id FROM rl_target UNION SELECT media_id FROM rl_add) FOR UPDATE;
+SELECT COUNT(*) INTO @locked_shares FROM {{TARGET}}.shared_media
+WHERE media_id IN (SELECT media_id FROM rl_target UNION SELECT media_id FROM rl_add) FOR UPDATE;
 
 -- ==== apply ====
 -- 1. 옳은 장소: 운영에 없으면 넣고, 있으면 비어 있는 영업시간과 메뉴만 채운다. 여러 게시물이 같은 새 장소로 가면 한 번만 넣고,
@@ -233,6 +288,32 @@ JOIN rl_target t ON t.correct_place_id = c.id AND t.action = 'replace' AND t.cor
 JOIN {{TARGET}}.media x ON x.id = t.media_id
 JOIN rl_input i ON i.shortcode = x.media_shortcode AND i.wrong_place_id = t.wrong_place_id
 SET c.opening_hours = COALESCE(c.opening_hours, i.opening_hours), c.menus = COALESCE(c.menus, i.menus);
+-- 붙일 장소도 운영에 없으면 넣고(사진은 그 게시물 표지), 있으면 비어 있는 영업시간과 메뉴만 채운다.
+INSERT INTO {{TARGET}}.places (kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude,
+                               kakao_place_url, telephone, thumbnail_key, thumbnail_source, opening_hours, menus, created_at)
+SELECT a.kakao_place_id, a.name, a.category, a.land_lot_address, a.road_address, a.latitude, a.longitude,
+       CONCAT('https://place.map.kakao.com/', a.kakao_place_id), a.telephone, x.thumbnail_key,
+       IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'), a.opening_hours, a.menus, CURRENT_TIMESTAMP(6)
+FROM (SELECT kakao_place_id, MIN(media_id) AS media_id FROM rl_add WHERE place_new = 1 GROUP BY kakao_place_id) f
+JOIN rl_add a ON a.kakao_place_id = f.kakao_place_id AND a.media_id = f.media_id
+JOIN {{TARGET}}.media x ON x.id = a.media_id
+WHERE NOT EXISTS (SELECT 1 FROM {{TARGET}}.places c WHERE c.kakao_place_id = a.kakao_place_id)
+ORDER BY a.media_id, a.ord;
+UPDATE rl_add a JOIN {{TARGET}}.places c ON c.kakao_place_id = a.kakao_place_id SET a.place_id = c.id WHERE a.place_new = 1;
+INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
+SELECT @fix, 'places', c.id, 'insert', JSON_OBJECT('id', c.id, 'kakao_place_id', c.kakao_place_id)
+FROM {{TARGET}}.places c
+WHERE c.kakao_place_id IN (SELECT kakao_place_id FROM rl_add WHERE place_new = 1)
+  AND c.kakao_place_id NOT IN (SELECT correct_kakao_place_id FROM rl_target WHERE action = 'replace' AND correct_new = 1);
+INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
+SELECT @fix, 'places', c.id, 'update', JSON_OBJECT('opening_hours', c.opening_hours, 'menus', c.menus)
+FROM {{TARGET}}.places c
+WHERE EXISTS (SELECT 1 FROM rl_add a
+              WHERE a.place_id = c.id AND a.place_new = 0
+                AND ((c.opening_hours IS NULL AND a.opening_hours IS NOT NULL) OR (c.menus IS NULL AND a.menus IS NOT NULL)));
+UPDATE {{TARGET}}.places c
+JOIN rl_add a ON a.place_id = c.id AND a.place_new = 0
+SET c.opening_hours = COALESCE(c.opening_hours, a.opening_hours), c.menus = COALESCE(c.menus, a.menus);
 
 -- 2. 게시물의 장소: 바꿀 행은 place_id만 바꿔 순서를 지키고, 뺄 행은 지운다.
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
@@ -242,6 +323,12 @@ FROM {{TARGET}}.media_places mp JOIN rl_target t ON t.mp_id = mp.id;
 UPDATE {{TARGET}}.media_places mp JOIN rl_target t ON t.mp_id = mp.id AND t.action = 'replace'
 SET mp.place_id = t.correct_place_id;
 DELETE mp FROM {{TARGET}}.media_places mp JOIN rl_target t ON t.mp_id = mp.id AND t.action = 'drop';
+-- 붙이기는 뺄 행을 지운 뒤 칸 순서대로 넣는다(앱은 게시물의 장소를 id 순서로 보여 준다).
+INSERT INTO {{TARGET}}.media_places (media_id, place_id)
+SELECT a.media_id, a.place_id FROM rl_add a ORDER BY a.media_id, a.ord;
+INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
+SELECT @fix, 'media_places', mp.id, 'insert', JSON_OBJECT('id', mp.id, 'media_id', mp.media_id, 'place_id', mp.place_id)
+FROM {{TARGET}}.media_places mp JOIN rl_add a ON a.media_id = mp.media_id AND a.place_id = mp.place_id;
 
 -- 3. 보관: update는 보관 행의 장소를 바꾸고, new는 옳은 장소를 새로 보관한다.
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
@@ -301,6 +388,37 @@ SELECT @fix, 'saved_places', sp.id, 'delete',
 FROM {{TARGET}}.saved_places sp JOIN rl_del d ON d.saved_id = sp.id;
 DELETE sp FROM {{TARGET}}.saved_places sp JOIN rl_del d ON d.saved_id = sp.id;
 
+-- 5-1. 붙인 장소: 지우지 않은 성공 공유의 회원마다 장소마다 보관 하나(없을 때만), 공유마다 연결을 batch(26)처럼 만든다.
+INSERT INTO rl_add_need (member_id, place_id, ord, last_saved_at, existed)
+SELECT s.member_id, a.place_id, MIN(a.ord), MAX(s.created_at),
+       EXISTS (SELECT 1 FROM {{TARGET}}.saved_places x WHERE x.member_id = s.member_id AND x.place_id = a.place_id)
+FROM rl_add a
+JOIN {{TARGET}}.shared_media s ON s.media_id = a.media_id AND s.extraction_status = 'SUCCEEDED' AND s.deleted_at IS NULL
+GROUP BY s.member_id, a.place_id;
+INSERT INTO {{TARGET}}.saved_places (member_id, place_id, last_saved_at)
+SELECT n.member_id, n.place_id, n.last_saved_at
+FROM rl_add_need n
+WHERE n.existed = 0
+ORDER BY n.last_saved_at, n.member_id, n.ord;
+INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
+SELECT @fix, 'saved_places', x.id, 'insert', JSON_OBJECT('id', x.id, 'member_id', x.member_id, 'place_id', x.place_id)
+FROM {{TARGET}}.saved_places x JOIN rl_add_need n ON n.member_id = x.member_id AND n.place_id = x.place_id AND n.existed = 0;
+SET @add_link_before = (SELECT COALESCE(MAX(id), 0) FROM {{TARGET}}.shared_media_saved_places);
+INSERT INTO {{TARGET}}.shared_media_saved_places (saved_place_id, shared_media_id, created_at)
+SELECT sp.id, s.id, s.created_at
+FROM rl_add a
+JOIN {{TARGET}}.shared_media s ON s.media_id = a.media_id AND s.extraction_status = 'SUCCEEDED' AND s.deleted_at IS NULL
+JOIN {{TARGET}}.saved_places sp ON sp.member_id = s.member_id AND sp.place_id = a.place_id
+WHERE NOT EXISTS (SELECT 1 FROM {{TARGET}}.shared_media_saved_places l WHERE l.saved_place_id = sp.id AND l.shared_media_id = s.id)
+ORDER BY s.created_at, s.id, a.ord;
+INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
+SELECT @fix, 'shared_media_saved_places', l.id, 'insert', JSON_OBJECT('id', l.id, 'saved_place_id', l.saved_place_id, 'shared_media_id', l.shared_media_id)
+FROM {{TARGET}}.shared_media_saved_places l
+JOIN {{TARGET}}.shared_media s ON s.id = l.shared_media_id
+JOIN {{TARGET}}.saved_places sp ON sp.id = l.saved_place_id
+JOIN rl_add a ON a.media_id = s.media_id AND a.place_id = sp.place_id
+WHERE l.id > @add_link_before;
+
 -- 6. 장소가 하나도 남지 않는 성공 게시물과 그 성공 공유를 실패로 바꾼다.
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
 SELECT @fix, 'media', x.id, 'update',
@@ -338,10 +456,28 @@ SELECT t.action, COUNT(*) AS pairs,
        SUM(x.extraction_status = 'FAILED') AS media_failed
 FROM rl_target t JOIN {{TARGET}}.media x ON x.id = t.media_id
 GROUP BY t.action ORDER BY t.action;
+-- 붙이기: 게시물마다 붙인 칸 수와 지금 장소 수(같아야 한다), 칸 순서와 id 순서가 어긋난 짝(0), 보관이나 연결이 빠진 공유와 장소 짝(0)
+SELECT a.shortcode, COUNT(*) AS adds,
+       SUM(EXISTS (SELECT 1 FROM {{TARGET}}.media_places mp WHERE mp.media_id = a.media_id AND mp.place_id = a.place_id)) AS linked,
+       (SELECT COUNT(*) FROM {{TARGET}}.media_places mp WHERE mp.media_id = a.media_id) AS places_now,
+       (SELECT x.extraction_status FROM {{TARGET}}.media x WHERE x.id = a.media_id) AS media_status
+FROM rl_add a GROUP BY a.shortcode, a.media_id ORDER BY a.shortcode;
+SELECT (SELECT COUNT(*)
+        FROM rl_add a
+        JOIN rl_add b ON b.media_id = a.media_id AND b.ord > a.ord
+        JOIN {{TARGET}}.media_places ma ON ma.media_id = a.media_id AND ma.place_id = a.place_id
+        JOIN {{TARGET}}.media_places mb ON mb.media_id = b.media_id AND mb.place_id = b.place_id
+        WHERE mb.id < ma.id) AS adds_out_of_order,
+       (SELECT COUNT(*)
+        FROM rl_add a
+        JOIN {{TARGET}}.shared_media s ON s.media_id = a.media_id AND s.extraction_status = 'SUCCEEDED' AND s.deleted_at IS NULL
+        WHERE NOT EXISTS (SELECT 1 FROM {{TARGET}}.saved_places sp
+                          JOIN {{TARGET}}.shared_media_saved_places l ON l.saved_place_id = sp.id AND l.shared_media_id = s.id
+                          WHERE sp.member_id = s.member_id AND sp.place_id = a.place_id)) AS add_links_missing;
 -- 이 게시물의 지우지 않은 공유마다 잘못 붙은 장소 보관과 아직 이어진 연결(0이어야 한다)
 SELECT COUNT(*) AS wrong_links_left
 FROM rl_target t
 JOIN {{TARGET}}.shared_media s ON s.media_id = t.media_id AND s.deleted_at IS NULL
 JOIN {{TARGET}}.shared_media_saved_places l ON l.shared_media_id = s.id
 JOIN {{TARGET}}.saved_places sp ON sp.id = l.saved_place_id AND sp.place_id = t.wrong_place_id;
-DROP TABLE IF EXISTS rl_input, rl_target, rl_saved, rl_links, rl_empty, rl_del;
+DROP TABLE IF EXISTS rl_input, rl_target, rl_saved, rl_links, rl_empty, rl_del, rl_add, rl_add_need;

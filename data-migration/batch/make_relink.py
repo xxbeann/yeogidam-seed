@@ -5,6 +5,8 @@
   python3 batch/make_relink.py --file <파일> --fix relink_test --rehearsal   # 로컬 리허설 DB(ydm-rehearsal)에 돌린다
 
 결과는 work/batch/<fix>/batch.sql, preflight.sql(확인과 미리 보기, 작업용 DB의 rl_* 표만 씀), batch.b64(gzip과 base64 한 줄)이다.
+파일에 adds(줄마다 shortcode, order, place)가 있으면 기존 연결을 모두 빼는 게시물에 그 칸 순서대로 장소를 새로 붙인다(2026-11-10).
+place가 null인 칸은 넘긴다.
 바꾸거나 지운 행의 원래 값은 작업용 DB의 mg_fix_backup(fix = --fix)에 남는다. 옳은 장소의 영업시간과 메뉴는 make_batch.py와 같은
 #610 표기 검사(info_json)를 다시 거친다.
 """
@@ -55,6 +57,25 @@ def relink_row(item):
             text_or_none(pick(correct, "telephone", "phone"), 30), hours, menus)
 
 
+def add_row(item):
+    shortcode, order, place = pick(item, "shortcode"), pick(item, "order", "ord"), pick(item, "place")
+    if place is None:
+        return None
+    if not isinstance(shortcode, str) or type(order) is not int or order < 1:
+        raise SystemExit(f"붙이기에는 shortcode와 1 이상의 order가 필요합니다: {shortcode} {order}")
+    kakao_id = str(pick(place, "kakao_place_id", "kakaoPlaceId"))
+    name = text_or_none(pick(place, "name"))
+    road = text_or_none(pick(place, "road_address", "roadAddress"))
+    land = text_or_none(pick(place, "address", "land_lot_address", "landLotAddress")) or road
+    lat, lng = pick(place, "latitude", "y"), pick(place, "longitude", "x")
+    if not kakao_id.isdigit() or name is None or land is None or lat is None or lng is None:
+        raise SystemExit(f"{shortcode} {order}칸: 붙일 장소의 카카오 ID, 이름, 주소, 좌표가 필요합니다.")
+    hours, menus = info_json({"kakao_place_id": kakao_id, "name": name,
+                              "opening_hours": pick(place, "opening_hours", "openingHours"), "menus": pick(place, "menus")})
+    return (shortcode, order, kakao_id, name, text_or_none(pick(place, "category", "category_name"), 100), land, road,
+            f"{float(lat):.10f}", f"{float(lng):.10f}", text_or_none(pick(place, "telephone", "phone"), 30), hours, menus)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--file", required=True, help="seed-data가 만든 옳은 장소 파일(JSON, items 목록이나 목록 자체)")
@@ -69,18 +90,31 @@ def main():
     rows = [relink_row(item) for item in items]
     if not rows:
         raise SystemExit("바꿀 짝이 없습니다.")
+    add_items = [] if isinstance(data, list) else (data.get("adds") or [])
+    adds = [row for row in (add_row(item) for item in add_items) if row is not None]
+    for index in ((0, 1), (0, 2)):
+        keys = [tuple(row[i] for i in index) for row in adds]
+        if len(keys) != len(set(keys)):
+            raise SystemExit(f"붙이기에 같은 게시물의 같은 칸이나 같은 장소가 두 번 있습니다: {index}")
     part = sections()
 
     def fill(text):
         return text.replace("{{TARGET}}", args.target).replace("{{STAGE}}", args.stage)
 
-    values = ",\n".join("(" + ", ".join(quote(v) for v in row) + ")" for row in rows)
+    def values(table):
+        return ",\n".join("(" + ", ".join(quote(v) for v in row) + ")" for row in table)
+
+    add_sql = ("INSERT INTO rl_add (shortcode, ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, "
+               "longitude, telephone, opening_hours, menus)\nVALUES\n" + values(adds) + ";") if adds else ""
     head = (f"SET NAMES utf8mb4 COLLATE {COLLATION};\n"
             f"SET @fix = {quote(args.fix)};\n"
-            + fill(part["head"]).replace("{{RELINK_ROWS}}", values))
+            + fill(part["head"]).replace("{{RELINK_ROWS}}", values(rows)).replace("{{ADD_ROWS}}", add_sql))
     sql = head + fill(part["begin"]) + fill(part["apply"]) + fill(part["tail"])
     found = sum(1 for r in rows if r[2] is not None)
     print(f"연결 바꾸기: 짝 {len(rows)}개(옳은 장소를 찾은 짝 {found}, 못 찾은 짝 {len(rows) - found}), fix {args.fix}")
+    if add_items:
+        print(f"새로 붙이기: 칸 {len(adds)}개(장소가 없어 넘긴 칸 {len(add_items) - len(adds)}개), "
+              f"게시물 {len({row[0] for row in adds})}개")
 
     if args.rehearsal:
         cnf = os.path.join(ROOT, "work", "rehearsal", "client.cnf")
