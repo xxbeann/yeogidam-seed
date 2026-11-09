@@ -1,7 +1,7 @@
 """운영 RDS 에 실패로 남은 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 한 문서로 모은다 → zones/_review/FAILED_POSTS.md
 입력: zones/_review/rds_failed.tsv(운영 RDS 의 실패 게시물 조회 결과 중 media_id, shortcode, failure_reason 세 칸, 사용자가 조회해 붙인 값)
 이유는 seed 파일에서 찾는다: zones/_usershare/excluded.json(2026-10-16), zones/_rdsfailed/excluded.json(2026-10-26 부터 회차마다 round 칸이 있다, 같은 게시물이면 이쪽이 이긴다),
-zones/_userpartial/seed_data.json 에서 장소를 모두 뺀 게시물(removed_place_ids, 2026-10-26), zones/_placeinfo/wrong_links_*.json 에서 옳은 가게를 찾지 못해 연결을 뺀 게시물(2026-11-09, 장소가 남지 않아 운영에서 실패로 바뀐 게시물만 rds_failed.tsv 에 들어간다). 이유가 흐린 게시물은 zones/_review/failed_posts_notes.json 에 덧붙인다.
+zones/_userpartial/seed_data.json 에서 장소를 모두 뺀 게시물(removed_place_ids, 2026-10-26), zones/_placeinfo 와 zones/_linkaudit 의 wrong_links_*.json 에서 옳은 가게를 찾지 못해 연결을 뺀 게시물(2026-11-09, 장소가 남지 않아 운영에서 실패로 바뀐 게시물만 rds_failed.tsv 에 들어간다). 이유가 흐린 게시물은 zones/_review/failed_posts_notes.json 에 덧붙인다.
 이유가 없는 게시물은 "아직 보지 않음"으로 따로 적는다. FAILED_POSTS.md 의 "새로 생긴 실패만 보기" 조회문은 failed_posts_checked.json 의 시각 뒤에 공유가 들어온
 실패 게시물만 보여 준다. 결과가 나오면 맨 아래 조회문으로 rds_failed.tsv 를 바꾸고 checked_until 을 옮긴 뒤 다시 돌린다.
 사용 (seed/ 에서): python3 scripts/failed_posts.py
@@ -32,10 +32,11 @@ for r in json.load(open(ZONES / "_userpartial" / "seed_data.json"))["reels"]:
         lead = "해외 게시물인데 " if gone and all(d.get("reason_code") == "overseas" for d in gone) else ""
         why[r["shortcode"]] = (f"{lead}1.1.x 앱이 붙인 국내 가게({names})를 사용자 결정으로 빼서 장소가 남지 않음", [], "_userpartial 10-26")
 
-for f in sorted((ZONES / "_placeinfo").glob("wrong_links_*.json")):   # 잘못 붙은 연결을 옳은 가게로 바꾸다 못 찾아 뺀 게시물(2026-11-09)
+for f in sorted([*(ZONES / "_placeinfo").glob("wrong_links_*.json"), *(ZONES / "_linkaudit").glob("wrong_links_*.json")]):   # 잘못 붙은 연결을 옳은 가게로 바꾸다 못 찾아 뺀 게시물(2026-11-09)
     for x in json.load(open(f))["items"]:
         if x.get("correct") is None and not x.get("already_linked") and x["shortcode"] not in why:
-            why[x["shortcode"]] = (x["reason"], ["closed"] if "문을 닫" in x["reason"] else [], f"_placeinfo {f.stem.split('_')[-1][4:6]}-{f.stem.split('_')[-1][6:8]}")
+            nr = ["closed"] if "문을 닫" in x["reason"] else (["not_on_kakao"] if re.search(r"카카오[^.]{0,30}(없|찾지 못)", x["reason"]) else [])
+            why[x["shortcode"]] = (x["reason"], nr, f"{f.parent.name} {f.stem.split('_')[-1][4:6]}-{f.stem.split('_')[-1][6:8]}")
 
 def category(text, nr):
     if "지워짐" in text: return "지워진 게시물"

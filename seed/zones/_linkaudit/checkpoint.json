@@ -1,0 +1,21 @@
+{
+ "snapshotUtc": "2026-11-09 11:52:47.618574",
+ "maxMediaPlacesId": 34822,
+ "lastShareUtc": "2026-11-09 11:48:24.248661",
+ "lastExtractedMediaUtc": "2026-11-09 11:48:24.231125",
+ "extractedSucceededMedia": 723,
+ "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결만 보면 된다(새로 뽑히거나 다시 추출된 연결).",
+ "auditedBy": "seed-data 2026-11-09",
+ "counts": {
+  "links": 2244,
+  "same": 1516,
+  "same_by_code": 1167,
+  "wrong": 65,
+  "wrong_with_correct": 42,
+  "wrong_already_linked": 4,
+  "wrong_no_correct": 19,
+  "branch_unclear": 29,
+  "not_in_caption": 627,
+  "overseas_683": 7
+ }
+}

@@ -7,7 +7,7 @@
 두고 다시 묻지 않는다(기본 /tmp/kakaomap_panel3, git 에 넣지 않는다).
 규칙은 페어 스킬 yeogidam-place-details 1~3번과 같다.
 - 영업시간: 「기본 영업시간」이 있으면 그것을, 없으면 이번 주 일정을 쓴다. 이번 주 「휴무일」은 날짜를 정한 예외가 아닐 때만 매주 쉬는 날로 보고,
-  휴무 안내의 「매주 ○요일」도 휴무로 적는다. 날짜를 정한 예외, 「매달 첫째」 같은 휴무, 공휴일, 라스트오더는 쓰지 않는다. 임시 휴업, 폐업, 이전,
+  휴무 안내(여러 칸에 나뉘어 오는 것을 모두 읽는다)의 「매주 ○요일」도 휴무로 적는다. 날짜를 정한 예외, 「매달 첫째」 같은 휴무, 공휴일, 라스트오더는 쓰지 않는다. 임시 휴업, 폐업, 이전,
   일정 변경 안내나 운영시간 설명(계절, 시설 일부)이 붙으면 비운다. 브레이크타임은 구간에서 빼고, 자정을 넘기면 여는 요일에 적으며(02:00 마감은
   closesAt 02:00), 24시간 영업은 00:00~24:00 이다. 구간이 겹치면 형식 오류로 비운다.
 - 메뉴: 글자로 등록된 메뉴만 카카오맵 순서대로 쓰고, 「변동가격」과 0원은 가격 null 이다. 사진과 리뷰는 보지 않는다.
@@ -70,7 +70,12 @@ def observe_hours(oh):
     for p in periods:
         m = DATED.search(p.get("period_title") or "")
         if m: dated.add(f"{int(m[2])}/{int(m[3])}")
-    off_info = (oh.get("all") or {}).get("all_days_off_info") or ""
+    off_texts = []   # 휴무 안내는 여러 칸에 나뉘어 온다(매달 둘째와 넷째 월요일 휴무 안내가 headline_addition.current_off_day_desc 에만 있던 곳이 있다, 2026-11-09)
+    for blk in ("headline_addition", "week_from_today", "all"):
+        for k in ("current_off_day_desc", "days_off_desc", "upcoming_off_days_desc", "all_days_off_info"):
+            v = (oh.get(blk) or {}).get(k)
+            if isinstance(v, str) and v.strip() and v.strip() not in off_texts: off_texts.append(v.strip())
+    off_info = ", ".join(off_texts)
     for m in re.finditer(r"(\d{1,2})/(\d{1,2})\(", off_info): dated.add(f"{int(m[1])}/{int(m[2])}")   # 「11/14(토)」처럼 날짜를 정한 휴무
     for m in re.finditer(r"(\d{1,2})/(\d{1,2})\([^)]*\)\s*~\s*(\d{1,2})/(\d{1,2})\(", off_info):   # 「11/11(수) ~ 11/14(토)」는 가운데 날짜까지
         year = datetime.date.today().year
