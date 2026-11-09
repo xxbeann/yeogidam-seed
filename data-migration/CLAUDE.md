@@ -101,3 +101,4 @@ data-migration은 운영 Supabase의 실사용자 데이터와 woowa-prototype �
 - 2026-11-09 정콩 결정으로 게시물에 잘못 붙은 장소를 옳은 장소로 바꾸는 `batch/make_relink.py`와 `sql/72_relink_places.sql`을 더했다(README 같은 절). 원래 값은 mg_fix_backup(fix 이름)에 남고, 운영에 넣기 전에는 확인 부분(preflight.sql)을 먼저 돌린다. `71_wrong_places_fix.sql`은 V3 폴더 담기를 백업하지 않아서, 72는 지울 보관에 폴더 담기가 있으면 멈춘다.
 - 2026-11-09 캠퍼스 밖에서는 `batch/make_ssm_bundle.py`로 고치기 묶음을 만들어 정콩이 Session Manager에서 `bash run.sh check`, `dump`, `apply` 순서로 돌린다(README 같은 절). 확인 결과를 받아 숫자를 맞춰 본 뒤에 덤프와 넣기를 말씀드린다. batch가 넣은 메뉴를 바로잡을 때는 `batch/make_menu_fix.py`와 `sql/28_fix_place_menus.sql`을 쓴다.
 - 2026-11-10 `batch/make_relink.py`가 seed 파일의 `adds`를 읽어 게시물에 장소를 새로 붙인다(README 같은 절). 기존 연결을 모두 빼는 게시물에만 붙고, 회원 보관과 연결은 batch처럼 만든다.
+- 2026-11-10 운영 고치기 묶음 fix_20261110을 정콩이 Session Manager로 넣었다(README 같은 절). 서버에 덤프 둘(`before-fix-20261109T151437Z.sql`, `stage-before-fix-20261109T151437Z.sql`)과 묶음 폴더 `fix_20261110/`이 있고, 덤프는 정콩이 지울 때까지 둔다.
