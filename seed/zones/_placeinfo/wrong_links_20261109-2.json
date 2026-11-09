@@ -1,0 +1,236 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-09T20:39:41+09:00",
+ "scope": "Da-cXW8BegI(신용산 맛집 목록)에서 11개 감사 중에 더 찾은 잘못 붙은 연결 2개(2026-11-09 정콩 결정으로 따로 바꿈)",
+ "rules": [
+  "correct 는 캡션이 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았으면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 이번 11개에는 없었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 빈 칸만 캡션으로 채우며(#610 형식), evidence 에 열마다 출처를 적었다."
+ ],
+ "items": [
+  {
+   "wrong_place_id": 17703,
+   "shortcode": "Da-cXW8BegI",
+   "media_id": 16987,
+   "correct": {
+    "kakao_place_id": "12642629",
+    "name": "용산삼계탕",
+    "address": "서울 용산구 한강로2가 84-1",
+    "road_address": "서울 용산구 한강대로48길 20",
+    "latitude": 37.5312746992909,
+    "longitude": 126.971521198797,
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리 > 삼계탕",
+    "telephone": "0502-5550-0181",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "한방삼계탕",
+      "price": 19000
+     },
+     {
+      "name": "들깨삼계탕",
+      "price": 19000
+     },
+     {
+      "name": "삼계탕",
+      "price": 18000
+     },
+     {
+      "name": "닭볶음탕",
+      "price": 39000
+     },
+     {
+      "name": "인삼주",
+      "price": 8000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/12642629",
+     "menus": "https://place.map.kakao.com/12642629"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션 목록 여섯째 칸 「용산삼계탕」(카카오맵 평점 4.7)에 앱이 육수당 신용산역점을 붙였다. 카카오 검색 API 는 이름이 같은 용산삼계탕을 한강대로48길 20(한강로2가, 신용산역 근처) 한 곳만 돌려주고, 카카오맵 웹 상세의 영업 상태가 영업 중이다."
+  },
+  {
+   "wrong_place_id": 17706,
+   "shortcode": "Da-cXW8BegI",
+   "media_id": 16987,
+   "correct": {
+    "kakao_place_id": "171581695",
+    "name": "용산막창",
+    "address": "서울 용산구 한강로1가 141-4",
+    "road_address": "서울 용산구 한강대로62나길 11",
+    "latitude": 37.5344054072744,
+    "longitude": 126.9742670852,
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "telephone": "02-6956-1259",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "돼지막창",
+      "price": 16000
+     },
+     {
+      "name": "벌집껍데기",
+      "price": 9000
+     },
+     {
+      "name": "돼지파막창",
+      "price": 18000
+     },
+     {
+      "name": "소막창",
+      "price": 20000
+     },
+     {
+      "name": "생삼겹살",
+      "price": 18000
+     },
+     {
+      "name": "소갈비살",
+      "price": 19000
+     },
+     {
+      "name": "항정살",
+      "price": 16000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/171581695",
+     "menus": "https://place.map.kakao.com/171581695"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션 목록 열셋째 칸 「용산막창 (삼각지역과 더 가까움)」에 앱이 용머리식육 신용산2호점을 붙였다. 카카오 검색 API 는 이름이 같은 용산막창을 서울에서 한강대로62나길 11(한강로1가, 삼각지역 근처) 한 곳만 돌려주고(나머지는 대구 달서구 용산동의 이름이 다른 가게), 카카오 메뉴에 캡션의 파막창(돼지파막창)이 있으며 카카오맵 웹 상세의 영업 상태가 영업 중이다."
+  }
+ ]
+}
