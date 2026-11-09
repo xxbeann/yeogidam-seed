@@ -10,12 +10,12 @@ work/batch/<고치기>/의 batch.sql과 preflight.sql을 모으고 batch/ssm_run
 import argparse
 import base64
 import datetime as dt
+import gzip
 import hashlib
 import html
 import io
 import os
 import tarfile
-import time
 
 from make_batch import ROOT
 
@@ -24,30 +24,39 @@ LINE = 76
 PART_CHARS = 12000  # 덩어리 하나에 붙여 넣는 base64 글자 수(넘으면 덩어리를 나눈다)
 
 
-def add(tar, path, data, mode):
+def add(tar, path, data, mode, mtime):
     info = tarfile.TarInfo(path)
-    info.size, info.mode, info.mtime = len(data), mode, int(time.time())
+    info.size, info.mode, info.mtime = len(data), mode, mtime
     tar.addfile(info, io.BytesIO(data))
 
 
 def build_tgz(name, fixes, target, stage):
-    files, sums = {}, []
+    files, sums, cuts = {}, [], []
     for fix in fixes:
         folder = os.path.join(ROOT, "work", "batch", fix)
-        for kind in ("batch", "preflight"):
-            data = open(os.path.join(folder, f"{kind}.sql"), "rb").read()
-            files[f"{kind}-{fix}.sql"] = data
+        batch = open(os.path.join(folder, "batch.sql"), "rb").read()
+        preflight = open(os.path.join(folder, "preflight.sql"), "rb").read()
+        files[f"batch-{fix}.sql"] = batch
+        # 확인 부분은 batch.sql 앞부분과 같아서 묶음에 다시 넣지 않고 서버에서 잘라 만든다(run.sh unpack).
+        if batch.startswith(preflight):
+            cuts.append(f"{fix} {len(preflight)}")
+        else:
+            files[f"preflight-{fix}.sql"] = preflight
+        for kind, data in (("batch", batch), ("preflight", preflight)):
             sums.append(f"{hashlib.sha256(data).hexdigest()}  {kind}-{fix}.sql")
+    files["PREFLIGHT"] = ("".join(f"{line}\n" for line in cuts)).encode("utf-8")
     run = open(RUN_TEMPLATE, encoding="utf-8").read()
     run = run.replace("__FIXES__", " ".join(fixes)).replace("__TARGET__", target).replace("__STAGE__", stage)
     files["run.sh"] = run.encode("utf-8")
     sums.append(f"{hashlib.sha256(files['run.sh']).hexdigest()}  run.sh")
     files["SHA256SUMS"] = ("\n".join(sums) + "\n").encode("utf-8")
+    # 같은 입력이면 같은 덩어리가 나오도록 파일 시각은 batch.sql 시각으로, gzip 머리 시각은 0으로 둔다.
+    mtime = int(max(os.path.getmtime(os.path.join(ROOT, "work", "batch", fix, "batch.sql")) for fix in fixes))
     buf = io.BytesIO()
-    with tarfile.open(fileobj=buf, mode="w:gz", compresslevel=9) as tar:
+    with tarfile.open(fileobj=buf, mode="w") as tar:
         for path, data in files.items():
-            add(tar, f"{name}/{path}", data, 0o700 if path == "run.sh" else 0o600)
-    return buf.getvalue(), sums
+            add(tar, f"{name}/{path}", data, 0o700 if path == "run.sh" else 0o600, mtime)
+    return gzip.compress(buf.getvalue(), compresslevel=9, mtime=0), sums
 
 
 def steps(name, fixes, b64_text, parts):
@@ -62,9 +71,9 @@ def steps(name, fixes, b64_text, parts):
         items.append((f"덩어리 {i}/{len(parts)} 붙여 넣기",
                       "복사해서 붙여 넣은 뒤 Enter를 누릅니다. > 표시가 줄마다 찍히다가 프롬프트로 돌아오면 끝입니다.", part, None))
     items += [
-        ("풀고 확인하기", "붙여 넣은 글자의 sha256을 맞춘 뒤 풀고, 묶음 안 파일의 sha256을 다시 맞춥니다.",
+        ("풀고 확인하기", "붙여 넣은 글자의 sha256을 맞춘 뒤 풀고, 확인 부분 파일을 만든 뒤 묶음 안 파일의 sha256을 다시 맞춥니다.",
          f"echo '{b64_sha}  {name}.b64' | sha256sum -c && base64 -d {name}.b64 > {name}.tgz && tar xzf {name}.tgz "
-         f"&& cd {name} && sha256sum -c SHA256SUMS",
+         f"&& cd {name} && bash run.sh unpack",
          "모든 줄이 OK여야 합니다. FAILED가 나오면 덩어리 1부터 다시 붙여 넣습니다."),
         ("확인 부분 돌리기", "운영은 읽기만 하고 작업용 DB에 작업 표만 씁니다. 고치기마다 assert와 미리 보기 표가 나옵니다.",
          "bash run.sh check", "화면 출력을 data-migration 창에 그대로 보내 주세요. 숫자를 맞춰 보고 다음 단계를 말씀드립니다."),
@@ -88,7 +97,9 @@ def write_txt(path, items):
     open(path, "w", encoding="utf-8").write("\n".join(lines))
 
 
-PAGE = """<title>운영 반영 순서</title>
+PAGE = """<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>운영 반영 순서</title>
 <style>
 :root {{ --bg: #f6f7f5; --card: #ffffff; --fg: #1d2420; --muted: #5d6862; --line: #d9dfdb; --code: #eef2ef;
         --accent: #1f6f50; --accent-fg: #ffffff; --warn: #8a4b0f; }}

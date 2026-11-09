@@ -1,5 +1,6 @@
 #!/bin/bash
 # AWS 콘솔 Session Manager에서 data migration 고치기 묶음을 돌린다(batch/make_ssm_bundle.py가 묶음에 run.sh로 넣는다).
+#   bash run.sh unpack  batch-*.sql 앞부분을 잘라 확인 부분(preflight-*.sql)을 만들고 묶음 파일의 sha256을 맞춘다
 #   bash run.sh check   확인 부분만 돌린다(운영은 읽기만 하고, 작업용 DB에는 작업 표만 쓴다)
 #   bash run.sh dump    운영 DB와 작업용 DB 덤프를 ~/yeogidam-migration에 남긴다
 #   bash run.sh apply   덤프가 끝났을 때만 고치기를 차례로 넣는다(하나가 멈추면 뒤의 고치기는 돌리지 않는다)
@@ -62,6 +63,14 @@ run_each() {
     done
 }
 
+unpack() {
+    local fix bytes
+    while read -r fix bytes; do
+        head -c "$bytes" "batch-$fix.sql" > "preflight-$fix.sql"
+    done < PREFLIGHT
+    sha256sum -c SHA256SUMS
+}
+
 check() {
     sha256sum -c SHA256SUMS
     run_each 확인 check preflight
@@ -97,8 +106,9 @@ apply() {
 }
 
 case "${1:-}" in
+    unpack) unpack ;;
     check) check ;;
     dump) dump ;;
     apply) apply ;;
-    *) echo "사용: bash run.sh check | dump | apply" >&2; exit 2 ;;
+    *) echo "사용: bash run.sh unpack | check | dump | apply" >&2; exit 2 ;;
 esac
