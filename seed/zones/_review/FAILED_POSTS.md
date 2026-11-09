@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (69개)
+# 운영 RDS 에 실패로 남은 게시물 (71개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -11,11 +11,11 @@
 | 장소가 없는 글(뉴스, 정보, 일상) | 22 |
 | 해외 | 17 |
 | 상품 소개 | 10 |
+| 장소 이름을 적지 않음 | 5 |
 | 폐업 | 5 |
-| 장소 이름을 적지 않음 | 4 |
 | 레시피와 집밥 | 4 |
 | 기간 한정 행사 | 3 |
-| 카카오에 없음 | 2 |
+| 카카오에 없음 | 3 |
 | 지점을 정할 수 없음 | 1 |
 | 지워진 게시물 | 1 |
 
@@ -50,6 +50,7 @@
 | 16693 | [De5dhcjIfbm](https://www.instagram.com/p/De5dhcjIfbm/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | AI 고양이 영상이고 프레임에 장소 이름이 없음 | _rdsfailed 11-01 |
 | 16692 | [CrIewXWuLEU](https://www.instagram.com/p/CrIewXWuLEU/) | PLACE_NOT_MATCHED | 폐업 | 문래동멘: 폐업 | _rdsfailed 11-01 |
 | 16679 | [DVczPBrD1nb](https://www.instagram.com/p/DVczPBrD1nb/) | PLACE_NOT_MATCHED | 폐업 | 클라이밍파크: 폐업 | _rdsfailed 11-01 |
+| 16673 | [DADLkn5zNUV](https://www.instagram.com/p/DADLkn5zNUV/) | PLACE_NOT_MATCHED | 카카오에 없음 | 서울 숙소 모음 글이고 위홈 숙소 마루하우스와 다온HOUSE 가 카카오에 없어(not_on_kakao) 앱이 붙인 다른 장소 연결 두 개를 뺐더니 장소가 남지 않아 실패로 바뀜(2026-11-09 relink_photo_20261109) | _linkaudit 11-09 |
 | 16664 | [DeRSn2Fg930](https://www.instagram.com/p/DeRSn2Fg930/) | PLACE_NOT_EXTRACTED | 상품 소개 | 연무(스모그)를 주제로 한 밈 영상과 9 Star 고양이수염차 제품 광고이고, 프레임에 장소 이름이 없음 | _rdsfailed 11-01 |
 | 16621 | [De86Jx0mRZ1](https://www.instagram.com/p/De86Jx0mRZ1/) | PLACE_NOT_MATCHED | 기간 한정 행사 | 성수 기간 한정 팝업 8곳 모음이고 상시 영업하는 장소를 소개하지 않음 | _rdsfailed 10-29 |
 | 16607 | [Ddm1Ejuz9Pg](https://www.instagram.com/p/Ddm1Ejuz9Pg/) | PLACE_NOT_EXTRACTED | 상품 소개 | 토마토콩피 집 요리 레시피이고 만토바 올리브오일(브랜드 제품) 소개라 소개한 장소가 없음(계정 태그 mantova_korea 는 브랜드 계정) | _rdsfailed 10-29 |
@@ -91,6 +92,7 @@
 | 97 | [DcddkAeyRn3](https://www.instagram.com/p/DcddkAeyRn3/) | PLACE_NOT_EXTRACTED | 상품 소개 | 에이블리 상의 패션 소개(온라인 상품)이고 장소가 없음 | _rdsfailed 10-26 |
 | 55 | [DbAoq36TUHc](https://www.instagram.com/p/DbAoq36TUHc/) | PLACE_NOT_EXTRACTED | 레시피와 집밥 | 라면 레시피 영상, 가게 아님 | _usershare 10-16 |
 | 40 | [Db-tSlUodpE](https://www.instagram.com/p/Db-tSlUodpE/) | PLACE_NOT_EXTRACTED | 상품 소개 | 틈새라면 제품 먹방 영상, 가게 아님 | _usershare 10-16 |
+| 36 | [DaVIvseqwb8](https://www.instagram.com/p/DaVIvseqwb8/) | PLACE_NOT_MATCHED | 장소 이름을 적지 않음 | 광안리 소품샵 6곳 영상이고 캡션이 「댓글에 ‘소품샵’이라고 남겨주시면 dm으로 보내드릴게요」라며 가게와 지도를 DM 으로만 알려 준다고 해서 사용자 결정으로 찾지 않았고(PARSE_GUIDE 14번), 앱이 붙인 광안리해양레포츠센터는 영상에 없어 연결을 뺐더니 장소가 남지 않아 실패로 바뀜(2026-11-09 relink_photo_20261109) | _linkaudit 11-09 |
 | 21 | [DabgA8SErAj](https://www.instagram.com/p/DabgA8SErAj/) | PLACE_NOT_MATCHED | 상품 소개 | 소개한 장소 없음: 집 레시피 유행, 편의점 상품, 해외 피클 브랜드 영상만 있고 태그 계정은 사진 출처임 | _usershare 10-16 |
 | 19 | [Da7T85sGYbI](https://www.instagram.com/p/Da7T85sGYbI/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 블로거 소개 게시물, 소개한 장소 없음 | _usershare 10-16 |
 | 7 | [CgMCR3zrqLG](https://www.instagram.com/p/CgMCR3zrqLG/) | PLACE_NOT_MATCHED | 카카오에 없음 | 버터풀앤크리멀러스 판교 파미어스몰점: 카카오에 없음 | _usershare 10-16 |
