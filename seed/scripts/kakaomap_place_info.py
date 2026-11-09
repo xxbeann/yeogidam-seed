@@ -10,7 +10,7 @@
   휴무 안내(여러 칸에 나뉘어 오는 것을 모두 읽는다)의 「매주 ○요일」도 휴무로 적는다. 날짜를 정한 예외, 「매달 첫째」 같은 휴무, 공휴일, 라스트오더는 쓰지 않는다. 임시 휴업, 폐업, 이전,
   일정 변경 안내나 운영시간 설명(계절, 시설 일부)이 붙으면 비운다. 브레이크타임은 구간에서 빼고, 자정을 넘기면 여는 요일에 적으며(02:00 마감은
   closesAt 02:00), 24시간 영업은 00:00~24:00 이다. 구간이 겹치면 형식 오류로 비운다.
-- 메뉴: 글자로 등록된 메뉴만 카카오맵 순서대로 쓰고, 「변동가격」과 0원은 가격 null 이다. 사진과 리뷰는 보지 않는다.
+- 메뉴: 글자로 등록된 메뉴만 카카오맵 순서대로 쓰고, 「변동가격」과 0원은 가격 null 이며, 「메뉴판」처럼 자리만 채운 항목은 뺀다. 사진과 리뷰는 보지 않는다.
 """
 import datetime, json, re, sys, time, urllib.error, urllib.request
 from pathlib import Path
@@ -22,6 +22,7 @@ SPAN = re.compile(r"(\d{1,2}):(\d{2})\s*~\s*(?:익일\s*)?(\d{1,2}):(\d{2})")
 DATED = re.compile(r"(\d{4})년\s*(\d{1,2})월\s*(\d{1,2})일")
 NOTICE = re.compile(r"휴업|폐업|이전|변경\s*예정|리뉴얼|공사|영업\s*종료|운영\s*중단|휴점")
 DAY = 24 * 60
+PLACEHOLDER = re.compile(r"(메뉴판?|가격표|메뉴(판)?(사진|보기|참고|이미지)|menu)", re.I)
 
 def expand_days(label):   # 「월」, 「매일」, 「평일」, 「주말」, 「월~금」, 「월,수,금」을 요일 목록으로 푼다. 모르는 표기는 빈 목록
     s = (label or "").replace(" ", "")
@@ -180,7 +181,7 @@ def menus_of(menu):
     out, seen = [], set()
     for it in ((menu or {}).get("menus") or {}).get("items") or []:
         name = (it.get("name") or "").strip()
-        if not name: continue
+        if not name or PLACEHOLDER.fullmatch(name.replace(" ", "")): continue   # 「메뉴판」, 「메뉴」처럼 사진 메뉴판 자리만 채운 항목은 메뉴가 아니다(2026-11-09)
         price = it.get("price")
         if it.get("price_text") == "변동가격" or type(price) is not int or price <= 0: price = None
         if (name, price) in seen: continue

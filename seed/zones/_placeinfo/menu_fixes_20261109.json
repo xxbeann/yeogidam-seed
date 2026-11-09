@@ -1,0 +1,271 @@
+{
+ "version": 1,
+ "reason": "카카오맵에서 사진 메뉴판 자리만 채운 「메뉴판」, 「메뉴」 항목이 batch 24 메뉴에 들어가서 뺀다. menus_applied 는 batch 24 로 넣은 값, menus_fixed 는 바로잡은 값(null 이면 메뉴 없음).",
+ "places": [
+  {
+   "placeId": 17074,
+   "kakaoPlaceId": "2023191026",
+   "menus_applied": [
+    {
+     "name": "시그니처 (성인)",
+     "price": 58000
+    },
+    {
+     "name": "스페셜 (성인)",
+     "price": 78000
+    },
+    {
+     "name": "엑설런트 (성인)",
+     "price": 98000
+    },
+    {
+     "name": "메뉴판",
+     "price": null
+    }
+   ],
+   "menus_fixed": [
+    {
+     "name": "시그니처 (성인)",
+     "price": 58000
+    },
+    {
+     "name": "스페셜 (성인)",
+     "price": 78000
+    },
+    {
+     "name": "엑설런트 (성인)",
+     "price": 98000
+    }
+   ]
+  },
+  {
+   "placeId": 17349,
+   "kakaoPlaceId": "1924294591",
+   "menus_applied": [
+    {
+     "name": "동인동 매운 갈비찜(매콤)",
+     "price": 25900
+    },
+    {
+     "name": "게 내장 크림 파스타",
+     "price": 19900
+    },
+    {
+     "name": "바질 감자채전",
+     "price": 18900
+    },
+    {
+     "name": "김치 오꼬노미야끼",
+     "price": 17900
+    },
+    {
+     "name": "오늘의 한우 사시미",
+     "price": 33900
+    },
+    {
+     "name": "한우 1++ 육회",
+     "price": 27900
+    },
+    {
+     "name": "숙성 연어 사시미",
+     "price": 23900
+    },
+    {
+     "name": "소고기 타다끼",
+     "price": 26900
+    },
+    {
+     "name": "아롱사태 스지전골",
+     "price": 30900
+    },
+    {
+     "name": "스키야끼",
+     "price": 28900
+    },
+    {
+     "name": "고추장찌개",
+     "price": 17900
+    },
+    {
+     "name": "통 묵은지 김치찌개",
+     "price": 18900
+    },
+    {
+     "name": "고추 폭탄 유린기",
+     "price": 22900
+    },
+    {
+     "name": "고추잡채",
+     "price": 21900
+    },
+    {
+     "name": "반반새우",
+     "price": 21900
+    },
+    {
+     "name": "치킨난바",
+     "price": 18900
+    },
+    {
+     "name": "소고기 육전",
+     "price": 20900
+    },
+    {
+     "name": "시오 야끼소바",
+     "price": 17900
+    },
+    {
+     "name": "불고기 야끼소바",
+     "price": 17900
+    },
+    {
+     "name": "메뉴판",
+     "price": null
+    },
+    {
+     "name": "치킨윙봉&감튀",
+     "price": 17900
+    },
+    {
+     "name": "마약소세지&감튀",
+     "price": 13900
+    },
+    {
+     "name": "명란 계란말이",
+     "price": 17900
+    },
+    {
+     "name": "명란구이",
+     "price": 16900
+    }
+   ],
+   "menus_fixed": [
+    {
+     "name": "동인동 매운 갈비찜(매콤)",
+     "price": 25900
+    },
+    {
+     "name": "게 내장 크림 파스타",
+     "price": 19900
+    },
+    {
+     "name": "바질 감자채전",
+     "price": 18900
+    },
+    {
+     "name": "김치 오꼬노미야끼",
+     "price": 17900
+    },
+    {
+     "name": "오늘의 한우 사시미",
+     "price": 33900
+    },
+    {
+     "name": "한우 1++ 육회",
+     "price": 27900
+    },
+    {
+     "name": "숙성 연어 사시미",
+     "price": 23900
+    },
+    {
+     "name": "소고기 타다끼",
+     "price": 26900
+    },
+    {
+     "name": "아롱사태 스지전골",
+     "price": 30900
+    },
+    {
+     "name": "스키야끼",
+     "price": 28900
+    },
+    {
+     "name": "고추장찌개",
+     "price": 17900
+    },
+    {
+     "name": "통 묵은지 김치찌개",
+     "price": 18900
+    },
+    {
+     "name": "고추 폭탄 유린기",
+     "price": 22900
+    },
+    {
+     "name": "고추잡채",
+     "price": 21900
+    },
+    {
+     "name": "반반새우",
+     "price": 21900
+    },
+    {
+     "name": "치킨난바",
+     "price": 18900
+    },
+    {
+     "name": "소고기 육전",
+     "price": 20900
+    },
+    {
+     "name": "시오 야끼소바",
+     "price": 17900
+    },
+    {
+     "name": "불고기 야끼소바",
+     "price": 17900
+    },
+    {
+     "name": "치킨윙봉&감튀",
+     "price": 17900
+    },
+    {
+     "name": "마약소세지&감튀",
+     "price": 13900
+    },
+    {
+     "name": "명란 계란말이",
+     "price": 17900
+    },
+    {
+     "name": "명란구이",
+     "price": 16900
+    }
+   ]
+  },
+  {
+   "placeId": 17618,
+   "kakaoPlaceId": "53740358",
+   "menus_applied": [
+    {
+     "name": "메뉴",
+     "price": null
+    }
+   ],
+   "menus_fixed": null
+  },
+  {
+   "placeId": 17634,
+   "kakaoPlaceId": "1061525493",
+   "menus_applied": [
+    {
+     "name": "메뉴판",
+     "price": 4000
+    }
+   ],
+   "menus_fixed": null
+  },
+  {
+   "placeId": 17653,
+   "kakaoPlaceId": "1384280338",
+   "menus_applied": [
+    {
+     "name": "메뉴판",
+     "price": null
+    }
+   ],
+   "menus_fixed": null
+  }
+ ]
+}
