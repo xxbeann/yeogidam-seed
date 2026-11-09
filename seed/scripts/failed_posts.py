@@ -35,8 +35,11 @@ for r in json.load(open(ZONES / "_userpartial" / "seed_data.json"))["reels"]:
 for f in sorted([*(ZONES / "_placeinfo").glob("wrong_links_*.json"), *(ZONES / "_linkaudit").glob("wrong_links_*.json")]):   # 잘못 붙은 연결을 옳은 가게로 바꾸다 못 찾아 뺀 게시물(2026-11-09)
     for x in json.load(open(f))["items"]:
         if x.get("correct") is None and not x.get("already_linked") and x["shortcode"] not in why:
-            nr = ["closed"] if "문을 닫" in x["reason"] else (["not_on_kakao"] if re.search(r"카카오[^.]{0,30}(없|찾지 못)", x["reason"]) else [])
-            why[x["shortcode"]] = (x["reason"], nr, f"{f.parent.name} {f.stem.split('_')[-1][4:6]}-{f.stem.split('_')[-1][6:8]}")
+            reason = notes.get(x["shortcode"]) or x["reason"]   # 문체를 맞춘 이유가 notes 에 있으면 그것으로 분류한다
+            if "문을 닫" in reason: nr = ["closed"]
+            elif "기간 한정" in reason or "팝업" in reason: nr = []   # 팝업은 기간 한정 행사로 분류된다
+            else: nr = ["not_on_kakao"] if re.search(r"카카오[^.]{0,30}(없|찾지 못)", reason) else []
+            why[x["shortcode"]] = (reason, nr, f"{f.parent.name} {f.stem.split('_')[-1][4:6]}-{f.stem.split('_')[-1][6:8]}")
 
 def category(text, nr):
     if "지워짐" in text: return "지워진 게시물"

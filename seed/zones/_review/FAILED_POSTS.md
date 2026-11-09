@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (67개)
+# 운영 RDS 에 실패로 남은 게시물 (69개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -14,10 +14,10 @@
 | 폐업 | 5 |
 | 장소 이름을 적지 않음 | 4 |
 | 레시피와 집밥 | 4 |
-| 기간 한정 행사 | 2 |
+| 기간 한정 행사 | 3 |
+| 카카오에 없음 | 2 |
 | 지점을 정할 수 없음 | 1 |
 | 지워진 게시물 | 1 |
-| 카카오에 없음 | 1 |
 
 카카오에 없음과 지점을 정할 수 없음은 카카오에 가게가 새로 올라오거나 지점 단서가 생기면 다시 볼 수 있다. 나머지는 게시물에 국내 장소가 없어서 서버가 실패로 둔 판단이 맞다.
 
@@ -25,6 +25,7 @@
 
 | media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |
 |---|---|---|---|---|---|
+| 17012 | [DfbKlIaAttt](https://www.instagram.com/p/DfbKlIaAttt/) | PLACE_NOT_MATCHED | 기간 한정 행사 | 캡션은 홍대 AK PLAZA 1층에서 11/6~11/19 에 여는 오도넛 기간 한정 팝업을 소개했는데 앱이 한남동의 오도넛 한남을 붙였고, 팝업 장소는 지도에 올라 있지 않아 정콩 결정으로 연결을 뺐더니 장소가 남지 않아 실패로 바뀜(2026-11-09 relink_linkaudit_20261109) | _linkaudit 11-09 |
 | 17011 | [DfWxsvgj71J](https://www.instagram.com/p/DfWxsvgj71J/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 5년 차 약사 수민 님 인터뷰 소개이고 장소 이름을 적지 않아 뽑지 않음(캡션은 병원과 약국을 오가며 일하는 이야기, 「약사님 보러 이 약국 와요!」라는 말에서 얻는 보람, 책과 글과 작은 요리로 쉬는 시간을 소개할 뿐 약국, 병원, 카페 이름이 없고, 위치 태그가 없으며 계정 태그와 공동 작성자는 인터뷰이 개인 계정 suemiinn 뿐임. 슬라이드 12장은 「FASHION SANGSA」 표기가 붙은 인물 사진 위에 질문과 답을 적은 칸인데, 일하는 곳은 「병원과 약국」, 「이 약국」으로만, 쉬는 곳은 「카페」로만 적었고, 카페 두 곳의 실내 사진에도 간판, 컵 로고, 메뉴판 글자가 없음) | _rdsfailed 11-09-2 |
 | 16979 | [DfeMycBNcKf](https://www.instagram.com/p/DfeMycBNcKf/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 인천 방어회 가게 소개이지만 가게 이름을 적지 않음(캡션은 「저만알고싶어서 치졸하게 팔로우+아무댓글달면 알려드릴게요」와 해시태그 #인천맛집 #방어 #방어맛집 #인천방어, 도시 단위 위치 태그 「인천」뿐이고, 15.8초 영상은 「인천 히든맛집 풀기 (5/100)」, 「인천에서 아직 안유명한 이집」 자막 아래 방어회와 묵은지를 먹는 장면이라 간판, 메뉴판, 영수증, 워터마크에 가게 이름이 없음) | _rdsfailed 11-09 |
 | 16976 | [DfUbmkKH1Cr](https://www.instagram.com/p/DfUbmkKH1Cr/) | PROCESSING_FAILED | 해외 | 중국 칭다오 맛집 일곱 곳(자자후올드훠궈, 루위, 칭피 하이벤런자, 와이포지아, 바오스푸, 중산공원 북카페 등)과 숙소 배달 음식 소개이고 해외 장소라서 뽑지 않음(위치 태그 이름 「중국 칭다오」와 주소 칸 「중국」, 캡션 「이거 먹으려고 칭다오 또 갔다왔습니다」, 해시태그 「#칭다오 #칭다오여행 #칭다오맥주」, 슬라이드의 「칭다오맛집」 표지와 TSINGTAO 青島啤酒 병, 자막 「칭다오 본방차이」와 「중산공원에 위치한 북카페」) | _rdsfailed 11-09 |
@@ -37,6 +38,7 @@
 | 16822 | [DfAC5iKpw84](https://www.instagram.com/p/DfAC5iKpw84/) | PLACE_NOT_EXTRACTED | 해외 | 대만 타이베이 만두집(꿔티에와 비빔 우육면) 소개이고 해외 장소라서 뽑지 않음(위치 태그 「타이베이 시」, 캡션의 #대만여행과 대만달러 가격 표기, 가게 이름과 위치는 팔로우하고 댓글에 「만두꼭」을 남기면 DM 으로만 알려 준다고 함) | _rdsfailed 11-05 |
 | 16820 | [DfMMk8lpA4q](https://www.instagram.com/p/DfMMk8lpA4q/) | PLACE_NOT_EXTRACTED | 해외 | 대만 타이베이 시장 볶음밥 가게 소개이고 해외 장소라서 뽑지 않음(위치 태그 「台灣.台北市」, 캡션의 #대만여행과 타이베이 표기, 가게 이름과 위치는 팔로우하고 댓글에 「시장볶음밥」을 남기면 DM 으로만 알려 준다고 함) | _rdsfailed 11-05 |
 | 16802 | [DfBMugby4aX](https://www.instagram.com/p/DfBMugby4aX/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 캡션은 인도네시아어 명언 한 줄과 해시태그(#udangronggeng #lobster #reels), 멘션 @sorotan 뿐이고, 영상은 갯가재로 보이는 갑각류가 든 페트병 상자를 시멘트 바닥에 쏟는 장면이며, 간판, 메뉴판, 자막, 워터마크가 없어 장소 이름이 화면과 캡션 어디에도 없음 | _rdsfailed 11-05 |
+| 16758 | [DfG47Osn0TS](https://www.instagram.com/p/DfG47Osn0TS/) | PLACE_NOT_MATCHED | 카카오에 없음 | 캡션은 경남 밀양의 한옥 스테이 고요담을 소개했는데 앱이 창원 사파동의 카페 고요담을 붙였고, 밀양의 고요담은 카카오 검색 API 와 카카오맵 웹에 없어(not_on_kakao) 정콩 결정으로 연결을 뺐더니 장소가 남지 않아 실패로 바뀜(2026-11-09 relink_linkaudit_20261109) | _linkaudit 11-09 |
 | 16749 | [Dee4VgjzanB](https://www.instagram.com/p/Dee4VgjzanB/) | PLACE_NOT_MATCHED | 해외 | 일본 오사카 숙소(도톤보리 크리스탈 엑스, Doutonbori Crystal Exe) 소개이고 해외 장소라서 뽑지 않음(위치 태그 Osaka, Japan) | _rdsfailed 11-03 |
 | 16748 | [De8KKqtALfs](https://www.instagram.com/p/De8KKqtALfs/) | PLACE_NOT_MATCHED | 해외 | 일본 오사카 숙소(unito OSAKA Shinsaibashi West) 소개이고 해외 장소라서 뽑지 않음(위치 태그 Osaka, Japan, 계정 태그 unito_official 도 해외 숙소 계정) | _rdsfailed 11-03 |
 | 16744 | [DchUTeiytOR](https://www.instagram.com/p/DchUTeiytOR/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 숙소 정보를 DM 으로만 알려 주고, 캡션과 영상 어디에도 숙소 이름과 지역이 없음 | _rdsfailed 11-03 |
