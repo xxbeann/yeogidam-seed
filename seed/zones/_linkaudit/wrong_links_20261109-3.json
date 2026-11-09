@@ -1,0 +1,5430 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-09T23:59:53+09:00",
+ "scope": "잘못 붙은 연결을 빼면 장소가 남지 않는 게시물 가운데, 사용자 결정으로 게시물이 소개한 가게를 찾아 붙이는 서촌 코스(DdgSjZrkpSP, media 179)와 성수 36곳(DcxtWQ_gRit, media 16599)",
+ "rules": [
+  "items 는 빼는 잘못 붙은 연결(wrong_links 꼴)이고, adds 는 게시물에 새로 붙일 가게다. order 는 사진 칸의 순서(1부터)다.",
+  "adds 의 place 는 카카오에서 찾은 가게이고 영업시간과 메뉴는 카카오맵 상세를 먼저 썼다(#610 형식). place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "장소를 DM 으로만 알려 주는 광안리 소품샵 게시물(DaVIvseqwb8)은 사용자 결정으로 찾지 않았다."
+ ],
+ "items": [
+  {
+   "link_id": 388,
+   "wrong_place_id": 4803,
+   "shortcode": "DdgSjZrkpSP",
+   "media_id": 179,
+   "wrong_place_name": "서촌한옥마을",
+   "correct": null,
+   "already_linked": null,
+   "reason": "서촌한옥마을은 게시물이 소개한 여섯 곳에 없고 위치 태그에서 붙은 것으로 보여 사용자 결정으로 연결을 뺀다. 이 게시물에는 소개한 가게를 새로 붙인다(adds)."
+  },
+  {
+   "link_id": 33725,
+   "wrong_place_id": 16931,
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "wrong_place_name": "서울숲더스페이스",
+   "correct": null,
+   "already_linked": null,
+   "reason": "서울숲더스페이스는 36칸 어디에도 없고 사진 출처 계정 이름에 걸려 붙은 빌딩이라 사용자 결정으로 연결을 뺀다. 이 게시물에는 소개한 가게를 새로 붙인다(adds)."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DdgSjZrkpSP",
+   "media_id": 179,
+   "order": 1,
+   "place": {
+    "kakao_place_id": "1586037402",
+    "name": "콤포타블 커피 궁정동",
+    "address": "서울 종로구 궁정동 3-21",
+    "road_address": "서울 종로구 자하문로26길 15",
+    "latitude": 37.5847427052981,
+    "longitude": 126.972055608965,
+    "category": "음식점 > 카페 > 커피전문점",
+    "telephone": "02-737-6506",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "남산 (에이드)",
+      "price": 7000
+     },
+     {
+      "name": "크림라떼",
+      "price": 6000
+     },
+     {
+      "name": "아포카토",
+      "price": 6500
+     },
+     {
+      "name": "바닐라라떼",
+      "price": 5500
+     },
+     {
+      "name": "카푸치노",
+      "price": 5000
+     },
+     {
+      "name": "필터커피스페셜티커피",
+      "price": 9000
+     },
+     {
+      "name": "바닐라콜드브루라떼",
+      "price": 5800
+     },
+     {
+      "name": "캐모마일",
+      "price": 5000
+     },
+     {
+      "name": "피치블랙티",
+      "price": 5000
+     },
+     {
+      "name": "스트로베리블랙티",
+      "price": 5000
+     },
+     {
+      "name": "얼그레이",
+      "price": 5000
+     },
+     {
+      "name": "잉글리시브렉퍼스트",
+      "price": 5000
+     },
+     {
+      "name": "마살라차이",
+      "price": 5000
+     },
+     {
+      "name": "페퍼민트",
+      "price": 5000
+     },
+     {
+      "name": "코르타도",
+      "price": 4500
+     },
+     {
+      "name": "그랑핸드 (에이드)",
+      "price": 7000
+     },
+     {
+      "name": "너티크림라떼",
+      "price": 6500
+     },
+     {
+      "name": "애플시나몬",
+      "price": 5000
+     },
+     {
+      "name": "피치파라다이스",
+      "price": 5000
+     },
+     {
+      "name": "아메리카노",
+      "price": 4500
+     },
+     {
+      "name": "라떼",
+      "price": 5000
+     },
+     {
+      "name": "에스프레소",
+      "price": 4500
+     },
+     {
+      "name": "콜드브루",
+      "price": 5000
+     },
+     {
+      "name": "콜드브루달콤한",
+      "price": 5000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1586037402",
+     "menus": "https://place.map.kakao.com/1586037402"
+    }
+   },
+   "seen": "slide_01.jpg 목록 1번 「콤포타블 궁정동점」, slide_02.jpg 「📍콤포타블 커피 궁정동점」(slide_03.jpg 매장 안)",
+   "reason": "칸의 지점명 「궁정동점」과 같은 카카오 콤포타블 커피 궁정동(자하문로26길 15) 하나를 골랐고, 다른 콤포타블 지점(북촌, 안국, 광화문, 시청, 서교, 남산)은 지점명이 달라 뺐다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DdgSjZrkpSP",
+   "media_id": 179,
+   "order": 2,
+   "place": {
+    "kakao_place_id": "8167380",
+    "name": "청와대 사랑채",
+    "address": "서울 종로구 효자동 150",
+    "road_address": "서울 종로구 효자로13길 45",
+    "latitude": 37.58267609971977,
+    "longitude": 126.97323381287573,
+    "category": "여행 > 관광,명소",
+    "telephone": "02-723-0300",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/8167380",
+     "menus": null
+    }
+   },
+   "seen": "slide_01.jpg 목록 2번 「청와대 사랑채」, slide_04.jpg 「📍청와대 사랑채」(무료 입장, 전시 안내), slide_05.jpg 안에서 본 청와대",
+   "reason": "칸 이름과 같은 카카오 청와대 사랑채(효자로13길 45, 관광명소)를 골랐고, 같은 주소의 「청와대 사랑채 한국관광전시관」은 건물 안 전시관이라 본 장소를 붙였다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DdgSjZrkpSP",
+   "media_id": 179,
+   "order": 3,
+   "place": {
+    "kakao_place_id": "1855486790",
+    "name": "미라벨",
+    "address": "서울 종로구 창성동 150-2",
+    "road_address": "서울 종로구 자하문로12길 11-14",
+    "latitude": 37.5801412697781,
+    "longitude": 126.97179581205,
+    "category": "가정,생활 > 패션 > 패션잡화점",
+    "telephone": "02-722-9357",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1855486790",
+     "menus": null
+    }
+   },
+   "seen": "slide_01.jpg 목록 3번 「미라벨」, slide_06.jpg 「📍미라벨」(파리의 집 같은 소품샵), slide_07.jpg 매장 안",
+   "reason": "서촌 코스의 칸이라 「미라벨 서촌」, 「미라벨 종로」로 찾았고, 이름이 같은 가게는 창성동의 카카오 미라벨(자하문로12길 11-14, 패션잡화점) 하나뿐이다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DdgSjZrkpSP",
+   "media_id": 179,
+   "order": 4,
+   "place": {
+    "kakao_place_id": "1351727684",
+    "name": "에코레 카페앤 그로서리",
+    "address": "서울 종로구 옥인동 145",
+    "road_address": "서울 종로구 옥인길 14",
+    "latitude": 37.5806339804104,
+    "longitude": 126.967757373114,
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "애플브리치즈샌드위치",
+      "price": 12000
+     },
+     {
+      "name": "한우라구토마토파스타",
+      "price": 17000
+     },
+     {
+      "name": "아메리카노",
+      "price": 5000
+     },
+     {
+      "name": "카페라떼",
+      "price": 5500
+     },
+     {
+      "name": "바닐라라떼",
+      "price": 6000
+     },
+     {
+      "name": "에이드(유즈레몬,모과사과)",
+      "price": 6000
+     },
+     {
+      "name": "메밀차",
+      "price": 6000
+     },
+     {
+      "name": "미숫가루",
+      "price": 6500
+     },
+     {
+      "name": "마리아쥬티(마르코폴로,밀키블루앱솔루)",
+      "price": 6500
+     },
+     {
+      "name": "진저밀크",
+      "price": 6500
+     },
+     {
+      "name": "로얄밀크티",
+      "price": 6500
+     },
+     {
+      "name": "글라스와인",
+      "price": 10000
+     },
+     {
+      "name": "모르타델라 샌드위치",
+      "price": 12000
+     },
+     {
+      "name": "햄치즈빠니니",
+      "price": 12000
+     },
+     {
+      "name": "버섯그릴드치즈빠니니",
+      "price": 13000
+     },
+     {
+      "name": "새우코코넛커리",
+      "price": 15000
+     },
+     {
+      "name": "명란오일파스타",
+      "price": 17000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1351727684",
+     "menus": "https://place.map.kakao.com/1351727684"
+    }
+   },
+   "seen": "slide_01.jpg 목록 4번 「에코레카페앤그로서리」, slide_08.jpg 「📍에코레 카페앤 그로서리」(브런치, 커리), slide_09.jpg 커리",
+   "reason": "이름이 같은 카카오 장소는 옥인동의 에코레 카페앤 그로서리(옥인길 14) 하나뿐이고 서촌 동네와 맞는다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DdgSjZrkpSP",
+   "media_id": 179,
+   "order": 5,
+   "place": {
+    "kakao_place_id": "1280368681",
+    "name": "도틀",
+    "address": "서울 종로구 누하동 255",
+    "road_address": "서울 종로구 필운대로 25-2",
+    "latitude": 37.5783548144367,
+    "longitude": 126.969060248121,
+    "category": "음식점 > 카페",
+    "telephone": "0503-7154-7718",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "우롱 케이크",
+      "price": 9700
+     },
+     {
+      "name": "안내",
+      "price": null
+     },
+     {
+      "name": "라떼",
+      "price": 6000
+     },
+     {
+      "name": "필터커피",
+      "price": 7500
+     },
+     {
+      "name": "디카페인(hand drip)",
+      "price": 7500
+     },
+     {
+      "name": "아메리카노",
+      "price": 6000
+     },
+     {
+      "name": "플랫화이트",
+      "price": 6000
+     },
+     {
+      "name": "카페오레(iced only)",
+      "price": 7800
+     },
+     {
+      "name": "카라멜 크림 커피",
+      "price": 7000
+     },
+     {
+      "name": "시엘(iced only)",
+      "price": 6500
+     },
+     {
+      "name": "only허브아이스티(ice)",
+      "price": 6500
+     },
+     {
+      "name": "루이보스 카라멜",
+      "price": 7000
+     },
+     {
+      "name": "플럼(iced only)",
+      "price": 7500
+     },
+     {
+      "name": "아프리콧(iced only)",
+      "price": 7500
+     },
+     {
+      "name": "갈레트 샌드",
+      "price": 4800
+     },
+     {
+      "name": "고구마 유자 타르트",
+      "price": 5900
+     },
+     {
+      "name": "카다엄 치즈케이크",
+      "price": 8500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1280368681",
+     "menus": "https://place.map.kakao.com/1280368681"
+    }
+   },
+   "seen": "slide_01.jpg 목록 5번 「도틀」, slide_10.jpg 「📍도틀」(아이스티, 우롱케이크), slide_11.jpg 한옥 매장의 「dotle」 간판",
+   "reason": "이름이 같은 카카오 장소는 누하동의 도틀(필운대로 25-2, 카페) 하나뿐이고, slide_11.jpg 의 한옥 매장 간판 「dotle」과 배관에 적힌 번지 손글씨(25, 2)도 이 주소와 어긋나지 않는다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DdgSjZrkpSP",
+   "media_id": 179,
+   "order": 6,
+   "place": {
+    "kakao_place_id": "590809013",
+    "name": "바 음",
+    "address": "서울 종로구 창성동 117-10",
+    "road_address": "서울 종로구 자하문로12길 10-15",
+    "latitude": 37.57966575220025,
+    "longitude": 126.97267676524457,
+    "category": "음식점 > 술집",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/590809013",
+     "menus": null
+    }
+   },
+   "seen": "slide_01.jpg 목록 6번 「바 음」, slide_12.jpg 「📍바 음」(서촌 거리에서 지하로 내려가는 바), slide_13.jpg 매장 안",
+   "reason": "이름이 같은 카카오 장소는 창성동의 바 음(자하문로12길 10-15 지하1층, 술집) 하나뿐이고 서촌과 지하라는 단서와 맞는다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 1,
+   "place": {
+    "kakao_place_id": "599809473",
+    "name": "우향가 성수본점",
+    "address": "서울 성동구 성수동2가 300-64",
+    "road_address": "서울 성동구 아차산로7길 4",
+    "latitude": 37.5456212683573,
+    "longitude": 127.054336447678,
+    "category": "음식점 > 한식 > 육류,고기",
+    "telephone": "02-466-1880",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "한우차돌박이",
+      "price": null
+     },
+     {
+      "name": "수제양념돼지구이",
+      "price": null
+     },
+     {
+      "name": "통갈매기살",
+      "price": null
+     },
+     {
+      "name": "한우차돌",
+      "price": null
+     },
+     {
+      "name": "한우육사시미",
+      "price": null
+     },
+     {
+      "name": "토시살추가",
+      "price": null
+     },
+     {
+      "name": "육사시미",
+      "price": null
+     },
+     {
+      "name": "차돌된장찌개",
+      "price": null
+     },
+     {
+      "name": "된장찌개",
+      "price": null
+     },
+     {
+      "name": "한우등심살치",
+      "price": null
+     },
+     {
+      "name": "한우꽃등심",
+      "price": null
+     },
+     {
+      "name": "한우특수모듬",
+      "price": null
+     },
+     {
+      "name": "한우육회",
+      "price": null
+     },
+     {
+      "name": "한우특수부위모듬",
+      "price": null
+     },
+     {
+      "name": "한우모듬",
+      "price": null
+     },
+     {
+      "name": "한우",
+      "price": null
+     },
+     {
+      "name": "비빔냉면",
+      "price": null
+     },
+     {
+      "name": "물냉면",
+      "price": null
+     },
+     {
+      "name": "갈비살한판",
+      "price": null
+     },
+     {
+      "name": "수제양념돼지갈비",
+      "price": null
+     },
+     {
+      "name": "육회비빔밥",
+      "price": null
+     },
+     {
+      "name": "한우육회비빔밥",
+      "price": null
+     },
+     {
+      "name": "치즈폭탄계란찜",
+      "price": null
+     },
+     {
+      "name": "폭탄치즈계란찜",
+      "price": null
+     },
+     {
+      "name": "왕갈비탕",
+      "price": null
+     },
+     {
+      "name": "한우곰탕",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/599809473",
+     "menus": "https://place.map.kakao.com/599809473"
+    }
+   },
+   "seen": "slide_01.jpg 왼쪽 위 칸 「우향가 정육식당, 서울 성동구 아차산로7길 4 2층」",
+   "reason": "사진 이름 「우향가 정육식당」과 겹치는 카카오 우향가 성수본점이 도로명과 층(2층)까지 같다. 같은 주소에 카카오 「우향우정육식당」(1894387200, 전화 없음)도 있지만 사진 이름과 겹치는 우향가 쪽을 골랐다(네이버 지역 검색도 이 주소를 「우향가 정육식당」으로 적는다). 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 2,
+   "place": {
+    "kakao_place_id": "929060385",
+    "name": "버섯집",
+    "address": "서울 성동구 성수동1가 668-34",
+    "road_address": "서울 성동구 왕십리로5길 9-10",
+    "latitude": 37.5467022403596,
+    "longitude": 127.04406908248,
+    "category": "음식점 > 한식",
+    "telephone": "0502-5553-7814",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "버섯 생불고기 전골 (1인분)",
+      "price": 17000
+     },
+     {
+      "name": "눈꽃버섯탕",
+      "price": 12000
+     },
+     {
+      "name": "들깨 버섯탕",
+      "price": 11000
+     },
+     {
+      "name": "맑은 버섯 육개장",
+      "price": 10000
+     },
+     {
+      "name": "얼큰 버섯 육개장",
+      "price": 10000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/929060385",
+     "menus": "https://place.map.kakao.com/929060385"
+    }
+   },
+   "seen": "slide_01.jpg 오른쪽 위 칸 「버섯집, 서울 성동구 왕십리로5길 9-10」",
+   "reason": "카카오 버섯집의 이름이 칸 이름과 겹치고 도로명(왕십리로5길 9-10)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 3,
+   "place": {
+    "kakao_place_id": "138978252",
+    "name": "중앙감속기",
+    "address": "서울 성동구 성수동2가 301-98",
+    "road_address": "서울 성동구 성수일로6길 7-1",
+    "latitude": 37.5455749671444,
+    "longitude": 127.051084241076,
+    "category": "음식점 > 퓨전요리",
+    "telephone": "02-466-9628",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "차돌 마라 크림 짬뽕",
+      "price": 19500
+     },
+     {
+      "name": "바질 새우 춘권(4pcs)",
+      "price": 15000
+     },
+     {
+      "name": "어향부라타",
+      "price": 19000
+     },
+     {
+      "name": "봉골레 울면",
+      "price": 19500
+     },
+     {
+      "name": "마라 크림 새우 리조또",
+      "price": 28000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/138978252",
+     "menus": "https://place.map.kakao.com/138978252"
+    }
+   },
+   "seen": "slide_01.jpg 왼쪽 아래 칸 「중앙감속기, 서울 성동구 성수일로6길 7-1 1층」",
+   "reason": "카카오 중앙감속기의 이름이 칸 이름과 겹치고 도로명(성수일로6길 7-1)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 4,
+   "place": {
+    "kakao_place_id": "79399961",
+    "name": "천하제일솥뚜껑",
+    "address": "서울 성동구 성수동2가 333-140",
+    "road_address": "서울 성동구 성수이로7길 27",
+    "latitude": 37.5415003900689,
+    "longitude": 127.053696409737,
+    "category": "음식점 > 한식 > 육류,고기",
+    "telephone": "02-499-1994",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "유황 생목살 160g",
+      "price": 17000
+     },
+     {
+      "name": "유황 생삼겹살 160g",
+      "price": 17000
+     },
+     {
+      "name": "간장게장밥",
+      "price": 9000
+     },
+     {
+      "name": "자가두부 두루치기(점심)",
+      "price": 10000
+     },
+     {
+      "name": "듀록 흑돼지 160g",
+      "price": 15000
+     },
+     {
+      "name": "냉동 삼겹살 160g",
+      "price": 13000
+     },
+     {
+      "name": "한우 차돌박이 150g",
+      "price": 26000
+     },
+     {
+      "name": "자가두부 한 모",
+      "price": 6000
+     },
+     {
+      "name": "자가두부 반 모",
+      "price": 4000
+     },
+     {
+      "name": "통돼지 김치찌개(점심)",
+      "price": 8000
+     },
+     {
+      "name": "폭탄계란찜",
+      "price": 5000
+     },
+     {
+      "name": "냉면집하려고 만든 냉면(물/비빔)",
+      "price": 7000
+     },
+     {
+      "name": "천하 2인세트",
+      "price": 54000
+     },
+     {
+      "name": "제일 3인세트",
+      "price": 71000
+     },
+     {
+      "name": "솥뚜껑 4인세트",
+      "price": 84000
+     },
+     {
+      "name": "솥뚜껑볶음밥",
+      "price": 3000
+     },
+     {
+      "name": "콩국수(여름한정)",
+      "price": 9000
+     },
+     {
+      "name": "한가득 소금육회(반판)",
+      "price": 13000
+     },
+     {
+      "name": "한가득 소금육회(한판)",
+      "price": 21000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/79399961",
+     "menus": "https://place.map.kakao.com/79399961"
+    }
+   },
+   "seen": "slide_01.jpg 오른쪽 아래 칸 「천하제일 솥뚜껑, 서울 성동구 성수이로 7길 27 1층」",
+   "reason": "카카오 천하제일솥뚜껑의 이름이 칸 이름과 겹치고 도로명(성수이로7길 27)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 5,
+   "place": {
+    "kakao_place_id": "1582924789",
+    "name": "이짜",
+    "address": "서울 성동구 성수동2가 299-13",
+    "road_address": "서울 성동구 광나루로4가길 33",
+    "latitude": 37.5487841202487,
+    "longitude": 127.055529221124,
+    "category": "음식점 > 양식 > 이탈리안",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "이짜 샐러드",
+      "price": 13000
+     },
+     {
+      "name": "레드 부라타 샐러드",
+      "price": 15000
+     },
+     {
+      "name": "트러플 빠께리 파스타",
+      "price": 24000
+     },
+     {
+      "name": "앤초비 파스타",
+      "price": 25000
+     },
+     {
+      "name": "나폴리 라구 파스타",
+      "price": 26000
+     },
+     {
+      "name": "보타르가 파스타",
+      "price": 28000
+     },
+     {
+      "name": "마리나라 피자",
+      "price": 15000
+     },
+     {
+      "name": "마르게리타 피자",
+      "price": 18000
+     },
+     {
+      "name": "앤초비&루꼴라 피자",
+      "price": 21000
+     },
+     {
+      "name": "디아볼라 피자",
+      "price": 23000
+     },
+     {
+      "name": "6치즈 피자",
+      "price": 25000
+     },
+     {
+      "name": "클래시카 피자",
+      "price": 27000
+     },
+     {
+      "name": "마리나라 이짜",
+      "price": 17000
+     },
+     {
+      "name": "스모크 마르게리타 이짜",
+      "price": 21000
+     },
+     {
+      "name": "초리조 이짜",
+      "price": 25000
+     },
+     {
+      "name": "트러플&콤부 이짜",
+      "price": 29000
+     },
+     {
+      "name": "잠봉 이짜",
+      "price": 29000
+     },
+     {
+      "name": "프라운",
+      "price": 24000
+     },
+     {
+      "name": "옥토퍼스",
+      "price": 29000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1582924789",
+     "menus": "https://place.map.kakao.com/1582924789"
+    }
+   },
+   "seen": "slide_02.jpg 왼쪽 위 칸 「이짜, 서울 성동구 광나루로4가길 33 1층」",
+   "reason": "카카오 이짜의 이름이 칸 이름과 겹치고 도로명(광나루로4가길 33)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 6,
+   "place": {
+    "kakao_place_id": "1601967139",
+    "name": "데이릿 성수점",
+    "address": "서울 성동구 성수동1가 8-24",
+    "road_address": "서울 성동구 상원1길 39",
+    "latitude": 37.5469534001546,
+    "longitude": 127.046974060552,
+    "category": "음식점 > 아시아음식",
+    "telephone": "0507-1308-2905",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "묵은지육회마키(6p)",
+      "price": 13800
+     },
+     {
+      "name": "직화 한우 마키",
+      "price": 14800
+     },
+     {
+      "name": "데이릿 하이볼",
+      "price": 9800
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1601967139",
+     "menus": "https://place.map.kakao.com/1601967139"
+    }
+   },
+   "seen": "slide_02.jpg 오른쪽 위 칸 「데이릿 성수, 서울 성동구 상원1길 39 지하1층」",
+   "reason": "카카오 데이릿 성수점의 이름이 칸 이름과 겹치고 도로명(상원1길 39)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 7,
+   "place": {
+    "kakao_place_id": "218673607",
+    "name": "고로고로 성수",
+    "address": "서울 성동구 성수동2가 277-101",
+    "road_address": "서울 성동구 아차산로13길 16",
+    "latitude": 37.54476729469281,
+    "longitude": 127.06134025834403,
+    "category": "음식점 > 일식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "고로고로+게살",
+      "price": 22000
+     },
+     {
+      "name": "고로고로+우니",
+      "price": 24000
+     },
+     {
+      "name": "우니 참치 이꾸라덮밥",
+      "price": 28000
+     },
+     {
+      "name": "장어덮밥(특)",
+      "price": 35000
+     },
+     {
+      "name": "스테이크 장어덮밥",
+      "price": 30000
+     },
+     {
+      "name": "고로고로",
+      "price": 18000
+     },
+     {
+      "name": "고로고로+대방어",
+      "price": 24000
+     },
+     {
+      "name": "고로고로+단새우",
+      "price": 24000
+     },
+     {
+      "name": "고로고로 스페셜",
+      "price": 29000
+     },
+     {
+      "name": "고노와다 우니 까펠리니",
+      "price": 23000
+     },
+     {
+      "name": "함박 장어덮밥",
+      "price": 28000
+     },
+     {
+      "name": "게살 참치 이꾸라덮밥",
+      "price": 28000
+     },
+     {
+      "name": "함박 참치 이꾸라덮밥",
+      "price": 24000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/218673607",
+     "menus": "https://place.map.kakao.com/218673607"
+    }
+   },
+   "seen": "slide_02.jpg 왼쪽 아래 칸 「고로고로, 서울 성동구 아차산로13길 16 1층」",
+   "reason": "칸 이름과 겹치는 카카오 고로고로 성수가 도로명까지 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 8,
+   "place": {
+    "kakao_place_id": "604132008",
+    "name": "타논55 성수본점",
+    "address": "서울 성동구 성수동2가 328-13",
+    "road_address": "서울 성동구 뚝섬로9길 16",
+    "latitude": 37.53972686990136,
+    "longitude": 127.05638583491643,
+    "category": "음식점 > 아시아음식 > 동남아음식 > 태국음식",
+    "telephone": "02-467-1330",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "감자탕쌀국수",
+      "price": 13000
+     },
+     {
+      "name": "태국쌀국수",
+      "price": 11000
+     },
+     {
+      "name": "소고기쌀국수",
+      "price": 12000
+     },
+     {
+      "name": "커리쌀국수",
+      "price": 13000
+     },
+     {
+      "name": "곱창커리쌀국수",
+      "price": 18000
+     },
+     {
+      "name": "태국쌀국수피셋",
+      "price": 15000
+     },
+     {
+      "name": "똠얌매운쌀국수",
+      "price": 15000
+     },
+     {
+      "name": "똠양꿍해물쌀국수",
+      "price": 18000
+     },
+     {
+      "name": "태국쌀국수와새우볶음밥",
+      "price": 14000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/604132008",
+     "menus": "https://place.map.kakao.com/604132008"
+    }
+   },
+   "seen": "slide_02.jpg 오른쪽 아래 칸 「타논55, 서울 성동구 뚝섬로9길 16 1층」",
+   "reason": "카카오 타논55 성수본점의 이름이 칸 이름과 겹치고 도로명(뚝섬로9길 16)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 9,
+   "place": {
+    "kakao_place_id": "710526851",
+    "name": "세디치",
+    "address": "서울 성동구 성수동2가 277-43",
+    "road_address": "서울 성동구 성수이로22길 37",
+    "latitude": 37.5439221701352,
+    "longitude": 127.061315803162,
+    "category": "음식점 > 양식 > 이탈리안",
+    "telephone": "0503-7152-6886",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "마스카포네 감자 뇨끼",
+      "price": 23000
+     },
+     {
+      "name": "아마트리치아나",
+      "price": 22000
+     },
+     {
+      "name": "버터 파스타",
+      "price": 24000
+     },
+     {
+      "name": "블랙 리조또",
+      "price": 22000
+     },
+     {
+      "name": "새우 크럼블",
+      "price": 23000
+     },
+     {
+      "name": "프렌치 랙 (포크)",
+      "price": 39000
+     },
+     {
+      "name": "봉골레 세피아",
+      "price": 22000
+     },
+     {
+      "name": "바질페스토",
+      "price": 23000
+     },
+     {
+      "name": "초리조 까르보나라",
+      "price": 25000
+     },
+     {
+      "name": "크리스피 라구 뇨끼",
+      "price": 25000
+     },
+     {
+      "name": "은두야 라구",
+      "price": 26000
+     },
+     {
+      "name": "한우 1++채끝스테이크",
+      "price": 59000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/710526851",
+     "menus": "https://place.map.kakao.com/710526851"
+    }
+   },
+   "seen": "slide_03.jpg 왼쪽 위 칸 「세디치, 서울 성동구 성수이로22길 37 1층」",
+   "reason": "카카오 세디치의 이름이 칸 이름과 겹치고 도로명(성수이로22길 37)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 10,
+   "place": {
+    "kakao_place_id": "1343174515",
+    "name": "오일장",
+    "address": "서울 성동구 성수동1가 685-448",
+    "road_address": "서울 성동구 서울숲2길 20-8",
+    "latitude": 37.546908859707834,
+    "longitude": 127.04075133998906,
+    "category": "음식점 > 술집 > 와인바",
+    "telephone": "010-4001-9655",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "01:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "들기름미나리장아찌국수",
+      "price": 19800
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1343174515",
+     "menus": "https://place.map.kakao.com/1343174515"
+    }
+   },
+   "seen": "slide_03.jpg 오른쪽 위 칸 「오일장, 서울 성동구 서울숲2길 20-8 2층」",
+   "reason": "카카오 오일장의 이름이 칸 이름과 겹치고 도로명(서울숲2길 20-8)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 11,
+   "place": {
+    "kakao_place_id": "612293810",
+    "name": "달맞이광장바베큐 성수점",
+    "address": "서울 성동구 성수동2가 302-34",
+    "road_address": "서울 성동구 아차산로 82",
+    "latitude": 37.5451271138759,
+    "longitude": 127.05325203784,
+    "category": "음식점 > 한식 > 육류,고기",
+    "telephone": "070-8857-2222",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "소금바베큐",
+      "price": 26000
+     },
+     {
+      "name": "수제흑돼지 소시지와 매쉬감자",
+      "price": 27000
+     },
+     {
+      "name": "양념바베큐",
+      "price": 28000
+     },
+     {
+      "name": "매운양념바베큐",
+      "price": 28000
+     },
+     {
+      "name": "골뱅이쫄면",
+      "price": 27000
+     },
+     {
+      "name": "생감자튀김",
+      "price": 16000
+     },
+     {
+      "name": "치킨 (후라이드/양념/반반)",
+      "price": 23000
+     },
+     {
+      "name": "치킨 (양념/반반)",
+      "price": 24000
+     },
+     {
+      "name": "부산어묵냄비",
+      "price": 25000
+     },
+     {
+      "name": "쟁반라볶이",
+      "price": 19000
+     },
+     {
+      "name": "오븐치즈스파게티",
+      "price": 18000
+     },
+     {
+      "name": "즉석해물우동",
+      "price": 12000
+     },
+     {
+      "name": "해물해장라면",
+      "price": 11000
+     },
+     {
+      "name": "먹태구이",
+      "price": 19000
+     },
+     {
+      "name": "한치와 노가리",
+      "price": 19000
+     },
+     {
+      "name": "딸기요거트빙수",
+      "price": 17000
+     },
+     {
+      "name": "딸기팥빙수",
+      "price": 17000
+     },
+     {
+      "name": "아이스망고황도",
+      "price": 15000
+     },
+     {
+      "name": "쉬림프갈릭볶음밥",
+      "price": 3000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/612293810",
+     "menus": "https://place.map.kakao.com/612293810"
+    }
+   },
+   "seen": "slide_03.jpg 왼쪽 아래 칸 「달맞이광장바베큐, 서울 성동구 아차산로 82 1층」",
+   "reason": "카카오 달맞이광장바베큐 성수점의 이름이 칸 이름과 겹치고 도로명(아차산로 82)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 12,
+   "place": {
+    "kakao_place_id": "1282309711",
+    "name": "성수부두",
+    "address": "서울 성동구 성수동2가 316-22",
+    "road_address": "서울 성동구 연무장길 41-26",
+    "latitude": 37.5434219518814,
+    "longitude": 127.054287326288,
+    "category": "음식점 > 한식 > 해물,생선",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "산낙지",
+      "price": 9900
+     },
+     {
+      "name": "멍게",
+      "price": 9900
+     },
+     {
+      "name": "전복회",
+      "price": 9900
+     },
+     {
+      "name": "개불",
+      "price": 9900
+     },
+     {
+      "name": "해산물세트",
+      "price": 35900
+     },
+     {
+      "name": "동그란막회(숙성대광어)",
+      "price": 28900
+     },
+     {
+      "name": "회무침(광어,전복)",
+      "price": 22900
+     },
+     {
+      "name": "간장새우",
+      "price": 17900
+     },
+     {
+      "name": "포구전골",
+      "price": 25900
+     },
+     {
+      "name": "최우식's크림파스타",
+      "price": 11900
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1282309711",
+     "menus": "https://place.map.kakao.com/1282309711"
+    }
+   },
+   "seen": "slide_03.jpg 오른쪽 아래 칸 「성수부두, 서울 성동구 연무장길 41-26 지하1층」",
+   "reason": "카카오 성수부두의 이름이 칸 이름과 겹치고 도로명(연무장길 41-26)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 13,
+   "place": {
+    "kakao_place_id": "1493852185",
+    "name": "온량",
+    "address": "서울 성동구 성수동1가 668-54",
+    "road_address": "서울 성동구 서울숲4길 26-10",
+    "latitude": 37.5469079011998,
+    "longitude": 127.043440031512,
+    "category": "음식점 > 양식 > 이탈리안",
+    "telephone": "02-6403-3643",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "스파이시 로제 파스타",
+      "price": 19000
+     },
+     {
+      "name": "만조 크림 파스타",
+      "price": 19000
+     },
+     {
+      "name": "클래식 토마토 파스타",
+      "price": 18000
+     },
+     {
+      "name": "봉골레 파스타",
+      "price": 19000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1493852185",
+     "menus": "https://place.map.kakao.com/1493852185"
+    }
+   },
+   "seen": "slide_04.jpg 왼쪽 위 칸 「온량, 서울 성동구 서울숲4길 26-10 1층」",
+   "reason": "카카오 온량의 이름이 칸 이름과 겹치고 도로명(서울숲4길 26-10)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 14,
+   "place": {
+    "kakao_place_id": "2100429143",
+    "name": "엘더버거 성수",
+    "address": "서울 성동구 성수동1가 668-124",
+    "road_address": "서울 성동구 서울숲2길 40-7",
+    "latitude": 37.54631431073861,
+    "longitude": 127.0429813909152,
+    "category": "음식점 > 양식 > 햄버거",
+    "telephone": "02-462-5612",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "엘더클래식 (단품)",
+      "price": 11500
+     },
+     {
+      "name": "포레스트버거 (단품)",
+      "price": 17500
+     },
+     {
+      "name": "더블엘더클래식 (단품)",
+      "price": 17500
+     },
+     {
+      "name": "벨리버거 (단품)",
+      "price": 15500
+     },
+     {
+      "name": "뉴클래식 (단품)",
+      "price": 14500
+     },
+     {
+      "name": "베이컨치즈버거 (단품)",
+      "price": 14500
+     },
+     {
+      "name": "칠리치즈버거 (단품)",
+      "price": 17500
+     },
+     {
+      "name": "엘더클래식 (세트)",
+      "price": 16500
+     },
+     {
+      "name": "더블엘더클래식 (세트)",
+      "price": 22500
+     },
+     {
+      "name": "뉴클래식 (세트)",
+      "price": 19500
+     },
+     {
+      "name": "베이컨치즈버거 (세트)",
+      "price": 19500
+     },
+     {
+      "name": "벨리버거 (세트)",
+      "price": 20500
+     },
+     {
+      "name": "칠리치즈버거 (세트)",
+      "price": 22500
+     },
+     {
+      "name": "포레스트버거 (세트)",
+      "price": 22500
+     },
+     {
+      "name": "과카몰리버거 (단품)",
+      "price": 13500
+     },
+     {
+      "name": "과카몰리버거 (세트)",
+      "price": 18500
+     },
+     {
+      "name": "키토버거 (단품)",
+      "price": 13000
+     },
+     {
+      "name": "키토버거 (세트)",
+      "price": 18000
+     },
+     {
+      "name": "코울슬로",
+      "price": 3500
+     },
+     {
+      "name": "멕시칸콘샐러드",
+      "price": 3500
+     },
+     {
+      "name": "코울슬로반/콘샐러드반",
+      "price": 4000
+     },
+     {
+      "name": "시저샐러드",
+      "price": 11000
+     },
+     {
+      "name": "바닐라쉐이크",
+      "price": 6900
+     },
+     {
+      "name": "딸기쉐이크",
+      "price": 7900
+     },
+     {
+      "name": "초콜릿쉐이크",
+      "price": 7900
+     },
+     {
+      "name": "솔티드카라멜쉐이크",
+      "price": 7900
+     },
+     {
+      "name": "오레오쉐이크",
+      "price": 7900
+     },
+     {
+      "name": "까페오레쉐이크",
+      "price": 7900
+     },
+     {
+      "name": "오렌지주스",
+      "price": 4000
+     },
+     {
+      "name": "아메리카노",
+      "price": 4500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2100429143",
+     "menus": "https://place.map.kakao.com/2100429143"
+    }
+   },
+   "seen": "slide_04.jpg 오른쪽 위 칸 「엘더버거, 서울 성동구 서울숲2길 40-7 1층」",
+   "reason": "카카오 엘더버거 성수의 이름이 칸 이름과 겹치고 도로명(서울숲2길 40-7)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 15,
+   "place": {
+    "kakao_place_id": "136249701",
+    "name": "스아게 성수점",
+    "address": "서울 성동구 성수동1가 8-16",
+    "road_address": "서울 성동구 왕십리로4길 28-2",
+    "latitude": 37.5471193269535,
+    "longitude": 127.046613181857,
+    "category": "음식점 > 일식",
+    "telephone": "010-7754-5023",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "가쿠니카레",
+      "price": 14500
+     },
+     {
+      "name": "튀긴 닭다리 카레",
+      "price": 13500
+     },
+     {
+      "name": "하와이안새우카레",
+      "price": 15000
+     },
+     {
+      "name": "삶은 닭다리 카레",
+      "price": 13500
+     },
+     {
+      "name": "야채 카레",
+      "price": 13000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/136249701",
+     "menus": "https://place.map.kakao.com/136249701"
+    }
+   },
+   "seen": "slide_04.jpg 왼쪽 아래 칸 「스아게, 서울 성동구 왕십리로4길 28-2 2층」",
+   "reason": "카카오 스아게 성수점의 이름이 칸 이름과 겹치고 도로명(왕십리로4길 28-2)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 16,
+   "place": null,
+   "seen": "slide_04.jpg 오른쪽 아래 칸 「클로버, 서울 성동구 연무장길 14-2」",
+   "reason": "카카오 검색 API, 카카오맵 웹, 칸 주소 25m 안 음식점 검색 어디에도 연무장길 14-2 의 클로버가 없다. 카카오의 성수 클로버는 꽃집(성덕정3길 5-1, 둘레9길 10)뿐이고, 네이버 지역 검색에만 「클로버 성수」 바(연무장길 14-2 지하1층)가 있어 붙일 카카오 장소가 없다."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 17,
+   "place": {
+    "kakao_place_id": "142054376",
+    "name": "누메로도스",
+    "address": "서울 성동구 성수동1가 656-1021",
+    "road_address": "서울 성동구 상원1길 35-9",
+    "latitude": 37.546356784437194,
+    "longitude": 127.04736069202619,
+    "category": "음식점 > 양식 > 이탈리안",
+    "telephone": "02-468-7943",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "아마트리치아나",
+      "price": 19000
+     },
+     {
+      "name": "까르보나라",
+      "price": 18000
+     },
+     {
+      "name": "스콜리오오일파스타",
+      "price": 21000
+     },
+     {
+      "name": "스콜리오로제파스타",
+      "price": 23000
+     },
+     {
+      "name": "새우오일파스타",
+      "price": 19000
+     },
+     {
+      "name": "시금치크림파스타",
+      "price": 18000
+     },
+     {
+      "name": "알라노르마파스타",
+      "price": 19000
+     },
+     {
+      "name": "비스큐",
+      "price": 20000
+     },
+     {
+      "name": "스콜리오토마토파스타",
+      "price": 23000
+     },
+     {
+      "name": "봉골레",
+      "price": 19000
+     },
+     {
+      "name": "버섯오일파스타",
+      "price": 19000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/142054376",
+     "menus": "https://place.map.kakao.com/142054376"
+    }
+   },
+   "seen": "slide_05.jpg 왼쪽 위 칸 「누메로도스, 서울 성동구 상원1길 35-9」",
+   "reason": "카카오 누메로도스의 이름이 칸 이름과 겹치고 도로명(상원1길 35-9)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 18,
+   "place": {
+    "kakao_place_id": "27417406",
+    "name": "서울숲누룽지통닭구이",
+    "address": "서울 성동구 성수동1가 656-940",
+    "road_address": "서울 성동구 왕십리로5길 10",
+    "latitude": 37.54695980050319,
+    "longitude": 127.04440418923618,
+    "category": "음식점 > 치킨",
+    "telephone": "02-462-9920",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "누룽지 통닭",
+      "price": 24000
+     },
+     {
+      "name": "누룽지 콘치즈",
+      "price": 28000
+     },
+     {
+      "name": "누룽지 파닭",
+      "price": 26000
+     },
+     {
+      "name": "누룽지 양파닭",
+      "price": 26000
+     },
+     {
+      "name": "누룽지 불치즈",
+      "price": 30000
+     },
+     {
+      "name": "누룽지 양념",
+      "price": 26000
+     },
+     {
+      "name": "누룽지 파콘치즈",
+      "price": 30000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/27417406",
+     "menus": "https://place.map.kakao.com/27417406"
+    }
+   },
+   "seen": "slide_05.jpg 오른쪽 위 칸 「서울숲누룽지통닭구이, 서울 성동구 왕십리로5길 10」",
+   "reason": "카카오 서울숲누룽지통닭구이의 이름이 칸 이름과 겹치고 도로명(왕십리로5길 10)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 19,
+   "place": {
+    "kakao_place_id": "15225276",
+    "name": "성수동간판없는집",
+    "address": "서울 성동구 성수동1가 14-70",
+    "road_address": "서울 성동구 성수일로 59-1",
+    "latitude": 37.54590338799391,
+    "longitude": 127.05001624500181,
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+    "telephone": "010-559-2634",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:30",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:30",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:30",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:30",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "숙주국물닭발 단품",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/15225276",
+     "menus": "https://place.map.kakao.com/15225276"
+    }
+   },
+   "seen": "slide_05.jpg 왼쪽 아래 칸 「성수동 간판없는집, 서울 성동구 성수일로 59-1 1층」",
+   "reason": "카카오 성수동간판없는집의 이름이 칸 이름과 겹치고 도로명(성수일로 59-1)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 20,
+   "place": {
+    "kakao_place_id": "27373628",
+    "name": "할머니의레시피",
+    "address": "서울 성동구 성수동1가 668-108",
+    "road_address": "서울 성동구 서울숲2길 44-12",
+    "latitude": 37.54617281557421,
+    "longitude": 127.04308654785041,
+    "category": "음식점 > 한식",
+    "telephone": "02-467-5101",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "숨뼈국",
+      "price": 12000
+     },
+     {
+      "name": "간장 돌게장",
+      "price": 16000
+     },
+     {
+      "name": "쌈밥정식",
+      "price": 15000
+     },
+     {
+      "name": "한우떡갈비정식",
+      "price": 17000
+     },
+     {
+      "name": "생일상차림(저녁특선)",
+      "price": 25000
+     },
+     {
+      "name": "고추장불고기(점심특선)",
+      "price": 8800
+     },
+     {
+      "name": "버섯불고기(점심특선)",
+      "price": 8800
+     },
+     {
+      "name": "버섯부추비빕밥",
+      "price": 11000
+     },
+     {
+      "name": "강경젓갈쌈밥",
+      "price": 13000
+     },
+     {
+      "name": "비빔밥불고기정식",
+      "price": 15000
+     },
+     {
+      "name": "생선구이정식",
+      "price": 12000
+     },
+     {
+      "name": "한우떡갈비",
+      "price": 34000
+     },
+     {
+      "name": "직화바싹불고기(300g)",
+      "price": 23000
+     },
+     {
+      "name": "제육볶음(300g)",
+      "price": 20000
+     },
+     {
+      "name": "골뱅이소면",
+      "price": 20000
+     },
+     {
+      "name": "강경젓갈비빔밥",
+      "price": 13000
+     },
+     {
+      "name": "버섯부추비빔밥",
+      "price": 11000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/27373628",
+     "menus": "https://place.map.kakao.com/27373628"
+    }
+   },
+   "seen": "slide_05.jpg 오른쪽 아래 칸 「할머니의 레시피, 서울 성동구 서울숲2길 44-12」",
+   "reason": "카카오 할머니의레시피의 이름이 칸 이름과 겹치고 도로명(서울숲2길 44-12)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 21,
+   "place": {
+    "kakao_place_id": "2025402668",
+    "name": "난포",
+    "address": "서울 성동구 성수동1가 668-79",
+    "road_address": "서울 성동구 서울숲4길 18-8",
+    "latitude": 37.54701449471155,
+    "longitude": 127.04268418055707,
+    "category": "음식점 > 한식",
+    "telephone": "02-468-1540",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:50"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:50"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:50"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:50"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:50"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "강된장쌈밥",
+      "price": 12000
+     },
+     {
+      "name": "투뿔육회 묵은지말이",
+      "price": 22000
+     },
+     {
+      "name": "곰국",
+      "price": 16000
+     },
+     {
+      "name": "돌문어간장국수",
+      "price": 14000
+     },
+     {
+      "name": "제철회국수",
+      "price": 14000
+     },
+     {
+      "name": "전복들깨국수",
+      "price": 16000
+     },
+     {
+      "name": "제철회묵은지말이",
+      "price": 16000
+     },
+     {
+      "name": "새우감자전",
+      "price": 20000
+     },
+     {
+      "name": "문어숙회",
+      "price": 28000
+     },
+     {
+      "name": "대구전",
+      "price": 26000
+     },
+     {
+      "name": "한우수육",
+      "price": 38000
+     },
+     {
+      "name": "한우육전",
+      "price": 38000
+     },
+     {
+      "name": "한우보양전골",
+      "price": 58000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2025402668",
+     "menus": "https://place.map.kakao.com/2025402668"
+    }
+   },
+   "seen": "slide_06.jpg 왼쪽 위 칸 「난포, 서울 성동구 서울숲4길 18-8 지층」",
+   "reason": "카카오 난포의 이름이 칸 이름과 겹치고 도로명(서울숲4길 18-8)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 22,
+   "place": {
+    "kakao_place_id": "2024664789",
+    "name": "쵸리상경 성수점",
+    "address": "서울 성동구 성수동1가 668-79",
+    "road_address": "서울 성동구 서울숲4길 18-8",
+    "latitude": 37.5470325146852,
+    "longitude": 127.04268419083205,
+    "category": "음식점 > 한식",
+    "telephone": "02-6402-0085",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "스테이크 솥밥",
+      "price": 25000
+     },
+     {
+      "name": "연어 솥밥",
+      "price": 18000
+     },
+     {
+      "name": "표고 멘보샤(4pc)",
+      "price": 14000
+     },
+     {
+      "name": "갈비 솥밥",
+      "price": 18000
+     },
+     {
+      "name": "전복장 솥밥",
+      "price": 19000
+     },
+     {
+      "name": "수비드 된장 통삼겹구이",
+      "price": 25000
+     },
+     {
+      "name": "언양식 낙잡불고기 솥밥",
+      "price": 18000
+     },
+     {
+      "name": "표고 멘보샤(6pc)",
+      "price": 20000
+     },
+     {
+      "name": "방어회 바질 페스토",
+      "price": 25000
+     },
+     {
+      "name": "장어감태구이",
+      "price": 17000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2024664789",
+     "menus": "https://place.map.kakao.com/2024664789"
+    }
+   },
+   "seen": "slide_06.jpg 오른쪽 위 칸 「쵸리상경, 서울 성동구 서울숲4길 18-8 2층」",
+   "reason": "카카오 쵸리상경 성수점의 이름이 칸 이름과 겹치고 도로명(서울숲4길 18-8)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 23,
+   "place": {
+    "kakao_place_id": "1965582130",
+    "name": "제스티살룬 성수",
+    "address": "서울 성동구 성수동1가 668-30",
+    "road_address": "서울 성동구 서울숲4길 13",
+    "latitude": 37.547564189547295,
+    "longitude": 127.04244685499071,
+    "category": "음식점 > 양식 > 햄버거",
+    "telephone": "02-2205-2622",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "와사비 쉬림프",
+      "price": 11300
+     },
+     {
+      "name": "할라피뇨 타르타르 쉬림프",
+      "price": 11300
+     },
+     {
+      "name": "치즈 슬로 쉬림프",
+      "price": 11800
+     },
+     {
+      "name": "레몬 바질 쉬림프",
+      "price": 11800
+     },
+     {
+      "name": "2X 치즈",
+      "price": 9300
+     },
+     {
+      "name": "2X 치즈 (더블)",
+      "price": 12800
+     },
+     {
+      "name": "제스티 갈릭",
+      "price": 10300
+     },
+     {
+      "name": "제스티 갈릭 (더블)",
+      "price": 13800
+     },
+     {
+      "name": "제스티 치폴레",
+      "price": 10300
+     },
+     {
+      "name": "제스티 치폴레 (더블)",
+      "price": 13800
+     },
+     {
+      "name": "핫 치폴레 크리스피 윙 ( 4PC )",
+      "price": 7300
+     },
+     {
+      "name": "갈릭 텐더 (4PC )",
+      "price": 7300
+     },
+     {
+      "name": "제스티 캐서롤",
+      "price": 13800
+     },
+     {
+      "name": "이브닝콤보",
+      "price": 23900
+     },
+     {
+      "name": "핫 치폴레 텐더 ( 4PC )",
+      "price": 7300
+     },
+     {
+      "name": "베이직 프라이즈",
+      "price": 4300
+     },
+     {
+      "name": "치즈 프라이즈",
+      "price": 5300
+     },
+     {
+      "name": "갈릭 치즈 프라이즈",
+      "price": 6300
+     },
+     {
+      "name": "미트 칠리 프라이즈",
+      "price": 6800
+     },
+     {
+      "name": "프라이즈콤보",
+      "price": null
+     },
+     {
+      "name": "치킨콤보",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1965582130",
+     "menus": "https://place.map.kakao.com/1965582130"
+    }
+   },
+   "seen": "slide_06.jpg 왼쪽 아래 칸 「제스티살룬 성수, 서울 성동구 서울숲4길 13 1층」",
+   "reason": "카카오 제스티살룬 성수의 이름이 칸 이름과 겹치고 도로명(서울숲4길 13)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 24,
+   "place": null,
+   "seen": "slide_06.jpg 오른쪽 아래 칸 「팩피, 서울 성동구 왕십리로 136 1층」",
+   "reason": "카카오 검색 API와 카카오맵 웹에 팩피가 없고, 칸 주소 왕십리로 136 의 카카오 음식점은 소인수서울과 무브온뿐이다. 네이버 블로그(2026-05-16, 2026-08-27)에 팩피를 마감하고 신당동에 SUCD 를 새로 열었다는 글이 있어 문을 닫은 가게로 보고 고르지 않았다(네이버 지역 검색의 「팩피」 결과도 중구 신당동 SUCD 뿐이다)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 25,
+   "place": {
+    "kakao_place_id": "506510646",
+    "name": "계월곰탕",
+    "address": "서울 성동구 성수동1가 72-41",
+    "road_address": "서울 성동구 성덕정3길 8",
+    "latitude": 37.539560436533606,
+    "longitude": 127.04763134588184,
+    "category": "음식점 > 한식 > 곰탕",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "백곰탕(중)",
+      "price": 11000
+     },
+     {
+      "name": "홍곰탕(중)",
+      "price": 12000
+     },
+     {
+      "name": "닭무침",
+      "price": 18000
+     },
+     {
+      "name": "닭수육",
+      "price": 18000
+     },
+     {
+      "name": "백곰탕(대)",
+      "price": 13000
+     },
+     {
+      "name": "홍곰탕(대)",
+      "price": 14000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/506510646",
+     "menus": "https://place.map.kakao.com/506510646"
+    }
+   },
+   "seen": "slide_07.jpg 왼쪽 위 칸 「계월, 서울 성동구 성덕정3길 8 1층」",
+   "reason": "칸 이름 「계월」과 겹치는 카카오 계월곰탕이 도로명까지 같고 사진의 닭곰탕과 맞는다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 26,
+   "place": null,
+   "seen": "slide_07.jpg 오른쪽 위 칸 「성수찌개, 서울 성동구 연무장7길 7-1」",
+   "reason": "카카오 검색 API, 카카오맵 웹, 칸 주소 25m 안 음식점에 성수찌개가 없다. 네이버 블로그(2026-09-02)에 연무장7길 7-1 에 칼하트 WIP 매장이 열렸고 「과거 시옹마오, 오늘와인한잔, 성수찌개 등이 있던 건물」이라는 글이 있어 문을 닫은 가게로 보고 고르지 않았다."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 27,
+   "place": {
+    "kakao_place_id": "1590694902",
+    "name": "마리오네",
+    "address": "서울 성동구 성수동2가 299-50",
+    "road_address": "서울 성동구 광나루로2길 23-1",
+    "latitude": 37.548928843183525,
+    "longitude": 127.05431847915126,
+    "category": "음식점 > 양식 > 이탈리안",
+    "telephone": "02-466-6777",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "가리발디",
+      "price": 29000
+     },
+     {
+      "name": "프로슈토 부팔라",
+      "price": 32000
+     },
+     {
+      "name": "보따르가",
+      "price": 41000
+     },
+     {
+      "name": "6포르마지",
+      "price": 28000
+     },
+     {
+      "name": "라구라구",
+      "price": 28000
+     },
+     {
+      "name": "프리아리엘리",
+      "price": 29000
+     },
+     {
+      "name": "디아볼라 클라시카",
+      "price": 27000
+     },
+     {
+      "name": "모르타델라 피스타끼오",
+      "price": 29000
+     },
+     {
+      "name": "나폴리",
+      "price": 27000
+     },
+     {
+      "name": "마리나라",
+      "price": 18000
+     },
+     {
+      "name": "프로볼라 에 페페",
+      "price": 25000
+     },
+     {
+      "name": "마르게리따 클라시카",
+      "price": 24000
+     },
+     {
+      "name": "마르게리따 마리오네",
+      "price": 30000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1590694902",
+     "menus": "https://place.map.kakao.com/1590694902"
+    }
+   },
+   "seen": "slide_07.jpg 왼쪽 아래 칸 「마리오네, 서울 성동구 광나루로2길 23-1 1층」",
+   "reason": "카카오 마리오네의 이름이 칸 이름과 겹치고 도로명(광나루로2길 23-1)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 28,
+   "place": {
+    "kakao_place_id": "952253898",
+    "name": "다로베",
+    "address": "서울 성동구 성수동1가 685-295",
+    "road_address": "서울 성동구 서울숲길 51",
+    "latitude": 37.54816129935634,
+    "longitude": 127.04314314193525,
+    "category": "음식점 > 양식 > 피자",
+    "telephone": "02-465-3666",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "Darobe",
+      "price": 27000
+     },
+     {
+      "name": "Marggerita Buffalo",
+      "price": 24000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/952253898",
+     "menus": "https://place.map.kakao.com/952253898"
+    }
+   },
+   "seen": "slide_07.jpg 오른쪽 아래 칸 「다로베, 서울 성동구 서울숲길 51 1층」",
+   "reason": "카카오 다로베의 이름이 칸 이름과 겹치고 도로명(서울숲길 51)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 29,
+   "place": {
+    "kakao_place_id": "1213628865",
+    "name": "고우성수",
+    "address": "서울 성동구 성수동2가 301-52",
+    "road_address": "서울 성동구 연무장길 9-1",
+    "latitude": 37.5439325963635,
+    "longitude": 127.050734600116,
+    "category": "음식점 > 한식",
+    "telephone": "0502-1900-0335",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "18:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "스테이크솥밥",
+      "price": 22000
+     },
+     {
+      "name": "장어솥밥",
+      "price": 19500
+     },
+     {
+      "name": "치즈닭갈비솥밥",
+      "price": 15800
+     },
+     {
+      "name": "삼겹솥밥",
+      "price": 14900
+     },
+     {
+      "name": "가지솥밥",
+      "price": 13500
+     },
+     {
+      "name": "소불고기솥밥",
+      "price": 15500
+     },
+     {
+      "name": "김치날치알솥밥",
+      "price": 13500
+     },
+     {
+      "name": "순살고등어솥밥",
+      "price": 12500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1213628865",
+     "menus": "https://place.map.kakao.com/1213628865"
+    }
+   },
+   "seen": "slide_08.jpg 왼쪽 위 칸 「고우성수, 서울 성동구 연무장길 9-1 2층」",
+   "reason": "카카오 고우성수의 이름이 칸 이름과 겹치고 도로명(연무장길 9-1)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 30,
+   "place": {
+    "kakao_place_id": "1473071277",
+    "name": "후오마라&바오 본점",
+    "address": "서울 성동구 성수동1가 8-9",
+    "road_address": "서울 성동구 왕십리로4길 24",
+    "latitude": 37.5467697894345,
+    "longitude": 127.046486224749,
+    "category": "음식점 > 중식 > 중국요리",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "철판마라플래터(3인)",
+      "price": 19900
+     },
+     {
+      "name": "후오마라탕(1~2인)",
+      "price": 17900
+     },
+     {
+      "name": "유린기",
+      "price": 15900
+     },
+     {
+      "name": "칠리새우",
+      "price": 16900
+     },
+     {
+      "name": "크림새우",
+      "price": 15900
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1473071277",
+     "menus": "https://place.map.kakao.com/1473071277"
+    }
+   },
+   "seen": "slide_08.jpg 오른쪽 위 칸 「후오마라, 서울 성동구 왕십리로4길 24 1층」",
+   "reason": "칸 이름 「후오마라」와 겹치는 카카오 후오마라&바오 본점이 도로명까지 같고 사진의 마라와 바오와 맞는다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 31,
+   "place": {
+    "kakao_place_id": "1164346957",
+    "name": "대엽",
+    "address": "서울 성동구 성수동1가 656-1661",
+    "road_address": "서울 성동구 왕십리로2길 36",
+    "latitude": 37.5425973354676,
+    "longitude": 127.048543035373,
+    "category": "음식점 > 한식 > 냉면",
+    "telephone": "02-463-1994",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "평양냉면",
+      "price": 13000
+     },
+     {
+      "name": "만두지짐이(8pc)",
+      "price": 16000
+     },
+     {
+      "name": "비빔냉면",
+      "price": 13000
+     },
+     {
+      "name": "들기름냉면",
+      "price": 14000
+     },
+     {
+      "name": "한우육개장",
+      "price": 14000
+     },
+     {
+      "name": "한우만둣국",
+      "price": 13000
+     },
+     {
+      "name": "갈비탕 (하루 30그릇)",
+      "price": 22000
+     },
+     {
+      "name": "평양손만두(8pc)",
+      "price": 12000
+     },
+     {
+      "name": "평양손만두(4pc)",
+      "price": 6000
+     },
+     {
+      "name": "만두지짐이 (4pc)",
+      "price": 8000
+     },
+     {
+      "name": "제육",
+      "price": 29000
+     },
+     {
+      "name": "제육(반접시)",
+      "price": 15000
+     },
+     {
+      "name": "소고기수육 (한 접시)",
+      "price": 43000
+     },
+     {
+      "name": "소고기수육 (반 접시)",
+      "price": 22000
+     },
+     {
+      "name": "어복쟁반",
+      "price": 59000
+     },
+     {
+      "name": "녹두지짐이",
+      "price": 13000
+     },
+     {
+      "name": "모듬전",
+      "price": 33000
+     },
+     {
+      "name": "호박전",
+      "price": 13000
+     },
+     {
+      "name": "대구전",
+      "price": 15000
+     },
+     {
+      "name": "새우전",
+      "price": 14000
+     },
+     {
+      "name": "육전",
+      "price": 17000
+     },
+     {
+      "name": "제육반수육반",
+      "price": 36000
+     },
+     {
+      "name": "평양술밥",
+      "price": 15000
+     },
+     {
+      "name": "불스지",
+      "price": 29000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1164346957",
+     "menus": "https://place.map.kakao.com/1164346957"
+    }
+   },
+   "seen": "slide_08.jpg 왼쪽 아래 칸 「대엽, 서울 성동구 왕십리로2길 36 1층」",
+   "reason": "카카오 대엽이 도로명까지 같고, 옆 번지(왕십리로2길 38)의 대엽누들라이브바는 주소가 달라 뺐다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 32,
+   "place": null,
+   "seen": "slide_08.jpg 오른쪽 아래 칸 「오와리, 서울 성동구 서울숲2길 19-18 2층」",
+   "reason": "칸 주소 서울숲2길 19-18 2층에 카카오 오와리가 없다(같은 번지 카카오 음식점은 1층 엘몰리노뿐이고, 2026-08-21 네이버 블로그는 2층을 로스터리 카페로 적는다). 카카오의 오와리는 왕십리로10길 17 의 「오와리 본점」(235219656, 칸 주소에서 약 481m, 블로그에서는 뚝섬점) 하나뿐이고, 오와리는 성수에 연무장길 13 본점과 왕십리로10길 17 뚝섬점 등 지점이 여럿이라 칸이 가리키는 지점을 가를 수 없어 비웠다."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 33,
+   "place": {
+    "kakao_place_id": "13289056",
+    "name": "소문난성수감자탕",
+    "address": "서울 성동구 성수동2가 315-100",
+    "road_address": "서울 성동구 연무장길 45",
+    "latitude": 37.5428308422967,
+    "longitude": 127.05440457812,
+    "category": "음식점 > 한식 > 감자탕",
+    "telephone": "02-465-6580",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "감자탕 (대)",
+      "price": 49000
+     },
+     {
+      "name": "감자탕 (중)",
+      "price": 37000
+     },
+     {
+      "name": "감자탕 (소)",
+      "price": 32000
+     },
+     {
+      "name": "라면",
+      "price": 3000
+     },
+     {
+      "name": "감자국식사 (일반)",
+      "price": 12000
+     },
+     {
+      "name": "감자국식사 (우거지)",
+      "price": 13000
+     },
+     {
+      "name": "감자국식사 (곱배기)",
+      "price": 13000
+     },
+     {
+      "name": "감자국식사 (우거지곱배기)",
+      "price": 14000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/13289056",
+     "menus": "https://place.map.kakao.com/13289056"
+    }
+   },
+   "seen": "slide_09.jpg 왼쪽 위 칸 「소문난성수감자탕, 서울 성동구 연무장길 45」",
+   "reason": "카카오 소문난성수감자탕 본관이 도로명까지 같다(별관과 주차장은 연무장7길 4). 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 34,
+   "place": {
+    "kakao_place_id": "12055448",
+    "name": "대성갈비",
+    "address": "서울 성동구 성수동1가 656-591",
+    "road_address": "서울 성동구 상원1길 26",
+    "latitude": 37.546194169989704,
+    "longitude": 127.04843220827088,
+    "category": "음식점 > 한식 > 육류,고기 > 갈비",
+    "telephone": "02-464-3012",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "돼지갈비",
+      "price": 20000
+     },
+     {
+      "name": "소갈비",
+      "price": 40000
+     },
+     {
+      "name": "살치살",
+      "price": 40000
+     },
+     {
+      "name": "차돌박이",
+      "price": 33000
+     },
+     {
+      "name": "갈비살",
+      "price": 33000
+     },
+     {
+      "name": "삼겹살",
+      "price": 20000
+     },
+     {
+      "name": "목살",
+      "price": 20000
+     },
+     {
+      "name": "백반",
+      "price": 10000
+     },
+     {
+      "name": "냉면",
+      "price": 5000
+     },
+     {
+      "name": "포장게장",
+      "price": 20000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/12055448",
+     "menus": "https://place.map.kakao.com/12055448"
+    }
+   },
+   "seen": "slide_09.jpg 오른쪽 위 칸 「대성갈비, 서울 성동구 상원1길 26」",
+   "reason": "카카오 대성갈비의 이름이 칸 이름과 겹치고 도로명(상원1길 26)이 칸 주소와 같다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 35,
+   "place": {
+    "kakao_place_id": "8416853",
+    "name": "성수족발",
+    "address": "서울 성동구 성수동2가 289-273",
+    "road_address": "서울 성동구 아차산로7길 7",
+    "latitude": 37.54602762815355,
+    "longitude": 127.05431637398702,
+    "category": "음식점 > 한식 > 육류,고기 > 족발,보쌈",
+    "telephone": "02-464-0425",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "족발 (대)",
+      "price": 50000
+     },
+     {
+      "name": "족발 (중)",
+      "price": 45000
+     },
+     {
+      "name": "족발 (특대)",
+      "price": 55000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/8416853",
+     "menus": "https://place.map.kakao.com/8416853"
+    }
+   },
+   "seen": "slide_09.jpg 왼쪽 아래 칸 「성수족발, 서울 성동구 아차산로7길 7」",
+   "reason": "카카오 성수족발이 도로명까지 같고, 같은 건물의 박돼장은 이름이 달라 뺐다. 카카오맵 상태 Y(영업 중)."
+  },
+  {
+   "shortcode": "DcxtWQ_gRit",
+   "media_id": 16599,
+   "order": 36,
+   "place": {
+    "kakao_place_id": "2107050490",
+    "name": "소인수서울",
+    "address": "서울 성동구 성수동1가 656-947",
+    "road_address": "서울 성동구 왕십리로 136",
+    "latitude": 37.54965374842495,
+    "longitude": 127.04450537216391,
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "telephone": "02-464-2177",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "14:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "14:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "특양밥(2인)",
+      "price": 12000
+     },
+     {
+      "name": "곱창 모둠구이(1인분 180g)",
+      "price": 29000
+     },
+     {
+      "name": "곱창전골(1인)",
+      "price": 22000
+     },
+     {
+      "name": "[점심메뉴] 한우 곱창 해장국",
+      "price": 12000
+     },
+     {
+      "name": "[점심메뉴] 한우 소고기 해장국",
+      "price": 12000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2107050490",
+     "menus": "https://place.map.kakao.com/2107050490"
+    }
+   },
+   "seen": "slide_09.jpg 오른쪽 아래 칸 「소인수서울, 서울 성동구 왕십리로 136 1층」",
+   "reason": "카카오 소인수서울이 도로명과 층까지 같다(같은 건물의 팩피는 24번 칸). 카카오맵 상태 Y(영업 중)."
+  }
+ ]
+}
