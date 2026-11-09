@@ -41,7 +41,7 @@ def category(text, nr):
     if "해외" in text: return "해외"
     if re.search(r"레시피|집에서", text): return "레시피와 집밥"
     if "기간 한정" in text: return "기간 한정 행사"
-    if "DM" in text: return "장소 이름을 적지 않음"
+    if "DM" in text or "이름을 적지 않음" in text: return "장소 이름을 적지 않음"   # 팔로우와 댓글을 단 사람에게만 알려 주는 글(2026-11-09)
     return "장소가 없는 글(뉴스, 정보, 일상)"
 
 def detail(text, nr):

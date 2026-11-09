@@ -6284,5 +6284,68 @@
     "lng": 126.961889988454
    }
   ]
+ },
+ {
+  "code": "DfHGVs8ygu6",
+  "order": 0,
+  "url": "https://www.instagram.com/p/DfHGVs8ygu6/",
+  "caption": "일단공유) @ 홍대 한정선보다 시급한 쫀득모찌 인절미 탕수육\n\n여기 시그니처는 인절미 쫀득 탕수육을 아시나요?\n쫀득한 탕수육에 고소한 콩가루와 달콤한 소스를 곁들여\n일반 탕수육과는 또 다른 매력이 있었는데\n\n짜장과 직화짬뽕을 함께 비벼먹는 삼짜면도\n불향 제대로에 감칠맛 미친 양념이 딱 중식 먹고싶을 때\n상상하던 짜릿한 맛 그대로라 정말 취향 저격인 메뉴였습니다..\n\n따뜻한 조명에 차분한 분위기라 데이트는 물론\n혼밥이나 소규모 모임으로 방문하기에도 괜찮은 곳인데\n여러 메뉴를 한 번에 즐기고 싶다면 4인 담은상 추천합니다.\n\n🎈상호: #서담헌 홍대본점\n\n🎈위치: 서울 마포구 연희로1길 40-3 1층\n\n🎈메뉴: 인절미 쫀득 탕수육 17,000, 4인 담은상 67,000, 연맥세트 17,000\n\n맛집정보 @hoonstafork_yamang (팔로우꾹🙏)\n.\n.\n.\n#홍대맛집 #탕수육맛집",
+  "location_tag": {
+   "pk": "410557372385079",
+   "name": "홍대입구역 주변",
+   "lat": 37.5539166811,
+   "lng": 126.921204162,
+   "address": null,
+   "city": null
+  },
+  "place": {
+   "name_as_written": "서담헌 홍대본점",
+   "search_name": "서담헌 홍대본점",
+   "address_raw": "서울 마포구 연희로1길 40-3 1층",
+   "hint": "서울 마포구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high"
+  },
+  "proposed": {
+   "kakao_place_id": "561283453",
+   "name": "서담헌",
+   "category": "음식점 > 중식",
+   "road_address": "서울 마포구 연희로1길 40-3",
+   "address": "서울 마포구 동교동 113-22",
+   "latitude": 37.560721271420725,
+   "longitude": 126.92608693403132,
+   "telephone": "0502-5551-0355",
+   "via": "api",
+   "name_match": true,
+   "dist_m": {
+    "caption_address": 5
+   }
+  },
+  "method": "address_exact",
+  "candidates": [
+   {
+    "kakao_place_id": "561283453",
+    "name": "서담헌",
+    "category": "음식점 > 중식",
+    "road_address": "서울 마포구 연희로1길 40-3",
+    "address": "서울 마포구 동교동 113-22",
+    "latitude": 37.560721271420725,
+    "longitude": 126.92608693403132,
+    "telephone": "0502-5551-0355",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 5
+    }
+   }
+  ],
+  "anchors": [
+   {
+    "kind": "caption_address",
+    "lat": 37.5607006984451,
+    "lng": 126.926038625948
+   }
+  ]
  }
 ]

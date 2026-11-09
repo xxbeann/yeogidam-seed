@@ -1,0 +1,112 @@
+[
+ {
+  "code": "DfHGVs8ygu6",
+  "handle": "hoonstafork_yamang",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "서담헌 홍대본점",
+    "search_name": "서담헌 홍대본점",
+    "address_raw": "서울 마포구 연희로1길 40-3 1층",
+    "hint": "서울 마포구",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DfUbmkKH1Cr",
+  "handle": "sitto_ya",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "중국 칭다오 맛집 모음 소개이고 해외 장소라서 뽑지 않음(위치 태그 이름 「중국 칭다오」와 주소 칸 「중국」, 캡션 「칭다오 또 갔다왔습니다」와 「올초에 칭다오 갔다가 원장맥주 + 생맥의 맛을 잊지 못하여」, 해시태그 「#칭다오 #칭다오여행 #칭다오맥주」)"
+ },
+ {
+  "code": "DfeMycBNcKf",
+  "handle": "foodgozip",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "캡션이 인천의 방어 맛집 한 곳을 소개하지만 가게 이름과 주소가 없고(팔로우하고 아무 댓글이나 달면 알려 준다고 함, 해시태그는 #인천맛집 #방어 #방어맛집 #인천방어), 위치 태그는 주소 칸이 빈 「인천」 하나뿐이며 계정 태그도 없어서, 영상 화면의 간판, 메뉴판, 자막, 영수증, 워터마크에 가게 이름과 위치가 나오는지 봐야 함(「매년 연남동가다가 이제 안감」의 연남동은 예전에 다니던 지역으로 적은 것이라 가게 위치로 쓰지 않았고, 장소 글자가 없으면 relevant false)",
+  "skip_reason": null
+ },
+ {
+  "code": "DfdvkWZvQNv",
+  "handle": "somang.img",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "깃시리",
+    "search_name": "깃시리",
+    "address_raw": null,
+    "hint": "망원",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "올웨이즈어거스트",
+    "search_name": "올웨이즈어거스트",
+    "address_raw": null,
+    "hint": "망원",
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "키티버니포니",
+    "search_name": "키티버니포니",
+    "address_raw": null,
+    "hint": "망원",
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "오무스",
+    "search_name": "오무스",
+    "address_raw": null,
+    "hint": "망원",
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "뽀요베리",
+    "search_name": "뽀요베리",
+    "address_raw": null,
+    "hint": "망원",
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "망원한강공원",
+    "search_name": "망원한강공원",
+    "address_raw": null,
+    "hint": "망원",
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "서울한강버스",
+    "search_name": "서울한강버스",
+    "address_raw": null,
+    "hint": "망원",
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "needs_media": true,
+  "media_reason": "캡션이 망원으로 먹으러 갔다며 이름 다섯 개(깃시리, 올웨이즈어거스트, 키티버니포니, 오무스, 뽀요베리)와 「망원한강공원/서울한강버스」를 목록으로만 적고 주소와 지점명이 없으며 위치 태그와 계정 태그도 없어서, 영상 화면의 간판과 자막에서 가게 이름과 지점이 맞는지, 서울한강버스를 어느 선착장에서 탔는지 봐야 함(선착장 이름은 캡션에 없어서 짐작해 적지 않았음)",
+  "skip_reason": null
+ }
+]
