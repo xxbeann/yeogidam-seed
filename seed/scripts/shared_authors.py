@@ -1,4 +1,5 @@
 """운영 DB의 실사용자 공유 이력을 작성자(인스타 계정)별로 모은다. 공유된 장소 주소를 zone.json 접두로 core/outer/other 로 나눈다.
+2026-11-09 에 Supabase 운영 프로젝트와 개발 프로젝트가 삭제되어 더 돌지 않는다. 같은 공유 이력은 운영 RDS 에 있으므로 data-migration 에 운영 조회를 부탁한다(정콩 승인 뒤 읽기 전용).
 사용: set -a; source .env.local; set +a; python3 scripts/shared_authors.py --zone seoul
 결과: data/shared_authors-<날짜>.csv (handle, shares, sharers, core, outer, other, no_place, first_share, last_share)
 장소 지역은 요청이 가리키는 캐시(reel_extraction_places)의 첫 장소, 없으면 요청 자신의 reel_places 첫 장소 주소로 본다.
