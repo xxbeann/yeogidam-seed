@@ -10690,5 +10690,57 @@
     }
    ]
   }
+ ],
+ "DfgUMn7JVqQ": [
+  {
+   "order": 0,
+   "name_as_written": "킹랩73",
+   "search_name": "킹랩73",
+   "address_raw": null,
+   "hint": "대전 유성구 봉명동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "대전",
+    "유성구"
+   ],
+   "region_soft": [
+    "봉명동"
+   ],
+   "picked": {
+    "kakao_place_id": "792204847",
+    "name": "킹랩73",
+    "category": "음식점 > 일식",
+    "road_address": "대전 유성구 문화원로 149",
+    "address": "봉명동 666-4",
+    "latitude": 36.35830999898606,
+    "longitude": 127.3523176706057,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "web:region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "792204847",
+     "name": "킹랩73",
+     "category": "음식점 > 일식",
+     "road_address": "대전 유성구 문화원로 149",
+     "address": "봉명동 666-4",
+     "latitude": 36.35830999898606,
+     "longitude": 127.3523176706057,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
  ]
 }
