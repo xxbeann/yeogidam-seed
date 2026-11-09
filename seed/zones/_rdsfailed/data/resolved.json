@@ -10564,6 +10564,131 @@
      "dist_m": {}
     }
    ]
+  },
+  {
+   "order": 6,
+   "name_as_written": "서울한강버스",
+   "search_name": "서울한강버스",
+   "address_raw": null,
+   "hint": "망원",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "망원"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "96012719",
+     "name": "한강버스",
+     "category": "교통,수송 > 운송",
+     "road_address": "서울 송파구 올림픽로8길 21",
+     "address": "서울 송파구 잠실동 193-9",
+     "latitude": 37.5098473384881,
+     "longitude": 127.080556394158,
+     "telephone": "02-2203-3450",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "2079253487",
+     "name": "한강버스",
+     "category": "교통,수송 > 운송 > 해운,해상",
+     "road_address": "서울 광진구 자양강변길 31",
+     "address": "자양동 181-1",
+     "latitude": 37.53398694491966,
+     "longitude": 127.06111872291443,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "234547045",
+     "name": "한강버스 마곡선착장",
+     "category": "교통,수송 > 교통시설 > 선착장,항만시설",
+     "road_address": null,
+     "address": "서울 강서구 가양동 441",
+     "latitude": 37.575061778217076,
+     "longitude": 126.84400626605535,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "234669466",
+     "name": "한강버스 여의도선착장",
+     "category": "교통,수송 > 교통시설 > 선착장,항만시설",
+     "road_address": null,
+     "address": "서울 영등포구 여의도동 85-1",
+     "latitude": 37.528882169655944,
+     "longitude": 126.93439744866133,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "234660016",
+     "name": "한강버스 잠실선착장",
+     "category": "교통,수송 > 교통시설 > 선착장,항만시설",
+     "road_address": null,
+     "address": "서울 송파구 잠실동 1-2",
+     "latitude": 37.51871205060492,
+     "longitude": 127.08479426715436,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "234611728",
+     "name": "한강버스 망원선착장",
+     "category": "교통,수송 > 교통시설 > 선착장,항만시설",
+     "road_address": "서울 마포구 마포나루길 420",
+     "address": "서울 마포구 망원동 205-8",
+     "latitude": 37.55468784545127,
+     "longitude": 126.89474985972166,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "234489151",
+     "name": "한강버스 옥수선착장",
+     "category": "교통,수송 > 교통시설 > 선착장,항만시설",
+     "road_address": "서울 성동구 이촌한강공원길 792",
+     "address": "서울 성동구 옥수동 86",
+     "latitude": 37.538855999436464,
+     "longitude": 127.01786950750945,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "234443646",
+     "name": "한강버스 뚝섬선착장",
+     "category": "교통,수송 > 교통시설 > 선착장,항만시설",
+     "road_address": null,
+     "address": "서울 광진구 자양동 126-1",
+     "latitude": 37.52880508535853,
+     "longitude": 127.0664951037918,
+     "telephone": "02-2203-3450",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
   }
  ]
 }
