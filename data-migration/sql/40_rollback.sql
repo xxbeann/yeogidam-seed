@@ -1,6 +1,7 @@
 -- 실행 하나(@batch)가 넣은 행만 지운다(결정 10). 실행은 늦은 것부터 하나씩 되돌리고, 아직 되돌리지 않은 더 늦은 실행이 있으면 멈춘다.
 -- 붙인 행(inserted = 0)은 지우지 않는다. 기록하지 않은 행(심사자, 팀원, 2.0.0 사용자가 만든 행)이 가리키거나
--- 2.0.0 사용자가 바꾼 행(snap과 다른 값)은 남기고, 남긴 수를 마지막에 보여 준다. 비어 있던 장소 썸네일을 채운 것은 원래대로 돌린다.
+-- 2.0.0 사용자가 바꾼 행(snap과 다른 값)은 남기고, 남긴 수를 마지막에 보여 준다. 비어 있던 장소 썸네일, 영업시간, 메뉴를 채운 것은
+-- 원래대로 돌린다.
 SET NAMES utf8mb4;
 SET time_zone = '+00:00';
 SET SESSION sql_mode = 'STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION';
@@ -40,6 +41,14 @@ CREATE TABLE IF NOT EXISTS mg_conv_row
     row_id     BIGINT      NOT NULL,
     PRIMARY KEY (batch_id, table_name, row_id)
 );
+CREATE TABLE IF NOT EXISTS mg_conv_place_info
+(
+    batch_id      INT    NOT NULL,
+    place_id      BIGINT NOT NULL,
+    opening_hours JSON,
+    menus         JSON,
+    PRIMARY KEY (batch_id, place_id)
+);
 
 START TRANSACTION;
 -- 운영 실패 게시물 바꾸기(25_convert_failed.sql)를 먼저 되돌린다. 넣은 연결과 게시물의 장소를 지우고, 보관은 남은 연결이
@@ -73,6 +82,11 @@ SET x.source_type = v.old_source_type, x.extraction_status = v.old_status, x.fai
     x.extraction_version = v.old_version, x.caption = v.old_caption, x.author = v.old_author, x.thumbnail_key = v.old_thumbnail_key
 WHERE x.source_type = 'SEEDED' AND x.extraction_status = 'SUCCEEDED' AND x.extraction_version = 0
   AND NOT EXISTS (SELECT 1 FROM {{TARGET}}.media_places mp WHERE mp.media_id = x.id);
+-- 26_fill_batch.sql이 운영에 있던 장소에 채운 영업시간과 메뉴는 지금 값이 채운 값 그대로인 컬럼만 비운다.
+UPDATE {{TARGET}}.places x
+JOIN mg_conv_place_info i ON i.batch_id = @batch AND i.place_id = x.id
+SET x.opening_hours = IF(i.opening_hours IS NOT NULL AND x.opening_hours = i.opening_hours, NULL, x.opening_hours),
+    x.menus = IF(i.menus IS NOT NULL AND x.menus = i.menus, NULL, x.menus);
 DROP TEMPORARY TABLE IF EXISTS rb_conv_kept;
 CREATE TEMPORARY TABLE rb_conv_kept (name VARCHAR(40) NOT NULL PRIMARY KEY, n INT NOT NULL);
 INSERT INTO rb_conv_kept (name, n)
@@ -83,8 +97,13 @@ SELECT 'conv_shares_not_restored', COUNT(*) FROM mg_conv_share v JOIN {{TARGET}}
 WHERE v.batch_id = @batch AND NOT (x.extraction_status <=> v.old_status AND x.failure_reason <=> v.old_reason)
 UNION ALL
 SELECT 'conv_media_not_restored', COUNT(*) FROM mg_conv_media v JOIN {{TARGET}}.media x ON x.id = v.media_id
-WHERE v.batch_id = @batch AND NOT (x.extraction_status <=> v.old_status AND x.source_type <=> v.old_source_type);
+WHERE v.batch_id = @batch AND NOT (x.extraction_status <=> v.old_status AND x.source_type <=> v.old_source_type)
+UNION ALL
+SELECT 'conv_place_info_kept', COUNT(*) FROM mg_conv_place_info i JOIN {{TARGET}}.places x ON x.id = i.place_id
+WHERE i.batch_id = @batch AND ((i.opening_hours IS NOT NULL AND x.opening_hours IS NOT NULL)
+                               OR (i.menus IS NOT NULL AND x.menus IS NOT NULL));
 DELETE FROM mg_conv_row WHERE batch_id = @batch;
+DELETE FROM mg_conv_place_info WHERE batch_id = @batch;
 DELETE FROM mg_conv_share WHERE batch_id = @batch;
 DELETE FROM mg_conv_media WHERE batch_id = @batch;
 

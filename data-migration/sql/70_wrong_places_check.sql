@@ -4,7 +4,8 @@
 -- 규칙(seed-data 전달)
 -- - 그 게시물의 장소 행(media_places)을 지운다.
 -- - 그 게시물의 공유와 잘못 붙은 장소의 보관을 잇는 연결(shared_media_saved_places)을 지운다. 2.0.0 공유도 같다.
--- - 그 게시물을 공유한 회원의 잘못 붙은 장소 보관(saved_places)은 다른 공유와 이어져 있지 않을 때만 지운다.
+-- - 그 게시물을 공유한 회원의 잘못 붙은 장소 보관(saved_places)은 지우지 않은 다른 공유와 이어져 있지 않을 때만 지운다.
+--   회원이 보관함에서 지운 게시글의 공유(Flyway V5의 deleted_at이 있는 공유)와 이은 연결은 세지 않고, 보관을 지우면 함께 지워진다.
 -- - 장소가 하나도 남지 않는 성공 게시물(DedubjHk7Le)은 실패(PLACE_NOT_EXTRACTED)로 바꾸고, 그 게시물의 성공 공유도 같다.
 -- - 장소 행(places)은 지우지 않는다. 가리키는 행이 없어지면 다음 보충 실행이 data migration이 넣은 장소만 지운다.
 SET NAMES utf8mb4;
@@ -56,6 +57,7 @@ FROM wp_target t
 JOIN {{TARGET}}.shared_media s ON s.media_id = t.media_id
 JOIN {{TARGET}}.saved_places sp ON sp.member_id = s.member_id AND sp.place_id = t.place_id
 WHERE NOT EXISTS (SELECT 1 FROM {{TARGET}}.shared_media_saved_places l
+                  JOIN {{TARGET}}.shared_media os ON os.id = l.shared_media_id AND os.deleted_at IS NULL
                   WHERE l.saved_place_id = sp.id AND l.id NOT IN (SELECT id FROM wp_links));
 DROP TEMPORARY TABLE IF EXISTS wp_empty;
 CREATE TEMPORARY TABLE wp_empty (media_id BIGINT NOT NULL PRIMARY KEY);
@@ -80,12 +82,14 @@ SET @mp_n = (SELECT COUNT(*) FROM wp_mp);
 SET @links_n = (SELECT COUNT(*) FROM wp_links);
 SET @saved_n = (SELECT COUNT(*) FROM wp_saved);
 SET @saved_members = (SELECT COUNT(DISTINCT member_id) FROM wp_saved);
+SET @links_cascade = (SELECT COUNT(*) FROM {{TARGET}}.shared_media_saved_places l JOIN wp_saved w ON w.id = l.saved_place_id
+                      WHERE l.id NOT IN (SELECT id FROM wp_links));
 SET @empty_n = (SELECT COUNT(*) FROM wp_empty);
 SET @empty_shares = (SELECT COUNT(*) FROM {{TARGET}}.shared_media s JOIN wp_empty e ON e.media_id = s.media_id
                      WHERE s.extraction_status = 'SUCCEEDED');
 SELECT @mp_n AS media_places_delete, @links_n AS links_delete, @saved_n AS saved_delete, @saved_members AS saved_members,
-       @empty_n AS media_to_failed, @empty_shares AS shares_to_failed;
--- 보관은 남기는 경우: 그 게시물을 공유한 회원이 잘못 붙은 장소를 다른 공유로도 보관했다.
+       @links_cascade AS deleted_share_links_cascade, @empty_n AS media_to_failed, @empty_shares AS shares_to_failed;
+-- 보관은 남기는 경우: 그 게시물을 공유한 회원이 잘못 붙은 장소를 지우지 않은 다른 공유로도 보관했다.
 SELECT COUNT(*) AS saved_kept_other_links
 FROM (SELECT DISTINCT sp.id
       FROM wp_target t

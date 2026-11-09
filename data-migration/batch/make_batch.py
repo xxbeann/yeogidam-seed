@@ -5,10 +5,13 @@
   python3 batch/make_batch.py DSHfMZFiQCY DfEwP0iAQF8        # 고른 게시물만 batch 하나로 만든다
   python3 batch/make_batch.py --round 2026-11-01 --rehearsal # 같은 SQL을 로컬 리허설 DB(ydm-rehearsal)에 돌린다
   python3 batch/make_batch.py --rollback 13                  # batch 13을 되돌리는 SQL을 만든다(sql/40_rollback.sql)
+  python3 batch/make_batch.py --round 2026-11-09 --skip-place-info  # 영업시간과 메뉴는 빼고 넣는다
 
 결과는 work/batch/<이름>/batch.sql과 batch.b64(gzip과 base64 한 줄)이고, 서버(ssh나 AWS 콘솔 Session Manager)에 붙여 넣을 명령을 찍는다.
 2026-11-01 정콩 결정: 데이터 클렌징으로 운영에 넣는 일은 한 번에 batch 하나로 넣고 batch 번호로 관리한다. 서버 mysql 클라이언트는
 utf8mb4_general_ci로 붙으므로 맨 앞에 연결 콜레이션을 맞추는 줄을 넣는다.
+seed 장소 항목의 opening_hours, menus(Flyway V6)는 조회 API PR #610 표기(2026-11-07 정콩 결정)인지 다시 보고 JSON으로 넣는다.
+키가 없거나 null이면 넣지 않는다.
 """
 import argparse
 import base64
@@ -32,6 +35,9 @@ DEFAULT_ZONE = os.path.join(os.path.dirname(ROOT), "seed", "zones", "_rdsfailed"
 LOCAL_MYSQL = os.environ.get("MYSQL_CLIENT", "/opt/homebrew/opt/mysql@8.0/bin/mysql")
 COLLATION = "utf8mb4_0900_ai_ci"
 SECTION = re.compile(r"^-- ==== (head|check|begin|apply|tail) ====$", re.M)
+DAYS = ("MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY")
+CLOCK = re.compile(r"(?:[01]\d|2[0-3]):[0-5]\d")
+MAX_PRICE = 2_147_483_647  # 앱 서버가 가격을 Integer로 읽는다
 
 
 def quote(value):
@@ -48,7 +54,43 @@ def text_or_none(value, limit=None):
     return str(value)[:limit] if limit else str(value)
 
 
-def place_row(media_id, ord_, place):
+def info_json(place):
+    """장소 항목의 영업시간과 메뉴를 #610 형식 JSON 글자로 바꾼다. 자정을 넘는 구간은 시작 요일에 적고(closesAt이 opensAt보다 이르면
+    다음 날 닫음), 24:00은 closesAt에만 쓰며, 여는 시각과 닫는 시각이 같으면 안 된다. 요일 순서는 월요일부터 맞춘다."""
+    where = f"{place['kakao_place_id']} {place['name']}"
+    hours, menus = place.get("opening_hours"), place.get("menus")
+    if hours is not None:
+        if not isinstance(hours, list) or not hours or not all(isinstance(d, dict) for d in hours):
+            raise SystemExit(f"{where}: opening_hours는 요일 목록이거나 null이어야 합니다.")
+        days = [d.get("dayOfWeek") for d in hours]
+        if any(d not in DAYS for d in days) or len(set(days)) != len(days):
+            raise SystemExit(f"{where}: 요일 이름이 틀렸거나 겹칩니다 {days}")
+        normalized = []
+        for day in sorted(hours, key=lambda d: DAYS.index(d["dayOfWeek"])):
+            periods = day.get("periods")
+            if not isinstance(periods, list) or not all(isinstance(p, dict) for p in periods):
+                raise SystemExit(f"{where}: {day['dayOfWeek']}의 periods는 목록이어야 합니다(휴무는 []).")
+            for p in periods:
+                opens, closes = p.get("opensAt"), p.get("closesAt")
+                if not (isinstance(opens, str) and CLOCK.fullmatch(opens) and isinstance(closes, str)
+                        and (CLOCK.fullmatch(closes) or closes == "24:00")) or opens == closes:
+                    raise SystemExit(f"{where}: 시각은 HH:mm(24:00은 closesAt에만)이고 여는 시각과 닫는 시각이 달라야 합니다 {p}")
+            normalized.append({"dayOfWeek": day["dayOfWeek"],
+                               "periods": [{"opensAt": p["opensAt"], "closesAt": p["closesAt"]} for p in periods]})
+        hours = normalized
+    if menus is not None:
+        if not isinstance(menus, list) or not menus or not all(isinstance(m, dict) for m in menus):
+            raise SystemExit(f"{where}: menus는 메뉴 목록이거나 null이어야 합니다.")
+        for m in menus:
+            price = m.get("price")
+            if not (isinstance(m.get("name"), str) and m["name"].strip()) \
+                    or not (price is None or (type(price) is int and 0 <= price <= MAX_PRICE)):
+                raise SystemExit(f"{where}: 메뉴는 이름과 0 이상의 정수 가격(모르면 null)이어야 합니다 {m}")
+        menus = [{"name": m["name"].strip(), "price": m.get("price")} for m in menus]
+    return tuple(None if v is None else json.dumps(v, ensure_ascii=False, separators=(",", ":")) for v in (hours, menus))
+
+
+def place_row(media_id, ord_, place, skip_info=False):
     land_lot = text_or_none(place.get("address")) or text_or_none(place.get("road_address")) or ""
     values = [
         media_id,
@@ -62,6 +104,7 @@ def place_row(media_id, ord_, place):
         f"{float(place['longitude']):.10f}",
         "https://place.map.kakao.com/" + str(place["kakao_place_id"]),
         text_or_none(place.get("telephone"), 30),
+        *((None, None) if skip_info else info_json(place)),
     ]
     return "(" + ", ".join(quote(v) for v in values) + ")"
 
@@ -111,7 +154,7 @@ def build_fill(args):
         if len(set(ids)) != len(ids):
             raise SystemExit(f"{reel['shortcode']}의 장소 목록에 같은 장소가 두 번 있습니다.")
         media_id = int(reel["rds_media_id"])
-        rows += [place_row(media_id, n, places[i]) for n, i in enumerate(ids, start=1)]
+        rows += [place_row(media_id, n, places[i], args.skip_place_info) for n, i in enumerate(ids, start=1)]
         listing.append((reel["shortcode"], media_id, [places[i]["name"] for i in ids]))
     commit = seed_commit(args.zone)
     label = args.round or (listing[0][0] + (f"-and-{len(listing) - 1}" if len(listing) > 1 else ""))
@@ -136,6 +179,12 @@ def build_fill(args):
            + "".join(per_media(code, mid) + fill(part["apply"]) for code, mid, _ in listing)
            + fill(part["tail"]))
     print(f"batch: 게시물 {len(listing)}개, 장소 {len(rows)}곳, seed {commit or '없음'}")
+    used = {i: places[i] for reel in reels for i in map(str, reel["kakao_place_ids"])}
+    if args.skip_place_info:
+        print("  영업시간과 메뉴는 넣지 않습니다(--skip-place-info).")
+    else:
+        print(f"  영업시간이 있는 장소 {sum(1 for p in used.values() if p.get('opening_hours') is not None)}곳, "
+              f"메뉴가 있는 장소 {sum(1 for p in used.values() if p.get('menus') is not None)}곳(운영에 있던 장소는 비어 있을 때만 채움)")
     for code, media_id, names in listing:
         print(f"  {code} (media {media_id}): {', '.join(names)}")
     return sql, label
@@ -157,6 +206,7 @@ def main():
     parser.add_argument("--target", default="yeogidam")
     parser.add_argument("--stage", default="yeogidam_migration")
     parser.add_argument("--rehearsal", action="store_true", help="로컬 리허설 DB에 돌린다")
+    parser.add_argument("--skip-place-info", action="store_true", help="seed의 영업시간과 메뉴를 넣지 않는다(2026-11-09 정콩 지시로 batch 22에 씀)")
     args = parser.parse_args()
     if sum(bool(x) for x in (args.shortcodes, args.round, args.rollback is not None)) != 1:
         raise SystemExit("shortcode 목록, --round, --rollback 가운데 하나만 줍니다.")

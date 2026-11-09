@@ -8,7 +8,8 @@
 -- - 게시물의 장소는 seed-data 순서대로 넣는다. 붙인 게시물에 장소 행이 이미 있으면 멈춘다(순서가 섞이지 않게).
 -- - 그 게시물의 실패 공유는 모두 성공과 버전 0이다.
 -- - 성공 공유를 한 회원의 보관함에 찾은 장소를 모두 넣고(이미 있으면 그대로), 공유마다 잇는다. 보관 시각은 그 회원이
---   그 게시물을 마지막으로 공유한 시각이다.
+--   그 게시물을 마지막으로 공유한 시각이다. 회원이 보관함에서 지운 게시글의 공유(Flyway V5의 deleted_at이 있는 공유)는
+--   상태만 성공으로 바꾸고, 보관과 연결은 지우지 않은 공유로만 넣는다.
 -- 바꾸기 전 값과 새로 넣은 행은 mg_conv_*에 남겨 40_rollback.sql이 되돌린다. 운영 게시물이 그사이 실패가 아니게 되었으면
 -- (다시 분석 중이거나 Spring이 성공시킴) 그 게시물은 건드리지 않고 마지막에 센다. 다시 돌리면 바꿀 행이 없어 0행이다.
 SET NAMES utf8mb4;
@@ -138,7 +139,7 @@ JOIN mg_conv_share v ON v.batch_id = @b AND v.shared_media_id = ms.shared_media_
 JOIN {{TARGET}}.shared_media x ON x.id = ms.shared_media_id
 SET ms.snap = SHA2(CONCAT_WS('|', x.extraction_status, x.failure_reason, x.extraction_version), 256);
 
--- 4. 보관: 성공 공유를 한 회원마다 장소 하나. Supabase 공유의 보관은 20_apply.sql이 넣었으므로 여기서는 없는 것만 넣는다.
+-- 4. 보관: 지우지 않은 성공 공유를 한 회원마다 장소 하나. Supabase 공유의 보관은 20_apply.sql이 넣었으므로 여기서는 없는 것만 넣는다.
 DROP TEMPORARY TABLE IF EXISTS cv_need;
 CREATE TEMPORARY TABLE cv_need
 (
@@ -153,7 +154,7 @@ FROM {{TARGET}}.shared_media s
 JOIN cv_target c ON c.media_id = s.media_id AND c.state IN ('convert', 'done')
 JOIN t_media_places t ON t.shortcode = c.shortcode
 JOIN map_place mp ON mp.kakao_place_id = t.kakao_place_id AND mp.gone = 0
-WHERE s.extraction_status = 'SUCCEEDED'
+WHERE s.extraction_status = 'SUCCEEDED' AND s.deleted_at IS NULL
 GROUP BY s.member_id, mp.place_id;
 SET @sp_before = (SELECT COALESCE(MAX(id), 0) FROM {{TARGET}}.saved_places);
 INSERT INTO {{TARGET}}.saved_places (member_id, place_id, last_saved_at)
@@ -167,7 +168,7 @@ FROM {{TARGET}}.saved_places x
 JOIN cv_need n ON n.member_id = x.member_id AND n.place_id = x.place_id AND n.last_saved_at = x.last_saved_at
 WHERE x.id > @sp_before;
 
--- 5. 보관과 공유 연결: 성공 공유마다 찾은 장소를 모두 잇는다.
+-- 5. 보관과 공유 연결: 지우지 않은 성공 공유마다 찾은 장소를 모두 잇는다.
 SET @link_before = (SELECT COALESCE(MAX(id), 0) FROM {{TARGET}}.shared_media_saved_places);
 INSERT INTO {{TARGET}}.shared_media_saved_places (saved_place_id, shared_media_id, created_at)
 SELECT sp.id, s.id, s.created_at
@@ -176,7 +177,7 @@ JOIN cv_target c ON c.media_id = s.media_id AND c.state IN ('convert', 'done')
 JOIN t_media_places t ON t.shortcode = c.shortcode
 JOIN map_place mp ON mp.kakao_place_id = t.kakao_place_id AND mp.gone = 0
 JOIN {{TARGET}}.saved_places sp ON sp.member_id = s.member_id AND sp.place_id = mp.place_id
-WHERE s.extraction_status = 'SUCCEEDED'
+WHERE s.extraction_status = 'SUCCEEDED' AND s.deleted_at IS NULL
   AND NOT EXISTS (SELECT 1 FROM {{TARGET}}.shared_media_saved_places l
                   WHERE l.saved_place_id = sp.id AND l.shared_media_id = s.id)
 ORDER BY s.created_at, s.id, t.ord;

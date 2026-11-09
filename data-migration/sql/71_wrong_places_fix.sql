@@ -68,6 +68,7 @@ FROM wp_target t
 JOIN {{TARGET}}.shared_media s ON s.media_id = t.media_id
 JOIN {{TARGET}}.saved_places sp ON sp.member_id = s.member_id AND sp.place_id = t.place_id
 WHERE NOT EXISTS (SELECT 1 FROM {{TARGET}}.shared_media_saved_places l
+                  JOIN {{TARGET}}.shared_media os ON os.id = l.shared_media_id AND os.deleted_at IS NULL
                   WHERE l.saved_place_id = sp.id AND l.id NOT IN (SELECT id FROM wp_links));
 DROP TEMPORARY TABLE IF EXISTS wp_empty;
 CREATE TEMPORARY TABLE wp_empty (media_id BIGINT NOT NULL PRIMARY KEY);
@@ -86,6 +87,13 @@ SELECT @fix, 'shared_media_saved_places', l.id, 'delete',
        JSON_OBJECT('id', l.id, 'saved_place_id', l.saved_place_id, 'shared_media_id', l.shared_media_id,
                    'created_at', DATE_FORMAT(l.created_at, '%Y-%m-%d %H:%i:%s.%f'))
 FROM {{TARGET}}.shared_media_saved_places l JOIN wp_links w ON w.id = l.id;
+-- 지운 공유와 이은 연결은 보관을 지울 때 외래 키(ON DELETE CASCADE)로 함께 지워지므로 따로 남긴다.
+INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
+SELECT @fix, 'shared_media_saved_places', l.id, 'cascade',
+       JSON_OBJECT('id', l.id, 'saved_place_id', l.saved_place_id, 'shared_media_id', l.shared_media_id,
+                   'created_at', DATE_FORMAT(l.created_at, '%Y-%m-%d %H:%i:%s.%f'))
+FROM {{TARGET}}.shared_media_saved_places l JOIN wp_saved w ON w.id = l.saved_place_id
+WHERE l.id NOT IN (SELECT id FROM wp_links);
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
 SELECT @fix, 'saved_places', sp.id, 'delete',
        JSON_OBJECT('id', sp.id, 'member_id', sp.member_id, 'place_id', sp.place_id,
@@ -108,7 +116,9 @@ WHERE s.extraction_status = 'SUCCEEDED';
 DELETE l FROM {{TARGET}}.shared_media_saved_places l JOIN wp_links w ON w.id = l.id;
 SET @links_deleted = ROW_COUNT();
 DELETE sp FROM {{TARGET}}.saved_places sp JOIN wp_saved w ON w.id = sp.id
-WHERE NOT EXISTS (SELECT 1 FROM {{TARGET}}.shared_media_saved_places l WHERE l.saved_place_id = sp.id);
+WHERE NOT EXISTS (SELECT 1 FROM {{TARGET}}.shared_media_saved_places l
+                  JOIN {{TARGET}}.shared_media os ON os.id = l.shared_media_id AND os.deleted_at IS NULL
+                  WHERE l.saved_place_id = sp.id);
 SET @saved_deleted = ROW_COUNT();
 DELETE mp FROM {{TARGET}}.media_places mp JOIN wp_mp w ON w.id = mp.id;
 SET @media_places_deleted = ROW_COUNT();

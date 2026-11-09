@@ -9,10 +9,14 @@
 -- 규칙은 25_convert_failed.sql과 같다.
 -- - 게시물은 SEEDED, 성공, 버전 0이다. 캡션, 작성자, 표지는 운영 값을 그대로 둔다(Spring이 메타데이터를 먼저 저장한다).
 -- - 장소가 운영에 없으면 넣고, 만든 시각은 그 게시물의 첫 공유 시각(공유가 없으면 게시물 시각)이다. 사진은 Spring이 카카오
---   사진을 못 찾을 때처럼 게시물 표지(INSTAGRAM)를 쓴다. 운영에 이미 있으면 그 행을 그대로 쓴다.
+--   사진을 못 찾을 때처럼 게시물 표지(INSTAGRAM)를 쓴다. 운영에 이미 있으면 그 행을 쓴다.
+-- - 영업시간과 메뉴(Flyway V6의 opening_hours, menus)는 seed 값을 새 장소에 넣고, 운영에 있던 장소는 컬럼이 비어 있을 때만
+--   채운다(2026-11-07 정콩 결정). 채운 값은 mg_conv_place_info에 남겨 40_rollback.sql이 지금 값이 그대로일 때만 비운다.
 -- - 게시물의 장소는 seed 순서대로 넣는다.
 -- - 게시물의 실패 공유는 모두 성공과 버전 0이고, 공유한 회원의 보관함에 장소를 모두 넣고(이미 있으면 그대로) 공유마다 잇는다.
 --   보관 시각은 그 회원이 그 게시물을 마지막으로 공유한 시각이다.
+-- - 회원이 보관함에서 지운 게시글의 공유(Flyway V5의 deleted_at이 있는 공유)는 앱이 추출을 마칠 때처럼 상태만 성공으로 바꾸고,
+--   보관과 연결은 지우지 않은 공유로만 넣는다.
 -- 모든 게시물의 확인이 끝나기 전에는 쓰지 않고, 쓰기는 트랜잭션 하나다. 다시 돌리면 게시물이 실패가 아니어서 첫 확인에서 멈춘다.
 -- 넣었는지는 ROW_COUNT()로 보지 않는다(--show-warnings가 SHOW WARNINGS를 끼워 -1이 된다). 임시 테이블은 한 쿼리에서 두 번 읽지 않는다.
 
@@ -36,11 +40,13 @@ CREATE TEMPORARY TABLE fo_all
     longitude        DECIMAL(13, 10) NOT NULL,
     kakao_place_url  VARCHAR(2048),
     telephone        VARCHAR(30),
+    opening_hours    JSON,
+    menus            JSON,
     PRIMARY KEY (media_id, ord),
     UNIQUE KEY (media_id, kakao_place_id)
 );
 INSERT INTO fo_all (media_id, ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude,
-                    kakao_place_url, telephone)
+                    kakao_place_url, telephone, opening_hours, menus)
 VALUES
 {{PLACE_ROWS}};
 DROP TEMPORARY TABLE IF EXISTS fo_places;
@@ -56,6 +62,8 @@ CREATE TEMPORARY TABLE fo_places
     longitude        DECIMAL(13, 10) NOT NULL,
     kakao_place_url  VARCHAR(2048),
     telephone        VARCHAR(30),
+    opening_hours    JSON,
+    menus            JSON,
     existed          TINYINT         NOT NULL DEFAULT 0,
     place_id         BIGINT
 );
@@ -64,9 +72,15 @@ SELECT IF(@note IS NOT NULL AND (SELECT COUNT(*) FROM fo_all) > 0, 'ok',
           (SELECT 'stop' UNION SELECT 'set note and places')) AS assert_variables;
 SELECT IF((SELECT finished_at IS NOT NULL FROM mg_batch WHERE id = (SELECT MAX(id) FROM mg_batch)), 'ok',
           (SELECT 'stop' UNION SELECT 'last batch not finished')) AS assert_last_batch;
+SELECT IF((SELECT COUNT(*) FROM information_schema.columns
+           WHERE table_schema = '{{TARGET}}'
+             AND ((table_name = 'shared_media' AND column_name = 'deleted_at')
+               OR (table_name = 'places' AND column_name IN ('opening_hours', 'menus')))) = 3, 'ok',
+          (SELECT 'stop' UNION SELECT 'target has no V5 and V6 columns')) AS assert_v5_v6_columns;
 
 -- ==== check ====
-SELECT @shortcode AS checking, @media_id AS media_id;
+SELECT @shortcode AS checking, @media_id AS media_id,
+       (SELECT COUNT(*) FROM {{TARGET}}.shared_media WHERE media_id = @media_id AND deleted_at IS NOT NULL) AS deleted_shares;
 SELECT IF(EXISTS (SELECT 1 FROM {{TARGET}}.media WHERE id = @media_id AND media_shortcode = @shortcode
                                                    AND extraction_status = 'FAILED'), 'ok',
           (SELECT 'stop' UNION SELECT 'media is not this failed shortcode')) AS assert_media;
@@ -116,6 +130,14 @@ CREATE TABLE IF NOT EXISTS mg_place_found_at
     found_at       DATETIME(6),
     batch_id       INT         NOT NULL
 );
+CREATE TABLE IF NOT EXISTS mg_conv_place_info
+(
+    batch_id      INT    NOT NULL,
+    place_id      BIGINT NOT NULL,
+    opening_hours JSON,
+    menus         JSON,
+    PRIMARY KEY (batch_id, place_id)
+);
 
 START TRANSACTION;
 INSERT INTO mg_batch (kind, final, export_stamp, seed_commit, read_started_at, note)
@@ -127,8 +149,9 @@ SET @places_existing = 0;
 -- ==== apply ====
 DELETE FROM fo_places;
 INSERT INTO fo_places (ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude, kakao_place_url,
-                       telephone)
-SELECT ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude, kakao_place_url, telephone
+                       telephone, opening_hours, menus)
+SELECT ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude, kakao_place_url, telephone,
+       opening_hours, menus
 FROM fo_all
 WHERE media_id = @media_id;
 SET @first_at = COALESCE((SELECT MIN(created_at) FROM {{TARGET}}.shared_media WHERE media_id = @media_id),
@@ -140,9 +163,9 @@ SET f.existed = EXISTS (SELECT 1 FROM {{TARGET}}.places p WHERE p.kakao_place_id
 SET @places_new = @places_new + (SELECT COUNT(*) FROM fo_places WHERE existed = 0);
 SET @places_existing = @places_existing + (SELECT COUNT(*) FROM fo_places WHERE existed = 1);
 INSERT INTO {{TARGET}}.places (kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude,
-                               kakao_place_url, telephone, thumbnail_key, thumbnail_source, created_at)
+                               kakao_place_url, telephone, thumbnail_key, thumbnail_source, opening_hours, menus, created_at)
 SELECT f.kakao_place_id, f.name, f.category, f.land_lot_address, f.road_address, f.latitude, f.longitude, f.kakao_place_url,
-       f.telephone, x.thumbnail_key, IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'), @first_at
+       f.telephone, x.thumbnail_key, IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'), f.opening_hours, f.menus, @first_at
 FROM fo_places f
 JOIN {{TARGET}}.media x ON x.id = @media_id
 WHERE f.existed = 0
@@ -150,6 +173,17 @@ ORDER BY f.ord;
 UPDATE fo_places f
 JOIN {{TARGET}}.places p ON p.kakao_place_id = f.kakao_place_id
 SET f.place_id = p.id;
+-- 운영에 있던 장소의 영업시간과 메뉴는 컬럼이 비어 있을 때만 채우고, 채운 컬럼의 값을 남긴다.
+INSERT INTO mg_conv_place_info (batch_id, place_id, opening_hours, menus)
+SELECT @b, p.id, IF(p.opening_hours IS NULL, f.opening_hours, NULL), IF(p.menus IS NULL, f.menus, NULL)
+FROM fo_places f
+JOIN {{TARGET}}.places p ON p.id = f.place_id
+WHERE f.existed = 1
+  AND ((p.opening_hours IS NULL AND f.opening_hours IS NOT NULL) OR (p.menus IS NULL AND f.menus IS NOT NULL))
+  AND NOT EXISTS (SELECT 1 FROM mg_conv_place_info i WHERE i.batch_id = @b AND i.place_id = p.id);
+UPDATE {{TARGET}}.places p
+JOIN mg_conv_place_info i ON i.batch_id = @b AND i.place_id = p.id
+SET p.opening_hours = COALESCE(p.opening_hours, i.opening_hours), p.menus = COALESCE(p.menus, i.menus);
 INSERT INTO map_place (kakao_place_id, place_id, inserted, batch_id, snap)
 SELECT x.kakao_place_id, x.id, 1 - f.existed, @b,
        SHA2(CONCAT_WS('|', x.name, x.category, x.land_lot_address, x.road_address, x.latitude, x.longitude, x.telephone,
@@ -204,7 +238,7 @@ JOIN mg_conv_share v ON v.batch_id = @b AND v.shared_media_id = s.id
 SET s.extraction_status = 'SUCCEEDED', s.failure_reason = NULL, s.extraction_version = 0
 WHERE s.extraction_status = 'FAILED';
 
--- 5. 보관: 성공 공유를 한 회원마다 장소마다 하나
+-- 5. 보관: 지우지 않은 성공 공유를 한 회원마다 장소마다 하나
 DROP TEMPORARY TABLE IF EXISTS fo_need;
 CREATE TEMPORARY TABLE fo_need
 (
@@ -218,7 +252,7 @@ INSERT INTO fo_need (member_id, place_id, ord, last_saved_at)
 SELECT s.member_id, f.place_id, f.ord, MAX(s.created_at)
 FROM {{TARGET}}.shared_media s
 JOIN fo_places f
-WHERE s.media_id = @media_id AND s.extraction_status = 'SUCCEEDED'
+WHERE s.media_id = @media_id AND s.extraction_status = 'SUCCEEDED' AND s.deleted_at IS NULL
 GROUP BY s.member_id, f.place_id, f.ord;
 SET @sp_before = (SELECT COALESCE(MAX(id), 0) FROM {{TARGET}}.saved_places);
 INSERT INTO {{TARGET}}.saved_places (member_id, place_id, last_saved_at)
@@ -232,14 +266,14 @@ FROM {{TARGET}}.saved_places x
 JOIN fo_need n ON n.member_id = x.member_id AND n.place_id = x.place_id
 WHERE x.id > @sp_before;
 
--- 6. 보관과 공유 연결: 성공 공유마다 찾은 장소를 모두 잇는다.
+-- 6. 보관과 공유 연결: 지우지 않은 성공 공유마다 찾은 장소를 모두 잇는다.
 SET @link_before = (SELECT COALESCE(MAX(id), 0) FROM {{TARGET}}.shared_media_saved_places);
 INSERT INTO {{TARGET}}.shared_media_saved_places (saved_place_id, shared_media_id, created_at)
 SELECT sp.id, s.id, s.created_at
 FROM {{TARGET}}.shared_media s
 JOIN fo_places f
 JOIN {{TARGET}}.saved_places sp ON sp.member_id = s.member_id AND sp.place_id = f.place_id
-WHERE s.media_id = @media_id AND s.extraction_status = 'SUCCEEDED'
+WHERE s.media_id = @media_id AND s.extraction_status = 'SUCCEEDED' AND s.deleted_at IS NULL
   AND NOT EXISTS (SELECT 1 FROM {{TARGET}}.shared_media_saved_places l WHERE l.saved_place_id = sp.id AND l.shared_media_id = s.id)
 ORDER BY s.created_at, s.id, f.ord;
 INSERT INTO mg_conv_row (batch_id, table_name, row_id)
@@ -258,11 +292,15 @@ SELECT @b AS batch_id, @places_new AS places_new, @places_existing AS places_exi
        (SELECT COUNT(*) FROM mg_conv_row WHERE batch_id = @b AND table_name = 'media_places') AS media_places_new,
        (SELECT COUNT(*) FROM mg_conv_share WHERE batch_id = @b) AS shares_converted,
        (SELECT COUNT(*) FROM mg_conv_row WHERE batch_id = @b AND table_name = 'saved_places') AS saved_new,
-       (SELECT COUNT(*) FROM mg_conv_row WHERE batch_id = @b AND table_name = 'links') AS links_new;
+       (SELECT COUNT(*) FROM mg_conv_row WHERE batch_id = @b AND table_name = 'links') AS links_new,
+       (SELECT COUNT(*) FROM map_place mm JOIN {{TARGET}}.places x ON x.id = mm.place_id
+        WHERE mm.batch_id = @b AND mm.inserted = 1 AND (x.opening_hours IS NOT NULL OR x.menus IS NOT NULL)) AS new_places_with_info,
+       (SELECT COUNT(*) FROM mg_conv_place_info WHERE batch_id = @b) AS existing_places_info_filled;
 SELECT x.id AS media_id, x.media_shortcode, x.source_type, x.extraction_status, x.extraction_version,
        (SELECT COUNT(*) FROM {{TARGET}}.media_places mp WHERE mp.media_id = x.id) AS places,
        (SELECT COUNT(*) FROM {{TARGET}}.shared_media s WHERE s.media_id = x.id) AS shares,
        (SELECT COUNT(*) FROM {{TARGET}}.shared_media s WHERE s.media_id = x.id AND s.extraction_status = 'SUCCEEDED') AS shares_succeeded,
+       (SELECT COUNT(*) FROM {{TARGET}}.shared_media s WHERE s.media_id = x.id AND s.deleted_at IS NOT NULL) AS shares_deleted,
        x.thumbnail_key IS NOT NULL AS has_thumbnail
 FROM {{TARGET}}.media x
 JOIN mg_conv_media v ON v.batch_id = @b AND v.media_id = x.id
