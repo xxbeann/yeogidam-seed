@@ -57,7 +57,7 @@ def relink_row(item):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--file", required=True, help="seed-data가 만든 옳은 장소 파일(JSON, pairs 목록이나 목록 자체)")
+    parser.add_argument("--file", required=True, help="seed-data가 만든 옳은 장소 파일(JSON, items 목록이나 목록 자체)")
     parser.add_argument("--fix", required=True, help="mg_fix_backup에 남길 이름(한 번만 쓴다, 예: relink_20261109)")
     parser.add_argument("--target", default="yeogidam")
     parser.add_argument("--stage", default="yeogidam_migration")
@@ -65,7 +65,7 @@ def main():
     args = parser.parse_args()
 
     data = json.load(open(args.file, encoding="utf-8"))
-    items = data if isinstance(data, list) else pick(data, "pairs", "links", "relinks")
+    items = data if isinstance(data, list) else pick(data, "items", "pairs", "links", "relinks")
     rows = [relink_row(item) for item in items]
     if not rows:
         raise SystemExit("바꿀 짝이 없습니다.")
