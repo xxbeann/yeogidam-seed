@@ -31,11 +31,13 @@ seed/
 │   ├── addr_distance_check.py    캡션 주소 거리 점검(addrlib.py), review_to_fixes.py 판정을 정정 목록으로, naver_search.py 네이버 검색 API
 │   ├── usershare_*.py            실사용자 공유 실패 게시물 추출(fetch, chunks, frames, resolve, build, zones/_usershare/README.md), USERSHARE_ZONE 으로 다른 목록에도 쓰고 USERSHARE_ALL_TYPES=1 이면 장소 유형을 가리지 않는다(_rdsfailed)
 │   ├── userpartial_*.py          실사용자 공유에서 장소를 일부만 찾은 게시물 다시 분석(supabase, compare, build, zones/_userpartial/README.md), kakao_form.py 웹 상세 장소를 검색 API 꼴로
+│   ├── kakaomap_place_info.py    카카오맵 장소 상세에서 영업시간과 메뉴를 #610 형식으로 읽음(2026-11-09, 페어 스킬 yeogidam-place-details 1~3번 규칙, 2초 간격, 막히면 멈춤)
 │   └── appstd_resolve.py         실사용자 공유 결과에서 앱 2.0.0 기준(장소 유형 제한 없음)으로 빠진 장소를 카카오로 확정(2026-10-19), appstd.py 가 두 조립 스크립트에서 게시물 순서 자리에 끼운다
 └── zones/
     ├── _usershare/               실사용자 공유가 실패한 게시물을 시드 규칙으로 추출한 결과(seed_data.json, excluded.json). 시드 회차가 아니며 data-migration 이 따로 읽는다(2026-10-16)
     ├── _userpartial/             운영 Supabase 가 장소를 일부만 찾은 실사용자 게시물을 시드 규칙으로 다시 분석한 결과(seed_data.json). 시드 회차가 아니며 data-migration 이 따로 읽는다(2026-10-17)
     ├── _rdsfailed/               운영 RDS 에서 실패 상태인 실사용자 공유 게시물을 앱 2.0.0 기준으로 추출한 결과(seed_data.json, excluded.json, 원래 실패 사유 포함). 시드 회차가 아니며 data-migration 이 사용자 확인 뒤 운영에 넣는다(2026-10-26 41개, 2026-10-29 8개, 2026-10-31 1개, 2026-11-01 6개, 2026-11-03 10개, 2026-11-03-2 1개, 2026-11-04 1개, 2026-11-05 5개, 2026-11-06 5개, 2026-11-06-2 1개, 2026-11-06-3 1개, 2026-11-06-4 1개, 2026-11-06-5 1개, 2026-11-09 4개, 2026-11-09-2 2개, 회차는 targets.tsv 의 round 칸)
+    ├── _placeinfo/               운영 장소의 영업시간과 메뉴 빈 칸을 채울 값(place_info_20261109.json, 2026-11-09 우리 몫 place_id 10291~17769 의 1,282곳). 카카오맵 상세를 먼저 쓰고 빈 칸은 연결 게시물 캡션으로 채웠으며, data-migration 이 NULL 인 칸만 운영에 넣는다
     ├── _review/                  zone 을 걸친 검토 문서: HUMAN_REVIEW.md(사람 판정 기록, 2026-10-12 완료), DISABLED_REELS.md(꺼 둔 시드 릴스, scripts/disabled_reels.py 가 생성), NAVER_CHECK.md(네이버 확인 기록, 2026-10-12 완료), FAILED_POSTS.md(운영 RDS 에 실패로 남은 게시물과 이유, scripts/failed_posts.py 가 rds_failed.tsv 로 생성, 2026-10-26)
     └── <zone_id>/
         ├── zone.json             중심 좌표, 반경, 주소 규칙(통합시 접두·핵심 구·외곽 접두 여러 개), 상권 용어, 장소 키에 붙일 시, 군, 구 토큰(region_terms, 여러 도시에 있는 구는 "부산 중구"처럼 도시와 묶고 도시 없이 적힌 구는 region_default_city 로 본다), 갱신 주기, 시드 계정, registry 문구
