@@ -15,7 +15,7 @@ YEOGIDAM_SSH_KEY=~/.ssh/<키 파일>
 EOF
 ```
 
-22번 포트는 캠퍼스와 VPN에서만 열린다. 밖에서는 AWS 콘솔 Session Manager로 같은 서버에 들어가 `batch/make_batch.py`가 찍는 명령을 붙여 넣는다.
+22번 포트는 캠퍼스와 VPN에서만 열린다. 밖에서는 AWS 콘솔 Session Manager로 같은 서버에 들어가 `batch/make_batch.py`가 찍는 명령을 붙여 넣고, 고치기 여러 개를 한 번에 넣을 때는 `batch/make_ssm_bundle.py`가 만든 묶음(`work/ssm/<이름>/steps.html`)을 쓴다.
 
 ## 썸네일 이미지 단계
 
@@ -191,6 +191,7 @@ python3 run_sql.py --env prod --cnf <접속 파일> sql/30_verify.sql           
 - 2026-11-09 운영 연결 바꾸기 relink_20261109_2(정콩 지시, 캠퍼스 ssh): 신용산 맛집 목록 게시물 Da-cXW8BegI에 더 잘못 붙은 연결 2개를 seed-data가 찾은 옳은 가게(seed c7635e2, `../seed/zones/_placeinfo/wrong_links_20261109-2.json`)로 바꿨다. 확인 부분 6개가 ok인 것을 본 뒤 덤프 둘(`before-relink-20261109T114028Z.sql`, `stage-before-relink-20261109T114028Z.sql`)을 뜨고 11:41:15 UTC에 넣었다. 「용산삼계탕」 칸의 육수당 신용산역점(17703)은 새 장소 용산삼계탕(17787)으로, 「용산막창」 칸의 용머리식육 신용산2호점(17706)은 운영에 있던 용산막창(3927)으로 바꿨고, 회원 1명의 보관 2개를 옳은 장소로 바꿨다(update). 원래 값은 mg_fix_backup(fix relink_20261109_2)에 5행으로 남았고, 넣은 뒤 잘못 붙은 장소와 이어진 연결은 0이었다.
 - 2026-11-09 장소 연결 감사 시작(정콩 지시): 회원 공유에서 앱이 뽑은 성공 게시물 723개의 장소 연결 2,244건을 운영에서 읽기만 해서 `work/link_audit_1109/media.json`(권한 600)으로 seed-data에 넘겼다. 기준은 11:52:47 UTC 조회이고, 그때 마지막 공유는 11:48:24 UTC, media_places.id 최댓값은 34822다(`work/link_audit_1109/checkpoint.json`). 다음 감사는 id가 34822보다 큰 연결만 보면 되고, 잘못 붙은 연결은 seed-data가 옳은 가게를 찾아 오면 `batch/make_relink.py`로 바꾼다.
 - 2026-11-09 운영 연결 바꾸기 relink_linkaudit_20261109(정콩 지시, 캠퍼스 ssh): seed-data가 회원 공유 게시물 723개의 연결 2,244건을 감사해(seed e4f4863, `../seed/zones/_linkaudit/`) 맞음 1,516, 잘못 붙음 65, 가를 수 없음 29, 캡션으로 확인 못 함 627, #683 몫 7로 나눴다. 정콩 결정으로 「판단이 갈릴 수 있는 것」 다섯 갈래 16건(`work/link_audit_1109/wrong_links_held.json`)은 빼고 49건을 넣었다. 감사 파일에서 같은 새 장소로 가는 게시물 셋과 그 가운데 둘을 공유한 회원이 나와서 `72_relink_places.sql`을 고친 뒤(38b8af3, 새 장소는 한 번만 넣고 같은 보관은 한 번만 바꾸며 남은 연결이 없는 잘못 붙은 장소 보관만 지움) 리허설로 다시 확인했다. 확인 부분 6개가 ok인 것을 본 뒤 덤프 둘(`before-relink-20261109T124512Z.sql`, `stage-before-relink-20261109T124512Z.sql`)을 뜨고 12:48:05 UTC에 넣었다. 28건은 옳은 장소로 바꿔 새 장소 21곳을 넣고 운영에 있던 장소 5곳의 빈 영업시간과 메뉴를 채웠고, 21건은 연결을 뺐다. 회원 16명의 보관 26개를 옳은 장소로 바꾸고 보관 19개를 지웠으며, 장소가 남지 않은 DfG47Osn0TS와 DfbKlIaAttt는 공유와 함께 실패(PLACE_NOT_MATCHED)가 되어 운영 실패 게시물이 69가 되었다. 원래 값은 mg_fix_backup에 145행으로 남았고, 바뀐 목록은 `work/link_audit_1109/review_20261109.md`에 있다.
+- 2026-11-09 캠퍼스 밖에서 넣는 도구(seed-data가 전한 정콩 요청): ssh가 막힐 때 정콩이 AWS 콘솔 Session Manager에 붙여 넣어 돌리도록, `batch/make_ssm_bundle.py`가 고치기 폴더(`work/batch/<fix>/`)의 batch.sql과 preflight.sql을 `batch/ssm_run.sh`(서버에서는 run.sh)와 함께 tar.gz와 base64 덩어리로 묶고 `work/ssm/<이름>/steps.html`(단계마다 복사 버튼)과 steps.txt를 만든다. 서버에서는 덩어리를 붙여 넣고 sha256을 맞춘 뒤 `bash run.sh check`(확인 부분만), `dump`(덤프 둘, `before-fix-<시각>.sql`과 `stage-before-fix-<시각>.sql`), `apply`(덤프가 끝났을 때만) 순서로 돌리고, 출력 전체는 묶음 폴더의 `check-*.txt`와 `apply-*.txt`에 남는다. batch 24 메뉴에 섞인 카카오맵 사진 메뉴판 항목(이름이 「메뉴판」이나 「메뉴」) 5곳은 `batch/make_menu_fix.py`와 `sql/28_fix_place_menus.sql`로 고친다. 지금 메뉴와 batch 기록이 batch가 넣은 값 그대로일 때만 바꾸고, batch 기록(mg_conv_place_info)도 같이 바꿔 batch를 되돌리면 바로잡은 메뉴까지 비우며, 원래 값은 mg_fix_backup에 남고 되돌리기는 `--undo`다. `72_relink_places.sql`의 확인과 결과에는 할 일마다 더한 표를 더했다. 리허설 DB에서 묶음 붙여 넣기부터 넣기까지와 메뉴 되돌리기, batch 되돌리기를 확인했다.
 - `40_rollback.sql`은 `25_convert_failed.sql`이 바꾼 행과 이 실행이 넣은 보관과 연결을 되돌린다. `20_apply.sql`이 같은 실행에서 바꾼 C 묶음 게시물과 공유의 상태, 게시물의 장소는 되돌리지 않으므로 실행 전 덤프로 돌린다(batch 7, 8과 같다).
 
 ## 2026-10-17 결정 7 사진 보충

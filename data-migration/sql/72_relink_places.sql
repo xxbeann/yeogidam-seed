@@ -168,6 +168,9 @@ JOIN {{TARGET}}.media x ON x.id = t.media_id
 JOIN {{TARGET}}.places w ON w.id = t.wrong_place_id
 JOIN rl_input i ON i.shortcode = x.media_shortcode AND i.wrong_place_id = t.wrong_place_id
 ORDER BY t.action, x.media_shortcode;
+SELECT action, correct_new, COUNT(*) AS pairs, COUNT(DISTINCT media_id) AS media,
+       COUNT(DISTINCT correct_kakao_place_id) AS correct_places
+FROM rl_target GROUP BY action, correct_new ORDER BY action, correct_new;
 SELECT rule, COUNT(*) AS saved_rows, COUNT(DISTINCT member_id) AS members, SUM(other_deleted) AS other_deleted_links,
        SUM(folder_links) AS folder_links
 FROM rl_saved GROUP BY rule ORDER BY rule;
@@ -328,6 +331,13 @@ SELECT x.media_shortcode AS shortcode, t.action, t.wrong_place_id, t.correct_pla
        x.extraction_status AS media_status
 FROM rl_target t JOIN {{TARGET}}.media x ON x.id = t.media_id
 ORDER BY t.action, x.media_shortcode;
+-- 위 표를 할 일마다 더한 값(wrong_still_linked는 0, correct_linked는 옳은 장소가 있는 짝 수여야 한다)
+SELECT t.action, COUNT(*) AS pairs,
+       SUM(EXISTS (SELECT 1 FROM {{TARGET}}.media_places mp WHERE mp.media_id = t.media_id AND mp.place_id = t.wrong_place_id)) AS wrong_still_linked,
+       SUM(EXISTS (SELECT 1 FROM {{TARGET}}.media_places mp WHERE mp.media_id = t.media_id AND mp.place_id = t.correct_place_id)) AS correct_linked,
+       SUM(x.extraction_status = 'FAILED') AS media_failed
+FROM rl_target t JOIN {{TARGET}}.media x ON x.id = t.media_id
+GROUP BY t.action ORDER BY t.action;
 -- 이 게시물의 지우지 않은 공유마다 잘못 붙은 장소 보관과 아직 이어진 연결(0이어야 한다)
 SELECT COUNT(*) AS wrong_links_left
 FROM rl_target t
