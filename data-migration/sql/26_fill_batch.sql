@@ -10,6 +10,8 @@
 -- - 게시물은 SEEDED, 성공, 버전 0이다. 캡션, 작성자, 표지는 운영 값을 그대로 둔다(Spring이 메타데이터를 먼저 저장한다).
 -- - 장소가 운영에 없으면 넣고, 만든 시각은 그 게시물의 첫 공유 시각(공유가 없으면 게시물 시각)이다. 사진은 Spring이 카카오
 --   사진을 못 찾을 때처럼 게시물 표지(INSTAGRAM)를 쓴다. 운영에 이미 있으면 그 행을 쓴다.
+-- - 장소는 Flyway V7의 지도 제공자와 제공자 장소 ID(map_provider 'KAKAO'와 카카오 ID인 external_place_id)로 찾는다. 새 장소에는
+--   나라(country_code 'KR')와 kakao_place_id도 채우고, contract 버전이 kakao_place_id 컬럼을 지울 때 넣는 컬럼에서도 뺀다.
 -- - 영업시간과 메뉴(Flyway V6의 opening_hours, menus)는 seed 값을 새 장소에 넣고, 운영에 있던 장소는 컬럼이 비어 있을 때만
 --   채운다(2026-11-07 정콩 결정). 채운 값은 mg_conv_place_info에 남겨 40_rollback.sql이 지금 값이 그대로일 때만 비운다.
 -- - 게시물의 장소는 seed 순서대로 넣는다.
@@ -77,6 +79,10 @@ SELECT IF((SELECT COUNT(*) FROM information_schema.columns
              AND ((table_name = 'shared_media' AND column_name = 'deleted_at')
                OR (table_name = 'places' AND column_name IN ('opening_hours', 'menus')))) = 3, 'ok',
           (SELECT 'stop' UNION SELECT 'target has no V5 and V6 columns')) AS assert_v5_v6_columns;
+SELECT IF((SELECT COUNT(*) FROM information_schema.columns
+           WHERE table_schema = '{{TARGET}}' AND table_name = 'places'
+             AND column_name IN ('map_provider', 'external_place_id', 'country_code')) = 3, 'ok',
+          (SELECT 'stop' UNION SELECT 'target has no V7 place key columns')) AS assert_v7_columns;
 
 -- ==== check ====
 SELECT @shortcode AS checking, @media_id AS media_id,
@@ -159,19 +165,22 @@ SET @first_at = COALESCE((SELECT MIN(created_at) FROM {{TARGET}}.shared_media WH
 
 -- 1. 장소
 UPDATE fo_places f
-SET f.existed = EXISTS (SELECT 1 FROM {{TARGET}}.places p WHERE p.kakao_place_id = f.kakao_place_id);
+SET f.existed = EXISTS (SELECT 1 FROM {{TARGET}}.places p
+                        WHERE p.map_provider = 'KAKAO' AND p.external_place_id = f.kakao_place_id);
 SET @places_new = @places_new + (SELECT COUNT(*) FROM fo_places WHERE existed = 0);
 SET @places_existing = @places_existing + (SELECT COUNT(*) FROM fo_places WHERE existed = 1);
-INSERT INTO {{TARGET}}.places (kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude,
-                               kakao_place_url, telephone, thumbnail_key, thumbnail_source, opening_hours, menus, created_at)
-SELECT f.kakao_place_id, f.name, f.category, f.land_lot_address, f.road_address, f.latitude, f.longitude, f.kakao_place_url,
-       f.telephone, x.thumbnail_key, IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'), f.opening_hours, f.menus, @first_at
+INSERT INTO {{TARGET}}.places (map_provider, external_place_id, country_code, kakao_place_id, name, category, land_lot_address,
+                               road_address, latitude, longitude, kakao_place_url, telephone, thumbnail_key, thumbnail_source,
+                               opening_hours, menus, created_at)
+SELECT 'KAKAO', f.kakao_place_id, 'KR', f.kakao_place_id, f.name, f.category, f.land_lot_address, f.road_address, f.latitude,
+       f.longitude, f.kakao_place_url, f.telephone, x.thumbnail_key, IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'),
+       f.opening_hours, f.menus, @first_at
 FROM fo_places f
 JOIN {{TARGET}}.media x ON x.id = @media_id
 WHERE f.existed = 0
 ORDER BY f.ord;
 UPDATE fo_places f
-JOIN {{TARGET}}.places p ON p.kakao_place_id = f.kakao_place_id
+JOIN {{TARGET}}.places p ON p.map_provider = 'KAKAO' AND p.external_place_id = f.kakao_place_id
 SET f.place_id = p.id;
 -- 운영에 있던 장소의 영업시간과 메뉴는 컬럼이 비어 있을 때만 채우고, 채운 컬럼의 값을 남긴다.
 INSERT INTO mg_conv_place_info (batch_id, place_id, opening_hours, menus)
@@ -185,7 +194,7 @@ UPDATE {{TARGET}}.places p
 JOIN mg_conv_place_info i ON i.batch_id = @b AND i.place_id = p.id
 SET p.opening_hours = COALESCE(p.opening_hours, i.opening_hours), p.menus = COALESCE(p.menus, i.menus);
 INSERT INTO map_place (kakao_place_id, place_id, inserted, batch_id, snap)
-SELECT x.kakao_place_id, x.id, 1 - f.existed, @b,
+SELECT f.kakao_place_id, x.id, 1 - f.existed, @b,
        SHA2(CONCAT_WS('|', x.name, x.category, x.land_lot_address, x.road_address, x.latitude, x.longitude, x.telephone,
                       x.thumbnail_key, x.thumbnail_source), 256)
 FROM fo_places f

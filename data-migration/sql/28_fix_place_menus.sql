@@ -30,9 +30,13 @@ SELECT IF(@fix IS NOT NULL AND @batch IS NOT NULL AND (SELECT COUNT(*) FROM mf_r
           (SELECT 'stop' UNION SELECT 'set fix, batch and rows')) AS assert_variables;
 SELECT IF((SELECT finished_at IS NOT NULL FROM mg_batch WHERE id = @batch), 'ok',
           (SELECT 'stop' UNION SELECT 'batch missing or not finished')) AS assert_batch;
--- 파일의 장소가 운영에 모두 있고 카카오 ID가 같아야 한다.
+SELECT IF((SELECT COUNT(*) FROM information_schema.columns
+           WHERE table_schema = '{{TARGET}}' AND table_name = 'places'
+             AND column_name IN ('map_provider', 'external_place_id', 'country_code')) = 3, 'ok',
+          (SELECT 'stop' UNION SELECT 'target has no V7 place key columns')) AS assert_v7_columns;
+-- 파일의 장소가 운영에 모두 있고, 카카오 장소이면서 카카오 ID가 같아야 한다(Flyway V7의 map_provider와 external_place_id).
 SELECT IF(NOT EXISTS (SELECT 1 FROM mf_rows r LEFT JOIN {{TARGET}}.places p ON p.id = r.place_id
-                      WHERE p.id IS NULL OR p.kakao_place_id <> r.kakao_place_id), 'ok',
+                      WHERE p.id IS NULL OR NOT (p.map_provider = 'KAKAO' AND p.external_place_id = r.kakao_place_id)), 'ok',
           (SELECT 'stop' UNION SELECT 'place missing or kakao id changed')) AS assert_places;
 -- 파일의 batch 기록 여부가 작업용 DB와 같아야 한다.
 SELECT IF(NOT EXISTS (SELECT 1 FROM mf_rows r

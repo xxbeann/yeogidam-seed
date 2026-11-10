@@ -94,7 +94,7 @@ def main():
         seen = set()
         cards = []
         for r in rs:
-            key = (r["media_shortcode"], r["kakao_place_id"])
+            key = (r["media_shortcode"], r["place_id"])
             if key in seen:
                 continue
             seen.add(key)

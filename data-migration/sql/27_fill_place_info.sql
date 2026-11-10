@@ -31,9 +31,13 @@ SELECT IF((SELECT finished_at IS NOT NULL FROM mg_batch WHERE id = (SELECT MAX(i
 SELECT IF((SELECT COUNT(*) FROM information_schema.columns
            WHERE table_schema = '{{TARGET}}' AND table_name = 'places' AND column_name IN ('opening_hours', 'menus')) = 2, 'ok',
           (SELECT 'stop' UNION SELECT 'target has no V6 columns')) AS assert_v6_columns;
--- 파일의 장소가 운영에 모두 있고 카카오 ID가 같아야 한다.
+SELECT IF((SELECT COUNT(*) FROM information_schema.columns
+           WHERE table_schema = '{{TARGET}}' AND table_name = 'places'
+             AND column_name IN ('map_provider', 'external_place_id', 'country_code')) = 3, 'ok',
+          (SELECT 'stop' UNION SELECT 'target has no V7 place key columns')) AS assert_v7_columns;
+-- 파일의 장소가 운영에 모두 있고, 카카오 장소이면서 카카오 ID가 같아야 한다(Flyway V7의 map_provider와 external_place_id).
 SELECT IF(NOT EXISTS (SELECT 1 FROM pi_rows r LEFT JOIN {{TARGET}}.places p ON p.id = r.place_id
-                      WHERE p.id IS NULL OR p.kakao_place_id <> r.kakao_place_id), 'ok',
+                      WHERE p.id IS NULL OR NOT (p.map_provider = 'KAKAO' AND p.external_place_id = r.kakao_place_id)), 'ok',
           (SELECT 'stop' UNION SELECT 'place missing or kakao id changed')) AS assert_places;
 -- 채울 컬럼 수와 이미 값이 있어 두는 컬럼 수
 SELECT COUNT(*) AS rows_in_file,

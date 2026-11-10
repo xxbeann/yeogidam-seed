@@ -8,6 +8,8 @@
 -- - 게시물의 장소: 잘못 붙은 행의 place_id를 옳은 장소로 바꿔 순서를 지킨다. 옳은 장소를 못 찾았거나 같은 게시물에 이미 붙어
 --   있으면 잘못 붙은 행만 지운다.
 -- - 옳은 장소가 운영에 없으면 batch처럼 넣는다(사진은 게시물 표지 INSTAGRAM). 있으면 영업시간과 메뉴가 비어 있을 때만 채운다.
+-- - 장소는 26_fill_batch.sql처럼 Flyway V7의 map_provider 'KAKAO'와 카카오 ID인 external_place_id로 찾고, 새 장소에는
+--   country_code 'KR'과 kakao_place_id도 채운다.
 -- - 회원 보관함(이 게시물의 공유와 이어진 잘못 붙은 장소 보관)
 --   update: 다른 게시물의 지우지 않은 공유와 이어져 있지 않으면 보관 행의 장소를 옳은 장소로 바꾼다(보관 시각과 폴더는 그대로).
 --   new: 다른 공유로도 이어져 있으면 그 보관은 두고, 옳은 장소를 새로 보관해 이 게시물의 연결만 옮긴다.
@@ -25,6 +27,11 @@
 SET time_zone = '+00:00';
 SET SESSION sql_mode = 'STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION';
 USE {{STAGE}};
+-- 아래 작업 표를 채울 때부터 V7 컬럼으로 장소를 찾으므로, V7이 없으면 맨 앞에서 멈춘다.
+SELECT IF((SELECT COUNT(*) FROM information_schema.columns
+           WHERE table_schema = '{{TARGET}}' AND table_name = 'places'
+             AND column_name IN ('map_provider', 'external_place_id', 'country_code')) = 3, 'ok',
+          (SELECT 'stop' UNION SELECT 'target has no V7 place key columns')) AS assert_v7_columns;
 
 DROP TABLE IF EXISTS rl_input, rl_target, rl_saved, rl_links, rl_empty, rl_del, rl_add, rl_add_need;
 CREATE TABLE rl_input
@@ -64,7 +71,8 @@ SELECT m.id, i.wrong_place_id, mp.id, i.correct_kakao_place_id
 FROM rl_input i
 JOIN {{TARGET}}.media m ON m.media_shortcode = i.shortcode
 JOIN {{TARGET}}.media_places mp ON mp.media_id = m.id AND mp.place_id = i.wrong_place_id;
-UPDATE rl_target t JOIN {{TARGET}}.places c ON c.kakao_place_id = t.correct_kakao_place_id SET t.correct_place_id = c.id;
+UPDATE rl_target t JOIN {{TARGET}}.places c ON c.map_provider = 'KAKAO' AND c.external_place_id = t.correct_kakao_place_id
+SET t.correct_place_id = c.id;
 UPDATE rl_target t SET t.correct_new = (t.correct_kakao_place_id IS NOT NULL AND t.correct_place_id IS NULL);
 UPDATE rl_target t
 SET t.action = IF(t.correct_kakao_place_id IS NULL
@@ -94,7 +102,8 @@ CREATE TABLE rl_add
 );
 {{ADD_ROWS}}
 UPDATE rl_add a JOIN {{TARGET}}.media m ON m.media_shortcode = a.shortcode SET a.media_id = m.id;
-UPDATE rl_add a JOIN {{TARGET}}.places c ON c.kakao_place_id = a.kakao_place_id SET a.place_id = c.id;
+UPDATE rl_add a JOIN {{TARGET}}.places c ON c.map_provider = 'KAKAO' AND c.external_place_id = a.kakao_place_id
+SET a.place_id = c.id;
 UPDATE rl_add SET place_new = (place_id IS NULL);
 CREATE TABLE rl_add_need
 (
@@ -182,7 +191,8 @@ SELECT IF(NOT EXISTS (SELECT 1 FROM rl_target t JOIN {{TARGET}}.media x ON x.id 
           'ok', (SELECT 'stop' UNION SELECT 'media not succeeded or extracting')) AS assert_media;
 SELECT IF(NOT EXISTS (SELECT 1 FROM rl_input i
                       WHERE i.correct_kakao_place_id IS NOT NULL
-                        AND NOT EXISTS (SELECT 1 FROM {{TARGET}}.places c WHERE c.kakao_place_id = i.correct_kakao_place_id)
+                        AND NOT EXISTS (SELECT 1 FROM {{TARGET}}.places c
+                                        WHERE c.map_provider = 'KAKAO' AND c.external_place_id = i.correct_kakao_place_id)
                         AND (i.name IS NULL OR i.land_lot_address IS NULL OR i.latitude IS NULL OR i.longitude IS NULL)), 'ok',
           (SELECT 'stop' UNION SELECT 'new correct place lacks fields')) AS assert_new_places;
 -- 한 게시물의 두 짝이 같은 옳은 장소로 가거나, 한 회원의 서로 다른 보관이 같은 옳은 장소로 겹치면 멈춘다.
@@ -256,23 +266,25 @@ WHERE media_id IN (SELECT media_id FROM rl_target UNION SELECT media_id FROM rl_
 -- ==== apply ====
 -- 1. 옳은 장소: 운영에 없으면 넣고, 있으면 비어 있는 영업시간과 메뉴만 채운다. 여러 게시물이 같은 새 장소로 가면 한 번만 넣고,
 --    사진은 게시물 번호가 가장 작은 게시물의 표지를 쓴다.
-INSERT INTO {{TARGET}}.places (kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude,
-                               kakao_place_url, telephone, thumbnail_key, thumbnail_source, opening_hours, menus, created_at)
-SELECT i.correct_kakao_place_id, i.name, i.category, i.land_lot_address, i.road_address, i.latitude, i.longitude,
-       CONCAT('https://place.map.kakao.com/', i.correct_kakao_place_id), i.telephone, x.thumbnail_key,
-       IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'), i.opening_hours, i.menus, CURRENT_TIMESTAMP(6)
+INSERT INTO {{TARGET}}.places (map_provider, external_place_id, country_code, kakao_place_id, name, category, land_lot_address,
+                               road_address, latitude, longitude, kakao_place_url, telephone, thumbnail_key, thumbnail_source,
+                               opening_hours, menus, created_at)
+SELECT 'KAKAO', i.correct_kakao_place_id, 'KR', i.correct_kakao_place_id, i.name, i.category, i.land_lot_address,
+       i.road_address, i.latitude, i.longitude, CONCAT('https://place.map.kakao.com/', i.correct_kakao_place_id), i.telephone,
+       x.thumbnail_key, IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'), i.opening_hours, i.menus, CURRENT_TIMESTAMP(6)
 FROM (SELECT correct_kakao_place_id, MIN(media_id) AS media_id
       FROM rl_target WHERE action = 'replace' AND correct_new = 1 GROUP BY correct_kakao_place_id) f
 JOIN rl_target t ON t.correct_kakao_place_id = f.correct_kakao_place_id AND t.media_id = f.media_id
 JOIN {{TARGET}}.media x ON x.id = t.media_id
 JOIN rl_input i ON i.shortcode = x.media_shortcode AND i.wrong_place_id = t.wrong_place_id;
-UPDATE rl_target t JOIN {{TARGET}}.places c ON c.kakao_place_id = t.correct_kakao_place_id
+UPDATE rl_target t JOIN {{TARGET}}.places c ON c.map_provider = 'KAKAO' AND c.external_place_id = t.correct_kakao_place_id
 SET t.correct_place_id = c.id
 WHERE t.correct_new = 1;
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
-SELECT @fix, 'places', c.id, 'insert', JSON_OBJECT('id', c.id, 'kakao_place_id', c.kakao_place_id)
+SELECT @fix, 'places', c.id, 'insert', JSON_OBJECT('id', c.id, 'kakao_place_id', c.external_place_id)
 FROM {{TARGET}}.places c
-WHERE c.kakao_place_id IN (SELECT correct_kakao_place_id FROM rl_target WHERE action = 'replace' AND correct_new = 1);
+WHERE c.map_provider = 'KAKAO'
+  AND c.external_place_id IN (SELECT correct_kakao_place_id FROM rl_target WHERE action = 'replace' AND correct_new = 1);
 UPDATE rl_saved r JOIN rl_target t ON t.media_id = r.media_id AND t.wrong_place_id = r.wrong_place_id
 SET r.correct_place_id = t.correct_place_id;
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
@@ -289,22 +301,26 @@ JOIN {{TARGET}}.media x ON x.id = t.media_id
 JOIN rl_input i ON i.shortcode = x.media_shortcode AND i.wrong_place_id = t.wrong_place_id
 SET c.opening_hours = COALESCE(c.opening_hours, i.opening_hours), c.menus = COALESCE(c.menus, i.menus);
 -- 붙일 장소도 운영에 없으면 넣고(사진은 그 게시물 표지), 있으면 비어 있는 영업시간과 메뉴만 채운다.
-INSERT INTO {{TARGET}}.places (kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude,
-                               kakao_place_url, telephone, thumbnail_key, thumbnail_source, opening_hours, menus, created_at)
-SELECT a.kakao_place_id, a.name, a.category, a.land_lot_address, a.road_address, a.latitude, a.longitude,
-       CONCAT('https://place.map.kakao.com/', a.kakao_place_id), a.telephone, x.thumbnail_key,
+INSERT INTO {{TARGET}}.places (map_provider, external_place_id, country_code, kakao_place_id, name, category, land_lot_address,
+                               road_address, latitude, longitude, kakao_place_url, telephone, thumbnail_key, thumbnail_source,
+                               opening_hours, menus, created_at)
+SELECT 'KAKAO', a.kakao_place_id, 'KR', a.kakao_place_id, a.name, a.category, a.land_lot_address, a.road_address, a.latitude,
+       a.longitude, CONCAT('https://place.map.kakao.com/', a.kakao_place_id), a.telephone, x.thumbnail_key,
        IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'), a.opening_hours, a.menus, CURRENT_TIMESTAMP(6)
 FROM (SELECT kakao_place_id, MIN(media_id) AS media_id FROM rl_add WHERE place_new = 1 GROUP BY kakao_place_id) f
 JOIN rl_add a ON a.kakao_place_id = f.kakao_place_id AND a.media_id = f.media_id
 JOIN {{TARGET}}.media x ON x.id = a.media_id
-WHERE NOT EXISTS (SELECT 1 FROM {{TARGET}}.places c WHERE c.kakao_place_id = a.kakao_place_id)
+WHERE NOT EXISTS (SELECT 1 FROM {{TARGET}}.places c WHERE c.map_provider = 'KAKAO' AND c.external_place_id = a.kakao_place_id)
 ORDER BY a.media_id, a.ord;
-UPDATE rl_add a JOIN {{TARGET}}.places c ON c.kakao_place_id = a.kakao_place_id SET a.place_id = c.id WHERE a.place_new = 1;
+UPDATE rl_add a JOIN {{TARGET}}.places c ON c.map_provider = 'KAKAO' AND c.external_place_id = a.kakao_place_id
+SET a.place_id = c.id
+WHERE a.place_new = 1;
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
-SELECT @fix, 'places', c.id, 'insert', JSON_OBJECT('id', c.id, 'kakao_place_id', c.kakao_place_id)
+SELECT @fix, 'places', c.id, 'insert', JSON_OBJECT('id', c.id, 'kakao_place_id', c.external_place_id)
 FROM {{TARGET}}.places c
-WHERE c.kakao_place_id IN (SELECT kakao_place_id FROM rl_add WHERE place_new = 1)
-  AND c.kakao_place_id NOT IN (SELECT correct_kakao_place_id FROM rl_target WHERE action = 'replace' AND correct_new = 1);
+WHERE c.map_provider = 'KAKAO'
+  AND c.external_place_id IN (SELECT kakao_place_id FROM rl_add WHERE place_new = 1)
+  AND c.external_place_id NOT IN (SELECT correct_kakao_place_id FROM rl_target WHERE action = 'replace' AND correct_new = 1);
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
 SELECT @fix, 'places', c.id, 'update', JSON_OBJECT('opening_hours', c.opening_hours, 'menus', c.menus)
 FROM {{TARGET}}.places c
