@@ -23,6 +23,7 @@ DATED = re.compile(r"(\d{4})년\s*(\d{1,2})월\s*(\d{1,2})일")
 NOTICE = re.compile(r"휴업|폐업|이전|변경\s*예정|리뉴얼|공사|영업\s*종료|운영\s*중단|휴점")
 DAY = 24 * 60
 PLACEHOLDER = re.compile(r"(메뉴판?|가격표|메뉴(판)?(사진|보기|참고|이미지)|menu)", re.I)
+MENU_NOTICE = re.compile(r"안내|참고|읽어\s*주세요|문의|출시|니다|다양한\s*메뉴")   # 값 없는 안내 문장(「가격 안내」, 「임시휴무안내」, 「생맥주등은 가격이 변동될 수 있습니다.」)
 
 def expand_days(label):   # 「월」, 「매일」, 「평일」, 「주말」, 「월~금」, 「월,수,금」을 요일 목록으로 푼다. 모르는 표기는 빈 목록
     s = (label or "").replace(" ", "")
@@ -184,6 +185,7 @@ def menus_of(menu):
         if not name or PLACEHOLDER.fullmatch(name.replace(" ", "")): continue   # 「메뉴판」, 「메뉴」처럼 사진 메뉴판 자리만 채운 항목은 메뉴가 아니다(2026-11-09)
         price = it.get("price")
         if it.get("price_text") == "변동가격" or type(price) is not int or price <= 0: price = None
+        if price is None and MENU_NOTICE.search(name): continue   # 값 없는 안내 문장은 메뉴가 아니다(2026-11-10 정콩 결정, 장소 이름만 적은 항목은 감사가 본다)
         if (name, price) in seen: continue
         seen.add((name, price)); out.append({"name": name, "price": price})
     return out or None

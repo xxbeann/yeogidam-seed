@@ -1,0 +1,516 @@
+{
+ "version": 1,
+ "reason": "카카오맵 메뉴에 들어온 값 없는 안내 문장(가격 변동 안내, 휴무 안내, 사진 참고 안내, 장소 이름 등)이 우리 몫 10곳의 메뉴에 들어가서 뺀다(2026-11-10 정콩 결정). menus_applied 는 운영에 넣은 값, menus_fixed 는 바로잡은 값(null 이면 메뉴 없음)이다. 9곳은 batch 24 로 넣었고, 17906 도틀은 연결 감사의 relink_add_20261110 으로 넣은 새 장소라 batch 기록이 없어서 넣은 값은 zones/_linkaudit/wrong_links_20261109-3.json 의 값이다.",
+ "places": [
+  {
+   "placeId": 16401,
+   "kakaoPlaceId": "1139437500",
+   "source": "batch 24",
+   "menus_applied": [
+    {
+     "name": "고르곤졸라 피자",
+     "price": 22500
+    },
+    {
+     "name": "비스마르크 피자",
+     "price": 25500
+    },
+    {
+     "name": "카사바 칩",
+     "price": 7500
+    },
+    {
+     "name": "페페로니 피자",
+     "price": 23900
+    },
+    {
+     "name": "소세지 & 감자",
+     "price": 23500
+    },
+    {
+     "name": "윙봉 감자",
+     "price": 22500
+    },
+    {
+     "name": "트러플 프라이즈",
+     "price": 10800
+    },
+    {
+     "name": "생맥주등은 가격이 변동될 수 있습니다.",
+     "price": null
+    }
+   ],
+   "menus_fixed": [
+    {
+     "name": "고르곤졸라 피자",
+     "price": 22500
+    },
+    {
+     "name": "비스마르크 피자",
+     "price": 25500
+    },
+    {
+     "name": "카사바 칩",
+     "price": 7500
+    },
+    {
+     "name": "페페로니 피자",
+     "price": 23900
+    },
+    {
+     "name": "소세지 & 감자",
+     "price": 23500
+    },
+    {
+     "name": "윙봉 감자",
+     "price": 22500
+    },
+    {
+     "name": "트러플 프라이즈",
+     "price": 10800
+    }
+   ]
+  },
+  {
+   "placeId": 16421,
+   "kakaoPlaceId": "86103478",
+   "source": "batch 24",
+   "menus_applied": [
+    {
+     "name": "본문을 읽어주세요!",
+     "price": null
+    }
+   ],
+   "menus_fixed": null
+  },
+  {
+   "placeId": 16620,
+   "kakaoPlaceId": "13101482",
+   "source": "batch 24",
+   "menus_applied": [
+    {
+     "name": "핸드 드립",
+     "price": null
+    },
+    {
+     "name": "싱글오리진 에스프레소",
+     "price": null
+    },
+    {
+     "name": "퀵 브루",
+     "price": null
+    },
+    {
+     "name": "블렌드 아메리카노",
+     "price": 3500
+    },
+    {
+     "name": "블렌드 카페라떼",
+     "price": 4000
+    },
+    {
+     "name": "나머지 메뉴는 사진을 참고해 주세요",
+     "price": null
+    }
+   ],
+   "menus_fixed": [
+    {
+     "name": "핸드 드립",
+     "price": null
+    },
+    {
+     "name": "싱글오리진 에스프레소",
+     "price": null
+    },
+    {
+     "name": "퀵 브루",
+     "price": null
+    },
+    {
+     "name": "블렌드 아메리카노",
+     "price": 3500
+    },
+    {
+     "name": "블렌드 카페라떼",
+     "price": 4000
+    }
+   ]
+  },
+  {
+   "placeId": 17068,
+   "kakaoPlaceId": "184125380",
+   "source": "batch 24",
+   "menus_applied": [
+    {
+     "name": "겨울 시즌 신메뉴 출시",
+     "price": null
+    },
+    {
+     "name": "민트&라임 슈림프",
+     "price": 46000
+    },
+    {
+     "name": "상하이롤 플래터",
+     "price": 45000
+    },
+    {
+     "name": "블랙페퍼 안심 스테이크",
+     "price": 60000
+    },
+    {
+     "name": "동파육 with Buns",
+     "price": 50000
+    },
+    {
+     "name": "유린기",
+     "price": 40000
+    },
+    {
+     "name": "대게살 볶음",
+     "price": 55000
+    },
+    {
+     "name": "갈릭 페퍼 슈림프",
+     "price": 46000
+    },
+    {
+     "name": "생표고 탕수",
+     "price": 33000
+    },
+    {
+     "name": "다섯가지 해물 누룽지탕",
+     "price": 55000
+    },
+    {
+     "name": "상하이 핑크",
+     "price": 12000
+    },
+    {
+     "name": "크리미 포테이토 with칠리소스",
+     "price": 25000
+    },
+    {
+     "name": "어향가지 with 차오판",
+     "price": 38000
+    },
+    {
+     "name": "마파순두부 with 차오판",
+     "price": 38000
+    },
+    {
+     "name": "그린 빈스",
+     "price": 30000
+    },
+    {
+     "name": "비타민 볶음",
+     "price": 28000
+    }
+   ],
+   "menus_fixed": [
+    {
+     "name": "민트&라임 슈림프",
+     "price": 46000
+    },
+    {
+     "name": "상하이롤 플래터",
+     "price": 45000
+    },
+    {
+     "name": "블랙페퍼 안심 스테이크",
+     "price": 60000
+    },
+    {
+     "name": "동파육 with Buns",
+     "price": 50000
+    },
+    {
+     "name": "유린기",
+     "price": 40000
+    },
+    {
+     "name": "대게살 볶음",
+     "price": 55000
+    },
+    {
+     "name": "갈릭 페퍼 슈림프",
+     "price": 46000
+    },
+    {
+     "name": "생표고 탕수",
+     "price": 33000
+    },
+    {
+     "name": "다섯가지 해물 누룽지탕",
+     "price": 55000
+    },
+    {
+     "name": "상하이 핑크",
+     "price": 12000
+    },
+    {
+     "name": "크리미 포테이토 with칠리소스",
+     "price": 25000
+    },
+    {
+     "name": "어향가지 with 차오판",
+     "price": 38000
+    },
+    {
+     "name": "마파순두부 with 차오판",
+     "price": 38000
+    },
+    {
+     "name": "그린 빈스",
+     "price": 30000
+    },
+    {
+     "name": "비타민 볶음",
+     "price": 28000
+    }
+   ]
+  },
+  {
+   "placeId": 17139,
+   "kakaoPlaceId": "2036153750",
+   "source": "batch 24",
+   "menus_applied": [
+    {
+     "name": "가격 안내",
+     "price": null
+    }
+   ],
+   "menus_fixed": null
+  },
+  {
+   "placeId": 17157,
+   "kakaoPlaceId": "761688550",
+   "source": "batch 24",
+   "menus_applied": [
+    {
+     "name": "1인세트",
+     "price": 13500
+    },
+    {
+     "name": "오리지널 반세오",
+     "price": 18000
+    },
+    {
+     "name": "반미",
+     "price": 9500
+    },
+    {
+     "name": "수제 짜조",
+     "price": 7500
+    },
+    {
+     "name": "다양한메뉴",
+     "price": null
+    }
+   ],
+   "menus_fixed": [
+    {
+     "name": "1인세트",
+     "price": 13500
+    },
+    {
+     "name": "오리지널 반세오",
+     "price": 18000
+    },
+    {
+     "name": "반미",
+     "price": 9500
+    },
+    {
+     "name": "수제 짜조",
+     "price": 7500
+    }
+   ]
+  },
+  {
+   "placeId": 17291,
+   "kakaoPlaceId": "691338945",
+   "source": "batch 24",
+   "menus_applied": [
+    {
+     "name": "절기에 따라 달라지는 제철 작물 위주로 요리합니다 : )",
+     "price": null
+    }
+   ],
+   "menus_fixed": null
+  },
+  {
+   "placeId": 17333,
+   "kakaoPlaceId": "10180266",
+   "source": "batch 24",
+   "menus_applied": [
+    {
+     "name": "Hilton Gyeongju",
+     "price": null
+    }
+   ],
+   "menus_fixed": null
+  },
+  {
+   "placeId": 17700,
+   "kakaoPlaceId": "817627578",
+   "source": "batch 24",
+   "menus_applied": [
+    {
+     "name": "돼지곰탕",
+     "price": 12000
+    },
+    {
+     "name": "임시휴무안내",
+     "price": null
+    }
+   ],
+   "menus_fixed": [
+    {
+     "name": "돼지곰탕",
+     "price": 12000
+    }
+   ]
+  },
+  {
+   "placeId": 17906,
+   "kakaoPlaceId": "1280368681",
+   "source": "relink_add_20261110 새 장소(batch 기록 없음)",
+   "menus_applied": [
+    {
+     "name": "우롱 케이크",
+     "price": 9700
+    },
+    {
+     "name": "안내",
+     "price": null
+    },
+    {
+     "name": "라떼",
+     "price": 6000
+    },
+    {
+     "name": "필터커피",
+     "price": 7500
+    },
+    {
+     "name": "디카페인(hand drip)",
+     "price": 7500
+    },
+    {
+     "name": "아메리카노",
+     "price": 6000
+    },
+    {
+     "name": "플랫화이트",
+     "price": 6000
+    },
+    {
+     "name": "카페오레(iced only)",
+     "price": 7800
+    },
+    {
+     "name": "카라멜 크림 커피",
+     "price": 7000
+    },
+    {
+     "name": "시엘(iced only)",
+     "price": 6500
+    },
+    {
+     "name": "only허브아이스티(ice)",
+     "price": 6500
+    },
+    {
+     "name": "루이보스 카라멜",
+     "price": 7000
+    },
+    {
+     "name": "플럼(iced only)",
+     "price": 7500
+    },
+    {
+     "name": "아프리콧(iced only)",
+     "price": 7500
+    },
+    {
+     "name": "갈레트 샌드",
+     "price": 4800
+    },
+    {
+     "name": "고구마 유자 타르트",
+     "price": 5900
+    },
+    {
+     "name": "카다엄 치즈케이크",
+     "price": 8500
+    }
+   ],
+   "menus_fixed": [
+    {
+     "name": "우롱 케이크",
+     "price": 9700
+    },
+    {
+     "name": "라떼",
+     "price": 6000
+    },
+    {
+     "name": "필터커피",
+     "price": 7500
+    },
+    {
+     "name": "디카페인(hand drip)",
+     "price": 7500
+    },
+    {
+     "name": "아메리카노",
+     "price": 6000
+    },
+    {
+     "name": "플랫화이트",
+     "price": 6000
+    },
+    {
+     "name": "카페오레(iced only)",
+     "price": 7800
+    },
+    {
+     "name": "카라멜 크림 커피",
+     "price": 7000
+    },
+    {
+     "name": "시엘(iced only)",
+     "price": 6500
+    },
+    {
+     "name": "only허브아이스티(ice)",
+     "price": 6500
+    },
+    {
+     "name": "루이보스 카라멜",
+     "price": 7000
+    },
+    {
+     "name": "플럼(iced only)",
+     "price": 7500
+    },
+    {
+     "name": "아프리콧(iced only)",
+     "price": 7500
+    },
+    {
+     "name": "갈레트 샌드",
+     "price": 4800
+    },
+    {
+     "name": "고구마 유자 타르트",
+     "price": 5900
+    },
+    {
+     "name": "카다엄 치즈케이크",
+     "price": 8500
+    }
+   ]
+  }
+ ]
+}
