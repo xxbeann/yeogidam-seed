@@ -1353,6 +1353,136 @@
     }
    ],
    "menus": null
+  },
+  {
+   "kakao_place_id": "717654020",
+   "name": "몬키삐루",
+   "category": "음식점 > 일식",
+   "road_address": "서울 관악구 남부순환로226길 31",
+   "address": "서울 관악구 봉천동 1603-3",
+   "latitude": 37.47921981457214,
+   "longitude": 126.95377272440216,
+   "telephone": null,
+   "source_address": null,
+   "thumbnail_file": "media/Dfey6zdMnWf/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "17:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "17:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "17:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "17:30",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "23:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "명란치즈모찌 몬자야키",
+     "price": 21000
+    },
+    {
+     "name": "오징어 먹물 몬자야키",
+     "price": 20000
+    },
+    {
+     "name": "감베치 (감자베이컨치즈) 몬자야키",
+     "price": 19000
+    },
+    {
+     "name": "장어 몬자야키",
+     "price": 24000
+    },
+    {
+     "name": "매운스지카레 몬자야키",
+     "price": 21000
+    },
+    {
+     "name": "토마토 부타 오코노미야키",
+     "price": 18000
+    },
+    {
+     "name": "해물 오코노미야키",
+     "price": 18000
+    },
+    {
+     "name": "시오 야키소바",
+     "price": 16500
+    },
+    {
+     "name": "정통 야키소바",
+     "price": 16000
+    },
+    {
+     "name": "해물 야키소바",
+     "price": 16000
+    },
+    {
+     "name": "철판 버터먹물 통오징어",
+     "price": 19000
+    },
+    {
+     "name": "철판 돼지고기 숙주볶음",
+     "price": 15000
+    }
+   ]
   }
  ],
  "reels": [
@@ -2126,6 +2256,23 @@
    "rds_media_id": 17025,
    "group": "B_spring",
    "round": "2026-11-09-2"
+  },
+  {
+   "shortcode": "Dfey6zdMnWf",
+   "canonical_url": "https://www.instagram.com/reel/Dfey6zdMnWf/",
+   "author_username": "ye.s.good",
+   "description": "요즘 인스타 사람들 다 이거 먹나바요 나도 놓칠 수 없ㄷr…\n저번에 스토리로 올렸던 곳 낋여왔어요 ♡\n\n#협찬 이지만 진심 장원영맛 몬자야끼…😳❤️",
+   "thumbnail_file": "media/Dfey6zdMnWf/cover.jpg",
+   "kakao_place_ids": [
+    "717654020"
+   ],
+   "taken_at": 1794142322,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17032,
+   "group": "B_spring",
+   "round": "2026-11-10"
   }
  ]
 }

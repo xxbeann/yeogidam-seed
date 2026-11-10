@@ -10742,5 +10742,41 @@
     }
    ]
   }
+ ],
+ "Dfey6zdMnWf": [
+  {
+   "order": 0,
+   "name_as_written": "몬키삐루",
+   "search_name": "몬키삐루",
+   "address_raw": null,
+   "hint": "서울대입구역, 샤로수길",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "샤로수길"
+   ],
+   "picked": null,
+   "method": "one_outside_region",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "717654020",
+     "name": "몬키삐루",
+     "category": "음식점 > 일식",
+     "road_address": "서울 관악구 남부순환로226길 31",
+     "address": "봉천동 1603-3",
+     "latitude": 37.47921981457214,
+     "longitude": 126.95377272440216,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
  ]
 }
