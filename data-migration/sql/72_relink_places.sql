@@ -20,6 +20,10 @@
 --   빼는 게시물에만 붙이고, 칸 순서(ord)대로 넣어 id 순서가 칸 순서가 된다. 장소가 운영에 없으면 바꾸기와 같이 넣고, 지우지 않은
 --   성공 공유의 회원마다 보관(없을 때만, 시각은 그 회원의 마지막 공유)과 공유 연결을 batch(26)처럼 만든다. 붙이는 게시물은 실패로
 --   바꾸지 않는다.
+-- - 칸 순서(LIST_ROWS, 2026-11-11 정콩 결정 「게시물 순서대로」): 기존 연결을 두고 그 사이에 칸을 붙이는 게시물은 게시물마다 칸 순서
+--   (position)와 칸마다 지금 연결(link_id)이나 붙일 장소(kakao_place_id)를 받는다. 바꾸기와 빼기를 한 뒤 그 게시물의 연결을 모두
+--   지우고 칸 순서대로 다시 넣어 id 순서가 칸 순서가 되게 한다. 바뀌는 것은 media_places 행 번호뿐이고 장소, 보관, 공유 연결은
+--   그대로다(앱은 게시물의 장소를 id 순서로 보여 주고, media_places.id를 가리키는 표는 없다).
 -- 확인이 끝나기 전에는 쓰지 않고, 쓰기는 트랜잭션 하나다. 바꾸거나 지우거나 넣은 행은 작업용 DB의 mg_fix_backup에 원래 값(JSON)을
 -- 남긴다. 작업 표(rl_*)는 작업용 DB의 보통 표라 한 쿼리에서 여러 번 읽을 수 있고, 끝에서 지운다.
 
@@ -33,7 +37,7 @@ SELECT IF((SELECT COUNT(*) FROM information_schema.columns
              AND column_name IN ('map_provider', 'external_place_id', 'country_code')) = 3, 'ok',
           (SELECT 'stop' UNION SELECT 'target has no V7 place key columns')) AS assert_v7_columns;
 
-DROP TABLE IF EXISTS rl_input, rl_target, rl_saved, rl_links, rl_empty, rl_del, rl_add, rl_add_need;
+DROP TABLE IF EXISTS rl_input, rl_target, rl_saved, rl_links, rl_empty, rl_del, rl_add, rl_add_need, rl_order;
 CREATE TABLE rl_input
 (
     shortcode              VARCHAR(64)  NOT NULL,
@@ -105,6 +109,30 @@ UPDATE rl_add a JOIN {{TARGET}}.media m ON m.media_shortcode = a.shortcode SET a
 UPDATE rl_add a JOIN {{TARGET}}.places c ON c.map_provider = 'KAKAO' AND c.external_place_id = a.kakao_place_id
 SET a.place_id = c.id;
 UPDATE rl_add SET place_new = (place_id IS NULL);
+-- 칸 순서: final_key는 바꾸기와 빼기를 한 뒤 그 칸에 남을 장소(지도 제공자:외부 ID)로, 미리 보기와 같은 장소가 두 칸에 남는지
+-- 확인하는 데만 쓴다. place_id는 쓰기 단계에서 채운다.
+CREATE TABLE rl_order
+(
+    shortcode      VARCHAR(64)  NOT NULL,
+    position       INT          NOT NULL,
+    link_id        BIGINT,
+    kakao_place_id VARCHAR(64),
+    media_id       BIGINT,
+    final_key      VARCHAR(300),
+    place_id       BIGINT,
+    PRIMARY KEY (shortcode, position),
+    UNIQUE KEY uk_rl_order_link (link_id),
+    UNIQUE KEY uk_rl_order_add (shortcode, kakao_place_id)
+);
+{{LIST_ROWS}}
+UPDATE rl_order o JOIN {{TARGET}}.media m ON m.media_shortcode = o.shortcode SET o.media_id = m.id;
+UPDATE rl_order o
+JOIN {{TARGET}}.media_places mp ON mp.id = o.link_id AND mp.media_id = o.media_id
+JOIN {{TARGET}}.places p ON p.id = mp.place_id
+SET o.final_key = CONCAT(p.map_provider, ':', p.external_place_id);
+UPDATE rl_order o JOIN rl_target t ON t.mp_id = o.link_id
+SET o.final_key = IF(t.action = 'replace', CONCAT('KAKAO:', t.correct_kakao_place_id), NULL);
+UPDATE rl_order SET final_key = CONCAT('KAKAO:', kakao_place_id) WHERE kakao_place_id IS NOT NULL;
 CREATE TABLE rl_add_need
 (
     member_id     BIGINT      NOT NULL,
@@ -207,14 +235,30 @@ SELECT IF(NOT EXISTS (SELECT 1 FROM rl_empty e JOIN {{TARGET}}.media x ON x.id =
           (SELECT 'stop' UNION SELECT 'seeded media would lose all places')) AS assert_not_seeded;
 SELECT IF(NOT EXISTS (SELECT 1 FROM rl_saved WHERE rule <> 'update' AND folder_links > 0), 'ok',
           (SELECT 'stop' UNION SELECT 'folder links would be lost')) AS assert_folders;
--- 붙이는 게시물은 운영에 있는 앱 추출 성공 게시물이고 추출 중인 공유가 없어야 하며, 기존 연결은 이번에 모두 빠져야 한다(칸 순서).
+-- 붙이는 게시물은 운영에 있는 앱 추출 성공 게시물이고 추출 중인 공유가 없어야 하며, 기존 연결이 남으면 칸 순서(rl_order)가 있어야 한다.
 SELECT IF(NOT EXISTS (SELECT 1 FROM rl_add a LEFT JOIN {{TARGET}}.media x ON x.id = a.media_id
                       WHERE x.id IS NULL OR x.extraction_status <> 'SUCCEEDED' OR x.source_type <> 'EXTRACTED'
                          OR EXISTS (SELECT 1 FROM {{TARGET}}.shared_media s WHERE s.media_id = x.id AND s.extraction_status = 'EXTRACTING')),
           'ok', (SELECT 'stop' UNION SELECT 'add media missing or not extracted')) AS assert_add_media;
 SELECT IF(NOT EXISTS (SELECT 1 FROM rl_add a JOIN {{TARGET}}.media_places mp ON mp.media_id = a.media_id
-                      WHERE mp.id NOT IN (SELECT d.mp_id FROM rl_target d WHERE d.action = 'drop')), 'ok',
-          (SELECT 'stop' UNION SELECT 'add media keeps other links')) AS assert_add_order;
+                      WHERE mp.id NOT IN (SELECT d.mp_id FROM rl_target d WHERE d.action = 'drop')
+                        AND NOT EXISTS (SELECT 1 FROM rl_order o WHERE o.media_id = a.media_id)), 'ok',
+          (SELECT 'stop' UNION SELECT 'add media keeps other links without list')) AS assert_add_order;
+-- 칸 순서: 게시물이 운영에 있고, 칸의 연결은 그 게시물의 연결이며, 빼지 않는 연결과 붙일 장소가 모두 칸에 있고, 같은 장소가 두 칸에
+-- 남지 않아야 한다. 칸에 없는 연결을 다시 넣지 않고 잃어버리는 일을 막는다.
+SELECT IF(NOT EXISTS (SELECT 1 FROM rl_order WHERE media_id IS NULL)
+              AND NOT EXISTS (SELECT 1 FROM rl_order o WHERE o.link_id IS NOT NULL
+                              AND NOT EXISTS (SELECT 1 FROM {{TARGET}}.media_places mp WHERE mp.id = o.link_id AND mp.media_id = o.media_id))
+              AND NOT EXISTS (SELECT 1 FROM {{TARGET}}.media_places mp
+                              WHERE mp.media_id IN (SELECT media_id FROM rl_order)
+                                AND mp.id NOT IN (SELECT d.mp_id FROM rl_target d WHERE d.action = 'drop')
+                                AND NOT EXISTS (SELECT 1 FROM rl_order k WHERE k.link_id = mp.id))
+              AND NOT EXISTS (SELECT 1 FROM rl_order o WHERE o.kakao_place_id IS NOT NULL
+                              AND NOT EXISTS (SELECT 1 FROM rl_add a WHERE a.media_id = o.media_id AND a.kakao_place_id = o.kakao_place_id))
+              AND NOT EXISTS (SELECT 1 FROM rl_add a WHERE a.media_id IN (SELECT media_id FROM rl_order)
+                              AND NOT EXISTS (SELECT 1 FROM rl_order o WHERE o.media_id = a.media_id AND o.kakao_place_id = a.kakao_place_id))
+              AND NOT EXISTS (SELECT media_id FROM rl_order WHERE final_key IS NOT NULL GROUP BY media_id, final_key HAVING COUNT(*) > 1),
+          'ok', (SELECT 'stop' UNION SELECT 'list does not match links and adds')) AS assert_list;
 
 -- 미리 보기: 짝마다 할 일과, 보관함 규칙마다 바뀌는 보관 수
 SELECT x.media_shortcode AS shortcode, t.wrong_place_id, LEFT(w.name, 16) AS wrong_name, t.action,
@@ -237,6 +281,10 @@ SELECT a.shortcode, COUNT(*) AS adds, SUM(a.place_new) AS new_places,
        (SELECT COUNT(*) FROM {{TARGET}}.shared_media s
         WHERE s.media_id = a.media_id AND s.extraction_status = 'SUCCEEDED' AND s.deleted_at IS NULL) AS live_shares
 FROM rl_add a GROUP BY a.shortcode, a.media_id ORDER BY a.shortcode;
+SELECT o.shortcode, COUNT(*) AS slots, SUM(o.link_id IS NOT NULL) AS link_slots, SUM(o.kakao_place_id IS NOT NULL) AS add_slots,
+       SUM(o.final_key IS NOT NULL) AS places_after,
+       (SELECT COUNT(*) FROM {{TARGET}}.media_places mp WHERE mp.media_id = o.media_id) AS places_now
+FROM rl_order o GROUP BY o.shortcode, o.media_id ORDER BY o.shortcode;
 SELECT (SELECT COUNT(*) FROM rl_links) AS links_to_move_or_drop,
        (SELECT COUNT(*) FROM rl_empty) AS media_to_failed,
        (SELECT COUNT(*) FROM {{TARGET}}.shared_media s JOIN rl_empty e ON e.media_id = s.media_id
@@ -339,12 +387,27 @@ FROM {{TARGET}}.media_places mp JOIN rl_target t ON t.mp_id = mp.id;
 UPDATE {{TARGET}}.media_places mp JOIN rl_target t ON t.mp_id = mp.id AND t.action = 'replace'
 SET mp.place_id = t.correct_place_id;
 DELETE mp FROM {{TARGET}}.media_places mp JOIN rl_target t ON t.mp_id = mp.id AND t.action = 'drop';
--- 붙이기는 뺄 행을 지운 뒤 칸 순서대로 넣는다(앱은 게시물의 장소를 id 순서로 보여 준다).
+-- 붙이기는 뺄 행을 지운 뒤 칸 순서대로 넣는다(앱은 게시물의 장소를 id 순서로 보여 준다). 칸 순서가 있는 게시물은 아래 2-1에서 넣는다.
 INSERT INTO {{TARGET}}.media_places (media_id, place_id)
-SELECT a.media_id, a.place_id FROM rl_add a ORDER BY a.media_id, a.ord;
+SELECT a.media_id, a.place_id FROM rl_add a WHERE a.media_id NOT IN (SELECT media_id FROM rl_order) ORDER BY a.media_id, a.ord;
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
 SELECT @fix, 'media_places', mp.id, 'insert', JSON_OBJECT('id', mp.id, 'media_id', mp.media_id, 'place_id', mp.place_id)
-FROM {{TARGET}}.media_places mp JOIN rl_add a ON a.media_id = mp.media_id AND a.place_id = mp.place_id;
+FROM {{TARGET}}.media_places mp JOIN rl_add a ON a.media_id = mp.media_id AND a.place_id = mp.place_id
+WHERE a.media_id NOT IN (SELECT media_id FROM rl_order);
+-- 2-1. 칸 순서가 있는 게시물: 바꾸기와 빼기를 한 지금 연결과 붙일 장소를 칸 순서대로 모으고, 연결을 모두 지운 뒤 그 순서로 다시
+--      넣는다. 뺀 연결은 행이 없어 칸에서 빠진다. 지운 행과 새 행을 모두 mg_fix_backup에 남긴다.
+UPDATE rl_order o JOIN {{TARGET}}.media_places mp ON mp.id = o.link_id AND mp.media_id = o.media_id SET o.place_id = mp.place_id;
+UPDATE rl_order o JOIN rl_add a ON a.media_id = o.media_id AND a.kakao_place_id = o.kakao_place_id SET o.place_id = a.place_id;
+INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
+SELECT @fix, 'media_places', mp.id, 'delete', JSON_OBJECT('id', mp.id, 'media_id', mp.media_id, 'place_id', mp.place_id)
+FROM {{TARGET}}.media_places mp WHERE mp.media_id IN (SELECT media_id FROM rl_order);
+DELETE FROM {{TARGET}}.media_places WHERE media_id IN (SELECT media_id FROM rl_order);
+SET @list_link_before = (SELECT COALESCE(MAX(id), 0) FROM {{TARGET}}.media_places);
+INSERT INTO {{TARGET}}.media_places (media_id, place_id)
+SELECT o.media_id, o.place_id FROM rl_order o WHERE o.place_id IS NOT NULL ORDER BY o.media_id, o.position;
+INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
+SELECT @fix, 'media_places', mp.id, 'insert', JSON_OBJECT('id', mp.id, 'media_id', mp.media_id, 'place_id', mp.place_id)
+FROM {{TARGET}}.media_places mp WHERE mp.id > @list_link_before AND mp.media_id IN (SELECT media_id FROM rl_order);
 
 -- 3. 보관: update는 보관 행의 장소를 바꾸고, new는 옳은 장소를 새로 보관한다.
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
@@ -453,6 +516,19 @@ UPDATE {{TARGET}}.shared_media s JOIN rl_empty e ON e.media_id = s.media_id
 SET s.extraction_status = 'FAILED', s.failure_reason = 'PLACE_NOT_MATCHED'
 WHERE s.extraction_status = 'SUCCEEDED';
 
+-- 7. 커밋 전에 칸 순서 게시물의 연결이 칸과 같은지 본다. 칸의 장소가 빠졌거나, 칸에 없는 연결이 남았거나, id 순서가 칸 순서와
+--    다르면 멈춰서 트랜잭션이 커밋되지 않는다.
+SELECT IF(NOT EXISTS (SELECT 1 FROM rl_order o WHERE o.place_id IS NOT NULL
+                      AND NOT EXISTS (SELECT 1 FROM {{TARGET}}.media_places mp WHERE mp.media_id = o.media_id AND mp.place_id = o.place_id))
+              AND NOT EXISTS (SELECT 1 FROM {{TARGET}}.media_places mp WHERE mp.media_id IN (SELECT media_id FROM rl_order)
+                              AND NOT EXISTS (SELECT 1 FROM rl_order o WHERE o.media_id = mp.media_id AND o.place_id = mp.place_id))
+              AND NOT EXISTS (SELECT 1 FROM rl_order a
+                              JOIN rl_order b ON b.media_id = a.media_id AND b.position > a.position
+                              JOIN {{TARGET}}.media_places ma ON ma.media_id = a.media_id AND ma.place_id = a.place_id
+                              JOIN {{TARGET}}.media_places mb ON mb.media_id = b.media_id AND mb.place_id = b.place_id
+                              WHERE mb.id < ma.id),
+          'ok', (SELECT 'stop' UNION SELECT 'list order not applied')) AS assert_list_order;
+
 -- ==== tail ====
 COMMIT;
 
@@ -490,10 +566,14 @@ SELECT (SELECT COUNT(*)
         WHERE NOT EXISTS (SELECT 1 FROM {{TARGET}}.saved_places sp
                           JOIN {{TARGET}}.shared_media_saved_places l ON l.saved_place_id = sp.id AND l.shared_media_id = s.id
                           WHERE sp.member_id = s.member_id AND sp.place_id = a.place_id)) AS add_links_missing;
+-- 칸 순서: 게시물마다 칸의 장소 수와 지금 연결 수(같아야 한다)
+SELECT o.shortcode, SUM(o.place_id IS NOT NULL) AS slots_with_place,
+       (SELECT COUNT(*) FROM {{TARGET}}.media_places mp WHERE mp.media_id = o.media_id) AS places_now
+FROM rl_order o GROUP BY o.shortcode, o.media_id ORDER BY o.shortcode;
 -- 이 게시물의 지우지 않은 공유마다 잘못 붙은 장소 보관과 아직 이어진 연결(0이어야 한다)
 SELECT COUNT(*) AS wrong_links_left
 FROM rl_target t
 JOIN {{TARGET}}.shared_media s ON s.media_id = t.media_id AND s.deleted_at IS NULL
 JOIN {{TARGET}}.shared_media_saved_places l ON l.shared_media_id = s.id
 JOIN {{TARGET}}.saved_places sp ON sp.id = l.saved_place_id AND sp.place_id = t.wrong_place_id;
-DROP TABLE IF EXISTS rl_input, rl_target, rl_saved, rl_links, rl_empty, rl_del, rl_add, rl_add_need;
+DROP TABLE IF EXISTS rl_input, rl_target, rl_saved, rl_links, rl_empty, rl_del, rl_add, rl_add_need, rl_order;

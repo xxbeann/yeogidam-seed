@@ -7,6 +7,8 @@
 결과는 work/batch/<fix>/batch.sql, preflight.sql(확인과 미리 보기, 작업용 DB의 rl_* 표만 씀), batch.b64(gzip과 base64 한 줄)이다.
 파일에 adds(줄마다 shortcode, order, place)가 있으면 기존 연결을 모두 빼는 게시물에 그 칸 순서대로 장소를 새로 붙인다(2026-11-10).
 place가 null인 칸은 넘긴다.
+기존 연결을 두고 그 사이에 칸을 붙이는 게시물은 lists(게시물마다 list의 position과 칸의 link_id나 add_kakao_id)를 함께 받아,
+바꾸기와 빼기를 한 뒤 그 게시물의 연결을 칸 순서대로 다시 넣는다(2026-11-11 정콩 결정 「게시물 순서대로」). 붙일 칸이 없는 lists는 쓰지 않는다.
 바꾸거나 지운 행의 원래 값은 작업용 DB의 mg_fix_backup(fix = --fix)에 남는다. 옳은 장소의 영업시간과 메뉴는 make_batch.py와 같은
 #610 표기 검사(info_json)를 다시 거친다.
 """
@@ -76,6 +78,35 @@ def add_row(item):
             f"{float(lat):.10f}", f"{float(lng):.10f}", text_or_none(pick(place, "telephone", "phone"), 30), hours, menus)
 
 
+def list_rows(lists, adds):
+    """붙일 칸이 있는 게시물의 칸 순서를 (shortcode, position, link_id, kakao_place_id) 줄로 바꾼다. 장소가 없는 칸은 넘긴다."""
+    add_ids = {}
+    for row in adds:
+        add_ids.setdefault(row[0], []).append(row[2])
+    rows = []
+    for item in lists:
+        shortcode, entries = pick(item, "shortcode"), pick(item, "list") or []
+        listed = [str(e["add_kakao_id"]) for e in entries if e.get("add_kakao_id")]
+        if not listed:
+            continue
+        positions = [e.get("position") for e in entries]
+        if not isinstance(shortcode, str) or any(type(x) is not int or x < 1 for x in positions) or len(set(positions)) != len(positions):
+            raise SystemExit(f"{shortcode}: 칸 순서에는 shortcode와 겹치지 않는 1 이상의 position이 필요합니다.")
+        if sorted(listed) != sorted(add_ids.get(shortcode, [])):
+            raise SystemExit(f"{shortcode}: lists의 붙일 칸과 adds의 장소가 다릅니다 {sorted(listed)} {sorted(add_ids.get(shortcode, []))}")
+        for e in entries:
+            link_id, kakao_id = e.get("link_id"), e.get("add_kakao_id")
+            if link_id is not None and kakao_id is not None:
+                raise SystemExit(f"{shortcode} {e['position']}칸: link_id와 add_kakao_id가 함께 있습니다.")
+            if link_id is not None and type(link_id) is not int:
+                raise SystemExit(f"{shortcode} {e['position']}칸: link_id는 정수여야 합니다 {link_id}")
+            if kakao_id is not None and not str(kakao_id).isdigit():
+                raise SystemExit(f"{shortcode} {e['position']}칸: add_kakao_id가 틀렸습니다 {kakao_id}")
+            if link_id is not None or kakao_id is not None:
+                rows.append((shortcode, e["position"], link_id, None if kakao_id is None else str(kakao_id)))
+    return rows
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--file", required=True, help="seed-data가 만든 옳은 장소 파일(JSON, items 목록이나 목록 자체)")
@@ -96,6 +127,7 @@ def main():
         keys = [tuple(row[i] for i in index) for row in adds]
         if len(keys) != len(set(keys)):
             raise SystemExit(f"붙이기에 같은 게시물의 같은 칸이나 같은 장소가 두 번 있습니다: {index}")
+    orders = list_rows([] if isinstance(data, list) else (data.get("lists") or []), adds)
     part = sections()
 
     def fill(text):
@@ -106,15 +138,19 @@ def main():
 
     add_sql = ("INSERT INTO rl_add (shortcode, ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, "
                "longitude, telephone, opening_hours, menus)\nVALUES\n" + values(adds) + ";") if adds else ""
+    list_sql = ("INSERT INTO rl_order (shortcode, position, link_id, kakao_place_id)\nVALUES\n" + values(orders) + ";") if orders else ""
     head = (f"SET NAMES utf8mb4 COLLATE {COLLATION};\n"
             f"SET @fix = {quote(args.fix)};\n"
-            + fill(part["head"]).replace("{{RELINK_ROWS}}", values(rows)).replace("{{ADD_ROWS}}", add_sql))
+            + fill(part["head"]).replace("{{RELINK_ROWS}}", values(rows)).replace("{{ADD_ROWS}}", add_sql)
+            .replace("{{LIST_ROWS}}", list_sql))
     sql = head + fill(part["begin"]) + fill(part["apply"]) + fill(part["tail"])
     found = sum(1 for r in rows if r[2] is not None)
     print(f"연결 바꾸기: 짝 {len(rows)}개(옳은 장소를 찾은 짝 {found}, 못 찾은 짝 {len(rows) - found}), fix {args.fix}")
     if add_items:
         print(f"새로 붙이기: 칸 {len(adds)}개(장소가 없어 넘긴 칸 {len(add_items) - len(adds)}개), "
               f"게시물 {len({row[0] for row in adds})}개")
+    if orders:
+        print(f"칸 순서대로 다시 넣기: 게시물 {len({row[0] for row in orders})}개, 칸 {len(orders)}개")
 
     if args.rehearsal:
         cnf = os.path.join(ROOT, "work", "rehearsal", "client.cnf")
