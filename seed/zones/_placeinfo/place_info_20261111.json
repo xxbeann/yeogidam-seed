@@ -8,17 +8,18 @@
   "카카오에 장소가 없거나(404) 장소 화면이 아닌 곳(지하철역), 임시 휴업 같은 안내가 붙은 곳은 그 열을 캡션으로도 채우지 않았다.",
   "캡션에서 요일도 매주 쉬는 요일도 없이 시간만 적힌 영업시간은 opening_hours 를 null 로 두고 원문을 opening_hours_text 에 남겼다(2026-11-09 정콩 결정).",
   "한 장소에 캡션 값이 있는 게시물이 여럿이면 인스타 게시 시각이 가장 늦은 게시물 값을 썼다.",
-  "opening_hours_text 와 evidence 는 기록용이고, 운영에는 opening_hours 와 menus 가 NULL 일 때만 넣는다."
+  "opening_hours_text 와 evidence 는 기록용이고, 운영에는 opening_hours 와 menus 가 NULL 일 때만 넣는다.",
+  "깅꼬서울(17536)은 185곳 대상이 아니고, batch 24(place_info_20261109.json)에서 「영업 종료」가 든 라스트오더 안내를 휴업 안내로 잘못 읽어 영업시간이 비었던 곳이다. 2026-11-11 정콩 결정으로 고친 스크립트로 다시 읽은 카카오맵 값을 맨 끝 한 줄로 더했고, 메뉴는 batch 24 값과 같다."
  ],
  "counts": {
-  "places": 185,
-  "opening_hours": 177,
-  "opening_hours_from_kakao": 176,
+  "places": 186,
+  "opening_hours": 178,
+  "opening_hours_from_kakao": 177,
   "opening_hours_from_caption": 1,
-  "menus": 152,
-  "menus_from_kakao": 149,
+  "menus": 153,
+  "menus_from_kakao": 150,
   "menus_from_caption": 3,
-  "either": 179,
+  "either": 180,
   "opening_hours_text_only": 0
  },
  "places": [
@@ -206,6 +207,7 @@
   {"placeId": 18172, "kakaoPlaceId": "1052875505", "opening_hours": [{"dayOfWeek": "MONDAY", "periods": [{"opensAt": "08:00", "closesAt": "21:30"}]}, {"dayOfWeek": "TUESDAY", "periods": [{"opensAt": "08:00", "closesAt": "21:30"}]}, {"dayOfWeek": "WEDNESDAY", "periods": [{"opensAt": "08:00", "closesAt": "21:30"}]}, {"dayOfWeek": "THURSDAY", "periods": [{"opensAt": "08:00", "closesAt": "21:30"}]}, {"dayOfWeek": "FRIDAY", "periods": [{"opensAt": "08:00", "closesAt": "21:30"}]}, {"dayOfWeek": "SATURDAY", "periods": [{"opensAt": "08:00", "closesAt": "21:30"}]}, {"dayOfWeek": "SUNDAY", "periods": [{"opensAt": "08:00", "closesAt": "21:30"}]}], "menus": [{"name": "크림라떼", "price": null}, {"name": "말차테린느", "price": null}], "evidence": {"opening_hours": "https://place.map.kakao.com/1052875505", "menus": "DdQ34VtBBro"}, "opening_hours_text": null},
   {"placeId": 18173, "kakaoPlaceId": "556768981", "opening_hours": [{"dayOfWeek": "MONDAY", "periods": []}, {"dayOfWeek": "TUESDAY", "periods": []}, {"dayOfWeek": "WEDNESDAY", "periods": [{"opensAt": "12:00", "closesAt": "18:00"}]}, {"dayOfWeek": "THURSDAY", "periods": [{"opensAt": "12:00", "closesAt": "18:00"}]}, {"dayOfWeek": "FRIDAY", "periods": [{"opensAt": "12:00", "closesAt": "18:00"}]}, {"dayOfWeek": "SATURDAY", "periods": [{"opensAt": "12:00", "closesAt": "18:00"}]}, {"dayOfWeek": "SUNDAY", "periods": [{"opensAt": "12:00", "closesAt": "18:00"}]}], "menus": null, "evidence": {"opening_hours": "https://place.map.kakao.com/556768981", "menus": null}, "opening_hours_text": null},
   {"placeId": 18174, "kakaoPlaceId": "1499937477", "opening_hours": [{"dayOfWeek": "MONDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "TUESDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "WEDNESDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "THURSDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "FRIDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "SATURDAY", "periods": [{"opensAt": "12:00", "closesAt": "18:00"}]}, {"dayOfWeek": "SUNDAY", "periods": [{"opensAt": "12:00", "closesAt": "18:00"}]}], "menus": null, "evidence": {"opening_hours": "https://place.map.kakao.com/1499937477", "menus": null}, "opening_hours_text": null},
-  {"placeId": 18175, "kakaoPlaceId": "1686857142", "opening_hours": [{"dayOfWeek": "MONDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "TUESDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "WEDNESDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "THURSDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "FRIDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "SATURDAY", "periods": [{"opensAt": "11:00", "closesAt": "20:00"}]}, {"dayOfWeek": "SUNDAY", "periods": [{"opensAt": "11:00", "closesAt": "20:00"}]}], "menus": null, "evidence": {"opening_hours": "https://place.map.kakao.com/1686857142", "menus": null}, "opening_hours_text": null}
+  {"placeId": 18175, "kakaoPlaceId": "1686857142", "opening_hours": [{"dayOfWeek": "MONDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "TUESDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "WEDNESDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "THURSDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "FRIDAY", "periods": [{"opensAt": "12:00", "closesAt": "19:00"}]}, {"dayOfWeek": "SATURDAY", "periods": [{"opensAt": "11:00", "closesAt": "20:00"}]}, {"dayOfWeek": "SUNDAY", "periods": [{"opensAt": "11:00", "closesAt": "20:00"}]}], "menus": null, "evidence": {"opening_hours": "https://place.map.kakao.com/1686857142", "menus": null}, "opening_hours_text": null},
+  {"placeId": 17536, "kakaoPlaceId": "1180035280", "opening_hours": [{"dayOfWeek": "MONDAY", "periods": []}, {"dayOfWeek": "TUESDAY", "periods": []}, {"dayOfWeek": "WEDNESDAY", "periods": [{"opensAt": "10:00", "closesAt": "18:30"}]}, {"dayOfWeek": "THURSDAY", "periods": [{"opensAt": "10:00", "closesAt": "18:30"}]}, {"dayOfWeek": "FRIDAY", "periods": [{"opensAt": "10:00", "closesAt": "18:30"}]}, {"dayOfWeek": "SATURDAY", "periods": [{"opensAt": "10:00", "closesAt": "22:00"}]}, {"dayOfWeek": "SUNDAY", "periods": [{"opensAt": "10:00", "closesAt": "22:00"}]}], "menus": [{"name": "서울 슈페너", "price": 9000}, {"name": "쌍화 한 상", "price": 18000}, {"name": "쑥쑥 슈페너", "price": 9500}, {"name": "수제 쌍화차", "price": 11000}, {"name": "흑임자 설기", "price": 12000}, {"name": "카스테라 인절미", "price": 7000}, {"name": "흑임자 슈페너", "price": 9500}, {"name": "오마주", "price": 9000}, {"name": "아메리카노", "price": 7500}, {"name": "롱 블랙", "price": 7500}, {"name": "카페라테", "price": 8000}, {"name": "플랫화이트", "price": 8000}, {"name": "팝팝라테", "price": 8500}, {"name": "수제 바닐라빈 라테", "price": 8500}, {"name": "수제 미숫가루 라테", "price": 9000}, {"name": "오미자차", "price": 10000}, {"name": "생강차", "price": 10000}, {"name": "수정과", "price": 10000}, {"name": "수제 식혜", "price": 8000}, {"name": "레몬밤민트 차", "price": 9000}, {"name": "애플 시나몬 차", "price": 9000}, {"name": "오미자블루베리에이드", "price": 9000}, {"name": "애플시나몬에이드", "price": 9000}, {"name": "레몬밤민트에이드", "price": 9000}, {"name": "초콜릿 하이", "price": 9000}, {"name": "딸기라테", "price": 10000}, {"name": "쑥 우유", "price": 8000}, {"name": "미숫가루 우유", "price": 8000}, {"name": "쑥 설기", "price": 12000}, {"name": "크림 카스테라", "price": 11000}, {"name": "시원달크림 샌드", "price": 7000}, {"name": "찹쌀 인절미", "price": 6000}, {"name": "곶감 단자", "price": 9000}, {"name": "깅꼬 꽃약과", "price": 6000}], "evidence": {"opening_hours": "https://place.map.kakao.com/1180035280", "menus": "https://place.map.kakao.com/1180035280"}, "opening_hours_text": null}
  ]
 }
