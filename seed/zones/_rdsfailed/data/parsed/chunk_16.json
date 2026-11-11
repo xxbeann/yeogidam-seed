@@ -1,0 +1,376 @@
+[
+ {
+  "code": "DfeSgl7Owyf",
+  "handle": "nara.ganda",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "온천 노천탕이 딸린 카라반 숙소 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음(캡션이 「댓글에 '정보' 남겨주시면」 숙소 이름과 링크를 DM 으로 보내 준다고 적었고, 숙소 이름과 지역과 주소가 캡션 어디에도 없으며, 위치 태그와 계정 태그가 없음)"
+ },
+ {
+  "code": "DddxkSnBp6x",
+  "handle": "nemo_in_haru",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "그래픽한강",
+    "search_name": "그래픽한강",
+    "address_raw": "서울 강남구 압구정로11길 37-53",
+    "hint": "서울 강남구 잠원한강공원",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "금,토,일 일반 입장료 (위스키 제외 전 메뉴 이용 가능한 무료 바우처 1장 포함)",
+      "price": 40000
+     },
+     {
+      "name": "심야 입장료 (22:00~)",
+      "price": 20000
+     },
+     {
+      "name": "평일 일반 입장료 (위스키 제외 전 메뉴 이용 가능한 무료 바우처 1장 포함)",
+      "price": 20000
+     }
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DfULAgiT60q",
+  "handle": "forestpado",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "느린커리",
+    "search_name": "느린커리",
+    "address_raw": "강원 강릉시 중앙시장3길 1",
+    "hint": "강원 강릉시",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     }
+    ],
+    "menus": null
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DM2lPuRJk0m",
+  "handle": "__eey2u",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "CGV 명동역 씨네라이브러리",
+    "search_name": "CGV 명동역 씨네라이브러리",
+    "address_raw": "서울 중구 충무로2가 65-9",
+    "hint": "서울 중구 충무로2가 명동역",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": null
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DVxrvkSAby5",
+  "handle": "nemo_in_haru",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "평화",
+    "search_name": "평화",
+    "address_raw": "서울 중구 명동8길 11-4 3층",
+    "hint": "서울 중구 명동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "필터커피",
+      "price": 7000
+     },
+     {
+      "name": "자몽 에어로 리프레셔",
+      "price": 8000
+     }
+    ],
+    "opening_hours_text": "열어요 11:00 닫아요 19:00"
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DfhMHiotdxj",
+  "handle": "the_last_chan_",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "클래식 음악 감상을 권하는 한 문장 글이고 소개한 장소가 없음(캡션에 가게나 공연장 이름이 없고 위치 태그와 계정 태그도 없음)"
+ },
+ {
+  "code": "DfbMHw2mPgM",
+  "handle": "oisiso.h",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "올리세",
+    "search_name": "올리세",
+    "address_raw": "대전 서구 둔산로31번길 77 1층 103호",
+    "hint": "대전 서구 둔산동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "21:30"
+       }
+      ]
+     }
+    ],
+    "menus": null
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ }
+]

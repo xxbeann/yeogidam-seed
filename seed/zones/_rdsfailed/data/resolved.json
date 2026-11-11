@@ -10778,5 +10778,390 @@
     }
    ]
   }
+ ],
+ "DddxkSnBp6x": [
+  {
+   "order": 0,
+   "name_as_written": "그래픽한강",
+   "search_name": "그래픽한강",
+   "address_raw": "서울 강남구 압구정로11길 37-53",
+   "hint": "서울 강남구 잠원한강공원",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5290589442576,
+     "lng": 127.019157231138
+    },
+    {
+     "kind": "location_tag",
+     "lat": 37.528501935338,
+     "lng": 127.0196428803
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "강남구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "635670528",
+    "name": "그래픽 한강",
+    "category": "서비스,산업 > 기업",
+    "road_address": "서울 강남구 압구정로11길 37-53",
+    "address": "서울 강남구 압구정동 379",
+    "latitude": 37.528960106817614,
+    "longitude": 127.01914215912781,
+    "telephone": "010-3312-3871",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 11,
+     "location_tag": 67
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "635670528",
+     "name": "그래픽 한강",
+     "category": "서비스,산업 > 기업",
+     "road_address": "서울 강남구 압구정로11길 37-53",
+     "address": "서울 강남구 압구정동 379",
+     "latitude": 37.528960106817614,
+     "longitude": 127.01914215912781,
+     "telephone": "010-3312-3871",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 11,
+      "location_tag": 67
+     }
+    }
+   ]
+  }
+ ],
+ "DfULAgiT60q": [
+  {
+   "order": 0,
+   "name_as_written": "느린커리",
+   "search_name": "느린커리",
+   "address_raw": "강원 강릉시 중앙시장3길 1",
+   "hint": "강원 강릉시",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.7508277391309,
+     "lng": 128.895262204024
+    }
+   ],
+   "region_strong": [
+    "강원",
+    "강릉시"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "2026252732",
+    "name": "느린커리",
+    "category": "음식점 > 한식",
+    "road_address": "강원특별자치도 강릉시 중앙시장3길 1",
+    "address": "성남동 247",
+    "latitude": 37.75082901986444,
+    "longitude": 128.89526098871357,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "2026252732",
+     "name": "느린커리",
+     "category": "음식점 > 한식",
+     "road_address": "강원특별자치도 강릉시 중앙시장3길 1",
+     "address": "성남동 247",
+     "latitude": 37.75082901986444,
+     "longitude": 128.89526098871357,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
+ ],
+ "DM2lPuRJk0m": [
+  {
+   "order": 0,
+   "name_as_written": "CGV 명동역 씨네라이브러리",
+   "search_name": "CGV 명동역 씨네라이브러리",
+   "address_raw": "서울 중구 충무로2가 65-9",
+   "hint": "서울 중구 충무로2가 명동역",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5613292367195,
+     "lng": 126.985353084371
+    },
+    {
+     "kind": "location_tag",
+     "lat": 37.560895505465,
+     "lng": 126.98533158592
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "중구"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DVxrvkSAby5": [
+  {
+   "order": 0,
+   "name_as_written": "평화",
+   "search_name": "평화",
+   "address_raw": "서울 중구 명동8길 11-4 3층",
+   "hint": "서울 중구 명동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5631468449593,
+     "lng": 126.984859241917
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "중구"
+   ],
+   "region_soft": [
+    "명동"
+   ],
+   "picked": {
+    "kakao_place_id": "394814566",
+    "name": "평화",
+    "category": "음식점 > 카페",
+    "road_address": "서울 중구 명동8길 11-4",
+    "address": "서울 중구 명동2가 32-7",
+    "latitude": 37.5631409876116,
+    "longitude": 126.984852452003,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "394814566",
+     "name": "평화",
+     "category": "음식점 > 카페",
+     "road_address": "서울 중구 명동8길 11-4",
+     "address": "서울 중구 명동2가 32-7",
+     "latitude": 37.5631409876116,
+     "longitude": 126.984852452003,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    },
+    {
+     "kakao_place_id": "26633548",
+     "name": "평화순례여행사",
+     "category": "서비스,산업 > 여행사",
+     "road_address": "서울 중구 명동길 80",
+     "address": "서울 중구 명동2가 1-18",
+     "latitude": 37.56415308179976,
+     "longitude": 126.98717596647091,
+     "telephone": "02-723-3371",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 233
+     }
+    },
+    {
+     "kakao_place_id": "8123071",
+     "name": "cpbc 가톨릭평화방송 라디오국",
+     "category": "언론,미디어 > 방송 > 방송국",
+     "road_address": "서울 중구 삼일대로 330",
+     "address": "서울 중구 저동1가 2-3",
+     "latitude": 37.56421265380921,
+     "longitude": 126.9881946358111,
+     "telephone": "02-2270-2114",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 317
+     }
+    },
+    {
+     "kakao_place_id": "12869546",
+     "name": "cpbc가톨릭평화방송 평화신문",
+     "category": "언론,미디어 > 방송 > 방송국",
+     "road_address": "서울 중구 삼일대로 330",
+     "address": "서울 중구 저동1가 2-3",
+     "latitude": 37.5641676078365,
+     "longitude": 126.988233126346,
+     "telephone": "02-2270-2114",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 318
+     }
+    },
+    {
+     "kakao_place_id": "9542186",
+     "name": "cpbc 가톨릭평화방송 TV국",
+     "category": "언론,미디어 > 방송 > 방송국",
+     "road_address": "서울 중구 삼일대로 330",
+     "address": "서울 중구 저동1가 2-3",
+     "latitude": 37.56423067486612,
+     "longitude": 126.98820595163177,
+     "telephone": "02-2270-2114",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 319
+     }
+    },
+    {
+     "kakao_place_id": "3482767",
+     "name": "cpbc가톨릭평화방송여행사",
+     "category": "서비스,산업 > 여행사",
+     "road_address": "서울 중구 삼일대로 330",
+     "address": "서울 중구 저동1가 2-3",
+     "latitude": 37.5642613109989,
+     "longitude": 126.98822858414,
+     "telephone": "02-2266-1591",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 322
+     }
+    },
+    {
+     "kakao_place_id": "8126072",
+     "name": "평화빌딩",
+     "category": "부동산 > 빌딩",
+     "road_address": "서울 중구 삼일대로 330",
+     "address": "서울 중구 저동1가 2-3",
+     "latitude": 37.56432257693839,
+     "longitude": 126.98821046461475,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 323
+     }
+    },
+    {
+     "kakao_place_id": "22730634",
+     "name": "평화빌딩 별관",
+     "category": "부동산 > 빌딩",
+     "road_address": "서울 중구 삼일대로 330",
+     "address": "서울 중구 저동1가 2-3",
+     "latitude": 37.5643153694203,
+     "longitude": 126.988214993221,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 323
+     }
+    }
+   ]
+  }
+ ],
+ "DfbMHw2mPgM": [
+  {
+   "order": 0,
+   "name_as_written": "올리세",
+   "search_name": "올리세",
+   "address_raw": "대전 서구 둔산로31번길 77 1층 103호",
+   "hint": "대전 서구 둔산동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 36.3552595872764,
+     "lng": 127.377269022779
+    }
+   ],
+   "region_strong": [
+    "대전",
+    "서구"
+   ],
+   "region_soft": [
+    "둔산동"
+   ],
+   "picked": {
+    "kakao_place_id": "509168638",
+    "name": "올리세(OLISE)",
+    "category": "음식점 > 양식",
+    "road_address": "대전 서구 둔산로31번길 77",
+    "address": "둔산동 968",
+    "latitude": 36.35525994846834,
+    "longitude": 127.37726880170308,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "509168638",
+     "name": "올리세(OLISE)",
+     "category": "음식점 > 양식",
+     "road_address": "대전 서구 둔산로31번길 77",
+     "address": "둔산동 968",
+     "latitude": 36.35525994846834,
+     "longitude": 127.37726880170308,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
  ]
 }
