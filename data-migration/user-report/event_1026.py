@@ -5,7 +5,8 @@
 
 정의
 - 시각은 모두 KST. 회원 구분과 공유 구분은 user-report/calc.py의 classify를 그대로 쓴다(team=팀과 내부, tester=고정 테스터, ut=사용성 테스트, natural=외부).
-- 공유는 shared_media 1행이고 온보딩 예시 행은 뺀다. 상태는 공유 당시 상태로 센다: batch 9~13이 바꾼 공유는 mg_conv_share의 바꾸기 전 값을 쓴다.
+- 공유는 shared_media 1행이고 온보딩 예시 행은 뺀다. 상태는 공유 당시 상태로 센다: batch 9 뒤 batch가 바꾼 공유는 mg_conv_share의 바꾸기 전 값을,
+  연결 고치기가 성공을 실패로 바꾼 공유는 mg_fix_backup의 옛 값을 쓴다(07_shares_ext.sql의 fix_old_status, 2026-11-12).
 - 장소 저장: 공유 당시 성공한 공유마다 그 게시물의 장소(batch가 넣은 장소 행은 뺀다)가 보관함에 들어간 것으로 센다(앱은 추출에 성공하면 게시물의 장소를 모두 보관함에 넣는다). 남아 있는 수는 지금 saved_places에 있는지로 본다.
 """
 import collections
@@ -37,7 +38,7 @@ CAT_KO = {"natural": "외부", "tester": "고정 테스터", "ut": "사용성 �
 for s in shares:
     e = ext[s["share_id"]]
     s["media_id"] = e["media_id"]
-    s["status_t"] = e["old_status"] if e["conv_batch"] else e["status_now"]
+    s["status_t"] = e["old_status"] if e["conv_batch"] else (e.get("fix_old_status") or e["status_now"])
     s["conv"] = e["conv_batch"]
     s["places"] = mp[e["media_id"]] if s["status_t"] == "SUCCEEDED" else []
 sh = [s for s in shares if not s["onb"]]
