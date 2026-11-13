@@ -1,29 +1,30 @@
 {
- "snapshotUtc": "2026-11-13 01:23:17.367767",
- "lastShareUtc": "2026-11-12 23:02:59.293926",
- "maxMediaPlacesId": 35408,
+ "snapshotUtc": "2026-11-13 03:47:14.895200",
+ "lastShareUtc": "2026-11-13 03:26:54.787084",
+ "maxMediaPlacesId": 35529,
  "placesByProvider": {
-  "KAKAO": 12047,
-  "GOOGLE": 3
+  "KAKAO": 12117,
+  "GOOGLE": 4
  },
- "lastExtractedMediaUtc": "2026-11-12 16:22:31.331695",
- "extractedSucceededMedia": 852,
- "previousMaxMediaPlacesId": 35191,
+ "lastExtractedMediaUtc": "2026-11-13 03:25:55.978282",
+ "extractedSucceededMedia": 874,
+ "previousMaxMediaPlacesId": 35408,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "seed-data 2026-11-13",
+ "auditedBy": "seed-data 2026-11-13(두 번째 배치 작업)",
  "counts": {
-  "links": 86,
-  "same": 83,
-  "wrong": 3,
-  "same_by_code": 37,
-  "same_by_sonnet": 15,
-  "same_by_opus": 31,
+  "links": 88,
+  "same": 78,
+  "wrong": 10,
+  "same_by_code": 25,
+  "same_by_sonnet": 2,
+  "same_by_opus": 51,
   "wrong_with_correct": 2,
   "wrong_already_linked": 0,
-  "wrong_no_correct": 1,
-  "adds": 3,
+  "wrong_no_correct": 7,
+  "wrong_google": 1,
+  "adds": 5,
   "adds_found": 3,
-  "adds_not_found": 0
+  "adds_not_found": 2
  },
  "history": [
   {
@@ -72,6 +73,34 @@
     "adds": 37,
     "adds_found": 27,
     "adds_not_found": 10
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-13 01:23:17.367767",
+   "lastShareUtc": "2026-11-12 23:02:59.293926",
+   "maxMediaPlacesId": 35408,
+   "placesByProvider": {
+    "KAKAO": 12047,
+    "GOOGLE": 3
+   },
+   "lastExtractedMediaUtc": "2026-11-12 16:22:31.331695",
+   "extractedSucceededMedia": 852,
+   "previousMaxMediaPlacesId": 35191,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "seed-data 2026-11-13",
+   "counts": {
+    "links": 86,
+    "same": 83,
+    "wrong": 3,
+    "same_by_code": 37,
+    "same_by_sonnet": 15,
+    "same_by_opus": 31,
+    "wrong_with_correct": 2,
+    "wrong_already_linked": 0,
+    "wrong_no_correct": 1,
+    "adds": 3,
+    "adds_found": 3,
+    "adds_not_found": 0
    }
   }
  ]

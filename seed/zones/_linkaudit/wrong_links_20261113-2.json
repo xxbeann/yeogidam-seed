@@ -1,0 +1,1293 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-13T13:21:12+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 23개에 앱이 붙인 장소 연결 88건 감사(2026-11-13 03:47:14 UTC 조회, media_places.id 35409~35529 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이 대부분이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "google_items 는 앱이 카카오 대신 Google 장소로 붙였는데 틀린 연결이다. data-migration 도구가 아직 KAKAO 장소만 다뤄서 items 와 따로 적었고, 꼴은 items 와 같으며 Google 장소 값(map_provider, external_place_id, country_code)을 더했다."
+ ],
+ "items": [
+  {
+   "link_id": 35422,
+   "wrong_place_id": 18279,
+   "shortcode": "DdJfg7iE6AO",
+   "media_id": 17212,
+   "wrong_place_name": "선주고을",
+   "correct": {
+    "kakao_place_id": "8253869",
+    "name": "낙지고을",
+    "address": "경기 성남시 중원구 성남동 3508-1",
+    "road_address": "경기 성남시 중원구 성남대로1130번길 9-1",
+    "latitude": 37.43081191675741,
+    "longitude": 127.13063827229799,
+    "category": "음식점 > 한식 > 해물,생선",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "산낙지철판구이(국내산) (1인분)",
+      "price": 25000
+     },
+     {
+      "name": "낙지비빔밥(중국산)",
+      "price": 12000
+     },
+     {
+      "name": "산낙지철판구이(중국산) (1인분)",
+      "price": 23000
+     },
+     {
+      "name": "낙지철판구이(중국산) (1인분)",
+      "price": 15000
+     },
+     {
+      "name": "산낙지연포탕(중국산) (소)",
+      "price": 45000
+     },
+     {
+      "name": "산낙지연포탕(중국산) (중)",
+      "price": 65000
+     },
+     {
+      "name": "산낙지연포탕(중국산) (대)",
+      "price": 85000
+     },
+     {
+      "name": "산낙지해물전골(국내산+중국산) (소)",
+      "price": 45000
+     },
+     {
+      "name": "산낙지해물전골(국내산+중국산) (중)",
+      "price": 65000
+     },
+     {
+      "name": "산낙지해물전골(국내산+중국산) (대)",
+      "price": 85000
+     },
+     {
+      "name": "산낙지초무침(국내산) (소)",
+      "price": 45000
+     },
+     {
+      "name": "산낙지초무침(국내산) (중)",
+      "price": 65000
+     },
+     {
+      "name": "산낙지초무침(국내산) (대)",
+      "price": 85000
+     },
+     {
+      "name": "산낙지회(국내산)",
+      "price": 40000
+     },
+     {
+      "name": "산낙지탕탕이(국내산)",
+      "price": 40000
+     },
+     {
+      "name": "세발낙지(국내산)",
+      "price": null
+     },
+     {
+      "name": "산문어숙회(국내산) (중)",
+      "price": 60000
+     },
+     {
+      "name": "산문어숙회(국내산) (대)",
+      "price": 90000
+     },
+     {
+      "name": "문어비빔밥(국내산)",
+      "price": 10000
+     },
+     {
+      "name": "전복비빔밥(국내산)",
+      "price": 10000
+     },
+     {
+      "name": "전복회덮밥(국내산)",
+      "price": 10000
+     },
+     {
+      "name": "산낙지회덮밥(국내산)",
+      "price": 20000
+     },
+     {
+      "name": "낙지해장국(중국산)",
+      "price": 12000
+     },
+     {
+      "name": "산낙지해장국(국내산)",
+      "price": 20000
+     },
+     {
+      "name": "왕새우버터구이",
+      "price": 20000
+     },
+     {
+      "name": "낙지미나리전(중국산)",
+      "price": 20000
+     },
+     {
+      "name": "멍게비빔밥(계절별미)",
+      "price": 10000
+     },
+     {
+      "name": "전복비빔밥(계절별미)",
+      "price": 10000
+     },
+     {
+      "name": "문어비빔밥(계절별미)",
+      "price": 10000
+     },
+     {
+      "name": "멍게비빔밥멍게회",
+      "price": 20000
+     },
+     {
+      "name": "멍게회",
+      "price": 20000
+     },
+     {
+      "name": "전복회",
+      "price": 30000
+     },
+     {
+      "name": "산주꾸미비빔밥",
+      "price": 15000
+     },
+     {
+      "name": "산주꾸미해장국",
+      "price": 15000
+     },
+     {
+      "name": "산낙지비빔밥",
+      "price": 15000
+     },
+     {
+      "name": "산낙지해장국",
+      "price": 18000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/8253869",
+     "menus": "https://place.map.kakao.com/8253869"
+    }
+   },
+   "already_linked": null,
+   "reason": "사진과 캡션의 4번 칸은 모란역 4번 출구 앞 성남대로1130번길 9-1 의 낙지 요리 가게 낙지고을인데, 붙은 선주고을(21530571)은 이름이 다르고 약 1.8km 떨어진 하대원동 둔촌대로280번길 22 의 다른 가게입니다(카카오 검색 API 에서 「낙지고을 모란」을 찾으면 선주고을만 나와서 잘못 붙은 것으로 보입니다). 낙지고을은 카카오 검색 API 에는 없지만 카카오맵 웹에 캡션 주소와 같은 성남대로1130번길 9-1(성남동 3508-1)의 낙지고을(8253869, 영업 중)로 있고, 네이버 지역 검색도 같은 주소를 「낙지고을(한식>낙지요리)」로 적으며 2026-09-21 블로그까지 영업 후기가 있어 바꿉니다. 주소, 좌표, 분류는 카카오맵 웹 상세 값이고, 카카오맵에 전화가 없어 전화는 비웠으며(블로그는 031-752-7892 로 적음), 영업시간과 메뉴는 카카오맵에서 읽었습니다."
+  },
+  {
+   "link_id": 35482,
+   "wrong_place_id": 18307,
+   "shortcode": "Cv1riGgh9Qz",
+   "media_id": 17225,
+   "wrong_place_name": "모도리육회 인계직영점",
+   "correct": null,
+   "already_linked": null,
+   "reason": "2번 칸은 화성 지산1길 3-2(영천동)의 모도리육회 동탄직영점인데 붙은 곳은 수원 권선구의 인계직영점이라 다른 지점입니다. 동탄직영점은 카카오 검색 API, 카카오맵 웹, 네이버 지역 검색 어디에도 없고, 카카오에서 지산1길 3-2 에는 2025년 6월 무렵 같은 101호에 새로 연 영천순대국(블로그 「오픈이벤트」, 「11자 상가에 새로 생긴」)만 있어 문을 닫은 것으로 보고 옳은 가게 없이 이 연결을 뺍니다. 카카오의 모도리육회 오산직영점은 다른 도시의 다른 지점이라 고르지 않았습니다."
+  },
+  {
+   "link_id": 35491,
+   "wrong_place_id": 18314,
+   "shortcode": "Cv1riGgh9Qz",
+   "media_id": 17225,
+   "wrong_place_name": "보나카바 안성점",
+   "correct": null,
+   "already_linked": null,
+   "reason": "11번 칸은 오산 외삼미로152번길 57-29 의 보나카바(블로그에서는 「동탄에서 유명했던 보나카바」)인데 붙은 곳은 안성 보개원삼로의 보나카바 안성점이라 다른 지점입니다. 오산 매장은 카카오와 네이버 지역 검색에 없고, 카카오에서 그 주소에는 자연그리고어반 동탄직영점과 당당육동태가 있으며, 네이버 블로그(2026-04~11)에 「예전 보나카바 위치」, 「보나카바 없어지고 생겼군」이라고 나와 문을 닫았으므로 옳은 가게 없이 이 연결을 뺍니다."
+  },
+  {
+   "link_id": 35493,
+   "wrong_place_id": 9049,
+   "shortcode": "Cv1riGgh9Qz",
+   "media_id": 17225,
+   "wrong_place_name": "소곰집 수완점",
+   "correct": null,
+   "already_linked": null,
+   "reason": "13번 칸은 화성 동탄중심상가1길 30(타래프라자)의 소곰집 동탄본점인데 붙은 곳은 광주 광산구의 소곰집 수완점이라 다른 지점입니다. 동탄본점은 카카오와 네이버 지역 검색에 없고, 네이버 블로그(2025-04~06)에 같은 주소의 양푼리 반송점이 「기존 소곰집 자리」, 「구) 소곰집이 있던 위치」라고 나와 문을 닫았으므로 옳은 가게 없이 이 연결을 뺍니다. 소곰집 오산시청점은 다른 도시의 다른 지점이라 고르지 않았습니다."
+  },
+  {
+   "link_id": 35503,
+   "wrong_place_id": 18322,
+   "shortcode": "Cv1riGgh9Qz",
+   "media_id": 17225,
+   "wrong_place_name": "삼면이바다",
+   "correct": null,
+   "already_linked": null,
+   "reason": "25번 칸은 화성 동탄반석로 171(스타즈호텔 프리미어 동탄 20층)의 삼면이바다 동탄점인데 붙은 곳은 포천 왕방로184번길의 같은 이름 가게라 다른 가게입니다. 동탄점은 카카오와 네이버 지역 검색에 없고, 네이버 블로그(2025-04-25)에 「4월 27일을 마지막으로 영업을 종료」, 2025-05~06 글에 「폐업」이라고 나오며 카카오에서 그 주소에는 정원171 만 있어 문을 닫았으므로 옳은 가게 없이 이 연결을 뺍니다."
+  },
+  {
+   "link_id": 35506,
+   "wrong_place_id": 18324,
+   "shortcode": "Cv1riGgh9Qz",
+   "media_id": 17225,
+   "wrong_place_name": "영춘상회",
+   "correct": null,
+   "already_linked": null,
+   "reason": "29번 칸은 화성 동탄반석로 160(신영지웰 A동 127호)의 돈카츠 가게 영춘인데 붙은 곳은 군포 산본의 술집 영춘상회라 다른 가게입니다. 영춘은 카카오와 네이버 지역 검색에 없고 카카오의 동탄반석로 160 에도 없으며, 네이버 블로그(2025-08-31 「이제 문 닫는데요」, 2025-11-03 「영춘이 사라진」, 2026-06-29 「영춘(사라짐ㅠ)」)에 문을 닫은 것으로 나와 옳은 가게 없이 이 연결을 뺍니다."
+  },
+  {
+   "link_id": 35511,
+   "wrong_place_id": 18328,
+   "shortcode": "Cv1riGgh9Qz",
+   "media_id": 17225,
+   "wrong_place_name": "택이네조개전골 동탄점",
+   "correct": null,
+   "already_linked": null,
+   "reason": "35번 칸은 화성 지산2길 11-10(영천동)의 택이네조개전골 2동탄점(네이버 블로그 2025-01~2026-01, 0507-1431-5560)인데 붙은 곳은 약 4.3km 떨어진 반송동 동탄반송3길 36-5 의 택이네조개전골 동탄점이라 다른 지점입니다. 2동탄점은 카카오와 네이버 지역 검색에 없고, 카카오에서 지산2길 11-10 에는 짱구포차 동탄영천점(블로그에 2026년 5월 방문 글과 「11자 상가 동탄영천점까지 생길」)만 있어 문을 닫은 것으로 봤습니다. 칸의 지점이 문을 닫았고 붙은 곳이 다른 지점이면 뺀다는 2026-11-09 사용자 결정(뉴욕아파트먼트 홍대점 칸의 합정점)대로 옳은 가게 없이 이 연결을 뺍니다."
+  },
+  {
+   "link_id": 35516,
+   "wrong_place_id": 18332,
+   "shortcode": "DG1sdUMPUZJ",
+   "media_id": 17226,
+   "wrong_place_name": "제이포레스트",
+   "correct": null,
+   "already_linked": null,
+   "reason": "사진 5번 칸은 동탄치동천로4길 6-34 의 한식 백반집 제이포레스트인데, 붙은 제이포레스트(1133319198)는 서울 강남구 개포로22길 45-6 의 포털서비스(인터넷, IT) 업체라 다른 곳입니다. 동탄 제이포레스트는 카카오 검색 API 와 카카오맵 웹에서 이름, 주소, 전화(031-372-8682)로 찾아도 없고, 네이버 지역 검색에만 같은 주소(영천동 769-3)의 「제이포레스트(한식>백반,가정식)」로 있으며 2026-04-06 블로그까지 영업 후기가 있어서, 옳은 가게를 비우고 연결을 뺍니다. 같은 길의 5번지식당(297738161, 동탄치동천로4길 6-40)은 번지와 이름이 다른 가게라 고르지 않았습니다."
+  },
+  {
+   "link_id": 35519,
+   "wrong_place_id": 18335,
+   "shortcode": "DG1sdUMPUZJ",
+   "media_id": 17226,
+   "wrong_place_name": "보돌미역 파주운정직영점",
+   "correct": {
+    "kakao_place_id": "1289984724",
+    "name": "보돌미역 화성능동점",
+    "address": "경기 화성시 병점구 능동 481-2",
+    "road_address": "경기 화성시 병점구 여울로 127-8",
+    "latitude": 37.21133665034035,
+    "longitude": 127.05231921008327,
+    "category": "음식점 > 한식",
+    "telephone": "031-267-3359",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "21:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "석쇠불고기",
+      "price": 13000
+     },
+     {
+      "name": "코다리조림(1마리)",
+      "price": 15000
+     },
+     {
+      "name": "쭈꾸미볶음",
+      "price": 14000
+     },
+     {
+      "name": "돌새전장",
+      "price": 53000
+     },
+     {
+      "name": "가자미미역국",
+      "price": 14000
+     },
+     {
+      "name": "조개미역국",
+      "price": 14000
+     },
+     {
+      "name": "소고기미역국",
+      "price": 16000
+     },
+     {
+      "name": "왕쭈꾸미미역국",
+      "price": 17000
+     },
+     {
+      "name": "소갈비미역국",
+      "price": 19000
+     },
+     {
+      "name": "전복가자미미역국",
+      "price": 19000
+     },
+     {
+      "name": "전복조개미역국",
+      "price": 19000
+     },
+     {
+      "name": "전복소고기미역국",
+      "price": 21000
+     },
+     {
+      "name": "전복왕쭈꾸미미역국",
+      "price": 21000
+     },
+     {
+      "name": "전복소갈비미역국",
+      "price": 23000
+     },
+     {
+      "name": "돈까스",
+      "price": 9000
+     },
+     {
+      "name": "꼬막무침",
+      "price": 13000
+     },
+     {
+      "name": "전복회무침(소)",
+      "price": 16000
+     },
+     {
+      "name": "전복회무침(중)",
+      "price": 30000
+     },
+     {
+      "name": "매콤코다리조림",
+      "price": 39000
+     },
+     {
+      "name": "쭈꾸미코다리조림",
+      "price": 51000
+     },
+     {
+      "name": "한우육회",
+      "price": 28000
+     },
+     {
+      "name": "전복수육",
+      "price": 53000
+     },
+     {
+      "name": "양념게장(10p)",
+      "price": 20000
+     },
+     {
+      "name": "낙지탕탕이",
+      "price": 30000
+     },
+     {
+      "name": "은이버섯해신탕(중)",
+      "price": 59000
+     },
+     {
+      "name": "은이버섯해신탕(대)",
+      "price": 98000
+     },
+     {
+      "name": "활전복내장죽",
+      "price": 18000
+     },
+     {
+      "name": "활전복물회",
+      "price": 20000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1289984724",
+     "menus": "https://place.map.kakao.com/1289984724"
+    }
+   },
+   "already_linked": null,
+   "reason": "사진 8번 칸은 화성시 여울로 127-8 의 보돌미역인데, 붙은 보돌미역 파주운정직영점(988899309)은 경기 파주시 경의로 968 의 다른 지점입니다. 칸 주소와 같은 카카오의 보돌미역 화성능동점(1289984724, 경기 화성시 병점구 여울로 127-8, 능동 481-2)이 영업 중이라 바꾸며, 동탄의 다른 지점인 보돌미역 블랙 롯데백화점 동탄점(1090636093, 동탄역로 150)은 주소가 달라 고르지 않았습니다. 영업시간과 메뉴는 카카오맵에서 읽었습니다."
+  }
+ ],
+ "google_items": [
+  {
+   "link_id": 35487,
+   "wrong_place_id": 18312,
+   "shortcode": "Cv1riGgh9Qz",
+   "media_id": 17225,
+   "wrong_place_name": "뉴욕삼합",
+   "map_provider": "GOOGLE",
+   "external_place_id": "ChIJS0fPjppFezURh2CuavJGtnQ",
+   "country_code": "KR",
+   "correct": null,
+   "already_linked": null,
+   "reason": "Google 연결입니다. 7번 칸의 뉴욕삼합(동탄중심상가2길 8)과 붙은 Google 장소는 같은 가게이지만, 뉴욕삼합은 카카오 검색 API, 카카오맵 웹, 네이버 지역 검색 어디에도 없고, 네이버 블로그(2024-06-26)에 「뉴욕삼합이 망하고 새로 만재네가 들어오게 되었다」, 2025-02-25 글에 「만재네 (구 뉴욕삼합) 건물」이라고 나오며 카카오에서 그 주소에 만재네 동탄점이 있어 문을 닫았으므로, 문 닫은 곳이 붙은 연결은 뺀다는 사용자 기준대로 옳은 가게 없이 이 연결을 뺍니다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "Cv1riGgh9Qz",
+   "media_id": 17225,
+   "order": 14,
+   "name_in_post": "씨앤짜이도삭면",
+   "place": null,
+   "seen": "slide_04.jpg 오른쪽 위 칸 「씨앤짜이도삭면, @화성시 메타폴리스로 47-7」 와 「#왕갈비 통으로 들어간 #우육면 #넓적한 면발」",
+   "reason": "목록 14번 칸으로 게시물이 소개한 가게지만, 시쌘짜이도삭면 동탄본점(간판은 씨앤짜이, 메타폴리스로 47-7 서해더블루스페이스 1층 113호, 네이버 블로그 2024-06~2026-01)은 카카오 검색 API, 카카오맵 웹, 네이버 지역 검색 어디에도 없고, 같은 113호에 베트남 음식점 포미 본점(카카오 1429916914)이 2026년 6월에 문을 열어(블로그 「6월 가오픈」) 문을 닫은 것으로 보고 붙이지 않습니다. 카카오에 있는 시쌘짜이도삭면 오산대역점(562590857)은 다른 도시의 다른 지점이라 고르지 않았습니다."
+  },
+  {
+   "shortcode": "Cv1riGgh9Qz",
+   "media_id": 17225,
+   "order": 17,
+   "name_in_post": "장작클라스",
+   "place": {
+    "kakao_place_id": "1496270762",
+    "name": "장작캠프",
+    "address": "경기 화성시 동탄구 산척동 727-6",
+    "road_address": "경기 화성시 동탄구 동탄대로6길 19",
+    "latitude": 37.1687331967525,
+    "longitude": 127.109015845112,
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "참나무누룽지콘치즈통닭",
+      "price": 28500
+     },
+     {
+      "name": "참나무한방통닭",
+      "price": 20900
+     },
+     {
+      "name": "참나무누룽지통닭",
+      "price": 26500
+     },
+     {
+      "name": "참나무누룽지치즈불닭",
+      "price": 28500
+     },
+     {
+      "name": "참나무돼지바베큐",
+      "price": 22900
+     },
+     {
+      "name": "참나무콘치즈돼지바베큐",
+      "price": 24900
+     },
+     {
+      "name": "참나무치즈불돼지바베큐",
+      "price": 24900
+     },
+     {
+      "name": "캠프스페셜세트",
+      "price": 75000
+     },
+     {
+      "name": "캠프세트A",
+      "price": 43900
+     },
+     {
+      "name": "캠프세트B",
+      "price": 39900
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1496270762",
+     "menus": "https://place.map.kakao.com/1496270762"
+    }
+   },
+   "seen": "slide_05.jpg 왼쪽 위 칸 「장작클라스, @화성시 동탄대로6길 19」 와 「#한방통닭 #참나무바베큐 #오븐구이」, 사진의 장작불 위 통닭 회전구이",
+   "reason": "목록 17번 칸으로 게시물이 소개한 가게입니다. 장작클라스라는 이름은 카카오와 네이버에 없지만, 같은 주소(동탄대로6길 19 파케이드스타 지하 2층 B205호)의 장작캠프(1496270762)가 영업 중이고, 네이버 블로그 여러 글(2025-02~2026-07)이 「장작클라스 였는 데 상호명이 장작캠프로 바뀌었어요」, 「장작캠프(구 장작클라스)」라고 적어 이름을 바꾼 같은 가게로 붙입니다(같은 호수에서 이름을 바꾼 카레모리를 라하노카레와 같은 가게로 본 1차 감사와 같은 기준입니다). 카카오맵 메뉴의 「참나무한방통닭」, 「참나무돼지바베큐」도 칸의 해시태그와 같고, 영업시간과 메뉴는 카카오맵 값입니다."
+  },
+  {
+   "shortcode": "Cv1riGgh9Qz",
+   "media_id": 17225,
+   "order": 28,
+   "name_in_post": "시리얼 고메 2.0",
+   "place": null,
+   "seen": "slide_07.jpg 오른쪽 아래 칸 「시리얼 고메 2.0, @화성시 동탄대로 469-12」 와 「#입살녹 #촉촉 #스테이끼맛집 #양식맛집」",
+   "reason": "목록 28번 칸으로 게시물이 소개한 가게지만, 동탄 매장(동탄대로 469-12 엘리스빌 2층, 블로그 2019~2023년, 지금 건물 주소는 동탄역로 102)은 카카오와 네이버 지역 검색에 없고 카카오의 그 건물 음식점 목록에도 없습니다. 카카오에는 용인 수지구의 시리얼고메2.0 수지(1360274253)만 있고 네이버 블로그(2026-09~11)가 이 매장을 「신사동에서 시작해 동탄, 동천을 거쳐 수지로 리뉴얼」한 곳이라고 적어, 다른 지역으로 옮긴 가게는 붙이지 않는다는 2026-11-09 사용자 기준(윤씨밀방, 카페월)대로 붙이지 않습니다."
+  },
+  {
+   "shortcode": "Cv1riGgh9Qz",
+   "media_id": 17225,
+   "order": 34,
+   "name_in_post": "퀸스타운",
+   "place": {
+    "kakao_place_id": "627678524",
+    "name": "퀸스타운",
+    "address": "경기 화성시 동탄구 영천동 804-6",
+    "road_address": "경기 화성시 동탄구 동탄기흥로520번나길 20",
+    "latitude": 37.20615391437006,
+    "longitude": 127.09435535358418,
+    "category": "음식점 > 양식",
+    "telephone": "031-376-5202",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "트러플 버섯 리조또",
+      "price": 18000
+     },
+     {
+      "name": "투움바 리가토니",
+      "price": 17500
+     },
+     {
+      "name": "프렌치토스트",
+      "price": 17500
+     },
+     {
+      "name": "시금치 새우 피자",
+      "price": 19500
+     },
+     {
+      "name": "베이컨 에그베네딕트",
+      "price": 17000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/627678524",
+     "menus": "https://place.map.kakao.com/627678524"
+    }
+   },
+   "seen": "slide_09.jpg 오른쪽 위 칸 「퀸스타운, @화성시 동탄기흥로520번나길 20」 와 「#에그베네딕트 #투움바 #파스타 #브런치맛집」",
+   "reason": "목록 34번 칸으로 게시물이 소개한 가게입니다. 카카오의 퀸스타운(627678524)이 칸과 같은 동탄기흥로520번나길 20(영천동 804-6)에서 영업 중이고, 카카오맵 메뉴의 「베이컨 에그베네딕트」, 「투움바 리가토니」가 칸의 해시태그와 같습니다. 영업시간과 메뉴는 카카오맵 값입니다."
+  },
+  {
+   "shortcode": "DG1sdUMPUZJ",
+   "media_id": 17226,
+   "order": 3,
+   "name_in_post": "동탄곤드레",
+   "place": {
+    "kakao_place_id": "26426894",
+    "name": "동탄곤드레",
+    "address": "경기 화성시 동탄구 석우동 46",
+    "road_address": "경기 화성시 동탄구 삼성1로 84",
+    "latitude": 37.2116210105247,
+    "longitude": 127.080338522419,
+    "category": "음식점 > 한식",
+    "telephone": "031-8003-3661",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:40"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "곤드레밥(2인이상)",
+      "price": 15000
+     },
+     {
+      "name": "화덕구이고등어",
+      "price": 13000
+     },
+     {
+      "name": "부추전",
+      "price": 13000
+     },
+     {
+      "name": "제육볶음",
+      "price": 13000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/26426894",
+     "menus": "https://place.map.kakao.com/26426894"
+    }
+   },
+   "seen": "slide_03.jpg 3번 칸 「동탄곤드레 ⓒ화성시 삼성1로 84 #구수한 된장찌개 #곤드레 슥슥 비벼」",
+   "reason": "동탄 백반 맛집 12곳 사진 목록의 3번 칸으로 게시물이 소개했는데 연결되지 않은 가게입니다. 카카오의 동탄곤드레(26426894)가 칸 주소와 같은 삼성1로 84(동탄삼희프라자 1층 101호, 석우동 46)에서 영업 중이고, 10번 칸에 이미 붙은 곤드레밥집(10용사로 404)과는 다른 가게입니다. 영업시간과 메뉴는 카카오맵에서 읽었습니다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "Cv1riGgh9Qz",
+   "media_id": 17225,
+   "list_total": 36,
+   "list": [
+    {
+     "position": 1,
+     "name": "농가의하루",
+     "link_id": 35481,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "모도리육회",
+     "link_id": 35482,
+     "add_kakao_id": null,
+     "note": "붙은 수원 인계직영점은 다른 지점이라 연결을 뺌(동탄직영점은 문을 닫음, 자리에 영천순대국)"
+    },
+    {
+     "position": 3,
+     "name": "고양이부엌",
+     "link_id": 35483,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "곤드레밥집",
+     "link_id": 35484,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "깡우동",
+     "link_id": 35485,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "남도연",
+     "link_id": 35486,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "뉴욕삼합",
+     "link_id": 35487,
+     "add_kakao_id": null,
+     "note": "Google 연결, 뉴욕삼합이 문을 닫아 연결을 뺌(자리에 만재네 동탄점)"
+    },
+    {
+     "position": 8,
+     "name": "동탄곤드레",
+     "link_id": 35488,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "바나나테이블",
+     "link_id": 35489,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "백세삼계탕",
+     "link_id": 35490,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "보나카바",
+     "link_id": 35491,
+     "add_kakao_id": null,
+     "note": "붙은 안성점은 다른 지점이라 연결을 뺌(오산 매장은 문을 닫음, 자리에 자연그리고어반 동탄직영점)"
+    },
+    {
+     "position": 12,
+     "name": "상해루",
+     "link_id": 35492,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "소곰집",
+     "link_id": 35493,
+     "add_kakao_id": null,
+     "note": "붙은 광주 수완점은 다른 지점이라 연결을 뺌(동탄본점은 문을 닫음, 자리에 양푼리 반송점)"
+    },
+    {
+     "position": 14,
+     "name": "씨앤짜이도삭면",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "카카오와 네이버에 없음(동탄본점은 문을 닫음, 자리에 포미 본점)"
+    },
+    {
+     "position": 15,
+     "name": "에베레스트",
+     "link_id": 35494,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "일본식당아유미",
+     "link_id": 35495,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "장작클라스",
+     "link_id": null,
+     "add_kakao_id": "1496270762",
+     "note": "장작클라스가 이름을 바꾼 장작캠프"
+    },
+    {
+     "position": 18,
+     "name": "청학동칡냉면",
+     "link_id": 35496,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "최미삼순대국",
+     "link_id": 35497,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "테판진",
+     "link_id": 35498,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "포레스트",
+     "link_id": 35499,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "호우섬",
+     "link_id": 35500,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 23,
+     "name": "레시피샵",
+     "link_id": 35501,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "리옹",
+     "link_id": 35502,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 25,
+     "name": "삼면이바다",
+     "link_id": 35503,
+     "add_kakao_id": null,
+     "note": "붙은 포천 삼면이바다는 다른 가게라 연결을 뺌(동탄점은 2025-04-27 영업 종료)"
+    },
+    {
+     "position": 26,
+     "name": "소레나",
+     "link_id": 35504,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 27,
+     "name": "스케줄동탄",
+     "link_id": 35505,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 28,
+     "name": "시리얼 고메 2.0",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "카카오와 네이버에 없음(동탄 매장이 없어지고 용인 수지 매장만 있음)"
+    },
+    {
+     "position": 29,
+     "name": "영춘",
+     "link_id": 35506,
+     "add_kakao_id": null,
+     "note": "붙은 군포 술집 영춘상회는 다른 가게라 연결을 뺌(동탄 영춘은 2025년에 문을 닫음)"
+    },
+    {
+     "position": 30,
+     "name": "온비프",
+     "link_id": 35507,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 31,
+     "name": "운암명가",
+     "link_id": 35508,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 32,
+     "name": "이화옥스테이크",
+     "link_id": 35509,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 33,
+     "name": "징기스",
+     "link_id": 35510,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 34,
+     "name": "퀸스타운",
+     "link_id": null,
+     "add_kakao_id": "627678524",
+     "note": null
+    },
+    {
+     "position": 35,
+     "name": "택이네조개전골",
+     "link_id": 35511,
+     "add_kakao_id": null,
+     "note": "붙은 반송동 동탄점은 다른 지점이라 연결을 뺌(2동탄점은 문을 닫음, 자리에 짱구포차 동탄영천점)"
+    },
+    {
+     "position": 36,
+     "name": "호무라텐동",
+     "link_id": 35512,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DG1sdUMPUZJ",
+   "media_id": 17226,
+   "list_total": 12,
+   "list": [
+    {
+     "position": 1,
+     "name": "주막보리밥",
+     "link_id": 35513,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "오늘된장",
+     "link_id": 35514,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "동탄곤드레",
+     "link_id": null,
+     "add_kakao_id": "26426894",
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "우렁한상",
+     "link_id": 35515,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "제이포레스트",
+     "link_id": 35516,
+     "add_kakao_id": null,
+     "note": "붙은 서울 강남구 IT 업체는 틀림, 동탄 식당은 카카오에 없어 연결을 뺌"
+    },
+    {
+     "position": 6,
+     "name": "무봉산장",
+     "link_id": 35517,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "배마루된장찌개",
+     "link_id": 35518,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "보돌미역",
+     "link_id": 35519,
+     "add_kakao_id": null,
+     "note": "붙은 보돌미역 파주운정직영점을 보돌미역 화성능동점(카카오 1289984724)으로 바꿈"
+    },
+    {
+     "position": 9,
+     "name": "장수손두부",
+     "link_id": 35520,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "곤드레밥집",
+     "link_id": 35521,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "뚝배기보리밥",
+     "link_id": 35522,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "해옥담",
+     "link_id": 35523,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ]
+}
