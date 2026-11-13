@@ -1,28 +1,29 @@
 {
- "snapshotUtc": "2026-11-11 12:11:57.740248",
- "maxMediaPlacesId": 35191,
- "lastShareUtc": "2026-11-11 12:04:00.281610",
- "lastExtractedMediaUtc": "2026-11-11 12:04:00.278200",
- "extractedSucceededMedia": 815,
+ "snapshotUtc": "2026-11-13 01:23:17.367767",
+ "lastShareUtc": "2026-11-12 23:02:59.293926",
+ "maxMediaPlacesId": 35408,
  "placesByProvider": {
-  "KAKAO": 11956
+  "KAKAO": 12047,
+  "GOOGLE": 3
  },
- "previousMaxMediaPlacesId": 34822,
+ "lastExtractedMediaUtc": "2026-11-12 16:22:31.331695",
+ "extractedSucceededMedia": 852,
+ "previousMaxMediaPlacesId": 35191,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "seed-data 2026-11-11",
+ "auditedBy": "seed-data 2026-11-13",
  "counts": {
-  "links": 305,
-  "same": 288,
-  "wrong": 17,
-  "same_by_code": 130,
-  "same_by_sonnet": 63,
-  "same_by_opus": 95,
-  "wrong_with_correct": 13,
+  "links": 86,
+  "same": 83,
+  "wrong": 3,
+  "same_by_code": 37,
+  "same_by_sonnet": 15,
+  "same_by_opus": 31,
+  "wrong_with_correct": 2,
   "wrong_already_linked": 0,
-  "wrong_no_correct": 4,
-  "adds": 37,
-  "adds_found": 27,
-  "adds_not_found": 10
+  "wrong_no_correct": 1,
+  "adds": 3,
+  "adds_found": 3,
+  "adds_not_found": 0
  },
  "history": [
   {
@@ -44,6 +45,33 @@
     "branch_unclear": 29,
     "not_in_caption": 627,
     "overseas_683": 7
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-11 12:11:57.740248",
+   "maxMediaPlacesId": 35191,
+   "lastShareUtc": "2026-11-11 12:04:00.281610",
+   "lastExtractedMediaUtc": "2026-11-11 12:04:00.278200",
+   "extractedSucceededMedia": 815,
+   "placesByProvider": {
+    "KAKAO": 11956
+   },
+   "previousMaxMediaPlacesId": 34822,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "seed-data 2026-11-11",
+   "counts": {
+    "links": 305,
+    "same": 288,
+    "wrong": 17,
+    "same_by_code": 130,
+    "same_by_sonnet": 63,
+    "same_by_opus": 95,
+    "wrong_with_correct": 13,
+    "wrong_already_linked": 0,
+    "wrong_no_correct": 4,
+    "adds": 37,
+    "adds_found": 27,
+    "adds_not_found": 10
    }
   }
  ]

@@ -1,0 +1,207 @@
+[
+ {
+  "code": "DfofRXwpogv",
+  "handle": "chyo.eun",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "비오",
+    "search_name": "비오",
+    "address_raw": "전남광주 광산구 수완로74번길 38",
+    "hint": "광주 광산구 수완지구",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "03:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "03:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "03:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "03:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "03:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "03:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "03:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "굴보쌈 한상",
+      "price": null
+     },
+     {
+      "name": "육회",
+      "price": null
+     },
+     {
+      "name": "가리비찜",
+      "price": null
+     }
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DcJAxxAy3l2",
+  "handle": "brilleve",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "캡션이 「속세와 번뇌를 벗어나 냥명상하기 좋은 곳」과 「힐링이 필요할때 냥테라피 해보세요」 두 줄뿐이라 고양이와 함께 쉬는 곳을 소개하는 영상이라는 것만 알 수 있고 상호와 주소와 지역 이름이 없으며, 해시태그와 위치 태그와 계정 태그와 공동 작성자도 없어서, 영상 화면의 간판, 자막, 워터마크에 가게 이름과 지역이 나오는지, 어느 나라 영상인지 봐야 함(게시 계정 brilleve 가 업체 계정인지 캡션만으로 알 수 없어 이름으로 쓰지 않았고, 해외 영상이거나 장소 글자가 없으면 relevant false)",
+  "skip_reason": null
+ },
+ {
+  "code": "DdlSCiQRfjX",
+  "handle": "eonlia__",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "페넬",
+    "search_name": "페넬",
+    "address_raw": null,
+    "hint": "부산 전포",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "18:30",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "18:30",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "18:30",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "18:30",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "18:30",
+        "closesAt": "01:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "메론프로슈토",
+      "price": null
+     },
+     {
+      "name": "아이스크림 크로플",
+      "price": null
+     },
+     {
+      "name": "리코타 청포도",
+      "price": null
+     }
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ }
+]
