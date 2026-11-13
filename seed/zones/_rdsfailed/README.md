@@ -709,7 +709,7 @@ data-migration 이 정콩 확인 뒤 seed 20d39b3 의 11-13 회차를 batch 28 �
 1. 세 게시물 모두 로그아웃 공개 페이지에서 열려서 로그인한 크롬은 쓰지 않았다.
 2. 청크는 `usershare_chunks.py` 와 같은 꼴로 새 게시물만 `data/chunks/chunk_18.json` 에 뽑아서 `data/unavailable.json` 은 바뀌지 않았다. 캡션 파싱(Sonnet)은 `data/parsed/chunk_18.json` 에 있다.
 3. 캡션 파싱과 함께 이미지 판독(Opus)이 세 게시물의 사진 12장과 영상 프레임을 모두 봤다. 먹방 영상(DcslOK8MoSj)은 2초 간격 프레임 31장에 더해, 원본 영상(60.5초)을 스크래치패드에 받아 뽑은 0.5초 간격 120장과 자막과 그릇 띠를 0.1초 간격으로 자른 604장까지 봤다(`data/parsed_media/`).
-4. 장소가 없어서 카카오 확정과 감사는 할 일이 없었고, build 로 `excluded.json` 에만 세 줄이 늘었다. build 를 다시 돌리니 옛 장소 두 곳(연희동 증가로 28, 망원동 희우정로 121)의 좌표 끝자리만 달라져서 `seed_data.json` 은 git 에서 되돌렸다. 운영에 넣을 것이 없어서 이번 회차에서 바로 `zones/_review/rds_failed.tsv` 에 더하고 기준 시각을 옮겼다.
+4. 장소가 없어서 카카오 확정과 감사는 할 일이 없었고, build 로 `excluded.json` 에만 세 줄이 늘었다. build 를 처음에 `.env.local` 을 읽히지 않고 돌려서 옛 장소 두 곳(연희동 증가로 28, 망원동 희우정로 121)의 좌표 끝자리가 바뀌었는데(11-06-2 회차와 같은 일), 키를 읽혀 다시 돌리니 `seed_data.json` 이 커밋된 값과 같아서 그대로 두었다. 운영에 넣을 것이 없어서 이번 회차에서 바로 `zones/_review/rds_failed.tsv` 에 더하고 기준 시각을 옮겼다.
 
 ### 결과 (2026-11-13-2)
 
