@@ -11382,5 +11382,351 @@
     }
    ]
   }
+ ],
+ "DRyD9taEvGr": [
+  {
+   "order": 0,
+   "name_as_written": "수풀사이",
+   "search_name": "수풀사이",
+   "address_raw": null,
+   "hint": "남양주 화도",
+   "phone": null,
+   "from": "location_tag",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "location_tag",
+     "lat": 37.636664649771,
+     "lng": 127.30242312061
+    }
+   ],
+   "region_strong": [],
+   "region_soft": [
+    "남양주",
+    "화도"
+   ],
+   "picked": {
+    "kakao_place_id": "2066972976",
+    "name": "수풀사이",
+    "category": "음식점 > 카페",
+    "road_address": "경기 남양주시 화도읍 수레로 1105-19",
+    "address": "경기 남양주시 화도읍 차산리 80",
+    "latitude": 37.63667092376149,
+    "longitude": 127.30235611673172,
+    "telephone": "070-4224-4842",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "location_tag": 6
+    }
+   },
+   "method": "location_tag_300",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "2066972976",
+     "name": "수풀사이",
+     "category": "음식점 > 카페",
+     "road_address": "경기 남양주시 화도읍 수레로 1105-19",
+     "address": "경기 남양주시 화도읍 차산리 80",
+     "latitude": 37.63667092376149,
+     "longitude": 127.30235611673172,
+     "telephone": "070-4224-4842",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 6
+     }
+    }
+   ]
+  }
+ ],
+ "DfjAArdkymz": [
+  {
+   "order": 0,
+   "name_as_written": "중국소흘",
+   "search_name": "중국소흘",
+   "address_raw": "서울 은평구 통일로80길 10 지층",
+   "hint": "서울 은평구 불광동 연신내역",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.6199372310152,
+     "lng": 126.921837549704
+    },
+    {
+     "kind": "location_tag",
+     "lat": 37.617935180664,
+     "lng": 126.92301940918
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "은평구"
+   ],
+   "region_soft": [
+    "지층",
+    "불광동"
+   ],
+   "picked": {
+    "kakao_place_id": "911073002",
+    "name": "중국소흘",
+    "category": "음식점 > 중식 > 중국요리",
+    "road_address": "서울 은평구 통일로80길 10",
+    "address": "서울 은평구 불광동 311-12",
+    "latitude": 37.619940740968,
+    "longitude": 126.921831655936,
+    "telephone": "070-7314-2333",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1,
+     "location_tag": 246
+    }
+   },
+   "method": "address_exact_name",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "911073002",
+     "name": "중국소흘",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "서울 은평구 통일로80길 10",
+     "address": "서울 은평구 불광동 311-12",
+     "latitude": 37.619940740968,
+     "longitude": 126.921831655936,
+     "telephone": "070-7314-2333",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1,
+      "location_tag": 246
+     }
+    },
+    {
+     "kakao_place_id": "57283773",
+     "name": "중구워샤오츠",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "서울 은평구 통일로80길 10",
+     "address": "서울 은평구 불광동 311-12",
+     "latitude": 37.6199389434959,
+     "longitude": 126.921838454079,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 0,
+      "location_tag": 246
+     }
+    },
+    {
+     "kakao_place_id": "27450980",
+     "name": "중국식품아시아마트",
+     "category": "가정,생활 > 슈퍼마켓",
+     "road_address": "경기 포천시 소흘읍 솔모루로92번길 15",
+     "address": "경기 포천시 소흘읍 송우리 110-19",
+     "latitude": 37.8288451519628,
+     "longitude": 127.14933738484332,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 30659,
+      "location_tag": 30761
+     }
+    }
+   ]
+  }
+ ],
+ "DfBCF9cErIp": [
+  {
+   "order": 0,
+   "name_as_written": "본정 방배 케이크&초콜릿",
+   "search_name": "본정 방배",
+   "address_raw": "서울 서초구 방배로39길 46 1층",
+   "hint": "서울 서초구 방배동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.4941962746811,
+     "lng": 126.986589852762
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "서초구"
+   ],
+   "region_soft": [
+    "방배동"
+   ],
+   "picked": {
+    "kakao_place_id": "1841825924",
+    "name": "본정방배 케이크&초콜릿",
+    "category": "음식점",
+    "road_address": "서울 서초구 방배로39길 46 1층 103호",
+    "address": "방배동 769-20",
+    "latitude": 37.49419564384214,
+    "longitude": 126.98658860898502,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1841825924",
+     "name": "본정방배 케이크&초콜릿",
+     "category": "음식점",
+     "road_address": "서울 서초구 방배로39길 46 1층 103호",
+     "address": "방배동 769-20",
+     "latitude": 37.49419564384214,
+     "longitude": 126.98658860898502,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
+ ],
+ "DfqbkKfC3uX": [
+  {
+   "order": 0,
+   "name_as_written": "이치서울",
+   "search_name": "이치서울",
+   "address_raw": null,
+   "hint": "서울",
+   "phone": null,
+   "from": "location_tag",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1733612467",
+     "name": "이치서울",
+     "category": "음식점 > 카페",
+     "road_address": "서울 강남구 강남대로158길 21",
+     "address": "서울 강남구 신사동 508-6",
+     "latitude": 37.5192713948835,
+     "longitude": 127.020528781432,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "863739481",
+     "name": "이치",
+     "category": "음식점 > 술집 > 일본식주점",
+     "road_address": "서울 서대문구 응암로 104",
+     "address": "서울 서대문구 북가좌동 292-11",
+     "latitude": 37.581748800545675,
+     "longitude": 126.91302286599978,
+     "telephone": "0503-7154-0276",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1992782190",
+     "name": "이치발치킨 서울신월1동점",
+     "category": "음식점 > 치킨",
+     "road_address": "서울 양천구 곰달래로14길 16",
+     "address": "서울 양천구 신월동 234-28",
+     "latitude": 37.5286705785842,
+     "longitude": 126.838166848821,
+     "telephone": "02-2606-0325",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "984976371",
+     "name": "디에이치반포라클라스아파트",
+     "category": "부동산 > 주거시설 > 아파트",
+     "road_address": "서울 서초구 서초중앙로 206",
+     "address": "서울 서초구 반포동 1343",
+     "latitude": 37.50085852667877,
+     "longitude": 127.01393166993125,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "10556324",
+     "name": "이치니이치",
+     "category": "음식점 > 일식 > 일본식라면",
+     "road_address": "서울 영등포구 도림로 439",
+     "address": "서울 영등포구 문래동2가 14-7",
+     "latitude": 37.5144531785117,
+     "longitude": 126.894198980543,
+     "telephone": "0502-5553-5012",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "494871094",
+     "name": "이치제과",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "서울 노원구 공릉로 204",
+     "address": "서울 노원구 공릉동 705",
+     "latitude": 37.627869416897425,
+     "longitude": 127.0781823110059,
+     "telephone": "0502-5554-1860",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1381236023",
+     "name": "이치돈부리 영등포구청본점",
+     "category": "음식점 > 일식",
+     "road_address": "서울 영등포구 당산로31길 24",
+     "address": "서울 영등포구 당산동3가 395-26",
+     "latitude": 37.526959044750825,
+     "longitude": 126.89414398775637,
+     "telephone": "02-2633-2754",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1652486992",
+     "name": "이치만",
+     "category": "음식점 > 술집 > 일본식주점",
+     "road_address": "서울 영등포구 국제금융로2길 37",
+     "address": "서울 영등포구 여의도동 26",
+     "latitude": 37.5229448242052,
+     "longitude": 126.92428594847,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  }
  ]
 }

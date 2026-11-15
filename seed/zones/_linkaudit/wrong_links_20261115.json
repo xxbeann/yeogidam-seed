@@ -1,0 +1,4450 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-15T18:08:22+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 82개에 앱이 붙인 장소 연결 257건 감사(2026-11-15 08:18:15 UTC 조회, media_places.id 35530~35849 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이 대부분이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "items 에는 앱이 카카오 대신 Google 장소로 붙였는데 틀린 연결도 KAKAO 연결과 같은 꼴로 들어 있고, map_provider 칸으로 가르며 Google 연결에는 external_place_id 와 country_code 를 더했다. data-migration 도구가 잘못 붙은 장소를 places.id 로 찾아 Google 장소도 바꾸거나 뺄 수 있고, 옳은 장소로는 카카오 장소만 넣는다(2026-11-15 data-migration 부탁).",
+  "overseas_only 는 옳은 장소가 해외라 Google 에만 있어서 도구로 넣을 수 없는 연결이고, 바꾸지 않고 목록으로만 넘긴다."
+ ],
+ "items": [
+  {
+   "link_id": 35636,
+   "wrong_place_id": 18376,
+   "shortcode": "DfrGRUxE8DI",
+   "media_id": 17262,
+   "wrong_place_name": "카페 토닥 EP2",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1563947882",
+    "name": "토닥",
+    "address": "충북 옥천군 안내면 현리 102-4",
+    "road_address": "충북 옥천군 안내면 현리3길 10-1",
+    "latitude": 36.393091440601694,
+    "longitude": 127.66054169729198,
+    "category": "음식점 > 카페",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "16:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "아메리카노",
+      "price": 3000
+     },
+     {
+      "name": "카페라떼",
+      "price": 3500
+     },
+     {
+      "name": "바닐라라떼",
+      "price": 4000
+     },
+     {
+      "name": "녹차라떼",
+      "price": 4000
+     },
+     {
+      "name": "인삼한뿌리스무디",
+      "price": 5000
+     },
+     {
+      "name": "빙수스무디",
+      "price": 5000
+     },
+     {
+      "name": "눈꽃빙수",
+      "price": 10000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1563947882",
+     "menus": "https://place.map.kakao.com/1563947882"
+    }
+   },
+   "already_linked": null,
+   "reason": "목록 5번 칸은 옥천군 안내면 현리의 카페토닥인데, 붙은 장소는 같은 상호의 2호점인 옥천읍 금구리 35-2 의 카페 토닥 EP2(네이버 이름 커피집, 토닥 ep2)라서 다른 지점입니다. 카카오에서 안내면 현리3길 10-1(현리 102-4)의 토닥(1563947882)이 영업 중이고, 네이버 지역 검색이 같은 주소를 카페토닥으로 적으며, 블로그(2021-10)가 이 가게를 유퀴즈에 나온 「시골부부카페」로 적어 slide_10 의 팻말과 맞고, 2026-08 과 2026-11 블로그도 같은 주소로 소개해서 이 가게로 바꿉니다."
+  },
+  {
+   "link_id": 35660,
+   "wrong_place_id": 18399,
+   "shortcode": "DfSgeuSzOEg",
+   "media_id": 17271,
+   "wrong_place_name": "옥류헌릴렉스",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "already_linked": null,
+   "reason": "영상이 소개한 곳은 RELAX 라는 타이 마사지 가게인데, 붙은 옥류헌릴렉스(강북구 우이동 236, 삼양로181길 142)는 카카오와 네이버 모두 카페로 분류하고 네이버 블로그 여러 편(2026-09~11)이 북한산 우이동 계곡의 대형 베이커리 카페로 적은 다른 가게라서, 영상의 「RELAX」 낱말에서 잘못 붙은 것으로 봅니다. 가게 이름과 위치를 고정 댓글로만 알려 주는 글이라 PARSE_GUIDE 14번대로 옳은 가게는 찾지 않고 연결만 빼며, 빼면 게시물에 장소가 남지 않습니다."
+  },
+  {
+   "link_id": 35691,
+   "wrong_place_id": 18421,
+   "shortcode": "DfccLTFTohq",
+   "media_id": 17284,
+   "wrong_place_name": "피아골웰빙티파크민박",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "already_linked": null,
+   "reason": "영상 3번 칸은 파주출판단지의 북카페 리파크인데, 붙은 피아골웰빙티파크민박은 전남 구례군 토지면의 민박이라 다른 장소입니다. 카카오에 리파크(463061719, 파주 회동길 145)가 있지만, 장소를 댓글 DM 으로 보내 준다는 글이라 PARSE_GUIDE 14번과 이번 감사 기준대로 영상에 이름이 보이는 장소를 새로 붙이지 않고 잘못 붙은 연결만 뺍니다."
+  },
+  {
+   "link_id": 35698,
+   "wrong_place_id": 18428,
+   "shortcode": "DfcA8ZEk3Gs",
+   "media_id": 17283,
+   "wrong_place_name": "대명다방",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1837925504",
+    "name": "대명다방",
+    "address": "경기 김포시 대곶면 대명리 517-2",
+    "road_address": "경기 김포시 대곶면 대명항1로92번길 39-46",
+    "latitude": 37.64152049025072,
+    "longitude": 126.53996515908621,
+    "category": "음식점 > 카페 > 다방",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "대명다방커피",
+      "price": 7000
+     },
+     {
+      "name": "대추생강차",
+      "price": 7000
+     },
+     {
+      "name": "에스프레소",
+      "price": 5000
+     },
+     {
+      "name": "아메리카노",
+      "price": 6000
+     },
+     {
+      "name": "카페라떼",
+      "price": 6500
+     },
+     {
+      "name": "바닐라라떼",
+      "price": 7000
+     },
+     {
+      "name": "모카 라떼",
+      "price": 7000
+     },
+     {
+      "name": "루이보스",
+      "price": 7000
+     },
+     {
+      "name": "캐모마일",
+      "price": 7000
+     },
+     {
+      "name": "얼그레이",
+      "price": 7000
+     },
+     {
+      "name": "아이스티",
+      "price": 6000
+     },
+     {
+      "name": "초코라떼",
+      "price": 7000
+     },
+     {
+      "name": "녹차라떼",
+      "price": 7000
+     },
+     {
+      "name": "레몬에이드",
+      "price": 7000
+     },
+     {
+      "name": "유자에이드",
+      "price": 7000
+     },
+     {
+      "name": "자몽에이드",
+      "price": 7000
+     },
+     {
+      "name": "대추차",
+      "price": 7000
+     },
+     {
+      "name": "생강차",
+      "price": 7000
+     },
+     {
+      "name": "유자차",
+      "price": 7000
+     },
+     {
+      "name": "레몬차",
+      "price": 7000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1837925504",
+     "menus": "https://place.map.kakao.com/1837925504"
+    }
+   },
+   "already_linked": null,
+   "reason": "사진 6번 칸은 「대명다방 | 대곶면」이고 「대명항 드라이브 코스에 빠질 수 없는 커피숍」이라는 설명과 함께 함상공원 군함이 보이는 바다 풍경이 나와 김포 대곶면 대명항의 카페인데, 붙은 장소는 약 247km 떨어진 경북 칠곡군 왜관읍의 다방이라 다른 가게입니다. 카카오 검색 API 에는 없지만 카카오맵 웹에 김포 대곶면 대명항1로92번길 39-46 의 대명다방(1837925504, 영업 중)이 있고, 네이버 지역 검색이 같은 주소의 대명다방(인스타그램 Dmdabang__s2)을, 블로그(2026-09~11)가 김포함상공원이 내려다보이는 5층 오션뷰 카페로 적어 이 가게로 바꿉니다. 좌표와 주소, 분류는 카카오맵 웹 상세 값입니다."
+  },
+  {
+   "link_id": 35720,
+   "wrong_place_id": 18444,
+   "shortcode": "Ddm7X1TEuN5",
+   "media_id": 17295,
+   "wrong_place_name": "멜트커피",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "2027389092",
+    "name": "멜트 대치점",
+    "address": "서울 강남구 대치동 941-18",
+    "road_address": "서울 강남구 삼성로 301",
+    "latitude": 37.499100466072,
+    "longitude": 127.06038913048,
+    "category": "음식점 > 카페",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "1리터 멜트",
+      "price": 6500
+     },
+     {
+      "name": "멜트 파르페",
+      "price": 5800
+     },
+     {
+      "name": "생 아보카도 초코(M)",
+      "price": 2500
+     },
+     {
+      "name": "생 마시멜로우 초코(M)",
+      "price": 2500
+     },
+     {
+      "name": "초코 벨기에 와플",
+      "price": 2500
+     },
+     {
+      "name": "핫 멜트",
+      "price": 2500
+     },
+     {
+      "name": "아이스 멜트(M)",
+      "price": 2000
+     },
+     {
+      "name": "생 바나나 초코(M)",
+      "price": 2500
+     },
+     {
+      "name": "퐁신 솜사탕 초코",
+      "price": 4500
+     },
+     {
+      "name": "초코 밀크티(M)",
+      "price": 2500
+     },
+     {
+      "name": "두바이 초코(M)",
+      "price": 2500
+     },
+     {
+      "name": "민트 크림 초코(M)",
+      "price": 3000
+     },
+     {
+      "name": "쿠키 초코 프라페(M)",
+      "price": 3000
+     },
+     {
+      "name": "스트로베리 초코",
+      "price": 4000
+     },
+     {
+      "name": "트리플 초코",
+      "price": 5500
+     },
+     {
+      "name": "촉뿌 망고",
+      "price": 4800
+     },
+     {
+      "name": "촉뿌 스트로베리",
+      "price": 4800
+     },
+     {
+      "name": "초코 아이스크림",
+      "price": 2500
+     },
+     {
+      "name": "바닐라 아이스크림",
+      "price": 2000
+     },
+     {
+      "name": "초코 아보카토",
+      "price": 3800
+     },
+     {
+      "name": "초코 에그타르트",
+      "price": 2500
+     },
+     {
+      "name": "아메리카노",
+      "price": 2000
+     },
+     {
+      "name": "카페라떼",
+      "price": 3500
+     },
+     {
+      "name": "카페모카",
+      "price": 4500
+     },
+     {
+      "name": "초코 아인슈페너",
+      "price": 3000
+     },
+     {
+      "name": "초코 티라미수 라떼",
+      "price": 4800
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2027389092",
+     "menus": "https://place.map.kakao.com/2027389092"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션과 사진의 MELT 는 쥬씨가 연 대치동 초콜릿 전문점(삼성로 301)인데, 붙은 멜트커피는 테헤란로81길 22(삼성동 157-15, 전화 070-8880-8165)에서 2018년부터 영업해 온 다른 커피집입니다(네이버 블로그 2018-07-01, 2026-10-06). 옮긴 같은 가게가 아니고, 카카오에 삼성로 301 하늘도시 1층 104호의 멜트 대치점(2027389092, 카페, 2026-09-24 갱신, 영업 중)이 있고 네이버도 같은 곳을 「멜트 대치점, 초콜릿전문점」으로 적어 바꿉니다. 영업시간(매일 13:00~21:00, 캡션과 같음)과 메뉴 26개는 카카오맵 값입니다."
+  },
+  {
+   "link_id": 35732,
+   "wrong_place_id": 18444,
+   "shortcode": "DdsS7jtSbZT",
+   "media_id": 17308,
+   "wrong_place_name": "멜트커피",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "2027389092",
+    "name": "멜트 대치점",
+    "address": "서울 강남구 대치동 941-18",
+    "road_address": "서울 강남구 삼성로 301",
+    "latitude": 37.499100466072,
+    "longitude": 127.06038913048,
+    "category": "음식점 > 카페",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "1리터 멜트",
+      "price": 6500
+     },
+     {
+      "name": "멜트 파르페",
+      "price": 5800
+     },
+     {
+      "name": "생 아보카도 초코(M)",
+      "price": 2500
+     },
+     {
+      "name": "생 마시멜로우 초코(M)",
+      "price": 2500
+     },
+     {
+      "name": "초코 벨기에 와플",
+      "price": 2500
+     },
+     {
+      "name": "핫 멜트",
+      "price": 2500
+     },
+     {
+      "name": "아이스 멜트(M)",
+      "price": 2000
+     },
+     {
+      "name": "생 바나나 초코(M)",
+      "price": 2500
+     },
+     {
+      "name": "퐁신 솜사탕 초코",
+      "price": 4500
+     },
+     {
+      "name": "초코 밀크티(M)",
+      "price": 2500
+     },
+     {
+      "name": "두바이 초코(M)",
+      "price": 2500
+     },
+     {
+      "name": "민트 크림 초코(M)",
+      "price": 3000
+     },
+     {
+      "name": "쿠키 초코 프라페(M)",
+      "price": 3000
+     },
+     {
+      "name": "스트로베리 초코",
+      "price": 4000
+     },
+     {
+      "name": "트리플 초코",
+      "price": 5500
+     },
+     {
+      "name": "촉뿌 망고",
+      "price": 4800
+     },
+     {
+      "name": "촉뿌 스트로베리",
+      "price": 4800
+     },
+     {
+      "name": "초코 아이스크림",
+      "price": 2500
+     },
+     {
+      "name": "바닐라 아이스크림",
+      "price": 2000
+     },
+     {
+      "name": "초코 아보카토",
+      "price": 3800
+     },
+     {
+      "name": "초코 에그타르트",
+      "price": 2500
+     },
+     {
+      "name": "아메리카노",
+      "price": 2000
+     },
+     {
+      "name": "카페라떼",
+      "price": 3500
+     },
+     {
+      "name": "카페모카",
+      "price": 4500
+     },
+     {
+      "name": "초코 아인슈페너",
+      "price": 3000
+     },
+     {
+      "name": "초코 티라미수 라떼",
+      "price": 4800
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2027389092",
+     "menus": "https://place.map.kakao.com/2027389092"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션은 「신상 초콜릿 전문점 ‘멜트’」의 위치를 「서울 강남구 삼성로 301」로 적었고, 영상의 가게 간판 「meltt」 바로 옆에 고피자가 보여 같은 건물(하늘도시)에 있는 고피자 대치본점과 맞습니다. 붙은 멜트커피(테헤란로81길 22, 삼성동)는 약 1.1km 떨어진 일반 카페이고 네이버에 걸린 인스타그램(_meltcoffee)도 달라, 옮긴 가게가 아닌 다른 가게입니다. 카카오에 삼성로 301 1층 104호의 멜트 대치점(2027389092, 영업 중)이 있고 네이버도 같은 주소를 초콜릿전문점으로 적어 이 가게로 바꿉니다. 카카오맵 영업시간(매일 13:00~21:00)이 캡션과 같습니다."
+  },
+  {
+   "link_id": 35736,
+   "wrong_place_id": 18450,
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "wrong_place_name": "서울카페쇼 Seoul Int'l Cafe Show",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "already_linked": null,
+   "reason": "앱이 Google 장소로 붙인 연결입니다. 서울카페쇼는 아시아 태평양 100대 커피숍 순위를 발표한 행사 이름으로 캡션에 한 번 나올 뿐이고, 게시물은 슬라이드의 한국 카페 13곳을 소개하며 서울카페쇼를 찾아갈 곳으로 소개하지 않아서, 글 속 낱말에서 잘못 붙은 연결로 보고 뺍니다.",
+   "external_place_id": "ChIJh2-PhhulfDURQTMsre9Yxb4",
+   "country_code": "KR"
+  },
+  {
+   "link_id": 35760,
+   "wrong_place_id": 5991,
+   "shortcode": "Dft0RfxoDTF",
+   "media_id": 17318,
+   "wrong_place_name": "완도회포차",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "already_linked": null,
+   "reason": "칸은 서울 종로5가 신진시장 골목(종로5가 231-25, 종로38길 6)의 완도회수산(사진 간판)인데, 붙은 완도회포차는 광주 남구 월산동(군분로 101)에 있는 다른 도시의 가게입니다. 칸의 가게는 카카오 검색 API(이름, 주소, 좌표 반경 150m)와 카카오맵 웹, 네이버 지역 검색 어디에도 없고 네이버 블로그(2025-11-28, 2026-10-30)에만 「종로5가 신진시장 완도회수산」으로 나와서, 옳은 가게를 비워 두고 연결만 뺍니다. 근처의 정원활어센타(종로5가 231-29)는 이름이 겹치지 않고 간판 전화와도 달라 고르지 않았습니다."
+  },
+  {
+   "link_id": 35763,
+   "wrong_place_id": 18465,
+   "shortcode": "Dft0RfxoDTF",
+   "media_id": 17318,
+   "wrong_place_name": "도남수산",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "already_linked": null,
+   "reason": "칸은 서울 성북구 보문동4가 2-1 의 보문수산(간판 보문회수산)인데, 붙은 도남수산은 약 900m 떨어진 동대문구 신설동 53-3(안암로 6, 전화 02-953-9248)의 다른 가게입니다. 보문수산은 네이버 지역 검색(보문로 102-6, 보문동4가 2-1)과 블로그(2026-09-16)에 있지만 카카오 검색 API 와 카카오맵 웹에서 이름, 주소, 전화로 찾아도 없어서, 옳은 가게를 비워 두고 연결만 뺍니다."
+  },
+  {
+   "link_id": 35796,
+   "wrong_place_id": 18488,
+   "shortcode": "Dft0RfxoDTF",
+   "media_id": 17318,
+   "wrong_place_name": "다산돼지와낙지 본점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "803961142",
+    "name": "생선집",
+    "address": "전북특별자치도 전주시 완산구 효자동3가 1530-10",
+    "road_address": "전북특별자치도 전주시 완산구 홍산북로 71",
+    "latitude": 35.8175919178685,
+    "longitude": 127.109751057785,
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "telephone": "063-222-1156",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "03:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "03:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "한상 (소)",
+      "price": 41000
+     },
+     {
+      "name": "한상 (중)",
+      "price": 51000
+     },
+     {
+      "name": "한상 (대)",
+      "price": 61000
+     },
+     {
+      "name": "연어",
+      "price": 28000
+     },
+     {
+      "name": "광어",
+      "price": 28000
+     },
+     {
+      "name": "모듬사시미",
+      "price": 45000
+     },
+     {
+      "name": "계절방어(소)",
+      "price": 55000
+     },
+     {
+      "name": "계절방어(증)",
+      "price": 67000
+     },
+     {
+      "name": "계절방어(대)",
+      "price": 70000
+     },
+     {
+      "name": "1인 사시미",
+      "price": 18000
+     },
+     {
+      "name": "타코와사비",
+      "price": 12000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/803961142",
+     "menus": "https://place.map.kakao.com/803961142"
+    }
+   },
+   "already_linked": null,
+   "reason": "칸은 전주 효자동3가 1530-10 의 생선집인데, 붙은 다산돼지와낙지 본점은 85m 떨어진 효자동3가 1530-5(홍산북로 83-9, 전화 063-221-7005)의 다른 가게입니다. 카카오에 칸 지번과 같은 생선집(803961142, 홍산북로 71 1층 102호, 회, 전화 063-222-1156, 영업 중)이 있어 바꿉니다. 영업시간과 메뉴 11개는 카카오맵 값입니다."
+  },
+  {
+   "link_id": 35807,
+   "wrong_place_id": 18499,
+   "shortcode": "Dft0RfxoDTF",
+   "media_id": 17318,
+   "wrong_place_name": "농업회사법인 주식회사 세종항공",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "already_linked": null,
+   "reason": "칸은 세종 아름동 1332(아름서1길 13-4 영토프라자)의 방어회 포장 배달 가게 회사랑인데, 붙은 장소는 종촌동 640(도움3로 160)의 직업전문교육 업체 「농업회사법인 주식회사 세종항공」이라 이름 속 「회사」에 잘못 붙은 것으로 보입니다. 회사랑은 네이버 지역 검색(「회 사랑」, 아름서1길 13-4 1층 102호)과 블로그(2025-12-30)에 있지만 카카오 검색 API 와 카카오맵 웹에 없어서, 옳은 가게를 비워 두고 연결만 뺍니다. 청주 성화동의 회사랑(443949165)은 같은 게시물 청주 칸에 이미 붙은 다른 도시 가게라 고르지 않았습니다."
+  },
+  {
+   "link_id": 35822,
+   "wrong_place_id": 18514,
+   "shortcode": "DftAygUTwem",
+   "media_id": 17324,
+   "wrong_place_name": "초가집",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "10838945",
+    "name": "초가식당",
+    "address": "대구 중구 동성로1가 2-2",
+    "road_address": "대구 중구 동성로 81-1",
+    "latitude": 35.874072933775224,
+    "longitude": 128.59557302280405,
+    "category": "음식점 > 한식",
+    "telephone": "053-424-5896",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "오징어볶음 (소)",
+      "price": 21000
+     },
+     {
+      "name": "오징어볶음 (중)",
+      "price": 30000
+     },
+     {
+      "name": "오징어볶음 (대)",
+      "price": 40000
+     },
+     {
+      "name": "제육볶음 (소)",
+      "price": 19000
+     },
+     {
+      "name": "제육볶음 (중)",
+      "price": 28000
+     },
+     {
+      "name": "제육볶음 (대)",
+      "price": 37000
+     },
+     {
+      "name": "낙지볶음 (소)",
+      "price": 23000
+     },
+     {
+      "name": "낙지볶음 (중)",
+      "price": 33000
+     },
+     {
+      "name": "낙지볶음 (대)",
+      "price": 44000
+     },
+     {
+      "name": "쭈꾸미볶음 (소)",
+      "price": 22000
+     },
+     {
+      "name": "쭈꾸미볶음 (중)",
+      "price": 32000
+     },
+     {
+      "name": "쭈꾸미볶음 (대)",
+      "price": 43000
+     },
+     {
+      "name": "우삼겹 된장찌개",
+      "price": 7000
+     },
+     {
+      "name": "우삼겹 청국장",
+      "price": 7000
+     },
+     {
+      "name": "김치찌개",
+      "price": 7000
+     },
+     {
+      "name": "참치찌개",
+      "price": 7000
+     },
+     {
+      "name": "오뎅탕",
+      "price": 6000
+     },
+     {
+      "name": "계란찜",
+      "price": 6000
+     },
+     {
+      "name": "라면김치",
+      "price": 8000
+     },
+     {
+      "name": "뚝배기 불고기",
+      "price": 8000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/10838945",
+     "menus": "https://place.map.kakao.com/10838945"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션 2번 칸과 영상은 대구 교동의 오징어볶음 가게 초가식당인데, 붙은 초가집은 강릉 노암동의 삼계탕집이라 다른 가게입니다. 카카오의 대구 초가식당은 동성로 81-1(동성로1가) 한 곳이고, 네이버 블로그 여러 편(2026-08~11)이 「대구 교동 동성로 오징어볶음 맛집 초가식당」으로 적으며 카카오맵 메뉴에도 오징어볶음과 계란찜이 있어 바꿉니다. 영업 중이고, 영업시간과 메뉴는 카카오맵 값입니다."
+  },
+  {
+   "link_id": 35824,
+   "wrong_place_id": 18516,
+   "shortcode": "DftAygUTwem",
+   "media_id": 17324,
+   "wrong_place_name": "뚱이김밥",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "27502951",
+    "name": "뚱2",
+    "address": "대구 중구 동성로3가 67-1",
+    "road_address": "대구 중구 달구벌대로 2109-34",
+    "latitude": 35.8668775194668,
+    "longitude": 128.593996149994,
+    "category": "음식점 > 간식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "딸기바나나크레페",
+      "price": 4000
+     },
+     {
+      "name": "딸기크레페",
+      "price": 3500
+     },
+     {
+      "name": "바나나크레페",
+      "price": 3500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/27502951",
+     "menus": "https://place.map.kakao.com/27502951"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션 4번 칸과 영상은 동성로의 크레페 가게 뚱이인데, 붙은 뚱이김밥은 수원 조원동의 분식집이라 다른 가게입니다. 영상 간판 「뚱 2」와 이름이 같은 카카오 뚱2(간식, 달구벌대로 2109-34, 동성로3가)가 대구에서 한 곳이고, 카카오 검색 API 에서 「뚱이 크레페」를 찾아도 같은 매장이 나오며 네이버 블로그 여러 편이 「동성로 크레페 맛집 뚱2」로 적어 바꿉니다. 영업 중이고, 영업시간과 메뉴는 카카오맵 값입니다."
+  },
+  {
+   "link_id": 35825,
+   "wrong_place_id": 18517,
+   "shortcode": "DftAygUTwem",
+   "media_id": 17324,
+   "wrong_place_name": "키비",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "81657175",
+    "name": "키비 핫도그 동성로점",
+    "address": "대구 중구 동성로2가 144-3",
+    "road_address": "대구 중구 동성로 20-1",
+    "latitude": 35.8686592270791,
+    "longitude": 128.595138965785,
+    "category": "음식점 > 패스트푸드",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "수제핫도그",
+      "price": 6000
+     },
+     {
+      "name": "수제소세지꼬치",
+      "price": 4000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/81657175",
+     "menus": "https://place.map.kakao.com/81657175"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션 6번 칸과 영상은 동성로의 수제 소시지 핫도그 가게 키비(Kee Bee)인데, 붙은 키비는 경기 하남 망월동의 건설, 건축 분류 장소라 다른 곳입니다. 카카오의 키비 핫도그 동성로점(동성로 20-1)은 ZARA 동성로점(동성로 17)과 약 50m 거리라 캡션의 「자라 앞」과 맞고, 네이버 블로그 여러 편이 「대구 동성로 키비(KEE BEE) 핫도그」로 적어 바꿉니다. 영업 중이고, 영업시간과 메뉴는 카카오맵 값입니다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DfTdqLuHxAM",
+   "media_id": 17238,
+   "order": 4,
+   "name_in_post": "앤트러사이트 연희점",
+   "place": {
+    "kakao_place_id": "445165609",
+    "name": "앤트러사이트 연희점",
+    "address": "서울 서대문구 연희동 89-19",
+    "road_address": "서울 서대문구 연희로 135",
+    "latitude": 37.56967130240304,
+    "longitude": 126.9328528027426,
+    "category": "음식점 > 카페 > 커피전문점",
+    "telephone": "02-332-7650",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "아메리카노",
+      "price": 6000
+     },
+     {
+      "name": "카페라떼",
+      "price": 6500
+     },
+     {
+      "name": "플랫화이트",
+      "price": 6500
+     },
+     {
+      "name": "밤 라떼",
+      "price": 6500
+     },
+     {
+      "name": "콜드브루 블랙",
+      "price": 6500
+     },
+     {
+      "name": "콜드브루 라떼",
+      "price": 7000
+     },
+     {
+      "name": "콜드브루 바닐라",
+      "price": 7500
+     },
+     {
+      "name": "로드 버가모트",
+      "price": 7000
+     },
+     {
+      "name": "화이트 페탈",
+      "price": 7000
+     },
+     {
+      "name": "메도우",
+      "price": 7000
+     },
+     {
+      "name": "에스프레소",
+      "price": 5000
+     },
+     {
+      "name": "카푸치노",
+      "price": 6500
+     },
+     {
+      "name": "바닐라라떼",
+      "price": 7000
+     },
+     {
+      "name": "피넛버터라떼",
+      "price": 7500
+     },
+     {
+      "name": "코코넛 라떼",
+      "price": 7500
+     },
+     {
+      "name": "푸딩 샷",
+      "price": 7500
+     },
+     {
+      "name": "에스프레소 토닉",
+      "price": 6500
+     },
+     {
+      "name": "필터 커피",
+      "price": null
+     },
+     {
+      "name": "오렌지 프룻 에이드",
+      "price": 7500
+     },
+     {
+      "name": "초콜릿 밀크",
+      "price": 7000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/445165609",
+     "menus": "https://place.map.kakao.com/445165609"
+    }
+   },
+   "seen": "slide_07.jpg 「앤트러사이트 연희점, 서대문구 연희로 135, 신촌역 3번출구」와 slide_08.jpg 의 Anthracite 잔과 메뉴(아메리카노 6,000, 카페라떼 6,500, 무화과 케이크 8,500)",
+   "reason": "표지 「성수 망원 연희 관악」, 「편안한 혼카페 5」의 네 번째 카드로 게시물이 소개한 카페이고, 캡션은 세 곳 뒤에서 잘려 나오지 않습니다. 카카오의 앤트러사이트 연희점(445165609)이 칸 주소 연희로 135 와 같고 영업 상태 Y 이며, 영업시간과 메뉴는 카카오맵 값입니다(카카오맵의 아메리카노 6,000원, 카페라떼 6,500원이 사진 가격과 같습니다)."
+  },
+  {
+   "shortcode": "DfTdqLuHxAM",
+   "media_id": 17238,
+   "order": 5,
+   "name_in_post": "이파리서재",
+   "place": {
+    "kakao_place_id": "62541073",
+    "name": "이파리서재",
+    "address": "서울 성동구 성수동2가 250-5",
+    "road_address": "서울 성동구 동일로 77",
+    "latitude": 37.5398860370953,
+    "longitude": 127.062377237687,
+    "category": "서비스,산업 > 전문대행 > 공간대여 > 스터디카페,스터디룸",
+    "telephone": "0502-5554-1506",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "새잎",
+      "price": 5000
+     },
+     {
+      "name": "홑잎",
+      "price": 5000
+     },
+     {
+      "name": "겹잎",
+      "price": 5000
+     },
+     {
+      "name": "마주잎",
+      "price": 5000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/62541073",
+     "menus": "https://place.map.kakao.com/62541073"
+    }
+   },
+   "seen": "slide_09.jpg 「이파리서재, 성동구 동일로77 5층, 건대입구역 6번출구에서 714m」와 slide_10.jpg 「100% 예약 무인 운영」",
+   "reason": "다섯 번째 카드로 게시물이 소개한 공유서재(예약제 무인 운영)입니다. 카카오의 이파리서재(62541073)가 칸 주소 동일로 77 5층과 같고 영업 상태 Y 이며, 장소 유형을 가리지 않는 기준대로 붙입니다(카카오 분류는 공간대여 스터디카페, 네이버 분류는 북카페). 영업시간과 메뉴는 카카오맵 값이고, 메뉴 4개(새잎, 홑잎, 겹잎, 마주잎, 각 5,000원)는 카카오맵에 등록된 이름 그대로입니다."
+  },
+  {
+   "shortcode": "De1IleXzHK1",
+   "media_id": 17240,
+   "order": 3,
+   "name_in_post": "태안물결카라반",
+   "place": {
+    "kakao_place_id": "1676129500",
+    "name": "태안 학암포 물결카라반캠핑장",
+    "address": "충남 태안군 원북면 방갈리 515-250",
+    "road_address": "충남 태안군 원북면 학암포길 21-22",
+    "latitude": 36.898016430838716,
+    "longitude": 126.2086722307483,
+    "category": "여행 > 숙박 > 야영,캠핑장",
+    "telephone": "02-553-7090",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "캡션 3번 칸 「태안물결카라반 (충남 태안군 원북면 방갈리 515-210)」, f05.jpg 와 f06.jpg 자막 「3. 태안 물결카라반」, 「명당뷰 :오션뷰2 / 평일6-주말20-」",
+   "reason": "캡션과 영상이 온수풀 글램핑장 4곳 가운데 3번으로 소개한 숙소입니다. 카카오 검색 API 에는 없고 카카오맵 웹에 태안 학암포 물결카라반캠핑장(1676129500, 학암포길 21-22, 방갈리 515-250, 영업 중)이 있습니다. 캡션 지번 515-210 과 끝 번호가 다르지만, 네이버 지역 검색이 같은 캠핑장을 방갈리 515-210 으로, 캠핑장 사무실과 수영장을 515-254 로 적고, 블로그도 515-210 과 515-250 을 같은 캠핑장 주소로 함께 써서 같은 숙소로 붙입니다. 좌표와 주소, 분류, 전화는 카카오맵 웹 상세 값이고, 카카오맵에 영업시간과 메뉴가 없으며 캡션의 입실과 퇴실 시각은 요일이 없고 객실 가격은 메뉴가 아니라서 비웁니다."
+  },
+  {
+   "shortcode": "Dfi-uRNGiGI",
+   "media_id": 17267,
+   "order": 12,
+   "name_in_post": "중앙시장5일장만두",
+   "place": null,
+   "seen": "slide_12.jpg 「중앙시장5일장만두 만두, 경기 용인시 처인구 김량장동 137-1, 정보없음」, 「5일장 열리는 날 어김없이 줄서서 먹는 속 다 비치는 시스루 만두」, 야외 천막 아래 줄 선 사진",
+   "reason": "목록 12번 칸 「중앙시장5일장만두」(김량장동 137-1)는 용인중앙시장 5일장 날에만 서는 만두 노점이라 카카오 검색 API, 카카오맵 웹, 네이버 지역 검색 어디에도 없어서 붙이지 않는다. 시장 안 가게를 소개한 칸은 시설 대신 가게를 뽑는 기준이라 용인중앙시장(18524969)을 대신 붙이지 않았다."
+  },
+  {
+   "shortcode": "DfcA8ZEk3Gs",
+   "media_id": 17283,
+   "order": 5,
+   "name_in_post": "세뚜와 디저트카페",
+   "place": {
+    "kakao_place_id": "1886705461",
+    "name": "쎄뚜와",
+    "address": "경기 김포시 고촌읍 신곡리 577-21",
+    "road_address": "경기 김포시 고촌읍 인향로24번길 66-22",
+    "latitude": 37.60037816263802,
+    "longitude": 126.76984610741212,
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "telephone": "010-2584-8641",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "에그타르트",
+      "price": 3600
+     },
+     {
+      "name": "휘낭시에 플레인",
+      "price": 3000
+     },
+     {
+      "name": "소금초코휘낭시에",
+      "price": 3400
+     },
+     {
+      "name": "둘세마카다미아휘낭시에",
+      "price": 3800
+     },
+     {
+      "name": "고메버터스콘",
+      "price": 4200
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1886705461",
+     "menus": "https://place.map.kakao.com/1886705461"
+    }
+   },
+   "seen": "slide_07.jpg 「5 세뚜와 디저트카페 | 고촌역」, 「주민들 사이에선 휘낭시에 맛집으로 소문난, 나카무라 아카데미 출신 파티시에의 디저트 가게」, 가게 사진 차양의 「C'est toi」",
+   "reason": "목록 11곳 가운데 5번 칸으로 게시물이 소개한 카페인데 이 게시물에 연결이 없습니다. 카카오에 「세뚜와」는 없고 고촌역에서 약 100m 떨어진 「쎄뚜와」(1886705461, 고촌읍 인향로24번길 66-22, 디저트카페, 영업 중)가 있으며, 네이버 지역 검색이 같은 주소를 「쎄뚜와 디저트카페」(인스타그램 cest_toi_patisserie)로 적고 블로그들이 고촌 휘낭시에 맛집으로 소개해 같은 가게로 붙입니다. 사진 속 차양의 「C'est toi」도 쎄뚜와의 프랑스어 표기입니다."
+  },
+  {
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "order": 2,
+   "name_in_post": "카테고릭",
+   "place": {
+    "kakao_place_id": "731642099",
+    "name": "카테고릭 신세계백화점 강남점",
+    "address": "서울 서초구 반포동 19-3",
+    "road_address": "서울 서초구 신반포로 176",
+    "latitude": 37.50431642092804,
+    "longitude": 127.00451366662163,
+    "category": "음식점 > 카페",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "티라미수",
+      "price": 9000
+     },
+     {
+      "name": "프렌치 토스트",
+      "price": 11000
+     },
+     {
+      "name": "Ethiopia Guji Haro G1 Natural",
+      "price": 5900
+     },
+     {
+      "name": "Ethiopia Guji Wate G1 Washed",
+      "price": 6200
+     },
+     {
+      "name": "Ethiopia Yirgacheffe Wabanchi G1 Super Natural",
+      "price": 6500
+     },
+     {
+      "name": "Costa Rica Tributos del Ota Geisha Honey",
+      "price": 9500
+     },
+     {
+      "name": "Panama Janson Los Alpes GLA 26-236 Washed-Indoor Dried",
+      "price": 19000
+     },
+     {
+      "name": "로열 밀크 커피",
+      "price": 7300
+     },
+     {
+      "name": "아메리카노",
+      "price": 5500
+     },
+     {
+      "name": "라떼",
+      "price": 6300
+     },
+     {
+      "name": "마다가스카르 바닐라빈 라떼",
+      "price": 6800
+     },
+     {
+      "name": "발로나 크림 모카",
+      "price": 7000
+     },
+     {
+      "name": "레몬 티",
+      "price": 6800
+     },
+     {
+      "name": "레몬 소다",
+      "price": 6800
+     },
+     {
+      "name": "캐모마일 솔스티스",
+      "price": 6000
+     },
+     {
+      "name": "와일드베리 루이보스",
+      "price": 6000
+     },
+     {
+      "name": "퓨어 레몬그라스",
+      "price": 6000
+     },
+     {
+      "name": "콜린 크림 커피",
+      "price": 7000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/731642099",
+     "menus": "https://place.map.kakao.com/731642099"
+    }
+   },
+   "seen": "slide_01.jpg 「13위 카테고릭, 위치: 서울 서초구 신반포로 176」",
+   "reason": "아시아 태평양 100대 커피숍에 오른 한국 카페 13곳 가운데 슬라이드 2번 칸으로 소개한 카페입니다. 카카오에서 카테고릭은 신반포로 176(신세계백화점 강남점 11층)의 한 곳뿐이고 칸의 도로명과 같으며 영업 중입니다. 영업시간과 메뉴는 카카오맵 상세 값입니다."
+  },
+  {
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "order": 3,
+   "name_in_post": "호커스포커스 로스터스",
+   "place": {
+    "kakao_place_id": "676220347",
+    "name": "호커스포커스로스터스",
+    "address": "경기 평택시 장안동 412-1",
+    "road_address": "경기 평택시 장안웃길 12",
+    "latitude": 37.0634567752559,
+    "longitude": 127.076300640429,
+    "category": "음식점 > 카페 > 커피전문점",
+    "telephone": "031-662-7783",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "호커스포커스브런치(바질페스토파스타)",
+      "price": 16500
+     },
+     {
+      "name": "샥슈카 (소세지 별도 추가)",
+      "price": 14500
+     },
+     {
+      "name": "아메리카노",
+      "price": 5500
+     },
+     {
+      "name": "스파이시 비프그릴 샌드위치",
+      "price": 11400
+     },
+     {
+      "name": "루꼴라 샌드위치",
+      "price": 12400
+     },
+     {
+      "name": "티라미수",
+      "price": 8000
+     },
+     {
+      "name": "필터커피 (핸드드립커피)",
+      "price": 6000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/676220347",
+     "menus": "https://place.map.kakao.com/676220347"
+    }
+   },
+   "seen": "slide_02.jpg 「21위 호커스포커스 로스터스, 위치: 경기 평택시 장안웃길 12」",
+   "reason": "아시아 태평양 100대 커피숍에 오른 한국 카페 13곳 가운데 슬라이드 3번 칸으로 소개한 카페입니다. 카카오의 호커스포커스로스터스(장안동 412-1)가 칸의 도로명과 같고 영업 중입니다. 영업시간과 메뉴는 카카오맵 상세 값입니다."
+  },
+  {
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "order": 4,
+   "name_in_post": "루리커피",
+   "place": {
+    "kakao_place_id": "1017077495",
+    "name": "루리커피",
+    "address": "서울 중구 남산동2가 18-9",
+    "road_address": "서울 중구 퇴계로20길 31",
+    "latitude": 37.558797443710425,
+    "longitude": 126.9861695964148,
+    "category": "음식점 > 카페 > 커피전문점",
+    "telephone": "0503-7152-2863",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "18:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "18:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "18:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "18:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "18:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "18:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "아메리카노",
+      "price": null
+     },
+     {
+      "name": "드립커피",
+      "price": null
+     },
+     {
+      "name": "카페라떼",
+      "price": null
+     },
+     {
+      "name": "사탕수수 라떼",
+      "price": null
+     },
+     {
+      "name": "바닐라 라떼",
+      "price": null
+     },
+     {
+      "name": "딸기 에이드",
+      "price": 4900
+     },
+     {
+      "name": "블루레몬 에이드",
+      "price": 4900
+     },
+     {
+      "name": "카모마일 릴렉스 에이드",
+      "price": 4900
+     },
+     {
+      "name": "복숭아 에이드",
+      "price": 4900
+     },
+     {
+      "name": "한라봉 에이드",
+      "price": 4900
+     },
+     {
+      "name": "카모마일",
+      "price": 4900
+     },
+     {
+      "name": "레드베리",
+      "price": 4900
+     },
+     {
+      "name": "루이보스 바닐라",
+      "price": 4900
+     },
+     {
+      "name": "스윗 진저",
+      "price": 4900
+     },
+     {
+      "name": "윈터 드림",
+      "price": 4900
+     },
+     {
+      "name": "딸기 라떼",
+      "price": 6900
+     },
+     {
+      "name": "멜론 라떼",
+      "price": 6900
+     },
+     {
+      "name": "복숭아 라떼",
+      "price": 6900
+     },
+     {
+      "name": "로얄 밀크티",
+      "price": 6900
+     },
+     {
+      "name": "얼그레이 밀크티",
+      "price": 6900
+     },
+     {
+      "name": "루이보스 오렌지",
+      "price": 4900
+     },
+     {
+      "name": "자체옥션 FSA-05 토르카자 워시드(8g)",
+      "price": 100000
+     },
+     {
+      "name": "자체옥션 FSA-01 콜리브리 내추럴(8g)",
+      "price": 80000
+     },
+     {
+      "name": "자체옥션 FSA-14 내추럴(8g)",
+      "price": 65000
+     },
+     {
+      "name": "핀카 소피아 내추럴(8g)",
+      "price": 35000
+     },
+     {
+      "name": "FS-7025 에스따시온 내추럴(8g)",
+      "price": 20000
+     },
+     {
+      "name": "FS-6525토르카자 내추럴(8g)",
+      "price": 20000
+     },
+     {
+      "name": "FS-117B25피에드라 내추럴(8g)",
+      "price": 15000
+     },
+     {
+      "name": "FS-117B25콜리브리 내추럴(8g)",
+      "price": 15000
+     },
+     {
+      "name": "FS-9425 포로 워시드(8g)",
+      "price": 15000
+     },
+     {
+      "name": "FS-33B25토르카자 내추럴(8g)",
+      "price": 15000
+     },
+     {
+      "name": "누구오 830-N-hf 허니(8g)",
+      "price": 20000
+     },
+     {
+      "name": "누구오 842-N-hf 허니(8g)",
+      "price": 20000
+     },
+     {
+      "name": "누구오 745-N-ws 워시드(8g)",
+      "price": 20000
+     },
+     {
+      "name": "누구오 798-N-ws 워시드(8g)",
+      "price": 20000
+     },
+     {
+      "name": "누구오 904-N-ws 워시드(8g)",
+      "price": 20000
+     },
+     {
+      "name": "누구오 697-N-nf 내추럴(8g)",
+      "price": 30000
+     },
+     {
+      "name": "누구오 703-N-nf 내추럴(8g)",
+      "price": 30000
+     },
+     {
+      "name": "누구오 703 x 내추럴(8g)",
+      "price": 30000
+     },
+     {
+      "name": "누구오 706-N-nf 내추럴(8g)",
+      "price": 30000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1017077495",
+     "menus": "https://place.map.kakao.com/1017077495"
+    }
+   },
+   "seen": "slide_02.jpg 「28위 루리커피, 위치: 서울 중구 퇴계로20길 31」",
+   "reason": "아시아 태평양 100대 커피숍에 오른 한국 카페 13곳 가운데 슬라이드 4번 칸으로 소개한 카페입니다. 카카오의 루리커피(남산동2가 18-9)가 칸의 도로명과 같고 영업 중입니다. 영업시간과 메뉴는 카카오맵 상세 값입니다."
+  },
+  {
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "order": 5,
+   "name_in_post": "언페이지",
+   "place": {
+    "kakao_place_id": "1256239067",
+    "name": "언페이지",
+    "address": "서울 용산구 한남동 729-31",
+    "road_address": "서울 용산구 한남대로27가길 13",
+    "latitude": 37.5373679589669,
+    "longitude": 127.00303457652,
+    "category": "음식점 > 카페 > 커피전문점",
+    "telephone": "070-4138-1598",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "더블라떼 (Double Latte)",
+      "price": 14000
+     },
+     {
+      "name": "브루잉 (Brewing)",
+      "price": null
+     },
+     {
+      "name": "시그니처 (Signature Drink)",
+      "price": 15000
+     },
+     {
+      "name": "원두 홀빈 (Whole Bean)",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1256239067",
+     "menus": "https://place.map.kakao.com/1256239067"
+    }
+   },
+   "seen": "slide_03.jpg 「33위 언페이지, 위치: 서울 용산구 한남대로27가길 13」",
+   "reason": "아시아 태평양 100대 커피숍에 오른 한국 카페 13곳 가운데 슬라이드 5번 칸으로 소개한 카페입니다. 카카오의 언페이지(한남동 729-31)가 칸의 도로명과 같고 영업 중입니다. 영업시간과 메뉴는 카카오맵 상세 값입니다."
+  },
+  {
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "order": 6,
+   "name_in_post": "빈브라더스 커피하우스 서울",
+   "place": {
+    "kakao_place_id": "739935283",
+    "name": "빈브라더스 커피하우스 서울",
+    "address": "서울 마포구 상수동 354-12",
+    "road_address": "서울 마포구 토정로9길 2",
+    "latitude": 37.5451870365659,
+    "longitude": 126.924455827516,
+    "category": "음식점 > 카페",
+    "telephone": "02-332-2005",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "커피 플라이트(6층 한정)",
+      "price": 25000
+     },
+     {
+      "name": "필터커피",
+      "price": null
+     },
+     {
+      "name": "배 얼그레이 무스",
+      "price": 12000
+     },
+     {
+      "name": "아메리카노",
+      "price": null
+     },
+     {
+      "name": "라떼",
+      "price": null
+     },
+     {
+      "name": "차",
+      "price": 8500
+     },
+     {
+      "name": "블랙&화이트(6층 한정)",
+      "price": 18000
+     },
+     {
+      "name": "에스프레소 마티니(6층 한정)",
+      "price": 22000
+     },
+     {
+      "name": "블랙 네그로니(6층 한정)",
+      "price": 22000
+     },
+     {
+      "name": "커피하우스 사워(6층 한정)",
+      "price": 20000
+     },
+     {
+      "name": "재스민 애프리콧",
+      "price": 12000
+     },
+     {
+      "name": "쑥 블러쉬",
+      "price": 9500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/739935283",
+     "menus": "https://place.map.kakao.com/739935283"
+    }
+   },
+   "seen": "slide_03.jpg 「47위 빈브라더스 커피하우스 서울, 위치: 서울 마포구 토정로9길 2」",
+   "reason": "아시아 태평양 100대 커피숍에 오른 한국 카페 13곳 가운데 슬라이드 6번 칸으로 소개한 카페입니다. 카카오의 빈브라더스 커피하우스 서울(상수동 354-12)이 칸의 이름과 도로명이 같고 영업 중입니다. 빈브라더스 합정과 파미에스테이션은 주소가 달라 고르지 않았습니다. 영업시간과 메뉴는 카카오맵 상세 값입니다."
+  },
+  {
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "order": 7,
+   "name_in_post": "브루잉 세레모니",
+   "place": {
+    "kakao_place_id": "804984272",
+    "name": "브루잉세레모니",
+    "address": "서울 성동구 성수동2가 315-27",
+    "road_address": "서울 성동구 연무장5가길 22-1",
+    "latitude": 37.5432845888473,
+    "longitude": 127.055174361552,
+    "category": "음식점 > 카페 > 커피전문점",
+    "telephone": "0507-1317-4771",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "Brewing",
+      "price": 7000
+     },
+     {
+      "name": "Machine (White)",
+      "price": 7000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/804984272",
+     "menus": "https://place.map.kakao.com/804984272"
+    }
+   },
+   "seen": "slide_04.jpg 「58위 브루잉 세레모니, 위치: 서울 성동구 연무장5가길 22-1」",
+   "reason": "아시아 태평양 100대 커피숍에 오른 한국 카페 13곳 가운데 슬라이드 7번 칸으로 소개한 카페입니다. 카카오의 브루잉세레모니(성수동2가 315-27)가 칸의 도로명과 같고 영업 중입니다. 영업시간과 메뉴는 카카오맵 상세 값입니다."
+  },
+  {
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "order": 8,
+   "name_in_post": "헤베커피",
+   "place": {
+    "kakao_place_id": "2102801120",
+    "name": "헤베커피",
+    "address": "서울 중구 필동2가 99",
+    "road_address": "서울 중구 필동로 32",
+    "latitude": 37.5587837704334,
+    "longitude": 126.996011593008,
+    "category": "음식점 > 카페",
+    "telephone": "02-6498-0303",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "17:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "밤치즈 케이크",
+      "price": 8500
+     },
+     {
+      "name": "헤베 커피 (Only ice)",
+      "price": 6500
+     },
+     {
+      "name": "버터 카라멜 라떼",
+      "price": 6500
+     },
+     {
+      "name": "게이샤 사과 리프레셔 (Only ice)",
+      "price": 7000
+     },
+     {
+      "name": "티라미수",
+      "price": 6000
+     },
+     {
+      "name": "플레인 스콘",
+      "price": 4000
+     },
+     {
+      "name": "초코 피칸 쿠키",
+      "price": 4500
+     },
+     {
+      "name": "에스프레소",
+      "price": 5500
+     },
+     {
+      "name": "아메리카노",
+      "price": 5500
+     },
+     {
+      "name": "카페라떼",
+      "price": 5800
+     },
+     {
+      "name": "플랫 화이트",
+      "price": 5800
+     },
+     {
+      "name": "바닐라라떼",
+      "price": 6000
+     },
+     {
+      "name": "초코 우유",
+      "price": 6800
+     },
+     {
+      "name": "매실라임 아이스티",
+      "price": 6500
+     },
+     {
+      "name": "플라워 캐모마일 티",
+      "price": 5500
+     },
+     {
+      "name": "스트로베리 히비스커스 티",
+      "price": 5500
+     },
+     {
+      "name": "브루잉 (가격 변동)",
+      "price": 8000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2102801120",
+     "menus": "https://place.map.kakao.com/2102801120"
+    }
+   },
+   "seen": "slide_04.jpg 「66위 헤베커피, 위치: 서울 중구 필동로 32」",
+   "reason": "아시아 태평양 100대 커피숍에 오른 한국 카페 13곳 가운데 슬라이드 8번 칸으로 소개한 카페입니다. 카카오의 헤베커피(필동2가 99, 낙원빌딩 1층)가 칸의 도로명과 같고 영업 중입니다. 영업시간과 메뉴는 카카오맵 상세 값입니다."
+  },
+  {
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "order": 9,
+   "name_in_post": "히떼 로스터리",
+   "place": {
+    "kakao_place_id": "747353131",
+    "name": "히떼로스터리 광안점",
+    "address": "부산 수영구 광안동 183-9",
+    "road_address": "부산 수영구 수영로510번길 57",
+    "latitude": 35.1506205708342,
+    "longitude": 129.114537053368,
+    "category": "음식점 > 카페",
+    "telephone": "070-4401-9130",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "아메리카노",
+      "price": 5800
+     },
+     {
+      "name": "플랫화이트",
+      "price": 6200
+     },
+     {
+      "name": "바닐라라떼",
+      "price": 7000
+     },
+     {
+      "name": "에스프레소",
+      "price": 5800
+     },
+     {
+      "name": "카페라떼",
+      "price": 6500
+     },
+     {
+      "name": "크림바닐라",
+      "price": 7000
+     },
+     {
+      "name": "아인슈페너",
+      "price": 7000
+     },
+     {
+      "name": "아포카토",
+      "price": 8000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/747353131",
+     "menus": "https://place.map.kakao.com/747353131"
+    }
+   },
+   "seen": "slide_05.jpg 「69위 히떼 로스터리, 위치: 부산 수영구 수영로510번길 57」",
+   "reason": "아시아 태평양 100대 커피숍에 오른 한국 카페 13곳 가운데 슬라이드 9번 칸으로 소개한 카페입니다. 히떼로스터리는 부산에 전포, 광안, 강서 매장이 있는데 칸의 도로명 수영로510번길 57 이 히떼로스터리 광안점(광안동 183-9, 영업 중)과 같습니다. 영업시간과 메뉴는 카카오맵 상세 값입니다."
+  },
+  {
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "order": 10,
+   "name_in_post": "커피플레이스",
+   "place": {
+    "kakao_place_id": "13101482",
+    "name": "커피플레이스",
+    "address": "경북 경주시 노동동 43-1",
+    "road_address": "경북 경주시 중앙로 18",
+    "latitude": 35.841436092258704,
+    "longitude": 129.21179744929205,
+    "category": "음식점 > 카페",
+    "telephone": "0507-1387-2573",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "핸드 드립",
+      "price": null
+     },
+     {
+      "name": "싱글오리진 에스프레소",
+      "price": null
+     },
+     {
+      "name": "퀵 브루",
+      "price": null
+     },
+     {
+      "name": "블렌드 아메리카노",
+      "price": 3500
+     },
+     {
+      "name": "블렌드 카페라떼",
+      "price": 4000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/13101482",
+     "menus": "https://place.map.kakao.com/13101482"
+    }
+   },
+   "seen": "slide_05.jpg 「78위 커피플레이스, 위치: 경북 경주시 중앙로 18」",
+   "reason": "아시아 태평양 100대 커피숍에 오른 한국 카페 13곳 가운데 슬라이드 10번 칸으로 소개한 카페입니다. 커피플레이스는 경주에 황성점, 동천점, 금장점도 있는데 칸의 도로명 중앙로 18 이 커피플레이스(노동동 43-1, 영업 중)와 같습니다. 영업시간과 메뉴는 카카오맵 상세 값입니다."
+  },
+  {
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "order": 11,
+   "name_in_post": "커피파인더",
+   "place": {
+    "kakao_place_id": "1505002027",
+    "name": "커피파인더",
+    "address": "제주특별자치도 제주시 이도이동 1766-7",
+    "road_address": "제주특별자치도 제주시 서광로32길 20",
+    "latitude": 33.49856726524624,
+    "longitude": 126.52867106179917,
+    "category": "음식점 > 카페 > 커피전문점",
+    "telephone": "064-726-2689",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "스페셜티 아메리카노 테이크아웃 (H)",
+      "price": 3000
+     },
+     {
+      "name": "필터커피 (싱글오리진, 게샤)",
+      "price": null
+     },
+     {
+      "name": "수박주스",
+      "price": 7000
+     },
+     {
+      "name": "아메리카노",
+      "price": 4000
+     },
+     {
+      "name": "카페라떼",
+      "price": 5500
+     },
+     {
+      "name": "에스프레소+참깨라떼",
+      "price": 6000
+     },
+     {
+      "name": "에스프레소+땅콩라떼",
+      "price": 6000
+     },
+     {
+      "name": "에스프레소+바닐라빈라떼",
+      "price": 6000
+     },
+     {
+      "name": "복숭아요거트스무디",
+      "price": 7000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1505002027",
+     "menus": "https://place.map.kakao.com/1505002027"
+    }
+   },
+   "seen": "slide_06.jpg 「82위 커피파인더, 위치: 제주 제주시 서광로32길 20」",
+   "reason": "아시아 태평양 100대 커피숍에 오른 한국 카페 13곳 가운데 슬라이드 11번 칸으로 소개한 카페입니다. 카카오의 커피파인더(이도이동 1766-7)가 칸의 도로명과 같고 영업 중입니다. 영업시간과 메뉴는 카카오맵 상세 값입니다."
+  },
+  {
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "order": 12,
+   "name_in_post": "지엠엘",
+   "place": {
+    "kakao_place_id": "325284241",
+    "name": "지엠엘 도산",
+    "address": "서울 강남구 신사동 647-8",
+    "road_address": "서울 강남구 언주로164길 38-2",
+    "latitude": 37.5251582892211,
+    "longitude": 127.036517584551,
+    "category": "음식점 > 카페",
+    "telephone": "070-7799-6190",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "싱글 필터 커피",
+      "price": null
+     },
+     {
+      "name": "커피 플라이츠",
+      "price": null
+     },
+     {
+      "name": "크루아상 (Au beurre)",
+      "price": 5800
+     },
+     {
+      "name": "뺑 오 쇼콜라",
+      "price": 8800
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/325284241",
+     "menus": "https://place.map.kakao.com/325284241"
+    }
+   },
+   "seen": "slide_06.jpg 「92위 지엠엘, 위치: 서울 강남구 언주로164길 38-2」",
+   "reason": "아시아 태평양 100대 커피숍에 오른 한국 카페 13곳 가운데 슬라이드 12번 칸으로 소개한 카페입니다. 지엠엘은 한남동(한남대로27가길 22)에도 매장이 있는데 칸의 도로명 언주로164길 38-2 가 지엠엘 도산(신사동 647-8, 영업 중)과 같습니다. 영업시간과 메뉴는 카카오맵 상세 값입니다."
+  },
+  {
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "order": 13,
+   "name_in_post": "블랙업커피 서면점",
+   "place": {
+    "kakao_place_id": "12807299",
+    "name": "블랙업커피 서면본점",
+    "address": "부산 부산진구 부전동 168-152",
+    "road_address": "부산 부산진구 서전로10번길 41",
+    "latitude": 35.1560639463997,
+    "longitude": 129.059977814734,
+    "category": "음식점 > 카페",
+    "telephone": "051-944-4952",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "해수염",
+      "price": 7000
+     },
+     {
+      "name": "에스프레소",
+      "price": 5300
+     },
+     {
+      "name": "아메리카노",
+      "price": 5300
+     },
+     {
+      "name": "카푸치노",
+      "price": 6000
+     },
+     {
+      "name": "카페라떼",
+      "price": 6300
+     },
+     {
+      "name": "바닐라라떼",
+      "price": 6800
+     },
+     {
+      "name": "콜드브루 캔(네로블렌드)",
+      "price": 5000
+     },
+     {
+      "name": "참메롱티",
+      "price": 6800
+     },
+     {
+      "name": "콜드브루 캔(에티오피아)",
+      "price": 5500
+     },
+     {
+      "name": "딸기라떼",
+      "price": 6800
+     },
+     {
+      "name": "발로나 초콜릿 라떼",
+      "price": 7300
+     },
+     {
+      "name": "베리베리에이드",
+      "price": 7000
+     },
+     {
+      "name": "유기농허브티",
+      "price": 5500
+     },
+     {
+      "name": "유기농 허브티 (캐모마일/블루베리히비스커스)",
+      "price": 5500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/12807299",
+     "menus": "https://place.map.kakao.com/12807299"
+    }
+   },
+   "seen": "slide_06.jpg 「100위 블랙업커피 서면점, 위치: 부산 부산진구 서전로10번길 41」",
+   "reason": "아시아 태평양 100대 커피숍에 오른 한국 카페 13곳 가운데 슬라이드 13번 칸으로 소개한 카페입니다. 카카오의 블랙업커피 서면본점(부전동 168-152)이 칸의 도로명과 같고 영업 중입니다. 영업시간과 메뉴는 카카오맵 상세 값입니다."
+  },
+  {
+   "shortcode": "Dft0RfxoDTF",
+   "media_id": 17318,
+   "order": 36,
+   "name_in_post": "바다횟집(상대동 471-3)",
+   "place": {
+    "kakao_place_id": "294722750",
+    "name": "바다횟집 유성직영점",
+    "address": "대전 유성구 상대동 471-3",
+    "road_address": "대전 유성구 상대동로36번길 7-13",
+    "latitude": 36.3467413637918,
+    "longitude": 127.339323270225,
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "telephone": "042-823-5011",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "바다물회(2인)",
+      "price": 43000
+     },
+     {
+      "name": "산고등어회2인",
+      "price": 54000
+     },
+     {
+      "name": "모듬회(2인)",
+      "price": 46000
+     },
+     {
+      "name": "도미2인",
+      "price": 48000
+     },
+     {
+      "name": "도다리세꼬시2인",
+      "price": 45000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/294722750",
+     "menus": "https://place.map.kakao.com/294722750"
+    }
+   },
+   "seen": "slide_09.jpg 왼쪽 아래 칸 「바다횟집, 오정동 60-15, 상대동 471-3」",
+   "reason": "한 카드가 바다횟집 두 매장의 주소(오정동 60-15, 상대동 471-3)를 함께 적어서, 한 칸이 두 가게를 가리키면 모두 붙인다는 2026-11-11 사용자 결정대로 오정동 매장(지금 연결 35790)에 더해 상대동 471-3 의 바다횟집 유성직영점(294722750, 카카오 도로명 상대동로36번길 7-13, 전화 042-823-5011, 영업 중)을 붙입니다. 2차의 양동시장 「양대산맥」처럼 같은 카드를 칸 두 개(35, 36)로 나눠 적었습니다. 네이버 블로그(2026-10-29, 2026-11-02, 2026-11-08)도 상대동 바다횟집을 방어 맛집으로 적습니다. 영업시간(월~토 17:00~24:00, 일요일 휴무)과 메뉴 5개는 카카오맵 값입니다."
+  },
+  {
+   "shortcode": "DftAygUTwem",
+   "media_id": 17324,
+   "order": 5,
+   "name_in_post": "딸기모찌1호점",
+   "place": {
+    "kakao_place_id": "136854865",
+    "name": "동성로딸기모찌",
+    "address": "대구 중구 봉산동 23-23",
+    "road_address": "대구 중구 동성로3길 21",
+    "latitude": 35.8662827794041,
+    "longitude": 128.597318798224,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": "0503-7153-4816",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "1개",
+      "price": 3500
+     },
+     {
+      "name": "2개",
+      "price": 6800
+     },
+     {
+      "name": "3개",
+      "price": 9900
+     },
+     {
+      "name": "4개",
+      "price": 12800
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/136854865",
+     "menus": "https://place.map.kakao.com/136854865"
+    }
+   },
+   "seen": "캡션 「딸기모찌1호점_모찌 (클럽골목근처)」, 영상 40~42초 간판 「동성로 딸기모찌」(왼쪽 위 「1호점」, 「2014년 부터~」)와 자막 「동성로 딸기모찌1호점」, 42~47초 과일모찌 장면",
+   "reason": "캡션 5번 칸으로 게시물이 소개한 과일모찌 가게인데 연결되지 않았습니다. 카카오의 동성로딸기모찌(제과,베이커리, 동성로3길 21)는 대구에서 한 곳이고, 네이버 지역 검색이 같은 주소를 「동성로딸기모찌 1호점」으로 적으며 블로그 여러 편(2026-08~11)도 1호점 후기라 붙입니다. 영업 중이고, 영업시간과 메뉴는 카카오맵 값이며 메뉴는 카카오맵에 글자로 등록된 개수별 가격(1개 3,500원 등)입니다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "De1IleXzHK1",
+   "media_id": 17240,
+   "list_total": 4,
+   "list": [
+    {
+     "position": 1,
+     "name": "글램탐다오",
+     "link_id": 35533,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "오아시스520",
+     "link_id": 35534,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "태안물결카라반",
+     "link_id": null,
+     "add_kakao_id": "1676129500",
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "네츄럴밸리",
+     "link_id": 35535,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DfTdqLuHxAM",
+   "media_id": 17238,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "맥코이 서울숲",
+     "link_id": 35530,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "산호",
+     "link_id": 35531,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "필담",
+     "link_id": 35532,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "앤트러사이트 연희점",
+     "link_id": null,
+     "add_kakao_id": "445165609",
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "이파리서재",
+     "link_id": null,
+     "add_kakao_id": "62541073",
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DfcA8ZEk3Gs",
+   "media_id": 17283,
+   "list_total": 11,
+   "list": [
+    {
+     "position": 1,
+     "name": "고영주택",
+     "link_id": 35694,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "소굴속",
+     "link_id": 35695,
+     "add_kakao_id": null,
+     "note": "카카오 이름 소굴속 김포장기, 장기역에서 약 130m"
+    },
+    {
+     "position": 3,
+     "name": "원장커피",
+     "link_id": 35696,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "일층 groundfloor",
+     "link_id": 35697,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "세뚜와 디저트카페",
+     "link_id": null,
+     "add_kakao_id": "1886705461",
+     "note": "연결 없음, 카카오 쎄뚜와를 붙임"
+    },
+    {
+     "position": 6,
+     "name": "대명다방",
+     "link_id": 35698,
+     "add_kakao_id": null,
+     "note": "붙은 경북 칠곡 대명다방을 김포 대명다방(카카오 1837925504)으로 바꿈"
+    },
+    {
+     "position": 7,
+     "name": "리스터프",
+     "link_id": 35699,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "카페풍무",
+     "link_id": 35700,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "카페바운티",
+     "link_id": 35701,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "아날로그가든",
+     "link_id": 35702,
+     "add_kakao_id": null,
+     "note": "김포 장기동 매장(서울 서교동 매장 아님)"
+    },
+    {
+     "position": 11,
+     "name": "그린케이브",
+     "link_id": 35703,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "Dfi-uRNGiGI",
+   "media_id": 17267,
+   "list_total": 13,
+   "list": [
+    {
+     "position": 1,
+     "name": "롱드메이",
+     "link_id": 35645,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "명지치킨",
+     "link_id": 35646,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "산으로간고등어",
+     "link_id": 35647,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "고기리막국수",
+     "link_id": 35648,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "갑짬뽕",
+     "link_id": 35649,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "낭만브레드",
+     "link_id": 35650,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "농가의하루",
+     "link_id": 35651,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "다원맛집",
+     "link_id": 35652,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "미가훠궈",
+     "link_id": 35653,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "연탄순대국밥",
+     "link_id": 35654,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "예하랑",
+     "link_id": 35655,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "중앙시장5일장만두",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "카카오와 네이버에 없는 5일장 노점이라 비워 두고 용인중앙시장을 붙일지 사용자에게 물음(adds 참고)"
+    },
+    {
+     "position": 13,
+     "name": "바겟뜰",
+     "link_id": 35656,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "Dfr7jtGE6sN",
+   "media_id": 17312,
+   "list_total": 13,
+   "list": [
+    {
+     "position": 1,
+     "name": "모모스커피 본점",
+     "link_id": 35737,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "카테고릭",
+     "link_id": null,
+     "add_kakao_id": "731642099",
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "호커스포커스 로스터스",
+     "link_id": null,
+     "add_kakao_id": "676220347",
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "루리커피",
+     "link_id": null,
+     "add_kakao_id": "1017077495",
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "언페이지",
+     "link_id": null,
+     "add_kakao_id": "1256239067",
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "빈브라더스 커피하우스 서울",
+     "link_id": null,
+     "add_kakao_id": "739935283",
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "브루잉 세레모니",
+     "link_id": null,
+     "add_kakao_id": "804984272",
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "헤베커피",
+     "link_id": null,
+     "add_kakao_id": "2102801120",
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "히떼 로스터리",
+     "link_id": null,
+     "add_kakao_id": "747353131",
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "커피플레이스",
+     "link_id": null,
+     "add_kakao_id": "13101482",
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "커피파인더",
+     "link_id": null,
+     "add_kakao_id": "1505002027",
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "지엠엘",
+     "link_id": null,
+     "add_kakao_id": "325284241",
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "블랙업커피 서면점",
+     "link_id": null,
+     "add_kakao_id": "12807299",
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "Dft0RfxoDTF",
+   "media_id": 17318,
+   "list_total": 65,
+   "list": [
+    {
+     "position": 1,
+     "name": "일번지해물식당",
+     "link_id": 35756,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "동해횟집",
+     "link_id": 35757,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "허심탄회",
+     "link_id": 35758,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "막내회집",
+     "link_id": 35759,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "완도회포차",
+     "link_id": 35760,
+     "add_kakao_id": null,
+     "note": "붙은 광주 완도회포차는 다른 도시의 다른 가게라 연결을 뺌(칸의 종로5가 완도회수산은 카카오에 없음)"
+    },
+    {
+     "position": 6,
+     "name": "포항막회집",
+     "link_id": 35761,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "푸른바다횟집",
+     "link_id": 35762,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "보문수산",
+     "link_id": 35763,
+     "add_kakao_id": null,
+     "note": "붙은 신설동 도남수산은 다른 가게라 연결을 뺌(칸의 보문동 보문수산은 카카오에 없음)"
+    },
+    {
+     "position": 9,
+     "name": "대정쌍둥이식당",
+     "link_id": 35764,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "만배회센터",
+     "link_id": 35765,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "삼바리회센타",
+     "link_id": 35766,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "어상횟집",
+     "link_id": 35767,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "한라회센타",
+     "link_id": 35768,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "황금물고기",
+     "link_id": 35769,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "신토불이수산",
+     "link_id": 35770,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "항구식당",
+     "link_id": 35771,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "삼천포횟집",
+     "link_id": 35772,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "우리포차",
+     "link_id": 35773,
+     "add_kakao_id": null,
+     "note": "지점 단서 없음, 같은 도시 매장(같은 길의 본점과 2호점 가운데 2호점이 붙음)이라 그대로 둠"
+    },
+    {
+     "position": 19,
+     "name": "석이네횟집",
+     "link_id": 35774,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "회뜨락",
+     "link_id": 35775,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "도심속바다",
+     "link_id": 35776,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "영도다리횟집",
+     "link_id": 35777,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 23,
+     "name": "럭키상회",
+     "link_id": 35778,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "청춘횟집",
+     "link_id": 35779,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 25,
+     "name": "지혜수산",
+     "link_id": 35780,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 26,
+     "name": "착한막회",
+     "link_id": 35781,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 27,
+     "name": "돼지네회포장마차",
+     "link_id": 35782,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 28,
+     "name": "동춘횟집",
+     "link_id": 35783,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 29,
+     "name": "지민이네",
+     "link_id": 35784,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 30,
+     "name": "선희네 횟집",
+     "link_id": 35785,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 31,
+     "name": "윤이네수산",
+     "link_id": 35786,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 32,
+     "name": "평화수산",
+     "link_id": 35787,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 33,
+     "name": "다이아몬드횟집",
+     "link_id": 35788,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 34,
+     "name": "형제횟집",
+     "link_id": 35789,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 35,
+     "name": "바다횟집",
+     "link_id": 35790,
+     "add_kakao_id": null,
+     "note": "카드의 첫 주소 오정동 60-15 매장(지금 연결)"
+    },
+    {
+     "position": 36,
+     "name": "바다횟집",
+     "link_id": null,
+     "add_kakao_id": "294722750",
+     "note": "같은 카드의 둘째 주소 상대동 471-3 매장(바다횟집 유성직영점), 2026-11-11 사용자 결정대로 함께 붙임"
+    },
+    {
+     "position": 37,
+     "name": "중부회수산",
+     "link_id": 35791,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 38,
+     "name": "득량만횟집",
+     "link_id": 35792,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 39,
+     "name": "황금회포차",
+     "link_id": 35793,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 40,
+     "name": "해녀촌",
+     "link_id": 35794,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 41,
+     "name": "여수회수산",
+     "link_id": 35795,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 42,
+     "name": "생선집",
+     "link_id": 35796,
+     "add_kakao_id": null,
+     "note": "다산돼지와낙지 본점을 생선집(카카오 803961142)으로 바꿈"
+    },
+    {
+     "position": 43,
+     "name": "탐라수산",
+     "link_id": 35797,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 44,
+     "name": "다가수산",
+     "link_id": 35798,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 45,
+     "name": "어민횟집",
+     "link_id": 35799,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 46,
+     "name": "동인회식당",
+     "link_id": 35800,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 47,
+     "name": "어랑회랑",
+     "link_id": 35801,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 48,
+     "name": "동해횟집",
+     "link_id": 35802,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 49,
+     "name": "방어진 참가자미",
+     "link_id": 35803,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 50,
+     "name": "해신",
+     "link_id": 35804,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 51,
+     "name": "중부수산",
+     "link_id": 35805,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 52,
+     "name": "착한횟집",
+     "link_id": 35806,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 53,
+     "name": "회사랑",
+     "link_id": 35807,
+     "add_kakao_id": null,
+     "note": "붙은 세종항공(직업전문교육)은 게시물의 가게가 아니라 연결을 뺌(칸의 아름동 회사랑은 카카오에 없음)"
+    },
+    {
+     "position": 54,
+     "name": "바다회수산",
+     "link_id": 35808,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 55,
+     "name": "바다횟집",
+     "link_id": 35809,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 56,
+     "name": "남도수산",
+     "link_id": 35810,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 57,
+     "name": "심쿵회수산",
+     "link_id": 35811,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 58,
+     "name": "산호초활어회스시",
+     "link_id": 35812,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 59,
+     "name": "우리바다수산",
+     "link_id": 35813,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 60,
+     "name": "남해수산",
+     "link_id": 35814,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 61,
+     "name": "회바다",
+     "link_id": 35815,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 62,
+     "name": "어촌별미",
+     "link_id": 35816,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 63,
+     "name": "회사랑",
+     "link_id": 35817,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 64,
+     "name": "황금어장",
+     "link_id": 35818,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 65,
+     "name": "현대수산",
+     "link_id": 35819,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DftAygUTwem",
+   "media_id": 17324,
+   "list_total": 15,
+   "list": [
+    {
+     "position": 1,
+     "name": "유이쯔",
+     "link_id": 35821,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "초가식당",
+     "link_id": 35822,
+     "add_kakao_id": null,
+     "note": "붙은 강릉 초가집을 초가식당(10838945)으로 바꿈"
+    },
+    {
+     "position": 3,
+     "name": "멘야큐",
+     "link_id": 35823,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "뚱이",
+     "link_id": 35824,
+     "add_kakao_id": null,
+     "note": "붙은 수원 뚱이김밥을 뚱2(27502951)로 바꿈"
+    },
+    {
+     "position": 5,
+     "name": "딸기모찌1호점",
+     "link_id": null,
+     "add_kakao_id": "136854865",
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "키비",
+     "link_id": 35825,
+     "add_kakao_id": null,
+     "note": "붙은 하남 키비(건설, 건축)를 키비 핫도그 동성로점(81657175)으로 바꿈"
+    },
+    {
+     "position": 7,
+     "name": "전원돈까스",
+     "link_id": 35826,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "미진분식",
+     "link_id": 35827,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "원주통닭",
+     "link_id": 35828,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "도마29",
+     "link_id": 35829,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "소원반점",
+     "link_id": 35830,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "멘야라츠",
+     "link_id": 35831,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "웰크레페",
+     "link_id": 35832,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "영생덕",
+     "link_id": 35833,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "더기커피",
+     "link_id": 35834,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}

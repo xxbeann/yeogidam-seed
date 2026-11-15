@@ -2088,6 +2088,584 @@
      "price": 5000
     }
    ]
+  },
+  {
+   "kakao_place_id": "2066972976",
+   "name": "수풀사이",
+   "category": "음식점 > 카페",
+   "road_address": "경기 남양주시 화도읍 수레로 1105-19",
+   "address": "경기 남양주시 화도읍 차산리 80",
+   "latitude": 37.63667092376149,
+   "longitude": 127.30235611673172,
+   "telephone": "070-4224-4842",
+   "source_address": null,
+   "thumbnail_file": "media/DRyD9taEvGr/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "달콤하고바삭한고구마튀김",
+     "price": 8000
+    },
+    {
+     "name": "버팔로윙",
+     "price": 8500
+    },
+    {
+     "name": "수제티라미수",
+     "price": 6500
+    },
+    {
+     "name": "번트치즈케이크",
+     "price": 6500
+    },
+    {
+     "name": "카모마일티",
+     "price": 5500
+    },
+    {
+     "name": "아메리카노",
+     "price": 4000
+    },
+    {
+     "name": "레모니카노",
+     "price": 5500
+    },
+    {
+     "name": "카페모카",
+     "price": 5000
+    },
+    {
+     "name": "바닐라라떼",
+     "price": 5500
+    },
+    {
+     "name": "그린티라떼",
+     "price": 4500
+    },
+    {
+     "name": "초코라떼",
+     "price": 4500
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "911073002",
+   "name": "중국소흘",
+   "category": "음식점 > 중식 > 중국요리",
+   "road_address": "서울 은평구 통일로80길 10",
+   "address": "서울 은평구 불광동 311-12",
+   "latitude": 37.619940740968,
+   "longitude": 126.921831655936,
+   "telephone": "070-7314-2333",
+   "source_address": "서울 은평구 통일로80길 10 지층",
+   "thumbnail_file": "media/DfjAArdkymz/slide_00.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
+   "menus": [
+    {
+     "name": "즈란소고기",
+     "price": 22000
+    },
+    {
+     "name": "매운바지락",
+     "price": 20000
+    },
+    {
+     "name": "건두부무침",
+     "price": 15000
+    },
+    {
+     "name": "마라탕",
+     "price": 15000
+    },
+    {
+     "name": "훈둔",
+     "price": 13000
+    },
+    {
+     "name": "고추소고기",
+     "price": 19000
+    },
+    {
+     "name": "가지튀김",
+     "price": 17000
+    },
+    {
+     "name": "향라지콸",
+     "price": 19000
+    },
+    {
+     "name": "마라닭날개",
+     "price": 22000
+    },
+    {
+     "name": "샐러리고기볶음",
+     "price": 18000
+    },
+    {
+     "name": "롱샤웨이",
+     "price": 35000
+    },
+    {
+     "name": "감자볶음",
+     "price": 15000
+    },
+    {
+     "name": "지삼선",
+     "price": 18000
+    },
+    {
+     "name": "건두부볶음",
+     "price": 17000
+    },
+    {
+     "name": "백김치당면",
+     "price": 17000
+    },
+    {
+     "name": "유상유슬",
+     "price": 20000
+    },
+    {
+     "name": "곱창볶음",
+     "price": 19000
+    },
+    {
+     "name": "류로우똰",
+     "price": 20000
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1841825924",
+   "name": "본정방배 케이크&초콜릿",
+   "category": "음식점",
+   "road_address": "서울 서초구 방배로39길 46",
+   "address": "서울 서초구 방배동 769-20",
+   "latitude": 37.49419564384214,
+   "longitude": 126.98658860898502,
+   "telephone": null,
+   "source_address": "서울 서초구 방배로39길 46 1층",
+   "thumbnail_file": "media/DfBCF9cErIp/slide_00.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
+   "menus": [
+    {
+     "name": "초코 마숑 케이크",
+     "price": null
+    },
+    {
+     "name": "홍삼 초콜릿",
+     "price": null
+    },
+    {
+     "name": "인삼 초콜릿 (정과)",
+     "price": null
+    },
+    {
+     "name": "본정 코코넛쿠키",
+     "price": 1700
+    },
+    {
+     "name": "본정 오렌지초코쿠키",
+     "price": 2300
+    },
+    {
+     "name": "본정 브라우니칩 (100g)",
+     "price": 4900
+    },
+    {
+     "name": "본정초코칩 코코넛쿠키 (원통)",
+     "price": 5500
+    },
+    {
+     "name": "본정초코칩 초코쿠키 (원통)",
+     "price": 5500
+    },
+    {
+     "name": "본정 크랜베리쿠키 (4ea)",
+     "price": 5500
+    },
+    {
+     "name": "본정 오레오쿠키 (4ea)",
+     "price": 5500
+    },
+    {
+     "name": "밀크아몬드초코볼(70g)",
+     "price": 5500
+    },
+    {
+     "name": "그릭요거트크랜베리(70g)",
+     "price": 5500
+    },
+    {
+     "name": "다크아몬드초코볼(70g)",
+     "price": 5500
+    },
+    {
+     "name": "본정 밀크아몬드 판초콜릿 (90g)",
+     "price": 7900
+    },
+    {
+     "name": "본정 대추 판초콜릿 (90g)",
+     "price": 7900
+    },
+    {
+     "name": "본정 다크헤이즐넛 판초콜릿 (90g)",
+     "price": 7900
+    },
+    {
+     "name": "본정 메밀 판초콜릿 (90g)",
+     "price": 7900
+    },
+    {
+     "name": "본정 솔트 판초콜릿 (90g)",
+     "price": 7900
+    },
+    {
+     "name": "본정 화이트 판초콜릿 (90g)",
+     "price": 7900
+    },
+    {
+     "name": "조각케익 1개 + 아메리카노 1잔 세트",
+     "price": 9000
+    },
+    {
+     "name": "아메리카노",
+     "price": 4500
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1733612467",
+   "name": "이치서울",
+   "category": "음식점 > 카페",
+   "road_address": "서울 강남구 강남대로158길 21",
+   "address": "서울 강남구 신사동 508-6",
+   "latitude": 37.5192713948835,
+   "longitude": 127.020528781432,
+   "telephone": null,
+   "source_address": null,
+   "thumbnail_file": "media/DfqbkKfC3uX/0.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "에스프레소",
+     "price": 5500
+    },
+    {
+     "name": "아메리카노",
+     "price": 5500
+    },
+    {
+     "name": "카페 라떼",
+     "price": 6500
+    },
+    {
+     "name": "플랫 화이트",
+     "price": 6000
+    },
+    {
+     "name": "카푸치노",
+     "price": 6500
+    },
+    {
+     "name": "바닐라 라떼",
+     "price": 7000
+    },
+    {
+     "name": "율무 크림 라떼",
+     "price": 7000
+    },
+    {
+     "name": "참외 라떼",
+     "price": 7000
+    },
+    {
+     "name": "바질 참외 라떼",
+     "price": 7500
+    },
+    {
+     "name": "호두 율무 라떼",
+     "price": 7000
+    },
+    {
+     "name": "망고 자스민 라떼",
+     "price": 7000
+    },
+    {
+     "name": "바질 키위 라떼",
+     "price": 7500
+    },
+    {
+     "name": "참외 에이드",
+     "price": 7000
+    },
+    {
+     "name": "바질 참외 에이드",
+     "price": 7500
+    },
+    {
+     "name": "망고 자스민 에이드",
+     "price": 7000
+    },
+    {
+     "name": "바질 키위 에이드",
+     "price": 7500
+    },
+    {
+     "name": "라벤더 배 아이스티",
+     "price": 7000
+    },
+    {
+     "name": "수박 주스",
+     "price": 7500
+    }
+   ]
   }
  ],
  "reels": [
@@ -2980,6 +3558,74 @@
    "rds_media_id": 17199,
    "group": "B_spring",
    "round": "2026-11-13"
+  },
+  {
+   "shortcode": "DRyD9taEvGr",
+   "canonical_url": "https://www.instagram.com/reel/DRyD9taEvGr/",
+   "author_username": "supulsai.official",
+   "description": "가장 설레는 달, 12월의 시작을 알리는 반짝이는 트리 앞에서 찰칵 📸\n따뜻한 커피 한 잔과 함께 연말 분위기 충전하세요!",
+   "thumbnail_file": "media/DRyD9taEvGr/cover.jpg",
+   "kakao_place_ids": [
+    "2066972976"
+   ],
+   "taken_at": 1764723968,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17252,
+   "group": "B_spring",
+   "round": "2026-11-15"
+  },
+  {
+   "shortcode": "DfjAArdkymz",
+   "canonical_url": "https://www.instagram.com/p/DfjAArdkymz/",
+   "author_username": "azossii",
+   "description": "서울시 은평구 불광동 #중국소흘\n📌 서울 은평구 통일로80길 10 지층 (연신내역)\n\n+ 중국분들이 하시는,,, 은평구,,, 중식,,,\n근본집 입니다,,, 짜장 짬뽕 없이,,, 대륙,,,\n본토 스타일,,, 즐길 수 있읍니다,,,\n\n- 지하에 있는데,,, 늘 붐벼서,,, 소리가 울려서,,,\n꽤 정신 없기는 합니다,,, 화장실도 약간,,,\n노포라서 감안하십시오,,, 가성비&맛은 확실,,,\n\n토계볶 1.6만원 어향가지 2만원 지삼선 1.8만원\n볶음밥 8천원 마파두부/훈둔 1.3만원 \n\n🚻 화장실,,, 1층 올라가서,,, 옆건물에,,,\n남녀공용으로 있읍니다,,, 칸막이는 나름,,,\n\n행복은,,, 어디에나 있는 것,,,^^*~,,,\n#아조씨_서울_연신내역\n#아조씨_서울_불광역",
+   "thumbnail_file": "media/DfjAArdkymz/slide_00.jpg",
+   "kakao_place_ids": [
+    "911073002"
+   ],
+   "taken_at": 1794283285,
+   "media_type": 8,
+   "app_failure_reason": "CONTENT_UNAVAILABLE",
+   "unresolved_places": [],
+   "rds_media_id": 17276,
+   "group": "B_spring",
+   "round": "2026-11-15"
+  },
+  {
+   "shortcode": "DfBCF9cErIp",
+   "canonical_url": "https://www.instagram.com/p/DfBCF9cErIp/",
+   "author_username": "choco.log_official",
+   "description": "🍫 서울로 온 초코 케이크 맛집, 본정\n\n청주에서는 이미 유명하다고?\n초코마숑으로 알려진 본정이 서울 방배로!\n\n🍰 초코 마숑 케이크\n부드러운 크림과 폭신한 초코 시트가 어우러진 본정 대표 케이크\n\n🍫 홍삼 초콜릿\n엄선된 국산 홍삼분말과 진한 다크 초콜릿의 만남\n\n🍫 인삼 초콜릿 (정과)\n쫀득한 국내산 인삼 정과와 달콤한 초콜릿의 조합\n\n수제 쿠키부터 틴케이스 초콜릿, 판초콜릿까지!\n시그니처 초코마숑은 물론 롤케이크와 조각·홀케이크도 만날 수 있어요.\n\n따뜻한 조명과 우드 톤이 어우러진 공간에서\n케이크와 초콜릿을 다양하게 즐겨보세요.\n\n📍 본정 방배 케이크&초콜릿\n서울 서초구 방배로39길 46 1층\n\n🕐 월–토 10:00–20:30\n\n#본정방배 #방배카페 #방배동카페 #이수역카페 #초콜릿카페",
+   "thumbnail_file": "media/DfBCF9cErIp/slide_00.jpg",
+   "kakao_place_ids": [
+    "1841825924"
+   ],
+   "taken_at": 1793143501,
+   "media_type": 8,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17299,
+   "group": "B_spring",
+   "round": "2026-11-15"
+  },
+  {
+   "shortcode": "DfqbkKfC3uX",
+   "canonical_url": "https://www.instagram.com/p/DfqbkKfC3uX/",
+   "author_username": "ichi_seoul",
+   "description": "< 신메뉴 : 쫀득 초코 쿠키 파이 >\n\n진한 초콜릿의 풍미를 가득 담은 쫀득 쿠키 파이를 선보입니다.\n\n두툼한 르뱅 쿠키 속에 쫀득한 마시멜로와 진하고 꾸덕한 초콜릿 필링을 채우고, 그 위에 초코 청크 등 다양한 토핑을 더해 완성했습니다.\n\n겉은 바삭하고 속은 쫀득하면서도 묵직한 식감이 특징입니다. 한 입 베어 물면 부드럽게 늘어나는 마시멜로와 꾸덕한 초콜릿 필링이 어우러져 진한 달콤함을 느낄 수 있습니다.\n\n초콜릿 특유의 깊고 진한 풍미와 다채로운 식감을 함께 즐길 수 있는 디저트입니다.",
+   "thumbnail_file": "media/DfqbkKfC3uX/0.jpg",
+   "kakao_place_ids": [
+    "1733612467"
+   ],
+   "taken_at": 1794532631,
+   "media_type": 1,
+   "app_failure_reason": "PLACE_NOT_EXTRACTED",
+   "unresolved_places": [],
+   "rds_media_id": 17322,
+   "group": "B_spring",
+   "round": "2026-11-15"
   }
  ]
 }

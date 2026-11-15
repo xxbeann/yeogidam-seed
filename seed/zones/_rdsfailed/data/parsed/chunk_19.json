@@ -1,0 +1,229 @@
+[
+ {
+  "code": "DfovOsHSDL-",
+  "handle": "z_msu_n",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "캡션이 「도서관 찐따자리 내꼬」 한 줄뿐이라 도서관 자리를 말하는 영상이라는 것만 알 수 있고 상호와 주소와 지역 이름이 없으며, 해시태그와 위치 태그와 계정 태그와 공동 작성자도 없어서, 영상 화면의 간판, 자막, 워터마크에 도서관 이름과 지역이 나오는지 봐야 함(게시 계정 z_msu_n 이 도서관이나 가게 계정인지 캡션만으로 알 수 없어 이름으로 쓰지 않았고, 이름이 보이는 도서관이 없거나 일상 영상이면 relevant false)",
+  "skip_reason": null
+ },
+ {
+  "code": "DdbmE0nMU30",
+  "handle": "almaskoof_",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "캡션이 비어 있어서 영상 화면 말고는 단서가 없고, 위치 태그와 계정 태그와 공동 작성자도 없어서, 영상 화면의 간판, 자막, 워터마크에 가게 이름과 지역이 나오는지, 어느 나라 영상인지 봐야 함(게시 계정 almaskoof_ 가 가게 계정인지 캡션만으로 알 수 없어 이름으로 쓰지 않았고, 해외 영상이거나 장소 글자가 없으면 relevant false)",
+  "skip_reason": null
+ },
+ {
+  "code": "DRyD9taEvGr",
+  "handle": "supulsai.official",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "수풀사이",
+    "search_name": "수풀사이",
+    "address_raw": null,
+    "hint": "남양주 화도",
+    "order": 0,
+    "from": "location_tag",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DdqxuLisqkQ",
+  "handle": "chef_tahaa",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "캡션이 비어 있어서 영상 화면 말고는 단서가 없고, 위치 태그와 계정 태그와 공동 작성자도 없어서, 영상 화면의 간판, 자막, 워터마크에 가게 이름과 지역이 나오는지, 어느 나라 영상인지 봐야 함(게시 계정 chef_tahaa 가 가게 계정인지 개인 계정인지 캡션만으로 알 수 없어 이름으로 쓰지 않았고, 해외 영상이거나 장소 글자가 없으면 relevant false)",
+  "skip_reason": null
+ },
+ {
+  "code": "DfjAArdkymz",
+  "handle": "azossii",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "중국소흘",
+    "search_name": "중국소흘",
+    "address_raw": "서울 은평구 통일로80길 10 지층",
+    "hint": "서울 은평구 불광동 연신내역",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "토계볶",
+      "price": 16000
+     },
+     {
+      "name": "어향가지",
+      "price": 20000
+     },
+     {
+      "name": "지삼선",
+      "price": 18000
+     },
+     {
+      "name": "볶음밥",
+      "price": 8000
+     },
+     {
+      "name": "마파두부",
+      "price": 13000
+     },
+     {
+      "name": "훈둔",
+      "price": 13000
+     }
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DfBCF9cErIp",
+  "handle": "choco.log_official",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "본정 방배 케이크&초콜릿",
+    "search_name": "본정 방배",
+    "address_raw": "서울 서초구 방배로39길 46 1층",
+    "hint": "서울 서초구 방배동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "초코 마숑 케이크",
+      "price": null
+     },
+     {
+      "name": "홍삼 초콜릿",
+      "price": null
+     },
+     {
+      "name": "인삼 초콜릿 (정과)",
+      "price": null
+     }
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DfqbkKfC3uX",
+  "handle": "ichi_seoul",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "이치서울",
+    "search_name": "이치서울",
+    "address_raw": null,
+    "hint": "서울",
+    "order": 0,
+    "from": "location_tag",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "쫀득 초코 쿠키 파이",
+      "price": null
+     }
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DfSAmOePfQL",
+  "handle": "salvationupf",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "클래식 곡 세 개를 추천하는 음악 글이고 소개한 장소가 없음(캡션이 곡 목록과 해시태그만 적었고 가게나 공연장 이름과 주소가 없으며, 위치 태그와 계정 태그도 없음)"
+ },
+ {
+  "code": "DfmBHzwI6v0",
+  "handle": "fashionb1ble",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "에디터가 자주 찾아보는 유튜브 채널 다섯 곳을 모은 글이고 찾아가라고 소개한 장소가 없음(캡션이 채널 이름과 운영자 계정 이름만 적었고, 위치 태그는 시 단위 「서울」이며, 계정 태그 다섯 개는 모두 채널 운영자의 개인 계정이라 가게나 시설이 아님)"
+ }
+]
