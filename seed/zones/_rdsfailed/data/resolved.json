@@ -11728,5 +11728,143 @@
     }
    ]
   }
+ ],
+ "DfoxYaMGU8v": [
+  {
+   "order": 0,
+   "name_as_written": "사카바료",
+   "search_name": "사카바료",
+   "address_raw": "전남광주 동구 동명로26번길 34 2f",
+   "hint": "광주 동구 동명동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.1506557507998,
+     "lng": 126.927385200118
+    }
+   ],
+   "region_strong": [
+    "동구",
+    "광주"
+   ],
+   "region_soft": [
+    "전남광주",
+    "동명동"
+   ],
+   "picked": {
+    "kakao_place_id": "1364231789",
+    "name": "사카바 료",
+    "category": "음식점 > 일식",
+    "road_address": "전남광주통합특별시 동구 동명로26번길 34",
+    "address": "동명동 154-157",
+    "latitude": 35.15065448828202,
+    "longitude": 126.92738410379255,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1364231789",
+     "name": "사카바 료",
+     "category": "음식점 > 일식",
+     "road_address": "전남광주통합특별시 동구 동명로26번길 34",
+     "address": "동명동 154-157",
+     "latitude": 35.15065448828202,
+     "longitude": 126.92738410379255,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
+ ],
+ "DeydFTXgOMv": [
+  {
+   "order": 0,
+   "name_as_written": "감자당",
+   "search_name": "감자당",
+   "address_raw": "대전 중구 대종로452번길 30 1층 101호",
+   "hint": "대전 중구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "medium",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 36.3256434647328,
+     "lng": 127.429610714352
+    }
+   ],
+   "region_strong": [
+    "대전",
+    "중구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1387898116",
+    "name": "감자당",
+    "category": "음식점 > 한식",
+    "road_address": "대전 중구 대종로452번길 30",
+    "address": "대흥동 121-1",
+    "latitude": 36.325643641787096,
+    "longitude": 127.42961160627148,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1387898116",
+     "name": "감자당",
+     "category": "음식점 > 한식",
+     "road_address": "대전 중구 대종로452번길 30",
+     "address": "대흥동 121-1",
+     "latitude": 36.325643641787096,
+     "longitude": 127.42961160627148,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "277480706",
+     "name": "감자당",
+     "category": "음식점 > 술집 > 칵테일바",
+     "road_address": "경북 영덕군 영덕읍 덕곡길 124-1",
+     "address": "경북 영덕군 영덕읍 남석리 225-1",
+     "latitude": 36.4129230021262,
+     "longitude": 129.366126919806,
+     "telephone": "010-4098-1464",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 173655
+     }
+    }
+   ]
+  }
  ]
 }

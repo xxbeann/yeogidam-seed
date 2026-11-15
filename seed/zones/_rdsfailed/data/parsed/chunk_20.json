@@ -1,0 +1,139 @@
+[
+ {
+  "code": "DfoxYaMGU8v",
+  "handle": "062mag",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "사카바료",
+    "search_name": "사카바료",
+    "address_raw": "전남광주 동구 동명로26번길 34 2f",
+    "hint": "광주 동구 동명동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "참마도",
+      "price": null
+     },
+     {
+      "name": "안키모 브륄레",
+      "price": null
+     },
+     {
+      "name": "세비체",
+      "price": null
+     }
+    ],
+    "opening_hours_text": "18:00~21:00"
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DeydFTXgOMv",
+  "handle": "bogumi.daejeon",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "감자당",
+    "search_name": "감자당",
+    "address_raw": "대전 중구 대종로452번길 30 1층 101호",
+    "hint": "대전 중구",
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "쫀득감자당",
+      "price": 3300
+     },
+     {
+      "name": "만두품은 옹볶이",
+      "price": 5300
+     },
+     {
+      "name": "감자치킨 후라이드",
+      "price": 21900
+     },
+     {
+      "name": "감자치킨 양념",
+      "price": 22500
+     }
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ }
+]
