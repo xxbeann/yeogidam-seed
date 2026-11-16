@@ -226,6 +226,7 @@ python3 run_sql.py --env prod --cnf <접속 파일> sql/30_verify.sql           
   - relink_linkaudit_20261116: 남대문 목록 DfhKwQozSpy(17353)의 남대문명물호떡을 남대문야채호떡(17264741, 새 장소 18884)으로, 남대문시장 이화꽃집을 대도꽃도매상가(24373621, 새 장소 18885)로, 창원 Dec-xLFhM65(17380)의 착한식육식당 숫불구이집 복계천점을 대흥식육식당(405466089, 새 장소 18886)으로 바꿨다. 강진과 해남 다원 목록 DftiCudD6cP(17348)의 빠진 두 칸에는 강진월출산다원(11494889, 새 장소 18887)과 모먼트해남(1136094843, 새 장소 18888)을 칸 순서대로 붙였다. media_places는 delete 5, insert 7, update 3, 보관은 update 3, insert 2, 공유 연결은 insert 2이고, 넣은 뒤 확인 표(wrong_links_left, adds_out_of_order, add_links_missing)는 모두 0이며 실패가 된 게시물은 없다. 닛코 가니유 칸에 붙은 Google 장소 Kita Onsen(연결 36045)은 옳은 장소도 해외라 그대로 두었다.
   - batch 35: 장소 44곳에 영업시간 44와 메뉴 35를 채웠다.
   - 넣은 뒤 12:21:59 UTC에 다시 읽은 운영 실패 게시물은 87, 실패 공유는 155이고, 실패 게시물 목록은 seed `rds_failed.tsv` 87개와 같다. 새 기준 시각(2026-11-16 09:54:17.362100, seed 000d294) 뒤 공유 10건 가운데 실패는 0이고, batch 10 경우도 0이다. 운영 전체에 영업시간이 있는 장소는 3,269곳, 메뉴가 있는 장소는 2,818곳이다. 다음 연결 감사 기준은 media_places.id 36074(`work/link_audit_1116/checkpoint.json`)이고, 새 장소 233곳 목록은 `work/link_audit_1116/new_places_20261116.tsv`다. 다음 영업시간과 메뉴 대상은 id 18624 뒤 앱 장소(12:22 UTC 기준 18625~18627의 3곳)다.
+  - 같은 날 12:28 UTC 정콩 지시(「지워 ㄱㄱ」)로 data-migration이 ssh로 덤프 둘을 지워서 서버 `~/yeogidam-migration`에는 `my.cnf`만 남았다. 정콩 확인(「고쳐라」)을 받아 노션 Data Cleansing 6절 표에 batch 34, 35 줄을 더하고, 5절(인용 87, 기준 시각 11/16 18:54 KST, 쿼리 코드)과 SQL 런북 2절 숫자를 87로 고쳤다.
 - `40_rollback.sql`은 `25_convert_failed.sql`이 바꾼 행과 이 실행이 넣은 보관과 연결을 되돌린다. `20_apply.sql`이 같은 실행에서 바꾼 C 묶음 게시물과 공유의 상태, 게시물의 장소는 되돌리지 않으므로 실행 전 덤프로 돌린다(batch 7, 8과 같다).
 
 ## 2026-10-17 결정 7 사진 보충
