@@ -1,0 +1,577 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-16T20:08:35+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 38개에 앱이 붙인 장소 연결 92건 감사(2026-11-16 10:33:47 UTC 조회, media_places.id 35850~36074 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이 대부분이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "items 에는 앱이 카카오 대신 Google 장소로 붙였는데 틀린 연결도 KAKAO 연결과 같은 꼴로 들어 있고, map_provider 칸으로 가르며 Google 연결에는 external_place_id 와 country_code 를 더했다. data-migration 도구가 잘못 붙은 장소를 places.id 로 찾아 Google 장소도 바꾸거나 뺄 수 있고, 옳은 장소로는 카카오 장소만 넣는다(2026-11-15 data-migration 부탁).",
+  "overseas_only 는 옳은 장소가 해외라 Google 에만 있어서 도구로 넣을 수 없는 연결이고, 바꾸지 않고 목록으로만 넘긴다."
+ ],
+ "items": [
+  {
+   "link_id": 36022,
+   "wrong_place_id": 18581,
+   "shortcode": "DfhKwQozSpy",
+   "media_id": 17353,
+   "wrong_place_name": "남대문명물호떡",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "17264741",
+    "name": "남대문야채호떡",
+    "address": "서울 중구 남대문로4가 18-1",
+    "road_address": "서울 중구 남대문로 12",
+    "latitude": 37.56066112254012,
+    "longitude": 126.97723359277862,
+    "category": "음식점 > 분식",
+    "telephone": "010-8247-4868",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "야채호떡",
+      "price": 2500
+     },
+     {
+      "name": "꿀(씨앗)호떡",
+      "price": 2500
+     },
+     {
+      "name": "팥호떡",
+      "price": 2500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/17264741",
+     "menus": "https://place.map.kakao.com/17264741"
+    }
+   },
+   "already_linked": null,
+   "reason": "영상이 2번 칸으로 보여 준 노점은 단말기 스티커의 전화 010-8247-4868 이 카카오의 남대문야채호떡(17264741, 남대문로 12, 남대문로4가 18-1)과 같고, 간판의 야채호떡, 꿀씨앗호떡, 팥호떡 각 2,500원이 카카오 메뉴와 같으며, 콩코드커피(남대문로 6)에서 주문하고 바로 옆 줄로 간다는 자막과도 위치가 맞습니다. 붙은 남대문명물호떡(남대문시장길 14, 전화 010-3343-1614)은 네이버가 「갈치조림골목 옆」으로 적은 약 80m 떨어진 다른 노점이라서 남대문야채호떡으로 바꿉니다. 네이버도 두 노점을 따로 두었고, 블로그 여러 편이 남대문야채호떡을 남대문로 12, 기업은행 앞, 일요일 휴무로 적었습니다. 영업시간과 메뉴는 카카오맵 값입니다."
+  },
+  {
+   "link_id": 36030,
+   "wrong_place_id": 18589,
+   "shortcode": "DfhKwQozSpy",
+   "media_id": 17353,
+   "wrong_place_name": "남대문시장 이화꽃집",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "24373621",
+    "name": "대도꽃도매상가",
+    "address": "서울 중구 남창동 49-1",
+    "road_address": "서울 중구 남대문시장4길 21",
+    "latitude": 37.5590340381875,
+    "longitude": 126.977844121474,
+    "category": "가정,생활 > 꽃집,꽃배달",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "03:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "03:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "03:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "03:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "03:00",
+        "closesAt": "16:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "03:00",
+        "closesAt": "16:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/24373621",
+     "menus": null
+    }
+   },
+   "already_linked": null,
+   "reason": "칸은 꽃 가게 여러 곳이 모인 남대문 꽃시장 자체를 소개했는데, 붙은 남대문시장 이화꽃집은 꽃시장 안의 한 가게입니다. 카카오에서 「남대문꽃시장」을 찾으면 꽃시장 자체인 대도꽃도매상가(24373621, 남대문시장4길 21 3층, 남창동 49-1, 영업 중)가 먼저 나오고, 네이버의 꽃집들도 주소를 「남대문시장4길 21 대도꽃도매상가 3층 E동」으로 적어 칸 주소(E월드 3층)와 같습니다. 카카오맵 영업시간(월요일~목요일 03:00~15:00, 금요일과 토요일 03:00~16:00, 일요일 휴무)도 캡션의 「오후 3~4시쯤 마감」과 맞습니다. 건물이나 시장만 적힌 칸에 그 안의 다른 매장이 붙으면 그 건물로 바꾸는 사용자 기준(2026-11-09)대로 대도꽃도매상가로 바꿉니다. 메뉴는 카카오맵에 없습니다."
+  },
+  {
+   "link_id": 36072,
+   "wrong_place_id": 18623,
+   "shortcode": "Dec-xLFhM65",
+   "media_id": 17380,
+   "wrong_place_name": "착한식육식당 숫불구이집 복계천점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "405466089",
+    "name": "대흥식육식당",
+    "address": "경남 창원시 의창구 봉곡동 35-3",
+    "road_address": "경남 창원시 의창구 지귀로12번길 14",
+    "latitude": 35.24383440522613,
+    "longitude": 128.650102353785,
+    "category": "음식점",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "소고기방아된장찌개",
+      "price": null
+     },
+     {
+      "name": "항정살",
+      "price": null
+     },
+     {
+      "name": "가브리살",
+      "price": null
+     },
+     {
+      "name": "삼겹살",
+      "price": null
+     },
+     {
+      "name": "껍데기",
+      "price": null
+     },
+     {
+      "name": "돼지김치찌개",
+      "price": null
+     },
+     {
+      "name": "계란라면",
+      "price": null
+     },
+     {
+      "name": "김치말이국수",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/405466089",
+     "menus": "https://place.map.kakao.com/405466089"
+    }
+   },
+   "already_linked": null,
+   "reason": "캡션의 대흥식육식당은 창원 의창구 봉곡동의 고깃집인데, 붙은 착한식육식당 숫불구이집 복계천점은 진해구 대흥동(중원로73번길 8)의 다른 가게라서 캡션의 「대흥」이 주소의 동 이름에 들어가 잘못 붙었습니다. 카카오 검색 API 에서 「대흥식육식당」을 찾으면 착한식육식당만 나오고, 카카오맵 웹에 대흥식육식당(405466089, 의창구 지귀로12번길 14, 봉곡동 35-3, 영업 중)이 있으며 네이버도 같은 주소로 적었습니다. 영상 입구의 건물 번호판 14 가 도로명 번지와 같고, 영상의 소고기 방아된장찌개, 돼지 김치찌개, 항정살, 김치말이국수가 카카오 메뉴와 같아서 대흥식육식당으로 바꿉니다. 좌표와 주소, 분류는 카카오맵 웹 상세 값이고(전화 없음), 영업시간과 메뉴는 카카오맵 값입니다(메뉴 가격은 카카오맵에 없음)."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DftiCudD6cP",
+   "media_id": 17348,
+   "order": 3,
+   "name_in_post": "오설록 월출산 다원",
+   "place": {
+    "kakao_place_id": "11494889",
+    "name": "강진월출산다원",
+    "address": "전남광주통합특별시 강진군 성전면 월남리 733",
+    "road_address": "전남광주통합특별시 강진군 성전면 백운로 93-25",
+    "latitude": 34.74086290287966,
+    "longitude": 126.7061561672001,
+    "category": "여행 > 관광,명소",
+    "telephone": "061-432-5500",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "캡션 ③ 칸 「③ 오설록 월출산 다원 … 📍전남광주 강진군 성전면 백운로 93-25」, slide_07.jpg 칸 표지 「③ 오설록 월출산다원」과 녹차밭, slide_08.jpg 와 slide_09.jpg 의 녹차밭",
+   "reason": "차 여행 코스 여섯 칸 가운데 세 번째로 소개한 다원입니다. 카카오 검색 API 와 카카오맵 웹에서 「오설록 월출산 다원」은 나오지 않지만, 캡션 주소 백운로 93-25 에 강진월출산다원(11494889, 관광명소, 영업 상태 Y)이 있고, 네이버 지역 검색이 같은 주소(월남리 733)를 「오설록 월출산다원」으로 적어서 같은 다원으로 붙입니다. 같은 주소의 월출산차밭(625600104)은 음료 제조업 기록이라 고르지 않았고, 설록다원강진(1619107743, 월남리 1209-1)은 캡션 주소와 달라 고르지 않았습니다. 카카오맵에 영업시간과 메뉴가 없고 캡션 ③ 칸에도 시간이 없어 비웁니다."
+  },
+  {
+   "shortcode": "DftiCudD6cP",
+   "media_id": 17348,
+   "order": 5,
+   "name_in_post": "모먼트해남",
+   "place": {
+    "kakao_place_id": "1136094843",
+    "name": "모먼트해남",
+    "address": "전남광주통합특별시 해남군 북일면 흥촌리 1256-7",
+    "road_address": "전남광주통합특별시 해남군 북일면 삼성길 153-21",
+    "latitude": 34.468068715838704,
+    "longitude": 126.65986787556072,
+    "category": "음식점 > 카페 > 전통찻집",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "차와다식(소인)",
+      "price": 8000
+     },
+     {
+      "name": "공간대여",
+      "price": null
+     },
+     {
+      "name": "차와다식(대인)",
+      "price": 10000
+     },
+     {
+      "name": "얼씨구체험(대인)",
+      "price": 18000
+     },
+     {
+      "name": "얼씨구체험(소인)",
+      "price": 15000
+     },
+     {
+      "name": "다도체험(40분)(대인)",
+      "price": 20000
+     },
+     {
+      "name": "다도체험(40분)(소인)",
+      "price": 17000
+     },
+     {
+      "name": "가족숲체험(3시간)(대인)",
+      "price": 18000
+     },
+     {
+      "name": "가족숲체험(3시간)(소인)",
+      "price": 15000
+     },
+     {
+      "name": "스페셜티코스(90분)(1인)",
+      "price": 40000
+     },
+     {
+      "name": "스페셜티코스(90분)(2인이상)",
+      "price": 30000
+     },
+     {
+      "name": "오근선의차숲마실(50분)(1인)",
+      "price": 12000
+     },
+     {
+      "name": "오근선의차숲마실(50분)(2인이상)",
+      "price": 10000
+     },
+     {
+      "name": "나만의차만들기(90분)(1인)",
+      "price": 50000
+     },
+     {
+      "name": "나만의차만들기(90분)(2인이상)",
+      "price": 40000
+     },
+     {
+      "name": "남도풍류체험(90분)(대)",
+      "price": 50000
+     },
+     {
+      "name": "남도풍류체험(90분)(소)",
+      "price": 15000
+     },
+     {
+      "name": "남도풍류체험(90분)(2인이상)",
+      "price": 30000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1136094843",
+     "menus": "https://place.map.kakao.com/1136094843"
+    }
+   },
+   "seen": "캡션 ④ 칸 제목 「④ 설아다원 / 모먼트해남 ( @… @… )」과 「차만 마시고 싶으시다면 네이버 지도의 모먼트 해남에서 예약하시는 걸 추천드립니다」, slide_10.jpg 칸 표지 「④ 설아다원 / 모먼트해남」",
+   "reason": "④ 칸은 두 이름과 두 계정을 함께 적고, 묵을 때는 설아다원을, 차만 마실 때는 모먼트 해남 예약을 권해서 모먼트해남도 게시물이 소개한 곳입니다. 카카오에 같은 주소(삼성길 153-21)의 전통찻집 모먼트해남(1136094843, 영업 상태 Y)이 게스트하우스 설아다원(지금 연결 36015)과 따로 있어서, 한 칸이 두 곳을 가리키면 모두 붙인다는 2026-11-11 기준대로 설아다원 다음 칸(5번)으로 붙입니다. 네이버는 모먼트해남 주소를 「삼성길 153-21 설아다원」으로 적고 블로그 제목도 「모먼트 해남(설아다원)」이라 같은 다원 안의 차 체험 예약처이므로, 하나로 보기로 하면 이 칸을 지우고 뒤 칸을 당기면 됩니다. 영업시간과 메뉴는 카카오맵 상세 값(월요일 휴무, 화요일부터 일요일까지 10:00~18:00, 차와 다식과 체험 18개)입니다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DftiCudD6cP",
+   "media_id": 17348,
+   "list_total": 7,
+   "list": [
+    {
+     "position": 1,
+     "name": "① 백운차실",
+     "link_id": 36013,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "② 월남사지",
+     "link_id": 36014,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "③ 오설록 월출산 다원",
+     "link_id": null,
+     "add_kakao_id": "11494889",
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "④ 설아다원 / 모먼트해남 (설아다원)",
+     "link_id": 36015,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "④ 설아다원 / 모먼트해남 (모먼트해남)",
+     "link_id": null,
+     "add_kakao_id": "1136094843",
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "⑤ 카페 유선",
+     "link_id": 36016,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "⑥ 대흥사",
+     "link_id": 36017,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": [
+  {
+   "link_id": 36045,
+   "wrong_place_id": 18603,
+   "shortcode": "Dc-5H8dlJdS",
+   "media_id": 17360,
+   "wrong_place_name": "Kita Onsen（株）北温泉旅館",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "already_linked": null,
+   "reason": "사진 카드 5번 칸 「토치기 카니유」는 도치기현 닛코시 오쿠키누 온천의 가니유(加仁湯)이고, 사진의 푸른 젖빛 노천탕도 가니유의 유황천(혼욕 노천탕 3곳)과 맞습니다. 붙은 Google 장소 Kita Onsen（株）北温泉旅館(도치기현 나스군 나스마치 유모토 151)은 같은 도치기현이지만 나스의 다른 온천 여관이라 잘못 붙었습니다. 옳은 장소가 해외라 목록으로만 적습니다(가니유 加仁湯, 栃木県日光市川俣871).",
+   "external_place_id": "ChIJ_0IbaF6KH2ARRhlxCIeQai8",
+   "country_code": "JP",
+   "overseas_place": {
+    "name": "가니유(加仁湯)",
+    "address": "栃木県日光市川俣871",
+    "note": "사진 카드 5번 칸 「토치기 카니유」"
+   }
+  }
+ ]
+}

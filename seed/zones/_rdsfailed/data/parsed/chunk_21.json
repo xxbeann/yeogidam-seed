@@ -1,0 +1,114 @@
+[
+ {
+  "code": "DftJUPAybh7",
+  "handle": "jooryuhankki",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "캡션이 「1000000% 내돈내산 <장전동편>」과 에타라는 디저트(필링이 있는 에그타르트의 줄임말로 보임)를 100개쯤 사 먹었다는 후기뿐이라 가게 이름과 주소가 없고, 위치 태그와 계정 태그와 공동 작성자도 없어서, 사진 1장의 간판, 포장 상자와 봉투, 영수증, 메뉴판, 워터마크에 가게 이름이 나오는지 봐야 함(캡션이 알려 준 지역 단서는 장전동 하나이고 시와 구 이름은 없으며, 해시태그 #코르티스는 가수 그룹 이름과 같아 가게 이름으로 쓰지 않았고, 게시 계정 jooryuhankki 가 가게 계정인지 캡션만으로 알 수 없어 이름으로 쓰지 않았고, 사진에 가게 이름이나 장소 글자가 없으면 relevant false)",
+  "skip_reason": null
+ },
+ {
+  "code": "DfwlnmltbGl",
+  "handle": "gwangju_matmap",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "쉿!비밀보장",
+    "search_name": "쉿!비밀보장",
+    "address_raw": "전남광주 동구 동명동 73-18",
+    "hint": "광주 동구 동명동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "굴보쌈",
+      "price": null
+     },
+     {
+      "name": "굴무침",
+      "price": null
+     },
+     {
+      "name": "제철대하구이",
+      "price": null
+     },
+     {
+      "name": "크림순대전골",
+      "price": null
+     },
+     {
+      "name": "꽃게탕",
+      "price": null
+     },
+     {
+      "name": "물갈비",
+      "price": null
+     },
+     {
+      "name": "알곤이찜",
+      "price": null
+     },
+     {
+      "name": "대왕굴찜",
+      "price": null
+     },
+     {
+      "name": "방어한상",
+      "price": null
+     }
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ },
+ {
+  "code": "DQguryCD31B",
+  "handle": "myrealtrip",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "일본 야마가타 겨울 여행지 소개이고 해외 장소라서 뽑지 않음(캡션이 「한국인들은 잘 모른다는 일본 겨울 여행지」로 야마가타와 긴잔 온천을 소개하고 해시태그가 일본, 일본여행, 야마가타, 삿포로, 도쿄, 오사카이며, 위치 태그는 없고 계정 태그와 공동 작성자 japan_realtrip 은 여행 계정 이름이라 가게나 시설이 아님)"
+ },
+ {
+  "code": "DfvjWXKlBCD",
+  "handle": "daeguhotple",
+  "relevant": true,
+  "places": [],
+  "needs_media": true,
+  "media_reason": "캡션이 「동성로 데이트 코스 270가지 총정리」, 「대구 핫플 집합소 동성로 데이트 모음집」, 「이번엔 어디 갈래?」뿐이라 장소 이름과 주소가 하나도 없고, 해시태그와 위치 태그와 계정 태그와 공동 작성자도 없어서, 데이트 코스 장소 목록이 있을 캐러셀 10장 이미지에서 칸마다 장소 이름과 주소를 짝지어 읽어야 함(캡션이 알려 준 지역은 대구 동성로 하나이고, 270가지라는 숫자가 슬라이드의 실제 장소 수와 맞는지 확인이 필요하며, 장소 이름 없이 코스 소개 문구만 있거나 동성로 밖 수십 곳을 늘어놓은 모음이면 relevant false)",
+  "skip_reason": null
+ },
+ {
+  "code": "DfUFGuVBdkl",
+  "handle": "ssuyomzip",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "신간미남짬뽕",
+    "search_name": "신간미남짬뽕",
+    "address_raw": "대구 중구 종로 10",
+    "hint": "대구 중구 종로",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "간짬뽕",
+      "price": null
+     }
+    ],
+    "opening_hours_text": "11:00 ~ 20:00, 15:30 ~ 17:00 브레이크타임, 19:00 라스트 오더"
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null
+ }
+]
