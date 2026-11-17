@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (90개)
+# 운영 RDS 에 실패로 남은 게시물 (91개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -8,7 +8,7 @@
 
 | 분류 | 게시물 |
 |---|---|
-| 장소가 없는 글(뉴스, 정보, 일상) | 35 |
+| 장소가 없는 글(뉴스, 정보, 일상) | 36 |
 | 해외 | 18 |
 | 상품 소개 | 10 |
 | 장소 이름을 적지 않음 | 7 |
@@ -28,6 +28,7 @@
 | 17424 | [Df05N6LS-2H](https://www.instagram.com/p/Df05N6LS-2H/) | PLACE_NOT_MATCHED | 카카오에 없음 | 마이두쫀쿠: 카카오에 없음 | _rdsfailed 11-17 |
 | 17412 | [Dc8p_gay1vw](https://www.instagram.com/p/Dc8p_gay1vw/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 하우스 음악 플레이리스트 소개이고 소개한 장소가 없음(캡션이 「자동차 하우스의 세계로~」와 해시태그 음악추천, 플레이리스트, 하우스뮤직, housemusic, rallyhouse 뿐이라 가게나 공연장 이름과 주소가 없고, 위치 태그와 계정 태그도 없음) | _rdsfailed 11-17 |
 | 17411 | [DfCJSBAp8C_](https://www.instagram.com/p/DfCJSBAp8C_/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 저점매수 아티스트 5선 추천 영상이고 소개한 장소가 없음(캡션이 「(저장) 저점매수 아티스트 5선」과 시청자에게 저점매수 아티스트를 추천해 달라는 말, 마이크 협찬 인사뿐이라 가게나 공연장 이름과 주소가 없고, 위치 태그가 없으며, 계정 태그 여섯 개 가운데 hollyland.kr 은 마이크 협찬 업체이고 나머지 다섯 개(arc.wnsday, itspluggboi, arc.hype, kimbanourke, bandsanbo)는 5선과 같은 수라 소개한 아티스트 계정으로 보이며 장소로 소개한 말이 없음) | _rdsfailed 11-17 |
+| 17407 | [DcI32AEAzzG](https://www.instagram.com/p/DcI32AEAzzG/) | PLACE_NOT_MATCHED | 장소가 없는 글(뉴스, 정보, 일상) | 도쿄 여행 앱 뚜르제이를 홍보하는 릴스이고 캡션과 자막은 앱 기능만 설명하는데, 앱이 영상 속 앱 화면의 예시 일정에만 나온 Google 장소 긴자 이토야와 긴자 라이온 비어홀 본점을 붙여서, 사용자 결정(앱 화면 예시에만 나온 장소는 소개한 장소가 아님)으로 두 연결을 연결 감사 7차에서 뺐더니 장소가 남지 않아 실패로 바뀜(2026-11-17 relink_linkaudit_20261117) | _linkaudit 11-17 |
 | 17356 | [DQguryCD31B](https://www.instagram.com/p/DQguryCD31B/) | PROCESSING_FAILED | 해외 | 일본 야마가타 겨울 여행지 소개이고 해외 장소라서 뽑지 않음(캡션이 「한국인들은 잘 모른다는 일본 겨울 여행지」로 야마가타와 긴잔 온천을 소개하고 해시태그가 일본, 일본여행, 야마가타, 삿포로, 도쿄, 오사카이며, 위치 태그는 없고 계정 태그와 공동 작성자 japan_realtrip 은 여행 계정 이름이라 가게나 시설이 아님) | _rdsfailed 11-16 |
 | 17344 | [DftJUPAybh7](https://www.instagram.com/p/DftJUPAybh7/) | PLACE_NOT_MATCHED | 장소가 없는 글(뉴스, 정보, 일상) | 부산 장전동 에그타르트 가게 후기인데 가게 이름이 캡션과 사진 어디에도 없음(캡션은 「<장전동편>」과 에그타르트를 100개쯤 사 먹었다는 후기와 해시태그뿐이고, 사진 한 장에는 접시 위 에그타르트 두 개와 「부산 에그타르트 1위」, 「심지어 2천원임」 같은 후기 글자만 있으며 간판, 포장, 영수증, 위치 태그, 계정 태그가 없음) | _rdsfailed 11-16 |
 | 17331 | [DfmBHzwI6v0](https://www.instagram.com/p/DfmBHzwI6v0/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 에디터가 자주 찾아보는 유튜브 채널 다섯 곳을 모은 글이고 찾아가라고 소개한 장소가 없음(캡션이 채널 이름과 운영자 계정 이름만 적었고, 위치 태그는 시 단위 「서울」이며, 계정 태그 다섯 개는 모두 채널 운영자의 개인 계정이라 가게나 시설이 아님) | _rdsfailed 11-15 |
