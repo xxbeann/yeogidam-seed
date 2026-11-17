@@ -35387,5 +35387,208 @@
     }
    ]
   }
+ ],
+ "Dck4T_WyK25": [
+  {
+   "order": 0,
+   "name_as_written": "산방산탄산온천",
+   "search_name": "산방산탄산온천",
+   "address_raw": "제주 서귀포시 안덕면 사계리",
+   "hint": "제주 서귀포시 안덕면 사계리",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "location_tag",
+     "lat": 33.2505746931,
+     "lng": 126.303625926
+    }
+   ],
+   "region_strong": [
+    "제주",
+    "서귀포시"
+   ],
+   "region_soft": [
+    "안덕면",
+    "사계리"
+   ],
+   "picked": null,
+   "method": "far",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "35395255",
+     "name": "산방산 탄산온천 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 서귀포시 안덕면 사계북로41번길 192",
+     "address": "제주특별자치도 서귀포시 안덕면 사계리 981",
+     "latitude": 33.24900862665851,
+     "longitude": 126.29877164363651,
+     "telephone": "1670-2690",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 484
+     }
+    },
+    {
+     "kakao_place_id": "18111440",
+     "name": "산방산탄산온천 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "제주특별자치도 서귀포시 안덕면 사계북로41번길 172",
+     "address": "제주특별자치도 서귀포시 안덕면 사계리 966-2",
+     "latitude": 33.2482606950947,
+     "longitude": 126.299163910278,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 488
+     }
+    },
+    {
+     "kakao_place_id": "11273772",
+     "name": "제주산방산탄산온천",
+     "category": "여행 > 관광,명소 > 온천",
+     "road_address": "제주특별자치도 서귀포시 안덕면 사계북로41번길 192",
+     "address": "제주특별자치도 서귀포시 안덕면 사계리 981",
+     "latitude": 33.248909272102075,
+     "longitude": 126.2987402457808,
+     "telephone": "064-792-8300",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 491
+     }
+    },
+    {
+     "kakao_place_id": "422684355",
+     "name": "산방산탄산온천아로마",
+     "category": "가정,생활 > 미용 > 체형관리",
+     "road_address": "제주특별자치도 서귀포시 안덕면 사계북로41번길 192",
+     "address": "제주특별자치도 서귀포시 안덕면 사계리 981",
+     "latitude": 33.24885523821333,
+     "longitude": 126.29875140778512,
+     "telephone": "010-8911-9895",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 492
+     }
+    },
+    {
+     "kakao_place_id": "1042748089",
+     "name": "산방산 탄산온천 2 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 서귀포시 안덕면 사계북로41번길 192",
+     "address": "제주특별자치도 서귀포시 안덕면 사계리 981",
+     "latitude": 33.2482167728458,
+     "longitude": 126.298889563486,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 513
+     }
+    },
+    {
+     "kakao_place_id": "1306245350",
+     "name": "네이처리퍼블릭 제주산방산탄산온천점",
+     "category": "가정,생활 > 미용 > 화장품",
+     "road_address": "제주특별자치도 서귀포시 안덕면 사계북로41번길 192",
+     "address": "안덕면 사계리 981",
+     "latitude": 33.2482158713488,
+     "longitude": 126.29888957068086,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 513
+     }
+    },
+    {
+     "kakao_place_id": "592438492",
+     "name": "제주산방산탄산온천밥집",
+     "category": "음식점 > 한식",
+     "road_address": "제주특별자치도 서귀포시 안덕면 사계북로41번길 197",
+     "address": "제주특별자치도 서귀포시 안덕면 사계리 1047",
+     "latitude": 33.2501418024734,
+     "longitude": 126.297626222626,
+     "telephone": "0503-7154-2254",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 560
+     }
+    },
+    {
+     "kakao_place_id": "785276438",
+     "name": "탄산온천펜션&게스트하우스",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "제주특별자치도 서귀포시 안덕면 사계북로41번길 188-14",
+     "address": "제주특별자치도 서귀포시 안덕면 사계리 980",
+     "latitude": 33.2490207931507,
+     "longitude": 126.299330603672,
+     "telephone": "010-6816-0116",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "location_tag": 435
+     }
+    }
+   ]
+  }
+ ],
+ "Df05N6LS-2H": [
+  {
+   "order": 0,
+   "name_as_written": "마이두쫀쿠",
+   "search_name": "마이두쫀쿠",
+   "address_raw": "동성로 2가 144-3",
+   "hint": "대구 동성로",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "대구"
+   ],
+   "region_soft": [
+    "동성로"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1204325099",
+     "name": "마이요거트립 신림점",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 관악구 관천로22길 27",
+     "address": "서울 관악구 신림동 1449-4",
+     "latitude": 37.48868028132125,
+     "longitude": 126.92393949065381,
+     "telephone": "0503-7151-8264",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "332306340",
+     "name": "비마이그린",
+     "category": "음식점 > 카페",
+     "road_address": "경북 안동시 태사2길 33",
+     "address": "경북 안동시 북문동 53",
+     "latitude": 36.5677743014274,
+     "longitude": 128.730758331558,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  }
  ]
 }

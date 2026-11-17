@@ -1,0 +1,1732 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-17T22:32:05+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 30개에 앱이 붙인 장소 연결 100건 감사(2026-11-17 12:48:18 UTC 조회, media_places.id 36075~36438 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이 대부분이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "items 에는 앱이 카카오 대신 Google 장소로 붙였는데 틀린 연결도 KAKAO 연결과 같은 꼴로 들어 있고, map_provider 칸으로 가르며 Google 연결에는 external_place_id 와 country_code 를 더했다. data-migration 도구가 잘못 붙은 장소를 places.id 로 찾아 Google 장소도 바꾸거나 뺄 수 있고, 옳은 장소로는 카카오 장소만 넣는다(2026-11-15 data-migration 부탁).",
+  "overseas_only 는 옳은 장소가 해외라 Google 에만 있어서 도구로 넣을 수 없는 연결이고, 바꾸지 않고 목록으로만 넘긴다."
+ ],
+ "items": [
+  {
+   "link_id": 36391,
+   "wrong_place_id": 18925,
+   "shortcode": "DcsNJNTvtai",
+   "media_id": 17405,
+   "wrong_place_name": "이촌역 경의중앙선",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "8830150",
+    "name": "국립중앙박물관",
+    "address": "서울 용산구 용산동6가 168-6",
+    "road_address": "서울 용산구 서빙고로 137",
+    "latitude": 37.52392249364415,
+    "longitude": 126.98018716127058,
+    "category": "문화,예술 > 문화시설 > 박물관",
+    "telephone": "02-2077-9000",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "17:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "17:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "17:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "17:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "17:30"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/8830150",
+     "menus": null
+    }
+   },
+   "already_linked": null,
+   "reason": "1번 칸이 소개한 곳은 국립중앙박물관이고 「이촌역」은 가는 역 표기인데 지하철역(이촌역 경의중앙선)이 붙었다. 카카오의 국립중앙박물관(서빙고로 137) 본 장소로 바꾼다. 영업시간은 카카오맵 기본 영업시간(수요일과 토요일 21:00 까지, 캡션의 「밤 9시까지 야간 관람」과 맞음)이다."
+  },
+  {
+   "link_id": 36394,
+   "wrong_place_id": 18928,
+   "shortcode": "DcsNJNTvtai",
+   "media_id": 17405,
+   "wrong_place_name": "갈릭쿡앤스토리",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "already_linked": null,
+   "reason": "3번 칸은 대학로 공연 「웨스턴 스토리」를 본 이야기인데, 붙은 갈릭쿡앤스토리는 경기 고양시 일산동구 웨스턴돔 B동의 양식당이라 다른 곳이다. 카카오에서 「웨스턴스토리」를 찾으면 이 가게가 맨 위에 나와서 「웨스턴」과 「스토리」 낱말로 잘못 붙은 것으로 보인다. 캡션, 자막, 극장 외관과 로비, 예매 화면 어디에도 공연장 이름이 없어서 옳은 장소를 비우고 빼는 연결로 적는다(카카오에 이 공연의 행사 장소도 없음)."
+  },
+  {
+   "link_id": 36395,
+   "wrong_place_id": 17665,
+   "shortcode": "DcsNJNTvtai",
+   "media_id": 17405,
+   "wrong_place_name": "용산어린이정원 주출입구",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1271220174",
+    "name": "용산어린이정원(용산공원 반환부지)",
+    "address": "서울 용산구 용산동5가 2-1",
+    "road_address": null,
+    "latitude": 37.527341220629,
+    "longitude": 126.972769396535,
+    "category": "여행 > 공원",
+    "telephone": "070-8833-5800",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1271220174",
+     "menus": null
+    }
+   },
+   "already_linked": null,
+   "reason": "칸은 용산어린이정원인데 공원에 딸린 시설인 「용산어린이정원 주출입구」(입출구)가 붙었다. 2026-11-09 사용자 기준(딸린 시설은 본 장소로, 용산어린이정원 주출입구 3건을 용산어린이정원으로 바꿈)대로 1차와 같은 카카오 장소 용산어린이정원(용산공원 반환부지)(1271220174, 운영 장소 17880)으로 바꾼다."
+  },
+  {
+   "link_id": 36405,
+   "wrong_place_id": 18933,
+   "shortcode": "DcI32AEAzzG",
+   "media_id": 17407,
+   "wrong_place_name": "긴자 이토야",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "already_linked": null,
+   "reason": "뚜르제이 여행 앱을 홍보하는 릴스이고, 캡션과 자막은 앱 기능(공유 일정, 구글맵 길 안내, 티켓 저장, 정산)만 설명한다. 붙은 Google 장소 긴자 이토야은 영상 속 앱 화면의 예시 「도쿄 AI 여행」 일정과 길 안내, 정산 예시에만 나와서, 게시물이 찾아가라고 소개한 장소가 아니라고 사용자가 정했다(2026-11-17 seed-data 세션, 5차 서울카페쇼와 같은 기준). 두 연결을 빼면 장소가 남지 않아 게시물과 공유가 실패로 바뀐다.",
+   "external_place_id": "ChIJKQAKAOSLGGARwGhpOXWgfYo",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 36406,
+   "wrong_place_id": 18934,
+   "shortcode": "DcI32AEAzzG",
+   "media_id": 17407,
+   "wrong_place_name": "긴자 라이온 비어홀 본점",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "already_linked": null,
+   "reason": "뚜르제이 여행 앱을 홍보하는 릴스이고, 캡션과 자막은 앱 기능(공유 일정, 구글맵 길 안내, 티켓 저장, 정산)만 설명한다. 붙은 Google 장소 긴자 라이온 비어홀 본점은 영상 속 앱 화면의 예시 「도쿄 AI 여행」 일정과 길 안내, 정산 예시에만 나와서, 게시물이 찾아가라고 소개한 장소가 아니라고 사용자가 정했다(2026-11-17 seed-data 세션, 5차 서울카페쇼와 같은 기준). 두 연결을 빼면 장소가 남지 않아 게시물과 공유가 실패로 바뀐다.",
+   "external_place_id": "ChIJ4RGvL-aLGGARBHZ6hWmQMPk",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 36413,
+   "wrong_place_id": 18939,
+   "shortcode": "DfzN_TdEk1r",
+   "media_id": 17410,
+   "wrong_place_name": "광화문광장",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "382327531",
+    "name": "서울라이트 광화문",
+    "address": "서울 종로구 세종로 1-68",
+    "road_address": "서울 종로구 세종대로 지하 172",
+    "latitude": 37.57168021527342,
+    "longitude": 126.97678084328449,
+    "category": "이슈 > 이벤트 > 페스티벌",
+    "telephone": "02-2133-1936",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "already_linked": null,
+   "reason": "칸은 행사이고 붙은 광화문광장은 행사를 보는 광장입니다. 카카오맵 웹에 이름이 같은 행사 장소 서울라이트 광화문(382327531, 세종대로 지하 172 광화문광장 일대, 페스티벌, 영업 상태 Y, 정보 갱신 2026-05-28)이 지금 있어서, 행사 칸은 카카오의 같은 행사 장소로 붙이는 1차 기준대로 바꿉니다(1차 감사 DfPQdAnE9XX 의 서울라이트 광화문 칸도 같은 장소로 바꿈). 칸 주소 효자로 12 는 광화문 바로 뒤의 흥례문광장과 국립고궁박물관 주소라 같은 행사 자리이고, 카카오맵에 영업시간과 메뉴가 없습니다."
+  },
+  {
+   "link_id": 36418,
+   "wrong_place_id": 18943,
+   "shortcode": "DfzN_TdEk1r",
+   "media_id": 17410,
+   "wrong_place_name": "강남역 2호선",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1310808660",
+    "name": "강남 미디어 윈터페스타",
+    "address": "서울 강남구 삼성동 159-1",
+    "road_address": "서울 강남구 영동대로 511",
+    "latitude": 37.51039512856321,
+    "longitude": 127.06104971520541,
+    "category": "이슈 > 이벤트 > 페스티벌",
+    "telephone": "02-6000-0114",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "already_linked": null,
+   "reason": "붙은 강남역 2호선은 칸 주소(삼성역 5, 6번 출구 앞)에서 약 3.3km 떨어진 지하철역이라 다른 장소입니다. 카카오 검색 API 에는 없지만 카카오맵 웹에 같은 주소(영동대로 511 삼성역 5, 6번 출구 앞 광장, 삼성동 159-1)의 행사 장소 강남 미디어 윈터페스타(1310808660, 페스티벌, 영업 상태 Y, 정보 갱신 2026-05-28)가 있고, 네이버 블로그들이 2026년 행사를 같은 강남구 겨울 미디어 축제의 새 이름 「2026 강남아이즈 미디어 윈터페스타」로 적어서, 행사 칸은 카카오의 같은 행사 장소로 붙이는 1차 기준대로 바꿉니다. 좌표와 주소, 분류, 전화는 카카오맵 웹 상세 값이고 카카오맵에 영업시간과 메뉴가 없습니다."
+  },
+  {
+   "link_id": 36433,
+   "wrong_place_id": 18954,
+   "shortcode": "DLEJ-8vhp09",
+   "media_id": 17420,
+   "wrong_place_name": "기타룸리페어",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "121530516",
+    "name": "사푸",
+    "address": "충북 청주시 상당구 북문로2가 100-3",
+    "road_address": "충북 청주시 상당구 상당로121번길 44",
+    "latitude": 36.6391349969295,
+    "longitude": 127.487467069726,
+    "category": "음식점 > 카페",
+    "telephone": "010-9318-4029",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "아이스티",
+      "price": 6000
+     },
+     {
+      "name": "캐모마일애플티",
+      "price": 6800
+     },
+     {
+      "name": "오렌지착즙주스",
+      "price": 6800
+     },
+     {
+      "name": "팩스어피치",
+      "price": 5700
+     },
+     {
+      "name": "스트로베리크림",
+      "price": 5700
+     },
+     {
+      "name": "프렌치얼그레이",
+      "price": 5700
+     },
+     {
+      "name": "아메리카노",
+      "price": 5000
+     },
+     {
+      "name": "디카페인필터커피",
+      "price": 6000
+     },
+     {
+      "name": "필터커피",
+      "price": 6500
+     },
+     {
+      "name": "카페라떼",
+      "price": 5000
+     },
+     {
+      "name": "바닐라빈라떼",
+      "price": 6000
+     },
+     {
+      "name": "매실티",
+      "price": 5800
+     },
+     {
+      "name": "레몬티",
+      "price": 5800
+     },
+     {
+      "name": "자몽티",
+      "price": 5800
+     },
+     {
+      "name": "딸기라떼",
+      "price": 6000
+     },
+     {
+      "name": "민트",
+      "price": 5500
+     },
+     {
+      "name": "캐모마일",
+      "price": 5500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/121530516",
+     "menus": "https://place.map.kakao.com/121530516"
+    }
+   },
+   "already_linked": null,
+   "reason": "붙은 기타룸리페어는 서울 구로구의 악기 수리점이라 청주 카페 칸과 다른 가게입니다. 칸의 리페어룸은 카카오와 네이버에 그 이름으로 없고, 네이버 블로그 여러 편(2026-03-10 「리페어룸 이전 오픈 청주 성안길 신상 카페 사푸」, 2026-03-22 「(구) 리페어 룸 카페가 사푸카페로 재오픈」, 2026-08-20 「리페어룸을 운영하시던 사장님이」)이 같은 사장님이 상당로121번길 44 2층으로 옮기며 이름을 사푸로 바꿨다고 적었으며, 옛 자리 사직대로361번길 1 2층에는 지금 다른 카페 홉후드가 있습니다. 같은 상당구 성안길 안에서 약 240m 옮겼고 옮겼다는 안내가 있어서, 이름을 바꾼 가게를 같은 가게로 본 1차(카레모리)와 4차(장작캠프) 기준, 같은 구 안에서 옮긴 가게를 둔 5차(야스티 커피) 기준대로 카카오의 사푸(121530516, 영업 중)로 바꿉니다. 영업시간과 메뉴는 카카오맵 값입니다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DfwMlHvETXl",
+   "media_id": 17391,
+   "order": 1,
+   "name_in_post": "홍대 널판",
+   "place": {
+    "kakao_place_id": "1535814068",
+    "name": "홍대널판",
+    "address": "서울 마포구 망원동 421-30",
+    "road_address": "서울 마포구 망원로3길 8",
+    "latitude": 37.5571265155249,
+    "longitude": 126.901684109544,
+    "category": "문화,예술 > 음악 > 음반,레코드샵",
+    "telephone": "010-6678-0213",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1535814068",
+     "menus": null
+    }
+   },
+   "seen": "slide_02.jpg 칸 「재원 PICK 최애 레코드 숍, 홍대 널판 (서울 마포구 망원로3길 8)」, 캡션 「좋아하는 LP숍부터 맛집과 카페 소개까지」",
+   "reason": "망원동 코스의 첫 칸으로 소개한 레코드 가게입니다. 카카오의 홍대널판(1535814068, 음반,레코드샵, 망원로3길 8, 영업 중)이 칸 주소와 같고 같은 이름의 다른 매장이 없습니다. 영업시간은 카카오맵 값이고 메뉴는 카카오맵에 없습니다."
+  },
+  {
+   "shortcode": "DfwMlHvETXl",
+   "media_id": 17391,
+   "order": 2,
+   "name_in_post": "시장 구경 (망원에 왔으면 시장 구경을 꼭 해 줘야 되거던요)",
+   "place": {
+    "kakao_place_id": "20558363",
+    "name": "망원동월드컵시장",
+    "address": "서울 마포구 망원동 424-16",
+    "road_address": "서울 마포구 망원로7길 23",
+    "latitude": 37.5586052109024,
+    "longitude": 126.905183896905,
+    "category": "가정,생활 > 시장",
+    "telephone": "02-322-6656",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/20558363",
+     "menus": null
+    }
+   },
+   "seen": "slide_03.jpg 영상 자막 「망원에 왔으면 시장 구경을 꼭 해 줘야 되거던요...」, 「시장은 아직도 분주하네요」, 「제가 좋아하는 식혜도 있고」, 원본 영상 5~7초를 초당 12장으로 뽑은 프레임의 건물 번호판 「망원로7길 6」, 11초 무렵의 「찰옥수수」 간판",
+   "reason": "가게 이름과 주소 카드 없이 시장을 걸으며 시장 구경을 권한 칸입니다. 번호판 주소 망원로7길 6 에는 카카오의 금계 옥수수(365094456, 식품판매)가 있어 영상의 옥수수 간판과 맞고, 망원로7길은 망원동월드컵시장(20558363, 망원로7길 23, 영업 중) 길이라 영상의 시장은 망원시장(18526234, 망원동 414-8)이 아니라 망원동월드컵시장입니다. 영업시간은 카카오맵 값입니다. 같은 사람의 다른 망원동 코스 글(DfyjgZlIIbX, 17414)이 같은 시장을 「망원동월드컵시장」 칸으로 적었고 앱도 그 글에 같은 장소를 붙여서, 감사가 물을 것으로 남긴 칸을 본 세션이 2번 칸으로 붙이기로 정했다."
+  },
+  {
+   "shortcode": "DfbmTAqSEL2",
+   "media_id": 17404,
+   "order": 1,
+   "name_in_post": "덕수궁 돌담길",
+   "place": {
+    "kakao_place_id": "23209304",
+    "name": "덕수궁돌담길",
+    "address": "서울 중구 정동 5-1",
+    "road_address": "서울 중구 세종대로 지하 101",
+    "latitude": 37.564976582796,
+    "longitude": 126.975664628917,
+    "category": "여행 > 관광,명소 > 도보여행",
+    "telephone": "02-751-0734",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "캡션 ① 칸 「덕수궁 돌담길 + 중명전 (서울 중구 정동길 41-11)」과 「특히 이화여고 앞 은행나무 길이 정말 예뻐요」, 영상 f03.jpg 의 「가을하면 제일 먼저 떠오르는곳!! 덕수궁 돌담길 걸어줄게요~ PM 2:00」",
+   "reason": "① 칸이 돌담길과 중명전 두 곳을 함께 소개했고 영상도 돌담길을 걷는 장면(PM 2:00) 뒤에 중명전(PM 2:15)으로 간다. 2026-11-11 사용자 결정(한 칸이 두 곳을 가리키면 모두 붙임)대로 붙이고, 칸 순서는 캡션과 영상 순서대로 돌담길을 1번, 중명전(36379)을 2번으로 둔다. 카카오에 같은 이름의 도보여행 명소 덕수궁돌담길(23209304, 정동 5-1)이 있고 영업 상태 Y 다. 카카오맵과 캡션에 영업시간과 메뉴가 없어 비웠다."
+  },
+  {
+   "shortcode": "DfbmTAqSEL2",
+   "media_id": 17404,
+   "order": 13,
+   "name_in_post": "더 헤리티지",
+   "place": {
+    "kakao_place_id": "361141033",
+    "name": "신세계백화점 본점 더헤리티지",
+    "address": "서울 중구 충무로1가 53-1",
+    "road_address": "서울 중구 남대문로 42",
+    "latitude": 37.5610410307618,
+    "longitude": 126.980523672613,
+    "category": "가정,생활 > 백화점 > 신세계백화점",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/361141033",
+     "menus": null
+    }
+   },
+   "seen": "캡션 ⑦ 칸 「신세계백화점 본점 신세계스퀘어 + 더 헤리티지」, 「더 헤리티지 4층 《취향유람》」, 「더 헤리티지 5층 → 5층도 함께 둘러보며 한국적인 감성이 담긴 작품과 공간을 구경해 보세요!」, 영상 f19.jpg 의 더 헤리티지 안 전시 「특별한 작품까지 만나볼 수 있는 PM 6:05」",
+   "reason": "⑦ 칸의 둘째 장소로 찾아가 둘러보라고 소개했다. 카카오에 신세계백화점 본점 더헤리티지(361141033, 남대문로 42, 충무로1가 53-1)가 따로 있고 영업 상태 Y 다. 캡션 주소 소공로 63 은 같은 본점의 더 리저브 주소다. 4층 《취향유람》 전시는 2026-11-15 에 끝났지만 장소는 백화점 본점 건물이라 기간 한정 행사 기준에 걸리지 않는다. 영업시간은 카카오맵 기본 영업시간이다."
+  },
+  {
+   "shortcode": "DfyjgZlIIbX",
+   "media_id": 17414,
+   "order": 1,
+   "name_in_post": "홍대널판",
+   "place": {
+    "kakao_place_id": "1535814068",
+    "name": "홍대널판",
+    "address": "서울 마포구 망원동 421-30",
+    "road_address": "서울 마포구 망원로3길 8",
+    "latitude": 37.5571265155249,
+    "longitude": 126.901684109544,
+    "category": "문화,예술 > 음악 > 음반,레코드샵",
+    "telephone": "010-6678-0213",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1535814068",
+     "menus": null
+    }
+   },
+   "seen": "slide_01.jpg 와 slide_01_f01~f02 의 「LP 및 음반 전문점 | 홍대널판」, 「중고 LP와 CD, 관련 서적 취급하는 가게」, 간판 「USED VINYL SHOP」, 캡션 「다양한 희귀 음반을 구매할 수 있는 LP 전문점부터」",
+   "reason": "망원동 코스의 첫 칸으로 소개한 가게인데 연결이 없다. 카카오에서 홍대널판을 찾으면 망원로3길 8(망원동 421-30)의 음반,레코드샵 한 곳뿐이고 영업 상태 Y 다. 영업시간은 카카오맵 이번 주 일정(월요일 휴무)이다."
+  },
+  {
+   "shortcode": "DfyjgZlIIbX",
+   "media_id": 17414,
+   "order": 4,
+   "name_in_post": "파사도 망원",
+   "place": {
+    "kakao_place_id": "739373855",
+    "name": "파사도 망원",
+    "address": "서울 마포구 망원동 411-18",
+    "road_address": "서울 마포구 포은로6길 9",
+    "latitude": 37.5557871997154,
+    "longitude": 126.905567731547,
+    "category": "음식점 > 카페 > 커피전문점",
+    "telephone": "070-5138-9970",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "Pasadospanner",
+      "price": 7500
+     },
+     {
+      "name": "Granola Greek Yogur",
+      "price": 7600
+     },
+     {
+      "name": "Pasado latte",
+      "price": 6000
+     },
+     {
+      "name": "Ice Cream Brownie",
+      "price": 5000
+     },
+     {
+      "name": "Blueberry Cheese",
+      "price": 7900
+     },
+     {
+      "name": "strawberry Cheese",
+      "price": 7900
+     },
+     {
+      "name": "homemade apple pie",
+      "price": 7900
+     },
+     {
+      "name": "Mojito ade",
+      "price": 6500
+     },
+     {
+      "name": "(zero)peach Ice Tea",
+      "price": 6000
+     },
+     {
+      "name": "Deep Matcha",
+      "price": 6500
+     },
+     {
+      "name": "Deep Chocolate",
+      "price": 6500
+     },
+     {
+      "name": "Latte / Vanilla bean latte",
+      "price": 5500
+     },
+     {
+      "name": "shakerato",
+      "price": 6500
+     },
+     {
+      "name": "guava ade",
+      "price": 6500
+     },
+     {
+      "name": "Blueberry ade",
+      "price": 6500
+     },
+     {
+      "name": "orange ade",
+      "price": 6500
+     },
+     {
+      "name": "Americano",
+      "price": 5000
+     },
+     {
+      "name": "Marco Polo/Wedding Imperial/Camomile tea",
+      "price": 6000
+     },
+     {
+      "name": "Honey cake",
+      "price": 6000
+     },
+     {
+      "name": "Canule",
+      "price": 4000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/739373855",
+     "menus": "https://place.map.kakao.com/739373855"
+    }
+   },
+   "seen": "slide_04.jpg 와 slide_04_f01~f03 의 「카페 | 파사도 망원」, 「커피와 궁합이 좋은 까눌레」",
+   "reason": "망원동 코스의 넷째 칸으로 소개한 카페인데 연결이 없다. 카카오에서 파사도를 찾으면 포은로6길 9(망원동 411-18)의 파사도 망원 한 곳뿐이고 영업 상태 Y 다. 영업시간과 메뉴 20개는 카카오맵 값이다."
+  },
+  {
+   "shortcode": "DLEJ-8vhp09",
+   "media_id": 17420,
+   "order": 11,
+   "name_in_post": "LVSY",
+   "place": null,
+   "seen": "slide_11.jpg 「청주 소품샵 6」의 첫 칸 「LVSY」(소품 진열장 사진), 태그 계정 l.v.s.y",
+   "reason": "글 제목 「청주 카페 감다살 10 | 청주 소품샵 6 ♪ 포함」대로 카페 목록과 함께 소개한 청주 소품샵입니다. 2023년 네이버 블로그가 청원구 상당로 279-2 1층(내덕동)의 소품샵 「라 비지옹 썽쥬(LVSY)」로 적었지만, 카카오 검색 API, 카카오맵 웹, 네이버 지역 검색에서 LVSY, 라비지옹썽쥬, la vision sans yeux, 같은 주소로 찾아도 가게가 없고 그 주소에는 카카오에 고시원만 있어서 붙이지 않습니다."
+  },
+  {
+   "shortcode": "DLEJ-8vhp09",
+   "media_id": 17420,
+   "order": 12,
+   "name_in_post": "집의 조각들",
+   "place": {
+    "kakao_place_id": "457157651",
+    "name": "집의 조각들",
+    "address": "충북 청주시 상당구 영동 99-1",
+    "road_address": "충북 청주시 상당구 사직대로361번길 41-1",
+    "latitude": 36.6386744319236,
+    "longitude": 127.48726848868,
+    "category": "가정,생활 > 생활용품점 > 인테리어장식판매",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/457157651",
+     "menus": null
+    }
+   },
+   "seen": "slide_11.jpg 「청주 소품샵 6」의 「집의 조각들」 칸(그릇 사진), 태그 계정 pieces.of.haus",
+   "reason": "글 제목 「청주 카페 감다살 10 | 청주 소품샵 6 ♪ 포함」대로 카페 목록과 함께 소개한 청주 소품샵입니다. 카카오에 집의 조각들은 청주 상당구 사직대로361번길 41-1 3층 매장(457157651, 인테리어장식판매, 영업 중) 하나뿐이고 네이버 지역 검색도 같은 주소로 적습니다. 영업시간은 카카오맵 값이고 메뉴는 카카오맵에 없습니다."
+  },
+  {
+   "shortcode": "DLEJ-8vhp09",
+   "media_id": 17420,
+   "order": 13,
+   "name_in_post": "11포인트",
+   "place": {
+    "kakao_place_id": "1996658287",
+    "name": "11포인트",
+    "address": "충북 청주시 흥덕구 운천동 976",
+    "road_address": "충북 청주시 흥덕구 직지대로753번길 27",
+    "latitude": 36.645543765038,
+    "longitude": 127.475665002858,
+    "category": "가정,생활 > 문구,사무용품",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1996658287",
+     "menus": null
+    }
+   },
+   "seen": "slide_11.jpg 「청주 소품샵 6」의 「11포인트」 칸(문구와 가방 진열 사진), 태그 계정 11pt.kr",
+   "reason": "글 제목 「청주 카페 감다살 10 | 청주 소품샵 6 ♪ 포함」대로 카페 목록과 함께 소개한 청주 소품샵입니다. 카카오에 11포인트는 청주 흥덕구 직지대로753번길 27 1층 매장(1996658287, 문구,사무용품, 영업 중) 하나뿐이고 네이버 지역 검색도 같은 주소로 적습니다. 카카오맵 휴무 안내가 「매주 월요일, 화요일, 수요일, 목요일, 금요일 휴무」라서 토요일과 일요일 12:00~18:00 만 여는 값이고, 메뉴는 카카오맵에 없습니다."
+  },
+  {
+   "shortcode": "DLEJ-8vhp09",
+   "media_id": 17420,
+   "order": 14,
+   "name_in_post": "페이브룸",
+   "place": {
+    "kakao_place_id": "1547357812",
+    "name": "페이브룸",
+    "address": "충북 청주시 흥덕구 운천동 1012",
+    "road_address": "충북 청주시 흥덕구 흥덕로 124",
+    "latitude": 36.6454546402912,
+    "longitude": 127.474739648553,
+    "category": "가정,생활 > 생활용품점 > 인테리어장식판매",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1547357812",
+     "menus": null
+    }
+   },
+   "seen": "slide_11.jpg 「청주 소품샵 6」의 「페이브룸」 칸(접시 진열 사진), 태그 계정 faveroom.kr",
+   "reason": "글 제목 「청주 카페 감다살 10 | 청주 소품샵 6 ♪ 포함」대로 카페 목록과 함께 소개한 청주 소품샵입니다. 카카오에 페이브룸은 청주 흥덕구 흥덕로 124 102호 매장(1547357812, 인테리어장식판매, 영업 중) 하나뿐이고 네이버 지역 검색도 같은 주소로 적습니다. 영업시간은 카카오맵 값이고 메뉴는 카카오맵에 없습니다."
+  },
+  {
+   "shortcode": "DLEJ-8vhp09",
+   "media_id": 17420,
+   "order": 15,
+   "name_in_post": "로웨더",
+   "place": {
+    "kakao_place_id": "878353787",
+    "name": "로웨더",
+    "address": "충북 청주시 상당구 영동 101-1",
+    "road_address": "충북 청주시 상당구 사직대로361번길 27-1",
+    "latitude": 36.638082090588874,
+    "longitude": 127.4873419113355,
+    "category": "가정,생활 > 패션 > 패션잡화점",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/878353787",
+     "menus": null
+    }
+   },
+   "seen": "slide_11.jpg 「청주 소품샵 6」의 「로웨더」 칸(안경 사진), 태그 계정 roweather",
+   "reason": "글 제목 「청주 카페 감다살 10 | 청주 소품샵 6 ♪ 포함」대로 카페 목록과 함께 소개한 청주 소품샵입니다. 카카오에 로웨더는 청주 상당구 사직대로361번길 27-1 1층 매장(878353787, 패션잡화점, 영업 중) 하나뿐이고 네이버 지역 검색도 같은 주소로 적습니다. 영업시간은 카카오맵 값이고 메뉴는 카카오맵에 없습니다."
+  },
+  {
+   "shortcode": "DLEJ-8vhp09",
+   "media_id": 17420,
+   "order": 16,
+   "name_in_post": "샵리플러",
+   "place": {
+    "kakao_place_id": "1542390868",
+    "name": "샵리플러",
+    "address": "충북 청주시 흥덕구 운천동 1004",
+    "road_address": "충북 청주시 흥덕구 직지대로743번길 14",
+    "latitude": 36.64440623638791,
+    "longitude": 127.47506421672621,
+    "category": "가정,생활 > 생활용품점 > 인테리어장식판매",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1542390868",
+     "menus": null
+    }
+   },
+   "seen": "slide_11.jpg 「청주 소품샵 6」의 「샵리플러」 칸(도자기 그릇 사진), 태그 계정 shop_rippler",
+   "reason": "글 제목 「청주 카페 감다살 10 | 청주 소품샵 6 ♪ 포함」대로 카페 목록과 함께 소개한 청주 소품샵입니다. 카카오에 샵리플러는 청주 흥덕구 직지대로743번길 14 2층 매장(1542390868, 인테리어장식판매, 영업 중) 하나뿐이고, 네이버 지역 검색이 같은 주소로 적으며 가게 공식 블로그에 2026-09 글이 있습니다. 영업시간은 카카오맵 값이고 메뉴는 카카오맵에 없습니다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DLEJ-8vhp09",
+   "media_id": 17420,
+   "list_total": 16,
+   "list": [
+    {
+     "position": 1,
+     "name": "올드파인",
+     "link_id": 36425,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "카페이야기",
+     "link_id": 36426,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "레츠커피로스터스",
+     "link_id": 36427,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "해호미",
+     "link_id": 36428,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "공간시필",
+     "link_id": 36429,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "터피",
+     "link_id": 36430,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "정드리",
+     "link_id": 36431,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "메이크잇베러",
+     "link_id": 36432,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "리페어룸",
+     "link_id": 36433,
+     "add_kakao_id": null,
+     "note": "기타룸리페어를 사푸(121530516, 구 리페어룸)로 바꿈"
+    },
+    {
+     "position": 10,
+     "name": "커피하우스큐",
+     "link_id": 36434,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "LVSY (소품샵)",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "카카오와 네이버 지도에 없어 붙이지 않음"
+    },
+    {
+     "position": 12,
+     "name": "집의 조각들 (소품샵)",
+     "link_id": null,
+     "add_kakao_id": "457157651",
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "11포인트 (소품샵)",
+     "link_id": null,
+     "add_kakao_id": "1996658287",
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "페이브룸 (소품샵)",
+     "link_id": null,
+     "add_kakao_id": "1547357812",
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "로웨더 (소품샵)",
+     "link_id": null,
+     "add_kakao_id": "878353787",
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "샵리플러 (소품샵)",
+     "link_id": null,
+     "add_kakao_id": "1542390868",
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DfbmTAqSEL2",
+   "media_id": 17404,
+   "list_total": 14,
+   "list": [
+    {
+     "position": 1,
+     "name": "덕수궁 돌담길",
+     "link_id": null,
+     "add_kakao_id": "23209304",
+     "note": "① 칸의 첫째 장소, 새로 붙임"
+    },
+    {
+     "position": 2,
+     "name": "중명전",
+     "link_id": 36379,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "신아기념관",
+     "link_id": 36380,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "트롤스 페이퍼",
+     "link_id": 36381,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "소일베이커",
+     "link_id": 36382,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "조스라운지 정동",
+     "link_id": 36383,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "가정식 패브릭",
+     "link_id": 36384,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "서울시립미술관 서소문본관",
+     "link_id": 36385,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "정동 전망대",
+     "link_id": 36386,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "덕수궁",
+     "link_id": 36387,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "농경기 명동점",
+     "link_id": 36388,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "신세계백화점 본점 신세계스퀘어",
+     "link_id": 36389,
+     "add_kakao_id": null,
+     "note": "더 리저브(소공로 63) 그대로 둠, 미디어파사드가 걸린 본점 건물"
+    },
+    {
+     "position": 13,
+     "name": "더 헤리티지",
+     "link_id": null,
+     "add_kakao_id": "361141033",
+     "note": "⑦ 칸의 둘째 장소, 새로 붙임"
+    },
+    {
+     "position": 14,
+     "name": "포엠",
+     "link_id": 36390,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DfwMlHvETXl",
+   "media_id": 17391,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "홍대 널판 (망원로3길 8)",
+     "link_id": null,
+     "add_kakao_id": "1535814068",
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "시장 구경 (자막만, 영상 번호판 망원로7길 6)",
+     "link_id": null,
+     "add_kakao_id": "20558363",
+     "note": "사용자 확인(needs_user), 붙이지 않기로 하면 3~6번 칸을 2~5번으로 당김"
+    },
+    {
+     "position": 3,
+     "name": "와가야노토마토 망원점 (성미산로1길 4)",
+     "link_id": 36349,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "파사도 망원 (포은로6길 9)",
+     "link_id": 36350,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "더 베이글 (포은로 87)",
+     "link_id": 36351,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "츄럭스 (포은로 90)",
+     "link_id": 36352,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DfyjgZlIIbX",
+   "media_id": 17414,
+   "list_total": 7,
+   "list": [
+    {
+     "position": 1,
+     "name": "홍대널판",
+     "link_id": null,
+     "add_kakao_id": "1535814068",
+     "note": "새로 붙임"
+    },
+    {
+     "position": 2,
+     "name": "망원동월드컵시장",
+     "link_id": 36420,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "와가야노 토마토",
+     "link_id": 36421,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "파사도 망원",
+     "link_id": null,
+     "add_kakao_id": "739373855",
+     "note": "새로 붙임"
+    },
+    {
+     "position": 5,
+     "name": "우이그 Uig",
+     "link_id": 36422,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "더 바이글",
+     "link_id": 36423,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "츄럭스 망원점",
+     "link_id": 36424,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}
