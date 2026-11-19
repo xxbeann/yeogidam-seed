@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-19T21:12:24+09:00",
+ "scope": "운영 places 중 9차(place_info_20261119_2.json, id 19294 까지) 뒤의 KAKAO 장소로, 지우지 않은 추출 성공 공유가 붙어 있고 영업시간이나 메뉴가 NULL 인 곳(data-migration 2026-11-19 21:00 KST 내보내기, 1곳). 앱이 만든 19493 무브먼트스테이 이천이고 두 칸이 모두 비었다. 전시회 시드 batch 43~45 가 넣은 장소와 Google 장소 19299, 19494 는 data-migration 이 대상에서 뺐다. 연결 감사 10차에서 잘못 붙었다고 본 연결에만 이어진 장소는 places 에서 빼서 excludedPlaces 에 적는다.",
+ "method": "9차(place_info_20261119_2.json)와 같은 방법이다. 열마다 카카오맵 상세 값을 먼저 쓰고 카카오맵에 없는 칸만 연결 게시물 캡션 값으로 채웠다(2026-11-09 정콩 결정). 카카오맵 상세는 장소 화면 JSON 을 한 번 받아 페어 스킬 yeogidam-place-details 1~3번 규칙과 메뉴판 자리 항목, 안내 문장 거르기로 읽었고(seed scripts/kakaomap_place_info.py), 연결 게시물(Df6fr0CmRcn) 캡션에는 영업시간과 메뉴가 없어서(본 세션 확인) 영업시간은 카카오맵 값이고 메뉴는 비었다.",
+ "rules": [
+  "evidence 에는 열마다 카카오맵 상세 주소나 게시물 shortcode 를 적었다.",
+  "카카오에 장소가 없거나(404) 장소 화면이 아닌 곳(지하철역), 임시 휴업 같은 안내가 붙은 곳은 그 열을 캡션으로도 채우지 않았다.",
+  "캡션에서 요일도 매주 쉬는 요일도 없이 시간만 적힌 영업시간은 opening_hours 를 null 로 두고 원문을 opening_hours_text 에 남겼다(2026-11-09 정콩 결정).",
+  "opening_hours_text 와 evidence 는 기록용이고, 운영에는 opening_hours 와 menus 가 NULL 일 때만 넣는다.",
+  "excludedPlaces 는 연결 감사 10차(zones/_linkaudit/wrong_links_20261119-3.json)에서 바꾸거나 빼는 연결에만 이어진 장소라 운영에 넣지 않는다.",
+  "data-migration 이 openingHoursMissing 이나 menusMissing 을 false 로 준 칸은 운영에 값이 있어서 카카오맵 값이 있어도 null 로 둔다(이번 1곳은 두 칸이 모두 true 다).",
+  "숙소는 카카오맵 「기본 영업시간」이 입실과 퇴실 시각(15:00 ~ 11:00)이어도 카카오맵이 보여 주는 대로 적었다. 닫는 시각이 여는 시각보다 이르면 다음 날 닫는 #610 표기다."
+ ],
+ "counts": {
+  "places": 1,
+  "opening_hours": 1,
+  "opening_hours_from_kakao": 1,
+  "opening_hours_from_caption": 0,
+  "menus": 0,
+  "menus_from_kakao": 0,
+  "menus_from_caption": 0,
+  "either": 1,
+  "opening_hours_text_only": 0,
+  "excluded": 0
+ },
+ "excludedPlaces": [],
+ "places": [
+  {"placeId": 19493, "kakaoPlaceId": "1719049213", "opening_hours": [{"dayOfWeek": "MONDAY", "periods": [{"opensAt": "15:00", "closesAt": "11:00"}]}, {"dayOfWeek": "TUESDAY", "periods": [{"opensAt": "15:00", "closesAt": "11:00"}]}, {"dayOfWeek": "WEDNESDAY", "periods": [{"opensAt": "15:00", "closesAt": "11:00"}]}, {"dayOfWeek": "THURSDAY", "periods": [{"opensAt": "15:00", "closesAt": "11:00"}]}, {"dayOfWeek": "FRIDAY", "periods": [{"opensAt": "15:00", "closesAt": "11:00"}]}, {"dayOfWeek": "SATURDAY", "periods": [{"opensAt": "15:00", "closesAt": "11:00"}]}, {"dayOfWeek": "SUNDAY", "periods": [{"opensAt": "15:00", "closesAt": "11:00"}]}], "menus": null, "evidence": {"opening_hours": "https://place.map.kakao.com/1719049213", "menus": null}, "opening_hours_text": null}
+ ]
+}

@@ -659,6 +659,21 @@
    "note": "호바트 MONA 미술관",
    "address_place": false,
    "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJA2hB1leLGGARWelbAbjwW84",
+   "name": "스파게티 노 판쵸 시부야 / 나폴리탄",
+   "local_name": "スパゲッティーのパンチョ渋谷店",
+   "country_code": "JP",
+   "address": "일본 〒150-0043 Tokyo, Shibuya, Dogenzaka, 2 Chome−6−2 渋谷Ksビル B1F 藤山恒産",
+   "latitude": 35.6591694,
+   "longitude": 139.699195,
+   "category": "レストラン",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "체인 매장이라 영상 속 가게 앞 간판과 옆 가게로 지점을 정했다.",
+   "address_place": false,
+   "thumbnail_file": "media/Df68Y0WO7FP/cover.jpg"
   }
  ],
  "seed_user_id": null,
@@ -33487,6 +33502,24 @@
    "rds_media_id": 210,
    "group": "A_export",
    "round": "2026-11-19-2"
+  },
+  {
+   "shortcode": "Df68Y0WO7FP",
+   "canonical_url": "https://www.instagram.com/reel/Df68Y0WO7FP/",
+   "author_username": "hana.bi__",
+   "description": "도쿄에서 4년 살면서 발견한 나폴리탄 맛집..🍝\n\n일본식 케첩 스파게티인 나폴리탄을 좋아한다면 꼭 한번 가봤으면 하는 곳이야!\n\n📍스파게티노 판초 (スパゲッティーのパンチョ)\n\n두툼한 면에 달짝지근한 케첩 소스, 거기에 계란후라이까지 추가하면 진짜 맛있거든..🥹\n\n특히 기본 사이즈부터 곱빼기, 메가 사이즈까지 같은 가격으로 먹을 수 있다는 게 완전 최고..!\n\n도쿄뿐만 아니라 오사카, 나고야, 후쿠오카 등 일본 전국 여러 지역에 매장이 있는 체인점이니까 일본 여행할 때 참고해!!\n\n즛토모들도 나폴리탄 좋아해? 🇯🇵\n\n#일본여행 #도쿄맛집 #일본맛집 #나폴리탄 #도쿄여행",
+   "thumbnail_file": "media/Df68Y0WO7FP/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJA2hB1leLGGARWelbAbjwW84"
+   ],
+   "taken_at": 1795086752,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17601,
+   "group": "B_spring",
+   "round": "2026-11-19-3"
   }
  ]
 }

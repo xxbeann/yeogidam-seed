@@ -1,24 +1,24 @@
 {
- "snapshotUtc": "2026-11-19 04:10:03.506158",
- "lastShareUtc": "2026-11-19 03:40:47.307134",
- "maxMediaPlacesId": 36926,
+ "snapshotUtc": "2026-11-19 12:00:13.276041",
+ "lastShareUtc": "2026-11-19 11:43:05.647930",
+ "maxMediaPlacesId": 37156,
  "placesByProvider": {
-  "KAKAO": 12744,
-  "GOOGLE": 311
+  "KAKAO": 12819,
+  "GOOGLE": 355
  },
- "lastExtractedMediaUtc": "2026-11-19 03:40:47.242846",
- "extractedSucceededMedia": 1097,
- "previousMaxMediaPlacesId": 36851,
+ "lastExtractedMediaUtc": "2026-11-19 11:43:05.643286",
+ "extractedSucceededMedia": 1100,
+ "previousMaxMediaPlacesId": 36926,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "seed-data 2026-11-19(두 번째 배치 작업)",
+ "auditedBy": "seed-data 2026-11-19(세 번째 배치 작업)",
  "counts": {
-  "links": 11,
-  "same": 11,
+  "links": 3,
+  "same": 3,
   "wrong": 0,
-  "same_by_session": 11,
-  "adds": 2,
+  "same_by_session": 3,
+  "adds": 0,
   "adds_found": 0,
-  "adds_not_found": 2
+  "adds_not_found": 0
  },
  "history": [
   {
@@ -246,6 +246,29 @@
     "adds": 3,
     "adds_found": 3,
     "adds_not_found": 0
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-19 04:10:03.506158",
+   "lastShareUtc": "2026-11-19 03:40:47.307134",
+   "maxMediaPlacesId": 36926,
+   "placesByProvider": {
+    "KAKAO": 12744,
+    "GOOGLE": 311
+   },
+   "lastExtractedMediaUtc": "2026-11-19 03:40:47.242846",
+   "extractedSucceededMedia": 1097,
+   "previousMaxMediaPlacesId": 36851,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "seed-data 2026-11-19(두 번째 배치 작업)",
+   "counts": {
+    "links": 11,
+    "same": 11,
+    "wrong": 0,
+    "same_by_session": 11,
+    "adds": 2,
+    "adds_found": 0,
+    "adds_not_found": 2
    }
   }
  ]
