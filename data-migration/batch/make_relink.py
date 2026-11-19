@@ -40,33 +40,41 @@ def pick(item, *keys):
     return None
 
 
-def google_row(shortcode, wrong, google, fetched):
-    """옳은 장소가 Google에만 있는 짝. 운영에 이미 있는 장소(existing_place_id)는 SQL이 그 장소인지 확인만 하고, 새 장소는 Places API
-    값(이름, 주소, 나라, 좌표, 업종)으로 넣는다. 앱처럼 전화번호, 영업시간, 메뉴는 넣지 않는다. 가게가 아닌 주소 장소는 Places API
-    이름이 주소라서 seed-data가 적은 가게 이름을 쓴다."""
+def google_values(shortcode, google, fetched):
+    """Google 장소 값을 (장소 ID, 나라, 운영에 있다고 본 place_id, 이름, 업종, 주소, 위도, 경도)로 돌려준다. 운영에 이미 있는
+    장소(existing_place_id)는 SQL이 그 장소인지 확인만 하므로 seed 값을 그대로 쓰고, 새 장소는 Places API 값(이름, 주소, 나라,
+    좌표, 업종)을 쓴다. 가게가 아닌 주소 장소는 Places API 이름이 주소라서 seed-data가 적은 가게 이름을 쓴다."""
     place_id = text_or_none(pick(google, "google_place_id", "googlePlaceId"))
     if place_id is None:
-        raise SystemExit(f"{shortcode}: correct_google에 google_place_id가 없습니다.")
+        raise SystemExit(f"{shortcode}: Google 장소에 google_place_id가 없습니다.")
     existing = pick(google, "existing_place_id", "existingPlaceId")
     if existing is not None:
         if type(existing) is not int:
             raise SystemExit(f"{shortcode}: existing_place_id는 정수여야 합니다 {existing}")
-        return (shortcode, wrong, "GOOGLE", place_id, None, existing) + (None,) * 9
+        lat, lng = pick(google, "latitude"), pick(google, "longitude")
+        return (place_id, text_or_none(pick(google, "country_code")), existing, text_or_none(pick(google, "name"), 255),
+                text_or_none(pick(google, "category"), 100), text_or_none(pick(google, "address"), 255),
+                None if lat is None else f"{float(lat):.10f}", None if lng is None else f"{float(lng):.10f}")
     api = fetched.get(place_id)
     if api is None:
         raise SystemExit(f"{shortcode}: {place_id}의 Places API 값이 --google 파일에 없습니다(fetch_google_places.py로 받아 주세요).")
     if api["id"] != place_id:
-        print(f"알림: {shortcode} {place_id}를 Places API가 {api['id']}로 돌려줘서 돌려준 ID로 넣습니다.")
+        raise SystemExit(f"{shortcode}: {place_id}를 Places API가 {api['id']}로 돌려줬습니다. seed의 장소 ID를 바꾼 뒤 다시 만드세요.")
     name = api["name"]
-    if not api["establishment"]:
+    if not api["establishment"] or pick(google, "address_place"):
         name = text_or_none(pick(google, "name"))
         print(f"알림: {shortcode} {place_id}는 가게가 아닌 장소(유형 {api['types']})라 seed-data가 적은 가게 이름({name})을 씁니다.")
     country = api["country"]
     if not (isinstance(country, str) and len(country) == 2):
         raise SystemExit(f"{shortcode}: {place_id}의 나라를 Places API에서 읽지 못했습니다 {country}")
-    return (shortcode, wrong, "GOOGLE", api["id"], country, None, text_or_none(name, 255), text_or_none(api["category"], 100),
-            text_or_none(api["address"], 255), None, f"{float(api['latitude']):.10f}", f"{float(api['longitude']):.10f}",
-            None, None, None)
+    return (place_id, country, None, text_or_none(name, 255), text_or_none(api["category"], 100), text_or_none(api["address"], 255),
+            f"{float(api['latitude']):.10f}", f"{float(api['longitude']):.10f}")
+
+
+def google_row(shortcode, wrong, google, fetched):
+    """옳은 장소가 Google에만 있는 짝. 앱처럼 카카오 주소, 전화번호, 영업시간, 메뉴는 넣지 않는다."""
+    place_id, country, existing, name, category, address, lat, lng = google_values(shortcode, google, fetched)
+    return (shortcode, wrong, "GOOGLE", place_id, country, existing, name, category, address, None, lat, lng, None, None, None)
 
 
 def relink_row(item, fetched):
@@ -96,12 +104,21 @@ def relink_row(item, fetched):
             text_or_none(pick(correct, "telephone", "phone"), 30), hours, menus)
 
 
-def add_row(item):
+def add_row(item, fetched):
+    """붙일 칸 한 줄. 장소 키는 'KAKAO:<카카오 ID>'나 'GOOGLE:<장소 ID>'다. Google 장소는 place에 google_place_id가 있거나
+    item의 google 칸으로 받는다."""
     shortcode, order, place = pick(item, "shortcode"), pick(item, "order", "ord"), pick(item, "place")
-    if place is None:
+    google = pick(item, "google", "correct_google") or (place if isinstance(place, dict) and pick(place, "google_place_id") else None)
+    if place is None and google is None:
         return None
     if not isinstance(shortcode, str) or type(order) is not int or order < 1:
         raise SystemExit(f"붙이기에는 shortcode와 1 이상의 order가 필요합니다: {shortcode} {order}")
+    if google:
+        place_id, country, existing, name, category, address, lat, lng = google_values(shortcode, google, fetched)
+        if name is None or address is None or lat is None or lng is None or country is None:
+            raise SystemExit(f"{shortcode} {order}칸: 붙일 Google 장소의 이름, 주소, 좌표, 나라가 필요합니다.")
+        return (shortcode, order, f"GOOGLE:{place_id}", "GOOGLE", place_id, country, existing, name, category, address, None,
+                lat, lng, None, None, None)
     kakao_id = str(pick(place, "kakao_place_id", "kakaoPlaceId"))
     name = text_or_none(pick(place, "name"))
     road = text_or_none(pick(place, "road_address", "roadAddress"))
@@ -111,36 +128,47 @@ def add_row(item):
         raise SystemExit(f"{shortcode} {order}칸: 붙일 장소의 카카오 ID, 이름, 주소, 좌표가 필요합니다.")
     hours, menus = info_json({"kakao_place_id": kakao_id, "name": name,
                               "opening_hours": pick(place, "opening_hours", "openingHours"), "menus": pick(place, "menus")})
-    return (shortcode, order, kakao_id, name, text_or_none(pick(place, "category", "category_name"), 100), land, road,
-            f"{float(lat):.10f}", f"{float(lng):.10f}", text_or_none(pick(place, "telephone", "phone"), 30), hours, menus)
+    return (shortcode, order, f"KAKAO:{kakao_id}", "KAKAO", kakao_id, "KR", None, name,
+            text_or_none(pick(place, "category", "category_name"), 100), land, road, f"{float(lat):.10f}", f"{float(lng):.10f}",
+            text_or_none(pick(place, "telephone", "phone"), 30), hours, menus)
+
+
+def slot_key(entry, shortcode):
+    """칸의 붙일 장소를 'KAKAO:<카카오 ID>'나 'GOOGLE:<장소 ID>'로 돌려준다. 붙일 장소가 없으면 None이다."""
+    kakao_id, google_id = entry.get("add_kakao_id"), entry.get("add_google_id")
+    if kakao_id is not None and google_id is not None:
+        raise SystemExit(f"{shortcode} {entry.get('position')}칸: add_kakao_id와 add_google_id가 함께 있습니다.")
+    if kakao_id is not None:
+        if not str(kakao_id).isdigit():
+            raise SystemExit(f"{shortcode} {entry.get('position')}칸: add_kakao_id가 틀렸습니다 {kakao_id}")
+        return f"KAKAO:{kakao_id}"
+    return None if google_id is None else f"GOOGLE:{google_id}"
 
 
 def list_rows(lists, adds):
-    """붙일 칸이 있는 게시물의 칸 순서를 (shortcode, position, link_id, kakao_place_id) 줄로 바꾼다. 장소가 없는 칸은 넘긴다."""
-    add_ids = {}
+    """붙일 칸이 있는 게시물의 칸 순서를 (shortcode, position, link_id, add_key) 줄로 바꾼다. 장소가 없는 칸은 넘긴다."""
+    add_keys = {}
     for row in adds:
-        add_ids.setdefault(row[0], []).append(row[2])
+        add_keys.setdefault(row[0], []).append(row[2])
     rows = []
     for item in lists:
         shortcode, entries = pick(item, "shortcode"), pick(item, "list") or []
-        listed = [str(e["add_kakao_id"]) for e in entries if e.get("add_kakao_id")]
+        listed = [key for key in (slot_key(e, shortcode) for e in entries) if key]
         if not listed:
             continue
         positions = [e.get("position") for e in entries]
         if not isinstance(shortcode, str) or any(type(x) is not int or x < 1 for x in positions) or len(set(positions)) != len(positions):
             raise SystemExit(f"{shortcode}: 칸 순서에는 shortcode와 겹치지 않는 1 이상의 position이 필요합니다.")
-        if sorted(listed) != sorted(add_ids.get(shortcode, [])):
-            raise SystemExit(f"{shortcode}: lists의 붙일 칸과 adds의 장소가 다릅니다 {sorted(listed)} {sorted(add_ids.get(shortcode, []))}")
+        if sorted(listed) != sorted(add_keys.get(shortcode, [])):
+            raise SystemExit(f"{shortcode}: lists의 붙일 칸과 adds의 장소가 다릅니다 {sorted(listed)} {sorted(add_keys.get(shortcode, []))}")
         for e in entries:
-            link_id, kakao_id = e.get("link_id"), e.get("add_kakao_id")
-            if link_id is not None and kakao_id is not None:
-                raise SystemExit(f"{shortcode} {e['position']}칸: link_id와 add_kakao_id가 함께 있습니다.")
+            link_id, key = e.get("link_id"), slot_key(e, shortcode)
+            if link_id is not None and key is not None:
+                raise SystemExit(f"{shortcode} {e['position']}칸: link_id와 붙일 장소가 함께 있습니다.")
             if link_id is not None and type(link_id) is not int:
                 raise SystemExit(f"{shortcode} {e['position']}칸: link_id는 정수여야 합니다 {link_id}")
-            if kakao_id is not None and not str(kakao_id).isdigit():
-                raise SystemExit(f"{shortcode} {e['position']}칸: add_kakao_id가 틀렸습니다 {kakao_id}")
-            if link_id is not None or kakao_id is not None:
-                rows.append((shortcode, e["position"], link_id, None if kakao_id is None else str(kakao_id)))
+            if link_id is not None or key is not None:
+                rows.append((shortcode, e["position"], link_id, key))
     return rows
 
 
@@ -161,7 +189,7 @@ def main():
     if not rows:
         raise SystemExit("바꿀 짝이 없습니다.")
     add_items = [] if isinstance(data, list) else (data.get("adds") or [])
-    adds = [row for row in (add_row(item) for item in add_items) if row is not None]
+    adds = [row for row in (add_row(item, fetched) for item in add_items) if row is not None]
     for index in ((0, 1), (0, 2)):
         keys = [tuple(row[i] for i in index) for row in adds]
         if len(keys) != len(set(keys)):
@@ -175,9 +203,10 @@ def main():
     def values(table):
         return ",\n".join("(" + ", ".join(quote(v) for v in row) + ")" for row in table)
 
-    add_sql = ("INSERT INTO rl_add (shortcode, ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, "
-               "longitude, telephone, opening_hours, menus)\nVALUES\n" + values(adds) + ";") if adds else ""
-    list_sql = ("INSERT INTO rl_order (shortcode, position, link_id, kakao_place_id)\nVALUES\n" + values(orders) + ";") if orders else ""
+    add_sql = ("INSERT INTO rl_add (shortcode, ord, add_key, add_provider, add_external_id, add_country, expected_place_id, name, "
+               "category, land_lot_address, road_address, latitude, longitude, telephone, opening_hours, menus)\nVALUES\n"
+               + values(adds) + ";") if adds else ""
+    list_sql = ("INSERT INTO rl_order (shortcode, position, link_id, add_key)\nVALUES\n" + values(orders) + ";") if orders else ""
     head = (f"SET NAMES utf8mb4 COLLATE {COLLATION};\n"
             f"SET @fix = {quote(args.fix)};\n"
             + fill(part["head"]).replace("{{RELINK_ROWS}}", values(rows)).replace("{{ADD_ROWS}}", add_sql)

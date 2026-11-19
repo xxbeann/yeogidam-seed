@@ -124,6 +124,12 @@ def main():
     # 연결 감사 파일은 짝마다 correct_google을, 실패 게시물 회차 파일은 맨 위 google_places 목록을 쓴다.
     targets = [(item["shortcode"], item["correct_google"]) for item in data.get("items") or [] if item.get("correct_google")]
     targets += [(google.get("source_shortcode") or "seed", google) for google in data.get("google_places") or []]
+    # 연결 감사의 빠진 칸(adds)은 place에 google_place_id가 있거나 google 칸으로 Google 장소를 적는다.
+    for item in data.get("adds") or []:
+        place = item.get("place")
+        google = item.get("google") or (place if isinstance(place, dict) and place.get("google_place_id") else None)
+        if google:
+            targets.append((item["shortcode"], google))
     places = {}
     for label, google in targets:
         place_id = google["google_place_id"]

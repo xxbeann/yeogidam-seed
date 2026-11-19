@@ -24,7 +24,7 @@
 --   성공 공유의 회원마다 보관(없을 때만, 시각은 그 회원의 마지막 공유)과 공유 연결을 batch(26)처럼 만든다. 붙이는 게시물은 실패로
 --   바꾸지 않는다.
 -- - 칸 순서(LIST_ROWS, 2026-11-11 정콩 결정 「게시물 순서대로」): 기존 연결을 두고 그 사이에 칸을 붙이는 게시물은 게시물마다 칸 순서
---   (position)와 칸마다 지금 연결(link_id)이나 붙일 장소(kakao_place_id)를 받는다. 바꾸기와 빼기를 한 뒤 그 게시물의 연결을 모두
+--   (position)와 칸마다 지금 연결(link_id)이나 붙일 장소(add_key, 'KAKAO:<카카오 ID>'나 'GOOGLE:<장소 ID>')를 받는다. 바꾸기와 빼기를 한 뒤 그 게시물의 연결을 모두
 --   지우고 칸 순서대로 다시 넣어 id 순서가 칸 순서가 되게 한다. 바뀌는 것은 media_places 행 번호뿐이고 장소, 보관, 공유 연결은
 --   그대로다(앱은 게시물의 장소를 id 순서로 보여 주고, media_places.id를 가리키는 표는 없다).
 -- 확인이 끝나기 전에는 쓰지 않고, 쓰기는 트랜잭션 하나다. 바꾸거나 지우거나 넣은 행은 작업용 DB의 mg_fix_backup에 원래 값(JSON)을
@@ -96,7 +96,11 @@ CREATE TABLE rl_add
 (
     shortcode        VARCHAR(64)     NOT NULL,
     ord              INT             NOT NULL,
-    kakao_place_id   VARCHAR(64)     NOT NULL,
+    add_key           VARCHAR(300)    NOT NULL,
+    add_provider      VARCHAR(20)     NOT NULL,
+    add_external_id   VARCHAR(255)    NOT NULL,
+    add_country       CHAR(2)         NOT NULL,
+    expected_place_id BIGINT,
     name             VARCHAR(255)    NOT NULL,
     category         VARCHAR(100),
     land_lot_address VARCHAR(255)    NOT NULL,
@@ -110,11 +114,11 @@ CREATE TABLE rl_add
     place_id         BIGINT,
     place_new        TINYINT         NOT NULL DEFAULT 0,
     PRIMARY KEY (shortcode, ord),
-    UNIQUE KEY uk_rl_add_place (shortcode, kakao_place_id)
+    UNIQUE KEY uk_rl_add_place (shortcode, add_key)
 );
 {{ADD_ROWS}}
 UPDATE rl_add a JOIN {{TARGET}}.media m ON m.media_shortcode = a.shortcode SET a.media_id = m.id;
-UPDATE rl_add a JOIN {{TARGET}}.places c ON c.map_provider = 'KAKAO' AND c.external_place_id = a.kakao_place_id
+UPDATE rl_add a JOIN {{TARGET}}.places c ON c.map_provider = a.add_provider AND c.external_place_id = a.add_external_id
 SET a.place_id = c.id;
 UPDATE rl_add SET place_new = (place_id IS NULL);
 -- 칸 순서: final_key는 바꾸기와 빼기를 한 뒤 그 칸에 남을 장소(지도 제공자:외부 ID)로, 미리 보기와 같은 장소가 두 칸에 남는지
@@ -124,13 +128,13 @@ CREATE TABLE rl_order
     shortcode      VARCHAR(64)  NOT NULL,
     position       INT          NOT NULL,
     link_id        BIGINT,
-    kakao_place_id VARCHAR(64),
+    add_key        VARCHAR(300),
     media_id       BIGINT,
     final_key      VARCHAR(300),
     place_id       BIGINT,
     PRIMARY KEY (shortcode, position),
     UNIQUE KEY uk_rl_order_link (link_id),
-    UNIQUE KEY uk_rl_order_add (shortcode, kakao_place_id)
+    UNIQUE KEY uk_rl_order_add (shortcode, add_key)
 );
 {{LIST_ROWS}}
 UPDATE rl_order o JOIN {{TARGET}}.media m ON m.media_shortcode = o.shortcode SET o.media_id = m.id;
@@ -140,7 +144,7 @@ JOIN {{TARGET}}.places p ON p.id = mp.place_id
 SET o.final_key = CONCAT(p.map_provider, ':', p.external_place_id);
 UPDATE rl_order o JOIN rl_target t ON t.mp_id = o.link_id
 SET o.final_key = IF(t.action = 'replace', CONCAT(t.correct_provider, ':', t.correct_external_id), NULL);
-UPDATE rl_order SET final_key = CONCAT('KAKAO:', kakao_place_id) WHERE kakao_place_id IS NOT NULL;
+UPDATE rl_order SET final_key = add_key WHERE add_key IS NOT NULL;
 CREATE TABLE rl_add_need
 (
     member_id     BIGINT      NOT NULL,
@@ -273,12 +277,19 @@ SELECT IF(NOT EXISTS (SELECT 1 FROM rl_order WHERE media_id IS NULL)
                               WHERE mp.media_id IN (SELECT media_id FROM rl_order)
                                 AND mp.id NOT IN (SELECT d.mp_id FROM rl_target d WHERE d.action = 'drop')
                                 AND NOT EXISTS (SELECT 1 FROM rl_order k WHERE k.link_id = mp.id))
-              AND NOT EXISTS (SELECT 1 FROM rl_order o WHERE o.kakao_place_id IS NOT NULL
-                              AND NOT EXISTS (SELECT 1 FROM rl_add a WHERE a.media_id = o.media_id AND a.kakao_place_id = o.kakao_place_id))
+              AND NOT EXISTS (SELECT 1 FROM rl_order o WHERE o.add_key IS NOT NULL
+                              AND NOT EXISTS (SELECT 1 FROM rl_add a WHERE a.media_id = o.media_id AND a.add_key = o.add_key))
               AND NOT EXISTS (SELECT 1 FROM rl_add a WHERE a.media_id IN (SELECT media_id FROM rl_order)
-                              AND NOT EXISTS (SELECT 1 FROM rl_order o WHERE o.media_id = a.media_id AND o.kakao_place_id = a.kakao_place_id))
+                              AND NOT EXISTS (SELECT 1 FROM rl_order o WHERE o.media_id = a.media_id AND o.add_key = a.add_key))
               AND NOT EXISTS (SELECT media_id FROM rl_order WHERE final_key IS NOT NULL GROUP BY media_id, final_key HAVING COUNT(*) > 1),
           'ok', (SELECT 'stop' UNION SELECT 'list does not match links and adds')) AS assert_list;
+
+-- 붙일 장소도 지도 제공자가 KAKAO(나라 KR)나 GOOGLE이고 키가 맞아야 하며, 운영에 있다고 본 장소는 찾은 장소와 같아야 한다.
+SELECT IF(NOT EXISTS (SELECT 1 FROM rl_add
+                      WHERE add_key <> CONCAT(add_provider, ':', add_external_id)
+                         OR NOT ((add_provider = 'KAKAO' AND add_country = 'KR') OR add_provider = 'GOOGLE')
+                         OR (expected_place_id IS NOT NULL AND NOT (place_id <=> expected_place_id))), 'ok',
+          (SELECT 'stop' UNION SELECT 'add place provider or expected place differs')) AS assert_add_provider;
 
 -- 미리 보기: 짝마다 할 일과, 보관함 규칙마다 바뀌는 보관 수
 SELECT x.media_shortcode AS shortcode, t.wrong_place_id, LEFT(w.name, 16) AS wrong_name, t.action,
@@ -302,7 +313,7 @@ SELECT a.shortcode, COUNT(*) AS adds, SUM(a.place_new) AS new_places,
        (SELECT COUNT(*) FROM {{TARGET}}.shared_media s
         WHERE s.media_id = a.media_id AND s.extraction_status = 'SUCCEEDED' AND s.deleted_at IS NULL) AS live_shares
 FROM rl_add a GROUP BY a.shortcode, a.media_id ORDER BY a.shortcode;
-SELECT o.shortcode, COUNT(*) AS slots, SUM(o.link_id IS NOT NULL) AS link_slots, SUM(o.kakao_place_id IS NOT NULL) AS add_slots,
+SELECT o.shortcode, COUNT(*) AS slots, SUM(o.link_id IS NOT NULL) AS link_slots, SUM(o.add_key IS NOT NULL) AS add_slots,
        SUM(o.final_key IS NOT NULL) AS places_after,
        (SELECT COUNT(*) FROM {{TARGET}}.media_places mp WHERE mp.media_id = o.media_id) AS places_now
 FROM rl_order o GROUP BY o.shortcode, o.media_id ORDER BY o.shortcode;
@@ -376,23 +387,23 @@ SET c.opening_hours = COALESCE(c.opening_hours, i.opening_hours), c.menus = COAL
 INSERT INTO {{TARGET}}.places (map_provider, external_place_id, country_code, kakao_place_id, name, category, land_lot_address,
                                road_address, latitude, longitude, kakao_place_url, telephone, thumbnail_key, thumbnail_source,
                                opening_hours, menus, created_at)
-SELECT 'KAKAO', a.kakao_place_id, 'KR', a.kakao_place_id, a.name, a.category, a.land_lot_address, a.road_address, a.latitude,
-       a.longitude, CONCAT('https://place.map.kakao.com/', a.kakao_place_id), a.telephone, x.thumbnail_key,
+SELECT a.add_provider, a.add_external_id, a.add_country, IF(a.add_provider = 'KAKAO', a.add_external_id, NULL), a.name, a.category,
+       a.land_lot_address, a.road_address, a.latitude, a.longitude,
+       IF(a.add_provider = 'KAKAO', CONCAT('https://place.map.kakao.com/', a.add_external_id), NULL), a.telephone, x.thumbnail_key,
        IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'), a.opening_hours, a.menus, CURRENT_TIMESTAMP(6)
-FROM (SELECT kakao_place_id, MIN(media_id) AS media_id FROM rl_add WHERE place_new = 1 GROUP BY kakao_place_id) f
-JOIN rl_add a ON a.kakao_place_id = f.kakao_place_id AND a.media_id = f.media_id
+FROM (SELECT add_key, MIN(media_id) AS media_id FROM rl_add WHERE place_new = 1 GROUP BY add_key) f
+JOIN rl_add a ON a.add_key = f.add_key AND a.media_id = f.media_id
 JOIN {{TARGET}}.media x ON x.id = a.media_id
-WHERE NOT EXISTS (SELECT 1 FROM {{TARGET}}.places c WHERE c.map_provider = 'KAKAO' AND c.external_place_id = a.kakao_place_id)
+WHERE NOT EXISTS (SELECT 1 FROM {{TARGET}}.places c WHERE c.map_provider = a.add_provider AND c.external_place_id = a.add_external_id)
 ORDER BY a.media_id, a.ord;
-UPDATE rl_add a JOIN {{TARGET}}.places c ON c.map_provider = 'KAKAO' AND c.external_place_id = a.kakao_place_id
+UPDATE rl_add a JOIN {{TARGET}}.places c ON c.map_provider = a.add_provider AND c.external_place_id = a.add_external_id
 SET a.place_id = c.id
 WHERE a.place_new = 1;
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
 SELECT @fix, 'places', c.id, 'insert', JSON_OBJECT('id', c.id, 'map_provider', c.map_provider, 'external_place_id', c.external_place_id)
 FROM {{TARGET}}.places c
-WHERE c.map_provider = 'KAKAO'
-  AND c.external_place_id IN (SELECT kakao_place_id FROM rl_add WHERE place_new = 1)
-  AND c.id NOT IN (SELECT correct_place_id FROM rl_target
+JOIN (SELECT DISTINCT place_id FROM rl_add WHERE place_new = 1) n ON n.place_id = c.id
+WHERE c.id NOT IN (SELECT correct_place_id FROM rl_target
                    WHERE action = 'replace' AND correct_new = 1 AND correct_place_id IS NOT NULL);
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
 SELECT @fix, 'places', c.id, 'update', JSON_OBJECT('opening_hours', c.opening_hours, 'menus', c.menus)
@@ -422,7 +433,7 @@ WHERE a.media_id NOT IN (SELECT media_id FROM rl_order);
 -- 2-1. 칸 순서가 있는 게시물: 바꾸기와 빼기를 한 지금 연결과 붙일 장소를 칸 순서대로 모으고, 연결을 모두 지운 뒤 그 순서로 다시
 --      넣는다. 뺀 연결은 행이 없어 칸에서 빠진다. 지운 행과 새 행을 모두 mg_fix_backup에 남긴다.
 UPDATE rl_order o JOIN {{TARGET}}.media_places mp ON mp.id = o.link_id AND mp.media_id = o.media_id SET o.place_id = mp.place_id;
-UPDATE rl_order o JOIN rl_add a ON a.media_id = o.media_id AND a.kakao_place_id = o.kakao_place_id SET o.place_id = a.place_id;
+UPDATE rl_order o JOIN rl_add a ON a.media_id = o.media_id AND a.add_key = o.add_key SET o.place_id = a.place_id;
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
 SELECT @fix, 'media_places', mp.id, 'delete', JSON_OBJECT('id', mp.id, 'media_id', mp.media_id, 'place_id', mp.place_id)
 FROM {{TARGET}}.media_places mp WHERE mp.media_id IN (SELECT media_id FROM rl_order);
