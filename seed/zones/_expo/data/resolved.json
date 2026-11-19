@@ -1,0 +1,5825 @@
+{
+ "Df0wRAchWgz": [
+  {
+   "order": 0,
+   "name_as_written": "띰카페바이원플레이 잠실점",
+   "search_name": "띰카페바이원플레이 잠실점",
+   "address_raw": "서울 송파구 백제고분로7길 20 3층",
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.510500076852,
+     "lng": 127.081009064953
+    },
+    {
+     "kind": "location_tag",
+     "lat": 37.504005980815,
+     "lng": 127.09479680539
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "255221075",
+    "name": "띰카페 원플레이잠실점",
+    "category": "음식점 > 카페",
+    "road_address": "서울 송파구 백제고분로7길 20",
+    "address": "서울 송파구 잠실동 192-12",
+    "latitude": 37.5105002567425,
+    "longitude": 127.081009517569,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0,
+     "location_tag": 1414
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "255221075",
+     "name": "띰카페 원플레이잠실점",
+     "category": "음식점 > 카페",
+     "road_address": "서울 송파구 백제고분로7길 20",
+     "address": "서울 송파구 잠실동 192-12",
+     "latitude": 37.5105002567425,
+     "longitude": 127.081009517569,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0,
+      "location_tag": 1414
+     }
+    },
+    {
+     "kakao_place_id": "1083110385",
+     "name": "띰카페바이원플레이 수원역점",
+     "category": "음식점 > 카페",
+     "road_address": "경기 수원시 권선구 세화로154번길 10",
+     "address": "경기 수원시 권선구 서둔동 414",
+     "latitude": 37.2657586762097,
+     "longitude": 126.995249204016,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 28249,
+      "location_tag": 27914
+     }
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "잠실 롯데월드몰",
+   "search_name": "롯데월드몰",
+   "address_raw": "서울 송파구 올림픽로 300 롯데월드몰",
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5137129859207,
+     "lng": 127.104301829165
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "올림픽로",
+    "롯데월드몰",
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "270994435",
+    "name": "온스토어 롯데월드몰",
+    "category": "스포츠,레저 > 스포츠용품",
+    "road_address": "서울 송파구 올림픽로 300",
+    "address": "서울 송파구 신천동 29",
+    "latitude": 37.513712986420245,
+    "longitude": 127.10430126361484,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "caption_address_300",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "270994435",
+     "name": "온스토어 롯데월드몰",
+     "category": "스포츠,레저 > 스포츠용품",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513712986420245,
+     "longitude": 127.10430126361484,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "3020864",
+     "name": "무신사 스탠다드 롯데월드몰 잠실점",
+     "category": "가정,생활 > 패션 > 의류판매 > 무신사 스탠다드",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513756263502145,
+     "longitude": 127.1042685218463,
+     "telephone": "0507-872-3726",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 6
+     }
+    },
+    {
+     "kakao_place_id": "14650655",
+     "name": "롯데월드타워&롯데월드몰",
+     "category": "가정,생활 > 복합쇼핑몰",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5136519138098,
+     "longitude": 127.104079482694,
+     "telephone": "02-3213-5000",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 21
+     }
+    },
+    {
+     "kakao_place_id": "26239775",
+     "name": "ZARA 롯데월드타워&롯데월드몰점",
+     "category": "가정,생활 > 패션 > 의류판매 > 수입의류 > ZARA",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.51401721712247,
+     "longitude": 127.10465006801265,
+     "telephone": "080-305-1200",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 46
+     }
+    },
+    {
+     "kakao_place_id": "1008026261",
+     "name": "키친205 롯데월드몰점",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.514090261436095,
+     "longitude": 127.1045789101822,
+     "telephone": "02-3213-2831",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 49
+     }
+    },
+    {
+     "kakao_place_id": "1073513189",
+     "name": "오레노라멘 롯데월드몰점",
+     "category": "음식점 > 일식 > 일본식라면",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.51330958663542,
+     "longitude": 127.10401792810576,
+     "telephone": "02-3213-4525",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 51
+     }
+    },
+    {
+     "kakao_place_id": "615034120",
+     "name": "쌤쌤쌤 롯데월드몰점",
+     "category": "음식점 > 양식",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.514080161942864,
+     "longitude": 127.1047915444209,
+     "telephone": "02-3213-4540",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 59
+     }
+    },
+    {
+     "kakao_place_id": "26239753",
+     "name": "유니클로 롯데월드몰점",
+     "category": "가정,생활 > 패션 > 의류판매 > 유니클로",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513670940083664,
+     "longitude": 127.10497873518096,
+     "telephone": "02-3213-4100",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 60
+     }
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "젠틀몬스터",
+   "search_name": "젠틀몬스터",
+   "address_raw": "서울 송파구 올림픽로 300 롯데월드몰",
+   "hint": "서울 송파구 잠실 롯데월드몰",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5137129859207,
+     "lng": 127.104301829165
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "올림픽로",
+    "롯데월드몰",
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "1316660533",
+    "name": "젠틀몬스터 서울 롯데타워",
+    "category": "가정,생활 > 패션 > 패션잡화점 > 안경,렌즈",
+    "road_address": "서울 송파구 올림픽로 300",
+    "address": "서울 송파구 신천동 29",
+    "latitude": 37.5134851419435,
+    "longitude": 127.10315061868167,
+    "telephone": "02-3213-4143",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 105
+    }
+   },
+   "method": "caption_address_300",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1316660533",
+     "name": "젠틀몬스터 서울 롯데타워",
+     "category": "가정,생활 > 패션 > 패션잡화점 > 안경,렌즈",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5134851419435,
+     "longitude": 127.10315061868167,
+     "telephone": "02-3213-4143",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 105
+     }
+    },
+    {
+     "kakao_place_id": "1066531996",
+     "name": "젠틀몬스터 롯데에비뉴엘잠실점면세점",
+     "category": "가정,생활 > 패션 > 패션잡화점",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5131573257039,
+     "longitude": 127.101941027781,
+     "telephone": "02-3213-3793",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 217
+     }
+    },
+    {
+     "kakao_place_id": "26463883",
+     "name": "젠틀몬스터 롯데백화점잠실점",
+     "category": "가정,생활 > 패션 > 패션잡화점 > 안경,렌즈",
+     "road_address": "서울 송파구 올림픽로 240",
+     "address": "서울 송파구 잠실동 40-1",
+     "latitude": 37.51205325525066,
+     "longitude": 127.09916612389878,
+     "telephone": "02-2143-1879",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 489
+     }
+    },
+    {
+     "kakao_place_id": "893722212",
+     "name": "젠틀몬스터 현대백화점 무역센터점",
+     "category": "가정,생활 > 패션 > 패션잡화점 > 안경,렌즈",
+     "road_address": "서울 강남구 테헤란로 517",
+     "address": "서울 강남구 삼성동 159-7",
+     "latitude": 37.508459426184004,
+     "longitude": 127.05996348705283,
+     "telephone": "02-3467-8358",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3954
+     }
+    },
+    {
+     "kakao_place_id": "394709488",
+     "name": "젠틀몬스터 하우스노웨어 서울",
+     "category": "가정,생활 > 패션 > 패션잡화점 > 안경,렌즈",
+     "road_address": "서울 성동구 뚝섬로 433",
+     "address": "서울 성동구 성수동2가 261",
+     "latitude": 37.5381625045309,
+     "longitude": 127.058705306331,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4854
+     }
+    },
+    {
+     "kakao_place_id": "26617120",
+     "name": "젠틀몬스터 갤러리아압구정점",
+     "category": "가정,생활 > 패션 > 패션잡화점 > 안경,렌즈",
+     "road_address": "서울 강남구 압구정로 343",
+     "address": "서울 강남구 압구정동 494",
+     "latitude": 37.528541390141925,
+     "longitude": 127.03980573837356,
+     "telephone": "02-6905-3816",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5922
+     }
+    },
+    {
+     "kakao_place_id": "1883323900",
+     "name": "젠틀몬스터 하우스도산",
+     "category": "가정,생활 > 패션 > 패션잡화점 > 안경,렌즈",
+     "road_address": "서울 강남구 압구정로46길 50",
+     "address": "서울 강남구 신사동 649-8",
+     "latitude": 37.525451352648886,
+     "longitude": 127.0357405378771,
+     "telephone": "070-4128-2126",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 6186
+     }
+    },
+    {
+     "kakao_place_id": "26897232",
+     "name": "젠틀몬스터 신사가로수길 플래그십 스토어",
+     "category": "가정,생활 > 패션 > 패션잡화점 > 안경,렌즈",
+     "road_address": "서울 강남구 압구정로10길 23",
+     "address": "서울 강남구 신사동 533-6",
+     "latitude": 37.5221074728979,
+     "longitude": 127.022077080808,
+     "telephone": "070-5080-0196",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 7312
+     }
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "애플스토어",
+   "search_name": "애플스토어",
+   "address_raw": "서울 송파구 올림픽로 300 롯데월드몰",
+   "hint": "서울 송파구 잠실 롯데월드몰",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5137129859207,
+     "lng": 127.104301829165
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "올림픽로",
+    "롯데월드몰",
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "87741723",
+    "name": "Apple 잠실",
+    "category": "가정,생활 > 전자제품 > 전자제품서비스센터 > 통신기기수리 > Apple 공인서비스센터",
+    "road_address": "서울 송파구 올림픽로 300",
+    "address": "서울 송파구 신천동 29",
+    "latitude": 37.5139978977813,
+    "longitude": 127.10408109426407,
+    "telephone": "080-500-0098",
+    "via": "api",
+    "name_match": false,
+    "dist_m": {
+     "caption_address": 37
+    }
+   },
+   "method": "address_exact_other_name",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1735048462",
+     "name": "애플스토어 이마트 안양점",
+     "category": "가정,생활 > 전자제품 > 전자제품서비스센터 > 휴대폰수리",
+     "road_address": "경기 안양시 동안구 관악대로 104",
+     "address": "경기 안양시 동안구 비산동 411-8",
+     "latitude": 37.3983756770212,
+     "longitude": 126.935345977025,
+     "telephone": "031-380-3406",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 19670
+     }
+    },
+    {
+     "kakao_place_id": "2101722014",
+     "name": "애플스토어 하이마트 경산점",
+     "category": "가정,생활 > 전자제품 > 전자제품판매",
+     "road_address": "경북 경산시 대학로 74",
+     "address": "경북 경산시 정평동 255-2",
+     "latitude": 35.8336037441236,
+     "longitude": 128.73088820668,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 236519
+     }
+    },
+    {
+     "kakao_place_id": "626286288",
+     "name": "애플스토어",
+     "category": "가정,생활 > 취미 > 복권",
+     "road_address": "전남광주통합특별시 광산구 목련로 64-1",
+     "address": "전남광주통합특별시 광산구 산정동 942-2",
+     "latitude": 35.1722119648855,
+     "longitude": 126.804784060703,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 261741
+     }
+    },
+    {
+     "kakao_place_id": "87741723",
+     "name": "Apple 잠실",
+     "category": "가정,생활 > 전자제품 > 전자제품서비스센터 > 통신기기수리 > Apple 공인서비스센터",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5139978977813,
+     "longitude": 127.10408109426407,
+     "telephone": "080-500-0098",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 37
+     }
+    },
+    {
+     "kakao_place_id": "398951342",
+     "name": "Apple 강남",
+     "category": "가정,생활 > 전자제품 > 전자제품서비스센터 > 통신기기수리 > Apple 공인서비스센터",
+     "road_address": "서울 강남구 강남대로 464",
+     "address": "서울 강남구 역삼동 809",
+     "latitude": 37.5036902997713,
+     "longitude": 127.025310702725,
+     "telephone": "080-500-0456",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 7056
+     }
+    },
+    {
+     "kakao_place_id": "591186900",
+     "name": "Apple 가로수길",
+     "category": "가정,생활 > 전자제품 > 전자제품서비스센터 > 통신기기수리 > Apple 공인서비스센터",
+     "road_address": "서울 강남구 가로수길 43",
+     "address": "서울 강남구 신사동 534-19",
+     "latitude": 37.520819816124934,
+     "longitude": 127.02272940977892,
+     "telephone": "080-500-0029",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 7238
+     }
+    },
+    {
+     "kakao_place_id": "1577678408",
+     "name": "애플 에이스토어 왕십리점",
+     "category": "가정,생활 > 전자제품 > 전자제품판매 > 에이스토어",
+     "road_address": "서울 성동구 왕십리광장로 17",
+     "address": "서울 성동구 행당동 168-151",
+     "latitude": 37.5614409428574,
+     "longitude": 127.038391477602,
+     "telephone": "0507-1492-1573",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 7870
+     }
+    },
+    {
+     "kakao_place_id": "212149890",
+     "name": "Apple 하남",
+     "category": "가정,생활 > 전자제품 > 전자제품서비스센터 > 통신기기수리 > Apple 공인서비스센터",
+     "road_address": "경기 하남시 미사대로 750",
+     "address": "경기 하남시 신장동 616",
+     "latitude": 37.545694260622504,
+     "longitude": 127.22402674722991,
+     "telephone": "080-500-3006",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 11140
+     }
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "name_as_written": "아틀리에폰드 베이크앤모어",
+   "search_name": "아틀리에폰드 베이크앤모어",
+   "address_raw": "서울 송파구 올림픽로 300 롯데월드몰",
+   "hint": "서울 송파구 잠실 롯데월드몰 5층",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5137129859207,
+     "lng": 127.104301829165
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "올림픽로",
+    "롯데월드몰",
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "1772949090",
+    "name": "아틀리에폰드 베이크앤 모어",
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "road_address": "서울 송파구 올림픽로 300",
+    "address": "서울 송파구 신천동 29",
+    "latitude": 37.5138226229144,
+    "longitude": 127.103602393754,
+    "telephone": "02-3213-4513",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 63
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1772949090",
+     "name": "아틀리에폰드 베이크앤 모어",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5138226229144,
+     "longitude": 127.103602393754,
+     "telephone": "02-3213-4513",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 63
+     }
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "name_as_written": "곰국시집",
+   "search_name": "곰국시집",
+   "address_raw": "서울 송파구 올림픽로 300 롯데월드몰",
+   "hint": "서울 송파구 잠실 롯데월드몰",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5137129859207,
+     "lng": 127.104301829165
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "올림픽로",
+    "롯데월드몰",
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "168184286",
+    "name": "곰국시집 롯데월드몰점",
+    "category": "음식점 > 한식 > 국수",
+    "road_address": "서울 송파구 올림픽로 300",
+    "address": "서울 송파구 신천동 29",
+    "latitude": 37.51349438773953,
+    "longitude": 127.1039095990465,
+    "telephone": "02-3213-4577",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 42
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "168184286",
+     "name": "곰국시집 롯데월드몰점",
+     "category": "음식점 > 한식 > 국수",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.51349438773953,
+     "longitude": 127.1039095990465,
+     "telephone": "02-3213-4577",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 42
+     }
+    },
+    {
+     "kakao_place_id": "8203856",
+     "name": "곰국시집 명동점",
+     "category": "음식점 > 한식 > 국수",
+     "road_address": "서울 중구 명동10길 19-3",
+     "address": "서울 중구 명동2가 3-3",
+     "latitude": 37.5630663001855,
+     "longitude": 126.98561420138171,
+     "telephone": "02-756-3449",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 11817
+     }
+    },
+    {
+     "kakao_place_id": "13288123",
+     "name": "곰국시집",
+     "category": "음식점 > 한식 > 국수",
+     "road_address": "서울 중구 무교로 24",
+     "address": "서울 중구 무교동 12-1",
+     "latitude": 37.5680587035237,
+     "longitude": 126.979421615069,
+     "telephone": "02-756-3249",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 12560
+     }
+    },
+    {
+     "kakao_place_id": "841344856",
+     "name": "더 평냉",
+     "category": "음식점 > 한식 > 냉면",
+     "road_address": "서울 송파구 백제고분로 282",
+     "address": "서울 송파구 석촌동 210-6",
+     "latitude": 37.5022397777984,
+     "longitude": 127.097766623793,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 1400
+     }
+    },
+    {
+     "kakao_place_id": "8165290",
+     "name": "화진포막국수 강동구청점",
+     "category": "음식점 > 한식 > 국수",
+     "road_address": "서울 강동구 성내로10길 12",
+     "address": "서울 강동구 성내동 559-9",
+     "latitude": 37.5284409724457,
+     "longitude": 127.124554380837,
+     "telephone": "02-478-1539",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 2423
+     }
+    },
+    {
+     "kakao_place_id": "342192864",
+     "name": "든든한가",
+     "category": "음식점 > 한식",
+     "road_address": "서울 강동구 양재대로85길 36",
+     "address": "서울 강동구 성내동 438-25",
+     "latitude": 37.5248442276386,
+     "longitude": 127.132776130411,
+     "telephone": "02-471-1176",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 2800
+     }
+    },
+    {
+     "kakao_place_id": "1687656382",
+     "name": "명동곰국시",
+     "category": "음식점 > 한식 > 국수 > 칼국수",
+     "road_address": "서울 강동구 강동대로53길 86",
+     "address": "서울 강동구 성내동 430-27",
+     "latitude": 37.5265153964094,
+     "longitude": 127.13294426146,
+     "telephone": "02-471-0789",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 2900
+     }
+    },
+    {
+     "kakao_place_id": "94514767",
+     "name": "육송면옥",
+     "category": "음식점 > 샤브샤브",
+     "road_address": "서울 송파구 법원로6길 7",
+     "address": "서울 송파구 문정동 651-14",
+     "latitude": 37.4835287839601,
+     "longitude": 127.121778669988,
+     "telephone": "02-403-3890",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 3694
+     }
+    }
+   ]
+  },
+  {
+   "order": 6,
+   "name_as_written": "석촌호수 루미나리에",
+   "search_name": "석촌호수",
+   "address_raw": "서울 송파구 잠실동",
+   "hint": "서울 송파구 잠실 석촌호수",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실동",
+    "잠실",
+    "석촌호수"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "7947003",
+     "name": "석촌호수 서호",
+     "category": "여행 > 관광,명소 > 호수",
+     "road_address": null,
+     "address": "서울 송파구 잠실동 47",
+     "latitude": 37.5076807262772,
+     "longitude": 127.099112837006,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "27212955",
+     "name": "석촌호수 동호",
+     "category": "여행 > 관광,명소 > 호수",
+     "road_address": null,
+     "address": "서울 송파구 신천동 32",
+     "latitude": 37.5116212351376,
+     "longitude": 127.105899949393,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1769344424",
+     "name": "석촌호수 아뜰리에",
+     "category": "문화,예술 > 문화시설 > 공연장,연극극장",
+     "road_address": "서울 송파구 석촌호수로 191",
+     "address": "서울 송파구 잠실동 47",
+     "latitude": 37.506787547052156,
+     "longitude": 127.09837424534314,
+     "telephone": "02-2147-3246",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "26936343",
+     "name": "석촌호수효성해링턴타워",
+     "category": "부동산 > 주거시설 > 도시형생활주택",
+     "road_address": "서울 송파구 석촌호수로 210",
+     "address": "서울 송파구 석촌동 24-3",
+     "latitude": 37.50651005002503,
+     "longitude": 127.10050014986251,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "27171696",
+     "name": "잠실석촌호수나인파크오피스텔",
+     "category": "부동산 > 주거시설 > 오피스텔",
+     "road_address": "서울 송파구 송파대로49길 52",
+     "address": "서울 송파구 석촌동 24-11",
+     "latitude": 37.50614264932925,
+     "longitude": 127.09918657978626,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "26563536",
+     "name": "석촌호수산책길",
+     "category": "여행 > 관광,명소 > 도보여행",
+     "road_address": null,
+     "address": "서울 송파구 송파동",
+     "latitude": 37.51008968822101,
+     "longitude": 127.1057213421415,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "15144869",
+     "name": "석촌호수교차로",
+     "category": "교통,수송 > 도로시설 > 교차로",
+     "road_address": null,
+     "address": "서울 송파구 석촌동",
+     "latitude": 37.5086424928349,
+     "longitude": 127.103896087039,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1039704842",
+     "name": "석촌호수수변무대",
+     "category": "문화,예술 > 문화시설 > 공연장,연극극장",
+     "road_address": null,
+     "address": "서울 송파구 신천동 32",
+     "latitude": 37.5122283443667,
+     "longitude": 127.105078511868,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "Df137NRSBgv": [
+  {
+   "order": 0,
+   "name_as_written": "커픽스",
+   "search_name": "커픽스",
+   "address_raw": "서울 송파구 가락로11길 27 욱빈힐타움 1층",
+   "hint": "서울 송파구 석촌동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5027642298584,
+     "lng": 127.103710497022
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "욱빈힐타움",
+    "석촌동"
+   ],
+   "picked": {
+    "kakao_place_id": "1189004440",
+    "name": "커픽스",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "서울 송파구 가락로11길 27",
+    "address": "서울 송파구 석촌동 263-12",
+    "latitude": 37.502764500266,
+    "longitude": 127.103710384303,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1189004440",
+     "name": "커픽스",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "서울 송파구 가락로11길 27",
+     "address": "서울 송파구 석촌동 263-12",
+     "latitude": 37.502764500266,
+     "longitude": 127.103710384303,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "369290865",
+     "name": "커픽스",
+     "category": "음식점 > 카페",
+     "road_address": "서울 관악구 신림로 161",
+     "address": "서울 관악구 신림동 395-48",
+     "latitude": 37.4734983975649,
+     "longitude": 126.933063288784,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 15404
+     }
+    }
+   ]
+  }
+ ],
+ "Df1PounzF8D": [
+  {
+   "order": 0,
+   "name_as_written": "텍사스로드하우스",
+   "search_name": "텍사스로드하우스",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 방이동 석촌호수",
+   "phone": null,
+   "from": "caption",
+   "confidence": "medium",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "방이동",
+    "석촌호수"
+   ],
+   "picked": {
+    "kakao_place_id": "2049889063",
+    "name": "텍사스로드하우스 잠실본점",
+    "category": "음식점 > 패밀리레스토랑",
+    "road_address": "서울 송파구 오금로 87",
+    "address": "서울 송파구 방이동 22-5",
+    "latitude": 37.5146102775184,
+    "longitude": 127.107437966267,
+    "telephone": "02-3432-6580",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "2049889063",
+     "name": "텍사스로드하우스 잠실본점",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "서울 송파구 오금로 87",
+     "address": "서울 송파구 방이동 22-5",
+     "latitude": 37.5146102775184,
+     "longitude": 127.107437966267,
+     "telephone": "02-3432-6580",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1837479176",
+     "name": "텍사스로드하우스 현대백화점판교점",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "경기 성남시 분당구 판교역로146번길 20",
+     "address": "경기 성남시 분당구 백현동 541",
+     "latitude": 37.3934004501938,
+     "longitude": 127.11248431773177,
+     "telephone": "031-5170-1046",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "77890758",
+     "name": "텍사스로드하우스 더현대대구",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "대구 중구 달구벌대로 2077",
+     "address": "대구 중구 계산동2가 200",
+     "latitude": 35.86680737928432,
+     "longitude": 128.59085833110018,
+     "telephone": "053-245-2981",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1520222538",
+     "name": "텍사스로드하우스 현대프리미엄아울렛 송도점",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "인천 연수구 송도국제대로 123",
+     "address": "인천 연수구 송도동 168-1",
+     "latitude": 37.38243275768733,
+     "longitude": 126.6583037343664,
+     "telephone": "032-727-2327",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "254725288",
+     "name": "텍사스로드하우스 현대프리미엄아울렛 스페이스원점",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "경기 남양주시 다산순환로 50",
+     "address": "경기 남양주시 다산동 6141",
+     "latitude": 37.61582114858387,
+     "longitude": 127.152969727157,
+     "telephone": "031-8078-2058",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1444926959",
+     "name": "텍사스로드하우스 현대프리미엄아울렛 김포점",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "경기 김포시 고촌읍 아라육로152번길 100",
+     "address": "경기 김포시 고촌읍 전호리 654",
+     "latitude": 37.59894243867318,
+     "longitude": 126.78538805140306,
+     "telephone": "031-8048-2107",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "119090585",
+     "name": "텍사스로드하우스 현대백화점 중동점 EAST",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "경기 부천시 원미구 길주로 180",
+     "address": "경기 부천시 원미구 중동 1164-1",
+     "latitude": 37.50438120649869,
+     "longitude": 126.76240648785851,
+     "telephone": "032-623-2893",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "Df3-QaWzpra": [
+  {
+   "order": 0,
+   "name_as_written": "롯데월드타워 월드파크 잔디광장",
+   "search_name": "롯데월드타워 월드파크",
+   "address_raw": "서울 송파구 올림픽로 300 롯데월드타워 월드파크 잔디광장",
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5137129859207,
+     "lng": 127.104301829165
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "올림픽로",
+    "롯데월드타워",
+    "월드파크",
+    "잔디광장",
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "1101819611",
+    "name": "월드파크",
+    "category": "여행 > 관광,명소 > 광장",
+    "road_address": "서울 송파구 올림픽로 300",
+    "address": "서울 송파구 신천동 29",
+    "latitude": 37.5129629839861,
+    "longitude": 127.104716461498,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 91
+    }
+   },
+   "method": "address_exact_name",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1101819611",
+     "name": "월드파크",
+     "category": "여행 > 관광,명소 > 광장",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5129629839861,
+     "longitude": 127.104716461498,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 91
+     }
+    },
+    {
+     "kakao_place_id": "1618108632",
+     "name": "2026 롯데타운 크리스마스 마켓",
+     "category": "이슈 > 이벤트 > 페스티벌",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5137129854214,
+     "longitude": 127.104302394716,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1051101469",
+     "name": "시네파크 롯데시네마월드타워",
+     "category": "문화,예술 > 문화시설",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513860848323,
+     "longitude": 127.105207484357,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 82
+     }
+    }
+   ]
+  }
+ ],
+ "Df3fck1h9Zj": [
+  {
+   "order": 0,
+   "name_as_written": "댓츄라이트 츄러스&아이스크림 카페",
+   "search_name": "댓츄라이트",
+   "address_raw": "서울 송파구 백제고분로41길 21-25 1층 101호 코너건물",
+   "hint": "서울 송파구 잠실 석촌호수",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5071584179786,
+     "lng": 127.106159543727
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "코너건물",
+    "잠실",
+    "석촌호수"
+   ],
+   "picked": {
+    "kakao_place_id": "1866613620",
+    "name": "댓츄라이트",
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "road_address": "서울 송파구 백제고분로41길 21-25",
+    "address": "서울 송파구 송파동 13",
+    "latitude": 37.5071583279799,
+    "longitude": 127.1061594305,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1866613620",
+     "name": "댓츄라이트",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 송파구 백제고분로41길 21-25",
+     "address": "서울 송파구 송파동 13",
+     "latitude": 37.5071583279799,
+     "longitude": 127.1061594305,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
+ ],
+ "Df4KVLYPxoy": [
+  {
+   "order": 0,
+   "name_as_written": "잠실 롯데월드타워 월드파크(잔디광장)",
+   "search_name": "롯데월드타워 월드파크",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실"
+   ],
+   "picked": null,
+   "method": "one_outside_region",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1101819611",
+     "name": "월드파크",
+     "category": "여행 > 관광,명소 > 광장",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5129629839861,
+     "longitude": 127.104716461498,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1618108632",
+     "name": "2026 롯데타운 크리스마스 마켓",
+     "category": "이슈 > 이벤트 > 페스티벌",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5137129854214,
+     "longitude": 127.104302394716,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1051101469",
+     "name": "시네파크 롯데시네마월드타워",
+     "category": "문화,예술 > 문화시설",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513860848323,
+     "longitude": 127.105207484357,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "Df4iJBwg_tY": [
+  {
+   "order": 0,
+   "name_as_written": "국립스포츠박물관 1층 도서관",
+   "search_name": "국립스포츠박물관",
+   "address_raw": "서울 송파구 올림픽로 424",
+   "hint": "서울 송파구 잠실 방이동 올림픽공원",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5204865731912,
+     "lng": 127.11569004618
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "올림픽로",
+    "잠실",
+    "방이동"
+   ],
+   "picked": {
+    "kakao_place_id": "499024073",
+    "name": "국립스포츠박물관",
+    "category": "문화,예술 > 문화시설 > 박물관",
+    "road_address": "서울 송파구 올림픽로 424",
+    "address": "서울 송파구 방이동 88",
+    "latitude": 37.52011802668889,
+    "longitude": 127.115174215937,
+    "telephone": "02-410-1300",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 61
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1327989125",
+     "name": "국립스포츠박물관 도서관",
+     "category": "교육,학문 > 학습시설 > 도서관",
+     "road_address": null,
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.520188289333,
+     "longitude": 127.115190160738,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 55
+     }
+    },
+    {
+     "kakao_place_id": "499024073",
+     "name": "국립스포츠박물관",
+     "category": "문화,예술 > 문화시설 > 박물관",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.52011802668889,
+     "longitude": 127.115174215937,
+     "telephone": "02-410-1300",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 61
+     }
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "올림픽공원",
+   "search_name": "올림픽공원",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 방이동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "방이동"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "8023565",
+     "name": "올림픽공원",
+     "category": "여행 > 공원",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88-3",
+     "latitude": 37.5205340628851,
+     "longitude": 127.120812783275,
+     "telephone": "02-410-1114",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "17591998",
+     "name": "올림픽공원 티켓링크라이브아레나",
+     "category": "스포츠,레저 > 스포츠시설",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88-2",
+     "latitude": 37.5174000262378,
+     "longitude": 127.126314207965,
+     "telephone": "02-410-1114",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "713912371",
+     "name": "스마일에너지 올림픽공원주유소",
+     "category": "교통,수송 > 자동차 > 주유,가스 > 주유소 > S-OIL",
+     "road_address": "서울 송파구 올림픽로 499",
+     "address": "서울 송파구 풍납동 401-6",
+     "latitude": 37.52697897070466,
+     "longitude": 127.11810013064678,
+     "telephone": "02-477-1906",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "7937737",
+     "name": "올림픽공원 88잔디마당",
+     "category": "문화,예술 > 문화시설 > 공연장,연극극장",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.5188282772652,
+     "longitude": 127.125316652705,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "11334700",
+     "name": "올림픽공원 우리금융아트홀",
+     "category": "문화,예술 > 문화시설 > 공연장,연극극장",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88-2",
+     "latitude": 37.516745478832,
+     "longitude": 127.125014546617,
+     "telephone": "02-2180-3518",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "797611010",
+     "name": "올림픽공원 SK올림픽핸드볼경기장 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.51686942212425,
+     "longitude": 127.12707344641689,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "18049512",
+     "name": "올림픽공원 올림픽회관",
+     "category": "여행 > 공원시설물",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.520496155598,
+     "longitude": 127.11547343524,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "8313691",
+     "name": "올림픽공원 몽촌토성",
+     "category": "여행 > 관광,명소 > 문화유적 > 산성,성곽",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.522727339467,
+     "longitude": 127.118802715202,
+     "telephone": "02-2147-2001",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "저스트행복",
+   "search_name": "저스트행복",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 방이동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "방이동"
+   ],
+   "picked": {
+    "kakao_place_id": "312511687",
+    "name": "저스트행복",
+    "category": "음식점 > 술집",
+    "road_address": "서울 송파구 올림픽로32길 41",
+    "address": "서울 송파구 방이동 99-21",
+    "latitude": 37.5129320578305,
+    "longitude": 127.110957777253,
+    "telephone": "010-8210-9698",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "312511687",
+     "name": "저스트행복",
+     "category": "음식점 > 술집",
+     "road_address": "서울 송파구 올림픽로32길 41",
+     "address": "서울 송파구 방이동 99-21",
+     "latitude": 37.5129320578305,
+     "longitude": 127.110957777253,
+     "telephone": "010-8210-9698",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "16445619",
+     "name": "행복을여는서래약국",
+     "category": "의료,건강 > 약국",
+     "road_address": "서울 서초구 서래로5길 3",
+     "address": "서울 서초구 반포동 96-3",
+     "latitude": 37.497713920428865,
+     "longitude": 126.9981182460671,
+     "telephone": "02-537-6979",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "Df4l_T-yXFl": [
+  {
+   "order": 0,
+   "name_as_written": "잠실 롯데월드타워 월드파크 잔디광장",
+   "search_name": "롯데월드타워 월드파크",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실"
+   ],
+   "picked": null,
+   "method": "one_outside_region",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1101819611",
+     "name": "월드파크",
+     "category": "여행 > 관광,명소 > 광장",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5129629839861,
+     "longitude": 127.104716461498,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1618108632",
+     "name": "2026 롯데타운 크리스마스 마켓",
+     "category": "이슈 > 이벤트 > 페스티벌",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5137129854214,
+     "longitude": 127.104302394716,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1051101469",
+     "name": "시네파크 롯데시네마월드타워",
+     "category": "문화,예술 > 문화시설",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513860848323,
+     "longitude": 127.105207484357,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "Df4uLaCzkcj": [
+  {
+   "order": 0,
+   "name_as_written": "잠실 롯데월드타워 월드파크 잔디광장",
+   "search_name": "롯데월드타워 월드파크",
+   "address_raw": "서울 송파구 올림픽로 300",
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5137129859207,
+     "lng": 127.104301829165
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "올림픽로",
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "1101819611",
+    "name": "월드파크",
+    "category": "여행 > 관광,명소 > 광장",
+    "road_address": "서울 송파구 올림픽로 300",
+    "address": "서울 송파구 신천동 29",
+    "latitude": 37.5129629839861,
+    "longitude": 127.104716461498,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 91
+    }
+   },
+   "method": "address_exact_name",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1101819611",
+     "name": "월드파크",
+     "category": "여행 > 관광,명소 > 광장",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5129629839861,
+     "longitude": 127.104716461498,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 91
+     }
+    },
+    {
+     "kakao_place_id": "1618108632",
+     "name": "2026 롯데타운 크리스마스 마켓",
+     "category": "이슈 > 이벤트 > 페스티벌",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5137129854214,
+     "longitude": 127.104302394716,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1051101469",
+     "name": "시네파크 롯데시네마월드타워",
+     "category": "문화,예술 > 문화시설",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513860848323,
+     "longitude": 127.105207484357,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 82
+     }
+    }
+   ]
+  }
+ ],
+ "Df5-DDxpc2A": [
+  {
+   "order": 0,
+   "name_as_written": "잠실 롯데월드타워 월드파크(잔디광장)",
+   "search_name": "롯데월드타워 월드파크",
+   "address_raw": "서울 송파구 올림픽로 300 잠실 롯데월드타워 월드파크(잔디광장)",
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5137129859207,
+     "lng": 127.104301829165
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "올림픽로",
+    "잠실",
+    "롯데월드타워",
+    "월드파크",
+    "잔디광장"
+   ],
+   "picked": {
+    "kakao_place_id": "1101819611",
+    "name": "월드파크",
+    "category": "여행 > 관광,명소 > 광장",
+    "road_address": "서울 송파구 올림픽로 300",
+    "address": "서울 송파구 신천동 29",
+    "latitude": 37.5129629839861,
+    "longitude": 127.104716461498,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 91
+    }
+   },
+   "method": "address_exact_name",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1101819611",
+     "name": "월드파크",
+     "category": "여행 > 관광,명소 > 광장",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5129629839861,
+     "longitude": 127.104716461498,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 91
+     }
+    },
+    {
+     "kakao_place_id": "1618108632",
+     "name": "2026 롯데타운 크리스마스 마켓",
+     "category": "이슈 > 이벤트 > 페스티벌",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5137129854214,
+     "longitude": 127.104302394716,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1051101469",
+     "name": "시네파크 롯데시네마월드타워",
+     "category": "문화,예술 > 문화시설",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513860848323,
+     "longitude": 127.105207484357,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 82
+     }
+    }
+   ]
+  }
+ ],
+ "Df6GpenvH-2": [
+  {
+   "order": 0,
+   "name_as_written": "롯데월드몰",
+   "search_name": "롯데월드몰",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "location_tag",
+   "confidence": "medium",
+   "anchors": [
+    {
+     "kind": "location_tag",
+     "lat": 37.513445708739,
+     "lng": 127.10347836866
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "26239333",
+    "name": "피에프창 롯데월드몰점",
+    "category": "음식점 > 아시아음식",
+    "road_address": "서울 송파구 올림픽로 300",
+    "address": "서울 송파구 신천동 29",
+    "latitude": 37.513474073709645,
+    "longitude": 127.10344355809178,
+    "telephone": "02-3213-4599",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "location_tag": 4
+    }
+   },
+   "method": "location_tag_300+store_inside",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "26239333",
+     "name": "피에프창 롯데월드몰점",
+     "category": "음식점 > 아시아음식",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513474073709645,
+     "longitude": 127.10344355809178,
+     "telephone": "02-3213-4599",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 4
+     }
+    },
+    {
+     "kakao_place_id": "1954565797",
+     "name": "콘피에르 셀렉션 롯데월드몰점",
+     "category": "음식점 > 양식",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.51353100511437,
+     "longitude": 127.10325134968974,
+     "telephone": "0507-1389-6604",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 22
+     }
+    },
+    {
+     "kakao_place_id": "2084373617",
+     "name": "한정선 잠실롯데월드몰점",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513223226737864,
+     "longitude": 127.1038628482072,
+     "telephone": "02-463-1369",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 42
+     }
+    },
+    {
+     "kakao_place_id": "1073513189",
+     "name": "오레노라멘 롯데월드몰점",
+     "category": "음식점 > 일식 > 일본식라면",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.51330958663542,
+     "longitude": 127.10401792810576,
+     "telephone": "02-3213-4525",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 50
+     }
+    },
+    {
+     "kakao_place_id": "14650655",
+     "name": "롯데월드타워&롯데월드몰",
+     "category": "가정,생활 > 복합쇼핑몰",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5136519138098,
+     "longitude": 127.104079482694,
+     "telephone": "02-3213-5000",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 58
+     }
+    },
+    {
+     "kakao_place_id": "1395295893",
+     "name": "ZARA HOME 롯데월드몰점",
+     "category": "가정,생활 > 생활용품점 > 인테리어장식판매",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.51368910964332,
+     "longitude": 127.10275953801592,
+     "telephone": "02-3213-4660",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 69
+     }
+    },
+    {
+     "kakao_place_id": "3020864",
+     "name": "무신사 스탠다드 롯데월드몰 잠실점",
+     "category": "가정,생활 > 패션 > 의류판매 > 무신사 스탠다드",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513756263502145,
+     "longitude": 127.1042685218463,
+     "telephone": "0507-872-3726",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 78
+     }
+    },
+    {
+     "kakao_place_id": "270994435",
+     "name": "온스토어 롯데월드몰",
+     "category": "스포츠,레저 > 스포츠용품",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513712986420245,
+     "longitude": 127.10430126361484,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 78
+     }
+    }
+   ]
+  }
+ ],
+ "DfUq5AoJqFl": [
+  {
+   "order": 0,
+   "name_as_written": "잠실 석촌호수",
+   "search_name": "석촌호수",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 석촌호수",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "location_tag",
+     "lat": 37.511104,
+     "lng": 127.101845
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "석촌호수"
+   ],
+   "picked": {
+    "kakao_place_id": "1474635088",
+    "name": "석촌호수교차로(동호 팔각정 앞) 대여소",
+    "category": "스포츠,레저 > 자전거,싸이클 > 자전거대여소",
+    "road_address": null,
+    "address": "서울 송파구 신천동 32",
+    "latitude": 37.509200919673425,
+    "longitude": 127.10411854378145,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "location_tag": 292
+    }
+   },
+   "method": "location_tag_300",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1474635088",
+     "name": "석촌호수교차로(동호 팔각정 앞) 대여소",
+     "category": "스포츠,레저 > 자전거,싸이클 > 자전거대여소",
+     "road_address": null,
+     "address": "서울 송파구 신천동 32",
+     "latitude": 37.509200919673425,
+     "longitude": 127.10411854378145,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 292
+     }
+    },
+    {
+     "kakao_place_id": "1039704842",
+     "name": "석촌호수수변무대",
+     "category": "문화,예술 > 문화시설 > 공연장,연극극장",
+     "road_address": null,
+     "address": "서울 송파구 신천동 32",
+     "latitude": 37.5122283443667,
+     "longitude": 127.105078511868,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 311
+     }
+    },
+    {
+     "kakao_place_id": "15144869",
+     "name": "석촌호수교차로",
+     "category": "교통,수송 > 도로시설 > 교차로",
+     "road_address": null,
+     "address": "서울 송파구 석촌동",
+     "latitude": 37.5086424928349,
+     "longitude": 127.103896087039,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 328
+     }
+    },
+    {
+     "kakao_place_id": "22547048",
+     "name": "스타벅스 석촌호수점",
+     "category": "음식점 > 카페 > 커피전문점 > 스타벅스",
+     "road_address": "서울 송파구 석촌호수로 262",
+     "address": "서울 송파구 송파동 7-5",
+     "latitude": 37.5095241977995,
+     "longitude": 127.105340515353,
+     "telephone": "1522-3232",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 355
+     }
+    },
+    {
+     "kakao_place_id": "26563536",
+     "name": "석촌호수산책길",
+     "category": "여행 > 관광,명소 > 도보여행",
+     "road_address": null,
+     "address": "서울 송파구 송파동",
+     "latitude": 37.51008968822101,
+     "longitude": 127.1057213421415,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 360
+     }
+    },
+    {
+     "kakao_place_id": "27212955",
+     "name": "석촌호수 동호",
+     "category": "여행 > 관광,명소 > 호수",
+     "road_address": null,
+     "address": "서울 송파구 신천동 32",
+     "latitude": 37.5116212351376,
+     "longitude": 127.105899949393,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 362
+     }
+    },
+    {
+     "kakao_place_id": "1678391738",
+     "name": "수작나베 석촌호수직영점",
+     "category": "음식점 > 퓨전요리 > 퓨전일식",
+     "road_address": "서울 송파구 석촌호수로 234",
+     "address": "서울 송파구 석촌동 158-7",
+     "latitude": 37.5076451940343,
+     "longitude": 127.102736549521,
+     "telephone": "02-423-3767",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 393
+     }
+    },
+    {
+     "kakao_place_id": "889654708",
+     "name": "러반로제레스토랑 석촌호수점",
+     "category": "음식점 > 양식",
+     "road_address": "서울 송파구 석촌호수로 274",
+     "address": "서울 송파구 송파동 32-7",
+     "latitude": 37.51022260240741,
+     "longitude": 127.10620561896941,
+     "telephone": "070-7778-9471",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 397
+     }
+    }
+   ]
+  }
+ ],
+ "DfXJjMFTOih": [
+  {
+   "order": 0,
+   "name_as_written": "돈까스의집",
+   "search_name": "돈까스의집",
+   "address_raw": "서울 송파구 삼전로 100 1층",
+   "hint": "서울 송파구 잠실 삼전동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5069630013895,
+     "lng": 127.090682086454
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "삼전로",
+    "잠실",
+    "삼전동"
+   ],
+   "picked": {
+    "kakao_place_id": "8258626",
+    "name": "돈까스의집",
+    "category": "음식점 > 일식 > 돈까스,우동",
+    "road_address": "서울 송파구 삼전로 100",
+    "address": "서울 송파구 삼전동 1-4",
+    "latitude": 37.5070351497538,
+    "longitude": 127.090710901178,
+    "telephone": "02-413-5182",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 8
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "8258626",
+     "name": "돈까스의집",
+     "category": "음식점 > 일식 > 돈까스,우동",
+     "road_address": "서울 송파구 삼전로 100",
+     "address": "서울 송파구 삼전동 1-4",
+     "latitude": 37.5070351497538,
+     "longitude": 127.090710901178,
+     "telephone": "02-413-5182",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 8
+     }
+    },
+    {
+     "kakao_place_id": "1065060306",
+     "name": "돈까스의집 문정직영점",
+     "category": "음식점 > 일식 > 돈까스,우동",
+     "road_address": "서울 송파구 법원로 114",
+     "address": "서울 송파구 문정동 643-1",
+     "latitude": 37.4860524000342,
+     "longitude": 127.121005985419,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3544
+     }
+    },
+    {
+     "kakao_place_id": "16875542",
+     "name": "가나돈까스의집",
+     "category": "음식점 > 일식 > 돈까스,우동",
+     "road_address": "서울 강남구 언주로 608",
+     "address": "서울 강남구 논현동 275-3",
+     "latitude": 37.50986785826047,
+     "longitude": 127.03779952558008,
+     "telephone": "02-511-6247",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4676
+     }
+    },
+    {
+     "kakao_place_id": "8569272",
+     "name": "티발돈까스의집 김해점",
+     "category": "음식점 > 일식 > 돈까스,우동",
+     "road_address": "경남 김해시 가락로 50",
+     "address": "경남 김해시 부원동 849-2",
+     "latitude": 35.2308223271559,
+     "longitude": 128.882166094415,
+     "telephone": "055-334-3766",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 299627
+     }
+    },
+    {
+     "kakao_place_id": "569528723",
+     "name": "돈까스의집",
+     "category": "음식점 > 일식 > 돈까스,우동",
+     "road_address": "부산 부산진구 동평로 116",
+     "address": "부산 부산진구 당감동 889-2",
+     "latitude": 35.1658503683134,
+     "longitude": 129.042219420219,
+     "telephone": "010-5699-9634",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 313546
+     }
+    },
+    {
+     "kakao_place_id": "19636716",
+     "name": "돈까스집 잠실점",
+     "category": "음식점 > 일식 > 돈까스,우동",
+     "road_address": "서울 송파구 백제고분로19길 25",
+     "address": "서울 송파구 잠실동 240-6",
+     "latitude": 37.5071386023123,
+     "longitude": 127.087340635818,
+     "telephone": "02-412-4526",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 295
+     }
+    },
+    {
+     "kakao_place_id": "1587329261",
+     "name": "잠실첫집",
+     "category": "음식점 > 분식",
+     "road_address": "서울 송파구 석촌호수로 61",
+     "address": "서울 송파구 잠실동 35-2",
+     "latitude": 37.51069568664941,
+     "longitude": 127.08622503375035,
+     "telephone": "02-422-6226",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 572
+     }
+    },
+    {
+     "kakao_place_id": "67323074",
+     "name": "짝태집",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 송파구 올림픽로10길 22",
+     "address": "서울 송파구 잠실동 192-7",
+     "latitude": 37.5097387890615,
+     "longitude": 127.081182875232,
+     "telephone": "02-417-7020",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 893
+     }
+    }
+   ]
+  }
+ ],
+ "DfY9elohuTE": [
+  {
+   "order": 0,
+   "name_as_written": "겜숲플스카페",
+   "search_name": "겜숲 플스카페",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 송리단길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "송리단길"
+   ],
+   "picked": null,
+   "method": "one_outside_region",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1099257378",
+     "name": "겜숲플스카페",
+     "category": "가정,생활 > 여가시설 > 게임방,PC방",
+     "road_address": "서울 송파구 올림픽로32길 22-20",
+     "address": "서울 송파구 방이동 63-9",
+     "latitude": 37.51376870575891,
+     "longitude": 127.10846153956307,
+     "telephone": "070-8845-6332",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "단디",
+   "search_name": "단디",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 송리단길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "송리단길"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "839114288",
+     "name": "단디",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 마포구 독막로7길 45",
+     "address": "서울 마포구 서교동 395-23",
+     "latitude": 37.5498491955294,
+     "longitude": 126.91959182303,
+     "telephone": "02-336-3328",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "603376150",
+     "name": "단디 송리단길본점",
+     "category": "음식점 > 일식",
+     "road_address": "서울 송파구 백제고분로45길 7",
+     "address": "서울 송파구 송파동 45-5",
+     "latitude": 37.509231308584,
+     "longitude": 127.110343802353,
+     "telephone": "02-412-5335",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "124886881",
+     "name": "단디",
+     "category": "음식점 > 술집 > 일본식주점",
+     "road_address": "부산 부산진구 서전로38번길 7-1",
+     "address": "부산 부산진구 전포동 674-9",
+     "latitude": 35.1574177739542,
+     "longitude": 129.064089512547,
+     "telephone": "0502-5551-2283",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1012935046",
+     "name": "단디병원",
+     "category": "의료,건강 > 병원 > 정형외과",
+     "road_address": "경남 양산시 강변로 442",
+     "address": "경남 양산시 중부동 685-4",
+     "latitude": 35.3386187244101,
+     "longitude": 129.027171348061,
+     "telephone": "055-785-5588",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "949955051",
+     "name": "단디",
+     "category": "음식점 > 한식",
+     "road_address": "대구 북구 고성로 142",
+     "address": "대구 북구 고성동2가 113-2",
+     "latitude": 35.8812581763301,
+     "longitude": 128.581232539989,
+     "telephone": "0503-7150-6018",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "742751765",
+     "name": "단디",
+     "category": "음식점 > 카페",
+     "road_address": "경북 안동시 퇴계로 92",
+     "address": "경북 안동시 서부동 167",
+     "latitude": 36.5663678578092,
+     "longitude": 128.72839467463,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "205211602",
+     "name": "단디",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "경남 진주시 진주대로1079번길 9",
+     "address": "경남 진주시 대안동 16-14",
+     "latitude": 35.1955306864699,
+     "longitude": 128.082470567191,
+     "telephone": "0507-1331-8121",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "690469828",
+     "name": "단디",
+     "category": "음식점 > 술집 > 일본식주점",
+     "road_address": "경북 경주시 동성로 69",
+     "address": "경북 경주시 노서동 32-10",
+     "latitude": 35.8435142331505,
+     "longitude": 129.208008455634,
+     "telephone": "0507-1398-7131",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "하우피",
+   "search_name": "하우피",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 송리단길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "송리단길"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "823387671",
+     "name": "하우피",
+     "category": "음식점 > 카페",
+     "road_address": "서울 송파구 백제고분로41길 24",
+     "address": "서울 송파구 송파동 25",
+     "latitude": 37.50802679288,
+     "longitude": 127.107271318831,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "355215524",
+     "name": "하우피",
+     "category": "음식점 > 카페",
+     "road_address": "대구 중구 경상감영길 77",
+     "address": "대구 중구 포정동 30-1",
+     "latitude": 35.8717529502135,
+     "longitude": 128.59159936931,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "리프커피바",
+   "search_name": "리프커피바",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 송리단길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "송리단길"
+   ],
+   "picked": null,
+   "method": "one_outside_region",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1093954131",
+     "name": "리프커피바",
+     "category": "음식점 > 카페",
+     "road_address": "서울 송파구 백제고분로43길 24",
+     "address": "서울 송파구 송파동 39-15",
+     "latitude": 37.5092404215952,
+     "longitude": 127.108285331946,
+     "telephone": "02-6205-5886",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "name_as_written": "비주마켓",
+   "search_name": "비주마켓",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 송리단길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "송리단길"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 5,
+   "name_as_written": "무차코잡화점",
+   "search_name": "무차코잡화점",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 송리단길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "송리단길"
+   ],
+   "picked": null,
+   "method": "one_outside_region",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1743873475",
+     "name": "무차코잡화점",
+     "category": "가정,생활 > 생활용품점",
+     "road_address": "서울 송파구 백제고분로45길 30",
+     "address": "송파동 56-2",
+     "latitude": 37.51049443927122,
+     "longitude": 127.10848168479185,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 6,
+   "name_as_written": "포토랩플러스",
+   "search_name": "포토랩플러스",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 송리단길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "송리단길"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "369403145",
+     "name": "포토랩플러스 홍대2호점",
+     "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 즉석사진 > 포토랩플러스",
+     "road_address": "서울 마포구 어울마당로 52-1",
+     "address": "서울 마포구 서교동 408-12",
+     "latitude": 37.54967903566673,
+     "longitude": 126.9211185963907,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1303976386",
+     "name": "포토랩플러스 압구정점",
+     "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 즉석사진 > 포토랩플러스",
+     "road_address": "서울 강남구 언주로172길 65",
+     "address": "서울 강남구 신사동 662-17",
+     "latitude": 37.5268783847411,
+     "longitude": 127.039075165056,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "444764233",
+     "name": "포토랩플러스 연남점",
+     "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 즉석사진 > 포토랩플러스",
+     "road_address": "서울 마포구 동교로38길 41",
+     "address": "서울 마포구 연남동 383-37",
+     "latitude": 37.5611265883835,
+     "longitude": 126.925877147069,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "2058207516",
+     "name": "포토랩플러스 홍대점",
+     "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 즉석사진 > 포토랩플러스",
+     "road_address": "서울 마포구 어울마당로 76",
+     "address": "서울 마포구 서교동 364-18",
+     "latitude": 37.551739048343414,
+     "longitude": 126.92161549500933,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1239728857",
+     "name": "포토랩플러스 혜화점",
+     "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 즉석사진 > 포토랩플러스",
+     "road_address": "서울 종로구 대명길 17",
+     "address": "서울 종로구 명륜4가 12-3",
+     "latitude": 37.5832873033156,
+     "longitude": 127.000610231492,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1290132888",
+     "name": "포토랩플러스 향남점",
+     "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 즉석사진 > 포토랩플러스",
+     "road_address": "경기 화성시 만세구 향남읍 발안양감로 205",
+     "address": "경기 화성시 만세구 향남읍 하길리 1467-3",
+     "latitude": 37.11581122400946,
+     "longitude": 126.9127598419977,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "510100039",
+     "name": "포토랩플러스 창작촌점",
+     "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 즉석사진 > 포토랩플러스",
+     "road_address": "서울 영등포구 도림로133길 8",
+     "address": "서울 영등포구 문래동2가 14-41",
+     "latitude": 37.5136965287698,
+     "longitude": 126.894414958119,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1632210899",
+     "name": "포토랩플러스 구월점",
+     "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 즉석사진 > 포토랩플러스",
+     "road_address": "인천 남동구 인하로 497-9",
+     "address": "인천 남동구 구월동 1468-1",
+     "latitude": 37.44392452442356,
+     "longitude": 126.70163054717376,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 7,
+   "name_as_written": "더빛남",
+   "search_name": "더빛남",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 송리단길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "송리단길"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1618885386",
+     "name": "더빛남",
+     "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+     "road_address": "서울 송파구 오금로18길 5",
+     "address": "서울 송파구 송파동 50-9",
+     "latitude": 37.51026608123815,
+     "longitude": 127.11085769148723,
+     "telephone": "0507-1371-2495",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "267719835",
+     "name": "더빛남 남위례역점",
+     "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+     "road_address": "경기 성남시 수정구 위례광장로 9-10",
+     "address": "경기 성남시 수정구 창곡동 561-2",
+     "latitude": 37.4649001775929,
+     "longitude": 127.140652698782,
+     "telephone": "070-7537-1610",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "228039226",
+     "name": "더빛남 군자점",
+     "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+     "road_address": "서울 광진구 면목로 52",
+     "address": "서울 광진구 중곡동 639-1",
+     "latitude": 37.55872594872365,
+     "longitude": 127.07752714138736,
+     "telephone": "070-4044-7222",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "399086486",
+     "name": "더빛남 스타필드고양점",
+     "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+     "road_address": "경기 고양시 덕양구 고양대로 1955",
+     "address": "경기 고양시 덕양구 동산동 370",
+     "latitude": 37.64641975822325,
+     "longitude": 126.89405966520414,
+     "telephone": "0507-1399-2495",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "DfZiwWdCmlD": [
+  {
+   "order": 0,
+   "name_as_written": "노티드 잠실롯데월드몰점",
+   "search_name": "노티드 잠실롯데월드몰점",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 롯데월드몰 5층",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "롯데월드몰"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "233384668",
+     "name": "노티드월드 잠실롯데월드몰",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페 > 노티드",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.51359794279334,
+     "longitude": 127.10499673054969,
+     "telephone": "070-8873-9377",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1001473965",
+     "name": "노티드 구의역점",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페 > 노티드",
+     "road_address": "서울 광진구 아차산로 402",
+     "address": "서울 광진구 자양동 870",
+     "latitude": 37.5362821240492,
+     "longitude": 127.087753647927,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "348276052",
+     "name": "노티드 청담",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페 > 노티드",
+     "road_address": "서울 강남구 도산대로53길 15",
+     "address": "서울 강남구 신사동 654-9",
+     "latitude": 37.52418466271341,
+     "longitude": 127.038236626868,
+     "telephone": "010-4184-9377",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1678018902",
+     "name": "노티드 신림점",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페 > 노티드",
+     "road_address": "서울 관악구 신림로 364",
+     "address": "서울 관악구 신림동 1425-15",
+     "latitude": 37.4868510478771,
+     "longitude": 126.929445581809,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1277741639",
+     "name": "노티드 종각하이커점",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페 > 노티드",
+     "road_address": "서울 중구 청계천로 40",
+     "address": "서울 중구 다동 10",
+     "latitude": 37.5685275835951,
+     "longitude": 126.981617433085,
+     "telephone": "070-4205-0080",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "668267282",
+     "name": "노티드 가산퍼블릭점",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페 > 노티드",
+     "road_address": "서울 금천구 디지털로 178",
+     "address": "서울 금천구 가산동 60-26",
+     "latitude": 37.47678042443847,
+     "longitude": 126.88656440222758,
+     "telephone": "02-2114-8171",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "709544214",
+     "name": "노티드 서울로에너지플러스점",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페 > 노티드",
+     "road_address": "서울 중구 퇴계로 15",
+     "address": "서울 중구 남대문로5가 84-17",
+     "latitude": 37.5570565891276,
+     "longitude": 126.97456374081,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1775335207",
+     "name": "노티드 여의도IFC몰점",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페 > 노티드",
+     "road_address": "서울 영등포구 국제금융로 10",
+     "address": "서울 영등포구 여의도동 23",
+     "latitude": 37.5251760799749,
+     "longitude": 126.924871957013,
+     "telephone": "070-4470-9377",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "Dfg0B0NSFhm": [
+  {
+   "order": 0,
+   "name_as_written": "강호의도리",
+   "search_name": "강호의도리",
+   "address_raw": "서울 송파구 석촌호수로12길 18, 1층 103호",
+   "hint": "서울 송파구 잠실 잠실새마을시장",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5090073725531,
+     "lng": 127.084370235486
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실"
+   ],
+   "picked": null,
+   "method": "far",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1851232893",
+     "name": "강호의도리 본점",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "서울 송파구 오금로13길 10-1",
+     "address": "서울 송파구 방이동 68-3",
+     "latitude": 37.5132889029372,
+     "longitude": 127.108970969596,
+     "telephone": "070-8656-0783",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2221
+     }
+    },
+    {
+     "kakao_place_id": "1365660399",
+     "name": "강호의도리 대치점",
+     "category": "음식점 > 중식",
+     "road_address": "서울 강남구 역삼로64길 11",
+     "address": "서울 강남구 대치동 919-3",
+     "latitude": 37.5003166832132,
+     "longitude": 127.053185140663,
+     "telephone": "070-4607-0022",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2916
+     }
+    },
+    {
+     "kakao_place_id": "643689228",
+     "name": "강호의도리 광양읍점",
+     "category": "음식점 > 한식",
+     "road_address": "전남광주통합특별시 광양시 광양읍 인서6길 17 1층중일부",
+     "address": "광양읍 인서리 472-4",
+     "latitude": 34.96883720547277,
+     "longitude": 127.58502037656503,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 285999
+     }
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "잠실새마을시장",
+   "search_name": "잠실새마을시장",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "location_tag",
+   "confidence": "low",
+   "anchors": [
+    {
+     "kind": "location_tag",
+     "lat": 37.5096008,
+     "lng": 127.0860947
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "381285224",
+    "name": "좋은축산 마을 잠실새마을시장점",
+    "category": "가정,생활 > 식품판매 > 정육점",
+    "road_address": "서울 송파구 석촌호수로 78",
+    "address": "서울 송파구 잠실동 208-7",
+    "latitude": 37.50940095608193,
+    "longitude": 127.086207709906,
+    "telephone": "02-418-5522",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "location_tag": 24
+    }
+   },
+   "method": "location_tag_300+store_inside",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "381285224",
+     "name": "좋은축산 마을 잠실새마을시장점",
+     "category": "가정,생활 > 식품판매 > 정육점",
+     "road_address": "서울 송파구 석촌호수로 78",
+     "address": "서울 송파구 잠실동 208-7",
+     "latitude": 37.50940095608193,
+     "longitude": 127.086207709906,
+     "telephone": "02-418-5522",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 24
+     }
+    },
+    {
+     "kakao_place_id": "489707107",
+     "name": "땅스부대찌개 잠실새마을시장점",
+     "category": "음식점 > 한식 > 찌개,전골 > 땅스부대찌개",
+     "road_address": "서울 송파구 석촌호수로 80",
+     "address": "서울 송파구 잠실동 209",
+     "latitude": 37.5091125523106,
+     "longitude": 127.086320481566,
+     "telephone": "02-416-8599",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 58
+     }
+    },
+    {
+     "kakao_place_id": "356255397",
+     "name": "프랭크버거 잠실새마을시장점",
+     "category": "음식점 > 양식 > 햄버거 > 프랭크버거",
+     "road_address": "서울 송파구 올림픽로12길 31",
+     "address": "서울 송파구 잠실동 213",
+     "latitude": 37.5085901205601,
+     "longitude": 127.083605418853,
+     "telephone": "02-2202-1257",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 247
+     }
+    },
+    {
+     "kakao_place_id": "2123293035",
+     "name": "민영활어공장 새마을시장점",
+     "category": "음식점 > 한식 > 해물,생선 > 회",
+     "road_address": "서울 송파구 석촌호수로 78",
+     "address": "서울 송파구 잠실동 208-7",
+     "latitude": 37.5093199812149,
+     "longitude": 127.086049271676,
+     "telephone": "02-2202-5339",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "location_tag": 31
+     }
+    },
+    {
+     "kakao_place_id": "7935045",
+     "name": "잠실새마을전통시장",
+     "category": "가정,생활 > 시장",
+     "road_address": null,
+     "address": "서울 송파구 잠실동 278",
+     "latitude": 37.5092080256331,
+     "longitude": 127.086365832899,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "location_tag": 50
+     }
+    },
+    {
+     "kakao_place_id": "1886132727",
+     "name": "잠실새마을전통시장 입구",
+     "category": "교통,수송 > 입출구",
+     "road_address": null,
+     "address": "서울 송파구 잠실동 209",
+     "latitude": 37.5091981269956,
+     "longitude": 127.086348855975,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "location_tag": 50
+     }
+    },
+    {
+     "kakao_place_id": "890647236",
+     "name": "T world 베테랑대리점 새마을시장점",
+     "category": "서비스,산업 > 정보통신 > SK텔레콤 > SKT대리점",
+     "road_address": "서울 송파구 석촌호수로 80",
+     "address": "서울 송파구 잠실동 209",
+     "latitude": 37.5091080266256,
+     "longitude": 127.086348752187,
+     "telephone": "070-7543-2981",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "location_tag": 59
+     }
+    },
+    {
+     "kakao_place_id": "1879186862",
+     "name": "LG유플러스 잠실동 잠실새내새마을시장점",
+     "category": "서비스,산업 > 정보통신 > LG유플러스 > LGT대리점",
+     "road_address": "서울 송파구 석촌호수로 74",
+     "address": "서울 송파구 잠실동 208-4",
+     "latitude": 37.5097799486958,
+     "longitude": 127.085422070596,
+     "telephone": "070-7585-6585",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "location_tag": 63
+     }
+    }
+   ]
+  }
+ ],
+ "DfhTlwRvvKu": [
+  {
+   "order": 0,
+   "name_as_written": "석촌호수",
+   "search_name": "석촌호수",
+   "address_raw": "서울 송파구 잠실로 148",
+   "hint": "서울 송파구 잠실 석촌호수",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "location_tag",
+     "lat": 37.5067819,
+     "lng": 127.099948
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실로",
+    "잠실",
+    "석촌호수"
+   ],
+   "picked": {
+    "kakao_place_id": "1068229654",
+    "name": "석촌호수 황톳길",
+    "category": "여행 > 공원시설물",
+    "road_address": null,
+    "address": "서울 송파구 잠실동 47",
+    "latitude": 37.5068586609822,
+    "longitude": 127.099527957874,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "location_tag": 38
+    }
+   },
+   "method": "location_tag_300",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1068229654",
+     "name": "석촌호수 황톳길",
+     "category": "여행 > 공원시설물",
+     "road_address": null,
+     "address": "서울 송파구 잠실동 47",
+     "latitude": 37.5068586609822,
+     "longitude": 127.099527957874,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 38
+     }
+    },
+    {
+     "kakao_place_id": "26936343",
+     "name": "석촌호수효성해링턴타워",
+     "category": "부동산 > 주거시설 > 도시형생활주택",
+     "road_address": "서울 송파구 석촌호수로 210",
+     "address": "서울 송파구 석촌동 24-3",
+     "latitude": 37.50651005002503,
+     "longitude": 127.10050014986251,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 57
+     }
+    },
+    {
+     "kakao_place_id": "112158567",
+     "name": "석촌호수동물병원",
+     "category": "가정,생활 > 반려동물 > 동물병원",
+     "road_address": "서울 송파구 송파대로49길 52",
+     "address": "서울 송파구 석촌동 24-11",
+     "latitude": 37.50633649704827,
+     "longitude": 127.09902962845608,
+     "telephone": "02-419-5959",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 95
+     }
+    },
+    {
+     "kakao_place_id": "27171696",
+     "name": "잠실석촌호수나인파크오피스텔",
+     "category": "부동산 > 주거시설 > 오피스텔",
+     "road_address": "서울 송파구 송파대로49길 52",
+     "address": "서울 송파구 석촌동 24-11",
+     "latitude": 37.50614264932925,
+     "longitude": 127.09918657978626,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 98
+     }
+    },
+    {
+     "kakao_place_id": "1852175674",
+     "name": "석촌호수나인파크 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "서울 송파구 송파대로49길 52",
+     "address": "서울 송파구 석촌동 24-11",
+     "latitude": 37.5061599410597,
+     "longitude": 127.098980762723,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 110
+     }
+    },
+    {
+     "kakao_place_id": "891005353",
+     "name": "석촌호수CJ나인파크",
+     "category": "가정,생활 > 상가,아케이드",
+     "road_address": "서울 송파구 송파대로49길 52",
+     "address": "서울 송파구 석촌동 24-11",
+     "latitude": 37.5060878654907,
+     "longitude": 127.098975012625,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 115
+     }
+    },
+    {
+     "kakao_place_id": "7947003",
+     "name": "석촌호수 서호",
+     "category": "여행 > 관광,명소 > 호수",
+     "road_address": null,
+     "address": "서울 송파구 잠실동 47",
+     "latitude": 37.5076807262772,
+     "longitude": 127.099112837006,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 124
+     }
+    },
+    {
+     "kakao_place_id": "1911671634",
+     "name": "석촌호수타워",
+     "category": "부동산 > 빌딩",
+     "road_address": "서울 송파구 석촌호수로 220",
+     "address": "서울 송파구 석촌동 158-2",
+     "latitude": 37.50692375496797,
+     "longitude": 127.1013862776196,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 128
+     }
+    }
+   ]
+  }
+ ],
+ "DfhUVsvvpnX": [
+  {
+   "order": 0,
+   "name_as_written": "카페 미크",
+   "search_name": "카페 미크",
+   "address_raw": "서울 송파구 송파대로 458 1층",
+   "hint": "서울 송파구 석촌호수 송리단길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5073768908166,
+     "lng": 127.105680306146
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "송파대로",
+    "석촌호수",
+    "송리단길"
+   ],
+   "picked": {
+    "kakao_place_id": "1068012698",
+    "name": "미크",
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "road_address": "서울 송파구 송파대로 458",
+    "address": "서울 송파구 송파동 15-3",
+    "latitude": 37.50745976495706,
+    "longitude": 127.10560000828978,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 12
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1068012698",
+     "name": "미크",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 송파구 송파대로 458",
+     "address": "서울 송파구 송파동 15-3",
+     "latitude": 37.50745976495706,
+     "longitude": 127.10560000828978,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 12
+     }
+    },
+    {
+     "kakao_place_id": "791478133",
+     "name": "미크",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "대전 서구 둔산남로 30",
+     "address": "대전 서구 둔산동 1204",
+     "latitude": 36.348762151929286,
+     "longitude": 127.38049816516941,
+     "telephone": "0507-1372-2685",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 131127
+     }
+    },
+    {
+     "kakao_place_id": "1908609233",
+     "name": "미크 커피",
+     "category": "음식점 > 카페",
+     "road_address": "서울 서대문구 홍제천로 156",
+     "address": "서울 서대문구 연희동 717-49",
+     "latitude": 37.577114105188635,
+     "longitude": 126.93074841046035,
+     "telephone": "010-5962-4684",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 17263
+     }
+    },
+    {
+     "kakao_place_id": "1861665209",
+     "name": "미크커피로스터스",
+     "category": "음식점 > 카페",
+     "road_address": "서울 마포구 성미산로29길 35-18",
+     "address": "서울 마포구 연남동 245-39",
+     "latitude": 37.565658255325744,
+     "longitude": 126.92117305903987,
+     "telephone": "0503-7153-4684",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 17512
+     }
+    },
+    {
+     "kakao_place_id": "1310741009",
+     "name": "미크맷",
+     "category": "음식점 > 카페",
+     "road_address": "대전 서구 용소로39번길 70",
+     "address": "대전 서구 도안동 1806",
+     "latitude": 36.31140418383477,
+     "longitude": 127.35275678604559,
+     "telephone": "070-8777-0304",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 134788
+     }
+    }
+   ]
+  }
+ ],
+ "DfipSePja5s": [
+  {
+   "order": 0,
+   "name_as_written": "잠실 롯데월드몰 잔디광장",
+   "search_name": "롯데월드타워 월드파크",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실"
+   ],
+   "picked": null,
+   "method": "one_outside_region",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1101819611",
+     "name": "월드파크",
+     "category": "여행 > 관광,명소 > 광장",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5129629839861,
+     "longitude": 127.104716461498,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1618108632",
+     "name": "2026 롯데타운 크리스마스 마켓",
+     "category": "이슈 > 이벤트 > 페스티벌",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5137129854214,
+     "longitude": 127.104302394716,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1051101469",
+     "name": "시네파크 롯데시네마월드타워",
+     "category": "문화,예술 > 문화시설",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513860848323,
+     "longitude": 127.105207484357,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "Dfk_yctSzuF": [
+  {
+   "order": 0,
+   "name_as_written": "국립스포츠박물관",
+   "search_name": "국립스포츠박물관",
+   "address_raw": "서울 송파구 올림픽로 424",
+   "hint": "서울 송파구 잠실 올림픽공원",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5204865731912,
+     "lng": 127.11569004618
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "올림픽로",
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "499024073",
+    "name": "국립스포츠박물관",
+    "category": "문화,예술 > 문화시설 > 박물관",
+    "road_address": "서울 송파구 올림픽로 424",
+    "address": "서울 송파구 방이동 88",
+    "latitude": 37.52011802668889,
+    "longitude": 127.115174215937,
+    "telephone": "02-410-1300",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 61
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1327989125",
+     "name": "국립스포츠박물관 도서관",
+     "category": "교육,학문 > 학습시설 > 도서관",
+     "road_address": null,
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.520188289333,
+     "longitude": 127.115190160738,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 55
+     }
+    },
+    {
+     "kakao_place_id": "499024073",
+     "name": "국립스포츠박물관",
+     "category": "문화,예술 > 문화시설 > 박물관",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.52011802668889,
+     "longitude": 127.115174215937,
+     "telephone": "02-410-1300",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 61
+     }
+    }
+   ]
+  }
+ ],
+ "DfmDVsCvAWx": [
+  {
+   "order": 0,
+   "name_as_written": "단디 송리단길",
+   "search_name": "단디 송리단길",
+   "address_raw": "서울 송파구 백제고분로45길 7",
+   "hint": "서울 송파구 잠실 송리단길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5092209589804,
+     "lng": 127.110331006425
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "송리단길"
+   ],
+   "picked": {
+    "kakao_place_id": "603376150",
+    "name": "단디 송리단길본점",
+    "category": "음식점 > 일식",
+    "road_address": "서울 송파구 백제고분로45길 7",
+    "address": "서울 송파구 송파동 45-5",
+    "latitude": 37.509231308584,
+    "longitude": 127.110343802353,
+    "telephone": "02-412-5335",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 2
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "603376150",
+     "name": "단디 송리단길본점",
+     "category": "음식점 > 일식",
+     "road_address": "서울 송파구 백제고분로45길 7",
+     "address": "서울 송파구 송파동 45-5",
+     "latitude": 37.509231308584,
+     "longitude": 127.110343802353,
+     "telephone": "02-412-5335",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2
+     }
+    }
+   ]
+  }
+ ],
+ "DfmP52dSm_F": [
+  {
+   "order": 0,
+   "name_as_written": "정담옥",
+   "search_name": "정담옥",
+   "address_raw": "서울 송파구 백제고분로7길 16 1층",
+   "hint": "서울 송파구 잠실 잠실새내",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5104486647966,
+     "lng": 127.080562243241
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "잠실새내"
+   ],
+   "picked": {
+    "kakao_place_id": "2051262927",
+    "name": "정담옥",
+    "category": "음식점 > 한식 > 순대",
+    "road_address": "서울 송파구 백제고분로7길 16",
+    "address": "서울 송파구 잠실동 193-7",
+    "latitude": 37.5104429042427,
+    "longitude": 127.080553641044,
+    "telephone": "0507-1479-9233",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "2051262927",
+     "name": "정담옥",
+     "category": "음식점 > 한식 > 순대",
+     "road_address": "서울 송파구 백제고분로7길 16",
+     "address": "서울 송파구 잠실동 193-7",
+     "latitude": 37.5104429042427,
+     "longitude": 127.080553641044,
+     "telephone": "0507-1479-9233",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    }
+   ]
+  }
+ ],
+ "Dfocq9SSPYt": [
+  {
+   "order": 0,
+   "name_as_written": "소뭉집 방이직영점",
+   "search_name": "소뭉집 방이직영점",
+   "address_raw": "서울 송파구 오금로11길 26 2층 201호",
+   "hint": "서울 송파구 방이동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5149546864741,
+     "lng": 127.110031216245
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "방이동"
+   ],
+   "picked": {
+    "kakao_place_id": "232600425",
+    "name": "소뭉집 방이직영점",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "서울 송파구 오금로11길 26",
+    "address": "서울 송파구 방이동 59-2",
+    "latitude": 37.5149538768365,
+    "longitude": 127.110029857711,
+    "telephone": "02-425-4525",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "232600425",
+     "name": "소뭉집 방이직영점",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "서울 송파구 오금로11길 26",
+     "address": "서울 송파구 방이동 59-2",
+     "latitude": 37.5149538768365,
+     "longitude": 127.110029857711,
+     "telephone": "02-425-4525",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1027897389",
+     "name": "소뭉집 선릉직영점",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "서울 강남구 선릉로86길 6-6",
+     "address": "서울 강남구 대치동 897-5",
+     "latitude": 37.5027785495747,
+     "longitude": 127.050403648491,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5431
+     }
+    },
+    {
+     "kakao_place_id": "1499378367",
+     "name": "소뭉집 본점",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "서울 강남구 강남대로62길 13",
+     "address": "서울 강남구 역삼동 837-22",
+     "latitude": 37.4906058952896,
+     "longitude": 127.032610961353,
+     "telephone": "070-4149-7375",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 7347
+     }
+    }
+   ]
+  }
+ ],
+ "DforiICTObV": [
+  {
+   "order": 0,
+   "name_as_written": "태양곱창 본점",
+   "search_name": "태양곱창 본점",
+   "address_raw": "서울 송파구 오금로15길 14, 1층",
+   "hint": "서울 송파구 잠실 방이동 방이먹자골목",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5127549115471,
+     "lng": 127.109713431216
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "방이동",
+    "방이먹자골목"
+   ],
+   "picked": {
+    "kakao_place_id": "377517929",
+    "name": "태양곱창 본점",
+    "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+    "road_address": "서울 송파구 오금로15길 14",
+    "address": "서울 송파구 방이동 71-1",
+    "latitude": 37.5127548215588,
+    "longitude": 127.109713317976,
+    "telephone": "070-4304-0308",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "377517929",
+     "name": "태양곱창 본점",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "서울 송파구 오금로15길 14",
+     "address": "서울 송파구 방이동 71-1",
+     "latitude": 37.5127548215588,
+     "longitude": 127.109713317976,
+     "telephone": "070-4304-0308",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1033602486",
+     "name": "태양곱창 건대점",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "서울 광진구 동일로22길 94",
+     "address": "서울 광진구 화양동 7-38",
+     "latitude": 37.54097602854554,
+     "longitude": 127.06923625587409,
+     "telephone": "0507-1488-1649",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4753
+     }
+    },
+    {
+     "kakao_place_id": "921306320",
+     "name": "태양곱창 성수점",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창 > 태양곱창",
+     "road_address": "서울 성동구 성덕정길 52",
+     "address": "서울 성동구 성수동1가 229-2",
+     "latitude": 37.5382948053377,
+     "longitude": 127.04916142541,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 6048
+     }
+    },
+    {
+     "kakao_place_id": "500672563",
+     "name": "태양곱창 신논현점",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "서울 강남구 봉은사로1길 27",
+     "address": "서울 강남구 논현동 165-10",
+     "latitude": 37.5065106401372,
+     "longitude": 127.024389894464,
+     "telephone": "0507-1441-5019",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 7558
+     }
+    },
+    {
+     "kakao_place_id": "1326046683",
+     "name": "태양곱창 사가정점",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "서울 중랑구 사가정로51길 28",
+     "address": "서울 중랑구 면목동 497-18",
+     "latitude": 37.5820714214838,
+     "longitude": 127.088103984792,
+     "telephone": "02-6925-7094",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 7940
+     }
+    },
+    {
+     "kakao_place_id": "1007453042",
+     "name": "태양곱창 신촌점",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "서울 서대문구 연세로7안길 34-3",
+     "address": "서울 서대문구 창천동 53-96",
+     "latitude": 37.5583171660994,
+     "longitude": 126.934849261063,
+     "telephone": "02-6217-3005",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 16230
+     }
+    },
+    {
+     "kakao_place_id": "152107162",
+     "name": "태양곱창 남가좌점",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "서울 서대문구 가재울로 52",
+     "address": "서울 서대문구 남가좌동 206-11",
+     "latitude": 37.5755415283776,
+     "longitude": 126.921559987331,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 17998
+     }
+    },
+    {
+     "kakao_place_id": "1045416840",
+     "name": "태양곱창 수원행궁점",
+     "category": "음식점 > 한식 > 육류,고기 > 곱창,막창",
+     "road_address": "경기 수원시 팔달구 화서문로32번길 21",
+     "address": "경기 수원시 팔달구 신풍동 71",
+     "latitude": 37.2842835378546,
+     "longitude": 127.012175347561,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 26826
+     }
+    }
+   ]
+  }
+ ],
+ "DfpA8kZB7yG": [
+  {
+   "order": 0,
+   "name_as_written": "라스트춘선 방이직영점",
+   "search_name": "라스트춘선 방이직영점",
+   "address_raw": "서울 송파구 오금로15길 12 1층, 2층",
+   "hint": "서울 송파구 잠실 방이동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.512653327723,
+     "lng": 127.109660234559
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "방이동"
+   ],
+   "picked": {
+    "kakao_place_id": "37599809",
+    "name": "라스트춘선 방이점",
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "road_address": "서울 송파구 오금로15길 12",
+    "address": "서울 송파구 방이동 71-11",
+    "latitude": 37.5126530576323,
+    "longitude": 127.109660007946,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "37599809",
+     "name": "라스트춘선 방이점",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 송파구 오금로15길 12",
+     "address": "서울 송파구 방이동 71-11",
+     "latitude": 37.5126530576323,
+     "longitude": 127.109660007946,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1442267660",
+     "name": "라스트춘선 문정점",
+     "category": "음식점 > 한식",
+     "road_address": "서울 송파구 법원로 114",
+     "address": "서울 송파구 문정동 643-1",
+     "latitude": 37.48584492517025,
+     "longitude": 127.12124309403578,
+     "telephone": "0503-7151-3689",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3151
+     }
+    },
+    {
+     "kakao_place_id": "1258663433",
+     "name": "라스트춘선 군자점",
+     "category": "음식점 > 술집",
+     "road_address": "서울 광진구 군자로 156",
+     "address": "서울 광진구 군자동 70-3",
+     "latitude": 37.554929851495,
+     "longitude": 127.076445805982,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5539
+     }
+    },
+    {
+     "kakao_place_id": "1417257032",
+     "name": "라스트춘선 미금점",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "경기 성남시 분당구 성남대로172번길 12",
+     "address": "경기 성남시 분당구 금곡동 147",
+     "latitude": 37.35072764133669,
+     "longitude": 127.11084502067041,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 18006
+     }
+    },
+    {
+     "kakao_place_id": "493780720",
+     "name": "라스트춘선 본점",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "경기 용인시 처인구 명지로60번길 8-3",
+     "address": "경기 용인시 처인구 역북동 757",
+     "latitude": 37.2308952458145,
+     "longitude": 127.187283693269,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 32072
+     }
+    },
+    {
+     "kakao_place_id": "1881443450",
+     "name": "라스트춘선 병점점",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "경기 화성시 병점구 병점동로 92",
+     "address": "경기 화성시 병점구 진안동 883-1",
+     "latitude": 37.21217651173305,
+     "longitude": 127.04062469918229,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 33964
+     }
+    },
+    {
+     "kakao_place_id": "770805977",
+     "name": "라스트춘선 동탄역점",
+     "category": "음식점 > 한식",
+     "road_address": "경기 화성시 동탄구 동탄역로 128",
+     "address": "경기 화성시 동탄구 여울동 968-7",
+     "latitude": 37.1978597486305,
+     "longitude": 127.096577501204,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 35023
+     }
+    },
+    {
+     "kakao_place_id": "98019345",
+     "name": "라스트춘선 안성점",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "경기 안성시 석정1길 13-7",
+     "address": "경기 안성시 석정동 261-1",
+     "latitude": 37.009170329118554,
+     "longitude": 127.26220247336829,
+     "telephone": "0507-1470-5450",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 57589
+     }
+    }
+   ]
+  }
+ ],
+ "DfqkMrBthEV": [
+  {
+   "order": 0,
+   "name_as_written": "킴스델리마켓",
+   "search_name": "킴스델리마켓",
+   "address_raw": "서울 송파구 올림픽로 269 롯데캐슬프라자 1층",
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5144273491608,
+     "lng": 127.100611434725
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "올림픽로",
+    "롯데캐슬프라자",
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "1659600025",
+    "name": "킴스델리마켓 롯데백화점 캐슬플라자",
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "road_address": "서울 송파구 올림픽로 269",
+    "address": "서울 송파구 신천동 7-18",
+    "latitude": 37.5145766876602,
+    "longitude": 127.100561866114,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 17
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1659600025",
+     "name": "킴스델리마켓 롯데백화점 캐슬플라자",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "서울 송파구 올림픽로 269",
+     "address": "서울 송파구 신천동 7-18",
+     "latitude": 37.5145766876602,
+     "longitude": 127.100561866114,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 17
+     }
+    },
+    {
+     "kakao_place_id": "1254172423",
+     "name": "킴스델리마켓",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 송파구 백제고분로45길 13",
+     "address": "서울 송파구 송파동 43",
+     "latitude": 37.5094804576697,
+     "longitude": 127.109837463779,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 982
+     }
+    },
+    {
+     "kakao_place_id": "223382452",
+     "name": "킴스델리마켓 성수점",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "서울 성동구 연무장길 41-9",
+     "address": "서울 성동구 성수동2가 316-34",
+     "latitude": 37.5431355840461,
+     "longitude": 127.053960101465,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5207
+     }
+    },
+    {
+     "kakao_place_id": "1062700659",
+     "name": "킴스델리마켓 가산퍼블릭점",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "서울 금천구 디지털로 178",
+     "address": "서울 금천구 가산동 60-26",
+     "latitude": 37.475461122835554,
+     "longitude": 126.88727184435383,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 19314
+     }
+    },
+    {
+     "kakao_place_id": "1448871537",
+     "name": "킴스델리마켓 일산점",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "경기 고양시 일산동구 장항로 76-3",
+     "address": "경기 고양시 일산동구 백석동 1104-91",
+     "latitude": 37.6320999548714,
+     "longitude": 126.78654684665,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 30616
+     }
+    }
+   ]
+  }
+ ],
+ "DfqpOEpS2AD": [
+  {
+   "order": 0,
+   "name_as_written": "잠실 롯데월드몰",
+   "search_name": "롯데월드몰",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "location_tag",
+     "lat": 37.513445708739,
+     "lng": 127.10347836866
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "26239333",
+    "name": "피에프창 롯데월드몰점",
+    "category": "음식점 > 아시아음식",
+    "road_address": "서울 송파구 올림픽로 300",
+    "address": "서울 송파구 신천동 29",
+    "latitude": 37.513474073709645,
+    "longitude": 127.10344355809178,
+    "telephone": "02-3213-4599",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "location_tag": 4
+    }
+   },
+   "method": "location_tag_300+store_inside",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "26239333",
+     "name": "피에프창 롯데월드몰점",
+     "category": "음식점 > 아시아음식",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513474073709645,
+     "longitude": 127.10344355809178,
+     "telephone": "02-3213-4599",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 4
+     }
+    },
+    {
+     "kakao_place_id": "1954565797",
+     "name": "콘피에르 셀렉션 롯데월드몰점",
+     "category": "음식점 > 양식",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.51353100511437,
+     "longitude": 127.10325134968974,
+     "telephone": "0507-1389-6604",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 22
+     }
+    },
+    {
+     "kakao_place_id": "2084373617",
+     "name": "한정선 잠실롯데월드몰점",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513223226737864,
+     "longitude": 127.1038628482072,
+     "telephone": "02-463-1369",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 42
+     }
+    },
+    {
+     "kakao_place_id": "1073513189",
+     "name": "오레노라멘 롯데월드몰점",
+     "category": "음식점 > 일식 > 일본식라면",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.51330958663542,
+     "longitude": 127.10401792810576,
+     "telephone": "02-3213-4525",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 50
+     }
+    },
+    {
+     "kakao_place_id": "14650655",
+     "name": "롯데월드타워&롯데월드몰",
+     "category": "가정,생활 > 복합쇼핑몰",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.5136519138098,
+     "longitude": 127.104079482694,
+     "telephone": "02-3213-5000",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 58
+     }
+    },
+    {
+     "kakao_place_id": "1395295893",
+     "name": "ZARA HOME 롯데월드몰점",
+     "category": "가정,생활 > 생활용품점 > 인테리어장식판매",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.51368910964332,
+     "longitude": 127.10275953801592,
+     "telephone": "02-3213-4660",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 69
+     }
+    },
+    {
+     "kakao_place_id": "3020864",
+     "name": "무신사 스탠다드 롯데월드몰 잠실점",
+     "category": "가정,생활 > 패션 > 의류판매 > 무신사 스탠다드",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513756263502145,
+     "longitude": 127.1042685218463,
+     "telephone": "0507-872-3726",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 78
+     }
+    },
+    {
+     "kakao_place_id": "270994435",
+     "name": "온스토어 롯데월드몰",
+     "category": "스포츠,레저 > 스포츠용품",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513712986420245,
+     "longitude": 127.10430126361484,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 78
+     }
+    }
+   ]
+  }
+ ],
+ "DfqwQxjTJz5": [
+  {
+   "order": 0,
+   "name_as_written": "사루오뎅 방이점",
+   "search_name": "사루오뎅 방이점",
+   "address_raw": "서울 송파구 올림픽로32길 18",
+   "hint": "서울 송파구 방이동 방이먹자골목",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5144143800455,
+     "lng": 127.109129830721
+    },
+    {
+     "kind": "location_tag",
+     "lat": 37.514306741572,
+     "lng": 127.10911993779
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "방이동",
+    "방이먹자골목"
+   ],
+   "picked": {
+    "kakao_place_id": "593787897",
+    "name": "사루오뎅 방이점",
+    "category": "음식점 > 술집 > 오뎅바",
+    "road_address": "서울 송파구 올림픽로32길 18",
+    "address": "서울 송파구 방이동 64-6",
+    "latitude": 37.5144141097448,
+    "longitude": 127.109129830327,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0,
+     "location_tag": 12
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "593787897",
+     "name": "사루오뎅 방이점",
+     "category": "음식점 > 술집 > 오뎅바",
+     "road_address": "서울 송파구 올림픽로32길 18",
+     "address": "서울 송파구 방이동 64-6",
+     "latitude": 37.5144141097448,
+     "longitude": 127.109129830327,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0,
+      "location_tag": 12
+     }
+    },
+    {
+     "kakao_place_id": "1481505636",
+     "name": "사루",
+     "category": "음식점 > 술집 > 일본식주점",
+     "road_address": "대구 서구 서대구로 96",
+     "address": "대구 서구 평리동 1365-2",
+     "latitude": 35.86645417967635,
+     "longitude": 128.55590793106026,
+     "telephone": "053-566-3199",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 224091,
+      "location_tag": 224081
+     }
+    },
+    {
+     "kakao_place_id": "1300382445",
+     "name": "사루오뎅",
+     "category": "음식점 > 술집 > 오뎅바",
+     "road_address": "부산 북구 만덕대로 68",
+     "address": "부산 북구 덕천동 386-1",
+     "latitude": 35.21143964436135,
+     "longitude": 129.01228218308873,
+     "telephone": "010-4659-1992",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 307581,
+      "location_tag": 307572
+     }
+    }
+   ]
+  }
+ ],
+ "DfrDllazXb3": [
+  {
+   "order": 0,
+   "name_as_written": "텍사스로드하우스 잠실본점",
+   "search_name": "텍사스로드하우스 잠실본점",
+   "address_raw": "서울 송파구 오금로 87 1층 텍사스로드하우스 잠실본점",
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5146105475103,
+     "lng": 127.107438305989
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "오금로",
+    "텍사스로드하우스",
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "2049889063",
+    "name": "텍사스로드하우스 잠실본점",
+    "category": "음식점 > 패밀리레스토랑",
+    "road_address": "서울 송파구 오금로 87",
+    "address": "서울 송파구 방이동 22-5",
+    "latitude": 37.5146102775184,
+    "longitude": 127.107437966267,
+    "telephone": "02-3432-6580",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "2049889063",
+     "name": "텍사스로드하우스 잠실본점",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "서울 송파구 오금로 87",
+     "address": "서울 송파구 방이동 22-5",
+     "latitude": 37.5146102775184,
+     "longitude": 127.107437966267,
+     "telephone": "02-3432-6580",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "254725288",
+     "name": "텍사스로드하우스 현대프리미엄아울렛 스페이스원점",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "경기 남양주시 다산순환로 50",
+     "address": "경기 남양주시 다산동 6141",
+     "latitude": 37.61582114858387,
+     "longitude": 127.152969727157,
+     "telephone": "031-8078-2058",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 11948
+     }
+    },
+    {
+     "kakao_place_id": "1837479176",
+     "name": "텍사스로드하우스 현대백화점판교점",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "경기 성남시 분당구 판교역로146번길 20",
+     "address": "경기 성남시 분당구 백현동 541",
+     "latitude": 37.3934004501938,
+     "longitude": 127.11248431773177,
+     "telephone": "031-5170-1046",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 13485
+     }
+    },
+    {
+     "kakao_place_id": "1444926959",
+     "name": "텍사스로드하우스 현대프리미엄아울렛 김포점",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "경기 김포시 고촌읍 아라육로152번길 100",
+     "address": "경기 김포시 고촌읍 전호리 654",
+     "latitude": 37.59894243867318,
+     "longitude": 126.78538805140306,
+     "telephone": "031-8048-2107",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 29897
+     }
+    },
+    {
+     "kakao_place_id": "119090585",
+     "name": "텍사스로드하우스 현대백화점 중동점 EAST",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "경기 부천시 원미구 길주로 180",
+     "address": "경기 부천시 원미구 중동 1164-1",
+     "latitude": 37.50438120649869,
+     "longitude": 126.76240648785851,
+     "telephone": "032-623-2893",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 30455
+     }
+    },
+    {
+     "kakao_place_id": "1520222538",
+     "name": "텍사스로드하우스 현대프리미엄아울렛 송도점",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "인천 연수구 송도국제대로 123",
+     "address": "인천 연수구 송도동 168-1",
+     "latitude": 37.38243275768733,
+     "longitude": 126.6583037343664,
+     "telephone": "032-727-2327",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 42285
+     }
+    },
+    {
+     "kakao_place_id": "77890758",
+     "name": "텍사스로드하우스 더현대대구",
+     "category": "음식점 > 패밀리레스토랑",
+     "road_address": "대구 중구 달구벌대로 2077",
+     "address": "대구 중구 계산동2가 200",
+     "latitude": 35.86680737928432,
+     "longitude": 128.59085833110018,
+     "telephone": "053-245-2981",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 225972
+     }
+    }
+   ]
+  }
+ ],
+ "DftCSarB_2D": [
+  {
+   "order": 0,
+   "name_as_written": "무사계",
+   "search_name": "무사계",
+   "address_raw": "서울 송파구 잠실동 183-7",
+   "hint": "서울 송파구 잠실동 잠실새내",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5110028579799,
+     "lng": 127.084829996073
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실동",
+    "잠실새내"
+   ],
+   "picked": {
+    "kakao_place_id": "993741395",
+    "name": "무사계",
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+    "road_address": "서울 송파구 백제고분로7길 53",
+    "address": "서울 송파구 잠실동 183-7",
+    "latitude": 37.510873287426996,
+    "longitude": 127.08483855859616,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 14
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "993741395",
+     "name": "무사계",
+     "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+     "road_address": "서울 송파구 백제고분로7길 53",
+     "address": "서울 송파구 잠실동 183-7",
+     "latitude": 37.510873287426996,
+     "longitude": 127.08483855859616,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 14
+     }
+    }
+   ]
+  }
+ ],
+ "DfthT20TKgH": [
+  {
+   "order": 0,
+   "name_as_written": "오일리버거 잠실석촌호수직영점",
+   "search_name": "오일리버거 잠실석촌호수직영점",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 석촌호수 송리단길",
+   "phone": null,
+   "from": "video",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "location_tag",
+     "lat": 37.504005980815,
+     "lng": 127.09479680539
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "석촌호수",
+    "송리단길"
+   ],
+   "picked": null,
+   "method": "far",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "911256062",
+     "name": "오일리버거 잠실석촌호수직영점",
+     "category": "음식점 > 양식 > 햄버거",
+     "road_address": "서울 송파구 백제고분로41길 5",
+     "address": "서울 송파구 송파동 18-4",
+     "latitude": 37.5067247166685,
+     "longitude": 127.108394797801,
+     "telephone": "02-424-0512",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 1237
+     }
+    },
+    {
+     "kakao_place_id": "1576075497",
+     "name": "오일리버거 교동본점",
+     "category": "음식점 > 양식 > 햄버거",
+     "road_address": "대구 중구 국채보상로125길 23-1",
+     "address": "대구 중구 공평동 1-1",
+     "latitude": 35.87153736675591,
+     "longitude": 128.5988746682897,
+     "telephone": "053-213-0512",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 225685
+     }
+    },
+    {
+     "kakao_place_id": "1731804963",
+     "name": "오일리버거 범어점",
+     "category": "음식점 > 양식 > 햄버거",
+     "road_address": "대구 수성구 달구벌대로480길 37",
+     "address": "대구 수성구 범어동 549-7",
+     "latitude": 35.85854761817565,
+     "longitude": 128.62304701717878,
+     "telephone": "053-262-0512",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 228135
+     }
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "아키비스트 송파점",
+   "search_name": "아키비스트 송파점",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "video",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "325750918",
+     "name": "아키비스트 송파점",
+     "category": "음식점 > 카페",
+     "road_address": "서울 송파구 오금로16길 4",
+     "address": "서울 송파구 송파동 58-8",
+     "latitude": 37.5111299764041,
+     "longitude": 127.109102427427,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1429224581",
+     "name": "아키비스트",
+     "category": "음식점 > 카페",
+     "road_address": "서울 종로구 효자로13길 52",
+     "address": "서울 종로구 효자동 164-7",
+     "latitude": 37.58221195892894,
+     "longitude": 126.97267017402979,
+     "telephone": "02-738-1517",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "791989864",
+     "name": "아키비스트 한남점",
+     "category": "음식점 > 카페",
+     "road_address": "서울 용산구 한남대로42길 41",
+     "address": "서울 용산구 한남동 726-354",
+     "latitude": 37.54401283394207,
+     "longitude": 127.00300768837988,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1085206946",
+     "name": "네일아키비스트",
+     "category": "가정,생활 > 미용 > 네일샵",
+     "road_address": "서울 성동구 아차산로 107",
+     "address": "서울 성동구 성수동2가 300-3",
+     "latitude": 37.54494460655521,
+     "longitude": 127.05628452811858,
+     "telephone": "0502-5551-4999",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "유니클로 롯데월드몰",
+   "search_name": "유니클로 롯데월드몰",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 롯데월드몰",
+   "phone": null,
+   "from": "video",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "롯데월드몰"
+   ],
+   "picked": null,
+   "method": "one_outside_region",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "26239753",
+     "name": "유니클로 롯데월드몰점",
+     "category": "가정,생활 > 패션 > 의류판매 > 유니클로",
+     "road_address": "서울 송파구 올림픽로 300",
+     "address": "서울 송파구 신천동 29",
+     "latitude": 37.513670940083664,
+     "longitude": 127.10497873518096,
+     "telephone": "02-3213-4100",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "DftlUb3Tlk0": [
+  {
+   "order": 0,
+   "name_as_written": "다이닝 랑만 잠실",
+   "search_name": "다이닝랑만 잠실",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실"
+   ],
+   "picked": null,
+   "method": "one_outside_region",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "276581354",
+     "name": "다이닝랑만",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 송파구 오금로11길 30-10",
+     "address": "서울 송파구 방이동 59-6",
+     "latitude": 37.5147777040429,
+     "longitude": 127.110540864682,
+     "telephone": "0502-5553-8148",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "DfuHjKqoTA5": [
+  {
+   "order": 0,
+   "name_as_written": "카페페퍼",
+   "search_name": "카페페퍼",
+   "address_raw": "서울 송파구 백제고분로45길 12 2층(송파동 51-10)",
+   "hint": "서울 송파구 잠실 송파동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5096256769585,
+     "lng": 127.110151992824
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "송파동",
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "1860330877",
+    "name": "카페페퍼",
+    "category": "음식점 > 카페",
+    "road_address": "서울 송파구 백제고분로45길 12",
+    "address": "서울 송파구 송파동 51-10",
+    "latitude": 37.5096243359022,
+    "longitude": 127.110140793549,
+    "telephone": "0504-248-8507",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1860330877",
+     "name": "카페페퍼",
+     "category": "음식점 > 카페",
+     "road_address": "서울 송파구 백제고분로45길 12",
+     "address": "서울 송파구 송파동 51-10",
+     "latitude": 37.5096243359022,
+     "longitude": 127.110140793549,
+     "telephone": "0504-248-8507",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    },
+    {
+     "kakao_place_id": "1931245504",
+     "name": "페퍼",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "경기 하남시 하남유니온로 23",
+     "address": "경기 하남시 신장동 332-5",
+     "latitude": 37.546357029283634,
+     "longitude": 127.21352527508678,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 9989
+     }
+    },
+    {
+     "kakao_place_id": "1266463636",
+     "name": "메종페퍼",
+     "category": "음식점 > 카페",
+     "road_address": "경기 안양시 동안구 신기대로33번길 8",
+     "address": "경기 안양시 동안구 호계동 1070-9",
+     "latitude": 37.3804746637171,
+     "longitude": 126.958582393902,
+     "telephone": "010-5815-0468",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 19629
+     }
+    },
+    {
+     "kakao_place_id": "1396355586",
+     "name": "카페퍼르",
+     "category": "음식점 > 카페",
+     "road_address": "경기 포천시 가산면 포천로 582",
+     "address": "경기 포천시 가산면 우금리 737-2",
+     "latitude": 37.8270216501343,
+     "longitude": 127.209624393125,
+     "telephone": "031-544-1004",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 36363
+     }
+    },
+    {
+     "kakao_place_id": "327631967",
+     "name": "페퍼상사",
+     "category": "음식점 > 카페",
+     "road_address": "충남 홍성군 서부면 남당항로361번길 9-23",
+     "address": "충남 홍성군 서부면 어사리 732-18",
+     "latitude": 36.5500821028539,
+     "longitude": 126.466015891006,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 121051
+     }
+    },
+    {
+     "kakao_place_id": "1373706367",
+     "name": "페퍼그라인더",
+     "category": "음식점 > 카페",
+     "road_address": "경남 진주시 진주대로866번길 16",
+     "address": "경남 진주시 칠암동 488-12",
+     "latitude": 35.17779875615315,
+     "longitude": 128.0931777435028,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 273823
+     }
+    },
+    {
+     "kakao_place_id": "1089627195",
+     "name": "페퍼커피 밀리미터",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "울산 북구 중산서로 26",
+     "address": "울산 북구 중산동 1282-3",
+     "latitude": 35.6537503835185,
+     "longitude": 129.349250457855,
+     "telephone": "052-707-0723",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 287310
+     }
+    }
+   ]
+  }
+ ],
+ "DfvsjBWubS1": [
+  {
+   "order": 0,
+   "name_as_written": "국립스포츠박물관",
+   "search_name": "국립스포츠박물관",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실 올림픽공원",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "499024073",
+     "name": "국립스포츠박물관",
+     "category": "문화,예술 > 문화시설 > 박물관",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.52011802668889,
+     "longitude": 127.115174215937,
+     "telephone": "02-410-1300",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1327989125",
+     "name": "국립스포츠박물관 도서관",
+     "category": "교육,학문 > 학습시설 > 도서관",
+     "road_address": null,
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.520188289333,
+     "longitude": 127.115190160738,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "올림픽공원",
+   "search_name": "올림픽공원",
+   "address_raw": null,
+   "hint": "서울 송파구 잠실",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "location_tag",
+     "lat": 37.513855,
+     "lng": 127.1249695
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "1046882862",
+    "name": "올림픽공원 빗물정원",
+    "category": "여행 > 공원시설물",
+    "road_address": "서울 송파구 올림픽로 424",
+    "address": "서울 송파구 방이동 88",
+    "latitude": 37.513808500473,
+    "longitude": 127.124738182628,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "location_tag": 21
+    }
+   },
+   "method": "location_tag_300",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1046882862",
+     "name": "올림픽공원 빗물정원",
+     "category": "여행 > 공원시설물",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.513808500473,
+     "longitude": 127.124738182628,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 21
+     }
+    },
+    {
+     "kakao_place_id": "25778574",
+     "name": "올림픽공원 들꽃마루",
+     "category": "여행 > 관광지부속시설",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.51330379590384,
+     "longitude": 127.12572252745154,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 90
+     }
+    },
+    {
+     "kakao_place_id": "1535821592",
+     "name": "올림픽공원 남2문주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.514961890230566,
+     "longitude": 127.12463830138185,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 126
+     }
+    },
+    {
+     "kakao_place_id": "18937851",
+     "name": "올림픽공원 K아트홀",
+     "category": "문화,예술 > 문화시설 > 공연장,연극극장",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.51349106107005,
+     "longitude": 127.12670011113795,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 158
+     }
+    },
+    {
+     "kakao_place_id": "17562374",
+     "name": "올림픽공원 1주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.5151842816923,
+     "longitude": 127.125636323128,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 159
+     }
+    },
+    {
+     "kakao_place_id": "26396985",
+     "name": "올림픽공원 남2문",
+     "category": "교통,수송 > 입출구",
+     "road_address": null,
+     "address": "서울 송파구 방이동 88-2",
+     "latitude": 37.51434218890176,
+     "longitude": 127.12273700280079,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 204
+     }
+    },
+    {
+     "kakao_place_id": "494961222",
+     "name": "올림픽공원-장미 개방화장실",
+     "category": "가정,생활 > 화장실",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88",
+     "latitude": 37.5140478889361,
+     "longitude": 127.127530154198,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 227
+     }
+    },
+    {
+     "kakao_place_id": "27291812",
+     "name": "올림픽공원 스포츠비즈홀",
+     "category": "부동산 > 빌딩",
+     "road_address": "서울 송파구 올림픽로 424",
+     "address": "서울 송파구 방이동 88-2",
+     "latitude": 37.5159354889965,
+     "longitude": 127.124149007572,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "location_tag": 242
+     }
+    }
+   ]
+  }
+ ],
+ "DfwQoBsoHi1": [
+  {
+   "order": 0,
+   "name_as_written": "더빛남",
+   "search_name": "더빛남",
+   "address_raw": "서울 송파구 오금로18길 5 104호",
+   "hint": "서울 송파구 잠실 송리단길",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5101952096632,
+     "lng": 127.110817773732
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실",
+    "송리단길"
+   ],
+   "picked": {
+    "kakao_place_id": "1618885386",
+    "name": "더빛남",
+    "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+    "road_address": "서울 송파구 오금로18길 5",
+    "address": "서울 송파구 송파동 50-9",
+    "latitude": 37.51026608123815,
+    "longitude": 127.11085769148723,
+    "telephone": "0507-1371-2495",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 9
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1618885386",
+     "name": "더빛남",
+     "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+     "road_address": "서울 송파구 오금로18길 5",
+     "address": "서울 송파구 송파동 50-9",
+     "latitude": 37.51026608123815,
+     "longitude": 127.11085769148723,
+     "telephone": "0507-1371-2495",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 9
+     }
+    },
+    {
+     "kakao_place_id": "267719835",
+     "name": "더빛남 남위례역점",
+     "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+     "road_address": "경기 성남시 수정구 위례광장로 9-10",
+     "address": "경기 성남시 수정구 창곡동 561-2",
+     "latitude": 37.4649001775929,
+     "longitude": 127.140652698782,
+     "telephone": "070-7537-1610",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5683
+     }
+    },
+    {
+     "kakao_place_id": "228039226",
+     "name": "더빛남 군자점",
+     "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+     "road_address": "서울 광진구 면목로 52",
+     "address": "서울 광진구 중곡동 639-1",
+     "latitude": 37.55872594872365,
+     "longitude": 127.07752714138736,
+     "telephone": "070-4044-7222",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 6143
+     }
+    },
+    {
+     "kakao_place_id": "399086486",
+     "name": "더빛남 스타필드고양점",
+     "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+     "road_address": "경기 고양시 덕양구 고양대로 1955",
+     "address": "경기 고양시 덕양구 동산동 370",
+     "latitude": 37.64641975822325,
+     "longitude": 126.89405966520414,
+     "telephone": "0507-1399-2495",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 24379
+     }
+    }
+   ]
+  }
+ ],
+ "Dfy05TpSOau": [
+  {
+   "order": 0,
+   "name_as_written": "스시사카바 사사노하",
+   "search_name": "스시사카바 사사노하",
+   "address_raw": "송파구 백제고분로42길 4-17",
+   "hint": "서울 송파구 잠실 석촌",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.505412396323,
+     "lng": 127.108696454709
+    }
+   ],
+   "region_strong": [
+    "송파구",
+    "서울"
+   ],
+   "region_soft": [
+    "잠실",
+    "석촌"
+   ],
+   "picked": {
+    "kakao_place_id": "1982701930",
+    "name": "스시사카바 사사노하",
+    "category": "음식점 > 일식 > 초밥,롤",
+    "road_address": "서울 송파구 백제고분로42길 4-17",
+    "address": "서울 송파구 송파동 85-2",
+    "latitude": 37.5053954609922,
+    "longitude": 127.108692584834,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 2
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1982701930",
+     "name": "스시사카바 사사노하",
+     "category": "음식점 > 일식 > 초밥,롤",
+     "road_address": "서울 송파구 백제고분로42길 4-17",
+     "address": "서울 송파구 송파동 85-2",
+     "latitude": 37.5053954609922,
+     "longitude": 127.108692584834,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2
+     }
+    }
+   ]
+  }
+ ],
+ "DfzNdA_BCeC": [
+  {
+   "order": 0,
+   "name_as_written": "정담옥",
+   "search_name": "정담옥",
+   "address_raw": "서울 송파구 잠실동 193-7",
+   "hint": "서울 송파구 잠실 잠실새내",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5104427238036,
+     "lng": 127.080553980165
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "잠실동",
+    "잠실",
+    "잠실새내"
+   ],
+   "picked": {
+    "kakao_place_id": "2051262927",
+    "name": "정담옥",
+    "category": "음식점 > 한식 > 순대",
+    "road_address": "서울 송파구 백제고분로7길 16",
+    "address": "서울 송파구 잠실동 193-7",
+    "latitude": 37.5104429042427,
+    "longitude": 127.080553641044,
+    "telephone": "0507-1479-9233",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "2051262927",
+     "name": "정담옥",
+     "category": "음식점 > 한식 > 순대",
+     "road_address": "서울 송파구 백제고분로7길 16",
+     "address": "서울 송파구 잠실동 193-7",
+     "latitude": 37.5104429042427,
+     "longitude": 127.080553641044,
+     "telephone": "0507-1479-9233",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
+ ],
+ "DfzOxyFSTk_": [
+  {
+   "order": 0,
+   "name_as_written": "덕클 잠실점",
+   "search_name": "덕클 잠실점",
+   "address_raw": "서울 송파구 방이동 99-22",
+   "hint": "서울 송파구 잠실 방이동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5128913024487,
+     "lng": 127.111181333439
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "송파구"
+   ],
+   "region_soft": [
+    "방이동",
+    "잠실"
+   ],
+   "picked": {
+    "kakao_place_id": "1742681270",
+    "name": "덕클 잠실점",
+    "category": "음식점 > 중식",
+    "road_address": "서울 송파구 올림픽로32길 45",
+    "address": "서울 송파구 방이동 99-22",
+    "latitude": 37.5128543631579,
+    "longitude": 127.111179355792,
+    "telephone": "070-7537-2243",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 4
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1742681270",
+     "name": "덕클 잠실점",
+     "category": "음식점 > 중식",
+     "road_address": "서울 송파구 올림픽로32길 45",
+     "address": "서울 송파구 방이동 99-22",
+     "latitude": 37.5128543631579,
+     "longitude": 127.111179355792,
+     "telephone": "070-7537-2243",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4
+     }
+    },
+    {
+     "kakao_place_id": "1761663064",
+     "name": "덕클 남양주점",
+     "category": "음식점 > 중식",
+     "road_address": "경기 남양주시 두물로39번길 20",
+     "address": "경기 남양주시 별내동 963",
+     "latitude": 37.65758041459719,
+     "longitude": 127.12842689547615,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 16160
+     }
+    },
+    {
+     "kakao_place_id": "1384517812",
+     "name": "덕클 망원점",
+     "category": "음식점 > 중식",
+     "road_address": "서울 마포구 동교로9길 23",
+     "address": "서울 마포구 망원동 379-10",
+     "latitude": 37.55489425487063,
+     "longitude": 126.91011273356565,
+     "telephone": "02-336-1021",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 18334
+     }
+    },
+    {
+     "kakao_place_id": "385027808",
+     "name": "덕클 구미점",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "경북 구미시 신시로12길 20-1",
+     "address": "경북 구미시 송정동 467-14",
+     "latitude": 36.115923432095,
+     "longitude": 128.341960705305,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 190084
+     }
+    },
+    {
+     "kakao_place_id": "247057686",
+     "name": "덕클 대구삼덕점",
+     "category": "음식점 > 중식",
+     "road_address": "대구 중구 달구벌대로443길 29",
+     "address": "대구 중구 삼덕동2가 228-15",
+     "latitude": 35.864232278838,
+     "longitude": 128.605257349085,
+     "telephone": "0507-1365-1877",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 226609
+     }
+    },
+    {
+     "kakao_place_id": "425925304",
+     "name": "덕클",
+     "category": "음식점 > 중식",
+     "road_address": "울산 중구 신기4길 18",
+     "address": "울산 중구 태화동 472-4",
+     "latitude": 35.5504702480886,
+     "longitude": 129.296248087806,
+     "telephone": "010-7136-4794",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 292780
+     }
+    },
+    {
+     "kakao_place_id": "1138308172",
+     "name": "덕클 삼산점",
+     "category": "음식점 > 한식",
+     "road_address": "울산 남구 돋질로251번길 33",
+     "address": "울산 남구 삼산동 1509-11",
+     "latitude": 35.5463578953489,
+     "longitude": 129.331117015399,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 295208
+     }
+    },
+    {
+     "kakao_place_id": "1030467506",
+     "name": "덕클 울산일산지점",
+     "category": "음식점 > 퓨전요리 > 퓨전중식",
+     "road_address": "울산 동구 대학길 151",
+     "address": "울산 동구 일산동 580-29",
+     "latitude": 35.4975176296658,
+     "longitude": 129.42591099209,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 304974
+     }
+    }
+   ]
+  }
+ ]
+}

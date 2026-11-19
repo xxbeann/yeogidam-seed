@@ -1,4 +1,4 @@
-# 시드 현황 (2026-10-26 기준, scripts/status.py 가 생성)
+# 시드 현황 (2026-11-19 기준, scripts/status.py 가 생성)
 
 zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든다. 숫자는 로컬 산출물(accounts.csv, rounds/*/seed_data.json) 기준이며 운영 DB 검증은 RUNBOOK 의 SQL 로 한다.
 
@@ -7,7 +7,7 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 | gunja | 서울 군자역 | archived | keyword | 0 | 0 | 0 | 110 | 160 | 1 | 2026-09-02 | 2026-09-02 |  |
 | gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8489 | 4046 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 (지남) |
 | busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2566 | 3701 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 (지남) |
-| seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2179 | 1572 | 2 | 2026-10-19 | 2026-10-19 | 2026-10-26 |
+| seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2179 | 1572 | 2 | 2026-10-19 | 2026-10-19 | 2026-10-26 (지남) |
 | **합계** | | | | 365 | 59 | 306 | 13,344 | 9,441 (zone 간 중복 제거) | | | | |
 
 꺼 둔 시드 릴스(운영 DB 에서 분석 결과 cacheable = false, seed_data.json 에는 없음): busan 37, gwangju 109, seoul 4. 목록과 이유는 zones/_review/DISABLED_REELS.md.
@@ -180,4 +180,5 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 - [x] 게시물과 장소 연결 감사 9차(2026-11-19, 같은 날 두 번째 배치 작업): 8차 기준(media_places.id 36851) 뒤 앱이 붙인 연결이 있는 게시물 3개의 연결 11건을 본 세션이 모두 봐서 11건 모두 맞았고, 빠진 칸도 없다(`zones/_linkaudit/wrong_links_20261119-2.json`). 8차에서 구글 지도에 없어 뺀 충칭 목록의 두 칸은 웹으로 다시 찾아 리뤄타오 매장을 특정했지만 구글 지도에 가게도 주소 장소도 없어서 붙이지 않았다. 운영에 넣을 것은 없어서 data-migration 이 고치기를 만들지 않았고, 다음 감사 기준은 media_places.id 36926 이다.
 - [x] 운영 장소 영업시간과 메뉴 채우기 9차(2026-11-19, 같은 날 두 번째 배치 작업): 8차 뒤 앱이 만든 9곳(19286~19294)의 빈 칸 값을 카카오맵 상세 먼저 뽑아 `zones/_placeinfo/place_info_20261119_2.json` 에 두었다. 영업시간 9곳, 메뉴 7곳이 모두 카카오맵 값이다. data-migration 이 정콩 확인 뒤 2026-11-19 05:21 UTC 에 batch 41 로 넣었고(영업시간 9, 메뉴 7), 넣은 뒤 운영 전체에서 영업시간이 있는 장소는 3,397곳, 메뉴가 있는 장소는 2,911곳이다.
 - Supabase 정리 상황(2026-10-25 와 2026-11-09, api-migration 이 전함): 2026-10-20 뒤로 Supabase 에 들어온 요청은 1.1.x 앱의 게시물 조회, 토큰 갱신, app-update-policy 호출을 합쳐 13건이고(마지막은 10-21 17:18 KST), 10-19 마지막 내보내기 뒤로 DB 와 Storage 에 새로 쓰인 데이터는 없다. 사용자가 10-25 에 Storage 의 place-thumbnails 버킷을 지웠고 DB 덤프는 남기지 않기로 했다. 2026-11-09 에 Supabase 운영 프로젝트와 개발 프로젝트가 삭제되어(같은 날 seed-data 가 운영 프로젝트 주소의 DNS 가 없는 것을 확인) Supabase 를 읽거나 쓰는 스크립트(`seed_loader_v10.mjs`, `db_seed_diff.mjs`, `shared_authors.py` 등)는 더 돌지 않는다. 같은 공유 데이터는 운영 RDS 에 있으므로 회차에 필요하면 data-migration 에 운영 조회를 부탁하고, 운영 조회는 정콩 승인을 받은 뒤 읽기 전용으로만 한다. 시드를 운영 RDS 에 넣는 data-migration 의 보충 실행은 10-19 내보내기(`--supabase-from 20261019T070246Z`)를 읽으므로 Supabase 프로젝트가 없어진 뒤에도 돌아간다.
+- [ ] 전시회 데모용 시드(2026-11-19, 정콩 지시를 data-migration 이 전했고 사용자가 seed-data 세션에서 허락, `zones/_expo/README.md`): 잠실 최근 2주 릴스 30개(expo-jamsil-1119, 장소 41곳, 영업시간 38곳, 메뉴 27곳)를 앱 2.0.0 기준(장소 종류 제한 없음)으로 추출했다. 서울 계정 레지스트리 최근 2주 조회수 상위 30개(expo-top-1119)와 서울 밖 지역 10~20개(expo-region-1119)는 이어서 더한다. data-migration 이 정콩 확인 뒤 게시물과 장소와 표지를 넣고 Bean Google 계정에 공유와 보관을 붙인다.
 

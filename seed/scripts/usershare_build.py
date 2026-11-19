@@ -13,6 +13,8 @@
 data/google_decisions_*.json(2026-11-19-2 부터)은 카카오에 없는 장소(해외 장소 등)를 Google 장소로 붙이는 판정이다. decision attach 면 게시물을 성공으로 두고 reel 에 google_place_ids 를,
 파일 맨 위 google_places 에 장소(google_place_id, name, local_name, country_code, address, latitude, longitude, category, existing_place_id, address_place, source, note)를 적는다. round 칸이 있으면 reel 의 round 를 그 값으로 쓴다.
 Google 장소를 붙인 게시물의 kakao_place_ids 는 비워 둔다(카카오 장소와 섞인 게시물이 생기면 place_order 에 KAKAO:<id>, GOOGLE:<id> 를 칸 순서대로 적도록 고친다). decision none 이면 reason 으로 제외 이유를 바꾼다.
+전시회 데모 시드(zones/_expo, 2026-11-19)는 USERSHARE_ZONE=_expo USERSHARE_ALL_TYPES=1 로 돌린다. targets.tsv 머리 줄에 media_id 가 없고 round 칸만 있으면 round 만 옮기고,
+status 가 SEED 인 게시물(실사용자 실패 게시물이 아님)에는 app_failure_reason 을 적지 않는다.
 """
 import glob, json, os, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -22,10 +24,12 @@ import appstd
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / os.environ.get("USERSHARE_ZONE", "_usershare")
 ALL_TYPES = os.environ.get("USERSHARE_ALL_TYPES") == "1"   # 앱 2.0.0 처럼 장소 유형을 가리지 않은 결과(제외 이유 문구만 다르다)
-ROUND, NOTE = {"_rdsfailed": ("2026-10-26", "운영 RDS 에서 실패 상태인 실사용자 공유 게시물을 앱 2.0.0 기준(장소 유형 제한 없음)으로 추출한 결과. 시드 회차가 아니며 data-migration 이 따로 읽는다.")}.get(
+ROUND, NOTE = {"_rdsfailed": ("2026-10-26", "운영 RDS 에서 실패 상태인 실사용자 공유 게시물을 앱 2.0.0 기준(장소 유형 제한 없음)으로 추출한 결과. 시드 회차가 아니며 data-migration 이 따로 읽는다."),
+               "_expo": ("2026-11-19", "2026-11-20 우형 전시회 데모용 시드. 잠실 최근 2주 릴스(expo-jamsil-1119), 서울 계정 레지스트리의 최근 2주 조회수 상위 릴스(expo-top-1119), 서울 밖 지역 릴스(expo-region-1119)를 앱 2.0.0 기준(장소 유형 제한 없음)으로 추출한 결과. 시드 회차가 아니며 data-migration 이 사용자 확인 뒤 Bean Google 계정에 붙인다.")}.get(
     ROOT.name, ("2026-10-16", "실사용자 공유가 실패한 게시물을 시드 규칙으로 추출한 결과. 시드 회차가 아니며 data-migration 이 따로 읽는다."))
 DATA = ROOT / "data"
 kakao_form.use_cache(DATA / "kakao_api_cache.json")
+HEAD = (ROOT / "targets.tsv").read_text().splitlines()[0].split("\t")
 targets = [l.split("\t") for l in (ROOT / "targets.tsv").read_text().splitlines()[1:] if l.strip()]
 posts = {p["code"]: p for p in json.load(open(DATA / "posts" / "usershare.json"))}
 parsed = {}
@@ -85,7 +89,9 @@ def media_file(code):
 
 reels, places, excluded, google_places = [], {}, [], {}
 for code, status, reason, *rest in targets:
-    extra = {"rds_media_id": int(rest[0]), "group": rest[5], **({"round": rest[6]} if len(rest) >= 7 else {})} if len(rest) >= 6 else {}   # _rdsfailed: media_id, created_at, shares, members, reports, group, round
+    extra = {"rds_media_id": int(rest[0]), "group": rest[5], **({"round": rest[6]} if len(rest) >= 7 else {})} if len(rest) >= 6 and "media_id" in HEAD else {}   # _rdsfailed: media_id, created_at, shares, members, reports, group, round
+    if "media_id" not in HEAD and "round" in HEAD: extra = {"round": rest[HEAD.index("round") - 3]}   # _expo: round, likes, plays, source
+    afr = {} if status == "SEED" else {"app_failure_reason": reason or status}
     ex = {"shortcode": code, "status": status, "failure_reason": reason or None, **extra}
     g = gdec.get(code)
     if g and g.get("round"): extra = {**extra, "round": g["round"]}; ex = {**ex, "round": g["round"]}
@@ -103,7 +109,7 @@ for code, status, reason, *rest in targets:
         p = posts[code]
         reels.append({"shortcode": code, "canonical_url": f"https://www.instagram.com/{'reel' if p['media_type'] == 2 else 'p'}/{code}/", "author_username": p.get("handle"),
                       "description": p.get("caption"), "thumbnail_file": media_file(code), "kakao_place_ids": [], "google_place_ids": gids, "taken_at": p.get("taken_at"),
-                      "media_type": p["media_type"], "app_failure_reason": reason or status, "unresolved_places": [x["name_in_post"] for x in g.get("dropped", [])], **extra})
+                      "media_type": p["media_type"], **afr, "unresolved_places": [x["name_in_post"] for x in g.get("dropped", [])], **extra})
         continue
     if code in unavailable: excluded.append({**ex, "why": unavailable[code]["why"]}); continue
     e = parsed.get(code)
@@ -136,7 +142,7 @@ for code, status, reason, *rest in targets:
     p = posts[code]
     reels.append({"shortcode": code, "canonical_url": f"https://www.instagram.com/{'reel' if p['media_type'] == 2 else 'p'}/{code}/", "author_username": p.get("handle"),
                   "description": p.get("caption"), "thumbnail_file": media_file(code), "kakao_place_ids": ids, "taken_at": p.get("taken_at"), "media_type": p["media_type"],
-                  "app_failure_reason": reason or status, "unresolved_places": missed, **extra})
+                  **afr, "unresolved_places": missed, **extra})
 out = ({"google_places": list(google_places.values())} if google_places else {}) | {"seed_user_id": None, "zone": ROOT.name, "round": ROUND, "note": NOTE, "places": list(places.values()), "reels": reels}
 json.dump(out, open(ROOT / "seed_data.json", "w"), ensure_ascii=False, indent=1)
 json.dump(excluded, open(ROOT / "excluded.json", "w"), ensure_ascii=False, indent=1)
