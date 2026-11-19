@@ -11,6 +11,9 @@ place가 null인 칸은 넘긴다.
 바꾸기와 빼기를 한 뒤 그 게시물의 연결을 칸 순서대로 다시 넣는다(2026-11-11 정콩 결정 「게시물 순서대로」). 붙일 칸이 없는 lists는 쓰지 않는다.
 바꾸거나 지운 행의 원래 값은 작업용 DB의 mg_fix_backup(fix = --fix)에 남는다. 옳은 장소의 영업시간과 메뉴는 make_batch.py와 같은
 #610 표기 검사(info_json)를 다시 거친다.
+옳은 장소가 해외라 Google에만 있는 짝(correct_google, 2026-11-19 정콩 결정)은 fetch_google_places.py가 Places API에서 받은 값
+파일을 --google로 받아 앱이 넣는 Google 장소와 같은 꼴로 넣는다. correct_google이 있는데 값이 없으면 빼기로 읽지 않고 멈춘다.
+  python3 batch/make_relink.py --file <파일> --google work/link_audit_1119/google_places_20261119.json --fix relink_google_20261119
 """
 import argparse
 import base64
@@ -37,14 +40,48 @@ def pick(item, *keys):
     return None
 
 
-def relink_row(item):
+def google_row(shortcode, wrong, google, fetched):
+    """옳은 장소가 Google에만 있는 짝. 운영에 이미 있는 장소(existing_place_id)는 SQL이 그 장소인지 확인만 하고, 새 장소는 Places API
+    값(이름, 주소, 나라, 좌표, 업종)으로 넣는다. 앱처럼 전화번호, 영업시간, 메뉴는 넣지 않는다. 가게가 아닌 주소 장소는 Places API
+    이름이 주소라서 seed-data가 적은 가게 이름을 쓴다."""
+    place_id = text_or_none(pick(google, "google_place_id", "googlePlaceId"))
+    if place_id is None:
+        raise SystemExit(f"{shortcode}: correct_google에 google_place_id가 없습니다.")
+    existing = pick(google, "existing_place_id", "existingPlaceId")
+    if existing is not None:
+        if type(existing) is not int:
+            raise SystemExit(f"{shortcode}: existing_place_id는 정수여야 합니다 {existing}")
+        return (shortcode, wrong, "GOOGLE", place_id, None, existing) + (None,) * 9
+    api = fetched.get(place_id)
+    if api is None:
+        raise SystemExit(f"{shortcode}: {place_id}의 Places API 값이 --google 파일에 없습니다(fetch_google_places.py로 받아 주세요).")
+    if api["id"] != place_id:
+        print(f"알림: {shortcode} {place_id}를 Places API가 {api['id']}로 돌려줘서 돌려준 ID로 넣습니다.")
+    name = api["name"]
+    if not api["establishment"]:
+        name = text_or_none(pick(google, "name"))
+        print(f"알림: {shortcode} {place_id}는 가게가 아닌 장소(유형 {api['types']})라 seed-data가 적은 가게 이름({name})을 씁니다.")
+    country = api["country"]
+    if not (isinstance(country, str) and len(country) == 2):
+        raise SystemExit(f"{shortcode}: {place_id}의 나라를 Places API에서 읽지 못했습니다 {country}")
+    return (shortcode, wrong, "GOOGLE", api["id"], country, None, text_or_none(name, 255), text_or_none(api["category"], 100),
+            text_or_none(api["address"], 255), None, f"{float(api['latitude']):.10f}", f"{float(api['longitude']):.10f}",
+            None, None, None)
+
+
+def relink_row(item, fetched):
     shortcode = pick(item, "shortcode")
     wrong = pick(item, "wrongPlaceId", "placeId", "wrong_place_id")
     if not isinstance(shortcode, str) or type(wrong) is not int:
         raise SystemExit(f"shortcode와 잘못 붙은 placeId가 필요합니다: {item}")
     correct = pick(item, "correct", "correctPlace", "correct_place")
+    google = pick(item, "correct_google", "correctGoogle")
+    if correct and google:
+        raise SystemExit(f"{shortcode}: correct와 correct_google이 함께 있습니다.")
+    if google:
+        return google_row(shortcode, wrong, google, fetched)
     if not correct:
-        return (shortcode, wrong) + (None,) * 10
+        return (shortcode, wrong) + (None,) * 13
     kakao_id = str(pick(correct, "kakao_place_id", "kakaoPlaceId"))
     if not kakao_id.isdigit():
         raise SystemExit(f"{shortcode}: 옳은 장소의 kakao_place_id가 틀렸습니다 {kakao_id}")
@@ -54,8 +91,8 @@ def relink_row(item):
     road = text_or_none(pick(correct, "road_address", "roadAddress"))
     land = text_or_none(pick(correct, "address", "land_lot_address", "landLotAddress")) or road
     lat, lng = pick(correct, "latitude", "y"), pick(correct, "longitude", "x")
-    return (shortcode, wrong, kakao_id, name, text_or_none(pick(correct, "category", "category_name"), 100), land, road,
-            None if lat is None else f"{float(lat):.10f}", None if lng is None else f"{float(lng):.10f}",
+    return (shortcode, wrong, "KAKAO", kakao_id, "KR", None, name, text_or_none(pick(correct, "category", "category_name"), 100),
+            land, road, None if lat is None else f"{float(lat):.10f}", None if lng is None else f"{float(lng):.10f}",
             text_or_none(pick(correct, "telephone", "phone"), 30), hours, menus)
 
 
@@ -114,11 +151,13 @@ def main():
     parser.add_argument("--target", default="yeogidam")
     parser.add_argument("--stage", default="yeogidam_migration")
     parser.add_argument("--rehearsal", action="store_true", help="로컬 리허설 DB에 돌린다")
+    parser.add_argument("--google", help="fetch_google_places.py가 만든 Places API 값 파일(correct_google 짝이 있을 때)")
     args = parser.parse_args()
 
     data = json.load(open(args.file, encoding="utf-8"))
     items = data if isinstance(data, list) else pick(data, "items", "pairs", "links", "relinks")
-    rows = [relink_row(item) for item in items]
+    fetched = json.load(open(args.google, encoding="utf-8"))["places"] if args.google else {}
+    rows = [relink_row(item, fetched) for item in items]
     if not rows:
         raise SystemExit("바꿀 짝이 없습니다.")
     add_items = [] if isinstance(data, list) else (data.get("adds") or [])
@@ -145,7 +184,9 @@ def main():
             .replace("{{LIST_ROWS}}", list_sql))
     sql = head + fill(part["begin"]) + fill(part["apply"]) + fill(part["tail"])
     found = sum(1 for r in rows if r[2] is not None)
-    print(f"연결 바꾸기: 짝 {len(rows)}개(옳은 장소를 찾은 짝 {found}, 못 찾은 짝 {len(rows) - found}), fix {args.fix}")
+    google = sum(1 for r in rows if r[2] == "GOOGLE")
+    print(f"연결 바꾸기: 짝 {len(rows)}개(옳은 장소를 찾은 짝 {found}, 그 가운데 Google {google}, 못 찾은 짝 {len(rows) - found}), "
+          f"fix {args.fix}")
     if add_items:
         print(f"새로 붙이기: 칸 {len(adds)}개(장소가 없어 넘긴 칸 {len(add_items) - len(adds)}개), "
               f"게시물 {len({row[0] for row in adds})}개")
