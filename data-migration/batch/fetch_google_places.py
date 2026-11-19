@@ -1,7 +1,7 @@
 """seed-data 연결 감사 파일의 correct_google 장소를 Places API (New) Place Details로 다시 받아, 앱이 넣는 Google 장소와 같은 꼴로
 적는다(2026-11-19 정콩 결정). 이름은 한국어로 요청한 displayName, 주소는 formattedAddress, 나라는 addressComponents의 country,
-업종은 앱의 GooglePlaceCategory 대응표로 바꾼 카카오 업종 경로다(be-dev GooglePlaceCandidateFinder와 같다). 앱이 받지 않는
-전화번호와 영업시간은 받지 않는다.
+업종은 앱의 GooglePlaceCategory 대응표로 바꾼 카카오 업종 경로다(be-dev GooglePlaceCandidateFinder와 같다). 앱처럼 regionCode에
+장소의 나라(seed의 country_code)를 넣어 주소에 나라 이름이 붙지 않게 하고, 앱이 받지 않는 전화번호와 영업시간은 받지 않는다.
 
 사용(data-migration/에서):
   python3 batch/fetch_google_places.py --file ../seed/zones/_linkaudit/wrong_links_20261119.json \\
@@ -98,8 +98,10 @@ def country(document):
     return None
 
 
-def place_details(place_id, key):
-    url = ENDPOINT + urllib.parse.quote(place_id, safe="") + "?languageCode=" + LANGUAGE_CODE
+def place_details(place_id, region_code, key):
+    # 앱의 Text Search처럼 regionCode에 장소의 나라를 넣는다. 넣지 않으면 formattedAddress에 「일본」 같은 나라 이름이 붙는다.
+    query = urllib.parse.urlencode({"languageCode": LANGUAGE_CODE, "regionCode": region_code})
+    url = ENDPOINT + urllib.parse.quote(place_id, safe="") + "?" + query
     request = urllib.request.Request(url, headers={"X-Goog-Api-Key": key, "X-Goog-FieldMask": FIELD_MASK})
     try:
         with urllib.request.urlopen(request, timeout=20) as response:
@@ -129,7 +131,12 @@ def main():
             continue
         if place_id in places:
             continue
-        document = place_details(place_id, key)
+        region_code = google.get("country_code")
+        if not (isinstance(region_code, str) and len(region_code) == 2):
+            raise SystemExit(f"{item['shortcode']} {place_id}: correct_google에 두 글자 country_code가 없습니다.")
+        document = place_details(place_id, region_code, key)
+        if country(document) != region_code:
+            print(f"알림: {item['shortcode']} {place_id}는 seed 나라 {region_code}와 Places API 나라 {country(document)}가 다릅니다.")
         types = document.get("types", [])
         location = document.get("location") or {}
         places[place_id] = {
