@@ -10,6 +10,8 @@
 kakao_place_ids와 places, 해외 장소는 google_places와 google_place_ids). 운영에 이미 있는 게시물은 SQL이 찾아 공유만 붙인다.
 새 게시물의 표지 키는 yeogidam/prod/instagram-thumbnails/<shortcode>.webp이고, upload_thumbnails.py가 올린 기록
 (work/upload/uploaded_keys.txt)에 있을 때만 넣는다. 올리지 않은 게시물은 표지 없이 들어가니 먼저 올린다.
+--thumbs-prepared를 주면 prepare_thumbnails.py가 만든 로컬 WebP(work/thumbs/<키>)가 있는 키도 넣는다. 정콩 확인 뒤 표지를
+올리고 바로 넣을 때 쓰고, 넣기 전에 키가 모두 올린 기록에 있는지 다시 본다.
 결과는 work/batch/<이름>/batch.sql, preflight.sql(확인과 미리 보기, 작업용 DB의 sl_* 표만 씀), batch.b64다.
 되돌리기는 make_batch.py --rollback <batch 번호>(sql/40_rollback.sql)다.
 """
@@ -34,9 +36,14 @@ def sections():
     return {parts[i]: parts[i + 1] for i in range(1, len(parts), 2)}
 
 
-def uploaded_keys():
+def uploaded_keys(prepared=False):
     path = os.path.join(ROOT, "work", "upload", "uploaded_keys.txt")
-    return set(open(path, encoding="utf-8").read().split()) if os.path.exists(path) else set()
+    keys = set(open(path, encoding="utf-8").read().split()) if os.path.exists(path) else set()
+    if prepared:
+        base = os.path.join(ROOT, "work", "thumbs")
+        for folder, _, files in os.walk(os.path.join(base, THUMB_PREFIX.rstrip("/"))):
+            keys |= {os.path.relpath(os.path.join(folder, f), base) for f in files if f.endswith(".webp")}
+    return keys
 
 
 def ids_list(value):
@@ -117,6 +124,7 @@ def main():
     parser.add_argument("--existing", help="공유만 붙일 운영 게시물 번호 파일(한 줄에 하나)")
     parser.add_argument("--member", type=int, help="공유와 보관을 붙일 회원 번호(없으면 게시물만 넣는다)")
     parser.add_argument("--google", help="fetch_google_places.py가 만든 Places API 값 파일(seed에 Google 장소가 있을 때)")
+    parser.add_argument("--thumbs-prepared", action="store_true", help="아직 올리지 않았어도 로컬 WebP가 있는 표지 키를 넣는다")
     parser.add_argument("--name", required=True, help="결과 폴더 이름(work/batch/<이름>)")
     parser.add_argument("--note", help="mg_batch 메모(없으면 날짜, 이름, 게시물 수, 회원, seed 커밋으로 만든다)")
     parser.add_argument("--target", default="yeogidam")
@@ -128,7 +136,8 @@ def main():
     fetched = json.load(open(args.google, encoding="utf-8"))["places"] if args.google else {}
     reel_rows, place_rows, listing, no_thumb, commit = [], [], [], [], ""
     if args.seed:
-        reel_rows, place_rows, listing, no_thumb, _ = seed_rows(args.seed, args.round, args.shortcodes, fetched, uploaded_keys())
+        reel_rows, place_rows, listing, no_thumb, _ = seed_rows(args.seed, args.round, args.shortcodes, fetched,
+                                                                uploaded_keys(args.thumbs_prepared))
         commit = seed_commit(args.seed)
     if args.existing:
         reel_rows += existing_rows(args.existing, len(reel_rows))
