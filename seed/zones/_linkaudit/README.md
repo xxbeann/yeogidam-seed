@@ -708,3 +708,7 @@ data-migration 이 정콩 확인 뒤 seed 97496e3 의 8차를 캠퍼스 ssh 로 
 - `wrong_links_20261119-3.json` 의 `items`, `adds`, `lists`, `overseas_only` 는 모두 비어 있어서 운영에 넣을 것이 없다.
 - `link_review_20261119-3.json` 은 연결 3건 모두의 판단과 근거다.
 - `checkpoint.json` 은 다음 감사 기준(media_places.id 37156, data-migration 조회 값)과 이번 숫자이고, 9차 값은 `history` 에 더했다. 다시 본 게시물은 `targets.tsv` 의 audit 칸이 2026-11-19-3 인 줄이다.
+
+### 운영 반영 (10차)
+
+10차는 바꾸거나 빼거나 더할 연결이 없어서, data-migration 이 2026-11-19 batch 46, 47 을 넣을 때 고치기를 만들지 않았다. 다음 감사 기준은 `checkpoint.json` 의 37156 그대로다.
