@@ -35590,5 +35590,83 @@
     }
    ]
   }
+ ],
+ "Dc-swMny820": [
+  {
+   "order": 0,
+   "name_as_written": "이름 없음(캡션 주소 「대구 달성군 논공읍 비슬로 1880 1층」의 암꽃게장 가게)",
+   "search_name": "돌격꽃게장",
+   "address_raw": "대구 달성군 논공읍 비슬로 1880 1층",
+   "hint": "대구 달성군 논공읍",
+   "phone": null,
+   "from": "caption_address",
+   "confidence": "medium",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.7784214974237,
+     "lng": 128.429786657844
+    }
+   ],
+   "region_strong": [
+    "대구",
+    "달성군"
+   ],
+   "region_soft": [
+    "논공읍",
+    "비슬로"
+   ],
+   "picked": {
+    "kakao_place_id": "784399407",
+    "name": "돌격꽃게장 달성점",
+    "category": "음식점 > 한식",
+    "road_address": "대구 달성군 논공읍 비슬로 1880",
+    "address": "논공읍 금포리 2452-13",
+    "latitude": 35.77842365719366,
+    "longitude": 128.42978691770796,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "784399407",
+     "name": "돌격꽃게장 달성점",
+     "category": "음식점 > 한식",
+     "road_address": "대구 달성군 논공읍 비슬로 1880",
+     "address": "논공읍 금포리 2452-13",
+     "latitude": 35.77842365719366,
+     "longitude": 128.42978691770796,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "2066684782",
+     "name": "돌격꽃게 장 본점",
+     "category": "음식점 > 한식 > 해물,생선 > 게,대게",
+     "road_address": "경북 칠곡군 왜관읍 봉계로 186",
+     "address": "경북 칠곡군 왜관읍 매원리 126-2",
+     "latitude": 35.99129687134359,
+     "longitude": 128.44343035840072,
+     "telephone": "054-976-5249",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 23703
+     }
+    }
+   ]
+  }
  ]
 }

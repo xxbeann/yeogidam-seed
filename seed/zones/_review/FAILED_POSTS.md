@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (91개)
+# 운영 RDS 에 실패로 남은 게시물 (92개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -9,7 +9,7 @@
 | 분류 | 게시물 |
 |---|---|
 | 장소가 없는 글(뉴스, 정보, 일상) | 36 |
-| 해외 | 18 |
+| 해외 | 19 |
 | 상품 소개 | 10 |
 | 장소 이름을 적지 않음 | 7 |
 | 폐업 | 7 |
@@ -25,6 +25,8 @@
 
 | media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |
 |---|---|---|---|---|---|
+| 17464 | [De1p2z8T8zk](https://www.instagram.com/p/De1p2z8T8zk/) | PLACE_NOT_MATCHED | 해외 | 일본 도쿄 메구로의 돈카츠 노포 톤키(とんかつ とんき, Tonki) 소개이고 해외 장소라서 뽑지 않음(위치 태그 「目黒 とんかつ とんき」, 캡션 「1939년 창업해 85년이 넘는 역사를 자랑하는 일본의 전설적인 돈카츠 노포」, 「도쿄 미식 여행의 필수 코스」, 캡션의 한국 노포 「명동돈가스」는 톤키가 모태라는 배경 설명이라 소개한 가게가 아님) | _rdsfailed 11-19 |
+| 17431 | [DfuFN0WzeB9](https://www.instagram.com/p/DfuFN0WzeB9/) | PLACE_NOT_MATCHED | 해외 | 일본에 사는 한국인이 요시노야에서 카쿠니를 먹는 영상이고 해외 장소라서 뽑지 않음(영상 자막 「일본사는 한국인들은 관광객이 야끼니꾸 스키야키 먹을때 요시노야에서 카쿠니 먹음」, 캡션 「이거 먹었으면 일본 마스터라 해도 무방」, 지점 이름과 위치 태그는 없음) | _rdsfailed 11-19 |
 | 17424 | [Df05N6LS-2H](https://www.instagram.com/p/Df05N6LS-2H/) | PLACE_NOT_MATCHED | 카카오에 없음 | 마이두쫀쿠: 카카오에 없음 | _rdsfailed 11-17 |
 | 17412 | [Dc8p_gay1vw](https://www.instagram.com/p/Dc8p_gay1vw/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 하우스 음악 플레이리스트 소개이고 소개한 장소가 없음(캡션이 「자동차 하우스의 세계로~」와 해시태그 음악추천, 플레이리스트, 하우스뮤직, housemusic, rallyhouse 뿐이라 가게나 공연장 이름과 주소가 없고, 위치 태그와 계정 태그도 없음) | _rdsfailed 11-17 |
 | 17411 | [DfCJSBAp8C_](https://www.instagram.com/p/DfCJSBAp8C_/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 저점매수 아티스트 5선 추천 영상이고 소개한 장소가 없음(캡션이 「(저장) 저점매수 아티스트 5선」과 시청자에게 저점매수 아티스트를 추천해 달라는 말, 마이크 협찬 인사뿐이라 가게나 공연장 이름과 주소가 없고, 위치 태그가 없으며, 계정 태그 여섯 개 가운데 hollyland.kr 은 마이크 협찬 업체이고 나머지 다섯 개(arc.wnsday, itspluggboi, arc.hype, kimbanourke, bandsanbo)는 5선과 같은 수라 소개한 아티스트 계정으로 보이며 장소로 소개한 말이 없음) | _rdsfailed 11-17 |
@@ -87,7 +89,6 @@
 | 16461 | [DeXObXDJFti](https://www.instagram.com/p/DeXObXDJFti/) | PLACE_NOT_EXTRACTED | 해외 | 일본 교토 온천 소개(해외)이고 캡션에 상호가 없음 | _rdsfailed 10-26 |
 | 227 | [DelH6osk22Z](https://www.instagram.com/p/DelH6osk22Z/) | PLACE_NOT_EXTRACTED | 해외 | 북유럽 겨울 여행지 8곳 모음(해외) | _rdsfailed 10-26 |
 | 226 | [DeL2nS6kz5S](https://www.instagram.com/p/DeL2nS6kz5S/) | PLACE_NOT_EXTRACTED | 상품 소개 | 일본 가챠 상품 소개 | _usershare 10-16 |
-| 222 | [DejhtJUk85g](https://www.instagram.com/p/DejhtJUk85g/) | PLACE_NOT_MATCHED | 해외 | 홋카이도 료칸 8곳 모음(해외) | _rdsfailed 10-26 |
 | 221 | [DeJgozsgQU9](https://www.instagram.com/p/DeJgozsgQU9/) | PLACE_NOT_EXTRACTED | 상품 소개 | 헤어케어 상품 공구 광고 | _usershare 10-16 |
 | 219 | [DeiMjCxD3La](https://www.instagram.com/p/DeiMjCxD3La/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 연예인 방송 뉴스 | _usershare 10-16 |
 | 218 | [Dei6KKMGVJZ](https://www.instagram.com/p/Dei6KKMGVJZ/) | PLACE_NOT_EXTRACTED | 기간 한정 행사 | 향수 박람회 어코드 서울 안내(기간 한정 행사)이고 캡션이 행사장을 소개하지 않음(계정 태그에 sfactory_seongsu 가 있음) | _rdsfailed 10-26 |
@@ -119,7 +120,7 @@
 
 ## 새로 생긴 실패만 보기
 
-2026-11-17 12:26:53.824637 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
+2026-11-18 02:45:27.000167 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
 줄이 나오면 먼저 위 표에 있는 게시물인지 본다. 이미 본 실패 게시물을 다른 회원이 다시 공유한 경우에도 나오기 때문이다. 새 게시물을 보고 나면 `zones/_review/failed_posts_checked.json` 의 checked_until 을 결과에서 가장 늦은 공유 시각으로 바꾸고 문서를 다시 만든다.
 
 ```sql
@@ -129,7 +130,7 @@ FROM media m
 JOIN shared_media sm ON sm.media_id = m.id
 WHERE m.extraction_status = 'FAILED'
 GROUP BY m.id
-HAVING MAX(sm.created_at) > '2026-11-17 12:26:53.824637'
+HAVING MAX(sm.created_at) > '2026-11-18 02:45:27.000167'
 ORDER BY last_shared_at DESC;
 ```
 
