@@ -629,3 +629,13 @@ data-migration 이 정콩 확인 뒤 seed 0148fd1 을 캠퍼스 ssh 로 fix reli
 - 갓파바시 영상(https://www.instagram.com/p/DebkKCgPFTW/)은 가게 이름 없이 위치를 DM 으로 주는 글인데, 붙은 장소는 자막 「도쿄 갓파바시 거리에」가 가리킨 갓파바시 도구거리 자체라 1차 기준(시장이나 거리만 적힌 칸은 시장이나 거리 자체로 둔다)대로 뒀다.
 - 뜨개 카페 모음(https://www.instagram.com/p/Df1RcllFKJS/)의 바늘이야기 칸이 같은 건물 4층 뜨개카페 스토키넷 서울을 함께 적어서, 한 칸이 두 곳을 가리키면 모두 붙이는 2차 기준(6차 모먼트해남과 같음)대로 3번 칸으로 더했다. 붙이지 않기로 하면 크림버튼을 3번 칸으로 당기면 된다. 크림버튼은 캡션이 지금은 홀 영업 없이 니팅 수업만 한다고 적었지만 카카오맵 영업시간을 넣었다.
 - 안동 코스 글의 어울림 하우스(Google 장소)는 네이버와 1호점 후기가 적은 주소가 같아 1호점이 맞고, 카카오에는 2호점만 있어 그대로 뒀다.
+
+### 운영 반영 (8차)
+
+data-migration 이 정콩 확인 뒤 seed 97496e3 의 8차를 캠퍼스 ssh 로 fix relink_linkaudit_20261119 로 넣었다(2026-11-19 03:36:53 UTC, 실패 게시물 batch 38 바로 뒤, 확인 12개 ok). 지금 `make_relink.py` 는 correct 가 null 이면 빼기로 읽어서, `correct_google` 9건을 뺀 사본(data-migration 작업 폴더의 `wrong_links_20261119_part1.json`)으로 넣었다.
+
+- 빼기 6건은 17450 의 Kohachi, 17472 의 Feidachu 와 Dexing, 17477 의 Yuxin Sichuan Dish, 룽먼하오 옛 거리, 好吃街 다. 실패로 바뀐 게시물은 없고(17450 은 1곳, 17472 는 3곳, 17477 은 2곳이 남음), 회원 2명의 보관 6개가 빠졌다.
+- 빠진 3칸은 17495 에 새 장소 스토키넷 서울(19296)과 크림버튼(19297)을, 17499 에 운영에 있던 애락을 칸 순서대로 붙였다. 새 장소 두 곳은 `new_places_20261119.tsv` 에 있다.
+- media_places 는 지우기 43, 넣기 40, 보관은 지우기 6, 넣기 3, 공유 연결은 지우기 6, 넣기 3 이다. 넣은 뒤 확인 표(wrong_links_left, adds_out_of_order, add_links_missing)는 모두 0 이다.
+- 구글 지도의 맞는 가게로 바꾸는 9건(8차 8건과 6차 Kita Onsen)은 대기다. 정콩이 Places API 로 앱과 같은 꼴(한국어 이름, formattedAddress, 앱의 분류 대응표)의 값을 받아 넣기로 정했고, data-migration 이 `make_relink.py` 에 Google 장소 넣기를 더하고 리허설한 뒤 fix relink_google_20261119 로 넣는다. 운영에 있던 18934 로 바꾸는 36631 도 함께 넣고, 산동잡곡전병 덕인리점은 가게 이름으로 넣는다. 그때까지 9건의 연결은 운영에 그대로 있다.
+- 이번에 넣은 연결은 data-migration 이 넣은 것이라 다음 내보내기에서 빠지고, 다음 감사 기준은 `checkpoint.json` 의 36851 그대로다.
