@@ -112,31 +112,32 @@ def place_details(place_id, region_code, key):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--file", required=True, help="seed-data 연결 감사 파일(items의 correct_google)")
+    parser.add_argument("--file", required=True,
+                        help="seed-data 연결 감사 파일(items의 correct_google)이나 회차 seed_data.json(google_places)")
     parser.add_argument("--out", required=True, help="결과 JSON(권한 600)")
     args = parser.parse_args()
 
     key = os.environ.get("GOOGLE_PLACES_API_KEY") or run_sql._ENV.get("GOOGLE_PLACES_API_KEY")
     if not key:
         raise SystemExit("local.env에 GOOGLE_PLACES_API_KEY를 적어 주세요.")
-    items = json.load(open(args.file, encoding="utf-8")).get("items") or []
+    data = json.load(open(args.file, encoding="utf-8"))
+    # 연결 감사 파일은 짝마다 correct_google을, 실패 게시물 회차 파일은 맨 위 google_places 목록을 쓴다.
+    targets = [(item["shortcode"], item["correct_google"]) for item in data.get("items") or [] if item.get("correct_google")]
+    targets += [(google.get("source_shortcode") or "seed", google) for google in data.get("google_places") or []]
     places = {}
-    for item in items:
-        google = item.get("correct_google")
-        if not google:
-            continue
+    for label, google in targets:
         place_id = google["google_place_id"]
         if google.get("existing_place_id") is not None:
-            print(f"{item['shortcode']} {place_id}: 운영 장소 {google['existing_place_id']}라 부르지 않습니다.")
+            print(f"{label} {place_id}: 운영 장소 {google['existing_place_id']}라 부르지 않습니다.")
             continue
         if place_id in places:
             continue
         region_code = google.get("country_code")
         if not (isinstance(region_code, str) and len(region_code) == 2):
-            raise SystemExit(f"{item['shortcode']} {place_id}: correct_google에 두 글자 country_code가 없습니다.")
+            raise SystemExit(f"{label} {place_id}: 두 글자 country_code가 없습니다.")
         document = place_details(place_id, region_code, key)
         if country(document) != region_code:
-            print(f"알림: {item['shortcode']} {place_id}는 seed 나라 {region_code}와 Places API 나라 {country(document)}가 다릅니다.")
+            print(f"알림: {label} {place_id}는 seed 나라 {region_code}와 Places API 나라 {country(document)}가 다릅니다.")
         types = document.get("types", [])
         location = document.get("location") or {}
         places[place_id] = {
@@ -153,7 +154,7 @@ def main():
             # 앱은 지역 결과만 버리고 주소 장소는 받는다. 주소 장소는 이름이 주소라서 make_relink.py가 seed 이름을 쓴다.
             "establishment": "establishment" in types or "point_of_interest" in types,
         }
-        print(f"{item['shortcode']} {place_id}: {places[place_id]['name']} | {places[place_id]['category']} | "
+        print(f"{label} {place_id}: {places[place_id]['name']} | {places[place_id]['category']} | "
               f"{places[place_id]['country']} | {places[place_id]['primaryType']}")
         time.sleep(0.3)
     result = {"fetchedAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "source": args.file,

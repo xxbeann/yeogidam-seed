@@ -10,8 +10,13 @@
 -- - 게시물은 SEEDED, 성공, 버전 0이다. 캡션, 작성자, 표지는 운영 값을 그대로 둔다(Spring이 메타데이터를 먼저 저장한다).
 -- - 장소가 운영에 없으면 넣고, 만든 시각은 그 게시물의 첫 공유 시각(공유가 없으면 게시물 시각)이다. 사진은 Spring이 카카오
 --   사진을 못 찾을 때처럼 게시물 표지(INSTAGRAM)를 쓴다. 운영에 이미 있으면 그 행을 쓴다.
--- - 장소는 Flyway V7의 지도 제공자와 제공자 장소 ID(map_provider 'KAKAO'와 카카오 ID인 external_place_id)로 찾는다. 새 장소에는
---   나라(country_code 'KR')와 kakao_place_id도 채우고, contract 버전이 kakao_place_id 컬럼을 지울 때 넣는 컬럼에서도 뺀다.
+-- - 장소는 Flyway V7의 지도 제공자와 제공자 장소 ID(map_provider, external_place_id)로 찾는다. 카카오 장소는 'KAKAO'와 카카오
+--   ID이고, 새 장소에는 나라(country_code 'KR')와 kakao_place_id도 채우며, contract 버전이 kakao_place_id 컬럼을 지울 때 넣는
+--   컬럼에서도 뺀다.
+-- - 해외 장소(2026-11-19 정콩 지시 「구글 Places API로 못 찾으면 웹에서 검색하든지 해서 찾아내」)는 'GOOGLE'과 Places API 장소
+--   ID로 찾고, 새 장소는 앱이 넣는 Google 장소처럼 kakao_place_id, 카카오 주소, 전화번호, 영업시간, 메뉴 없이 Places API 값으로
+--   넣는다. 작업용 DB의 map_place와 mg_place_found_at은 카카오 ID 칸(kakao_place_id)을 장소 키로 쓰므로, Google 장소는
+--   'GOOGLE:<장소 ID>'를 키로 넣는다(카카오 장소는 그대로 카카오 ID).
 -- - 영업시간과 메뉴(Flyway V6의 opening_hours, menus)는 seed 값을 새 장소에 넣고, 운영에 있던 장소는 컬럼이 비어 있을 때만
 --   채운다(2026-11-07 정콩 결정). 채운 값은 mg_conv_place_info에 남겨 40_rollback.sql이 지금 값이 그대로일 때만 비운다.
 -- - 게시물의 장소는 seed 순서대로 넣는다.
@@ -31,9 +36,13 @@ SET @seed_commit = NULLIF(@seed_commit, '');
 DROP TEMPORARY TABLE IF EXISTS fo_all;
 CREATE TEMPORARY TABLE fo_all
 (
-    media_id         BIGINT          NOT NULL,
-    ord              INT             NOT NULL,
-    kakao_place_id   VARCHAR(64)     NOT NULL,
+    media_id          BIGINT          NOT NULL,
+    ord               INT             NOT NULL,
+    place_key         VARCHAR(64)     NOT NULL,
+    map_provider      VARCHAR(20)     NOT NULL,
+    external_place_id VARCHAR(255)    NOT NULL,
+    country_code      CHAR(2)         NOT NULL,
+    expected_place_id BIGINT,
     name             VARCHAR(255)    NOT NULL,
     category         VARCHAR(100),
     land_lot_address VARCHAR(255)    NOT NULL,
@@ -45,17 +54,20 @@ CREATE TEMPORARY TABLE fo_all
     opening_hours    JSON,
     menus            JSON,
     PRIMARY KEY (media_id, ord),
-    UNIQUE KEY (media_id, kakao_place_id)
+    UNIQUE KEY (media_id, place_key)
 );
-INSERT INTO fo_all (media_id, ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude,
-                    kakao_place_url, telephone, opening_hours, menus)
+INSERT INTO fo_all (media_id, ord, place_key, map_provider, external_place_id, country_code, expected_place_id, name, category,
+                    land_lot_address, road_address, latitude, longitude, kakao_place_url, telephone, opening_hours, menus)
 VALUES
 {{PLACE_ROWS}};
 DROP TEMPORARY TABLE IF EXISTS fo_places;
 CREATE TEMPORARY TABLE fo_places
 (
-    ord              INT             NOT NULL PRIMARY KEY,
-    kakao_place_id   VARCHAR(64)     NOT NULL UNIQUE,
+    ord               INT             NOT NULL PRIMARY KEY,
+    place_key         VARCHAR(64)     NOT NULL UNIQUE,
+    map_provider      VARCHAR(20)     NOT NULL,
+    external_place_id VARCHAR(255)    NOT NULL,
+    country_code      CHAR(2)         NOT NULL,
     name             VARCHAR(255)    NOT NULL,
     category         VARCHAR(100),
     land_lot_address VARCHAR(255)    NOT NULL,
@@ -83,6 +95,18 @@ SELECT IF((SELECT COUNT(*) FROM information_schema.columns
            WHERE table_schema = '{{TARGET}}' AND table_name = 'places'
              AND column_name IN ('map_provider', 'external_place_id', 'country_code')) = 3, 'ok',
           (SELECT 'stop' UNION SELECT 'target has no V7 place key columns')) AS assert_v7_columns;
+-- 장소 키는 카카오 ID이거나 'GOOGLE:<장소 ID>'이고 카카오 장소는 나라 KR이어야 하며, 운영에 있다고 본 Google 장소는 그
+-- 장소여야 한다. fo_all은 임시 테이블이라 둘을 따로 본다.
+SELECT IF(NOT EXISTS (SELECT 1 FROM fo_all
+                      WHERE NOT ((map_provider = 'KAKAO' AND country_code = 'KR' AND place_key = external_place_id)
+                                 OR (map_provider = 'GOOGLE' AND place_key = CONCAT('GOOGLE:', external_place_id)))), 'ok',
+          (SELECT 'stop' UNION SELECT 'place key or provider is wrong')) AS assert_place_keys;
+SELECT IF(NOT EXISTS (SELECT 1 FROM fo_all f
+                      WHERE f.expected_place_id IS NOT NULL
+                        AND NOT EXISTS (SELECT 1 FROM {{TARGET}}.places p
+                                        WHERE p.id = f.expected_place_id AND p.map_provider = f.map_provider
+                                          AND p.external_place_id = f.external_place_id)), 'ok',
+          (SELECT 'stop' UNION SELECT 'expected place differs')) AS assert_expected_places;
 
 -- ==== check ====
 SELECT @shortcode AS checking, @media_id AS media_id,
@@ -96,7 +120,7 @@ SELECT IF(NOT EXISTS (SELECT 1 FROM {{TARGET}}.shared_media WHERE media_id = @me
           (SELECT 'stop' UNION SELECT 'share is extracting again')) AS assert_not_extracting;
 SELECT IF(EXISTS (SELECT 1 FROM fo_all WHERE media_id = @media_id), 'ok',
           (SELECT 'stop' UNION SELECT 'no places for this media')) AS assert_has_places;
-SELECT IF(NOT EXISTS (SELECT 1 FROM map_place mm JOIN fo_all f ON f.kakao_place_id = mm.kakao_place_id
+SELECT IF(NOT EXISTS (SELECT 1 FROM map_place mm JOIN fo_all f ON f.place_key = mm.kakao_place_id
                       WHERE f.media_id = @media_id AND mm.gone = 1), 'ok',
           (SELECT 'stop' UNION SELECT 'map_place row is gone')) AS assert_map_place;
 
@@ -154,10 +178,10 @@ SET @places_existing = 0;
 
 -- ==== apply ====
 DELETE FROM fo_places;
-INSERT INTO fo_places (ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude, kakao_place_url,
-                       telephone, opening_hours, menus)
-SELECT ord, kakao_place_id, name, category, land_lot_address, road_address, latitude, longitude, kakao_place_url, telephone,
-       opening_hours, menus
+INSERT INTO fo_places (ord, place_key, map_provider, external_place_id, country_code, name, category, land_lot_address,
+                       road_address, latitude, longitude, kakao_place_url, telephone, opening_hours, menus)
+SELECT ord, place_key, map_provider, external_place_id, country_code, name, category, land_lot_address, road_address, latitude,
+       longitude, kakao_place_url, telephone, opening_hours, menus
 FROM fo_all
 WHERE media_id = @media_id;
 SET @first_at = COALESCE((SELECT MIN(created_at) FROM {{TARGET}}.shared_media WHERE media_id = @media_id),
@@ -166,21 +190,22 @@ SET @first_at = COALESCE((SELECT MIN(created_at) FROM {{TARGET}}.shared_media WH
 -- 1. 장소
 UPDATE fo_places f
 SET f.existed = EXISTS (SELECT 1 FROM {{TARGET}}.places p
-                        WHERE p.map_provider = 'KAKAO' AND p.external_place_id = f.kakao_place_id);
+                        WHERE p.map_provider = f.map_provider AND p.external_place_id = f.external_place_id);
 SET @places_new = @places_new + (SELECT COUNT(*) FROM fo_places WHERE existed = 0);
 SET @places_existing = @places_existing + (SELECT COUNT(*) FROM fo_places WHERE existed = 1);
 INSERT INTO {{TARGET}}.places (map_provider, external_place_id, country_code, kakao_place_id, name, category, land_lot_address,
                                road_address, latitude, longitude, kakao_place_url, telephone, thumbnail_key, thumbnail_source,
                                opening_hours, menus, created_at)
-SELECT 'KAKAO', f.kakao_place_id, 'KR', f.kakao_place_id, f.name, f.category, f.land_lot_address, f.road_address, f.latitude,
-       f.longitude, f.kakao_place_url, f.telephone, x.thumbnail_key, IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'),
+SELECT f.map_provider, f.external_place_id, f.country_code, IF(f.map_provider = 'KAKAO', f.external_place_id, NULL), f.name,
+       f.category, f.land_lot_address, f.road_address, f.latitude, f.longitude, f.kakao_place_url, f.telephone, x.thumbnail_key,
+       IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'),
        f.opening_hours, f.menus, @first_at
 FROM fo_places f
 JOIN {{TARGET}}.media x ON x.id = @media_id
 WHERE f.existed = 0
 ORDER BY f.ord;
 UPDATE fo_places f
-JOIN {{TARGET}}.places p ON p.map_provider = 'KAKAO' AND p.external_place_id = f.kakao_place_id
+JOIN {{TARGET}}.places p ON p.map_provider = f.map_provider AND p.external_place_id = f.external_place_id
 SET f.place_id = p.id;
 -- 운영에 있던 장소의 영업시간과 메뉴는 컬럼이 비어 있을 때만 채우고, 채운 컬럼의 값을 남긴다.
 INSERT INTO mg_conv_place_info (batch_id, place_id, opening_hours, menus)
@@ -194,16 +219,16 @@ UPDATE {{TARGET}}.places p
 JOIN mg_conv_place_info i ON i.batch_id = @b AND i.place_id = p.id
 SET p.opening_hours = COALESCE(p.opening_hours, i.opening_hours), p.menus = COALESCE(p.menus, i.menus);
 INSERT INTO map_place (kakao_place_id, place_id, inserted, batch_id, snap)
-SELECT f.kakao_place_id, x.id, 1 - f.existed, @b,
+SELECT f.place_key, x.id, 1 - f.existed, @b,
        SHA2(CONCAT_WS('|', x.name, x.category, x.land_lot_address, x.road_address, x.latitude, x.longitude, x.telephone,
                       x.thumbnail_key, x.thumbnail_source), 256)
 FROM fo_places f
 JOIN {{TARGET}}.places x ON x.id = f.place_id
-WHERE NOT EXISTS (SELECT 1 FROM map_place mm WHERE mm.kakao_place_id = f.kakao_place_id);
+WHERE NOT EXISTS (SELECT 1 FROM map_place mm WHERE mm.kakao_place_id = f.place_key);
 INSERT INTO mg_place_found_at (kakao_place_id, found_at, batch_id)
-SELECT f.kakao_place_id, @first_at, @b
+SELECT f.place_key, @first_at, @b
 FROM fo_places f
-WHERE NOT EXISTS (SELECT 1 FROM mg_place_found_at m WHERE m.kakao_place_id = f.kakao_place_id);
+WHERE NOT EXISTS (SELECT 1 FROM mg_place_found_at m WHERE m.kakao_place_id = f.place_key);
 
 -- 2. 게시물
 INSERT INTO mg_conv_media (batch_id, media_id, old_status, old_reason, old_version, old_source_type, old_caption, old_author,

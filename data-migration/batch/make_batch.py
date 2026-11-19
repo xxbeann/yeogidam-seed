@@ -12,6 +12,9 @@
 utf8mb4_general_ci로 붙으므로 맨 앞에 연결 콜레이션을 맞추는 줄을 넣는다.
 seed 장소 항목의 opening_hours, menus(Flyway V6)는 조회 API PR #610 표기(2026-11-07 정콩 결정)인지 다시 보고 JSON으로 넣는다.
 키가 없거나 null이면 넣지 않는다.
+해외 장소(2026-11-19 정콩 지시)는 seed 파일 맨 위 google_places와 reel의 google_place_ids(섞이면 place_order)로 받고, 값은
+fetch_google_places.py가 Places API에서 받은 파일을 --google로 넘겨 앱이 넣는 Google 장소와 같은 꼴로 넣는다.
+  python3 batch/make_batch.py --round 2026-11-19-2 --google work/failed_1119_2/google_places.json
 """
 import argparse
 import base64
@@ -96,6 +99,10 @@ def place_row(media_id, ord_, place, skip_info=False):
         media_id,
         ord_,
         str(place["kakao_place_id"]),
+        "KAKAO",
+        str(place["kakao_place_id"]),
+        "KR",
+        None,
         place["name"],
         text_or_none(place.get("category"), 100),
         land_lot,
@@ -107,6 +114,50 @@ def place_row(media_id, ord_, place, skip_info=False):
         *((None, None) if skip_info else info_json(place)),
     ]
     return "(" + ", ".join(quote(v) for v in values) + ")"
+
+
+def google_place_row(media_id, ord_, google, fetched):
+    """Google 장소 한 줄. 장소 키는 'GOOGLE:<장소 ID>'다. 새 장소 값은 Places API에서 받은 앱과 같은 꼴을 쓰고, 가게가 아닌
+    주소 장소는 seed-data가 적은 가게 이름을 쓴다. 운영에 있다고 본 장소(existing_place_id)는 SQL이 그 장소인지 확인만 하므로
+    seed 값을 그대로 둔다. 앱처럼 전화번호, 영업시간, 메뉴는 넣지 않는다."""
+    place_id = str(google["google_place_id"])
+    existing = google.get("existing_place_id")
+    if existing is not None:
+        if type(existing) is not int:
+            raise SystemExit(f"{place_id}: existing_place_id는 정수여야 합니다 {existing}")
+        name, address, country = google.get("name"), google.get("address"), google.get("country_code")
+        lat, lng, category = google.get("latitude"), google.get("longitude"), google.get("category")
+    else:
+        api = fetched.get(place_id)
+        if api is None:
+            raise SystemExit(f"{place_id}의 Places API 값이 --google 파일에 없습니다(fetch_google_places.py로 받아 주세요).")
+        if api["id"] != place_id:
+            raise SystemExit(f"{place_id}를 Places API가 {api['id']}로 돌려줬습니다. seed의 장소 ID를 바꾼 뒤 다시 만드세요.")
+        name = api["name"] if api["establishment"] and not google.get("address_place") else google.get("name")
+        address, country, lat, lng, category = api["address"], api["country"], api["latitude"], api["longitude"], api["category"]
+    if not name or not address or lat is None or lng is None or not (isinstance(country, str) and len(country) == 2):
+        raise SystemExit(f"{place_id}: Google 장소의 이름, 주소, 좌표, 나라가 필요합니다.")
+    values = [media_id, ord_, "GOOGLE:" + place_id, "GOOGLE", place_id, country, existing, text_or_none(name, 255),
+              text_or_none(category, 100), text_or_none(address, 255), None, f"{float(lat):.10f}", f"{float(lng):.10f}",
+              None, None, None, None]
+    return "(" + ", ".join(quote(v) for v in values) + ")", name
+
+
+def place_refs(reel):
+    """게시물의 장소를 칸 순서대로 (지도 제공자, 장소 ID) 목록으로 돌려준다. 카카오와 Google이 섞이면 place_order를 따른다."""
+    kakao = [str(i) for i in reel.get("kakao_place_ids") or []]
+    google = [str(i) for i in reel.get("google_place_ids") or []]
+    order = reel.get("place_order")
+    if not order:
+        if kakao and google:
+            raise SystemExit(f"{reel['shortcode']}: 카카오 장소와 Google 장소가 섞이면 place_order가 필요합니다.")
+        return [("KAKAO", i) for i in kakao] + [("GOOGLE", i) for i in google]
+    refs = [tuple(str(entry).split(":", 1)) for entry in order]
+    if any(len(r) != 2 or r[0] not in ("KAKAO", "GOOGLE") or not r[1] for r in refs):
+        raise SystemExit(f"{reel['shortcode']}: place_order는 'KAKAO:<id>'나 'GOOGLE:<id>' 목록이어야 합니다.")
+    if sorted(i for p, i in refs if p == "KAKAO") != sorted(kakao) or sorted(i for p, i in refs if p == "GOOGLE") != sorted(google):
+        raise SystemExit(f"{reel['shortcode']}: place_order가 kakao_place_ids, google_place_ids와 다릅니다.")
+    return refs
 
 
 def seed_commit(zone):
@@ -124,7 +175,8 @@ def pick_reels(data, shortcodes, round_):
     default_round = data.get("round")
     reels = data["reels"]
     if round_:
-        picked = [r for r in reels if r.get("round", default_round) == round_ and r.get("kakao_place_ids")]
+        picked = [r for r in reels if r.get("round", default_round) == round_
+                  and (r.get("kakao_place_ids") or r.get("google_place_ids"))]
         if not picked:
             raise SystemExit(f"회차 {round_}에서 장소를 찾은 게시물이 없습니다.")
         return picked
@@ -133,7 +185,7 @@ def pick_reels(data, shortcodes, round_):
         found = [r for r in reels if r.get("shortcode") == code]
         if len(found) != 1:
             raise SystemExit(f"{code}가 seed 파일 reels에 {len(found)}번 있습니다.")
-        if not found[0].get("kakao_place_ids"):
+        if not (found[0].get("kakao_place_ids") or found[0].get("google_place_ids")):
             raise SystemExit(f"{code}에는 찾은 장소가 없습니다(실패로 둔 게시물입니다).")
         picked.append(found[0])
     return picked
@@ -143,19 +195,29 @@ def build_fill(args):
     data = json.load(open(os.path.join(args.zone, "seed_data.json"), encoding="utf-8"))
     reels = pick_reels(data, args.shortcodes, args.round)
     places = {str(p["kakao_place_id"]): p for p in data["places"]}
+    google_places = {str(g["google_place_id"]): g for g in data.get("google_places") or []}
+    fetched = json.load(open(args.google, encoding="utf-8"))["places"] if args.google else {}
     rows, listing = [], []
     for reel in reels:
         if not reel.get("rds_media_id"):
             raise SystemExit(f"{reel['shortcode']}에 rds_media_id가 없습니다.")
-        ids = [str(i) for i in reel["kakao_place_ids"]]
-        missing = [i for i in ids if i not in places]
+        refs = place_refs(reel)
+        missing = [f"{p}:{i}" for p, i in refs if i not in (places if p == "KAKAO" else google_places)]
         if missing:
-            raise SystemExit(f"{reel['shortcode']}의 장소가 seed places에 없습니다: {missing}")
-        if len(set(ids)) != len(ids):
+            raise SystemExit(f"{reel['shortcode']}의 장소가 seed places나 google_places에 없습니다: {missing}")
+        if len(set(refs)) != len(refs):
             raise SystemExit(f"{reel['shortcode']}의 장소 목록에 같은 장소가 두 번 있습니다.")
         media_id = int(reel["rds_media_id"])
-        rows += [place_row(media_id, n, places[i], args.skip_place_info) for n, i in enumerate(ids, start=1)]
-        listing.append((reel["shortcode"], media_id, [places[i]["name"] for i in ids]))
+        names = []
+        for n, (provider, place_id) in enumerate(refs, start=1):
+            if provider == "KAKAO":
+                rows.append(place_row(media_id, n, places[place_id], args.skip_place_info))
+                names.append(places[place_id]["name"])
+            else:
+                row, name = google_place_row(media_id, n, google_places[place_id], fetched)
+                rows.append(row)
+                names.append(f"{name}(Google)")
+        listing.append((reel["shortcode"], media_id, names))
     commit = seed_commit(args.zone)
     label = args.round or (listing[0][0] + (f"-and-{len(listing) - 1}" if len(listing) > 1 else ""))
     note = args.note or (f"{dt.date.today().isoformat()} 데이터 클렌징 batch: "
@@ -179,7 +241,7 @@ def build_fill(args):
            + "".join(per_media(code, mid) + fill(part["apply"]) for code, mid, _ in listing)
            + fill(part["tail"]))
     print(f"batch: 게시물 {len(listing)}개, 장소 {len(rows)}곳, seed {commit or '없음'}")
-    used = {i: places[i] for reel in reels for i in map(str, reel["kakao_place_ids"])}
+    used = {i: places[i] for reel in reels for p, i in place_refs(reel) if p == "KAKAO"}
     if args.skip_place_info:
         print("  영업시간과 메뉴는 넣지 않습니다(--skip-place-info).")
     else:
@@ -207,6 +269,7 @@ def main():
     parser.add_argument("--stage", default="yeogidam_migration")
     parser.add_argument("--rehearsal", action="store_true", help="로컬 리허설 DB에 돌린다")
     parser.add_argument("--skip-place-info", action="store_true", help="seed의 영업시간과 메뉴를 넣지 않는다(2026-11-09 정콩 지시로 batch 22에 씀)")
+    parser.add_argument("--google", help="fetch_google_places.py가 만든 Places API 값 파일(회차에 Google 장소가 있을 때)")
     args = parser.parse_args()
     if sum(bool(x) for x in (args.shortcodes, args.round, args.rollback is not None)) != 1:
         raise SystemExit("shortcode 목록, --round, --rollback 가운데 하나만 줍니다.")
