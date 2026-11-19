@@ -35668,5 +35668,218 @@
     }
    ]
   }
+ ],
+ "DeyOKQeKQpw": [
+  {
+   "order": 0,
+   "name_as_written": "이름 없음(캡션 주소 「부산 수영구 광안해변로 249 3층」의 육칼 가게)",
+   "search_name": "고결담",
+   "address_raw": "부산 수영구 광안해변로 249 3층",
+   "hint": "부산 수영구 광안리",
+   "phone": null,
+   "from": "caption_address",
+   "confidence": "medium",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.1551646233162,
+     "lng": 129.121164349434
+    }
+   ],
+   "region_strong": [
+    "부산",
+    "수영구"
+   ],
+   "region_soft": [
+    "광안해변로",
+    "광안리"
+   ],
+   "picked": {
+    "kakao_place_id": "1424316265",
+    "name": "고결담",
+    "category": "음식점 > 한식",
+    "road_address": "부산 수영구 광안해변로 249",
+    "address": "부산 수영구 민락동 178-13",
+    "latitude": 35.1551645274792,
+    "longitude": 129.121164676121,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1424316265",
+     "name": "고결담",
+     "category": "음식점 > 한식",
+     "road_address": "부산 수영구 광안해변로 249",
+     "address": "부산 수영구 민락동 178-13",
+     "latitude": 35.1551645274792,
+     "longitude": 129.121164676121,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
+ ],
+ "CtyKMj5Aksx": [
+  {
+   "order": 0,
+   "name_as_written": "내사랑",
+   "search_name": "내사랑",
+   "address_raw": "서대문구이화여대2길 37",
+   "hint": "서울 서대문구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.557516475397,
+     "lng": 126.947973788803
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "서대문구"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "far",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "966969388",
+     "name": "내사랑수제비",
+     "category": "음식점 > 한식 > 수제비",
+     "road_address": "서울 중구 남대문로9길 16",
+     "address": "서울 중구 다동 143",
+     "latitude": 37.56684271010187,
+     "longitude": 126.98154427324852,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3135
+     }
+    },
+    {
+     "kakao_place_id": "518680604",
+     "name": "내사랑바둑이",
+     "category": "사회,공공기관 > 단체,협회",
+     "road_address": "서울 양천구 목동서로 35",
+     "address": "서울 양천구 목동 908-31",
+     "latitude": 37.537634426576524,
+     "longitude": 126.88212180538083,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 6212
+     }
+    },
+    {
+     "kakao_place_id": "495635244",
+     "name": "내사랑돈까스 신길점",
+     "category": "음식점 > 일식 > 돈까스,우동",
+     "road_address": "서울 영등포구 신길로 40",
+     "address": "서울 영등포구 신길동 4716",
+     "latitude": 37.49620629672529,
+     "longitude": 126.90855245234823,
+     "telephone": "02-833-3117",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 7653
+     }
+    },
+    {
+     "kakao_place_id": "2022278875",
+     "name": "내사랑을먹어주세요",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "서울 관악구 관악로15길 23-16",
+     "address": "서울 관악구 봉천동 867-11",
+     "latitude": 37.4795429728125,
+     "longitude": 126.950788904267,
+     "telephone": "0507-1466-5631",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 8674
+     }
+    },
+    {
+     "kakao_place_id": "1834039689",
+     "name": "용기내사랑",
+     "category": "교육,학문 > 학원",
+     "road_address": "서울 광진구 뚝섬로40길 59",
+     "address": "자양동 495-24",
+     "latitude": 37.53140044445513,
+     "longitude": 127.07183747389863,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 11300
+     }
+    },
+    {
+     "kakao_place_id": "16151763",
+     "name": "내사랑칼국수",
+     "category": "음식점 > 한식 > 국수 > 칼국수",
+     "road_address": "경기 고양시 덕양구 호국로 846-16",
+     "address": "경기 고양시 덕양구 성사동 524-1",
+     "latitude": 37.659792978568085,
+     "longitude": 126.84104572630704,
+     "telephone": "031-963-5911",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 14767
+     }
+    },
+    {
+     "kakao_place_id": "1861741641",
+     "name": "내사랑짱구",
+     "category": "음식점 > 술집 > 실내포장마차",
+     "road_address": "서울 송파구 중대로9길 42 1층",
+     "address": "가락동 83-10",
+     "latitude": 37.49666680097107,
+     "longitude": 127.11869809195204,
+     "telephone": "02-400-4178",
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 16506
+     }
+    },
+    {
+     "kakao_place_id": "189153567",
+     "name": "내사랑닭발",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "서울 강동구 양재대로91길 16 1층",
+     "address": "성내동 416-13",
+     "latitude": 37.52798946616551,
+     "longitude": 127.13529662459402,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 16839
+     }
+    }
+   ]
+  }
  ]
 }

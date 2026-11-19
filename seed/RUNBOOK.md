@@ -41,6 +41,8 @@ python3 scripts/fetch_media.py --zone $Z --round $R           # needs_media 게�
 
 카카오 확정 전에 두 종류를 `relevant: false`(장소 비움, skip_reason 기록)로 뺀다. 해외 여행 게시물(대만, 오사카 등)은 국내 동명 지점에 잘못 붙고, 권역 밖 장소를 수십 곳 늘어놓은 전국 모음(고속도로 휴게소, 벚꽃 명소)은 엉뚱한 식당에 붙는다. 장소가 20곳 넘는 게시물과 캡션 앞부분의 해외 지명으로 골라 눈으로 확인한다.
 
+실사용자 실패 게시물(`zones/_rdsfailed`)의 해외 장소는 빼지 않고 Google 장소로 붙인다(2026-11-19 정콩 지시). 칸마다 가게를 웹까지 써서 특정하고, 로그인한 크롬의 구글 지도 장소 화면 주소의 기능 ID 를 Places API 장소 ID 로 바꿔 `data/google_decisions_<회차>.json` 에 적으면 `usershare_build.py` 가 reel 의 `google_place_ids` 와 `seed_data.json` 맨 위 `google_places` 로 옮긴다. 구글 지도에 가게가 없으면 가게 주소의 주소 장소 ID 에 가게 이름을 붙이고, 체인은 지점 근거가 있을 때만 붙인다(`zones/_rdsfailed/README.md` 의 2026-11-19-2 회차).
+
 ## 4. 장소 확정 → 감사 (Opus 5, 3명) → 반영
 
 ```bash

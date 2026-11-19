@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (92개)
+# 운영 RDS 에 실패로 남은 게시물 (78개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -9,14 +9,13 @@
 | 분류 | 게시물 |
 |---|---|
 | 장소가 없는 글(뉴스, 정보, 일상) | 36 |
-| 해외 | 19 |
+| 장소 이름을 적지 않음 | 10 |
 | 상품 소개 | 10 |
-| 장소 이름을 적지 않음 | 7 |
-| 폐업 | 7 |
+| 폐업 | 8 |
 | 카카오에 없음 | 4 |
 | 레시피와 집밥 | 4 |
 | 기간 한정 행사 | 3 |
-| 지점을 정할 수 없음 | 1 |
+| 지점을 정할 수 없음 | 2 |
 | 지워진 게시물 | 1 |
 
 카카오에 없음과 지점을 정할 수 없음은 카카오에 가게가 새로 올라오거나 지점 단서가 생기면 다시 볼 수 있다. 나머지는 게시물에 국내 장소가 없어서 서버가 실패로 둔 판단이 맞다.
@@ -25,13 +24,12 @@
 
 | media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |
 |---|---|---|---|---|---|
-| 17464 | [De1p2z8T8zk](https://www.instagram.com/p/De1p2z8T8zk/) | PLACE_NOT_MATCHED | 해외 | 일본 도쿄 메구로의 돈카츠 노포 톤키(とんかつ とんき, Tonki) 소개이고 해외 장소라서 뽑지 않음(위치 태그 「目黒 とんかつ とんき」, 캡션 「1939년 창업해 85년이 넘는 역사를 자랑하는 일본의 전설적인 돈카츠 노포」, 「도쿄 미식 여행의 필수 코스」, 캡션의 한국 노포 「명동돈가스」는 톤키가 모태라는 배경 설명이라 소개한 가게가 아님) | _rdsfailed 11-19 |
-| 17431 | [DfuFN0WzeB9](https://www.instagram.com/p/DfuFN0WzeB9/) | PLACE_NOT_MATCHED | 해외 | 일본에 사는 한국인이 요시노야에서 카쿠니를 먹는 영상이고 해외 장소라서 뽑지 않음(영상 자막 「일본사는 한국인들은 관광객이 야끼니꾸 스키야키 먹을때 요시노야에서 카쿠니 먹음」, 캡션 「이거 먹었으면 일본 마스터라 해도 무방」, 지점 이름과 위치 태그는 없음) | _rdsfailed 11-19 |
+| 17503 | [CtyKMj5Aksx](https://www.instagram.com/p/CtyKMj5Aksx/) | PLACE_NOT_MATCHED | 폐업 | 내사랑: 폐업 | _rdsfailed 11-19-2 |
+| 17431 | [DfuFN0WzeB9](https://www.instagram.com/p/DfuFN0WzeB9/) | PLACE_NOT_MATCHED | 지점을 정할 수 없음 | 일본에 사는 한국인이 요시노야(吉野家)에서 카쿠니(厚切り豚角煮定食)를 먹는 영상인데, 캡션과 자막과 영상 어디에도 지점 이름, 간판, 창밖, 위치 태그가 없고 카쿠니 정식은 일본 전국 매장의 저녁 메뉴라서 지점을 정할 수 없음(ambiguous_branch) | _rdsfailed 11-19-2 |
 | 17424 | [Df05N6LS-2H](https://www.instagram.com/p/Df05N6LS-2H/) | PLACE_NOT_MATCHED | 카카오에 없음 | 마이두쫀쿠: 카카오에 없음 | _rdsfailed 11-17 |
 | 17412 | [Dc8p_gay1vw](https://www.instagram.com/p/Dc8p_gay1vw/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 하우스 음악 플레이리스트 소개이고 소개한 장소가 없음(캡션이 「자동차 하우스의 세계로~」와 해시태그 음악추천, 플레이리스트, 하우스뮤직, housemusic, rallyhouse 뿐이라 가게나 공연장 이름과 주소가 없고, 위치 태그와 계정 태그도 없음) | _rdsfailed 11-17 |
 | 17411 | [DfCJSBAp8C_](https://www.instagram.com/p/DfCJSBAp8C_/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 저점매수 아티스트 5선 추천 영상이고 소개한 장소가 없음(캡션이 「(저장) 저점매수 아티스트 5선」과 시청자에게 저점매수 아티스트를 추천해 달라는 말, 마이크 협찬 인사뿐이라 가게나 공연장 이름과 주소가 없고, 위치 태그가 없으며, 계정 태그 여섯 개 가운데 hollyland.kr 은 마이크 협찬 업체이고 나머지 다섯 개(arc.wnsday, itspluggboi, arc.hype, kimbanourke, bandsanbo)는 5선과 같은 수라 소개한 아티스트 계정으로 보이며 장소로 소개한 말이 없음) | _rdsfailed 11-17 |
 | 17407 | [DcI32AEAzzG](https://www.instagram.com/p/DcI32AEAzzG/) | PLACE_NOT_MATCHED | 장소가 없는 글(뉴스, 정보, 일상) | 도쿄 여행 앱 뚜르제이를 홍보하는 릴스이고 캡션과 자막은 앱 기능만 설명하는데, 앱이 영상 속 앱 화면의 예시 일정에만 나온 Google 장소 긴자 이토야와 긴자 라이온 비어홀 본점을 붙여서, 사용자 결정(앱 화면 예시에만 나온 장소는 소개한 장소가 아님)으로 두 연결을 연결 감사 7차에서 뺐더니 장소가 남지 않아 실패로 바뀜(2026-11-17 relink_linkaudit_20261117) | _linkaudit 11-17 |
-| 17356 | [DQguryCD31B](https://www.instagram.com/p/DQguryCD31B/) | PROCESSING_FAILED | 해외 | 일본 야마가타 겨울 여행지 소개이고 해외 장소라서 뽑지 않음(캡션이 「한국인들은 잘 모른다는 일본 겨울 여행지」로 야마가타와 긴잔 온천을 소개하고 해시태그가 일본, 일본여행, 야마가타, 삿포로, 도쿄, 오사카이며, 위치 태그는 없고 계정 태그와 공동 작성자 japan_realtrip 은 여행 계정 이름이라 가게나 시설이 아님) | _rdsfailed 11-16 |
 | 17344 | [DftJUPAybh7](https://www.instagram.com/p/DftJUPAybh7/) | PLACE_NOT_MATCHED | 장소가 없는 글(뉴스, 정보, 일상) | 부산 장전동 에그타르트 가게 후기인데 가게 이름이 캡션과 사진 어디에도 없음(캡션은 「<장전동편>」과 에그타르트를 100개쯤 사 먹었다는 후기와 해시태그뿐이고, 사진 한 장에는 접시 위 에그타르트 두 개와 「부산 에그타르트 1위」, 「심지어 2천원임」 같은 후기 글자만 있으며 간판, 포장, 영수증, 위치 태그, 계정 태그가 없음) | _rdsfailed 11-16 |
 | 17331 | [DfmBHzwI6v0](https://www.instagram.com/p/DfmBHzwI6v0/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 에디터가 자주 찾아보는 유튜브 채널 다섯 곳을 모은 글이고 찾아가라고 소개한 장소가 없음(캡션이 채널 이름과 운영자 계정 이름만 적었고, 위치 태그는 시 단위 「서울」이며, 계정 태그 다섯 개는 모두 채널 운영자의 개인 계정이라 가게나 시설이 아님) | _rdsfailed 11-15 |
 | 17329 | [DfSAmOePfQL](https://www.instagram.com/p/DfSAmOePfQL/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 클래식 곡 세 개를 추천하는 음악 글이고 소개한 장소가 없음(캡션이 곡 목록과 해시태그만 적었고 가게나 공연장 이름과 주소가 없으며, 위치 태그와 계정 태그도 없음) | _rdsfailed 11-15 |
@@ -50,19 +48,13 @@
 | 17012 | [DfbKlIaAttt](https://www.instagram.com/p/DfbKlIaAttt/) | PLACE_NOT_MATCHED | 기간 한정 행사 | 캡션은 홍대 AK PLAZA 1층에서 11/6~11/19 에 여는 오도넛 기간 한정 팝업을 소개했는데 앱이 한남동의 오도넛 한남을 붙였고, 팝업 장소는 지도에 올라 있지 않아 정콩 결정으로 연결을 뺐더니 장소가 남지 않아 실패로 바뀜(2026-11-09 relink_linkaudit_20261109) | _linkaudit 11-09 |
 | 17011 | [DfWxsvgj71J](https://www.instagram.com/p/DfWxsvgj71J/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 5년 차 약사 수민 님 인터뷰 소개이고 장소 이름을 적지 않아 뽑지 않음(캡션은 병원과 약국을 오가며 일하는 이야기, 「약사님 보러 이 약국 와요!」라는 말에서 얻는 보람, 책과 글과 작은 요리로 쉬는 시간을 소개할 뿐 약국, 병원, 카페 이름이 없고, 위치 태그가 없으며 계정 태그와 공동 작성자는 인터뷰이 개인 계정 suemiinn 뿐임. 슬라이드 12장은 「FASHION SANGSA」 표기가 붙은 인물 사진 위에 질문과 답을 적은 칸인데, 일하는 곳은 「병원과 약국」, 「이 약국」으로만, 쉬는 곳은 「카페」로만 적었고, 카페 두 곳의 실내 사진에도 간판, 컵 로고, 메뉴판 글자가 없음) | _rdsfailed 11-09-2 |
 | 16979 | [DfeMycBNcKf](https://www.instagram.com/p/DfeMycBNcKf/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 인천 방어회 가게 소개이지만 가게 이름을 적지 않음(캡션은 「저만알고싶어서 치졸하게 팔로우+아무댓글달면 알려드릴게요」와 해시태그 #인천맛집 #방어 #방어맛집 #인천방어, 도시 단위 위치 태그 「인천」뿐이고, 15.8초 영상은 「인천 히든맛집 풀기 (5/100)」, 「인천에서 아직 안유명한 이집」 자막 아래 방어회와 묵은지를 먹는 장면이라 간판, 메뉴판, 영수증, 워터마크에 가게 이름이 없음) | _rdsfailed 11-09 |
-| 16976 | [DfUbmkKH1Cr](https://www.instagram.com/p/DfUbmkKH1Cr/) | PROCESSING_FAILED | 해외 | 중국 칭다오 맛집 일곱 곳(자자후올드훠궈, 루위, 칭피 하이벤런자, 와이포지아, 바오스푸, 중산공원 북카페 등)과 숙소 배달 음식 소개이고 해외 장소라서 뽑지 않음(위치 태그 이름 「중국 칭다오」와 주소 칸 「중국」, 캡션 「이거 먹으려고 칭다오 또 갔다왔습니다」, 해시태그 「#칭다오 #칭다오여행 #칭다오맥주」, 슬라이드의 「칭다오맛집」 표지와 TSINGTAO 青島啤酒 병, 자막 「칭다오 본방차이」와 「중산공원에 위치한 북카페」) | _rdsfailed 11-09 |
 | 16881 | [DfZXbXmHSDq](https://www.instagram.com/p/DfZXbXmHSDq/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 개발자 취업 준비생에게 회사 기술 블로그를 근거로 다음 프로젝트를 제안하는 서비스(원티드 AI Championship 2026 TOP 20) 소개이고 가게나 장소 이름이 캡션과 슬라이드 어디에도 없음(캡션은 111개 회사 기술 블로그 조사와 필자 표기, 프로필 링크 안내, 해시태그 #SYDE #사이드프로젝트뿐이고 위치 태그와 계정 태그가 없으며, 슬라이드 10장은 표지, SYDE blog 글 「Refactor.me 1편」 화면 7장, 글쓴이 소개, @syde.kr 로고뿐이라 가게 간판, 상호, 주소가 나오지 않음) | _rdsfailed 11-06-5 |
-| 16851 | [DZwsWjmRoki](https://www.instagram.com/p/DZwsWjmRoki/) | PLACE_NOT_MATCHED | 해외 | 일본 후쿠오카 돼지 스테이크 카페(카페 하르모, Cafe&Dining ハルモ 天神今泉公園前店) 소개이고 해외 장소라서 뽑지 않음(위치 태그 「福岡市中央区今泉」, 캡션 주소 「Fukuoka, Chuo Ward, Imaizumi, 1-7-21」, 해시태그 #후쿠오카 #후쿠오카맛집 #일본여행) | _rdsfailed 11-06 |
-| 16847 | [DdT3SBAzrOP](https://www.instagram.com/p/DdT3SBAzrOP/) | PLACE_NOT_MATCHED | 해외 | 대만 신베이시 두부모찌 가게(寶桂的店 豆腐麻糬) 소개이고 해외 장소라서 뽑지 않음(캡션의 매장 표기 「寶桂的店 豆腐麻糬」, 캡션 주소 「No. 116號, Shenkeng St, Shenkeng District, New Taipei City」, 해시태그 #대만맛집 #대만여행 #대만야시장) | _rdsfailed 11-06 |
 | 16841 | [DfWSwNOPMg6](https://www.instagram.com/p/DfWSwNOPMg6/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 캡션은 「손도 못씻는데 왜 백만원일까」 한 줄과 「by Higgsfield」 표기, 해시태그 다섯 개(#softwareengineer #fyp #developerlife #programmingmemes #개발자)뿐이고, 영상은 「POV: 개발자가 고급 호텔을 안가는 이유」 자막 아래 헤드폰을 쓴 남자가 노출 콘크리트 세면대에서 천장에 매달린 물방울 모양 수전 밑에 손을 내밀거나 수전을 잡아 보는 장면이며, 간판, 상호, 워터마크, 주소가 없어 호텔 이름을 비롯한 장소 이름이 화면과 캡션 어디에도 없음 | _rdsfailed 11-06 |
 | 16825 | [DfTymHkoJor](https://www.instagram.com/p/DfTymHkoJor/) | PLACE_NOT_EXTRACTED | 상품 소개 | 캡션은 「꿀벌이 꿀찾아왔어요」 한 줄과 꿀단지 이모지, 해시태그 두 개(#레전드 #꿀팁)뿐이고, 영상은 흰 벽 앞에서 한 사람이 「레전드 꿀벌이 알려주는 날먹 앱 TOP3」 자막과 앱스토어 화면으로 설문조사 앱 패널파워, 페이백 쇼핑 앱 챌린저스, 강의 요약 앱 유니브 AI를 차례로 소개하는 장면이며, 화면 글자는 앱 이름과 상품 정보뿐이고 가게 간판, 상호, 주소가 나오지 않아 장소 이름이 화면과 캡션 어디에도 없음 | _rdsfailed 11-06 |
-| 16823 | [DfUJWZXo8Gv](https://www.instagram.com/p/DfUJWZXo8Gv/) | PLACE_NOT_MATCHED | 해외 | 대만 타이베이 과일 치즈모찌 가게(菓酪格格御糬點心所) 소개이고 해외 장소라서 뽑지 않음(위치 태그 「대만, 타이베이」, 캡션 주소 「No. 213號, Minsheng W Rd, Datong District, Taipei City, 103」, 가격을 NT 로 표기) | _rdsfailed 11-05 |
-| 16822 | [DfAC5iKpw84](https://www.instagram.com/p/DfAC5iKpw84/) | PLACE_NOT_EXTRACTED | 해외 | 대만 타이베이 만두집(꿔티에와 비빔 우육면) 소개이고 해외 장소라서 뽑지 않음(위치 태그 「타이베이 시」, 캡션의 #대만여행과 대만달러 가격 표기, 가게 이름과 위치는 팔로우하고 댓글에 「만두꼭」을 남기면 DM 으로만 알려 준다고 함) | _rdsfailed 11-05 |
-| 16820 | [DfMMk8lpA4q](https://www.instagram.com/p/DfMMk8lpA4q/) | PLACE_NOT_EXTRACTED | 해외 | 대만 타이베이 시장 볶음밥 가게 소개이고 해외 장소라서 뽑지 않음(위치 태그 「台灣.台北市」, 캡션의 #대만여행과 타이베이 표기, 가게 이름과 위치는 팔로우하고 댓글에 「시장볶음밥」을 남기면 DM 으로만 알려 준다고 함) | _rdsfailed 11-05 |
+| 16822 | [DfAC5iKpw84](https://www.instagram.com/p/DfAC5iKpw84/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 타이베이 만두집(꿔티에와 비빔 우육면) 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음, 가게 이름을 적지 않음(캡션 「위치가 궁금하다면 팔로우 + ‘만두꼭’ 댓글 남겨주세요. DM으로 알려드릴게요!」, 중국어 캡션 「追蹤我＋留言「鍋貼」，就私訊告訴你！」, 영상 끝 자막도 같은 안내) | _rdsfailed 11-19-2 |
+| 16820 | [DfMMk8lpA4q](https://www.instagram.com/p/DfMMk8lpA4q/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 타이베이 시장 볶음밥 가게 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음, 가게 이름을 적지 않음(캡션 「가게 위치가 궁금하시다면? 팔로우하고 댓글에 ‘시장볶음밥’ 남겨주세요!」, 중국어 캡션 「記得追蹤我，並在留言區留下「市場炒飯」，我就把店家資訊傳給你！」, 영상 끝 자막 「어딘지 궁금하시다면? 팔로우하고 댓글에 '시장볶음밥' 남겨주세요!」) | _rdsfailed 11-19-2 |
 | 16802 | [DfBMugby4aX](https://www.instagram.com/p/DfBMugby4aX/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 캡션은 인도네시아어 명언 한 줄과 해시태그(#udangronggeng #lobster #reels), 멘션 @sorotan 뿐이고, 영상은 갯가재로 보이는 갑각류가 든 페트병 상자를 시멘트 바닥에 쏟는 장면이며, 간판, 메뉴판, 자막, 워터마크가 없어 장소 이름이 화면과 캡션 어디에도 없음 | _rdsfailed 11-05 |
 | 16758 | [DfG47Osn0TS](https://www.instagram.com/p/DfG47Osn0TS/) | PLACE_NOT_MATCHED | 카카오에 없음 | 캡션은 경남 밀양의 한옥 스테이 고요담을 소개했는데 앱이 창원 사파동의 카페 고요담을 붙였고, 밀양의 고요담은 카카오 검색 API 와 카카오맵 웹에 없어(not_on_kakao) 정콩 결정으로 연결을 뺐더니 장소가 남지 않아 실패로 바뀜(2026-11-09 relink_linkaudit_20261109) | _linkaudit 11-09 |
-| 16749 | [Dee4VgjzanB](https://www.instagram.com/p/Dee4VgjzanB/) | PLACE_NOT_MATCHED | 해외 | 일본 오사카 숙소(도톤보리 크리스탈 엑스, Doutonbori Crystal Exe) 소개이고 해외 장소라서 뽑지 않음(위치 태그 Osaka, Japan) | _rdsfailed 11-03 |
-| 16748 | [De8KKqtALfs](https://www.instagram.com/p/De8KKqtALfs/) | PLACE_NOT_MATCHED | 해외 | 일본 오사카 숙소(unito OSAKA Shinsaibashi West) 소개이고 해외 장소라서 뽑지 않음(위치 태그 Osaka, Japan, 계정 태그 unito_official 도 해외 숙소 계정) | _rdsfailed 11-03 |
 | 16744 | [DchUTeiytOR](https://www.instagram.com/p/DchUTeiytOR/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 숙소 정보를 DM 으로만 알려 주고, 캡션과 영상 어디에도 숙소 이름과 지역이 없음 | _rdsfailed 11-03 |
 | 16742 | [DcB7ff-uvYZ](https://www.instagram.com/p/DcB7ff-uvYZ/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 에폭시 레진 테이블 제작 영상이고 캡션과 프레임에 장소 이름이 없음 | _rdsfailed 11-03 |
 | 16737 | [DfM8h6AT2FY](https://www.instagram.com/p/DfM8h6AT2FY/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 제주 독채 숙소 한 곳을 둘러보는 영상인데 숙소 이름이 캡션과 화면 어디에도 없고, 화면 글자는 제목 'JEJU 제주도' 뿐임 | _rdsfailed 11-03 |
@@ -83,25 +75,18 @@
 | 16534 | [DeNw17fsqNY](https://www.instagram.com/p/DeNw17fsqNY/) | PLACE_NOT_EXTRACTED | 상품 소개 | 장소 이름이 게시물에 없음(카고 팬츠 상품 소개 사진 한 장이고 캡션, 위치 태그, 계정 태그가 모두 없음) | _rdsfailed 10-26 |
 | 16529 | [C92E4cwsJLs](https://www.instagram.com/p/C92E4cwsJLs/) | PLACE_NOT_MATCHED | 폐업 | 섬타르 서울숲점: 폐업 | _rdsfailed 10-26 |
 | 16520 | [DdS2z-gto7p](https://www.instagram.com/p/DdS2z-gto7p/) | PLACE_NOT_EXTRACTED | 상품 소개 | 미국 미니소의 핑구 굿즈 상품 소개(해외, 브랜드 상품 리뷰) | _rdsfailed 10-26 |
-| 16508 | [Ddw0rTXTQ6d](https://www.instagram.com/p/Ddw0rTXTQ6d/) | PLACE_NOT_MATCHED | 해외 | 일본 도쿄 맛집 소개(해외)이고 캡션에 상호가 없음 | _rdsfailed 10-26 |
 | 16467 | [DbvCErjTIHn](https://www.instagram.com/p/DbvCErjTIHn/) | PLACE_NOT_EXTRACTED | 레시피와 집밥 | 레몬버터파스타 요리 레시피이고 소개한 장소가 없음 | _rdsfailed 10-26 |
 | 16466 | [DdlN1c4Tn06](https://www.instagram.com/p/DdlN1c4Tn06/) | PLACE_NOT_EXTRACTED | 레시피와 집밥 | 크림카레 새우파스타 요리 레시피이고 소개한 장소가 없음(위치 태그는 도시 이름인 서울) | _rdsfailed 10-26 |
-| 16461 | [DeXObXDJFti](https://www.instagram.com/p/DeXObXDJFti/) | PLACE_NOT_EXTRACTED | 해외 | 일본 교토 온천 소개(해외)이고 캡션에 상호가 없음 | _rdsfailed 10-26 |
-| 227 | [DelH6osk22Z](https://www.instagram.com/p/DelH6osk22Z/) | PLACE_NOT_EXTRACTED | 해외 | 북유럽 겨울 여행지 8곳 모음(해외) | _rdsfailed 10-26 |
+| 16461 | [DeXObXDJFti](https://www.instagram.com/p/DeXObXDJFti/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 교토 온천 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음(캡션 「Comment “KYOTO” and we’ll send you our full Kyoto guide, with this onsen and the other places worth knowing.」), 가게 이름을 적지 않음 | _rdsfailed 11-19-2 |
 | 226 | [DeL2nS6kz5S](https://www.instagram.com/p/DeL2nS6kz5S/) | PLACE_NOT_EXTRACTED | 상품 소개 | 일본 가챠 상품 소개 | _usershare 10-16 |
 | 221 | [DeJgozsgQU9](https://www.instagram.com/p/DeJgozsgQU9/) | PLACE_NOT_EXTRACTED | 상품 소개 | 헤어케어 상품 공구 광고 | _usershare 10-16 |
 | 219 | [DeiMjCxD3La](https://www.instagram.com/p/DeiMjCxD3La/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 연예인 방송 뉴스 | _usershare 10-16 |
 | 218 | [Dei6KKMGVJZ](https://www.instagram.com/p/Dei6KKMGVJZ/) | PLACE_NOT_EXTRACTED | 기간 한정 행사 | 향수 박람회 어코드 서울 안내(기간 한정 행사)이고 캡션이 행사장을 소개하지 않음(계정 태그에 sfactory_seongsu 가 있음) | _rdsfailed 10-26 |
-| 210 | [DedubjHk7Le](https://www.instagram.com/p/DedubjHk7Le/) | PLACE_NOT_EXTRACTED | 해외 | 해외 게시물인데 1.1.x 앱이 붙인 국내 가게(루체, 오데뜨과자점)를 사용자 결정으로 빼서 장소가 남지 않음 | _userpartial 10-26 |
-| 209 | [Ded7wl3E_Cd](https://www.instagram.com/p/Ded7wl3E_Cd/) | PLACE_NOT_EXTRACTED | 해외 | 오스트리아 비엔나 크리스마스 마켓 소개(해외, 기간 한정 행사) | _rdsfailed 10-26 |
 | 204 | [DeBK0Ofn0uq](https://www.instagram.com/p/DeBK0Ofn0uq/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 마블 캐릭터 소개 | _usershare 10-16 |
 | 203 | [Debf_5Fp9eb](https://www.instagram.com/p/Debf_5Fp9eb/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 방송 콘텐츠 편지 영상 | _usershare 10-16 |
-| 202 | [Debd8BIE-sJ](https://www.instagram.com/p/Debd8BIE-sJ/) | PLACE_NOT_EXTRACTED | 해외 | 해외 겨울 여행지 8곳 모음(해외) | _rdsfailed 10-26 |
 | 200 | [DdyV6RID_XW](https://www.instagram.com/p/DdyV6RID_XW/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 숙소 이름이 게시물에 없음(댓글 DM 으로만 안내) | _rdsfailed 10-26 |
 | 188 | [DdRdYoeirLX](https://www.instagram.com/p/DdRdYoeirLX/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 천체 사진(블루 말머리 성운) 게시물이고 장소가 없음 | _rdsfailed 10-26 |
-| 183 | [DdnlgszJ-1f](https://www.instagram.com/p/DdnlgszJ-1f/) | PLACE_NOT_EXTRACTED | 해외 | 일본 나가노 신사 축제 영상(해외, 기간 한정 행사) | _rdsfailed 10-26 |
 | 175 | [DdENhyahBDU](https://www.instagram.com/p/DdENhyahBDU/) | PLACE_NOT_MATCHED | 지점을 정할 수 없음 | 긴자료코: 같은 이름 지점이 여럿이라 정할 수 없음 | _usershare 10-16 |
-| 167 | [Dd8KUL1Td0p](https://www.instagram.com/p/Dd8KUL1Td0p/) | PLACE_NOT_EXTRACTED | 해외 | 일본 게시물(해외)이고 캡션에 장소 정보가 없음 | _rdsfailed 10-26 |
 | 163 | [Dd53FXNvh2I](https://www.instagram.com/p/Dd53FXNvh2I/) | PLACE_NOT_EXTRACTED | 레시피와 집밥 | 상호 없음: 캡션, 표지, 영상 65.8초 전체에 가게 이름이 없고 배달 밀면과 만두를 집에서 먹는 장면과 동네 위치 태그(신불당동)만 있음 | _usershare 10-16 |
 | 158 | [Dd3EzTTEwl4](https://www.instagram.com/p/Dd3EzTTEwl4/) | PLACE_NOT_MATCHED | 장소가 없는 글(뉴스, 정보, 일상) | 릴스 콘텐츠 트렌드 마케팅 글 | _usershare 10-16 |
 | 153 | [DcyUxu2mdaY](https://www.instagram.com/p/DcyUxu2mdaY/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 인플루언서 채널 운영 팁 | _usershare 10-16 |
@@ -120,7 +105,7 @@
 
 ## 새로 생긴 실패만 보기
 
-2026-11-18 02:45:27.000167 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
+2026-11-19 01:51:49.030739 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
 줄이 나오면 먼저 위 표에 있는 게시물인지 본다. 이미 본 실패 게시물을 다른 회원이 다시 공유한 경우에도 나오기 때문이다. 새 게시물을 보고 나면 `zones/_review/failed_posts_checked.json` 의 checked_until 을 결과에서 가장 늦은 공유 시각으로 바꾸고 문서를 다시 만든다.
 
 ```sql
@@ -130,7 +115,7 @@ FROM media m
 JOIN shared_media sm ON sm.media_id = m.id
 WHERE m.extraction_status = 'FAILED'
 GROUP BY m.id
-HAVING MAX(sm.created_at) > '2026-11-18 02:45:27.000167'
+HAVING MAX(sm.created_at) > '2026-11-19 01:51:49.030739'
 ORDER BY last_shared_at DESC;
 ```
 

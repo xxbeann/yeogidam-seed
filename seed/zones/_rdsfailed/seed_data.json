@@ -1,4 +1,666 @@
 {
+ "google_places": [
+  {
+   "google_place_id": "ChIJDTah3CuNGGARSlZWPBxUhCo",
+   "name": "하카타 모츠나베 마에다야 신주쿠점",
+   "local_name": "博多もつ鍋 前田屋 新宿東口店",
+   "country_code": "JP",
+   "address": "일본 〒160-0022 Tokyo, Shinjuku City, Shinjuku, 3 Chome−23−12 Pandora Building, 3F",
+   "latitude": 35.6933813,
+   "longitude": 139.7011402,
+   "category": "일식 내장 냄비 요리 전문점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": null,
+   "address_place": false,
+   "thumbnail_file": "media/Ddw0rTXTQ6d/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJhdnzfLKLGGARD4gyth0tfKs",
+   "name": "간소 에비다시 몬자노 에비센",
+   "local_name": "元祖海老出汁 もんじゃのえびせん 渋谷ストリーム店",
+   "country_code": "JP",
+   "address": "일본 〒150-0002 Tokyo, Shibuya, 3 Chome−21−3 渋谷ストリーム 2F",
+   "latitude": 35.657661,
+   "longitude": 139.7031596,
+   "category": "몬자야키 전문점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": null,
+   "address_place": false,
+   "thumbnail_file": "media/Ddw0rTXTQ6d/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJDe31bgCvWjURKfDrPySN0E4",
+   "name": "クリスタルロード",
+   "local_name": "クリスタルロード(ヒューマンビーチ長瀬の遊歩道)",
+   "country_code": "JP",
+   "address": "4613-13 Nomicho Nakamachi, Etajima, Hiroshima 737-2301 일본",
+   "latitude": 34.2270454,
+   "longitude": 132.4540228,
+   "category": "観光名所",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "게시물에 장소 이름이 없어 모습(돌 포장 유보도, 망 난간, 뒤편 섬과 굴 양식 뗏목) 대조로 특정했고, 사용자가 2026-11-19 에 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/Dd8KUL1Td0p/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJRYC7MAAHbUcR6uvDaFbz9rA",
+   "name": "Vienna Christmas Market",
+   "local_name": "Wiener Christkindlmarkt am Rathausplatz",
+   "country_code": "AT",
+   "address": "Rathauspl. 1010, 1010 Wien, 오스트리아",
+   "latitude": 48.210569,
+   "longitude": 16.3599297,
+   "category": "크리스마스 마켓",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "해마다 시청 앞 광장에서 열림(2026-11-13~12-26)",
+   "address_place": false,
+   "thumbnail_file": "media/Ded7wl3E_Cd/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJ37dXbkkJbUcRQhj0uHJBnWE",
+   "name": "Weihnachtsmarkt am Hof",
+   "local_name": "Weihnachtsmarkt Am Hof",
+   "country_code": "AT",
+   "address": "Am Hof, 1010 Wien, 오스트리아",
+   "latitude": 48.2109782,
+   "longitude": 16.3676991,
+   "category": "시장",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "구글 지도에 「영업이 종료된 장소일 수도 있습니다」 안내가 있지만 이번 철 영업시간이 올라와 있고, 해마다 Am Hof 광장에서 열림(2026-11-13~12-23)",
+   "address_place": false,
+   "thumbnail_file": "media/Ded7wl3E_Cd/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJZTDR24IHbUcRUKHpzn2x_QQ",
+   "name": "ART ADVENT Christmas Market",
+   "local_name": "Art Advent am Karlsplatz",
+   "country_code": "AT",
+   "address": "Karlsplatz 13, 1040 Wien, 오스트리아",
+   "latitude": 48.1992586,
+   "longitude": 16.3706709,
+   "category": "크리스마스 마켓",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "해마다 카를스 성당 앞에서 열림(2026-11-13~12-23)",
+   "address_place": false,
+   "thumbnail_file": "media/Ded7wl3E_Cd/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJnYQu7JEHbUcR_ITmoceVQEM",
+   "name": "Spittelberg Christmas Market",
+   "local_name": "Weihnachtsmarkt am Spittelberg",
+   "country_code": "AT",
+   "address": "Spittelberggasse 20/1, 1070 Wien, 오스트리아",
+   "latitude": 48.2028268,
+   "longitude": 16.3557957,
+   "category": "크리스마스 마켓",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "해마다 슈피텔베르크 골목에서 열림(2026-11-13~12-23)",
+   "address_place": false,
+   "thumbnail_file": "media/Ded7wl3E_Cd/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJUyV3dr1LK0QRxEGItK2IgBU",
+   "name": "로바니에미",
+   "local_name": "Rovaniemi",
+   "country_code": "FI",
+   "address": "핀란드 로바니에미",
+   "latitude": 66.5039478,
+   "longitude": 25.7293906,
+   "category": "도시",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/DelH6osk22Z/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJd312ZkkNOUYRCAretD6gQp4",
+   "name": "베르겐",
+   "local_name": "Bergen",
+   "country_code": "NO",
+   "address": "노르웨이 베르겐",
+   "latitude": 60.3912628,
+   "longitude": 5.3220544,
+   "category": "도시",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/DelH6osk22Z/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJKejz42o_3kURXTz8S2eRnGE",
+   "name": "로포텐",
+   "local_name": "Lofoten",
+   "country_code": "NO",
+   "address": "노르웨이",
+   "latitude": 67.9931452,
+   "longitude": 13.6397069,
+   "category": "제도",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/DelH6osk22Z/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJIz2AXDxTUkYRuGeU5t1-3QQ",
+   "name": "코펜하겐",
+   "local_name": "København",
+   "country_code": "DK",
+   "address": "덴마크 코펜하겐",
+   "latitude": 55.6760968,
+   "longitude": 12.5683372,
+   "category": "도시",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/DelH6osk22Z/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJ_XE7bFLExEUR075ujoXKPQI",
+   "name": "트롬쇠",
+   "local_name": "Tromsø",
+   "country_code": "NO",
+   "address": "노르웨이 트롬쇠",
+   "latitude": 69.6492047,
+   "longitude": 18.9553239,
+   "category": "도시",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/DelH6osk22Z/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJGTg61-zWz0gRqUYB4VnJBc0",
+   "name": "요쿨살론",
+   "local_name": "Jökulsárlón",
+   "country_code": "IS",
+   "address": "781 아이슬란드",
+   "latitude": 64.0784458,
+   "longitude": -16.2305537,
+   "category": "호수",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": null,
+   "address_place": false,
+   "thumbnail_file": "media/DelH6osk22Z/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJvxZW35mUkkYRcGL8GG2zAAQ",
+   "name": "탈린",
+   "local_name": "Tallinn",
+   "country_code": "EE",
+   "address": "에스토니아 탈린",
+   "latitude": 59.4369608,
+   "longitude": 24.7535747,
+   "category": "도시",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/DelH6osk22Z/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJw-3c7rl01kgRcWDSMKIskew",
+   "name": "레이캬비크",
+   "local_name": "Reykjavík",
+   "country_code": "IS",
+   "address": "아이슬란드 레이캬비크",
+   "latitude": 64.1469868,
+   "longitude": -21.9407552,
+   "category": "도시",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/DelH6osk22Z/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJqdYaECnPCUcRsP6IQsuxIQQ",
+   "name": "드레스덴",
+   "local_name": "Dresden",
+   "country_code": "DE",
+   "address": "독일 드레스덴",
+   "latitude": 51.0504088,
+   "longitude": 13.7372621,
+   "category": "도시",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/Debd8BIE-sJ/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJexrAbQeChEcRJXjJPr3bnyc",
+   "name": "생모리츠",
+   "local_name": "St. Moritz",
+   "country_code": "CH",
+   "address": "스위스 생모리츠",
+   "latitude": 46.4907973,
+   "longitude": 9.8355079,
+   "category": "도시",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/Debd8BIE-sJ/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJOwg_06VPwokRYv534QaPC8g",
+   "name": "뉴욕",
+   "local_name": "New York",
+   "country_code": "US",
+   "address": "미국 뉴욕주 뉴욕",
+   "latitude": 40.7127753,
+   "longitude": -74.0059728,
+   "category": "도시",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/Debd8BIE-sJ/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJeRhuM5xdc0cRIN8UZg-vAAQ",
+   "name": "체스키크룸로프",
+   "local_name": "Český Krumlov",
+   "country_code": "CZ",
+   "address": "체코 체스키크룸로프",
+   "latitude": 48.8127354,
+   "longitude": 14.3174657,
+   "category": "도시",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/Debd8BIE-sJ/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJyc_U0TTDQUcRYBEeDCnEAAQ",
+   "name": "부다페스트",
+   "local_name": "Budapest",
+   "country_code": "HU",
+   "address": "헝가리 부다페스트",
+   "latitude": 47.497912,
+   "longitude": 19.040235,
+   "category": "도시",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/Debd8BIE-sJ/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJb_CAVy7OgEYRlJx34WL_BKg",
+   "name": "레비",
+   "local_name": "Levi",
+   "country_code": "FI",
+   "address": "핀란드 키틸레",
+   "latitude": 67.7832872,
+   "longitude": 24.8678286,
+   "category": "산봉우리",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함. 구글 지도 검색 결과 두 곳(Oy Levi Ski Resort 스키장, Levi 산봉우리) 가운데 지명 장소인 산봉우리를 고름",
+   "address_place": false,
+   "thumbnail_file": "media/Debd8BIE-sJ/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJ5yW_trBx-F8R-AVYnbtRxcw",
+   "name": "시라카와고",
+   "local_name": "白川郷",
+   "country_code": "JP",
+   "address": "Ogimachi, Shirakawa, Ono District, Gifu",
+   "latitude": 36.2577967,
+   "longitude": 136.9061975,
+   "category": "문화 유산 보존",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함. 구글 지도 검색 결과 두 곳(시라카와고 마을, 갓쇼즈쿠리 집락 관광 명소) 가운데 마을을 고름",
+   "address_place": false,
+   "thumbnail_file": "media/Debd8BIE-sJ/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJc8r44c9unUcRDZsdKH0cIJ0",
+   "name": "인스브루크",
+   "local_name": "Innsbruck",
+   "country_code": "AT",
+   "address": "오스트리아 인스브루크",
+   "latitude": 47.2675322,
+   "longitude": 11.3910349,
+   "category": "도시",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/Debd8BIE-sJ/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJo4LTByQZ9l8RnmJaOILcavc",
+   "name": "Narasawa Shrine",
+   "local_name": "奈良澤神社",
+   "country_code": "JP",
+   "address": "8975 Iiyama, Nagano 389-2253 일본",
+   "latitude": 36.8554634,
+   "longitude": 138.35643,
+   "category": "신사",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "축제 奈良沢神社例大祭(大天狗の舞)가 해마다 9월 중순 이 신사 경내에서 열림",
+   "address_place": false,
+   "thumbnail_file": "media/DdnlgszJ-1f/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJv9I4C-DnAGARBQWDDBzyVOA",
+   "name": "unito OSAKA Shinsaibashi West",
+   "local_name": "unito OSAKA Shinsaibashi West",
+   "country_code": "JP",
+   "address": "1 Chome-22-20 Kitahorie, Nishi Ward, Osaka, 550-0014 일본",
+   "latitude": 34.6739474,
+   "longitude": 135.4935636,
+   "category": "호텔",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "2026-10 에 옛 ZONE SHINSAIBASHI WEST 를 고쳐 연 숙소이고 구글 지도에도 새 이름으로 있음",
+   "address_place": false,
+   "thumbnail_file": "media/De8KKqtALfs/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJY9H2ZvXnAGARQaKtVtYlRIU",
+   "name": "Dotonbori Crystal Exe Hotel",
+   "local_name": "道頓堀クリスタルエグゼ",
+   "country_code": "JP",
+   "address": "3 Chome-6-15 Kawarayamachi, Chuo Ward, Osaka, 542-0066 일본",
+   "latitude": 34.6690391,
+   "longitude": 135.5117587,
+   "category": "호텔",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": null,
+   "address_place": false,
+   "thumbnail_file": "media/Dee4VgjzanB/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJxehvyKOpQjQRaKbo_DDmqnA",
+   "name": "菓酪格格御糬點心所",
+   "local_name": "菓酪格格御糬點心所",
+   "country_code": "TW",
+   "address": "No. 213號, Minsheng W Rd, Datong District, Taipei City, 대만 103",
+   "latitude": 25.0572374,
+   "longitude": 121.5162878,
+   "category": "디저트 전문점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": null,
+   "address_place": false,
+   "thumbnail_file": "media/DfUJWZXo8Gv/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJbfZIV8SqQjQRhndeBbqZjXk",
+   "name": "寶桂的店 豆腐麻糬",
+   "local_name": "寶桂的店",
+   "country_code": "TW",
+   "address": "No. 114號, Shenkeng St, Shenkeng Village, Shenkeng District, New Taipei City, 대만 222",
+   "latitude": 25.0013602,
+   "longitude": 121.6136423,
+   "category": "디저트 전문점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "캡션 주소는 深坑街116號인데 구글 지도는 같은 이름 가게를 114號로 적음",
+   "address_place": false,
+   "thumbnail_file": "media/DdT3SBAzrOP/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJUT2FDwCRQTURJlyNrK9ybkg",
+   "name": "카페 하르모",
+   "local_name": "Cafe&Dining ハルモ 天神今泉公園前店",
+   "country_code": "JP",
+   "address": "1 Chome-7-21 Imaizumi, Chuo Ward, Fukuoka, 810-0021 일본",
+   "latitude": 33.5851657,
+   "longitude": 130.3994986,
+   "category": "카페",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": null,
+   "address_place": false,
+   "thumbnail_file": "media/DZwsWjmRoki/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJ-7XthDMQljURC6Jqu18TZn4",
+   "name": "자자후올드훠궈",
+   "local_name": "渣渣虎老火锅",
+   "country_code": "CN",
+   "address": "5 Feng Sheng Lu, 台东 Shi Bei Qu, Qing Dao Shi, Shan Dong Sheng, 중국",
+   "latitude": 36.08252,
+   "longitude": 120.3602,
+   "category": "음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 주소 장소(2026-11-19 본 세션 확인)",
+   "note": "구글 지도에 가게가 없어 주소 장소를 붙임. 가게 주소 青岛市市北区丰盛路5甲 을 구글 지도가 丰盛路5号 주소 장소로 돌려줌. 이름과 주소는 네이버 블로그 API 설명(2026-10, 11 방문기)의 고덕지도 상호와 주소",
+   "address_place": true,
+   "thumbnail_file": "media/DfUbmkKH1Cr/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJ21zVeBsQljURtrbjmSSluIA",
+   "name": "그늘 아래 독서",
+   "local_name": "林荫阅读",
+   "country_code": "CN",
+   "address": "28 Wen Deng Lu, Shi Nan Qu, Qing Dao Shi, Shan Dong Sheng, 중국 266003",
+   "latitude": 36.06123,
+   "longitude": 120.34949,
+   "category": "카페",
+   "existing_place_id": null,
+   "source": "구글 지도 주소 장소(2026-11-19 본 세션 확인)",
+   "note": "구글 지도에 가게가 없어 주소 장소를 붙임. 가게는 중산공원 남동쪽 모서리의 책방 카페이고 주소가 공원 주소(青岛市市南区文登路28号)라, 구글 지도의 주소 장소 핀은 공원 분수 쪽에 찍힘. 이름과 주소는 네이버 블로그 API 설명",
+   "address_place": true,
+   "thumbnail_file": "media/DfUbmkKH1Cr/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJbeLoh3fsi18RXo9kabDE3OY",
+   "name": "야마가타현",
+   "local_name": "山形県",
+   "country_code": "JP",
+   "address": "일본 야마가타현",
+   "latitude": 38.5370564,
+   "longitude": 140.1435198,
+   "category": "현",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "사용자가 2026-11-19 에 도시와 현 같은 넓은 지역도 장소로 붙이기로 정함",
+   "address_place": false,
+   "thumbnail_file": "media/DQguryCD31B/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJ7SNY19pdiV8RIRfQXnlYhtk",
+   "name": "긴잔 온천",
+   "local_name": "銀山温泉",
+   "country_code": "JP",
+   "address": "Ginzanshinhata, Obanazawa, Yamagata 999-4333 일본",
+   "latitude": 38.5706177,
+   "longitude": 140.5305457,
+   "category": "온천 마을",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": null,
+   "address_place": false,
+   "thumbnail_file": "media/DQguryCD31B/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJPZbXJxmLGGAR9-TgvbGSk-Y",
+   "name": "돈카츠 톤키 메구로본점",
+   "local_name": "とんかつ とんき 目黒本店",
+   "country_code": "JP",
+   "address": "1 Chome-1-2 Shimomeguro, Meguro City, Tokyo 153-0064 일본",
+   "latitude": 35.6336071,
+   "longitude": 139.7142945,
+   "category": "とんかつ店",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": null,
+   "address_place": false,
+   "thumbnail_file": "media/De1p2z8T8zk/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJG5Qwtitu5kcRQ72uAe3noig",
+   "name": "Le Restaurant du Musée d'Orsay",
+   "local_name": "Le Restaurant du Musée d'Orsay",
+   "country_code": "FR",
+   "address": "1 Rue de la Légion d'Honneur, 75007 Paris, 프랑스",
+   "latitude": 48.860322,
+   "longitude": 2.325518,
+   "category": "음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "오르세 미술관 2층",
+   "address_place": false,
+   "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJlQG-Z5AHbUcRKjR3T99KRFQ",
+   "name": "Café im Kunsthistorischen Museum Wien",
+   "local_name": "Café im Kunsthistorischen Museum Wien",
+   "country_code": "AT",
+   "address": "Maria-Theresien-Platz 1, 1010 Wien, 오스트리아",
+   "latitude": 48.2039112,
+   "longitude": 16.3615447,
+   "category": "카페",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "빈 미술사 박물관 돔 홀",
+   "address_place": false,
+   "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJOYeVEl4FdkgRnAuiIT19-sI",
+   "name": "The V&A Cafe",
+   "local_name": "V&A Café",
+   "country_code": "GB",
+   "address": "Cromwell Rd, London SW7 2RL 영국",
+   "latitude": 51.4973733,
+   "longitude": -0.1724352,
+   "category": "카페",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "빅토리아 앨버트 박물관 사우스켄싱턴 본관",
+   "address_place": false,
+   "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJD9G0ZTzEhkcR_ck2rYW_kDg",
+   "name": "Bar Luce",
+   "local_name": "Bar Luce",
+   "country_code": "IT",
+   "address": "L.go Isarco, 2, 20139 Milano MI, 이탈리아",
+   "latitude": 45.4440406,
+   "longitude": 9.2052921,
+   "category": "술집",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "폰다치오네 프라다",
+   "address_place": false,
+   "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJ6zOvIgOjpBIR2Fjlk2hIoiA",
+   "name": "Restaurant Absis",
+   "local_name": "Restaurant Absis",
+   "country_code": "ES",
+   "address": "Museu Nacional d'Art de Catalunya, Sants-Montjuïc, 08038 Barcelona, 스페인",
+   "latitude": 41.3686663,
+   "longitude": 2.1536243,
+   "category": "지중해식 음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "카탈루냐 미술관(MNAC)",
+   "address_place": false,
+   "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJDeMf9GOLGGARSU3nNHhT1C0",
+   "name": "네즈카페",
+   "local_name": "NEZU CAFE",
+   "country_code": "JP",
+   "address": "6 Chome-5-1 Minamiaoyama, Minato City, Tokyo 107-0062 일본",
+   "latitude": 35.6619351,
+   "longitude": 139.7175339,
+   "category": "커피숍/커피 전문점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "네즈 미술관 안",
+   "address_place": false,
+   "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJbUjtT6cZ2jERJOB8kHFKljI",
+   "name": "Odette",
+   "local_name": "Odette",
+   "country_code": "SG",
+   "address": "1 St Andrew's Rd, #01-04 National Gallery, 싱가포르 178957",
+   "latitude": 1.2897067,
+   "longitude": 103.8514433,
+   "category": "고급 음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "내셔널 갤러리 싱가포르. 국내 오데뜨과자점과 다른 가게",
+   "address_place": false,
+   "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJ_XfHgqzvrw0RfD6oNnt7Zxo",
+   "name": "Bacha Coffee",
+   "local_name": "Bacha Coffee (Dar el Bacha)",
+   "country_code": "MA",
+   "address": "Dar el Bacha, Rte Sidi Abdelaziz, Marrakech 40000 모로코",
+   "latitude": 31.6310693,
+   "longitude": -7.9924865,
+   "category": "커피숍/커피 전문점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "여러 나라에 매장이 있는 브랜드라 게시물이 소개한 마라케시 다르 엘 바샤 매장을 고름",
+   "address_place": false,
+   "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJR3-j4xDJBZERK-EaCYQ-HCU",
+   "name": "Cafe Museo Larco",
+   "local_name": "Café del Museo Larco",
+   "country_code": "PE",
+   "address": "frente al Parque Larco, calle Navarra 169, Av. Simón Bolívar 1515, Pueblo Libre 15084 페루",
+   "latitude": -12.0722352,
+   "longitude": -77.0706701,
+   "category": "음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "라르코 박물관",
+   "address_place": false,
+   "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJ-TKJu3kNbqoRJaMS9Kfq4Rk",
+   "name": "Faro Bar + Restaurant",
+   "local_name": "Faro Bar + Restaurant (Mona)",
+   "country_code": "AU",
+   "address": "655 Main Rd, Berriedale TAS 7011 오스트레일리아",
+   "latitude": -42.8131466,
+   "longitude": 147.2599459,
+   "category": "음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-19 본 세션 확인)",
+   "note": "호바트 MONA 미술관",
+   "address_place": false,
+   "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg"
+  }
+ ],
  "seed_user_id": null,
  "zone": "_rdsfailed",
  "round": "2026-10-26",
@@ -31005,6 +31667,157 @@
      "price": 8000
     }
    ]
+  },
+  {
+   "kakao_place_id": "1424316265",
+   "name": "고결담",
+   "category": "음식점 > 한식",
+   "road_address": "부산 수영구 광안해변로 249",
+   "address": "부산 수영구 민락동 178-13",
+   "latitude": 35.1551645274792,
+   "longitude": 129.121164676121,
+   "telephone": null,
+   "source_address": "부산 수영구 광안해변로 249 3층",
+   "thumbnail_file": "media/DeyOKQeKQpw/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:30",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "삼치구이정식",
+     "price": null
+    },
+    {
+     "name": "갈치구이정식",
+     "price": null
+    },
+    {
+     "name": "제주산갈치구이",
+     "price": null
+    },
+    {
+     "name": "갈치",
+     "price": null
+    },
+    {
+     "name": "해물볶음우동",
+     "price": null
+    },
+    {
+     "name": "돌솥밥",
+     "price": null
+    },
+    {
+     "name": "가오리찜정식",
+     "price": null
+    },
+    {
+     "name": "가오리찜",
+     "price": null
+    },
+    {
+     "name": "갈치조림정식",
+     "price": null
+    },
+    {
+     "name": "제주산갈치조림정식",
+     "price": null
+    },
+    {
+     "name": "제주산갈치조림",
+     "price": null
+    }
+   ]
   }
  ],
  "reels": [
@@ -31041,6 +31854,25 @@
    "rds_media_id": 16509,
    "group": "B_spring",
    "round": "2026-10-26"
+  },
+  {
+   "shortcode": "Ddw0rTXTQ6d",
+   "canonical_url": "https://www.instagram.com/reel/Ddw0rTXTQ6d/",
+   "author_username": "beenp_age",
+   "description": "일본은 차원이 달라병 걸리게 해준 맛집들 소개합니다\n#도쿄여행 #도쿄맛집 #몬자야끼 #모츠나베",
+   "thumbnail_file": "media/Ddw0rTXTQ6d/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJDTah3CuNGGARSlZWPBxUhCo",
+    "ChIJhdnzfLKLGGARD4gyth0tfKs"
+   ],
+   "taken_at": 1790452257,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 16508,
+   "group": "B_spring",
+   "round": "2026-11-19-2"
   },
   {
    "shortcode": "DetVEHpSRqK",
@@ -31083,6 +31915,113 @@
    "rds_media_id": 16418,
    "group": "B_spring",
    "round": "2026-10-26"
+  },
+  {
+   "shortcode": "Dd8KUL1Td0p",
+   "canonical_url": "https://www.instagram.com/reel/Dd8KUL1Td0p/",
+   "author_username": "shake_travel",
+   "description": "#japan #🇯🇵",
+   "thumbnail_file": "media/Dd8KUL1Td0p/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJDe31bgCvWjURKfDrPySN0E4"
+   ],
+   "taken_at": 1790832649,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_EXTRACTED",
+   "unresolved_places": [],
+   "rds_media_id": 167,
+   "group": "A_export",
+   "round": "2026-11-19-2"
+  },
+  {
+   "shortcode": "Ded7wl3E_Cd",
+   "canonical_url": "https://www.instagram.com/p/Ded7wl3E_Cd/",
+   "author_username": "_tripgoing",
+   "description": "유럽 3대 크리스마스 마켓으로 꼽히는 비엔나(@vienna_visitas)의 크리스마스 마켓들이 한 달 뒤 일제히 문을 엽니다.🎄 비엔나 관광청에 따르면 시청 앞 광장을 비롯해 암 호프·카를스플라츠·슈피텔베르크가 같은 날 불을 밝히는데요. 그중 시청 광장의 ‘크리스트킨들마르크트’는 1975년부터 이 자리를 지켜 온 터줏대감입니다. 고딕 양식 시청사를 배경으로 높이 12m의 회전목마가 돌고, 옆 공원에는 나무 사이를 누비는 스케이트 링크가 새해 초까지 운영되는데요. 오두막마다 조명이 켜지는 저녁 풍경은 겨울에 비엔나를 찾아야 할 이유가 되어 줍니다. 올겨울 비엔나의 크리스마스 마켓을 함께 가고 싶은 친구에게 공유해 보세요.☑️\n\n🏷️ 비엔나 크리스트킨들마르크트\n📍 Rathausplatz, 1010 Wien\n🗓️ 2026.11.13(금) - 12.26(토) 10:00~22:00\n\n📸 @vienna_visitas",
+   "thumbnail_file": "media/Ded7wl3E_Cd/slide_00.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJRYC7MAAHbUcR6uvDaFbz9rA",
+    "ChIJ37dXbkkJbUcRQhj0uHJBnWE",
+    "ChIJZTDR24IHbUcRUKHpzn2x_QQ",
+    "ChIJnYQu7JEHbUcR_ITmoceVQEM"
+   ],
+   "taken_at": 1791965801,
+   "media_type": 8,
+   "app_failure_reason": "PLACE_NOT_EXTRACTED",
+   "unresolved_places": [],
+   "rds_media_id": 209,
+   "group": "A_export",
+   "round": "2026-11-19-2"
+  },
+  {
+   "shortcode": "DelH6osk22Z",
+   "canonical_url": "https://www.instagram.com/p/DelH6osk22Z/",
+   "author_username": "_tripgoing",
+   "description": "동화 속 한 장면처럼 펼쳐지는 북유럽 겨울 여행지 8곳을 소개합니다.❄️ <겨울왕국> 아렌델의 모티브가 된 항구 도시부터 피오르를 품은 어촌과 산타클로스 마을까지 눈 덮인 풍경이 이어지는데요. 알록달록한 목조 건물과 설산, 크리스마스 조명이 어우러져 계절 분위기를 더합니다. 여기에 밤에는 오로라를 기다리고 낮에는 순록 썰매나 지열 온천을 즐길 수 있는데요. 크리스마스 마켓이 시작되는 11월 말부터 오로라 시즌이 마무리되는 3월까지 여행하기 좋습니다. 올겨울 북유럽 여행을 계획 중이라면 저장해 두고 참고해 보세요.☑️\n\n📸 게티이미지, 셔터스톡",
+   "thumbnail_file": "media/DelH6osk22Z/slide_00.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJUyV3dr1LK0QRxEGItK2IgBU",
+    "ChIJd312ZkkNOUYRCAretD6gQp4",
+    "ChIJKejz42o_3kURXTz8S2eRnGE",
+    "ChIJIz2AXDxTUkYRuGeU5t1-3QQ",
+    "ChIJ_XE7bFLExEUR075ujoXKPQI",
+    "ChIJGTg61-zWz0gRqUYB4VnJBc0",
+    "ChIJvxZW35mUkkYRcGL8GG2zAAQ",
+    "ChIJw-3c7rl01kgRcWDSMKIskew"
+   ],
+   "taken_at": 1792207055,
+   "media_type": 8,
+   "app_failure_reason": "PLACE_NOT_EXTRACTED",
+   "unresolved_places": [],
+   "rds_media_id": 227,
+   "group": "A_export",
+   "round": "2026-11-19-2"
+  },
+  {
+   "shortcode": "Debd8BIE-sJ",
+   "canonical_url": "https://www.instagram.com/p/Debd8BIE-sJ/",
+   "author_username": "_tripgoing",
+   "description": "눈이 내리면 더 아름다워지는 해외 여행지 8곳을 소개합니다.❄️ 크리스마스 마켓이 거리를 밝히는 유럽 도시부터 오로라가 머무는 라플란드까지 저마다 다른 겨울이 펼쳐지는데요. 초가지붕 마을과 알프스 휴양지, 도심 속 아이스링크까지 즐기는 방식도 다양합니다. 다가올 겨울 휴가지를 고민하고 있다면 참고해 보세요.☑️\n\n📸 게티이미지 / 셔터스톡",
+   "thumbnail_file": "media/Debd8BIE-sJ/slide_00.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJqdYaECnPCUcRsP6IQsuxIQQ",
+    "ChIJexrAbQeChEcRJXjJPr3bnyc",
+    "ChIJOwg_06VPwokRYv534QaPC8g",
+    "ChIJeRhuM5xdc0cRIN8UZg-vAAQ",
+    "ChIJyc_U0TTDQUcRYBEeDCnEAAQ",
+    "ChIJb_CAVy7OgEYRlJx34WL_BKg",
+    "ChIJ5yW_trBx-F8R-AVYnbtRxcw",
+    "ChIJc8r44c9unUcRDZsdKH0cIJ0"
+   ],
+   "taken_at": 1791883057,
+   "media_type": 8,
+   "app_failure_reason": "PLACE_NOT_EXTRACTED",
+   "unresolved_places": [],
+   "rds_media_id": 202,
+   "group": "A_export",
+   "round": "2026-11-19-2"
+  },
+  {
+   "shortcode": "DdnlgszJ-1f",
+   "canonical_url": "https://www.instagram.com/reel/DdnlgszJ-1f/",
+   "author_username": "shuya_f70",
+   "description": "奈良沢神社例大祭⛩️『大天狗の舞』\n\n静寂を切り裂くような轟音と、闇夜に浮かび上がる鮮烈な炎🔥\n\n何世代にもわたって受け継がれてきた伝統の灯火が、見る者の心を揺さぶる\n\n#奈良沢神社例大祭 #奈良沢神社 #飯山市 #japan_travel \n#nagano_japan",
+   "thumbnail_file": "media/DdnlgszJ-1f/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJo4LTByQZ9l8RnmJaOILcavc"
+   ],
+   "taken_at": 1790143564,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_EXTRACTED",
+   "unresolved_places": [],
+   "rds_media_id": 183,
+   "group": "A_export",
+   "round": "2026-11-19-2"
   },
   {
    "shortcode": "DZ_corEEwOe",
@@ -31558,6 +32497,42 @@
    "round": "2026-11-03"
   },
   {
+   "shortcode": "De8KKqtALfs",
+   "canonical_url": "https://www.instagram.com/reel/De8KKqtALfs/",
+   "author_username": "glw.my_",
+   "description": "(저장•공유) 𖤐 오사카 가성비 신상호텔 추천 𖤐 \n\n오사카에서 두 번이나 묵었던 유니토 호텔 .ᐟ\n이번에 리뉴얼 오픈한 신사이바시점에 초대받아 다녀왔어요 ♡\n\n1박 평균 5~6만 원대부터 만날 수 있는 가성비 숙소인데,\n제가 머문 디럭스룸은 최대 5명까지 숙박 가능해서\n가족 혹은 친구들 여럿이 함께 여행할 때도 좋겠더라고요.ᐟ \n\n리뉴얼한 지 얼마 안 돼서 깔끔한 건 물론이고,\n무료 세탁+건조부터 공용 주방, 큰 냉장고, 캐리어 보관까지\n여행 중 필요한 시설도 잘 돼있어서 머무는 내내 너무 편했어요\n\n그리고 개인적으로 꼭 추천하고 싶은 건 숙소 근처 현지 마트 .ᐟ\n도보 10분 내로 갈 수 있는데\n현지인들이 장 보는 식재료부터 간식까지 구경하는 재미가 쏠쏠해요.\n편의점 쇼핑과는 또 다른 매력이 있어서 오사카에 간다면 꼭 들러보세요 𖤐\n\n신사이바시까지 도보 약 10분,\n오렌지 스트리트도 가까워 쇼핑하기에도 좋은 위치!\n\n관광지만 빠르게 둘러보는 여행보다\n동네에 자연스럽게 머물면서 현지 생활을 경험하고 싶다면\n더욱 추천하고 싶은 숙소예요 🤍\n\n오사카 숙소 찾고 있다면 저장해 두기 .ᐟ\n\n⁂ 숙소제공 (숙박 요금은 날짜와 예약 조건에 따라 \n달라질 수 있으니 원하시는 날짜 확인 필수 .ᐟ.ᐟ) \n\n📍 unito OSAKA Shinsaibashi West (@unito_official)\n•1 Chome-22-20 Kitahorie, Nishi Ward, Osaka, 550-0014 \n•체크인 16:00 / 체크아웃 10:00",
+   "thumbnail_file": "media/De8KKqtALfs/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJv9I4C-DnAGARBQWDDBzyVOA"
+   ],
+   "taken_at": 1792985677,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 16748,
+   "group": "B_spring",
+   "round": "2026-11-19-2"
+  },
+  {
+   "shortcode": "Dee4VgjzanB",
+   "canonical_url": "https://www.instagram.com/reel/Dee4VgjzanB/",
+   "author_username": "good_djdj",
+   "description": "🇯🇵 오사카 숙소 4박에 17만 원대?\n\n지난 8월 말, 혼자 오사카 여행하면서 직접 묵었던 숙소!\n가격도 괜찮고 생각보다 만족스러워서 공유해요.\n\n📍 도톤보리 크리스탈 엑스\n(Doutonbori Crystal Exe)\n\n📮 주소\n大阪府大阪市中央区瓦屋町3-6-15\nKawarayamachi 3-6-15, Chuo-ku, Osaka 541-0048, Japan\n\n🏨 숙박 정보\n* 4박 5일 총 172,137원 (1박 약 4.3만 원)\n* 더블룸 / 약 25㎡\n* 캐리어 다 펼쳐놓고도 혼자 쓰기에 넉넉한 공간\n* 객실 내 주방 & 세탁기\n* 숙소 바로 맞은편 편의점 🏪\n* 오사카성까지 약 3.5km (러닝 코스 기준)\n\n다만, 난바 중심가 숙소를 무조건 선호하시는 분들은 패스! 🙅🏻‍♀️\n\n💡 예약 꿀팁\n공식 홈페이지에서 예약하면 조금 더 저렴할 수 있으니 다른 예약 사이트와 꼭 가격 비교해 보세요!\n\n숙박 금액은 2026년 8월 이용 당시 기준이며, 예약 시기와 객실에 따라 달라질 수 있어요.\n\n오사카 여행 준비 중이라면 저장해 두세요! 📌\n\n#오사카 #오사카여행 #오사카숙소 #오사카혼자여행 #일본여행",
+   "thumbnail_file": "media/Dee4VgjzanB/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJY9H2ZvXnAGARQaKtVtYlRIU"
+   ],
+   "taken_at": 1791997588,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 16749,
+   "group": "B_spring",
+   "round": "2026-11-19-2"
+  },
+  {
    "shortcode": "De_Yv2DyGu4",
    "canonical_url": "https://www.instagram.com/reel/De_Yv2DyGu4/",
    "author_username": "hoonstafork_yamang",
@@ -31641,6 +32616,60 @@
    "rds_media_id": 16819,
    "group": "B_spring",
    "round": "2026-11-05"
+  },
+  {
+   "shortcode": "DfUJWZXo8Gv",
+   "canonical_url": "https://www.instagram.com/reel/DfUJWZXo8Gv/",
+   "author_username": "bodlee_",
+   "description": "대만에도 있다고✨\n\n📌菓酪格格御糬點心所\nNo. 213號, Minsheng W Rd, Datong District, Taipei City, 103\n15:00 - 23:00\n\n👉🏻 평균 120NT(한화 4900원대)\n👉🏻 생과일만 사용(현재 망고 있음)\n\n추천메뉴\n1️⃣芒著暈船(망고치즈모찌)\n2️⃣葡陶脆友(청포도치즈모찌)\n3️⃣奧利奧脆脆解壓乳酪麻糬(오레오치즈모찌)\n\n✅참고사항\n현금결제 & 포장만 가능\n크림치즈라서 꽤 느끼함\n\n대만여행정보는 @bodlee_\n\n#대만먹거리 #길거리음식\n#대만간식 #과일모찌 #대만여행",
+   "thumbnail_file": "media/DfUJWZXo8Gv/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJxehvyKOpQjQRaKbo_DDmqnA"
+   ],
+   "taken_at": 1793784950,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 16823,
+   "group": "B_spring",
+   "round": "2026-11-19-2"
+  },
+  {
+   "shortcode": "DdT3SBAzrOP",
+   "canonical_url": "https://www.instagram.com/reel/DdT3SBAzrOP/",
+   "author_username": "mukakga",
+   "description": "전세계 모찌 중 쫀득함 1등이라는 대만 두부모찌입니다.\n주문 즉시 말랑한 모찌 덩어리를 숭덩숭덩 잘라주시는데요.\n탱글쫀득 식감이 레전드로 쫄깃한데 같이 주는 가루에 범벅해먹으면..정말 맛있습니다.\n\n🎹매장: 寶桂的店 豆腐麻糬\n🎹위치: No. 116號, Shenkeng St, Shenkeng District, New Taipei City\n\n#대만맛집 #대만여행 #대만야시장 #taipeifood #taipeifoodie",
+   "thumbnail_file": "media/DdT3SBAzrOP/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJbfZIV8SqQjQRhndeBbqZjXk"
+   ],
+   "taken_at": 1789480459,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 16847,
+   "group": "B_spring",
+   "round": "2026-11-19-2"
+  },
+  {
+   "shortcode": "DZwsWjmRoki",
+   "canonical_url": "https://www.instagram.com/reel/DZwsWjmRoki/",
+   "author_username": "monthly_jp",
+   "description": "후쿠오카 인생 돼지스테이크\n\n오후에가면 품절될 정도로\n현지인들에게도 인기 많은 돼지 스테이크\n텐진 근처 ”카페 하르모“\n\n구글맵 필요하신분은 ‘하르모’ 남겨주세요\n\n수비드한 통등심을 두툼하게 썰어서\n뜨거운 무쇠팬에 육즙이 빠지지 않게\n노릇하게 한번 더 구워주는데요\n\n고기가 너무 두꺼워서 질기지 않을까 싶었는데\n겉은 바삭하지만 속은 엄청 부드럽고 \n육즙이 가득차서 너무 맛있더라고요\n와사비, 소금, 머스터드 등 소스들과 함께\n다양한 맛으로 질리지않고 먹을 수 있어요!\n\n늦은 오후에 가면 품절되니까 \n가급적 점심시간에 가시는걸 추천드려요\n\n공원이 보이는 감성적인 실내 분위기도 좋고\n여름 한정 말차빙수도 말차맛 진하고 맛있으니까\n후쿠오카 가시면 한번 방문해보세요.\n\n⭐️카페 하르모\n Cafe&Dining ハルモ 天神今泉公園前店\n📍 Fukuoka, Chuo Ward, Imaizumi, 1-7-21\n⏰11:00 - 22:00 금토 23:00 까지\n 매주 월요일 정기휴무\n\nPR #후쿠오카 #후쿠오카맛집 #일본여행 \n#福岡グルメ #博多グルメ #fukuoka",
+   "thumbnail_file": "media/DZwsWjmRoki/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJUT2FDwCRQTURJlyNrK9ybkg"
+   ],
+   "taken_at": 1781857974,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 16851,
+   "group": "B_spring",
+   "round": "2026-11-19-2"
   },
   {
    "shortcode": "DfTZu41K2ta",
@@ -31738,6 +32767,31 @@
    "rds_media_id": 16932,
    "group": "B_spring",
    "round": "2026-11-09"
+  },
+  {
+   "shortcode": "DfUbmkKH1Cr",
+   "canonical_url": "https://www.instagram.com/p/DfUbmkKH1Cr/",
+   "author_username": "sitto_ya",
+   "description": "이거 먹으려고 칭다오 또 갔다왔습니다..🤤\n\n올초에 칭다오 갔다가 원장맥주 + 생맥의 맛을\n잊지 못하여 중국음식 못 먹는 친구 데리고 다녀왔는데 \n친구도 맛있게 먹고 온 맛집 모음zip ..!!!!\n\n정말 다 너무 맛있게 먹고 온 곳들 공유합니데잉..\n\n고덕지도 필요하신 분들은 디엠 댓글 달아주세요!💌\n\n#칭다오 #칭다오여행 #칭다오맥주",
+   "thumbnail_file": "media/DfUbmkKH1Cr/slide_00.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJ-7XthDMQljURC6Jqu18TZn4",
+    "ChIJ21zVeBsQljURtrbjmSSluIA"
+   ],
+   "taken_at": 1793794435,
+   "media_type": 8,
+   "app_failure_reason": "PROCESSING_FAILED",
+   "unresolved_places": [
+    "루위(none)",
+    "숲 속 해산물 가게(none)",
+    "칭피 하이볜런자(none)",
+    "와이포지아(none)",
+    "바오스푸(none)"
+   ],
+   "rds_media_id": 16976,
+   "group": "B_spring",
+   "round": "2026-11-19-2"
   },
   {
    "shortcode": "DfdvkWZvQNv",
@@ -32016,6 +33070,25 @@
    "rds_media_id": 17355,
    "group": "B_spring",
    "round": "2026-11-16"
+  },
+  {
+   "shortcode": "DQguryCD31B",
+   "canonical_url": "https://www.instagram.com/p/DQguryCD31B/",
+   "author_username": "myrealtrip",
+   "description": "한국인들은 잘 모른다는 일본 겨울 여행지 정체 ..\n@@우리 여기 가보쟈!!! ☃️\n\n같이 가고 싶은 친구 태그 🤍\n\n눈이 많이 오고 온천이 많아\n겨울 여행지로 제격인 야마가타🌨️\n도쿄에서 신칸센으로 2시간 반이면 갈 수 있어요!\n\n특히 긴잔 온천은 ‘센과 치히로의 행방불명’ 속\n온천 마을의 모티브로 알려진 곳 ♨️\n\n겨울 낭만 즐기고 싶다면\n저장해두고 꼭 가보기! ☆\n\n〰️\n✈️ @myrealtrip 팔로우하고\n트렌디한 여행 정보 매일 받아보기!\n\n#일본 #일본여행 #야마가타 #삿포로 #겨울 #도쿄 #오사카",
+   "thumbnail_file": "media/DQguryCD31B/slide_00.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJbeLoh3fsi18RXo9kabDE3OY",
+    "ChIJ7SNY19pdiV8RIRfQXnlYhtk"
+   ],
+   "taken_at": 1761994838,
+   "media_type": 8,
+   "app_failure_reason": "PROCESSING_FAILED",
+   "unresolved_places": [],
+   "rds_media_id": 17356,
+   "group": "B_spring",
+   "round": "2026-11-19-2"
   },
   {
    "shortcode": "DfvjWXKlBCD",
@@ -32352,6 +33425,68 @@
    "rds_media_id": 17426,
    "group": "B_spring",
    "round": "2026-11-19"
+  },
+  {
+   "shortcode": "De1p2z8T8zk",
+   "canonical_url": "https://www.instagram.com/reel/De1p2z8T8zk/",
+   "author_username": "cheomuck_gihang",
+   "description": "85년 전통의 돈카츠계 살아있는 전설 - 돈카츠 톤키 (Tonki)\nお肉から剥がれる衣？創業85年を超える、とんかつ界の生ける伝説 - とんかつ とんき (Tonki)\n\n1939년 창업해 85년이 넘는 역사를 자랑하는 일본의 전설적인 돈카츠 노포입니다. 요즘 유행하는 트렌디한 돈카츠와는 달리, 창업 당시 정립된 독창적인 튀김 기법과 아날로그 장인 정신을 고스란히 지켜오며 도쿄 식도락가와 전 세계 여행객들에게 독보적인 위상을 차지하고 있습니다. 한국의 유명 노포인 '명동돈가스'의 모태가 된 곳으로도 유명합니다.\n\n1939年創業、85年以上の歴史を誇る日本の伝説的なとんかつの老舗です。昨今のトレンドであるとんかつとは一線を画し、創業当時に確立された独創的な揚げ技術とアナログな職人精神を今もなお頑なに守り続け、東京の美食家や世界中の旅行客から圧倒的な支持を集めています。韓国の有名な老舗「明洞（ミョンドン）ドンガス」のルーツとなった店としても知られています。\n\n대표 메뉴로는 고소한 지방의 풍미가 살아있는 '로스카츠(등심) 정식'과 담백하고 부드러운 '히레카츠(안심) 정식'이 있습니다. 특히 톤키의 정체성이라 할 수 있는 돈카츠는 일반적인 생빵가루 대신 밀가루와 달걀물만 여러 번 덧입혀 저온에서 18분간 천천히 튀겨내는 장인 정신의 결정체입니다. 과자처럼 단단하고 얇은 황금빛 외피와 속까지 완벽하게 익힌 100% 웰던의 육즙이 특징입니다. 1층의 오픈 키친에서는 타이머나 기계 없이 오직 눈빛과 감각만으로 완벽한 분업을 이루는 장인들의 칼군무를 직관할 수 있어 도쿄 미식 여행의 필수 코스로 꼽힙니다.\n\n代表メニューには、香ばしい脂身の旨味が引き立つ「ロースかつ定食」と、さっぱりとして柔らかい「ヒレかつ定食」があります。特に「とんき」のアイデンティティとも言えるそのとんかつは、一般的な生",
+   "thumbnail_file": "media/De1p2z8T8zk/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJPZbXJxmLGGAR9-TgvbGSk-Y"
+   ],
+   "taken_at": 1792761919,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17464,
+   "group": "B_spring",
+   "round": "2026-11-19-2"
+  },
+  {
+   "shortcode": "DeyOKQeKQpw",
+   "canonical_url": "https://www.instagram.com/reel/DeyOKQeKQpw/",
+   "author_username": "muk_jeong",
+   "description": "와 추가하면 큰일나는 곳 … \n광안리에도 뜸 ㄷㄷ\n\n육칼 하나만 주문해도 \n셀프바에서 계란 말이 , 제육, 잡채부터 \n쌈부터 비빔밥 재료까지 전부 무제한 이용가능하고 \n\n2000원 숙주추가하면 산더미로 나와요 😱\n\n육칼은 기본맛 매운맛있는데 \n매운맛은 불닭수준이라 ㅋㅋ\n해장 직빵 스트레스 쫙 풀려요 😆😆\n화덕에 구운 감자채정도 별미 !! 꼭 시켜드세요 🥹\n\n📌부산 수영구 광안해변로 249 3층\n\n#광안리맛집 #광안리핫플 #광안리데이트 #광안리밥집 #광안리여행",
+   "thumbnail_file": "media/DeyOKQeKQpw/cover.jpg",
+   "kakao_place_ids": [
+    "1424316265"
+   ],
+   "taken_at": 1792646577,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_EXTRACTED",
+   "unresolved_places": [],
+   "rds_media_id": 17502,
+   "group": "B_spring",
+   "round": "2026-11-19-2"
+  },
+  {
+   "shortcode": "DedubjHk7Le",
+   "canonical_url": "https://www.instagram.com/p/DedubjHk7Le/",
+   "author_username": "_tripgoing",
+   "description": "세계에서 가장 아름다운 박물관 속 카페·레스토랑 10곳을 모았습니다.🖼️ 파리의 옛 궁전을 품은 공간부터 마라케시의 정원 카페, 강을 바라보는 다이닝까지 저마다 다른 분위기를 자랑하는데요. 작품을 본 뒤 커피 한 잔을 즐기거나 근사한 식사까지 이어갈 수 있어 공간 자체가 또 하나의 볼거리입니다. 일부는 입장권이 필요하니 방문 전 이용 방법과 운영 시간을 확인해 보세요. 다음 해외여행에서 뮤지엄 투어를 계획 중이라면 저장해 두고 참고해 보세요.☑️\n\n📸 각 사진 내 표시",
+   "thumbnail_file": "media/DedubjHk7Le/slide_00.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJG5Qwtitu5kcRQ72uAe3noig",
+    "ChIJlQG-Z5AHbUcRKjR3T99KRFQ",
+    "ChIJOYeVEl4FdkgRnAuiIT19-sI",
+    "ChIJD9G0ZTzEhkcR_ck2rYW_kDg",
+    "ChIJ6zOvIgOjpBIR2Fjlk2hIoiA",
+    "ChIJDeMf9GOLGGARSU3nNHhT1C0",
+    "ChIJbUjtT6cZ2jERJOB8kHFKljI",
+    "ChIJ_XfHgqzvrw0RfD6oNnt7Zxo",
+    "ChIJR3-j4xDJBZERK-EaCYQ-HCU",
+    "ChIJ-TKJu3kNbqoRJaMS9Kfq4Rk"
+   ],
+   "taken_at": 1791958813,
+   "media_type": 8,
+   "app_failure_reason": "PLACE_NOT_EXTRACTED",
+   "unresolved_places": [],
+   "rds_media_id": 210,
+   "group": "A_export",
+   "round": "2026-11-19-2"
   }
  ]
 }

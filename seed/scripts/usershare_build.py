@@ -10,6 +10,9 @@
 같은 zone 에 회차를 이어 붙이면(2026-10-29) targets.tsv 의 round 칸을 게시물마다 결과의 round 로 적는다.
 파싱한 장소 항목에 opening_hours, menus 키가 있거나 data/place_info_*.json 판정이 있으면(2026-11-07 회차부터, Flyway V6) 장소 항목에 두 키를 옮긴다.
 판정 파일 값을 먼저 쓰고, 형식은 조회 API PR #610 꼴(요일 MONDAY~SUNDAY, 시각 HH:mm, 메뉴 이름과 원 단위 정수 가격)인지 검사한다. 두 키가 없는 지난 회차 장소에는 키를 만들지 않는다.
+data/google_decisions_*.json(2026-11-19-2 부터)은 카카오에 없는 장소(해외 장소 등)를 Google 장소로 붙이는 판정이다. decision attach 면 게시물을 성공으로 두고 reel 에 google_place_ids 를,
+파일 맨 위 google_places 에 장소(google_place_id, name, local_name, country_code, address, latitude, longitude, category, existing_place_id, address_place, source, note)를 적는다. round 칸이 있으면 reel 의 round 를 그 값으로 쓴다.
+Google 장소를 붙인 게시물의 kakao_place_ids 는 비워 둔다(카카오 장소와 섞인 게시물이 생기면 place_order 에 KAKAO:<id>, GOOGLE:<id> 를 칸 순서대로 적도록 고친다). decision none 이면 reason 으로 제외 이유를 바꾼다.
 """
 import glob, json, os, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -35,6 +38,9 @@ decisions = {}
 for f in sorted(glob.glob(str(DATA / "review_decisions_*.json"))):
     for d in json.load(open(f)): decisions[(d["code"], d["order"])] = d
 unavailable = {u["shortcode"]: u for u in json.load(open(DATA / "unavailable.json"))}
+gdec = {}
+for f in sorted(glob.glob(str(DATA / "google_decisions_*.json"))):
+    for d in json.load(open(f)): gdec[d["code"]] = d
 adds, add_missed = appstd.load(DATA)   # 앱 2.0.0 기준으로 더한 장소(appstd_resolve.py, 2026-10-19)
 infos = {}   # 감사가 캡션과 영상을 합쳐 정한 영업시간과 메뉴(2026-11-07)
 for f in sorted(glob.glob(str(DATA / "place_info_*.json"))):
@@ -77,10 +83,28 @@ def media_file(code):
         if (d / n).exists(): return f"media/{code}/{n}"
     return None
 
-reels, places, excluded = [], {}, []
+reels, places, excluded, google_places = [], {}, [], {}
 for code, status, reason, *rest in targets:
     extra = {"rds_media_id": int(rest[0]), "group": rest[5], **({"round": rest[6]} if len(rest) >= 7 else {})} if len(rest) >= 6 else {}   # _rdsfailed: media_id, created_at, shares, members, reports, group, round
     ex = {"shortcode": code, "status": status, "failure_reason": reason or None, **extra}
+    g = gdec.get(code)
+    if g and g.get("round"): extra = {**extra, "round": g["round"]}; ex = {**ex, "round": g["round"]}
+    if g and g["decision"] == "none": excluded.append({**ex, "why": f"소개한 장소가 없음({g['reason']})"}); continue
+    if g and g["decision"] == "attach":   # 카카오에 없는 장소를 Google 장소로 붙인 게시물(2026-11-19-2)
+        gids = []
+        for x in sorted(g["places"], key=lambda x: x["order"]):
+            gid = x["google_place_id"]
+            if gid in gids: continue
+            gids.append(gid)
+            if gid not in google_places:
+                google_places[gid] = {k: x.get(k) for k in ("google_place_id", "name", "local_name", "country_code", "address", "latitude", "longitude", "category", "existing_place_id", "source", "note")}
+                google_places[gid]["address_place"] = bool(x.get("address_place"))
+                google_places[gid]["thumbnail_file"] = media_file(code)
+        p = posts[code]
+        reels.append({"shortcode": code, "canonical_url": f"https://www.instagram.com/{'reel' if p['media_type'] == 2 else 'p'}/{code}/", "author_username": p.get("handle"),
+                      "description": p.get("caption"), "thumbnail_file": media_file(code), "kakao_place_ids": [], "google_place_ids": gids, "taken_at": p.get("taken_at"),
+                      "media_type": p["media_type"], "app_failure_reason": reason or status, "unresolved_places": [x["name_in_post"] for x in g.get("dropped", [])], **extra})
+        continue
     if code in unavailable: excluded.append({**ex, "why": unavailable[code]["why"]}); continue
     e = parsed.get(code)
     if not e: excluded.append({**ex, "why": "파싱 결과 없음"}); continue
@@ -113,11 +137,11 @@ for code, status, reason, *rest in targets:
     reels.append({"shortcode": code, "canonical_url": f"https://www.instagram.com/{'reel' if p['media_type'] == 2 else 'p'}/{code}/", "author_username": p.get("handle"),
                   "description": p.get("caption"), "thumbnail_file": media_file(code), "kakao_place_ids": ids, "taken_at": p.get("taken_at"), "media_type": p["media_type"],
                   "app_failure_reason": reason or status, "unresolved_places": missed, **extra})
-out = {"seed_user_id": None, "zone": ROOT.name, "round": ROUND, "note": NOTE, "places": list(places.values()), "reels": reels}
+out = ({"google_places": list(google_places.values())} if google_places else {}) | {"seed_user_id": None, "zone": ROOT.name, "round": ROUND, "note": NOTE, "places": list(places.values()), "reels": reels}
 json.dump(out, open(ROOT / "seed_data.json", "w"), ensure_ascii=False, indent=1)
 json.dump(excluded, open(ROOT / "excluded.json", "w"), ensure_ascii=False, indent=1)
 kakao_form.save_cache()
 seeded = set()
 for f in glob.glob(str(ROOT.parent / "*" / "rounds" / "*" / "seed_data.json")): seeded |= {str(x["kakao_place_id"]) for x in json.load(open(f))["places"]}
-print(f"성공 {len(reels)} / 제외 {len(excluded)} / 장소 {len(places)}(시드에 없는 장소 {sum(1 for k in places if k not in seeded)})"
+print(f"성공 {len(reels)} / 제외 {len(excluded)} / 장소 {len(places)}(시드에 없는 장소 {sum(1 for k in places if k not in seeded)}) / Google 장소 {len(google_places)}"
       f" / 영업시간 {sum(1 for p in places.values() if p.get('opening_hours'))}, 메뉴 {sum(1 for p in places.values() if p.get('menus'))}")

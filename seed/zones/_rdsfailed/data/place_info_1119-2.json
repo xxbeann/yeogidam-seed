@@ -1,0 +1,146 @@
+[
+ {
+  "code": "DeyOKQeKQpw",
+  "order": 0,
+  "opening_hours": [
+   {
+    "dayOfWeek": "MONDAY",
+    "periods": [
+     {
+      "opensAt": "11:00",
+      "closesAt": "15:00"
+     },
+     {
+      "opensAt": "16:30",
+      "closesAt": "22:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "TUESDAY",
+    "periods": [
+     {
+      "opensAt": "11:00",
+      "closesAt": "15:00"
+     },
+     {
+      "opensAt": "16:30",
+      "closesAt": "22:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "WEDNESDAY",
+    "periods": [
+     {
+      "opensAt": "11:00",
+      "closesAt": "15:00"
+     },
+     {
+      "opensAt": "16:30",
+      "closesAt": "22:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "THURSDAY",
+    "periods": [
+     {
+      "opensAt": "11:00",
+      "closesAt": "15:00"
+     },
+     {
+      "opensAt": "16:30",
+      "closesAt": "22:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "FRIDAY",
+    "periods": [
+     {
+      "opensAt": "11:00",
+      "closesAt": "15:00"
+     },
+     {
+      "opensAt": "16:30",
+      "closesAt": "22:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "SATURDAY",
+    "periods": [
+     {
+      "opensAt": "11:00",
+      "closesAt": "15:00"
+     },
+     {
+      "opensAt": "16:30",
+      "closesAt": "22:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "SUNDAY",
+    "periods": [
+     {
+      "opensAt": "11:00",
+      "closesAt": "15:00"
+     },
+     {
+      "opensAt": "16:30",
+      "closesAt": "22:00"
+     }
+    ]
+   }
+  ],
+  "menus": [
+   {
+    "name": "삼치구이정식",
+    "price": null
+   },
+   {
+    "name": "갈치구이정식",
+    "price": null
+   },
+   {
+    "name": "제주산갈치구이",
+    "price": null
+   },
+   {
+    "name": "갈치",
+    "price": null
+   },
+   {
+    "name": "해물볶음우동",
+    "price": null
+   },
+   {
+    "name": "돌솥밥",
+    "price": null
+   },
+   {
+    "name": "가오리찜정식",
+    "price": null
+   },
+   {
+    "name": "가오리찜",
+    "price": null
+   },
+   {
+    "name": "갈치조림정식",
+    "price": null
+   },
+   {
+    "name": "제주산갈치조림정식",
+    "price": null
+   },
+   {
+    "name": "제주산갈치조림",
+    "price": null
+   }
+  ],
+  "reason": "카카오맵 상세(https://place.map.kakao.com/1424316265)에 기본 영업시간 칸 없이 이번 주 일정만 올라 있어 그대로 적었다(브레이크타임이 있어 하루 두 구간). 메뉴는 카카오맵에 글자로 등록된 열한 개(생선구이와 조림 정식 등, 가격은 카카오맵에 없어 null)를 그대로 적었고, 캡션의 「2000원 숙주추가」는 추가 토핑 값이라 메뉴로 보지 않았다. 출처는 카카오맵을 먼저 쓰고 카카오맵에 없는 칸만 캡션과 화면 값으로 채우는 순서를 따랐다(2026-11-09 정콩 결정)."
+ }
+]

@@ -66,3 +66,7 @@ reason_code 로는 not_on_kakao(카카오맵에 없음), closed(폐업이나 이
 - 다른 지점 3곳을 뺐다. 롯데호텔부산 도림(DRjkcdJkg4C)의 맞는 곳은 더그랜드롯데 서울 도림이고, 김천 오롯이(Ddin_vqE5VE)의 맞는 곳은 강릉 오롯이이며, 미쁘동 연남2호점(Degg1dYsQ0g)의 맞는 곳은 미쁘동 연남본점이다. 맞는 지점은 10/19 에 이미 더했다.
 
 장소는 254곳에서 249곳이 됐다. data-migration 이 사용자 확인을 받아 운영 RDS 에서 게시물의 장소 5, 공유 연결 2, 보관 2를 지웠고(다른 공유로 남긴 보관은 없었다), DedubjHk7Le 게시물과 공유 1건을 PLACE_NOT_EXTRACTED 실패로 바꿨다(2026-10-26 batch 9). data-migration 의 `10_build.sql` 이 removed_place_ids 를 빼므로 다음 보충 실행이 지운 행을 되살리지 않는다.
+
+## 해외 박물관 카페 모음 다시 찾기 (2026-11-19)
+
+정콩 지시(「구글 Places API 로 못 찾으면 웹에서 검색하든지 해서 찾아내」)로 DedubjHk7Le(운영 media 210)의 박물관 카페와 레스토랑 10곳을 구글 지도에서 찾아, `zones/_rdsfailed` 의 2026-11-19-2 회차에 Google 장소 10곳으로 붙였다. _userpartial 의 reel 은 10-26 기록이라 고치지 않았고, data-migration 의 `make_batch.py` 는 `_rdsfailed/seed_data.json` 만 읽는다.

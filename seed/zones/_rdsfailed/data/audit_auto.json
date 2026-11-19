@@ -7428,5 +7428,68 @@
     "lng": 128.429786657844
    }
   ]
+ },
+ {
+  "code": "DeyOKQeKQpw",
+  "order": 0,
+  "url": "https://www.instagram.com/p/DeyOKQeKQpw/",
+  "caption": "와 추가하면 큰일나는 곳 … \n광안리에도 뜸 ㄷㄷ\n\n육칼 하나만 주문해도 \n셀프바에서 계란 말이 , 제육, 잡채부터 \n쌈부터 비빔밥 재료까지 전부 무제한 이용가능하고 \n\n2000원 숙주추가하면 산더미로 나와요 😱\n\n육칼은 기본맛 매운맛있는데 \n매운맛은 불닭수준이라 ㅋㅋ\n해장 직빵 스트레스 쫙 풀려요 😆😆\n화덕에 구운 감자채정도 별미 !! 꼭 시켜드세요 🥹\n\n📌부산 수영구 광안해변로 249 3층\n\n#광안리맛집 #광안리핫플 #광안리데이트 #광안리밥집 #광안리여행",
+  "location_tag": {
+   "pk": "240455277",
+   "name": "부산광역시 광안리",
+   "lat": 37.558036180543,
+   "lng": 126.96098168372,
+   "address": null,
+   "city": null
+  },
+  "place": {
+   "name_as_written": "이름 없음(캡션 주소 「부산 수영구 광안해변로 249 3층」의 육칼 가게)",
+   "search_name": "고결담",
+   "address_raw": "부산 수영구 광안해변로 249 3층",
+   "hint": "부산 수영구 광안리",
+   "phone": null,
+   "from": "caption_address",
+   "confidence": "medium"
+  },
+  "proposed": {
+   "kakao_place_id": "1424316265",
+   "name": "고결담",
+   "category": "음식점 > 한식",
+   "road_address": "부산 수영구 광안해변로 249",
+   "address": "부산 수영구 민락동 178-13",
+   "latitude": 35.1551645274792,
+   "longitude": 129.121164676121,
+   "telephone": null,
+   "via": "api",
+   "name_match": true,
+   "dist_m": {
+    "caption_address": 0
+   }
+  },
+  "method": "address_exact",
+  "candidates": [
+   {
+    "kakao_place_id": "1424316265",
+    "name": "고결담",
+    "category": "음식점 > 한식",
+    "road_address": "부산 수영구 광안해변로 249",
+    "address": "부산 수영구 민락동 178-13",
+    "latitude": 35.1551645274792,
+    "longitude": 129.121164676121,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   }
+  ],
+  "anchors": [
+   {
+    "kind": "caption_address",
+    "lat": 35.1551646233162,
+    "lng": 129.121164349434
+   }
+  ]
  }
 ]

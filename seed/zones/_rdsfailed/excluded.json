@@ -36,15 +36,6 @@
   "why": "소개한 장소가 없음(미국 미니소의 핑구 굿즈 상품 소개(해외, 브랜드 상품 리뷰))"
  },
  {
-  "shortcode": "Ddw0rTXTQ6d",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 16508,
-  "group": "B_spring",
-  "round": "2026-10-26",
-  "why": "소개한 장소가 없음(일본 도쿄 맛집 소개(해외)이고 캡션에 상호가 없음)"
- },
- {
   "shortcode": "DbvCErjTIHn",
   "status": "FAILED",
   "failure_reason": "PLACE_NOT_EXTRACTED",
@@ -68,8 +59,8 @@
   "failure_reason": "PLACE_NOT_EXTRACTED",
   "rds_media_id": 16461,
   "group": "B_spring",
-  "round": "2026-10-26",
-  "why": "소개한 장소가 없음(일본 교토 온천 소개(해외)이고 캡션에 상호가 없음)"
+  "round": "2026-11-19-2",
+  "why": "소개한 장소가 없음(교토 온천 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음(캡션 「Comment “KYOTO” and we’ll send you our full Kyoto guide, with this onsen and the other places worth knowing.」), 가게 이름을 적지 않음)"
  },
  {
   "shortcode": "DdyV6RID_XW",
@@ -79,42 +70,6 @@
   "group": "A_export",
   "round": "2026-10-26",
   "why": "소개한 장소가 없음(숙소 이름이 게시물에 없음(댓글 DM 으로만 안내))"
- },
- {
-  "shortcode": "Dd8KUL1Td0p",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_EXTRACTED",
-  "rds_media_id": 167,
-  "group": "A_export",
-  "round": "2026-10-26",
-  "why": "소개한 장소가 없음(일본 게시물(해외)이고 캡션에 장소 정보가 없음)"
- },
- {
-  "shortcode": "Ded7wl3E_Cd",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_EXTRACTED",
-  "rds_media_id": 209,
-  "group": "A_export",
-  "round": "2026-10-26",
-  "why": "소개한 장소가 없음(오스트리아 비엔나 크리스마스 마켓 소개(해외, 기간 한정 행사))"
- },
- {
-  "shortcode": "DelH6osk22Z",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_EXTRACTED",
-  "rds_media_id": 227,
-  "group": "A_export",
-  "round": "2026-10-26",
-  "why": "소개한 장소가 없음(북유럽 겨울 여행지 8곳 모음(해외))"
- },
- {
-  "shortcode": "Debd8BIE-sJ",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_EXTRACTED",
-  "rds_media_id": 202,
-  "group": "A_export",
-  "round": "2026-10-26",
-  "why": "소개한 장소가 없음(해외 겨울 여행지 8곳 모음(해외))"
  },
  {
   "shortcode": "Dei6KKMGVJZ",
@@ -142,15 +97,6 @@
   "group": "A_export",
   "round": "2026-10-26",
   "why": "소개한 장소가 없음(천체 사진(블루 말머리 성운) 게시물이고 장소가 없음)"
- },
- {
-  "shortcode": "DdnlgszJ-1f",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_EXTRACTED",
-  "rds_media_id": 183,
-  "group": "A_export",
-  "round": "2026-10-26",
-  "why": "소개한 장소가 없음(일본 나가노 신사 축제 영상(해외, 기간 한정 행사))"
  },
  {
   "shortcode": "DcLi7ipyN4G",
@@ -297,24 +243,6 @@
   "why": "소개한 장소가 없음(숙소 정보를 DM 으로만 알려 주고, 캡션과 영상 어디에도 숙소 이름과 지역이 없음)"
  },
  {
-  "shortcode": "De8KKqtALfs",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 16748,
-  "group": "B_spring",
-  "round": "2026-11-03",
-  "why": "소개한 장소가 없음(일본 오사카 숙소(unito OSAKA Shinsaibashi West) 소개이고 해외 장소라서 뽑지 않음(위치 태그 Osaka, Japan, 계정 태그 unito_official 도 해외 숙소 계정))"
- },
- {
-  "shortcode": "Dee4VgjzanB",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 16749,
-  "group": "B_spring",
-  "round": "2026-11-03",
-  "why": "소개한 장소가 없음(일본 오사카 숙소(도톤보리 크리스탈 엑스, Doutonbori Crystal Exe) 소개이고 해외 장소라서 뽑지 않음(위치 태그 Osaka, Japan))"
- },
- {
   "shortcode": "DfBMugby4aX",
   "status": "FAILED",
   "failure_reason": "PLACE_NOT_EXTRACTED",
@@ -329,8 +257,8 @@
   "failure_reason": "PLACE_NOT_EXTRACTED",
   "rds_media_id": 16820,
   "group": "B_spring",
-  "round": "2026-11-05",
-  "why": "소개한 장소가 없음(대만 타이베이 시장 볶음밥 가게 소개이고 해외 장소라서 뽑지 않음(위치 태그 「台灣.台北市」, 캡션의 #대만여행과 타이베이 표기, 가게 이름과 위치는 팔로우하고 댓글에 「시장볶음밥」을 남기면 DM 으로만 알려 준다고 함))"
+  "round": "2026-11-19-2",
+  "why": "소개한 장소가 없음(타이베이 시장 볶음밥 가게 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음, 가게 이름을 적지 않음(캡션 「가게 위치가 궁금하시다면? 팔로우하고 댓글에 ‘시장볶음밥’ 남겨주세요!」, 중국어 캡션 「記得追蹤我，並在留言區留下「市場炒飯」，我就把店家資訊傳給你！」, 영상 끝 자막 「어딘지 궁금하시다면? 팔로우하고 댓글에 '시장볶음밥' 남겨주세요!」))"
  },
  {
   "shortcode": "DfAC5iKpw84",
@@ -338,17 +266,8 @@
   "failure_reason": "PLACE_NOT_EXTRACTED",
   "rds_media_id": 16822,
   "group": "B_spring",
-  "round": "2026-11-05",
-  "why": "소개한 장소가 없음(대만 타이베이 만두집(꿔티에와 비빔 우육면) 소개이고 해외 장소라서 뽑지 않음(위치 태그 「타이베이 시」, 캡션의 #대만여행과 대만달러 가격 표기, 가게 이름과 위치는 팔로우하고 댓글에 「만두꼭」을 남기면 DM 으로만 알려 준다고 함))"
- },
- {
-  "shortcode": "DfUJWZXo8Gv",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 16823,
-  "group": "B_spring",
-  "round": "2026-11-05",
-  "why": "소개한 장소가 없음(대만 타이베이 과일 치즈모찌 가게(菓酪格格御糬點心所) 소개이고 해외 장소라서 뽑지 않음(위치 태그 「대만, 타이베이」, 캡션 주소 「No. 213號, Minsheng W Rd, Datong District, Taipei City, 103」, 가격을 NT 로 표기))"
+  "round": "2026-11-19-2",
+  "why": "소개한 장소가 없음(타이베이 만두집(꿔티에와 비빔 우육면) 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음, 가게 이름을 적지 않음(캡션 「위치가 궁금하다면 팔로우 + ‘만두꼭’ 댓글 남겨주세요. DM으로 알려드릴게요!」, 중국어 캡션 「追蹤我＋留言「鍋貼」，就私訊告訴你！」, 영상 끝 자막도 같은 안내))"
  },
  {
   "shortcode": "DfTymHkoJor",
@@ -369,24 +288,6 @@
   "why": "소개한 장소가 없음(캡션은 「손도 못씻는데 왜 백만원일까」 한 줄과 「by Higgsfield」 표기, 해시태그 다섯 개(#softwareengineer #fyp #developerlife #programmingmemes #개발자)뿐이고, 영상은 「POV: 개발자가 고급 호텔을 안가는 이유」 자막 아래 헤드폰을 쓴 남자가 노출 콘크리트 세면대에서 천장에 매달린 물방울 모양 수전 밑에 손을 내밀거나 수전을 잡아 보는 장면이며, 간판, 상호, 워터마크, 주소가 없어 호텔 이름을 비롯한 장소 이름이 화면과 캡션 어디에도 없음)"
  },
  {
-  "shortcode": "DdT3SBAzrOP",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 16847,
-  "group": "B_spring",
-  "round": "2026-11-06",
-  "why": "소개한 장소가 없음(대만 신베이시 두부모찌 가게(寶桂的店 豆腐麻糬) 소개이고 해외 장소라서 뽑지 않음(캡션의 매장 표기 「寶桂的店 豆腐麻糬」, 캡션 주소 「No. 116號, Shenkeng St, Shenkeng District, New Taipei City」, 해시태그 #대만맛집 #대만여행 #대만야시장))"
- },
- {
-  "shortcode": "DZwsWjmRoki",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 16851,
-  "group": "B_spring",
-  "round": "2026-11-06",
-  "why": "소개한 장소가 없음(일본 후쿠오카 돼지 스테이크 카페(카페 하르모, Cafe&Dining ハルモ 天神今泉公園前店) 소개이고 해외 장소라서 뽑지 않음(위치 태그 「福岡市中央区今泉」, 캡션 주소 「Fukuoka, Chuo Ward, Imaizumi, 1-7-21」, 해시태그 #후쿠오카 #후쿠오카맛집 #일본여행))"
- },
- {
   "shortcode": "DfZXbXmHSDq",
   "status": "FAILED",
   "failure_reason": "PLACE_NOT_EXTRACTED",
@@ -394,15 +295,6 @@
   "group": "B_spring",
   "round": "2026-11-06-5",
   "why": "소개한 장소가 없음(개발자 취업 준비생에게 회사 기술 블로그를 근거로 다음 프로젝트를 제안하는 서비스(원티드 AI Championship 2026 TOP 20) 소개이고 가게나 장소 이름이 캡션과 슬라이드 어디에도 없음(캡션은 111개 회사 기술 블로그 조사와 필자 표기, 프로필 링크 안내, 해시태그 #SYDE #사이드프로젝트뿐이고 위치 태그와 계정 태그가 없으며, 슬라이드 10장은 표지, SYDE blog 글 「Refactor.me 1편」 화면 7장, 글쓴이 소개, @syde.kr 로고뿐이라 가게 간판, 상호, 주소가 나오지 않음))"
- },
- {
-  "shortcode": "DfUbmkKH1Cr",
-  "status": "FAILED",
-  "failure_reason": "PROCESSING_FAILED",
-  "rds_media_id": 16976,
-  "group": "B_spring",
-  "round": "2026-11-09",
-  "why": "소개한 장소가 없음(중국 칭다오 맛집 일곱 곳(자자후올드훠궈, 루위, 칭피 하이벤런자, 와이포지아, 바오스푸, 중산공원 북카페 등)과 숙소 배달 음식 소개이고 해외 장소라서 뽑지 않음(위치 태그 이름 「중국 칭다오」와 주소 칸 「중국」, 캡션 「이거 먹으려고 칭다오 또 갔다왔습니다」, 해시태그 「#칭다오 #칭다오여행 #칭다오맥주」, 슬라이드의 「칭다오맛집」 표지와 TSINGTAO 青島啤酒 병, 자막 「칭다오 본방차이」와 「중산공원에 위치한 북카페」))"
  },
  {
   "shortcode": "DfeMycBNcKf",
@@ -540,15 +432,6 @@
   "why": "소개한 장소가 없음(부산 장전동 에그타르트 가게 후기인데 가게 이름이 캡션과 사진 어디에도 없음(캡션은 「<장전동편>」과 에그타르트를 100개쯤 사 먹었다는 후기와 해시태그뿐이고, 사진 한 장에는 접시 위 에그타르트 두 개와 「부산 에그타르트 1위」, 「심지어 2천원임」 같은 후기 글자만 있으며 간판, 포장, 영수증, 위치 태그, 계정 태그가 없음))"
  },
  {
-  "shortcode": "DQguryCD31B",
-  "status": "FAILED",
-  "failure_reason": "PROCESSING_FAILED",
-  "rds_media_id": 17356,
-  "group": "B_spring",
-  "round": "2026-11-16",
-  "why": "소개한 장소가 없음(일본 야마가타 겨울 여행지 소개이고 해외 장소라서 뽑지 않음(캡션이 「한국인들은 잘 모른다는 일본 겨울 여행지」로 야마가타와 긴잔 온천을 소개하고 해시태그가 일본, 일본여행, 야마가타, 삿포로, 도쿄, 오사카이며, 위치 태그는 없고 계정 태그와 공동 작성자 japan_realtrip 은 여행 계정 이름이라 가게나 시설이 아님))"
- },
- {
   "shortcode": "DfCJSBAp8C_",
   "status": "FAILED",
   "failure_reason": "PLACE_NOT_EXTRACTED",
@@ -581,16 +464,16 @@
   "failure_reason": "PLACE_NOT_MATCHED",
   "rds_media_id": 17431,
   "group": "B_spring",
-  "round": "2026-11-19",
-  "why": "소개한 장소가 없음(일본에 사는 한국인이 요시노야에서 카쿠니를 먹는 영상이고 해외 장소라서 뽑지 않음(영상 자막 「일본사는 한국인들은 관광객이 야끼니꾸 스키야키 먹을때 요시노야에서 카쿠니 먹음」, 캡션 「이거 먹었으면 일본 마스터라 해도 무방」, 지점 이름과 위치 태그는 없음))"
+  "round": "2026-11-19-2",
+  "why": "소개한 장소가 없음(일본에 사는 한국인이 요시노야(吉野家)에서 카쿠니(厚切り豚角煮定食)를 먹는 영상인데, 캡션과 자막과 영상 어디에도 지점 이름, 간판, 창밖, 위치 태그가 없고 카쿠니 정식은 일본 전국 매장의 저녁 메뉴라서 지점을 정할 수 없음(ambiguous_branch))"
  },
  {
-  "shortcode": "De1p2z8T8zk",
+  "shortcode": "CtyKMj5Aksx",
   "status": "FAILED",
   "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 17464,
+  "rds_media_id": 17503,
   "group": "B_spring",
-  "round": "2026-11-19",
-  "why": "소개한 장소가 없음(일본 도쿄 메구로의 돈카츠 노포 톤키(とんかつ とんき, Tonki) 소개이고 해외 장소라서 뽑지 않음(위치 태그 「目黒 とんかつ とんき」, 캡션 「1939년 창업해 85년이 넘는 역사를 자랑하는 일본의 전설적인 돈카츠 노포」, 「도쿄 미식 여행의 필수 코스」, 캡션의 한국 노포 「명동돈가스」는 톤키가 모태라는 배경 설명이라 소개한 가게가 아님))"
+  "round": "2026-11-19-2",
+  "why": "카카오에서 장소를 확정하지 못함: 내사랑(none)"
  }
 ]
