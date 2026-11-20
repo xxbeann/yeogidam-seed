@@ -1,0 +1,895 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-20T22:03:41+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 49개에 앱이 붙인 장소 연결 135건 감사(2026-11-20 12:25:30 UTC 조회, media_places.id 37157~37292 가운데 data-migration 이 넣지 않은 연결, Google 장소 연결 20건 포함)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "items 의 map_provider 칸은 지금 붙은 장소의 지도다. 이번 11차의 Google 연결 20건(해외 17, 국내 보조 검색 3)은 모두 맞아서 바꿀 Google 연결이 없고, correct_google 과 overseas_only 도 비어 있다.",
+  "국내 보조 검색이 붙인 Google 장소 셋(앤드위치, 마쓰야키토리, 시노라)은 맞는 가게라 그대로 두었고, 카카오에 같은 가게 기록이 있는지는 link_review_20261120.json 의 그 줄 kakao_alt 에 적었다(data-migration 부탁)."
+ ],
+ "items": [
+  {
+   "link_id": 37159,
+   "wrong_place_id": 19497,
+   "shortcode": "DfTjGHOE98A",
+   "media_id": 17604,
+   "wrong_place_name": "통큰소한마리",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1339933747",
+    "name": "톺",
+    "address": "서울 용산구 후암동 435-40",
+    "road_address": "서울 용산구 소월로2나길 10",
+    "latitude": 37.5532783433331,
+    "longitude": 126.977199624351,
+    "category": "문화,예술 > 도서 > 서점",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1339933747",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸은 후암동 소월로2나길 10 의 서점 톺인데, 붙은 통큰소한마리는 동자동 한강대로104길 45 의 고깃집이라 다른 가게입니다. 카카오 검색 API 의 톺(1339933747, 서점, 소월로2나길 10, 영업 중)이 칸 주소와 같고 네이버도 같은 주소 지층의 서점 톺으로 적습니다. 영업시간은 카카오맵 값이고 메뉴는 카카오맵에 없습니다."
+  },
+  {
+   "link_id": 37187,
+   "wrong_place_id": 19519,
+   "shortcode": "DfRinZtyGZd",
+   "media_id": 17611,
+   "wrong_place_name": "한국통닭",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "77979279",
+    "name": "한국통닭 본점",
+    "address": "서울 종로구 숭인동 219",
+    "road_address": "서울 종로구 종로 370-1",
+    "latitude": 37.573647895835265,
+    "longitude": 127.01866116761394,
+    "category": "음식점 > 치킨",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "닭똥집",
+      "price": 5000
+     },
+     {
+      "name": "1마리",
+      "price": 5500
+     },
+     {
+      "name": "2마리",
+      "price": 10000
+     },
+     {
+      "name": "3마리",
+      "price": 14500
+     },
+     {
+      "name": "윙,봉(7개)",
+      "price": 7000
+     },
+     {
+      "name": "못난이감자",
+      "price": 5000
+     },
+     {
+      "name": "치즈볼(6개)",
+      "price": 6000
+     },
+     {
+      "name": "황도",
+      "price": 4000
+     },
+     {
+      "name": "먹태",
+      "price": 7000
+     },
+     {
+      "name": "양배추",
+      "price": 2000
+     },
+     {
+      "name": "파인샤베트",
+      "price": 7000
+     },
+     {
+      "name": "새우튀김(6개)",
+      "price": 5000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/77979279",
+     "menus": "https://place.map.kakao.com/77979279"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션과 영상 핀이 적은 종로 370-1 은 카카오 한국통닭 본점(77979279, 숭인동 219, 동묘앞역 근처, 영업 중)의 도로명과 같고, 붙은 한국통닭(종로 304, 창신동 498)은 약 700m 서쪽 동대문역 쪽의 다른 매장입니다. 네이버도 종로 370-1 을 한국통닭 숭인동본점으로 적고, 2026-08~10 네이버 블로그 여러 편이 이 본점의 통닭 한마리를 6,000원으로 적어 영상 자막과 맞습니다. 영상 배경으로는 두 매장을 가를 수 없고, 카카오맵 메뉴는 붙은 매장이 「통닭 3마리 16,000원」, 본점이 「3마리 14,500원」이지만 본점 값은 블로그의 6,000원보다 옛 값으로 보여 캡션 주소를 따랐습니다. 영업시간과 메뉴는 카카오맵 값입니다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DfTjGHOE98A",
+   "media_id": 17604,
+   "order": 14,
+   "name_in_post": "북눅 순라",
+   "place": {
+    "kakao_place_id": "277718700",
+    "name": "북눅 순라",
+    "address": "서울 종로구 인의동 20",
+    "road_address": "서울 종로구 창경궁로 124",
+    "latitude": 37.5735205078542,
+    "longitude": 126.997792586289,
+    "category": "음식점 > 카페 > 테마카페 > 북카페",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "06:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "06:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "06:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "06:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "06:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "06:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "06:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/277718700",
+     "menus": null
+    }
+   },
+   "seen": "slide_14.jpg 칸 「북눅 순라 | 서울 종로구 창경궁로 124」와 소파, 책 더미 사진",
+   "reason": "책방 14곳 목록(표지 「애정하는 책방 모음 14」)의 14번째 칸인데 앱이 붙이지 않았습니다. 카카오 검색 API 의 북눅 순라(277718700, 북카페, 창경궁로 124 인의동 20, 영업 중)가 칸 주소와 같고 네이버도 같은 주소 2층의 북카페로 적습니다. 같은 상호의 북눅 연남과 북눅 성수는 주소가 달라 고르지 않았습니다. 영업시간은 카카오맵 값(매일 06:00~24:00)이고 메뉴는 카카오맵에 없습니다."
+  },
+  {
+   "shortcode": "DfJCAICPLeV",
+   "media_id": 17648,
+   "order": 26,
+   "name_in_post": "산1",
+   "place": {
+    "kakao_place_id": "188863944",
+    "name": "산1",
+    "address": "서울 용산구 한강로3가 65-296",
+    "road_address": "서울 용산구 서빙고로 52-14",
+    "latitude": 37.52292012014462,
+    "longitude": 126.96956053852657,
+    "category": "음식점 > 카페",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/188863944",
+     "menus": null
+    }
+   },
+   "seen": "캡션 「26.📍산1 @… 서울 용산구 서빙고로 52-14 SAAN 1호점 (포디)」, 영상 45~47초 이름표 「26.산1」과 계정 「saanseoul」",
+   "reason": "혼카페 30곳 목록의 26번 칸인데 앱이 붙이지 않았습니다. 카카오 검색 API 에는 없고 카카오맵 웹에 산1(188863944, 카페, 서빙고로 52-14 한강로3가 65-296, 영업 중, 정보 갱신 2026-11-11)이 칸 주소와 같습니다. 같은 주소의 카카오 포디(68582100, 영업 중 표시)는 네이버 블로그(2026-10)가 「SAAN 1 (구 포디)」로 적은 옛 상호 기록이라, 이름이 칸과 같은 산1 을 골랐습니다. 좌표와 주소, 분류는 카카오맵 웹 상세 값이고, 영업시간은 카카오맵 값(매일 10:00~20:30), 메뉴는 카카오맵에 없습니다."
+  },
+  {
+   "shortcode": "Df9fwnoE4di",
+   "media_id": 17660,
+   "order": 6,
+   "name_in_post": "샵아모멘토 아카이브샵",
+   "place": {
+    "kakao_place_id": "1545091480",
+    "name": "샵아모멘토 아카이브",
+    "address": "서울 종로구 통인동 128-2",
+    "road_address": "서울 종로구 자하문로11길 12",
+    "latitude": 37.5797210955053,
+    "longitude": 126.970522357074,
+    "category": "가정,생활 > 패션",
+    "telephone": "070-4412-3020",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1545091480",
+     "menus": null
+    }
+   },
+   "seen": "slide_01.jpg 코스표 6번째 「샵아모멘토 아카이브샵」, slide_09.jpg 「6 샵아모멘토 아카이브샵 | 통인동, 서촌에 가면 꼭 들르는 최애 편집샵 중 하나. 브랜드 제품들을 합리적으로 구매할 수 있는 편집숍!」, slide_10.jpg 「빈손으로 나오기 참 어려운 곳..」",
+   "reason": "서촌 코스 8칸 가운데 6번째로 소개한 편집숍인데 앱이 붙이지 않았습니다. 카카오 검색 API 의 샵아모멘토 아카이브(1545091480, 패션, 자하문로11길 12 통인동 128-2, 영업 중)가 칸의 통인동과 맞고 네이버도 같은 주소를 「샵아모멘토 아카이브샵」으로 적습니다. 서촌의 아모멘토 서촌 플래그십 스토어(효자동 자하문로 70)와 율곡로점, 한남점은 이름과 동네가 달라 고르지 않았습니다. 영업시간은 카카오맵 기본 영업시간(월, 화 휴무, 수~일 12:00~20:00)이고 메뉴는 없습니다."
+  },
+  {
+   "shortcode": "Df9fwnoE4di",
+   "media_id": 17660,
+   "order": 8,
+   "name_in_post": "가을단풍길 효자로",
+   "place": null,
+   "seen": "slide_01.jpg 코스표 마지막 「가을단풍길 효자로」, slide_13.jpg 「8 가을단풍길 효자로 | 창성동, 이번 코스의 마지막은 가을 단풍길 산책으로. 요즘 서촌에 오는 이유 중 하나는 바로 이 풍경..」과 경복궁 서쪽 돌담, 은행나무 사진",
+   "reason": "코스표의 마지막 칸으로 소개한 경복궁 서쪽 돌담의 효자로 단풍길이지만, 카카오 검색 API 와 카카오맵 웹에 「효자로」 거리 장소가 없다. 근처 도보여행 명소 경복궁 돌담길(414985757)은 이름이 칸과 겹치지 않고, 1차 감사(2026-11-09, Dd-OOhgyNBn)에서 같은 「서촌 경복궁 효자로」 칸을 거리 자체를 가리키는 카카오 장소가 없다고 보고 비운 기준을 따라 붙이지 않는다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "Df9fwnoE4di",
+   "media_id": 17660,
+   "list_total": 8,
+   "list": [
+    {
+     "position": 1,
+     "name": "시노라 서촌점",
+     "link_id": 37287,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "수풀",
+     "link_id": 37288,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "mosi",
+     "link_id": 37289,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "안덕",
+     "link_id": 37290,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "고요말차",
+     "link_id": 37291,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "샵아모멘토 아카이브샵",
+     "link_id": null,
+     "add_kakao_id": "1545091480",
+     "note": "빠진 칸, 새로 붙임"
+    },
+    {
+     "position": 7,
+     "name": "itsyourshopvous",
+     "link_id": 37292,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "가을단풍길 효자로",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "거리 자체를 가리키는 카카오 장소가 없어 붙이지 않음(1차 감사 Dd-OOhgyNBn 의 「서촌 경복궁 효자로」 칸과 같은 기준)"
+    }
+   ]
+  },
+  {
+   "shortcode": "DfJCAICPLeV",
+   "media_id": 17648,
+   "list_total": 30,
+   "list": [
+    {
+     "position": 1,
+     "name": "녹음집",
+     "link_id": 37245,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "비온디앤",
+     "link_id": 37246,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "CBC",
+     "link_id": 37247,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "잠시",
+     "link_id": 37248,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "카멜커피 상도점",
+     "link_id": 37249,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "오드커피하우스",
+     "link_id": 37250,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "소낙",
+     "link_id": 37251,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "미드스트오브플로우",
+     "link_id": 37252,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "프로젝트파이",
+     "link_id": 37253,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "여기인가",
+     "link_id": 37254,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "카우치포테이토",
+     "link_id": 37255,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "이오프",
+     "link_id": 37256,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "파일드",
+     "link_id": 37257,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "탐석과사랑",
+     "link_id": 37258,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "포스톤즈 삼청점",
+     "link_id": 37259,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "오종종",
+     "link_id": 37260,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "엔엘커피",
+     "link_id": 37261,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "어제의나무",
+     "link_id": 37262,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "플래드카페",
+     "link_id": 37263,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "아히",
+     "link_id": 37264,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "우드코티지",
+     "link_id": 37265,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "괄호",
+     "link_id": 37266,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 23,
+     "name": "겸사서울",
+     "link_id": 37267,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "새시로",
+     "link_id": 37268,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 25,
+     "name": "기공",
+     "link_id": 37269,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 26,
+     "name": "산1",
+     "link_id": null,
+     "add_kakao_id": "188863944",
+     "note": "빠진 칸, 새로 붙임"
+    },
+    {
+     "position": 27,
+     "name": "비터솔트",
+     "link_id": 37270,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 28,
+     "name": "자키러브",
+     "link_id": 37271,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 29,
+     "name": "신성다방",
+     "link_id": 37272,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 30,
+     "name": "콘디스코",
+     "link_id": 37273,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DfTjGHOE98A",
+   "media_id": 17604,
+   "list_total": 14,
+   "list": [
+    {
+     "position": 1,
+     "name": "PDF SEOUL",
+     "link_id": 37158,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "톺",
+     "link_id": 37159,
+     "add_kakao_id": null,
+     "note": "지금 붙은 통큰소한마리를 톺(1339933747)으로 바꿈"
+    },
+    {
+     "position": 3,
+     "name": "책방시나브로",
+     "link_id": 37160,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "무수책방",
+     "link_id": 37161,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "그런의미에서",
+     "link_id": 37162,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "책방주의",
+     "link_id": 37163,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "브로콜리숲",
+     "link_id": 37164,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "차방책방",
+     "link_id": 37165,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "스토리지북앤필름 로터리점",
+     "link_id": 37166,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "리댁션",
+     "link_id": 37167,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "도탑다",
+     "link_id": 37168,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "새벽감성1집",
+     "link_id": 37169,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "단비책방",
+     "link_id": 37170,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "북눅 순라",
+     "link_id": null,
+     "add_kakao_id": "277718700",
+     "note": "빠진 칸, 새로 붙임"
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}

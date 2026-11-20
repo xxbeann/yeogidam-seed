@@ -1,0 +1,206 @@
+[
+ {
+  "code": "Df149a9otC4",
+  "order": 0,
+  "opening_hours": [
+   {
+    "dayOfWeek": "MONDAY",
+    "periods": [
+     {
+      "opensAt": "00:00",
+      "closesAt": "24:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "TUESDAY",
+    "periods": [
+     {
+      "opensAt": "00:00",
+      "closesAt": "24:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "WEDNESDAY",
+    "periods": [
+     {
+      "opensAt": "00:00",
+      "closesAt": "24:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "THURSDAY",
+    "periods": [
+     {
+      "opensAt": "00:00",
+      "closesAt": "24:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "FRIDAY",
+    "periods": [
+     {
+      "opensAt": "00:00",
+      "closesAt": "24:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "SATURDAY",
+    "periods": [
+     {
+      "opensAt": "00:00",
+      "closesAt": "24:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "SUNDAY",
+    "periods": [
+     {
+      "opensAt": "00:00",
+      "closesAt": "24:00"
+     }
+    ]
+   }
+  ],
+  "menus": [
+   {
+    "name": "활참복소금구이",
+    "price": 67000
+   },
+   {
+    "name": "복소금구이",
+    "price": 42000
+   },
+   {
+    "name": "복양념구이",
+    "price": 42000
+   },
+   {
+    "name": "복 탕수육",
+    "price": null
+   },
+   {
+    "name": "복지리",
+    "price": null
+   },
+   {
+    "name": "복이리구이",
+    "price": null
+   }
+  ],
+  "reason": "카카오맵 상세(https://place.map.kakao.com/504014341)에 영업시간과 메뉴가 없어서 두 칸 모두 캡션 값을 적었다. 영업시간은 캡션의 「영업시간 : 매일 24시간 영업」이라 요일마다 00:00~24:00 이고, 메뉴는 캡션 가격 칸의 활참복소금구이 67,000원, 복소금구이 42,000원, 복양념구이 42,000원과 본문에서 먹었다고 적은 복 탕수육, 복지리, 복이리구이(가격 없음, null)다."
+ },
+ {
+  "code": "Df6p5toPorN",
+  "order": 0,
+  "opening_hours": [
+   {
+    "dayOfWeek": "MONDAY",
+    "periods": [
+     {
+      "opensAt": "11:30",
+      "closesAt": "15:30"
+     },
+     {
+      "opensAt": "17:00",
+      "closesAt": "21:30"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "TUESDAY",
+    "periods": [
+     {
+      "opensAt": "11:30",
+      "closesAt": "15:30"
+     },
+     {
+      "opensAt": "17:00",
+      "closesAt": "21:30"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "WEDNESDAY",
+    "periods": [
+     {
+      "opensAt": "11:30",
+      "closesAt": "15:30"
+     },
+     {
+      "opensAt": "17:00",
+      "closesAt": "21:30"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "THURSDAY",
+    "periods": [
+     {
+      "opensAt": "11:30",
+      "closesAt": "15:30"
+     },
+     {
+      "opensAt": "17:00",
+      "closesAt": "21:30"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "FRIDAY",
+    "periods": [
+     {
+      "opensAt": "11:30",
+      "closesAt": "15:30"
+     },
+     {
+      "opensAt": "17:00",
+      "closesAt": "21:30"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "SATURDAY",
+    "periods": [
+     {
+      "opensAt": "11:30",
+      "closesAt": "15:30"
+     },
+     {
+      "opensAt": "17:00",
+      "closesAt": "21:30"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "SUNDAY",
+    "periods": [
+     {
+      "opensAt": "11:30",
+      "closesAt": "15:30"
+     },
+     {
+      "opensAt": "17:00",
+      "closesAt": "21:30"
+     }
+    ]
+   }
+  ],
+  "menus": [
+   {
+    "name": "2종 면모리 츠케멘",
+    "price": 14000
+   },
+   {
+    "name": "바지락꽂게라멘",
+    "price": 13000
+   }
+  ],
+  "reason": "영업시간은 카카오맵 상세(https://place.map.kakao.com/2121967651)에 기본 영업시간 칸 없이 이번 주 일정만 올라 있어 그대로 적었다(매일 11:30~21:30, 브레이크 15:30~17:00 이라 하루 두 구간, 캡션의 시간과 같음). 카카오맵에 글자로 등록된 메뉴가 없어서 메뉴는 캡션의 「2종 면모리 츠케멘 14,000원, 바지락꽂게라멘 13,000원」을 캡션 표기대로 적었다."
+ }
+]

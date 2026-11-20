@@ -674,6 +674,21 @@
    "note": "체인 매장이라 영상 속 가게 앞 간판과 옆 가게로 지점을 정했다.",
    "address_place": false,
    "thumbnail_file": "media/Df68Y0WO7FP/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJ5RskUQCNGGARaLKLzEGOYjI",
+   "name": "Ganzo Stamina Manten Ramen Suzuki Shinjuku Yoyogi",
+   "local_name": "元祖スタミナ満点らーめんすず鬼 新宿代々木店",
+   "country_code": "JP",
+   "address": "일본 〒151-0051 Tokyo, Shibuya, Sendagaya, 5 Chome−29−7 ドルミ御苑 保谷ビル103号室",
+   "latitude": 35.6851374,
+   "longitude": 139.7038882,
+   "category": "일본라면 전문식당",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-20 본 세션 확인)",
+   "note": "캡션이 지점 이름까지 적어서 같은 이름의 구글 지도 가게를 골랐다.",
+   "address_place": false,
+   "thumbnail_file": "media/DftoKXmFDBd/slide_00.jpg"
   }
  ],
  "seed_user_id": null,
@@ -31833,6 +31848,224 @@
      "price": null
     }
    ]
+  },
+  {
+   "kakao_place_id": "504014341",
+   "name": "대우복집",
+   "category": "음식점",
+   "road_address": "서울 강남구 도산대로 233",
+   "address": "서울 강남구 신사동 629-31",
+   "latitude": 37.52146719763831,
+   "longitude": 127.03234384585728,
+   "telephone": null,
+   "source_address": "서울 강남구 도산대로 233",
+   "thumbnail_file": "media/Df149a9otC4/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "활참복소금구이",
+     "price": 67000
+    },
+    {
+     "name": "복소금구이",
+     "price": 42000
+    },
+    {
+     "name": "복양념구이",
+     "price": 42000
+    },
+    {
+     "name": "복 탕수육",
+     "price": null
+    },
+    {
+     "name": "복지리",
+     "price": null
+    },
+    {
+     "name": "복이리구이",
+     "price": null
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "2121967651",
+   "name": "마코토",
+   "category": "음식점 > 일식 > 일본식라면",
+   "road_address": "대구 수성구 동원로 6",
+   "address": "대구 수성구 만촌동 1036-1",
+   "latitude": 35.8594492101418,
+   "longitude": 128.640525964643,
+   "telephone": null,
+   "source_address": "대구 수성구 만촌동 1036-1",
+   "thumbnail_file": "media/Df6p5toPorN/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:30"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "2종 면모리 츠케멘",
+     "price": 14000
+    },
+    {
+     "name": "바지락꽂게라멘",
+     "price": 13000
+    }
+   ]
   }
  ],
  "reels": [
@@ -33520,6 +33753,58 @@
    "rds_media_id": 17601,
    "group": "B_spring",
    "round": "2026-11-19-3"
+  },
+  {
+   "shortcode": "Df149a9otC4",
+   "canonical_url": "https://www.instagram.com/reel/Df149a9otC4/",
+   "author_username": "mat_thagoras",
+   "description": "‘꿈틀꿈틀 활복어 숯불구이’\n\n[신사동 대우복집]\n\n따끈따끈한 신상맛집입니다. 금돼지식당과 뜨락이 속해있는 서울미트클럽에서 오픈한 가게인데요. 총 3층 규모에 수많은 룸까지 구비한 매머드급 복어 전문점입니다. \n\n그동안 여러곳에서 복구이를 많이 먹어봤지만 살이 꿈틀대는 활참복 구이는 이곳에서 처음먹어봤는데요.  직원분들이 강력한 참숯위에서 정성스럽게 구워주십니다. \n\n다른곳과 다르게 복어 한마리에서 나오는 여러부위의 다양한 식감을 즐겨볼수가 있고 구이는 기본 소스에 찍어먹어도 맛있지만 매콤한 콩나물 무침과 함께 먹으니 밸런스가 아주 좋았습니다. \n\n양념구이도 다른결로 매콤하고 맛있었어요. 복 탕수육은 세상 바삭하게 튀겨내었는데 새콤달콤한 소스랑 잘 어울렸습니다. 복지리는 맑은탕과 김치가 들어간 탕이 있는데 둘다 각자의 매력이 있었구요. 미나리와 콩나물을 곁들여 나오는 소스에 찍어먹고 시원한 국물을 즐겨주다 식초를 넣어 변주를 주는 느낌으로 드시면 훌륭합니다. \n\n복이리구이도 상당히 고급지게 등장하는데요. 다시마 위에 어느정도 익혀나오는데 이리 자체의 실키함에 다시마의 감칠맛이 어우러져 좋았습니다. 그리고 수정과로 마무리. 담백한 요리를 좋아하시는 분들이 프라이빗하게 플랙스하기 딱 좋은곳인듯 합니다.\n\n• 상호 : 신사동 대우복집 (Daewoo Bokjip) @daewoofugu \n• 주소 : 서울 강남구 도산대로 233, 1·2·3층\n• 전화번호 : 02-515-2987\n• 영업시간 : 매일 24시간 영업\n• 가격 : 활참복소금구이 67,000원 / 복소금구이 42,000원 / 복양념구이 42,000원\n• 주차 : 매장앞 발렛파킹\n• 예약 : 매장 전화 문의\n_\n[Sinsa-dong Daewoo Bokjip]\n\nA newly opened premium fugu restaurant by Seoul Meat Club, the group behind Geumdwaeji Sikdang and Tteurak. Spanning three floors with numerous private dining rooms, it offers an elevated pufferfish dining experience.\n\nThe highlight is the Live Tiger Pufferfish Grill, expertly grilled over charcoal. Different cuts offer unique textures, especially when paired with spicy seasoned bean sprouts.\n\nThe spicy grilled fugu and crispy sweet & sour fugu are equally impressive. Two styles of fugu soup, clear and kimchi-based, deliver clean, refreshing flavors.\n\nAnother standout is the Grilled Fugu Milt, gently cooked over kombu, combining a silky texture with deep umami.\n\nAn excellent destination for those who appreciate delicate flavors, premium ingredients, and an exclusive private dining experience.\n\n• Name: Daewoo Bokjip (Sinsa-dong) @daewoofugu \n• Address: 233 Dosan-daero, Gangnam-gu, Seoul, 1F–3F\n• Phone: +82-2-515-2987\n• Hours: Open 24 hours daily\n• Price: Live Tiger Pufferfish Salt Grill ₩67,000 / Salt-Grilled Pufferfish ₩42,000 / Spicy Marinated Grilled Pufferfish ₩42,000\n• Parking: Valet parking available in front of the restaurant\n• Reservations: By phone\n_\n#대우복집\n#복어맛집\n#신사동맛집\n#맛타고라스복어\n#맛타고라스신사동",
+   "thumbnail_file": "media/Df149a9otC4/cover.jpg",
+   "kakao_place_ids": [
+    "504014341"
+   ],
+   "taken_at": 1794917357,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17628,
+   "group": "B_spring",
+   "round": "2026-11-20"
+  },
+  {
+   "shortcode": "DftoKXmFDBd",
+   "canonical_url": "https://www.instagram.com/p/DftoKXmFDBd/",
+   "author_username": "kota_log_ramen",
+   "description": "@kota_log_ramen ←その他の投稿はこちら！！\n\n◯店名 【元祖スタミナ満点らーめん すず鬼 新宿代々木店】\n◯評価\n食べログ3.34（2026年11月時点）\n\n今回訪れたのは、私が愛してやまないスタミナラーメン界の重鎮「元祖スタミナ満点らーめん すず鬼」の直営店、「元祖スタミナ満点らーめん すず鬼 新宿代々木店」。\n\nこれまで本店でも食べずにいた「辛いスタ満」。今回、ついに挑戦する覚悟が決まり、訪問しました。\n\n新宿代々木店では、混雑時はAirウェイトで整理券を発行できます。朝は9時30分、夜は17時から発行可能です。複数人分をまとめて発行することも可能ですが、その場で食券を購入するため、事前に注文内容を決めておき、同行者と共有しておく必要があります。\n\nこの日は先頭で整理券を発行でき、10時30分に戻ってくるよう案内されました。\n\nこの日は戻り時間まで1時間ほど余裕があったため、近くの「フレッシュネスバーガー」で時間を潰しました。代々木方面へ少し歩けば数分で到着するので、待ち時間の過ごし方としておすすめです。\n　\n10時30分前に店前へ戻り、食券を提出。10時40分頃にオープンし、そのまま席へ案内されました。\n\n※辛いスタ満は、食券提出時に「普通」か「辛さ控えめ」のどちらにするか聞かれます。今回は初めてだったので、「辛さ控えめ」でお願いしました。\n\n・注文したもの\n◯辛いスタ満セット 1,320円\n◯まさお 70円\n※食券制です。\n※まさおはうずらのたまごです。\n※セットにはライスと生卵がつきます。\n※ラーメン以外の写真撮影禁止。（券売機はok）\n※動画撮影、ながらスマホ禁止。\n\nスタイリッシュな店内はL字型のカウンター12席。紙エプロンも用意されています。\n\n提供前になると、「◯番さん、トッピングどうしますか？」という感じで無料トッピングを聞かれるので、着席した際に自分の席の番号を確認しておくと良いでしょう。\n\n無料トッピングは、ニンニク、ショウガ、背脂の3種類。\n\n今回は「全部」でお願いしました。\n\n辛いスタ満は席についてから約を5分ほどで提供されました。\n\n赤みを帯びたスープにはラー油のような赤い油が浮かび、極太麺、肉野菜炒め、ニンニク、ニラ、生姜、ウズラの卵などが豪快に盛り付けられた一杯。\n\nスプーンの配置や色味のトーンまでもが「鬼」を連想させ、視覚と嗅覚から本能的に食欲に働きかけてくる圧巻のビジュアル。\n\nとりあえず一口……\n\nうまい！！\n\nスープのアタックは強め。\n\nじっくり炒めた豚バラ、玉ねぎ、ニラに、濃いめの醤油ダレが合わさり、豚の旨味がしっかりと溶け出しています。\n\nそこに唐辛子やラー油の辛味が加わり、ピリッとした刺激が味わいにアクセントをプラス。辛さの奥には醤油のコクと豚の旨味がしっかりと感じられます。\n\nさらに、ニンニク、ショウガ、背脂が加わることで、旨味の暴力に打ちのめされるような味わい。\n\n辛さと旨味が一体となって、一口目からガツンと押し寄せてくるインパクト抜群のスープです。\n\n麺には、ラーメン二郎でも使用される「オーション」と呼ばれる小麦を使った自家製の極太麺を採用。\n\n弾力があり、絶妙なワシワシ感のある麺に、先ほどの中毒性の高いスープがしっかりと絡み、唯一無二の味わいに仕上がっています。\n\n具材は、醤油ダレがしっかり染み込んだ拍子切りの豚バラ、ざく切りでジューシーな玉ねぎ、ニラ。\n\nさらにその上には、無料トッピングのにんにく、生姜、たっぷりの背脂がドンとのります。\n\n一口ごとに旨味が押し寄せ、箸が止まらなくなるような中毒性。これはもう、味覚が歓喜するレベルです。\n\nセットには生卵とライスも付いてきます。\n濃いめの味付けの具材やスープとライスの相性は言わずもがな。特に辛いスタ満は、生卵を絡めることで辛味がまろやかになり、食べ進めるうえでも良い箸休めに。辛さを和らげてくれる生卵の存在が、なんともありがたいです。\n\n今回は控えめの辛さでも問題なく楽しめたので、次回は遠慮なく、控えない辛いスタ満に挑戦したいと思います。\n\n今回も美味しくいただきました。\nごちそうさまでした！\n\n【店舗情報】 \n店名： 元祖スタミナ満点らーめん すず鬼 新宿代々木店\n所在地： 東京都渋谷区千駄ヶ谷5-29-7 ドルミ御苑保谷ビル 103\n最寄り駅： \n代々木駅から徒歩約5分\n新宿三丁目駅E8出口から徒歩約7分\n営業時間： 火・水・木・金・土・日\n11:00 - 15:00 / 18:00 - 22:00\n定休日：月曜日、その他不定休\n\n最後まで見て頂きありがとうございます！ \n\nワインソムリエがラーメン中心に都内のグルメ情報を発信しています！ \n\n気になったら @kota_log_ramen （こたろぐ）をフォローしてくださいね！",
+   "thumbnail_file": "media/DftoKXmFDBd/slide_00.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJ5RskUQCNGGARaLKLzEGOYjI"
+   ],
+   "taken_at": 1794639881,
+   "media_type": 8,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17643,
+   "group": "B_spring",
+   "round": "2026-11-20"
+  },
+  {
+   "shortcode": "Df6p5toPorN",
+   "canonical_url": "https://www.instagram.com/reel/Df6p5toPorN/",
+   "author_username": "daegu_brother",
+   "description": "스프에 면을 찍어 먹는 라멘인\n’츠케멘‘으로 대구 1짱 먹은 곳인데\n이번에 처음 먹어보는 조합의\n신메뉴가 나왔다!\n자가제면한 2가지 면을 함께\n스프에 찍어 먹는데\n특히 메밀면이 스프와 같이\n정말 고소하게 들어온다.\n또 한국인 입맛과 일본 라멘의\n중첩되는 구간을 잘 찾은듯한\n’꽂게 바지락 라멘‘까지\n이번 신메뉴들 정말 맛있으니까\n한번 경험해 보세요!\n\n<식사권 이벤트>\n🎊이벤트 참여방법 : 영상 좋아요+@친구태그\n🎊이벤트 기간 : 11월 19일 ~ 11월 28일\n🎊당첨자발표 : 대구형제 스토리+당첨자 DM\n🎊이벤트 내용 : 3만원 식사권 4팀\n\n📌상호명 : 마코토 범어직영점\n📌위치 : 대구 수성구 만촌동 1036-1\n📌메뉴 : 2종 면모리 츠케멘 14,000원, 바지락꽂게라멘 13,000원(10그릇 한정)\n📌영업시간: 11시 30분 ~ 21시 30분(브레이크o_\n\n대구 경상도 맛집 소개해드립니다.\n팔로우 하시고 맛집 소개 받으세요:)\n\n#라멘 #대구라멘맛집 #대구맛집추천 #츠케멘 #수성구맛집",
+   "thumbnail_file": "media/Df6p5toPorN/cover.jpg",
+   "kakao_place_ids": [
+    "2121967651"
+   ],
+   "taken_at": 1795077042,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17651,
+   "group": "B_spring",
+   "round": "2026-11-20"
   }
  ]
 }

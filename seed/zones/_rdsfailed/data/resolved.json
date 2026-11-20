@@ -35902,5 +35902,233 @@
    "auto": false,
    "candidates": []
   }
+ ],
+ "Df149a9otC4": [
+  {
+   "order": 0,
+   "name_as_written": "신사동 대우복집",
+   "search_name": "신사동 대우복집",
+   "address_raw": "서울 강남구 도산대로 233",
+   "hint": "서울 강남구 신사동",
+   "phone": "02-515-2987",
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5214679191771,
+     "lng": 127.03234113124
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "강남구"
+   ],
+   "region_soft": [
+    "도산대로",
+    "신사동"
+   ],
+   "picked": {
+    "kakao_place_id": "504014341",
+    "name": "대우복집",
+    "category": "음식점",
+    "road_address": "서울 강남구 도산대로 233",
+    "address": "신사동 629-31",
+    "latitude": 37.52146719763831,
+    "longitude": 127.03234384585728,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "504014341",
+     "name": "대우복집",
+     "category": "음식점",
+     "road_address": "서울 강남구 도산대로 233",
+     "address": "신사동 629-31",
+     "latitude": 37.52146719763831,
+     "longitude": 127.03234384585728,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
+ ],
+ "Df6p5toPorN": [
+  {
+   "order": 0,
+   "name_as_written": "마코토 범어직영점",
+   "search_name": "마코토 범어직영점",
+   "address_raw": "대구 수성구 만촌동 1036-1",
+   "hint": "대구 수성구 만촌동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.8594520388873,
+     "lng": 128.640576169554
+    }
+   ],
+   "region_strong": [
+    "대구",
+    "수성구"
+   ],
+   "region_soft": [
+    "만촌동"
+   ],
+   "picked": {
+    "kakao_place_id": "2121967651",
+    "name": "마코토",
+    "category": "음식점 > 일식 > 일본식라면",
+    "road_address": "대구 수성구 동원로 6",
+    "address": "대구 수성구 만촌동 1036-1",
+    "latitude": 35.8594492101418,
+    "longitude": 128.640525964643,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 5
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "2121967651",
+     "name": "마코토",
+     "category": "음식점 > 일식 > 일본식라면",
+     "road_address": "대구 수성구 동원로 6",
+     "address": "대구 수성구 만촌동 1036-1",
+     "latitude": 35.8594492101418,
+     "longitude": 128.640525964643,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5
+     }
+    },
+    {
+     "kakao_place_id": "140108348",
+     "name": "마코토",
+     "category": "음식점 > 일식 > 일본식라면",
+     "road_address": "대구 중구 동성로2길 18-6",
+     "address": "대구 중구 봉산동 21-1",
+     "latitude": 35.86657181925743,
+     "longitude": 128.5966581282189,
+     "telephone": "010-5890-6323",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4036
+     }
+    },
+    {
+     "kakao_place_id": "1763958710",
+     "name": "마코토",
+     "category": "음식점 > 일식 > 일본식라면",
+     "road_address": "부산 부산진구 서전로68번길 78",
+     "address": "부산 부산진구 전포동 340-38",
+     "latitude": 35.15427696536738,
+     "longitude": 129.0671164756312,
+     "telephone": "010-4191-3852",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 87402
+     }
+    },
+    {
+     "kakao_place_id": "14535331",
+     "name": "마코토 청담점",
+     "category": "음식점 > 술집 > 일본식주점",
+     "road_address": "서울 강남구 압구정로80길 37",
+     "address": "서울 강남구 청담동 92-18",
+     "latitude": 37.5243612084358,
+     "longitude": 127.043585332039,
+     "telephone": "02-546-9218",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 233547
+     }
+    },
+    {
+     "kakao_place_id": "27561917",
+     "name": "마코토라멘",
+     "category": "음식점 > 일식 > 일본식라면",
+     "road_address": "강원특별자치도 춘천시 퇴계로105번길 7",
+     "address": "강원특별자치도 춘천시 퇴계동 1082",
+     "latitude": 37.86222141268898,
+     "longitude": 127.73229660547437,
+     "telephone": "033-261-7819",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 236901
+     }
+    },
+    {
+     "kakao_place_id": "2011219962",
+     "name": "마코토",
+     "category": "음식점 > 일식",
+     "road_address": "서울 마포구 와우산로21길 12-3",
+     "address": "서울 마포구 서교동 358-89",
+     "latitude": 37.5525851778508,
+     "longitude": 126.923126546744,
+     "telephone": "02-336-8310",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 242653
+     }
+    },
+    {
+     "kakao_place_id": "11922680",
+     "name": "마코토",
+     "category": "가정,생활 > 패션 > 의류판매 > 남성의류,양복",
+     "road_address": "서울 양천구 목동중앙북로22길 7",
+     "address": "서울 양천구 목동 521-19",
+     "latitude": 37.5460226902407,
+     "longitude": 126.876787859989,
+     "telephone": "070-7699-7747",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 244725
+     }
+    },
+    {
+     "kakao_place_id": "668488697",
+     "name": "모로미 둔산점",
+     "category": "음식점 > 술집 > 일본식주점 > 모로미",
+     "road_address": "대전 서구 둔산남로 104",
+     "address": "대전 서구 탄방동 725",
+     "latitude": 36.34875469784162,
+     "longitude": 127.38897130471031,
+     "telephone": "042-482-8310",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 124914
+     }
+    }
+   ]
+  }
  ]
 }

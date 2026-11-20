@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (79개)
+# 운영 RDS 에 실패로 남은 게시물 (80개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -12,8 +12,8 @@
 | 장소 이름을 적지 않음 | 10 |
 | 상품 소개 | 10 |
 | 폐업 | 8 |
+| 레시피와 집밥 | 5 |
 | 카카오에 없음 | 5 |
-| 레시피와 집밥 | 4 |
 | 기간 한정 행사 | 3 |
 | 지점을 정할 수 없음 | 2 |
 | 지워진 게시물 | 1 |
@@ -24,6 +24,7 @@
 
 | media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |
 |---|---|---|---|---|---|
+| 17659 | [Df9JCSTMu42](https://www.instagram.com/p/Df9JCSTMu42/) | PLACE_NOT_EXTRACTED | 레시피와 집밥 | 쫀득한 소금 카라멜 만들기 레시피 글이라 소개한 장소가 없음(캡션이 「쫀득한 소금 카라멜 만들기」와 사각틀 1개 분량의 [재료] 목록, [만들기] 일곱 단계, 초콜릿 코팅 방법만 적고 가게 이름과 주소가 없으며, 해시태그는 #베이킹 #baking #레시피 이고, 위치 태그와 계정 태그가 없고, 영상의 표지와 프레임 18장에는 주방에서 카라멜을 끓이고 굳혀 자르는 장면과 만드는 과정 자막(「연말에 선물하기 좋은 베이킹이요?」, 「전 이 카라멜 추천드려요」 등)뿐이라 가게 이름, 간판, 주소가 보이지 않음) | _rdsfailed 11-20 |
 | 17603 | [Dei5MbUghP-](https://www.instagram.com/p/Dei5MbUghP-/) | PLACE_NOT_MATCHED | 카카오에 없음 | 초목소옥: 카카오에 없음 | _rdsfailed 11-19-3 |
 | 17503 | [CtyKMj5Aksx](https://www.instagram.com/p/CtyKMj5Aksx/) | PLACE_NOT_MATCHED | 폐업 | 내사랑: 폐업 | _rdsfailed 11-19-2 |
 | 17431 | [DfuFN0WzeB9](https://www.instagram.com/p/DfuFN0WzeB9/) | PLACE_NOT_MATCHED | 지점을 정할 수 없음 | 일본에 사는 한국인이 요시노야(吉野家)에서 카쿠니(厚切り豚角煮定食)를 먹는 영상인데, 캡션과 자막과 영상 어디에도 지점 이름, 간판, 창밖, 위치 태그가 없고 카쿠니 정식은 일본 전국 매장의 저녁 메뉴라서 지점을 정할 수 없음(ambiguous_branch) | _rdsfailed 11-19-2 |
@@ -106,7 +107,7 @@
 
 ## 새로 생긴 실패만 보기
 
-2026-11-19 11:43:05.647930 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
+2026-11-20 12:18:19.803494 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
 줄이 나오면 먼저 위 표에 있는 게시물인지 본다. 이미 본 실패 게시물을 다른 회원이 다시 공유한 경우에도 나오기 때문이다. 새 게시물을 보고 나면 `zones/_review/failed_posts_checked.json` 의 checked_until 을 결과에서 가장 늦은 공유 시각으로 바꾸고 문서를 다시 만든다.
 
 ```sql
@@ -116,7 +117,7 @@ FROM media m
 JOIN shared_media sm ON sm.media_id = m.id
 WHERE m.extraction_status = 'FAILED'
 GROUP BY m.id
-HAVING MAX(sm.created_at) > '2026-11-19 11:43:05.647930'
+HAVING MAX(sm.created_at) > '2026-11-20 12:18:19.803494'
 ORDER BY last_shared_at DESC;
 ```
 

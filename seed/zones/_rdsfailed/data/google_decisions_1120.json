@@ -1,0 +1,30 @@
+[
+ {
+  "code": "DftoKXmFDBd",
+  "media_id": 17643,
+  "round": "2026-11-20",
+  "decision": "attach",
+  "reason": "도쿄 라멘 가게 「元祖スタミナ満点らーめん すず鬼 新宿代々木店」의 매운 스타만(辛いスタ満)을 먹은 후기다. 캡션이 가게 이름을 지점까지 적었고(◯店名 【元祖スタミナ満点らーめん すず鬼 新宿代々木店】), 위치 태그도 시부야구라서 구글 지도의 같은 이름 가게(千駄ヶ谷5-29-7, 시부야구)를 붙임.",
+  "places": [
+   {
+    "order": 1,
+    "name_in_post": "元祖スタミナ満点らーめん すず鬼 新宿代々木店",
+    "google_place_id": "ChIJ5RskUQCNGGARaLKLzEGOYjI",
+    "name": "Ganzo Stamina Manten Ramen Suzuki Shinjuku Yoyogi",
+    "local_name": "元祖スタミナ満点らーめんすず鬼 新宿代々木店",
+    "country_code": "JP",
+    "address": "일본 〒151-0051 Tokyo, Shibuya, Sendagaya, 5 Chome−29−7 ドルミ御苑 保谷ビル103号室",
+    "latitude": 35.6851374,
+    "longitude": 139.7038882,
+    "category": "일본라면 전문식당",
+    "existing_place_id": null,
+    "address_place": false,
+    "source": "구글 지도 장소 화면(2026-11-20 본 세션 확인)",
+    "note": "캡션이 지점 이름까지 적어서 같은 이름의 구글 지도 가게를 골랐다.",
+    "google_name": "Ganzo Stamina Manten Ramen Suzuki Shinjuku Yoyogi",
+    "evidence": "구글 지도에서 「元祖スタミナ満点らーめん すず鬼 新宿代々木店」을 찾으면 이 가게 한 곳이 바로 열리고(평점 4.4, 리뷰 115, 일본라면 전문식당), 장소 화면의 현지 이름이 캡션 표기와 같다. 장소 화면 주소의 기능 ID 0x60188d0051241be5:0x32628e41cc8bb268 을 Places API 장소 ID 꼴로 바꿨다."
+   }
+  ],
+  "dropped": []
+ }
+]
