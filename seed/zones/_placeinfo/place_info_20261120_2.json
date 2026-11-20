@@ -1,0 +1,38 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-20T23:00:57+09:00",
+ "scope": "운영 places 중 11차(place_info_20261120.json, id 19599 까지) 뒤의 KAKAO 장소로, 지우지 않은 추출 성공 공유가 붙어 있고 영업시간이나 메뉴가 NULL 인 곳(data-migration 2026-11-20 13:47 UTC 내보내기, 4곳). 앱이 만든 19600 타다이마, 19608 풍년숯불갈비, 19609 빼레, 19610 산노이고 네 곳 모두 두 칸이 비었다. 11-20 첫 번째 배치 작업에서 data-migration 이 넣은 장소(19601, 19603~19607)와 Google 장소 19602 는 대상에서 빠졌다. 연결 감사 12차에서 잘못 붙었다고 본 연결에만 이어진 장소는 places 에서 빼서 excludedPlaces 에 적었다.",
+ "method": "11차(place_info_20261120.json)와 같은 방법이다. 열마다 카카오맵 상세 값을 먼저 쓰고 카카오맵에 없는 칸만 연결 게시물 캡션 값으로 채웠다(2026-11-09 정콩 결정). 카카오맵 상세는 4곳의 장소 화면 JSON 을 2초 간격으로 한 번씩 받아 페어 스킬 yeogidam-place-details 1~3번 규칙과 메뉴판 자리 항목, 안내 문장 거르기로 읽었고(seed scripts/kakaomap_place_info.py), 연결 게시물 캡션 가운데 빼레 글이 영업시간과 메뉴 하나를 적었지만 카카오맵에 같은 칸 값이 있어서 캡션 값은 쓰이지 않았다(본 세션 확인).",
+ "rules": [
+  "evidence 에는 열마다 카카오맵 상세 주소나 게시물 shortcode 를 적었다.",
+  "카카오에 장소가 없거나(404) 장소 화면이 아닌 곳(지하철역), 임시 휴업 같은 안내가 붙은 곳은 그 열을 캡션으로도 채우지 않았다.",
+  "opening_hours_text 와 evidence 는 기록용이고, 운영에는 opening_hours 와 menus 가 NULL 일 때만 넣는다.",
+  "excludedPlaces 는 연결 감사 12차(zones/_linkaudit/wrong_links_20261120-2.json)에서 바꾸는 연결에만 이어진 장소라 운영에 넣지 않는다.",
+  "data-migration 이 openingHoursMissing 이나 menusMissing 을 false 로 준 칸은 운영에 값이 있어서 카카오맵 값이 있어도 null 로 둔다(이번 4곳은 모두 두 칸이 true 다)."
+ ],
+ "counts": {
+  "places": 3,
+  "opening_hours": 3,
+  "opening_hours_from_kakao": 3,
+  "opening_hours_from_caption": 0,
+  "menus": 3,
+  "menus_from_kakao": 3,
+  "menus_from_caption": 0,
+  "either": 3,
+  "opening_hours_text_only": 0,
+  "excluded": 1
+ },
+ "excludedPlaces": [
+  {
+   "placeId": 19600,
+   "kakaoPlaceId": "964670258",
+   "name": "타다이마",
+   "reason": "게시물 Dfmb_ajPvjy 에 붙은 연결(37293)을 연결 감사 12차에서 공덕동 타다이마로 바꾸므로, 이 연결에만 이어진 강서구 타다이마는 넣지 않는다."
+  }
+ ],
+ "places": [
+  {"placeId": 19608, "kakaoPlaceId": "208427050", "opening_hours": [{"dayOfWeek": "MONDAY", "periods": [{"opensAt": "10:30", "closesAt": "14:30"}, {"opensAt": "16:30", "closesAt": "22:00"}]}, {"dayOfWeek": "TUESDAY", "periods": [{"opensAt": "10:30", "closesAt": "14:30"}, {"opensAt": "16:30", "closesAt": "22:00"}]}, {"dayOfWeek": "WEDNESDAY", "periods": [{"opensAt": "10:30", "closesAt": "14:30"}, {"opensAt": "16:30", "closesAt": "22:00"}]}, {"dayOfWeek": "THURSDAY", "periods": [{"opensAt": "10:30", "closesAt": "14:30"}, {"opensAt": "16:30", "closesAt": "22:00"}]}, {"dayOfWeek": "FRIDAY", "periods": [{"opensAt": "10:30", "closesAt": "14:30"}, {"opensAt": "16:30", "closesAt": "22:00"}]}, {"dayOfWeek": "SATURDAY", "periods": [{"opensAt": "10:30", "closesAt": "14:30"}, {"opensAt": "16:30", "closesAt": "22:00"}]}, {"dayOfWeek": "SUNDAY", "periods": [{"opensAt": "10:30", "closesAt": "14:30"}, {"opensAt": "16:30", "closesAt": "22:00"}]}], "menus": [{"name": "생삼겹살 (200g)", "price": 16000}, {"name": "소갈비살 (200g)", "price": 18000}, {"name": "모듬 (생삼겹살+생목살+소갈비살) (600g)", "price": 50000}, {"name": "돼지갈비 (200g)", "price": 16000}, {"name": "생목살 (200g)", "price": 16000}, {"name": "소등심 (주문)", "price": 50000}, {"name": "냉면", "price": 9000}, {"name": "갈비탕", "price": 9000}, {"name": "제육볶음", "price": 9000}, {"name": "돌솥비빔밥", "price": 9000}, {"name": "청국장", "price": 9000}, {"name": "부대찌개", "price": 9000}, {"name": "김치찌개", "price": 9000}, {"name": "순두부", "price": 9000}, {"name": "육개장", "price": 9000}], "evidence": {"opening_hours": "https://place.map.kakao.com/208427050", "menus": "https://place.map.kakao.com/208427050"}, "opening_hours_text": null},
+  {"placeId": 19609, "kakaoPlaceId": "1880297129", "opening_hours": [{"dayOfWeek": "MONDAY", "periods": [{"opensAt": "18:00", "closesAt": "02:00"}]}, {"dayOfWeek": "TUESDAY", "periods": [{"opensAt": "18:00", "closesAt": "02:00"}]}, {"dayOfWeek": "WEDNESDAY", "periods": [{"opensAt": "18:00", "closesAt": "02:00"}]}, {"dayOfWeek": "THURSDAY", "periods": [{"opensAt": "18:00", "closesAt": "02:00"}]}, {"dayOfWeek": "FRIDAY", "periods": [{"opensAt": "18:00", "closesAt": "02:00"}]}, {"dayOfWeek": "SATURDAY", "periods": [{"opensAt": "18:00", "closesAt": "02:00"}]}, {"dayOfWeek": "SUNDAY", "periods": [{"opensAt": "18:00", "closesAt": "24:00"}]}], "menus": [{"name": "빼레 시그니처 오마카세 (1인)", "price": 90000}, {"name": "빼레 안주 셋트 B", "price": 129000}], "evidence": {"opening_hours": "https://place.map.kakao.com/1880297129", "menus": "https://place.map.kakao.com/1880297129"}, "opening_hours_text": null},
+  {"placeId": 19610, "kakaoPlaceId": "624699473", "opening_hours": [{"dayOfWeek": "MONDAY", "periods": [{"opensAt": "17:00", "closesAt": "01:00"}]}, {"dayOfWeek": "TUESDAY", "periods": []}, {"dayOfWeek": "WEDNESDAY", "periods": [{"opensAt": "17:00", "closesAt": "01:00"}]}, {"dayOfWeek": "THURSDAY", "periods": [{"opensAt": "17:00", "closesAt": "01:00"}]}, {"dayOfWeek": "FRIDAY", "periods": [{"opensAt": "17:00", "closesAt": "01:00"}]}, {"dayOfWeek": "SATURDAY", "periods": [{"opensAt": "17:00", "closesAt": "01:00"}]}, {"dayOfWeek": "SUNDAY", "periods": [{"opensAt": "17:00", "closesAt": "01:00"}]}], "menus": [{"name": "아게다시 도후", "price": 17000}, {"name": "메히카리 카라아게", "price": 33000}, {"name": "단새우 스가타 아게", "price": 22000}, {"name": "송이 텐푸라", "price": 58000}, {"name": "송이 솥밥", "price": 87000}, {"name": "단새우 사시미", "price": 35000}, {"name": "초절임 전어 야채말이", "price": 26000}], "evidence": {"opening_hours": "https://place.map.kakao.com/624699473", "menus": "https://place.map.kakao.com/624699473"}, "opening_hours_text": null}
+ ]
+}

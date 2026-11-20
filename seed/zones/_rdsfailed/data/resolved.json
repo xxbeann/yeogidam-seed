@@ -36130,5 +36130,168 @@
     }
    ]
   }
+ ],
+ "De8ph3myY9l": [
+  {
+   "order": 0,
+   "name_as_written": "오꼬로",
+   "search_name": "오꼬로",
+   "address_raw": "서울 마포구 독막로3길 46",
+   "hint": "서울 마포구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5501307969886,
+     "lng": 126.917817088768
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "674009666",
+    "name": "오꼬로",
+    "category": "음식점 > 술집 > 오뎅바",
+    "road_address": "서울 마포구 독막로3길 46",
+    "address": "서울 마포구 서교동 397-10",
+    "latitude": 37.5501308870884,
+    "longitude": 126.917817088669,
+    "telephone": "010-2276-6794",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "674009666",
+     "name": "오꼬로",
+     "category": "음식점 > 술집 > 오뎅바",
+     "road_address": "서울 마포구 독막로3길 46",
+     "address": "서울 마포구 서교동 397-10",
+     "latitude": 37.5501308870884,
+     "longitude": 126.917817088669,
+     "telephone": "010-2276-6794",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "279673352",
+     "name": "오코 주얼리 스튜디오",
+     "category": "문화,예술 > 미술,공예",
+     "road_address": "서울 용산구 한강대로62길 55-12",
+     "address": "서울 용산구 용산동3가 5-3",
+     "latitude": 37.53201679251466,
+     "longitude": 126.97398845515565,
+     "telephone": "0502-5554-5353",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 5346
+     }
+    },
+    {
+     "kakao_place_id": "22110716",
+     "name": "오꼬오꼬",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 동작구 여의대방로24길 14",
+     "address": "서울 동작구 신대방동 362-28",
+     "latitude": 37.4980551720829,
+     "longitude": 126.921060974519,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 5798
+     }
+    },
+    {
+     "kakao_place_id": "1734661043",
+     "name": "어서오꼬",
+     "category": "음식점 > 일식",
+     "road_address": "서울 은평구 연서로18길 10-1",
+     "address": "서울 은평구 대조동 225-5",
+     "latitude": 37.6120946114426,
+     "longitude": 126.918684470029,
+     "telephone": "010-2510-7134",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 6890
+     }
+    },
+    {
+     "kakao_place_id": "761005008",
+     "name": "오코 강서본점",
+     "category": "가정,생활 > 전자제품 > 전자제품판매",
+     "road_address": "서울 강서구 강서로 466",
+     "address": "서울 강서구 등촌동 684-2",
+     "latitude": 37.566898934794,
+     "longitude": 126.841425566479,
+     "telephone": "070-5001-4437",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 6987
+     }
+    },
+    {
+     "kakao_place_id": "1837671510",
+     "name": "오꼬앤타코",
+     "category": "음식점 > 술집 > 일본식주점",
+     "road_address": "서울 강남구 강남대로122길 29-6",
+     "address": "서울 강남구 논현동 160-4",
+     "latitude": 37.5089224374371,
+     "longitude": 127.025306814086,
+     "telephone": "070-8770-8959",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 10528
+     }
+    },
+    {
+     "kakao_place_id": "2088625493",
+     "name": "오꼬맹파티",
+     "category": "가정,생활 > 생활용품점",
+     "road_address": "서울 중랑구 망우로66길 5",
+     "address": "서울 중랑구 망우동 486-4",
+     "latitude": 37.5993278495589,
+     "longitude": 127.099765375659,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 16942
+     }
+    },
+    {
+     "kakao_place_id": "1309026295",
+     "name": "오꼬0811 노원점",
+     "category": "음식점 > 술집 > 일본식주점",
+     "road_address": "서울 노원구 노해로79길 6-19",
+     "address": "서울 노원구 상계동 617",
+     "latitude": 37.6554975646126,
+     "longitude": 127.062451160098,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 17309
+     }
+    }
+   ]
+  }
  ]
 }

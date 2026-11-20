@@ -1,33 +1,25 @@
 {
- "snapshotUtc": "2026-11-20 12:25:30.456454",
- "lastShareUtc": "2026-11-20 12:18:19.803494",
- "maxMediaPlacesId": 37292,
+ "snapshotUtc": "2026-11-20 13:47:50.994839",
+ "lastShareUtc": "2026-11-20 13:40:55.049468",
+ "maxMediaPlacesId": 37363,
  "placesByProvider": {
-  "KAKAO": 12903,
-  "GOOGLE": 376
+  "KAKAO": 12913,
+  "GOOGLE": 377
  },
- "lastExtractedMediaUtc": "2026-11-20 12:18:19.801208",
- "extractedSucceededMedia": 1149,
- "previousMaxMediaPlacesId": 37156,
+ "lastExtractedMediaUtc": "2026-11-20 13:38:37.897969",
+ "extractedSucceededMedia": 1154,
+ "previousMaxMediaPlacesId": 37292,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "seed-data 2026-11-20(배치 작업)",
+ "auditedBy": "seed-data 2026-11-20(두 번째 배치 작업)",
  "counts": {
-  "links": 135,
-  "same": 133,
-  "wrong": 2,
-  "same_by_code": 50,
-  "same_by_sonnet": 42,
-  "same_by_opus": 40,
-  "wrong_with_correct": 2,
-  "wrong_already_linked": 0,
-  "wrong_google_correct": 0,
-  "prev_audit_items": 0,
-  "wrong_no_correct": 0,
-  "wrong_google": 0,
-  "overseas_only": 0,
-  "adds": 4,
-  "adds_found": 3,
-  "adds_not_found": 1
+  "links": 5,
+  "same": 4,
+  "wrong": 1,
+  "same_by_session": 4,
+  "wrong_with_correct": 1,
+  "adds": 0,
+  "adds_found": 0,
+  "adds_not_found": 0
  },
  "history": [
   {
@@ -301,6 +293,38 @@
     "adds": 0,
     "adds_found": 0,
     "adds_not_found": 0
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-20 12:25:30.456454",
+   "lastShareUtc": "2026-11-20 12:18:19.803494",
+   "maxMediaPlacesId": 37292,
+   "placesByProvider": {
+    "KAKAO": 12903,
+    "GOOGLE": 376
+   },
+   "lastExtractedMediaUtc": "2026-11-20 12:18:19.801208",
+   "extractedSucceededMedia": 1149,
+   "previousMaxMediaPlacesId": 37156,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "seed-data 2026-11-20(배치 작업)",
+   "counts": {
+    "links": 135,
+    "same": 133,
+    "wrong": 2,
+    "same_by_code": 50,
+    "same_by_sonnet": 42,
+    "same_by_opus": 40,
+    "wrong_with_correct": 2,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 0,
+    "wrong_google": 0,
+    "overseas_only": 0,
+    "adds": 4,
+    "adds_found": 3,
+    "adds_not_found": 1
    }
   }
  ]

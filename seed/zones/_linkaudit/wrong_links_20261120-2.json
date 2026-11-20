@@ -1,0 +1,139 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-20T23:00:37+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 5개에 앱이 붙인 장소 연결 5건 감사(2026-11-20 13:47:50 UTC 조회, media_places.id 37293~37363 가운데 data-migration 이 넣지 않은 연결)에서 바꿀 연결",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 소개한 옳은 가게이고, 영업시간과 메뉴는 카카오맵 상세 값이며 evidence 에 출처를 적었다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 칸이다. 다섯 게시물 모두 소개한 장소가 하나씩이라 비어 있고, 「죽기전에 가야하는 한국식당 (17/100)」 글도 연재의 17번째 한 곳만 소개한 글이다.",
+  "lists 와 overseas_only 는 비어 있다."
+ ],
+ "items": [
+  {
+   "link_id": 37293,
+   "wrong_place_id": 19600,
+   "shortcode": "Dfmb_ajPvjy",
+   "media_id": 17661,
+   "wrong_place_name": "타다이마",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "902439234",
+    "name": "타다이마",
+    "address": "서울 마포구 공덕동 115-8",
+    "road_address": "서울 마포구 효창목길 3",
+    "latitude": 37.5474411422076,
+    "longitude": 126.958650878866,
+    "category": "음식점 > 일식",
+    "telephone": "010-2136-4424",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "라임 냉소면",
+      "price": 12000
+     },
+     {
+      "name": "슈토파스타",
+      "price": 23000
+     },
+     {
+      "name": "오리나베",
+      "price": 31000
+     },
+     {
+      "name": "주는대로",
+      "price": 60000
+     },
+     {
+      "name": "주는대로(오리나베)",
+      "price": 70000
+     },
+     {
+      "name": "다진 참치와 김부각",
+      "price": 24000
+     },
+     {
+      "name": "초된장 생선무침",
+      "price": 12000
+     },
+     {
+      "name": "전갱이 김말이(8pc)",
+      "price": 25000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/902439234",
+     "menus": "https://place.map.kakao.com/902439234"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션은 가게 이름만 적었지만 영상 자막이 공덕에 있다고 말하고, 캡션이 시키라고 한 「주는대로」 메뉴는 카카오에서 공덕동의 타다이마(902439234, 효창목길 3, 일식, 영업 중) 메뉴(주는대로 60,000원, 주는대로(오리나베) 70,000원)에만 있다. 붙은 곳은 강서구 화곡동 까치산로 173 의 같은 이름 일본식주점(메뉴에 주는대로 없음)이라 공덕동 타다이마로 바꾼다. 영업시간과 메뉴는 카카오맵 값이다."
+  }
+ ],
+ "adds": [],
+ "lists": [],
+ "overseas_only": []
+}
