@@ -787,3 +787,7 @@ data-migration 이 정콩 확인 뒤 seed 3d562ea 의 `wrong_links_20261120.json
 - `wrong_links_20261120-2.json` 의 `items` 는 바꿀 연결 1건(공덕동 타다이마의 영업시간과 메뉴 포함)이고, `adds`, `lists`, `overseas_only` 는 비어 있다.
 - `link_review_20261120-2.json` 은 연결 5건 모두의 판단과 근거다.
 - `checkpoint.json` 은 다음 감사 기준(media_places.id 37363, data-migration 조회 값)과 이번 숫자이고, 11차 값은 `history` 에 더했다. 다시 본 게시물은 `targets.tsv` 의 audit 칸이 2026-11-20-2 인 줄이다.
+
+### 운영 반영 (12차)
+
+data-migration 이 정콩 확인 뒤 seed 9b8bfc2 의 `wrong_links_20261120-2.json` 을 relink_linkaudit_20261120_2 로 넣었다(2026-11-20, 확인 12개 ok, 실패 게시물 batch 50 과 표지 바로 뒤). 37293 타다이마(19600)를 공덕동 타다이마(새 장소 19611, `new_places_20261120_2.tsv`)로 바꾸었고 보관 1건도 같이 바꾸었으며, 실패로 바뀐 게시물은 없다. 다음 감사 기준은 `checkpoint.json` 의 37363 그대로다.
