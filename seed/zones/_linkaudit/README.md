@@ -820,3 +820,7 @@ data-migration 이 정콩 확인 뒤 seed 9b8bfc2 의 `wrong_links_20261120-2.js
 - `wrong_links_20261121.json` 의 `items` 는 바꿀 연결 1건(콘피에르 셀렉션 광화문 그랑서울점의 영업시간과 메뉴 포함)이고, `adds`, `lists`, `overseas_only` 는 비어 있다.
 - `link_review_20261121.json` 은 연결 3건 모두의 판단과 근거다.
 - `checkpoint.json` 은 다음 감사 기준(media_places.id 37367, data-migration 조회 값)과 이번 숫자이고, 12차 값은 `history` 에 더했다. 다시 본 게시물은 `targets.tsv` 의 audit 칸이 2026-11-21 인 줄이다.
+
+### 운영 반영 (13차)
+
+data-migration 이 정콩 확인 뒤 seed e1924c2 의 `wrong_links_20261121.json` 을 relink_linkaudit_20261121 로 넣었다(2026-11-21, 확인 12개 ok, 실패 게시물 batch 52 바로 뒤). 37365 콘피에르(19612)를 콘피에르 셀렉션 광화문 그랑서울점으로 바꾸었는데, 그랑서울점은 운영에 이미 있던 장소 16747(사진, 영업시간, 메뉴 15개 있음)이라 새 장소는 없고, seed 의 영업시간과 메뉴 17개는 운영 값이 있어서 넣지 않았다. 보관 1건도 같이 옮겼고(media_places 바꿈 1, saved_places 바꿈 1), 실패로 바뀐 게시물은 없으며, 19612 콘피에르는 연결과 보관이 없는 장소로 남는다. 다음 감사 기준은 `checkpoint.json` 의 37367 그대로이고, 37368~37371 은 batch 52 가 넣은 연결이라 감사 조회에서 빠진다.
