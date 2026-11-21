@@ -1,0 +1,37 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-21T10:32:05+09:00",
+ "scope": "운영 places 중 12차(place_info_20261120_2.json, id 19610 까지) 뒤의 KAKAO 장소로, 지우지 않은 추출 성공 공유가 붙어 있고 영업시간이나 메뉴가 NULL 인 곳(data-migration 2026-11-21 01:14 UTC SSM 내보내기, 3곳). 앱이 만든 19612 콘피에르, 19613 간월재, 19614 배내2공영주차장이고 세 곳 모두 두 칸이 비었다. 11-20 두 번째 배치 작업의 연결 고치기로 data-migration 이 넣은 19611 공덕동 타다이마는 대상에서 빠졌다. 연결 감사 13차에서 잘못 붙었다고 본 연결에만 이어진 장소는 places 에서 빼서 excludedPlaces 에 적었다.",
+ "method": "12차(place_info_20261120_2.json)와 같은 방법이다. 열마다 카카오맵 상세 값을 먼저 쓰고 카카오맵에 없는 칸만 연결 게시물 캡션 값으로 채웠다(2026-11-09 정콩 결정). 카카오맵 상세는 3곳의 장소 화면 JSON 을 2초 간격으로 한 번씩 받아 페어 스킬 yeogidam-place-details 1~3번 규칙과 메뉴판 자리 항목, 안내 문장 거르기로 읽었다(seed scripts/kakaomap_place_info.py). 간월재와 배내2공영주차장은 카카오맵에 영업시간과 메뉴가 없다. 연결 게시물 DacqmyOS4oB 의 캡션이 「간월재 휴게소 10시부터 운영합니다」와 휴게소에서 파는 라면, 구운계란, 햇반, 김치를 적었지만, 간월재와 같은 주소에 따로 있는 카카오 장소 간월재휴게소(18085061, 교통,수송 > 휴게소)의 값이고 요일과 마감 시각, 가격도 없어서 간월재 칸에 쓰지 않았다(본 세션 확인).",
+ "rules": [
+  "evidence 에는 열마다 카카오맵 상세 주소나 게시물 shortcode 를 적었다.",
+  "카카오에 장소가 없거나(404) 장소 화면이 아닌 곳(지하철역), 임시 휴업 같은 안내가 붙은 곳은 그 열을 캡션으로도 채우지 않았다.",
+  "opening_hours_text 와 evidence 는 기록용이고, 운영에는 opening_hours 와 menus 가 NULL 일 때만 넣는다.",
+  "excludedPlaces 는 연결 감사 13차(zones/_linkaudit/wrong_links_20261121.json)에서 바꾸는 연결에만 이어진 장소라 운영에 넣지 않는다.",
+  "data-migration 이 openingHoursMissing 이나 menusMissing 을 false 로 준 칸은 운영에 값이 있어서 카카오맵 값이 있어도 null 로 둔다(이번 3곳은 모두 두 칸이 true 다)."
+ ],
+ "counts": {
+  "places": 2,
+  "opening_hours": 0,
+  "opening_hours_from_kakao": 0,
+  "opening_hours_from_caption": 0,
+  "menus": 0,
+  "menus_from_kakao": 0,
+  "menus_from_caption": 0,
+  "either": 0,
+  "opening_hours_text_only": 0,
+  "excluded": 1
+ },
+ "excludedPlaces": [
+  {
+   "placeId": 19612,
+   "kakaoPlaceId": "1720126948",
+   "name": "콘피에르",
+   "reason": "게시물 Deilki0Ak4D 에 붙은 연결(37365)을 연결 감사 13차에서 콘피에르 셀렉션 광화문 그랑서울점으로 바꾸므로, 이 연결에만 이어진 서울역 앞 콘피에르는 넣지 않는다."
+  }
+ ],
+ "places": [
+  {"placeId": 19613, "kakaoPlaceId": "11571813", "opening_hours": null, "menus": null, "evidence": {"opening_hours": null, "menus": null}, "opening_hours_text": null},
+  {"placeId": 19614, "kakaoPlaceId": "1967468453", "opening_hours": null, "menus": null, "evidence": {"opening_hours": null, "menus": null}, "opening_hours_text": null}
+ ]
+}

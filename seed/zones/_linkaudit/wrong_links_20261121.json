@@ -1,0 +1,195 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-21T10:31:31+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 2개에 앱이 붙인 장소 연결 3건 감사(2026-11-21 01:14:19 UTC 조회, media_places.id 37364~37367 가운데 data-migration 이 넣지 않은 연결)에서 바꿀 연결",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 소개한 옳은 가게이고, 영업시간과 메뉴는 카카오맵 상세 값이며 evidence 에 출처를 적었다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 칸이다. 콘피에르 셀렉션 영상은 한 곳만 소개하고, 간월재 글의 간월재 휴게소는 간월재와 같은 주소의 딸린 시설이며 사슴농장은 주차장이 시작점인 등산 코스 이름이라 비어 있다.",
+  "lists 와 overseas_only 는 비어 있다."
+ ],
+ "items": [
+  {
+   "link_id": 37365,
+   "wrong_place_id": 19612,
+   "shortcode": "Deilki0Ak4D",
+   "media_id": 17669,
+   "wrong_place_name": "콘피에르",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1175964999",
+    "name": "콘피에르 셀렉션 광화문 그랑서울점",
+    "address": "서울 종로구 청진동 70",
+    "road_address": "서울 종로구 종로 33",
+    "latitude": 37.5708025710054,
+    "longitude": 126.981450474977,
+    "category": "음식점 > 양식",
+    "telephone": "0507-1388-5981",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "시그니처 C코스",
+      "price": 55000
+     },
+     {
+      "name": "시그니처 B코스",
+      "price": 69000
+     },
+     {
+      "name": "제주 흑돼지 안심 스테이크",
+      "price": 32000
+     },
+     {
+      "name": "돈사골 능이버섯 라구 파스타",
+      "price": 24000
+     },
+     {
+      "name": "두부 아이스크림과 밤 티라미수",
+      "price": 8000
+     },
+     {
+      "name": "시그니처 A코스",
+      "price": 89000
+     },
+     {
+      "name": "두부 소스와 컬리플라워",
+      "price": 18000
+     },
+     {
+      "name": "김페스토 들기름 카펠리니",
+      "price": 24000
+     },
+     {
+      "name": "봉화 오리 라구 파스타",
+      "price": 25000
+     },
+     {
+      "name": "숯불 전복 리조또",
+      "price": 29000
+     },
+     {
+      "name": "한우1++ 트러플 리조또",
+      "price": 39000
+     },
+     {
+      "name": "시그니처 광어 콩피",
+      "price": 36000
+     },
+     {
+      "name": "떡갈비 테린",
+      "price": 19000
+     },
+     {
+      "name": "한우1+ 채끝 스테이크",
+      "price": 49000
+     },
+     {
+      "name": "홍합 뵈르블랑소스와 한치",
+      "price": 21000
+     },
+     {
+      "name": "시그니처 코스 A + 트러플",
+      "price": 99000
+     },
+     {
+      "name": "시그니처 코스 B + 트러플",
+      "price": 79000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1175964999",
+     "menus": "https://place.map.kakao.com/1175964999"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션은 비어 있지만 영상 제목과 자막이 광화문의 콘피에르 셀렉션을 소개하고, 영상에서 먹은 시그니처 B코스, 돈사골 라구 파스타, 돼지 안심 스테이크가 카카오에서 콘피에르 셀렉션 광화문 그랑서울점(1175964999, 종로 33 그랑서울 Tower 1 4층, 양식, 영업 중) 메뉴(시그니처 B코스 69,000원, 돈사골 능이버섯 라구 파스타 24,000원, 제주 흑돼지 안심 스테이크 32,000원)와 같다. 붙은 곳은 서울역 앞 세종대로 14 그랜드센트럴의 콘피에르(메뉴는 계절 코스와 크리스마스 코스뿐)라 광화문 그랑서울점으로 바꾼다. 영업시간과 메뉴는 카카오맵 값이다."
+  }
+ ],
+ "adds": [],
+ "lists": [],
+ "overseas_only": []
+}
