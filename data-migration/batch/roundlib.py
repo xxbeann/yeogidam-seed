@@ -18,7 +18,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DM = os.path.dirname(HERE)                       # data-migration/
 REPO = os.path.dirname(DM)                       # 저장소 뿌리
 SEED = os.path.join(REPO, "seed")
-# 시험할 때는 DM_WORK 로 작업 폴더를 바꿔 진짜 work/ 를 건드리지 않는다.
+# DM_WORK 는 읽기 폴더(read/)와 내보내기 폴더(failed_, link_audit_, place_details_)만 옮긴다. batch/, ssm/, seedwork/, thumbs/ 는
+# 늘 data-migration/work/ 에 쓰므로, 회차를 통째로 시험할 때는 저장소를 따로 받은 작업 폴더(git worktree)에서 돌린다.
 WORK = os.environ.get("DM_WORK") or os.path.join(DM, "work")
 STATE = os.path.join(HERE, "round_state.json")
 CHECKED = os.path.join(SEED, "zones", "_review", "failed_posts_checked.json")
