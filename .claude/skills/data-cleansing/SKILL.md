@@ -80,7 +80,7 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 
 1. `python3 batch/make_round_bundle.py --round <회차>` 로 넣기 묶음을 만들고 `open work/ssm/<묶음>/steps.html` 로 작업자 브라우저에 연다. `expect.json` 에 확인 assert 수와 넣은 뒤 기대값이 있다.
 2. 작업자가 덩어리를 붙여 넣고 `bash run.sh check && bash impact.sh` 출력을 보내면, assert 가 모두 ok 인지와 수가 `expect.json` 과 같은지, 영향 조회(운영에 이미 있는 장소, 회원 보관 수 변화)가 seed 결과와 맞는지 맞춰 본다. 이름이 다른 기존 장소 같은 어긋남은 작업자에게 알린다.
-3. 맞으면 작업자에게 숫자를 보이고 넣을지 묻는다. 작업자가 넣으라고 하면 덤프(표지가 있으면 `bash upload.sh && bash run.sh dump`) 뒤 `bash run.sh apply && bash after.sh` 를 돌리게 한다.
+3. 맞으면 작업자에게 숫자를 보이고 넣을지 묻는다. 영향 조회의 「운영에 이미 있는 장소」 이름이 seed 이름과 다르면(카카오에서 이름이 바뀐 같은 가게) 넣은 뒤 이름 고치기(`exceptions.md`)가 필요한지 함께 묻는다. 작업자가 넣으라고 하면 덤프(표지가 있으면 `bash upload.sh && bash run.sh dump`) 뒤 `bash run.sh apply && bash after.sh` 를 돌리게 한다.
 4. 넣기 출력의 assert 와 넣은 뒤 확인을 맞춘다. 맨 끝 `after_json:` 한 줄을 `work/read/<읽기 폴더>/after.txt` 에 저장한다(작업자가 복사했다고 하면 `pbpaste > 파일`).
 
 ## 5. 기록과 정리

@@ -22,7 +22,7 @@
 연결 고치기가 붙이는 옳은 장소가 운영에 이미 있는데, 운영 이름이 지금 카카오맵 이름과 다르면(카카오에서 이름이 바뀐 같은 가게) 그대로 넣으면 앱에 옛 이름이 보인다. 영향 조회의 「운영에 이미 있는 장소」 이름을 seed 이름과 맞춰 보면 알 수 있다.
 
 1. 같은 가게인지(주소, 좌표, 업종) 확인하고 작업자에게 알린다. 그 장소가 붙은 다른 게시물에도 새 이름이 보인다는 것을 함께 말한다.
-2. 작업자가 고치기로 하면, 넣은 뒤에 이름과 영업시간, 메뉴를 지금 카카오맵 값(seed `wrong_links` 의 그 장소 값)으로 바꾸는 작은 고치기를 만든다. 원래 값은 mg_fix_backup 에 남기고, `name` 이 아직 옛 이름이고 연결 고치기가 이미 들어갔을 때만 바꾸도록 assert 를 둔다(2026-11-22 `placefix_20261122`: `data-migration/README.md` 같은 날 기록). 로컬 임시 DB 로 시험한 뒤 `make_ssm_bundle.py` 로 덩어리 하나짜리 묶음을 만들어 확인, 덤프, 넣기 순서로 넣는다.
+2. 작업자가 고치기로 하면, 넣은 뒤에 `python3 batch/make_place_refresh.py --fix placefix_<날짜> --place-id <운영 id> --kakao-id <카카오 ID> --old-name "<운영 이름>" --after-media <연결 고치기가 붙인 게시물 id> --source ../seed/zones/_linkaudit/wrong_links_<날짜>.json` 로 이름과 영업시간, 메뉴를 seed 의 지금 카카오맵 값으로 바꾸는 고치기를 만든다. 원래 값은 mg_fix_backup 에 남고, 이름이 아직 옛 이름이고 그 게시물에 연결이 이미 들어갔을 때만 바꾼다(2026-11-22 `placefix_20261122`). `python3 batch/make_ssm_bundle.py --name placefix_<날짜> placefix_<날짜>` 로 덩어리 하나짜리 묶음을 만들어 확인, 덤프, 넣기 순서로 넣는다.
 
 ## 넣기 중 멈춤과 되돌리기
 

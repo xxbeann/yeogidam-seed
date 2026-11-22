@@ -2,6 +2,8 @@
 
 seed 단계 결과로 운영에 넣을 고치기를 만든다. 고치기마다 `data-migration/work/batch/<이름>/` 에 `batch.sql`(넣기), `preflight.sql`(넣기 전 확인, 운영은 읽기만)이 생긴다. 모두 `data-migration/` 에서 돌린다. 같은 seed 파일이면 같은 SQL 이 나온다(2026-11-22 회차로 확인, batch 메모의 날짜만 돌린 날을 따른다).
 
+`make_batch.py`, `make_relink.py`, `make_place_info.py` 는 서버에 바로 붙여 넣을 명령(base64 한 줄과 mysql)도 찍지만, 이 흐름에서는 쓰지 않는다. 고치기는 4단계 넣기 묶음 하나로 함께 넣는다.
+
 | 고치기 | 언제 | 명령 | 이름 |
 |---|---|---|---|
 | 회차 batch | 실패 게시물에 장소를 찾았을 때 | `python3 batch/make_batch.py --round <회차>` | `work/batch/<회차>/` |

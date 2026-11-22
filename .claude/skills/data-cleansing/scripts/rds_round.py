@@ -124,8 +124,8 @@ def cmd_resolve(args):
     resolved.update(mine)
     json.dump(resolved, open(DATA / "resolved.json", "w"), ensure_ascii=False, indent=1)
     work = Path(rl.private_dir(os.path.join(rl.DM, "work", "seedwork", args.round, "rdsfailed")))
-    json.dump(review, open(work / "review_batch.json", "w"), ensure_ascii=False, indent=1)
-    json.dump(audit, open(work / "audit_auto.json", "w"), ensure_ascii=False, indent=1)
+    rl.dump_private_json(str(work / "review_batch.json"), review)   # 캡션이 들어 있어 주인만 읽는 파일로 쓴다
+    rl.dump_private_json(str(work / "audit_auto.json"), audit)
     n = sum(len(v) for v in mine.values())
     auto = sum(1 for v in mine.values() for r in v if r["auto"])
     print(f"이번 회차 게시물 {len(mine)} / 장소 {n} / 바로 확정 {auto} / 감사 {len(review)} → 감사 입력 {work}/review_batch.json(감사할 것), audit_auto.json(바로 확정, 전수로 다시 봄)")

@@ -52,6 +52,7 @@ def main():
     p.add_argument("--operator", required=True, help="이번 회차를 맡은 사람(기록에 남김)")
     p.add_argument("--no-targets", action="store_true", help="seed targets.tsv 에 줄을 더하지 않는다")
     p.add_argument("--force", action="store_true", help="이미 만든 작업 폴더의 본보기와 설정을 다시 쓴다")
+    p.add_argument("--base-commit", help="회차를 시작할 때의 커밋(기본 HEAD). 연결 감사 기준의 지난 값을 이 커밋에서 읽는다")
     args = p.parse_args()
     rnd = rl.Round(args.round)
     state = rl.load_state()
@@ -70,7 +71,7 @@ def main():
             src = os.path.join(TEMPLATES, sub, name)
             if os.path.isfile(src):
                 shutil.copy2(src, os.path.join(dst, name))
-    base = subprocess.run(["git", "-C", ROOT, "rev-parse", "--short", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
+    base = args.base_commit or subprocess.run(["git", "-C", ROOT, "rev-parse", "--short", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
     report_media = sorted({r["mediaId"] for r in summary.get("reports", []) if r.get("mediaStatus") == "SUCCEEDED"})
     seed_check = {}
     for m in audit:
@@ -106,8 +107,9 @@ def main():
     rds_notes = "\n".join([f"{i}. {f['shortcode']}({f['mediaId']}, {f['failureReason']}{', 운영 표지 없음' if not f['hasThumbnail'] else ''}): (본 세션이 캡션을 읽고 판단 방향을 적는다)"
                            for i, f in enumerate(failed, 1)])
     values = {"ROUND": rnd.name, "AUDIT_NO": audit_no, "INFO_NO": info_no, "SEED": rl.SEED, "WORK": work, "N_POSTS": len(failed),
-              "CHUNK": "chunk_NN(usershare_chunks.py 가 만든 새 청크 이름으로 바꾼다)"}
-    for sub, name, notes in (("linkaudit", "SONNET.md", la_notes), ("linkaudit", "OPUS.md", la_notes), ("placeinfo", "SONNET.md", ""), ("rdsfailed", "PARSE.md", rds_notes)):
+              "CHUNK": "chunk_NN(rds_round.py chunk 가 알려 준 번호로 바꾼다)"}
+    for sub, name, notes in (("linkaudit", "SONNET.md", la_notes), ("linkaudit", "OPUS.md", la_notes), ("placeinfo", "SONNET.md", ""),
+                             ("rdsfailed", "PARSE.md", rds_notes), ("rdsfailed", "AUDIT.example.md", "")):
         path = os.path.join(work, sub, name)
         with open(path, encoding="utf-8") as f:
             text = fill(f.read(), {**values, "ROUND_NOTES": notes})
