@@ -22,7 +22,7 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 - **비밀**: 운영 서버 주소, RDS 주소, 비밀번호, API 키 값을 저장소, 대화, 노션, 커밋에 쓰지 않는다. 서버 접속은 서버의 `~/yeogidam-migration/my.cnf` 를 `--defaults-extra-file` 로만 쓰고 내용을 찍지 않는다. `seed/.env.local`, `data-migration/local.env` 의 키는 이름만 말한다.
 - **개인 정보**: 읽기 결과의 회원 번호는 분류에만 쓰고 화면, 대화, 파일, 커밋에 옮기지 않는다(`decode_read.py --show` 가 가린다). 닉네임, 이메일, 소셜 ID, 프로필 사진 주소는 읽지 않는다. 캡션은 `@계정` 을 가린 채 `data-migration/work/`(git 제외, 권한 600)에만 둔다. 인스타 서명 주소(cdninstagram, fbcdn, oe=)는 옮겨 적지 않는다.
 - **지어내지 않기**: 게시물이 소개하지 않은 장소를 붙이지 않는다. 판단 기준은 `references/decisions.md` 이고, 기준으로 가려지지 않는 것만 작업자에게 인스타 원본 링크와 함께 묻는다.
-- **git**: `git pull --rebase` 로 시작하고, 커밋은 작업 단위마다 하며, `git stash` 와 강제 push 를 쓰지 않는다. 커밋 메시지는 한국어로 쓰고 Co-Authored-By, Claude-Session, 「Generated with」 줄을 넣지 않는다. `data-migration/work/`, `seed/.env.local`, 받은 미디어는 커밋하지 않는다.
+- **git**: 기준값과 seed 결과가 저장소에 있어서 다른 사람이 돌린 회차를 받지 않고 시작하면 지난 기준으로 다시 읽게 되므로, `git pull --rebase` 로 시작한다. 커밋은 작업 단위마다 하며, `git stash` 와 강제 push 를 쓰지 않는다. pull 이 커밋하지 않은 변경 때문에 막히면 누가 고친 파일인지 보고, 끝난 작업이면 커밋하고 다른 세션이 하던 작업이면 끝날 때까지 기다린 뒤 다시 pull 한다. push 가 거절되면 `git pull --rebase` 로 받은 뒤 다시 push 하고, 충돌이 나면 같은 회차를 두 사람이 돌렸을 수 있으니 멈추고 작업자에게 알린다. 커밋 메시지는 한국어로 쓰고 Co-Authored-By, Claude-Session, 「Generated with」 줄을 넣지 않는다. `data-migration/work/`, `seed/.env.local`, 받은 미디어는 커밋하지 않는다.
 - **한 회차는 한 사람이**: 시작할 때 `round_lock.py` 로 회차를 잡고 push 한다. 다른 사람이 잡고 있으면 멈추고 묻는다.
 
 ## 한 회차 흐름
