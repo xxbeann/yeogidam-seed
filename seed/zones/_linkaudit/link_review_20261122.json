@@ -1,7 +1,7 @@
 {
  "version": 1,
- "createdAt": "2026-11-22T12:51:34+09:00",
- "counts": {"links": 139, "same": 129, "wrong": 10, "same_by_code": 57, "same_by_sonnet": 20, "same_by_opus": 52, "wrong_with_correct": 7, "wrong_already_linked": 1, "wrong_google_correct": 0, "prev_audit_items": 0, "wrong_no_correct": 2, "wrong_google": 0, "overseas_only": 0, "adds": 14, "adds_found": 11, "adds_not_found": 3},
+ "createdAt": "2026-11-22T13:04:14+09:00",
+ "counts": {"links": 139, "same": 129, "wrong": 10, "same_by_code": 57, "same_by_sonnet": 20, "same_by_opus": 52, "wrong_with_correct": 7, "wrong_already_linked": 1, "wrong_google_correct": 0, "prev_audit_items": 0, "wrong_no_correct": 2, "wrong_google": 0, "overseas_only": 0, "adds": 11, "adds_found": 9, "adds_not_found": 2},
  "items": [
   {"link_id": 37375, "media_id": 17673, "shortcode": "Df90jqsh59I", "place_id": 19622, "place_name": "비터솔트 현대백화점무역센터점", "stage": "Opus(사진과 영상)", "verdict": "wrong", "seen": "영상 f14~f16(원본 약 26~31초)의 위치 표시 「📍Bitter salt」, 낡은 천장과 가죽 소파가 있는 실내, 걸어 둔 「YES SALT」, 「Ciabatta Salt Bitter」 종이, 위층에서 내려다본 벽돌 마당 정원", "reason": "영상의 비터솔트는 정원 마당이 있는 주택을 고친 2층 카페라 송리단길 본점(백제고분로45길 5)과 같다. 네이버 블로그도 본점을 「구식 전원주택을 개조해 만든 카페」, 「1층 야외석 입구로 들어서면 정원 같은 야외 테라스」로 적는다. 붙은 현대백화점무역센터점은 지하 1층 식품관 매장이고 블로그가 「무역센터점은 테이크아웃만 가능해요. 본점은 잠실 송리단길」이라 적어 다른 지점이다. 카카오의 비터솔트는 이 두 곳뿐이다."},
   {"link_id": 37376, "media_id": 17673, "shortcode": "Df90jqsh59I", "place_id": 18002, "place_name": "플래드카페", "stage": "Opus(사진과 영상)", "verdict": "same", "seen": "영상 f17~f19(원본 약 31~37초)의 「📍Plad cafe」, 단풍 든 숲과 고층 건물이 보이는 테라스", "reason": "영상이 소개한 세 번째 카페 Plad cafe 와 같은 가게다. 카카오와 네이버에 플래드카페는 성동구 서울숲2길 12-7 한 곳뿐이고(네이버 이름 「플래드카페 서울숲」), 테라스 너머 숲과 고층 건물도 서울숲 쪽 풍경이다."},
