@@ -1,25 +1,33 @@
 {
- "snapshotUtc": "2026-11-21 01:14:19.468015",
- "lastShareUtc": "2026-11-21 01:00:16.057399",
- "maxMediaPlacesId": 37367,
+ "snapshotUtc": "2026-11-22 02:57:33.087840",
+ "lastShareUtc": "2026-11-22 02:32:11.527170",
+ "maxMediaPlacesId": 37513,
  "placesByProvider": {
-  "KAKAO": 12917,
-  "GOOGLE": 377
+  "KAKAO": 13009,
+  "GOOGLE": 385
  },
- "lastExtractedMediaUtc": "2026-11-21 01:00:16.045119",
- "extractedSucceededMedia": 1156,
- "previousMaxMediaPlacesId": 37363,
+ "lastExtractedMediaUtc": "2026-11-22 02:32:11.523305",
+ "extractedSucceededMedia": 1190,
+ "previousMaxMediaPlacesId": 37367,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "seed-data 2026-11-21(배치 작업)",
+ "auditedBy": "seed-data 2026-11-22(배치 작업)",
  "counts": {
-  "links": 3,
-  "same": 2,
-  "wrong": 1,
-  "same_by_session": 2,
-  "wrong_with_correct": 1,
-  "adds": 0,
-  "adds_found": 0,
-  "adds_not_found": 0
+  "links": 139,
+  "same": 129,
+  "wrong": 10,
+  "same_by_code": 57,
+  "same_by_sonnet": 20,
+  "same_by_opus": 52,
+  "wrong_with_correct": 7,
+  "wrong_already_linked": 1,
+  "wrong_google_correct": 0,
+  "prev_audit_items": 0,
+  "wrong_no_correct": 2,
+  "wrong_google": 0,
+  "overseas_only": 0,
+  "adds": 14,
+  "adds_found": 11,
+  "adds_not_found": 3
  },
  "history": [
   {
@@ -345,6 +353,30 @@
     "same": 4,
     "wrong": 1,
     "same_by_session": 4,
+    "wrong_with_correct": 1,
+    "adds": 0,
+    "adds_found": 0,
+    "adds_not_found": 0
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-21 01:14:19.468015",
+   "lastShareUtc": "2026-11-21 01:00:16.057399",
+   "maxMediaPlacesId": 37367,
+   "placesByProvider": {
+    "KAKAO": 12917,
+    "GOOGLE": 377
+   },
+   "lastExtractedMediaUtc": "2026-11-21 01:00:16.045119",
+   "extractedSucceededMedia": 1156,
+   "previousMaxMediaPlacesId": 37363,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "seed-data 2026-11-21(배치 작업)",
+   "counts": {
+    "links": 3,
+    "same": 2,
+    "wrong": 1,
+    "same_by_session": 2,
     "wrong_with_correct": 1,
     "adds": 0,
     "adds_found": 0,
