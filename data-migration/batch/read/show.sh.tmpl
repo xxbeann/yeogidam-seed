@@ -1,0 +1,10 @@
+#!/bin/bash
+# print one base64 part as a single line between markers (bash show.sh 0)
+cd "$(dirname "$0")" || exit 1
+printf '\033[2J\033[3J\033[H'
+n=$(ls part-* | wc -l)
+i="${1:-0}"
+f=$(printf 'part-%02d' "$i")
+echo "== $f ($((i + 1))/$n) $(sha256sum < "$f" | cut -c1-16)"
+cat "$f"; echo
+if [ $((i + 1)) -lt "$n" ]; then echo "== end, next: bash ~/yeogidam-migration/{{NAME}}/show.sh $((i + 1))"; else echo "== end"; fi

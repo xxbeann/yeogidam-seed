@@ -1,0 +1,45 @@
+# 처음 쓰는 노트북 준비
+
+작업자가 처음 회차를 돌릴 때 한 번 확인한다. 키 값은 Claude 가 묻거나 찍지 않고, 파일이 있는지와 스크립트가 도는지만 본다.
+
+## 저장소
+
+- 비공개 저장소 `xxbeann/yeogidam-seed` 를 clone 해서 `main` 에서 일한다(협업자는 바로 push 한다). fork 로 일하면 회차를 마칠 때마다 원래 저장소에 PR 로 합쳐야 다음 회차의 기준값(`round_state.json`, seed 의 기준 시각과 감사 기준)이 이어진다.
+- Claude Code 는 저장소 뿌리에서 연다. 그래야 이 스킬(`.claude/skills/data-cleansing/`)과 뿌리 `CLAUDE.md` 가 읽힌다.
+
+## 프로그램
+
+| 프로그램 | 확인 명령 | 쓰는 곳 |
+|---|---|---|
+| python3(3.10 이상) | `python3 --version` | 모든 도구 |
+| cwebp | `cwebp -version` | 표지 WebP(`prepare_thumbnails.py`), 없으면 `brew install webp` |
+| ffmpeg | `ffmpeg -version` | 영상 프레임(`usershare_frames.py`), 없으면 `brew install ffmpeg` |
+| Pillow(선택) | `python3 -c "import PIL"` | 사진 자르기, 없으면 `/usr/bin/python3` 를 쓴다 |
+| Chrome 과 Claude in Chrome 확장 | 브라우저 도구가 탭 목록을 읽는지 | 로그인으로만 열리는 인스타 게시물, 구글 지도 장소 ID |
+| mysql 클라이언트(선택) | `/opt/homebrew/opt/mysql@8.0/bin/mysql --version` | 손으로 쓴 SQL 을 로컬 임시 DB 로 시험할 때 |
+
+## 계정과 권한
+
+- AWS 콘솔에서 운영 앱 서버 EC2 에 Session Manager 로 연결할 수 있어야 한다(EC2 → 인스턴스 → 운영 앱 서버 → 연결 → Session Manager). 연결한 뒤 `sudo su - ec2-user` 로 바꾸면 `~/yeogidam-migration/my.cnf` 가 있다.
+- 노션 「Data Cleansing」과 「SQL 런북」 페이지를 고칠 권한(팀 워크스페이스 편집)이 있어야 한다.
+- 로그인으로만 열리는 인스타 게시물을 읽으려면 Chrome 에 인스타가 로그인되어 있어야 한다(작업자 계정, 읽기만).
+
+## 키 파일(커밋하지 않음)
+
+| 파일 | 이름 | 쓰는 곳 | 받는 곳 |
+|---|---|---|---|
+| `seed/.env.local` | `KAKAO_REST_API_KEY` | 카카오 검색 API(장소 확정, 연결 감사의 옳은 가게 찾기) | 정콩께 따로 받는다 |
+| `seed/.env.local` | `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`(옛 키면 `NAVER_API_LEGACY=1`) | 네이버 지역과 블로그 검색 | 정콩께 따로 받는다 |
+| `data-migration/local.env` | `GOOGLE_PLACES_API_KEY` | 해외 장소와 국내 보조 검색 Google 장소 값(`fetch_google_places.py`) | 정콩께 따로 받는다 |
+
+키는 채팅, 저장소, 노션에 붙여 넣지 않고 파일에 직접 적는다. 확인은 `grep -c '^KAKAO_REST_API_KEY=' seed/.env.local` 처럼 이름만 센다.
+
+## 첫 확인
+
+```
+cd data-migration && python3 batch/round_lock.py show
+python3 batch/make_read.py --help
+cd .. && python3 .claude/skills/data-cleansing/scripts/new_round.py --help
+```
+
+셋 다 오류 없이 돌면 준비가 된 것이다.

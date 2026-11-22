@@ -1,0 +1,41 @@
+# 3단계: SQL 만들기
+
+seed 단계 결과로 운영에 넣을 고치기를 만든다. 고치기마다 `data-migration/work/batch/<이름>/` 에 `batch.sql`(넣기), `preflight.sql`(넣기 전 확인, 운영은 읽기만)이 생긴다. 모두 `data-migration/` 에서 돌린다. 같은 seed 파일이면 같은 SQL 이 나온다(2026-11-22 회차로 확인, batch 메모의 날짜만 돌린 날을 따른다).
+
+| 고치기 | 언제 | 명령 | 이름 |
+|---|---|---|---|
+| 회차 batch | 실패 게시물에 장소를 찾았을 때 | `python3 batch/make_batch.py --round <회차>` | `work/batch/<회차>/` |
+| Google 장소 값 | 회차 batch 나 연결 고치기에 Google 장소가 있을 때(먼저) | `python3 batch/fetch_google_places.py --file <seed 사본>` | `work/failed_<꼬리표>/google_places.json` |
+| 표지 고치기 | 운영에 표지가 없던 게시물을 성공시킬 때 | `python3 batch/make_cover_fix.py --round <회차>` | `work/batch/cover_<날짜>/` |
+| 연결 고치기 | 검사에서 바꿀 연결이나 빠진 칸이 있을 때 | `python3 batch/make_relink.py --file ../seed/zones/_linkaudit/wrong_links_<날짜>.json --fix relink_linkaudit_<날짜>` | `work/batch/relink_linkaudit_<날짜>/` |
+| 영업시간과 메뉴 | 값이 있는 장소가 있을 때 | `python3 batch/make_place_info.py --file ../seed/zones/_placeinfo/place_info_<날짜>.json --name place-info-<날짜>` | `work/batch/place-info-<날짜>/` |
+
+날짜 이름은 같은 날 두 번째 회차면 `relink_linkaudit_<날짜>_2`, `place-info-<날짜>-2`, `cover_<날짜>_2`, seed 파일은 `wrong_links_<날짜>-2.json`, `place_info_<날짜>_2.json` 이다(`roundlib.py` 의 이름 규칙).
+
+## 회차 batch
+
+- `make_batch.py --round` 는 `seed/zones/_rdsfailed/seed_data.json` 에서 그 회차 reel 을 골라 `sql/26_fill_batch.sql` 로 batch 하나를 만든다. 찍히는 게시물과 장소 이름이 seed 단계 결과와 같은지 본다.
+- 새 장소는 운영에 없을 때만 넣고(사진은 게시물 표지), 운영에 있던 장소는 영업시간과 메뉴가 비어 있을 때만 채운다. 게시물과 공유를 성공으로 바꾸고 공유한 회원의 보관과 연결을 넣는다. 원래 값은 작업용 DB(`yeogidam_migration`)의 mg_conv_* 표에 남아 `--rollback N` 으로 되돌릴 수 있다.
+- 확인 부분(preflight.sql)은 `make_round_bundle.py` 가 batch.sql 앞부분(`CREATE TABLE IF NOT EXISTS mg_conv_media` 줄 앞까지)으로 만든다.
+
+## Google 장소
+
+- 실패 게시물에 Google 장소가 있으면 `seed_data.json` 맨 위 `google_places` 가운데 이번 회차 것만 골라 `work/failed_<꼬리표>/seed_google_round.json` 으로 둔 뒤 `python3 batch/fetch_google_places.py --file work/failed_<꼬리표>/seed_google_round.json` 으로 Places API 값을 받고, `make_batch.py --round <회차> --google work/failed_<꼬리표>/google_places.json` 으로 넘긴다.
+- 연결 고치기에 `correct_google` 이 있으면 `make_relink.py --google <받은 파일>` 을 더한다(파일 머리 설명 참고).
+- 키 `GOOGLE_PLACES_API_KEY` 는 `data-migration/local.env` 에서 스크립트가 읽고, 값은 찍지 않는다.
+
+## 표지 고치기
+
+- `make_cover_fix.py` 는 `work/failed_<꼬리표>/failed.json` 에서 운영 표지가 없던 게시물(`hasThumbnail` false) 가운데 이번 회차에 성공하는 게시물을 고른다. seed 가 받은 첫 화면(`seed/zones/_rdsfailed/media/<code>/cover.jpg` 나 `slide_00.jpg`)을 `prepare_thumbnails.py --only instagram` 으로 긴 변 640px WebP 로 만들고, 넣기 묶음에 들어갈 `upload.sh` 와 SQL 을 쓴다.
+- SQL 은 회차 batch 뒤에 돌아 게시물 `thumbnail_key` 를 넣고, 같은 게시물에 붙은 장소 가운데 이번 batch 가 새로 넣었고 사진이 없는 장소에도 그 표지(INSTAGRAM)를 쓴다. 운영에 있던 장소의 사진은 그대로 둔다. 원래 값은 mg_fix_backup 에 남는다.
+- 표지를 미리 S3 에 올리지 않는다. 넣기 단계에서 작업자가 덤프 직전에 `bash upload.sh` 로 올린다.
+
+## 연결 고치기와 영업시간
+
+- `make_relink.py` 는 잘못 붙은 연결을 옳은 장소로 바꾸거나 빼고(공유한 회원의 보관과 연결도 함께 옮기거나 합침), 빠진 칸을 칸 순서대로 다시 넣는다. 장소가 하나도 남지 않는 게시물은 실패로 바뀐다(확인 부분이 미리 보여 준다).
+- `make_place_info.py` 는 비어 있는 컬럼에만 넣고, 넣은 값을 batch 기록(mg_conv_place_info)에 남긴다.
+- 두 도구 모두 찍는 수(짝, 칸, 장소, 영업시간, 메뉴)가 seed 단계 결과와 같은지 본다.
+
+## 손으로 쓴 SQL 을 시험할 때
+
+도구가 만든 SQL 은 지난 회차들로 검증되어 있다. 예외 고치기처럼 손으로 SQL 을 쓰면 로컬 임시 MySQL 에 Flyway V 파일(`2026-Yeogidam/Backend/src/main/resources/db/migration/V*.sql`)과 작업용 표, 시험 행을 넣고 돌려 assert 와 결과를 본다. Docker 가 멈춰 있으면 Homebrew `mysql@8.0` 의 mysqld 를 작업 폴더에 `--initialize-insecure` 로 만들고 `--socket=mysql.sock --port=3399` 로 띄운 뒤, 끝나면 pid 로 끄고 데이터 폴더를 지운다. 운영 데이터는 넣지 않는다.

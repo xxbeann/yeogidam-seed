@@ -1,0 +1,42 @@
+# 2a: 실패 게시물 다시 뽑기
+
+새로 실패한 게시물을 seed 와 같은 방법(앱 2.0.0 기준, 장소 유형을 가리지 않음)으로 다시 읽어 장소를 찾는다. 찾으면 3단계 `make_batch.py --round` 가 운영에 넣어 게시물과 공유를 성공으로 바꾸고, 공유한 회원 보관함에 장소를 넣는다. 못 찾으면 이유와 함께 실패 목록(`rds_failed.tsv`)에 더한다.
+
+seed 의 `usershare_*.py` 는 zone 전체를 다시 만드는 스크립트라, 회차를 돌린 사람의 노트북에만 있는 파일(`data/posts/usershare.json`, `data/kakao_api_cache.json`, `media/`)이 없으면 지난 회차 결과가 바뀌거나 멈춘다. 그래서 받기만 seed 스크립트로 하고, 청크, 확정, build 는 이번 회차 게시물만 다루는 `scripts/rds_round.py` 로 한다(seed 스크립트를 그대로 불러 같은 규칙을 쓰고, 지난 회차 줄은 바꾸지 않는다. 2026-11-22 회차로 seed 결과와 글자 하나까지 같은지 확인함).
+
+## 순서
+
+회차 폴더는 `W=data-migration/work/seedwork/<회차>`, seed 쪽은 `Z=seed/zones/_rdsfailed` 다.
+
+1. **targets.tsv**: `new_round.py` 가 `$Z/targets.tsv` 에 회차 줄(shortcode, FAILED, 실패 사유, media_id, media 생성 시각, 공유 수, 회원 수, 제보 수, 묶음, 회차)을 더했는지 본다. 받기 스크립트는 회차 줄이 있는 게시물만 받는다.
+2. **받기**: `bash $W/rdsfailed/fetch.sh`(뒤에서). 로그아웃 공개 페이지로 캡션, 위치 태그, 계정 태그, 사진과 영상 주소를 `$Z/data/posts/usershare.json` 에 받고, `$Z/media/<code>/` 에 사진(0.jpg, 캐러셀 slide_NN.jpg, 영상 cover.jpg)과 영상 프레임(2초 간격 fNN.jpg)을 받는다. 서명 주소는 하루쯤 지나면 만료되니 받기와 프레임은 이어서 돌린다.
+3. **로그인으로만 열리는 게시물**(대개 `CONTENT_UNAVAILABLE`, 나이 제한 계정): 작업자가 허락했으면 브라우저 서브에이전트 하나가 로그인한 크롬에서 읽는다.
+   - 같은 출처의 가벼운 페이지(`https://www.instagram.com/robots.txt`)를 열고, shortcode 를 미디어 ID 로 바꿔(base64 알파벳 `A-Za-z0-9-_` 로 64진수를 푼 값) `fetch('/api/v1/media/<ID>/info/', {headers: {'X-IG-App-ID': '936619743392459'}, credentials: 'include'})` 로 읽는다.
+   - 원본 JSON 을 통째로 옮기지 말고 브라우저 안에서 `usershare_fetch.py` 의 기록 꼴(code, handle, caption, taken_at, media_type, location, usertags, coauthors, image_url, carousel, video_url)로 줄인 뒤 base64 로 감싸 `<pre>` 에 넣고 `get_page_text` 로 옮긴다. 옮긴 값은 SHA-256 으로 브라우저 쪽 값과 대조한다(javascript_tool 반환은 1KB 쯤에서 잘린다).
+   - 줄인 기록에 `"fetched_from": ["chrome_login"]` 을 더해 `$Z/data/posts/usershare.json` 에 더하고, 표지와 프레임은 더한 기록으로 `cd seed && USERSHARE_ZONE=_rdsfailed USERSHARE_ALL_TYPES=1 python3 scripts/usershare_frames.py --only <code>` 를 돌리거나 이미지 주소를 urllib 로 직접 받아 `$Z/media/<code>/cover.jpg`(캐러셀은 slide_00.jpg)로 둔다. 큰 캐러셀은 첫 장 주소만 옮긴다.
+   - 로그인해도 「Media not found」면 지워진 게시물이다(실패로 두고 이유는 「지워진 게시물」).
+4. **청크**: `python3 .claude/skills/data-cleansing/scripts/rds_round.py chunk --round <회차> --no-unavailable`. 다음 번호의 `$Z/data/chunks/chunk_NN.json`(이번 회차 게시물만)을 만든다. 공개로도 로그인으로도 못 읽은 게시물이 있으면 `--no-unavailable` 없이 돌려 `data/unavailable.json` 에 더한다. `round.json` 의 `rdsfailed.parsed_chunks` 에 `"chunk_NN"` 을 적는다.
+5. **판독**(Opus 하나, `$W/rdsfailed/PARSE.md`): 지시문의 `{{CHUNK}}` 자리와 「게시물마다 이미 정한 것」을 본 세션이 캡션을 읽고 채운다. 게시물마다 판단 방향(장소 없는 글인지, DM 글인지, 목록 글이면 몇 칸인지, 표지 없는 게시물인지)을 적는다. 결과 `$W/rdsfailed/parsed_chunk_NN.json` 을 검사한 뒤 `$Z/data/parsed/chunk_NN.json` 으로 옮긴다.
+   - 꼴은 `seed/PARSE_GUIDE.md` 1~4, 6~14번이고 5번(먹고 마시는 가게만)은 쓰지 않는다. 장소마다 `name_as_written`, `search_name`, `address_raw`, `hint`, `order`(0부터), `from`, `confidence`, 있으면 `phone`, 그리고 `opening_hours`, `menus`(13번)를 적는다.
+   - `skip_reason` 낱말이 FAILED_POSTS 분류를 정한다: 「상품」, 「굿즈」, 「공구」, 「패션」, 「제품」은 상품 소개, 「해외」는 해외, 「레시피」, 「집에서」는 레시피와 집밥, 「기간 한정」은 기간 한정 행사, 「DM」이나 「이름을 적지 않음」은 장소 이름을 적지 않음, 나머지는 장소가 없는 글이다. 꼴은 「<무엇> 소개이고 <이유>라서 뽑지 않음(<캡션 인용과 본 화면>)」이다.
+6. **확정**: `python3 .claude/skills/data-cleansing/scripts/rds_round.py resolve --round <회차>`. 이번 회차 장소만 카카오로 확정해 `$Z/data/resolved.json` 에 더하고, 감사 입력을 `$W/rdsfailed/review_batch.json`(바로 정하지 못한 것)과 `audit_auto.json`(바로 확정한 것)에 쓴다. `seed/.env.local` 의 카카오 키가 있어야 한다.
+7. **감사**: 바로 확정한 것도 모두 다시 본다(대상이 적어 전수).
+   - `audit_auto.json` 은 본 세션이 캡션 칸과 하나씩 맞춰 보고 `$Z/data/review_decisions_auto_<회차 꼬리>.json` 에 칸마다 `{"code", "order", "decision": "keep"|"replace"|"none", "kakao_place_id", "name", "reason"}` 을 적는다(회차 꼬리는 `1122`, 같은 날 두 번째면 `1122-2`).
+   - `review_batch.json` 은 Opus 에 맡긴다(`AUDIT.example.md` 를 본떠 자료, 칸 표, 할 일, 출력을 적음). 결과는 `$Z/data/review_decisions_<회차 꼬리>.json`.
+   - 확정 규칙: 이름이 겹치는 후보만 고르고, 캡션 주소와 위치 태그, 동네, 역, 지점명 단서와 맞아야 한다. 같은 이름 지점이 여럿인데 단서가 없으면 가장 가까운 곳을 고르지 않고 none 이다. 검색 API 에 없으면 카카오맵 웹(`seed/scripts/kakaomap_web.py search`, `detail`), 네이버 공식 검색(`naver_search.py local`, `blog`)으로 찾는다. 폐업한 가게는 고르지 않는다.
+   - 해외 장소는 구글 지도에서 찾아 `$Z/data/google_decisions_<회차 꼬리>.json` 에 적는다(`decisions.md` 「해외 장소」).
+8. **영업시간과 메뉴**: 붙인 카카오 장소 ID 를 띄어 써서 `$W/rdsfailed/kakao_ids.txt` 에 적고 `bash $W/rdsfailed/kakao.sh` 로 카카오맵 상세를 읽은 뒤(`kakao.jsonl`), `cd $W/rdsfailed && python3 place_info.py` 로 `$Z/data/place_info_<회차 꼬리>.json` 을 쓴다. 열마다 카카오맵 값을 먼저 쓰고 카카오맵에 없는 칸만 캡션 값이다. 카카오맵 가격이 캡션과 자릿수만 다르면 넣기 전에 작업자에게 묻고, 고치기로 하면 `round.json` 의 `rdsfailed.price_fix` 에 적고 다시 돌린다.
+9. **build**: `python3 .claude/skills/data-cleansing/scripts/rds_round.py build --round <회차>`. 이번 회차 결과를 `$Z/seed_data.json`, `excluded.json` 에 이어 붙인다. 찍힌 성공, 제외, 새 장소 수가 판단과 같은지 보고, `git diff $Z/seed_data.json` 이 이번 회차 줄만 더한 것인지 본다.
+10. **실패 목록과 기준 시각**: `python3 .claude/skills/data-cleansing/scripts/rds_round.py failed --round <회차> --operator <작업자>`. 실패로 남긴 게시물을 `seed/zones/_review/rds_failed.tsv` 맨 위에 media_id 내림차순으로 더하고, `failed_posts_checked.json` 의 `checked_until` 을 1단계 후보 값(읽기 때 운영의 마지막 공유 시각)으로 옮기고, `FAILED_POSTS.md` 를 다시 만든다. 찍힌 실패 수가 「운영 실패 수 − 찾은 게시물 수」와 같아야 하고, 「아직 보지 않음」은 0 이어야 한다.
+11. **표지**: 운영에 표지가 없던 게시물을 찾았으면 `$Z/media/<code>/` 의 첫 화면(cover.jpg, 캐러셀 slide_00.jpg)이 있는지 본다. 3단계 `make_cover_fix.py` 가 이 파일을 쓴다(git 에 넣지 않는 파일이라 같은 노트북에서 3단계를 한다).
+
+## 지난 회차 줄을 지키는 법
+
+- `rds_round.py` 는 이번 회차 targets 줄의 게시물만 다룬다. seed 의 `usershare_chunks.py`, `usershare_resolve.py`, `usershare_build.py` 를 직접 돌리지 않는다.
+- build 뒤 `git diff --stat seed/zones/_rdsfailed` 가 seed_data.json, excluded.json, targets.tsv, resolved.json, 이번 회차 판정 파일만 보여야 한다. 지난 회차 reel 이나 장소가 바뀌었으면 커밋하지 않고 원인을 찾는다.
+
+## 작업자에게 알릴 것
+
+- 찾은 게시물: shortcode, media_id, 붙인 장소 수와 대표 이름, 표지가 없던 게시물인지.
+- 실패로 둔 게시물: 이유 한 줄씩(FAILED_POSTS 분류와 같은 말).
+- 넣기 전에 물을 것: 자릿수가 다른 가격, 판단이 갈린 칸(인스타 원본 링크와 함께).

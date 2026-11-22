@@ -1,0 +1,94 @@
+SET SESSION group_concat_max_len = 1000000;
+START TRANSACTION READ ONLY;
+SET NAMES utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+SET time_zone = '+00:00';
+SELECT UTC_TIMESTAMP(6) AS now_utc,
+  (SELECT CONCAT(version, ' ', installed_on) FROM flyway_schema_history ORDER BY installed_rank DESC LIMIT 1) AS flyway_last,
+  (SELECT COUNT(*) FROM media WHERE extraction_status = 'FAILED') AS failed_media,
+  (SELECT COUNT(*) FROM media m WHERE m.extraction_status = 'FAILED' AND NOT EXISTS (SELECT 1 FROM shared_media s WHERE s.media_id = m.id)) AS failed_media_no_share,
+  (SELECT COUNT(*) FROM shared_media WHERE extraction_status = 'FAILED') AS failed_shares,
+  (SELECT COUNT(*) FROM media WHERE extraction_status = 'EXTRACTING') AS extracting_media,
+  (SELECT COUNT(*) FROM shared_media WHERE extraction_status = 'EXTRACTING') AS extracting_shares,
+  (SELECT COUNT(*) FROM media WHERE source_type = 'EXTRACTED' AND extraction_status = 'SUCCEEDED') AS extracted_ok_media,
+  (SELECT COUNT(*) FROM shared_media WHERE created_at > '{{CHECKED_UNTIL}}') AS shares_after_cp,
+  (SELECT COUNT(DISTINCT member_id) FROM shared_media WHERE created_at > '{{CHECKED_UNTIL}}') AS members_after_cp,
+  (SELECT DATE_FORMAT(MAX(created_at), '%Y-%m-%d %H:%i:%s.%f') FROM shared_media) AS last_share_utc,
+  (SELECT MAX(id) FROM media_places) AS max_mp_id,
+  (SELECT MAX(id) FROM places) AS max_place_id,
+  (SELECT COUNT(*) FROM places WHERE opening_hours IS NOT NULL) AS places_with_hours,
+  (SELECT COUNT(*) FROM places WHERE menus IS NOT NULL) AS places_with_menus,
+  (SELECT COUNT(*) FROM shared_media_reports) AS reports,
+  (SELECT MAX(id) FROM shared_media_reports) AS max_report_id,
+  (SELECT GROUP_CONCAT(CONCAT(x.map_provider, ' ', x.n) SEPARATOR ', ') FROM (SELECT map_provider, COUNT(*) AS n FROM places GROUP BY map_provider) x) AS places_by_provider\G
+SELECT DATE(sm.created_at + INTERVAL 9 HOUR) AS kst_day, sm.extraction_status AS share_status, COUNT(*) AS shares, COUNT(DISTINCT sm.media_id) AS media
+FROM shared_media sm WHERE sm.created_at > '{{CHECKED_UNTIL}}'
+GROUP BY kst_day, share_status ORDER BY kst_day, share_status;
+SELECT m.extraction_status AS media_status, sm.failure_reason AS share_reason, COUNT(*) AS failed_shares, COUNT(DISTINCT sm.media_id) AS media
+FROM shared_media sm JOIN media m ON m.id = sm.media_id
+WHERE sm.extraction_status = 'FAILED' AND sm.created_at > '{{CHECKED_UNTIL}}'
+GROUP BY m.extraction_status, sm.failure_reason ORDER BY media_status, share_reason;
+SELECT m.id AS media_id, m.media_shortcode AS shortcode, m.failure_reason AS reason, m.source_type AS src, m.extraction_version AS v,
+  COUNT(DISTINCT sm.id) AS shares, GROUP_CONCAT(DISTINCT sm.member_id ORDER BY sm.member_id) AS members, SUM(sm.deleted_at IS NOT NULL) AS del,
+  (SELECT COUNT(*) FROM shared_media_reports r JOIN shared_media s2 ON s2.id = r.shared_media_id WHERE s2.media_id = m.id) AS rep,
+  DATE_FORMAT(MAX(sm.created_at), '%Y-%m-%d %H:%i:%s.%f') AS last_shared_utc
+FROM media m JOIN shared_media sm ON sm.media_id = m.id
+WHERE m.extraction_status = 'FAILED'
+GROUP BY m.id
+HAVING MAX(sm.created_at) > '{{CHECKED_UNTIL}}'
+ORDER BY MAX(sm.created_at);
+SELECT COUNT(*) AS batch10_case FROM shared_media sm JOIN media m ON m.id = sm.media_id
+WHERE sm.extraction_status = 'FAILED' AND m.extraction_status = 'SUCCEEDED'
+  AND NOT EXISTS (SELECT 1 FROM shared_media o WHERE o.member_id = sm.member_id AND o.media_id = sm.media_id AND o.extraction_status = 'SUCCEEDED');
+SELECT GROUP_CONCAT(id ORDER BY id) AS failed_media_ids FROM media WHERE extraction_status = 'FAILED'\G
+SELECT t.*,
+  CASE
+    WHEN t.media_status = 'SUCCEEDED' AND t.places = 0 THEN 'CHECK_NO_PLACES'
+    WHEN t.share_status = 'SUCCEEDED' AND t.reported_at < '2026-11-08 10:50:02' THEN 'OK_MIGRATION'
+    WHEN t.share_status = 'SUCCEEDED' THEN 'CHECK_PLACES'
+    WHEN t.later_status = 'SUCCEEDED' THEN 'OK_RESHARED'
+    WHEN t.media_status = 'SUCCEEDED' THEN 'MEDIA_ONLY'
+    WHEN t.media_status = 'EXTRACTING' THEN 'EXTRACTING'
+    ELSE 'STILL_FAILED'
+  END AS verdict
+FROM (
+  SELECT r.id AS report_id, DATE_FORMAT(r.created_at, '%Y-%m-%d %H:%i') AS reported_at, sm.id AS share_id, sm.member_id,
+    DATE_FORMAT(sm.created_at, '%Y-%m-%d %H:%i') AS shared_at, sm.extraction_status AS share_status, sm.failure_reason AS share_reason,
+    sm.deleted_at IS NOT NULL AS share_deleted, m.id AS media_id, m.media_shortcode AS shortcode, m.source_type AS src,
+    m.extraction_version AS ver, m.extraction_status AS media_status, m.failure_reason AS media_reason,
+    (SELECT COUNT(*) FROM media_places mp WHERE mp.media_id = m.id) AS places,
+    (SELECT s2.extraction_status FROM shared_media s2
+     WHERE s2.member_id = sm.member_id AND s2.media_id = sm.media_id AND s2.created_at > sm.created_at
+     ORDER BY s2.created_at DESC, s2.id DESC LIMIT 1) AS later_status,
+    (SELECT COUNT(DISTINCT sp.place_id) FROM shared_media s3
+     JOIN shared_media_saved_places l ON l.shared_media_id = s3.id
+     JOIN saved_places sp ON sp.id = l.saved_place_id
+     WHERE s3.member_id = sm.member_id AND s3.media_id = sm.media_id) AS saved
+  FROM shared_media_reports r
+  JOIN shared_media sm ON sm.id = r.shared_media_id
+  JOIN media m ON m.id = sm.media_id
+  WHERE r.id > {{REPORT_FROM}}
+) AS t
+ORDER BY t.report_id\G
+SELECT p.map_provider, COUNT(DISTINCT m.id) AS audit_media, COUNT(*) AS new_app_links
+FROM media m JOIN media_places mp ON mp.media_id = m.id JOIN places p ON p.id = mp.place_id
+WHERE m.source_type = 'EXTRACTED' AND m.extraction_status = 'SUCCEEDED' AND mp.id > {{AUDIT_FROM}}
+  AND mp.id NOT IN (SELECT row_id FROM yeogidam_migration.mg_conv_row WHERE table_name = 'media_places')
+  AND mp.id NOT IN (SELECT row_id FROM yeogidam_migration.mg_fix_backup WHERE table_name = 'media_places' AND action = 'insert')
+GROUP BY p.map_provider WITH ROLLUP;
+WITH target AS (
+  SELECT DISTINCT mp.place_id FROM media_places mp
+  JOIN shared_media sm ON sm.media_id = mp.media_id AND sm.deleted_at IS NULL AND sm.extraction_status = 'SUCCEEDED'
+), dm_ins AS (
+  SELECT row_id AS place_id FROM yeogidam_migration.mg_fix_backup WHERE table_name = 'places' AND action = 'insert'
+  UNION SELECT place_id FROM yeogidam_migration.map_place WHERE inserted = 1 AND place_id IS NOT NULL
+  UNION SELECT row_id FROM yeogidam_migration.mg_conv_row WHERE table_name = 'places'
+)
+SELECT p.map_provider, (p.id IN (SELECT place_id FROM dm_ins)) AS dm_inserted,
+  CASE WHEN p.opening_hours IS NULL AND p.menus IS NULL THEN 'both_null' WHEN p.opening_hours IS NULL THEN 'hours_null' ELSE 'menus_null' END AS kind,
+  COUNT(*) AS places, MIN(p.id) AS min_id, MAX(p.id) AS max_id, MIN(p.created_at) AS first_utc, MAX(p.created_at) AS last_utc
+FROM places p
+WHERE p.id > {{PLACE_FROM}} AND (p.opening_hours IS NULL OR p.menus IS NULL) AND p.id IN (SELECT place_id FROM target)
+GROUP BY p.map_provider, dm_inserted, kind;
+SELECT COUNT(*) AS after_place_from, SUM(opening_hours IS NOT NULL AND menus IS NOT NULL) AS both_filled, SUM(map_provider = 'KAKAO') AS kakao
+FROM places WHERE id > {{PLACE_FROM}};
+COMMIT;

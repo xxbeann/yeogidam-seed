@@ -1,0 +1,82 @@
+START TRANSACTION READ ONLY;
+SET NAMES utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+SET time_zone = '+00:00';
+SELECT JSON_OBJECT('kind', 'checkpoint',
+  'snapshotUtc', DATE_FORMAT(UTC_TIMESTAMP(6), '%Y-%m-%d %H:%i:%s.%f'),
+  'maxMediaPlacesId', (SELECT MAX(id) FROM media_places),
+  'lastShareUtc', (SELECT DATE_FORMAT(MAX(created_at), '%Y-%m-%d %H:%i:%s.%f') FROM shared_media),
+  'lastExtractedMediaUtc', (SELECT DATE_FORMAT(MAX(created_at), '%Y-%m-%d %H:%i:%s.%f') FROM media WHERE source_type = 'EXTRACTED'),
+  'extractedSucceededMedia', (SELECT COUNT(*) FROM media WHERE source_type = 'EXTRACTED' AND extraction_status = 'SUCCEEDED'),
+  'placesByProvider', (SELECT JSON_OBJECTAGG(x.map_provider, x.n) FROM (SELECT map_provider, COUNT(*) AS n FROM places GROUP BY map_provider) x));
+SELECT JSON_OBJECT('kind', 'failed', 'mediaId', m.id, 'shortcode', m.media_shortcode, 'failureReason', m.failure_reason,
+  'sourceType', m.source_type, 'extractionVersion', m.extraction_version, 'thumbnailKey', m.thumbnail_key IS NOT NULL,
+  'createdAt', DATE_FORMAT(m.created_at, '%Y-%m-%d %H:%i:%s.%f'),
+  'shares', (SELECT COUNT(*) FROM shared_media s WHERE s.media_id = m.id),
+  'deletedShares', (SELECT COUNT(*) FROM shared_media s WHERE s.media_id = m.id AND s.deleted_at IS NOT NULL),
+  'reports', (SELECT COUNT(*) FROM shared_media_reports r JOIN shared_media s ON s.id = r.shared_media_id WHERE s.media_id = m.id),
+  'firstSharedAt', (SELECT DATE_FORMAT(MIN(s.created_at), '%Y-%m-%d %H:%i:%s.%f') FROM shared_media s WHERE s.media_id = m.id),
+  'lastSharedAt', (SELECT DATE_FORMAT(MAX(s.created_at), '%Y-%m-%d %H:%i:%s.%f') FROM shared_media s WHERE s.media_id = m.id),
+  'memberIds', (SELECT GROUP_CONCAT(DISTINCT s.member_id) FROM shared_media s WHERE s.media_id = m.id),
+  'caption', m.caption)
+FROM media m
+WHERE m.extraction_status = 'FAILED'
+  AND (SELECT MAX(s.created_at) FROM shared_media s WHERE s.media_id = m.id) > '{{CHECKED_UNTIL}}'
+ORDER BY m.id;
+WITH audit_media AS (
+  SELECT m.id FROM media m
+  WHERE m.source_type = 'EXTRACTED' AND m.extraction_status = 'SUCCEEDED'
+    AND EXISTS (SELECT 1 FROM media_places mp WHERE mp.media_id = m.id AND mp.id > {{AUDIT_FROM}}
+      AND mp.id NOT IN (SELECT row_id FROM yeogidam_migration.mg_conv_row WHERE table_name = 'media_places')
+      AND mp.id NOT IN (SELECT row_id FROM yeogidam_migration.mg_fix_backup WHERE table_name = 'media_places' AND action = 'insert'))
+), pi_media AS (
+  SELECT DISTINCT mp.media_id AS id FROM media_places mp
+  JOIN places p ON p.id = mp.place_id
+  JOIN shared_media sm ON sm.media_id = mp.media_id AND sm.deleted_at IS NULL AND sm.extraction_status = 'SUCCEEDED'
+  WHERE p.id > {{PLACE_FROM}} AND p.map_provider = 'KAKAO' AND (p.opening_hours IS NULL OR p.menus IS NULL)
+)
+SELECT JSON_OBJECT('kind', 'media', 'mediaId', m.id, 'shortcode', m.media_shortcode, 'sourceType', m.source_type,
+  'createdUtc', DATE_FORMAT(m.created_at, '%Y-%m-%d %H:%i:%s'), 'extractionVersion', m.extraction_version,
+  'shares', (SELECT COUNT(*) FROM shared_media s WHERE s.media_id = m.id),
+  'liveShares', (SELECT COUNT(*) FROM shared_media s WHERE s.media_id = m.id AND s.deleted_at IS NULL),
+  'firstSharedUtc', (SELECT DATE_FORMAT(MIN(s.created_at), '%Y-%m-%d %H:%i:%s') FROM shared_media s WHERE s.media_id = m.id),
+  'lastSharedUtc', (SELECT DATE_FORMAT(MAX(s.created_at), '%Y-%m-%d %H:%i:%s') FROM shared_media s WHERE s.media_id = m.id),
+  'audit', m.id IN (SELECT id FROM audit_media), 'pi', m.id IN (SELECT id FROM pi_media),
+  'caption', m.caption)
+FROM media m WHERE m.id IN (SELECT id FROM audit_media) OR m.id IN (SELECT id FROM pi_media)
+ORDER BY m.id;
+WITH audit_media AS (
+  SELECT m.id FROM media m
+  WHERE m.source_type = 'EXTRACTED' AND m.extraction_status = 'SUCCEEDED'
+    AND EXISTS (SELECT 1 FROM media_places mp WHERE mp.media_id = m.id AND mp.id > {{AUDIT_FROM}}
+      AND mp.id NOT IN (SELECT row_id FROM yeogidam_migration.mg_conv_row WHERE table_name = 'media_places')
+      AND mp.id NOT IN (SELECT row_id FROM yeogidam_migration.mg_fix_backup WHERE table_name = 'media_places' AND action = 'insert'))
+), pi_media AS (
+  SELECT DISTINCT mp.media_id AS id FROM media_places mp
+  JOIN places p ON p.id = mp.place_id
+  JOIN shared_media sm ON sm.media_id = mp.media_id AND sm.deleted_at IS NULL AND sm.extraction_status = 'SUCCEEDED'
+  WHERE p.id > {{PLACE_FROM}} AND p.map_provider = 'KAKAO' AND (p.opening_hours IS NULL OR p.menus IS NULL)
+)
+SELECT JSON_OBJECT('kind', 'link', 'mediaId', mp.media_id, 'linkId', mp.id, 'placeId', p.id,
+  'mapProvider', p.map_provider, 'externalPlaceId', p.external_place_id, 'countryCode', p.country_code, 'kakaoPlaceId', p.kakao_place_id,
+  'name', p.name, 'category', p.category, 'landLotAddress', p.land_lot_address, 'roadAddress', p.road_address,
+  'newLink', mp.id > {{AUDIT_FROM}},
+  'byDataMigration', mp.id IN (SELECT row_id FROM yeogidam_migration.mg_conv_row WHERE table_name = 'media_places')
+    OR mp.id IN (SELECT row_id FROM yeogidam_migration.mg_fix_backup WHERE table_name = 'media_places' AND action = 'insert'))
+FROM media_places mp JOIN places p ON p.id = mp.place_id
+WHERE mp.media_id IN (SELECT id FROM audit_media) OR mp.media_id IN (SELECT id FROM pi_media)
+ORDER BY mp.media_id, mp.id;
+SELECT JSON_OBJECT('kind', 'place', 'placeId', p.id, 'kakaoPlaceId', p.external_place_id, 'name', p.name, 'roadAddress', p.road_address,
+  'landLotAddress', p.land_lot_address, 'category', p.category, 'createdUtc', DATE_FORMAT(p.created_at, '%Y-%m-%d %H:%i:%s'),
+  'openingHoursMissing', p.opening_hours IS NULL, 'menusMissing', p.menus IS NULL,
+  'insertedByDataMigration', (p.id IN (SELECT row_id FROM yeogidam_migration.mg_fix_backup WHERE table_name = 'places' AND action = 'insert')
+    OR p.id IN (SELECT place_id FROM yeogidam_migration.map_place WHERE inserted = 1 AND place_id IS NOT NULL)
+    OR p.id IN (SELECT row_id FROM yeogidam_migration.mg_conv_row WHERE table_name = 'places')),
+  'mediaIds', (SELECT JSON_ARRAYAGG(z.media_id) FROM (SELECT DISTINCT mp.media_id FROM media_places mp
+    JOIN shared_media sm ON sm.media_id = mp.media_id AND sm.deleted_at IS NULL AND sm.extraction_status = 'SUCCEEDED'
+    WHERE mp.place_id = p.id) z))
+FROM places p
+WHERE p.id > {{PLACE_FROM}} AND p.map_provider = 'KAKAO' AND (p.opening_hours IS NULL OR p.menus IS NULL)
+  AND EXISTS (SELECT 1 FROM media_places mp JOIN shared_media sm ON sm.media_id = mp.media_id AND sm.deleted_at IS NULL AND sm.extraction_status = 'SUCCEEDED'
+    WHERE mp.place_id = p.id)
+ORDER BY p.id;
+COMMIT;

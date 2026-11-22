@@ -1,0 +1,18 @@
+#!/bin/bash
+# data-migration {{ROUND}} batch check: read-only queries (START TRANSACTION READ ONLY), results packed here (mode 600)
+set -uo pipefail
+cd "$(dirname "$0")" || exit 1
+umask 077
+M="mysql --defaults-extra-file=$HOME/yeogidam-migration/my.cnf --ssl --default-character-set=utf8mb4"
+{ echo "== folder"; ls -la "$HOME/yeogidam-migration"; df -h / | tail -1; } > info.txt 2>&1
+$M --table yeogidam < counts.sql > counts.txt 2>&1
+$M --batch --raw --skip-column-names yeogidam < export.sql > export.jsonl 2> export.err
+{ echo "== export"; wc -l < export.jsonl; grep -o '"kind": "[a-z]*"' export.jsonl | sort | uniq -c; } >> info.txt
+cat info.txt export.err
+if command -v xz > /dev/null; then tar cf - info.txt counts.txt export.jsonl export.err | xz -9 > out.pack; echo pack=xz; else tar czf out.pack info.txt counts.txt export.jsonl export.err; echo pack=gzip; fi
+rm -f part-*
+base64 -w0 out.pack > out.b64 && split -b 50000 -d -a 2 out.b64 part-
+wc -c counts.txt export.jsonl out.pack out.b64
+echo "== parts $(ls part-* | wc -l)"
+sleep 3
+bash show.sh 0

@@ -17,6 +17,18 @@ EOF
 
 22번 포트는 캠퍼스와 VPN에서만 열린다. 밖에서는 AWS 콘솔 Session Manager로 같은 서버에 들어가 `batch/make_batch.py`가 찍는 명령을 붙여 넣고, 고치기 여러 개를 한 번에 넣을 때는 `batch/make_ssm_bundle.py`가 만든 묶음(`work/ssm/<이름>/steps.html`)을 쓴다.
 
+## 배치 작업 한 회차(데이터 클렌징, 2026-11-22부터)
+
+정콩과 러키 누가 돌려도 같은 결과가 나오도록, 회차마다 스크래치패드에 손으로 쓰던 스크립트를 `batch/` 도구로 옮겼다. 순서와 판단 기준은 저장소 `.claude/skills/data-cleansing/`(Claude 가 따르는 `SKILL.md` 와 `references/`, 작업자가 따르는 `RUNBOOK.md`)에 있고, seed 단계 도구와 서브에이전트 지시문은 같은 폴더 `templates/`, `scripts/` 에 있다. 2026-11-22 회차 입력으로 돌려 읽기 묶음, 내보내기, 회차 batch, 연결 고치기, 영업시간과 메뉴 SQL, 표지 WebP 와 seed 결과 파일이 그때 결과와 같게 나오는 것을 확인했다.
+
+| 단계 | 도구(`data-migration/`에서) | 결과 |
+|---|---|---|
+| 회차 잡기 | `batch/round_lock.py start --round <회차> --by <작업자>` | `batch/round_state.json` 의 inProgress |
+| 운영 읽기 | `batch/make_read.py --round <회차> --copy`, `batch/decode_read.py`, `batch/build_exports.py` | `work/read/<읽기 폴더>/`, `work/failed_<꼬리표>/`, `work/link_audit_<꼬리표>/`, `work/place_details_<꼬리표>/` |
+| SQL | `batch/make_batch.py`, `batch/make_cover_fix.py`, `batch/make_relink.py`, `batch/make_place_info.py` | `work/batch/<고치기>/` |
+| 넣기 묶음 | `batch/make_round_bundle.py --round <회차>` | `work/ssm/batch_<날짜>/`(steps.html, expect.json, cleanup.txt) |
+| 기록 | `batch/make_records.py --round <회차> --after <after.txt> --write-state` | `work/read/<읽기 폴더>/records.md`, `batch/round_state.json` |
+
 ## 썸네일 이미지 단계
 
 필요한 것은 macOS(`sips`), `cwebp`(`brew install webp`), Python 3(표준 라이브러리만), supabase CLI 로그인(목록 만들기), 운영 앱 서버 접속 설정(아래 「운영 앱 서버 접속」)과 캠퍼스나 VPN 회선(올리기)이다. 썸네일은 WebP로 만들어 올린다(2026-10-15 결정). 두 스크립트 모두 `--format jpeg`를 주면 10월 10일의 JPEG 규칙으로 돌아간다.

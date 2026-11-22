@@ -1,0 +1,33 @@
+# 2b: 성공 게시물 검사(연결 감사)
+
+지난 감사 뒤 앱이 장소를 붙인 성공 게시물마다, 붙은 장소가 게시물이 소개한 가게와 같은지 보고 틀린 연결과 빠진 칸을 정한다. 결과는 3단계 `make_relink.py` 가 읽어 연결을 바꾸거나 빼고, 빠진 칸을 칸 순서대로 붙인다. 2026-11-09 1차부터 2026-11-22 14차까지 같은 방법으로 했다(seed `zones/_linkaudit/README.md`).
+
+## 순서
+
+회차 폴더는 `W=data-migration/work/seedwork/<회차>/linkaudit` 이다. 스크립트는 모두 그 폴더에서 돌린다.
+
+1. **받기**: `rdsfailed/fetch.sh` 가 `codes.txt` 의 검사 게시물도 `seed/zones/_linkaudit/data/posts/usershare.json` 과 `media/` 에 받는다(사진과 프레임). 로그아웃으로 열리지 않는 게시물은 캡션 주소로 정할 수 있으면 그대로 두고, 사진이 꼭 필요하면 2a 3번처럼 로그인 크롬으로 읽는다.
+2. **코드 넘김**: `python3 prefilter.py 2`. 장소 이름(지점명을 뗀 이름 포함)과 장소 주소의 구, 동, 길 이름이 캡션에 함께 있는 연결은 맞음으로 넘기고(`auto_same.json`), 나머지는 Sonnet 묶음(`chunks/chunk_NN.json`)으로 나눈다. 여러 도시에 있는 지역 낱말(중구, 서구, 신사 등)만 맞은 연결과 두 글자 이하 이름은 넘기지 않는다. 새 제보 게시물의 연결과 `round.json` 의 `linkaudit.force` 에 적은 연결도 넘기지 않는다.
+   - 묶음을 맡기기 전에 캡션을 훑어 코드가 넘기면 안 되는 연결(지역 낱말이 가게 이름 안에만 있음, 캡션 칸 이름과 장소 이름이 조금 다름, 서울 글에 다른 도시 장소)을 `force` 에 적고 다시 돌린다.
+3. **캡션 대조**(Sonnet, 묶음마다 하나): `SONNET.md` 의 「이번 회차에서 더 볼 것」을 채운 뒤 맡긴다. 연결마다 same, different, branch_unclear, not_in_caption 을 정하고, 게시물마다 해외 여부, DM 글 여부, 캡션에서 빠진 장소(missing), 사진 목록 글 여부를 적는다. 결과는 `out/chunk_NN.json`.
+4. **모으기**: `python3 collect.py 2`. 빠짐, 겹침, 캡션 인용이 실제 캡션에 있는지 검사하고(문제가 있으면 멈춤), 사진까지 볼 게시물을 Opus 묶음(`op_in/op_NN.json`)으로 나눈다. 사진까지 볼 것은 같음이 아닌 연결, Sonnet 이 알린 연결, `seed_check`(Google 연결과 본 세션이 고른 연결), 새 제보 게시물의 모든 연결, 빠진 장소가 있거나 목록이 사진에 있는 게시물이다.
+5. **사진 판독**(Opus, 묶음마다 하나): `OPUS.md` 의 「이번 감사에서 더 볼 것」을 채운다. 게시물마다 짚을 것(목록 글의 칸 수, 의심 가는 연결과 이유, 빠진 칸 후보, 제보 내용)을 적는다. Opus 는 사진과 프레임을 모두 보고, 틀린 연결의 옳은 가게와 빠진 칸을 카카오(검색 API, 카카오맵 웹, 네이버 공식 검색)에서 찾아 카카오맵 영업시간과 메뉴까지 적는다. 결과는 `op_out/op_NN.json`.
+6. **판단 정리**: Opus 결과를 본 세션이 다시 본다.
+   - `needs_user` 가 있으면 사진, 촘촘한 프레임(`ffmpeg`), 검색으로 한 번 더 보고, 그래도 가려지지 않으면 작업자에게 원본 링크와 함께 묻는다.
+   - 본 세션이 바꾼 판단과 작업자 결정은 `decisions.json` 에 적는다. 꼴은 `{"rows": {"<link_id>": 덮어쓸 판단}, "adds": {"<shortcode>|<order>": 덮어쓸 칸 또는 null(지움)}, "place_override": {"<카카오 ID>": {"opening_hours", "menus", "evidence"}}, "lists": {"<shortcode>": 칸 목록}, "list_totals": {...}, "prev_audit_items": [...]}` 이다. 판단 하나는 `{"verdict": "same"|"wrong", "correct": 장소 또는 null, "correct_google": ..., "already_linked": ..., "reason": "...", "stage": "seed-data 확인"}` 꼴이다.
+   - 해외 장소가 틀렸으면 구글 지도에서 옳은 가게를 찾아 `correct_google` 로 적는다(`decisions.md` 「해외 장소」).
+   - 운영에 이미 있는 장소를 옳은 가게로 붙일 때는 운영 이름(`media.json` 이나 영향 조회)이 지금 카카오맵 이름과 같은지 본다. 카카오에서 이름이 바뀐 같은 가게면 넣은 뒤 이름 고치기가 필요하다고 작업자에게 알린다(2026-11-22 덕수궁 「사랑」 사례, `exceptions.md`).
+7. **결과 쓰기**: `round.json` 의 `linkaudit.rules_extra`(이번 회차에서 적어 둘 판단, 한 줄씩)와 필요하면 `scope` 를 채운 뒤 `python3 final.py`. seed `zones/_linkaudit/` 에 `wrong_links_<날짜>.json`(바꾸거나 뺄 연결 items, 빠진 칸 adds, 칸 순서 lists, 해외만 overseas_only), `link_review_<날짜>.json`(모든 연결의 판단과 근거), 필요하면 `ambiguous_links_<날짜>.json` 을 쓰고, `checkpoint.json` 을 이번 읽기 값으로 옮기며(지난 값은 history), `targets.tsv` 의 회차 줄에 Sonnet 이 가르지 못한 수를 적는다.
+8. 찍힌 counts(맞음, 바꿈, 뺌, 빠진 칸)를 확인하고, 장소가 하나도 남지 않는 게시물(실패로 바뀜)이 있으면 2a 10번처럼 실패 목록에 더할 준비를 한다(그 게시물은 넣은 뒤 운영에서 실패가 된다).
+
+## 결과 파일 꼴(3단계 make_relink.py 가 읽음)
+
+- `items[]`: `link_id`, `wrong_place_id`, `shortcode`, `media_id`, `wrong_place_name`, `map_provider`, `correct`(옳은 카카오 장소: kakao_place_id, name, address, road_address, latitude, longitude, category, telephone, opening_hours, menus, evidence 또는 null), `correct_google`, `already_linked`(같은 게시물에 이미 붙은 옳은 장소의 place_id 와 이름), `reason`.
+- `adds[]`: `shortcode`, `media_id`, `order`(목록 칸 번호, 1부터), `name_in_post`, `place`(카카오 장소 또는 null), `seen`, `reason`. 해외 칸은 `google` 과 `found_shop`.
+- `lists[]`: adds 가 있는 게시물의 칸 순서(칸마다 지금 연결 link_id 나 새로 붙일 add_kakao_id).
+
+## 작업자에게 알릴 것
+
+- 맞음, 잘못 붙음(바꿈, 뺌), 빠진 칸(붙임, 붙이지 않음), 가를 수 없음 수.
+- 제보 게시물 판정(연결마다 맞음, 바꿈, 뺌과 이유).
+- 바꾸는 연결과 빼는 연결 이름 몇 개, 실패로 바뀌는 게시물, 작업자가 정해야 할 것.

@@ -12,6 +12,7 @@ data-migration은 운영 Supabase의 실사용자 데이터와 woowa-prototype �
 - `user-mail/`: 실패 게시물을 채운 batch 뒤, 공유했던 회원에게 보낼 안내 메일 HTML을 `make_mail.py --batch <번호> --name <회원번호>=<이름>`으로 만든다. 메일은 정콩이 Gmail로 직접 보내고, `@kakao.com` 주소는 카카오메일이 꺼져 있으면 반송된다.
 - `winner-mail/`: 오픈 이벤트 스타벅스 기프티콘 당첨자에게 보낼 안내 메일 HTML을 `make_mail.py --member <회원번호> --name <회원번호>=<이름>`으로 만든다. DB와 서버에 붙지 않고, 메일에는 @yeogidamm DM과 메일 답장 중 편한 쪽으로 기프티콘을 받는 방법을 적는다. 메일은 정콩이 Gmail로 직접 보내고, `@kakao.com` 주소로 보낸 메일이 반송되면 @yeogidamm DM 연락을 기다린다.
 - `user-report/`: 유저 데이터 리포트(스프린트별, 데일리) 집계. 리포트 숫자 요청이 오면 `user-report/README.md`의 계정 구분(내부, 고정 테스터, 사용성 테스트, 외부)과 지표 정의를 따르고, 운영 조회는 정콩이 이 세션에서 직접 승인한 뒤 `user-report/run.sh pull`로만 한다. 새로 찾은 내부 계정과 테스터는 정콩이 정한 뒤 `user-report/accounts.tsv`에 근거와 함께 더한다.
+- `batch/`의 회차 도구(2026-11-22): `make_read.py`(SSM 읽기 묶음), `decode_read.py`(결과 조각 받기), `build_exports.py`(seed 단계 세 목록), `make_cover_fix.py`(표지 고치기), `make_round_bundle.py`(넣기 묶음과 확인 기준), `make_records.py`(넣은 뒤 확인, 노션 글, 다음 기준값), `round_lock.py`(회차 잠금), `round_state.json`(다음 회차 장소 id, 제보 id, 마지막 batch), `roundlib.py`(이름 규칙). 한 회차 순서는 저장소 `.claude/skills/data-cleansing/`에 있고, 스크래치패드에 회차마다 손으로 쓰던 스크립트를 대신한다.
 - 앞으로 더할 것: 시드와 Supabase 내보내기, 변환 SQL(`sql/`), 컷오버 실행 절차.
 
 ## 안전 규칙
