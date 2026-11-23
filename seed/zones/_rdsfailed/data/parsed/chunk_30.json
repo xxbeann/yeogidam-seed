@@ -1,0 +1,204 @@
+[
+ {
+  "code": "Dda9ofvPJZa",
+  "handle": "dohooneat",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "수야찌짐",
+    "search_name": "수야찌짐",
+    "address_raw": "대구 중구 대신동 115-378 맞은편 (119 위치 맞은편)",
+    "hint": "대구 중구 서문시장",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "부추전",
+      "price": 4000
+     },
+     {
+      "name": "배추전",
+      "price": 4000
+     },
+     {
+      "name": "깻잎전",
+      "price": 4000
+     },
+     {
+      "name": "김치전",
+      "price": 4000
+     }
+    ],
+    "seen": [
+     "cover.jpg: 「대구 서문시장 4천원 찌짐집」 자막, 뒤에 대신119안전센터 건물",
+     "f01.jpg, w_parse/Dda9ofvPJZa/g001.jpg, g002.jpg(판 확대 g001_board.jpg, g002_board.jpg): 노란 메뉴판 「수야찌짐」 아래 「부추전 4,000원」, 「배추전 4,000원」, 「깻잎전 4,000원」, 「김치전 4,000원」, 앞자리가 가려진 주문 전화번호(옮기지 않음)",
+     "f03.jpg: 「4천원이요?」 자막, 뒤에 「119 대신119안전센터」 간판",
+     "f08.jpg, f09.jpg: 손님 자막 「아~ 일요일 놀고」, 「월요일에서 토요일까지만 해요?」뿐이고 시각이 없어 영업시간은 적지 않음",
+     "f11.jpg: 「(서문시장 수야찌짐 이에요!)」 자막"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "w_parse/Dda9ofvPJZa/g001.jpg",
+   "w_parse/Dda9ofvPJZa/g002.jpg",
+   "w_parse/Dda9ofvPJZa/g003.jpg",
+   "w_parse/Dda9ofvPJZa/g004.jpg",
+   "w_parse/Dda9ofvPJZa/g001_board.jpg",
+   "w_parse/Dda9ofvPJZa/g002_board.jpg"
+  ]
+ },
+ {
+  "code": "DeyES3QjURN",
+  "handle": "zzuring2",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "뽁식당 대구동성로점",
+    "search_name": "뽁식당",
+    "address_raw": "대구광역시 중구 동성로3가 96",
+    "hint": "대구동성로점",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "알리오올리오",
+      "price": 5500
+     },
+     {
+      "name": "봉골레 파스타",
+      "price": 6900
+     },
+     {
+      "name": "쉬림프파스타",
+      "price": 7900
+     },
+     {
+      "name": "치폴레포테이토피자",
+      "price": 12900
+     },
+     {
+      "name": "소갈비살찹스테이크",
+      "price": 13900
+     }
+    ],
+    "seen": [
+     "f01.jpg: 「동성로 미진분식 옆」 자막",
+     "w_parse/DeyES3QjURN/full_3_5.jpg: 주문 키오스크 「알리오 올리오 ₩5,500」, 「봉골레 파스타 ₩6,900」(맨 위 품절 메뉴는 이름이 안 보여 뺌)",
+     "w_parse/DeyES3QjURN/full_4_5.jpg, full_22_0.jpg: 간판 「CASUAL RESTAURANT BBOKSIKDANG」, 「뽁식당 대구동성로점」, 끝이 잘린 070 전화번호(옮기지 않음)",
+     "f03.jpg, f04.jpg, f05.jpg, f06.jpg: 자막 「알리오올리오 5500원」, 「쉬림프파스타 7900원」, 「치폴레포테이토피자 12900원」, 「소갈비살찹스테이크 13900원」",
+     "w_parse/DeyES3QjURN/sheet.jpg: 세트 자막 「3만원대」, 「파스타2개+피자1판」, 「스프2개+음료수까지」는 세트 이름과 정확한 가격이 없어 메뉴로 적지 않음, 소금 아이스크림은 리뷰 이벤트 서비스라 뺌"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "w_parse/DeyES3QjURN/sheet.jpg",
+   "w_parse/DeyES3QjURN/full_3_0.jpg",
+   "w_parse/DeyES3QjURN/full_3_5.jpg",
+   "w_parse/DeyES3QjURN/full_4_5.jpg",
+   "w_parse/DeyES3QjURN/full_22_0.jpg"
+  ]
+ }
+]

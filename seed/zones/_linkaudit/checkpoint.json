@@ -1,33 +1,33 @@
 {
- "snapshotUtc": "2026-11-22 02:57:33.087840",
- "lastShareUtc": "2026-11-22 02:32:11.527170",
- "maxMediaPlacesId": 37513,
+ "snapshotUtc": "2026-11-23 03:32:20.372117",
+ "lastShareUtc": "2026-11-23 02:41:25.831103",
+ "maxMediaPlacesId": 37819,
  "placesByProvider": {
-  "KAKAO": 13009,
-  "GOOGLE": 385
+  "KAKAO": 13178,
+  "GOOGLE": 399
  },
- "lastExtractedMediaUtc": "2026-11-22 02:32:11.523305",
- "extractedSucceededMedia": 1190,
- "previousMaxMediaPlacesId": 37367,
+ "lastExtractedMediaUtc": "2026-11-23 02:41:25.826088",
+ "extractedSucceededMedia": 1232,
+ "previousMaxMediaPlacesId": 37513,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "seed-data 2026-11-22(배치 작업)",
+ "auditedBy": "러키 2026-11-23(배치 작업)",
  "counts": {
-  "links": 139,
-  "same": 129,
+  "links": 211,
+  "same": 201,
   "wrong": 10,
-  "same_by_code": 57,
-  "same_by_sonnet": 20,
-  "same_by_opus": 52,
-  "wrong_with_correct": 7,
-  "wrong_already_linked": 1,
+  "same_by_code": 51,
+  "same_by_sonnet": 40,
+  "same_by_opus": 110,
+  "wrong_with_correct": 8,
+  "wrong_already_linked": 0,
   "wrong_google_correct": 0,
   "prev_audit_items": 0,
   "wrong_no_correct": 2,
-  "wrong_google": 0,
+  "wrong_google": 2,
   "overseas_only": 0,
-  "adds": 11,
-  "adds_found": 9,
-  "adds_not_found": 2
+  "adds": 2,
+  "adds_found": 2,
+  "adds_not_found": 0
  },
  "history": [
   {
@@ -381,6 +381,38 @@
     "adds": 0,
     "adds_found": 0,
     "adds_not_found": 0
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-22 02:57:33.087840",
+   "lastShareUtc": "2026-11-22 02:32:11.527170",
+   "maxMediaPlacesId": 37513,
+   "placesByProvider": {
+    "KAKAO": 13009,
+    "GOOGLE": 385
+   },
+   "lastExtractedMediaUtc": "2026-11-22 02:32:11.523305",
+   "extractedSucceededMedia": 1190,
+   "previousMaxMediaPlacesId": 37367,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "seed-data 2026-11-22(배치 작업)",
+   "counts": {
+    "links": 139,
+    "same": 129,
+    "wrong": 10,
+    "same_by_code": 57,
+    "same_by_sonnet": 20,
+    "same_by_opus": 52,
+    "wrong_with_correct": 7,
+    "wrong_already_linked": 1,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 2,
+    "wrong_google": 0,
+    "overseas_only": 0,
+    "adds": 11,
+    "adds_found": 9,
+    "adds_not_found": 2
    }
   }
  ]

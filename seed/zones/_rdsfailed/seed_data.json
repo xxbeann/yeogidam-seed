@@ -34570,6 +34570,267 @@
      "price": null
     }
    ]
+  },
+  {
+   "kakao_place_id": "27464044",
+   "name": "서문시장",
+   "category": "가정,생활 > 시장",
+   "road_address": "대구 중구 큰장로26길 45",
+   "address": "대구 중구 대신동 115-378",
+   "latitude": 35.868908632375664,
+   "longitude": 128.58077341965037,
+   "telephone": "053-256-6341",
+   "source_address": "대구 중구 대신동 115-378 맞은편 (119 위치 맞은편)",
+   "thumbnail_file": "media/Dda9ofvPJZa/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "18:00"
+      }
+     ]
+    }
+   ],
+   "menus": null
+  },
+  {
+   "kakao_place_id": "1368936741",
+   "name": "뽁식당 대구동성로점",
+   "category": "음식점",
+   "road_address": "대구 중구 동성로 8-6",
+   "address": "대구 중구 동성로3가 96",
+   "latitude": 35.86740368520918,
+   "longitude": 128.59454695826008,
+   "telephone": null,
+   "source_address": "대구광역시 중구 동성로3가 96",
+   "thumbnail_file": "media/DeyES3QjURN/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "16:00",
+       "closesAt": "21:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "알리오올리오 파스타",
+     "price": 5500
+    },
+    {
+     "name": "봉골레 파스타",
+     "price": 6900
+    },
+    {
+     "name": "쉬림프로제 파스타",
+     "price": 7900
+    },
+    {
+     "name": "수란 크림 파스타",
+     "price": 7900
+    },
+    {
+     "name": "토봉이 파스타",
+     "price": 7900
+    },
+    {
+     "name": "오감베로 파스타",
+     "price": 8900
+    },
+    {
+     "name": "먹물 파스타",
+     "price": 8900
+    },
+    {
+     "name": "만조 파스타",
+     "price": 8900
+    },
+    {
+     "name": "할라피뇨 크림파스타",
+     "price": 8900
+    },
+    {
+     "name": "프레쉬트러플 버터 파스타",
+     "price": 9900
+    },
+    {
+     "name": "비프 엔칠라다 파스타",
+     "price": 10900
+    },
+    {
+     "name": "뽁메이드 라자냐",
+     "price": 11900
+    },
+    {
+     "name": "보타르가 파스타",
+     "price": 9900
+    },
+    {
+     "name": "옥수수크림 뇨끼",
+     "price": 11900
+    },
+    {
+     "name": "단호박 뇨끼",
+     "price": 11900
+    },
+    {
+     "name": "베이컨 로제 파스타",
+     "price": 9900
+    },
+    {
+     "name": "베이컨 수란 크림파스타",
+     "price": 9900
+    },
+    {
+     "name": "베이컨 토마토파스타",
+     "price": 9900
+    },
+    {
+     "name": "까르보나라파스타",
+     "price": 9900
+    }
+   ]
   }
  ],
  "reels": [
@@ -36400,6 +36661,40 @@
    "rds_media_id": 17718,
    "group": "B_spring",
    "round": "2026-11-22"
+  },
+  {
+   "shortcode": "Dda9ofvPJZa",
+   "canonical_url": "https://www.instagram.com/reel/Dda9ofvPJZa/",
+   "author_username": "dohooneat",
+   "description": "서문시장 4천원 찌짐집\n대구 서문시장에서 만난 4천 원짜리 수야찌짐.\n\n가격이 저렴해서 가볍게 주문했는데\n접시를 꽉 채울 정도로 크기가 엄청 큽니다.\n\n바로 앞에서 노릇노릇하게 부쳐주시는데\n세월의 흔적이 느껴지는 노포 분위기까지 더해져\n서문시장 특유의 정겨운 시장 인심을 제대로 느끼고 왔어요 :)\n\n■ 수야찌짐\n대구 중구 대신동 115-378 맞은편\n(119 위치 맞은편)\n\n#서문시장맛집 #대구중구맛집 #서문시장2지구 #서문시장 #대구맛집",
+   "thumbnail_file": "media/Dda9ofvPJZa/cover.jpg",
+   "kakao_place_ids": [
+    "27464044"
+   ],
+   "taken_at": 1789718715,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17726,
+   "group": "B_spring",
+   "round": "2026-11-23"
+  },
+  {
+   "shortcode": "DeyES3QjURN",
+   "canonical_url": "https://www.instagram.com/reel/DeyES3QjURN/",
+   "author_username": "zzuring2",
+   "description": "동성로 미진분식 옆 5500원 초초신상 파스타🍝\n\n동성로 중심가에 새로 생긴 신상 핫플이라\n식사 시간대엔 어김없이 손님들로 붐비지만\n테이블 간격이 넓어서 편하게 먹기 좋은 곳!\n\n알리오, 쉬림프 등 파스타 종류가 다양한데\n가성비를 원하시면 피자세트 추천해욥\n3만 원대에 메인 요리부터 음료까지 다 나와\n2인이서 푸짐하게 즐기기에 좋더라구요?\n\n5,000원대 알리오올리오 위에 마늘 풍미 가득한\n오일을 입혀 깔끔하고 고소하게 내어주시는데\n자극적이거나 느끼함 없이 담백한 맛이에요.\n\n네이버 리뷰 작성 시 엑스트라버진 오일을 뿌린\n소금 아이스크림도 주니 동성로맛집\n찾으시는 분들은 꼭 가보세용 (ง•̀_•́)ง\n\n🍝 뽁식당 대구동성로점\n📍 대구광역시 중구 동성로3가 96\n⏰ 매일 11:00 - 21:00\n\n#뽁식당 #동성로핫플 #대구핫플 #대구신상 #대구가성비 #대구데이트",
+   "thumbnail_file": "media/DeyES3QjURN/cover.jpg",
+   "kakao_place_ids": [
+    "1368936741"
+   ],
+   "taken_at": 1792641399,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17738,
+   "group": "B_spring",
+   "round": "2026-11-23"
   }
  ]
 }

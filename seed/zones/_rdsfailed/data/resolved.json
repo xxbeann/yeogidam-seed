@@ -38149,5 +38149,220 @@
     }
    ]
   }
+ ],
+ "Dda9ofvPJZa": [
+  {
+   "order": 0,
+   "name_as_written": "수야찌짐",
+   "search_name": "수야찌짐",
+   "address_raw": "대구 중구 대신동 115-378 맞은편 (119 위치 맞은편)",
+   "hint": "대구 중구 서문시장",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.8688971645706,
+     "lng": 128.580775184658
+    }
+   ],
+   "region_strong": [
+    "대구",
+    "중구"
+   ],
+   "region_soft": [
+    "대신동",
+    "맞은편",
+    "위치"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "9159619",
+     "name": "수야집",
+     "category": "음식점 > 한식 > 육류,고기 > 오리",
+     "road_address": "부산 서구 꽃마을로 164-25",
+     "address": "부산 서구 서대신동3가 7-14",
+     "latitude": 35.12758910132831,
+     "longitude": 129.00768386862893,
+     "telephone": "051-244-1350",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 91039
+     }
+    }
+   ]
+  }
+ ],
+ "DeyES3QjURN": [
+  {
+   "order": 0,
+   "name_as_written": "뽁식당 대구동성로점",
+   "search_name": "뽁식당",
+   "address_raw": "대구광역시 중구 동성로3가 96",
+   "hint": "대구동성로점",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.8674045847065,
+     "lng": 128.594526716202
+    }
+   ],
+   "region_strong": [
+    "대구",
+    "중구"
+   ],
+   "region_soft": [
+    "대구동성로점"
+   ],
+   "picked": {
+    "kakao_place_id": "1368936741",
+    "name": "뽁식당 대구동성로점",
+    "category": "음식점",
+    "road_address": "대구 중구 동성로 8-6",
+    "address": "동성로3가 96",
+    "latitude": 35.86740368520918,
+    "longitude": 128.59454695826008,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 2
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1368936741",
+     "name": "뽁식당 대구동성로점",
+     "category": "음식점",
+     "road_address": "대구 중구 동성로 8-6",
+     "address": "동성로3가 96",
+     "latitude": 35.86740368520918,
+     "longitude": 128.59454695826008,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2
+     }
+    },
+    {
+     "kakao_place_id": "1796725176",
+     "name": "뽁식당 진주점",
+     "category": "음식점 > 양식 > 뽁식당",
+     "road_address": "경남 진주시 에나로 85",
+     "address": "경남 진주시 충무공동 31-10",
+     "latitude": 35.1777204836883,
+     "longitude": 128.138552896032,
+     "telephone": "0507-1441-3440",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 87087
+     }
+    },
+    {
+     "kakao_place_id": "1236983273",
+     "name": "뽁식당 거제점",
+     "category": "음식점 > 양식 > 뽁식당",
+     "road_address": "경남 거제시 계룡로9길 9",
+     "address": "경남 거제시 고현동 512-1",
+     "latitude": 34.878903027081925,
+     "longitude": 128.62155011214986,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 109944
+     }
+    },
+    {
+     "kakao_place_id": "1141175671",
+     "name": "뽁식당 광양점",
+     "category": "음식점 > 양식 > 뽁식당",
+     "road_address": "전남광주통합특별시 광양시 눈소7길 8-9",
+     "address": "전남광주통합특별시 광양시 마동 1822",
+     "latitude": 34.9413319284971,
+     "longitude": 127.710584486564,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 130467
+     }
+    },
+    {
+     "kakao_place_id": "969757885",
+     "name": "뽁식당 천안점",
+     "category": "음식점 > 양식 > 뽁식당",
+     "road_address": "충남 천안시 동남구 먹거리9길 21",
+     "address": "충남 천안시 동남구 신부동 459-10",
+     "latitude": 36.8176538356688,
+     "longitude": 127.156171324467,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 166613
+     }
+    },
+    {
+     "kakao_place_id": "326688679",
+     "name": "뽁식당 당진점",
+     "category": "음식점 > 양식 > 뽁식당",
+     "road_address": "충남 당진시 송악읍 반촌로 161-3",
+     "address": "충남 당진시 송악읍 반촌리 836-10",
+     "latitude": 36.9050889297637,
+     "longitude": 126.701308195321,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 205017
+     }
+    },
+    {
+     "kakao_place_id": "574859649",
+     "name": "뽁식당 행궁점",
+     "category": "음식점 > 양식 > 뽁식당",
+     "road_address": "경기 수원시 팔달구 신풍로 34-1",
+     "address": "경기 수원시 팔달구 신풍동 221-19",
+     "latitude": 37.28399578671639,
+     "longitude": 127.01496399433337,
+     "telephone": "070-4047-4546",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 211433
+     }
+    },
+    {
+     "kakao_place_id": "958105313",
+     "name": "뽁식당 금곡동점",
+     "category": "음식점 > 양식 > 뽁식당",
+     "road_address": "경기 수원시 권선구 금곡로196번길 62",
+     "address": "경기 수원시 권선구 금곡동 1124-1",
+     "latitude": 37.273157658950005,
+     "longitude": 126.95494533005697,
+     "telephone": "070-4353-2656",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 214171
+     }
+    }
+   ]
+  }
  ]
 }

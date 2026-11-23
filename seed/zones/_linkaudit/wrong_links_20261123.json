@@ -1,0 +1,1473 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-23T12:56:38+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 42개에 앱이 붙인 장소 연결 211건 감사(2026-11-23 03:32:20 UTC 조회, media_places.id 37514~37819 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "구글 지도 장소 화면이 「폐업함」인 Google 연결은 사진 칸과 같은 가게여도 뺀다(원주허브팜 37804).",
+  "Google 지도는 영업 중이어도 카카오에 같은 주소 새 가게가 생기고 업종 변경 글이 있으면 작업자 결정으로 뺀다(엔조이밀즈 37677, 2026-11-23 러키).",
+  "상가 건물 안 가게가 카카오에 따로 없고 영상에 간판이 없으면 캡션 주소와 같은 건물을 그대로 둔다(회현지하쇼핑센터 37648)."
+ ],
+ "items": [
+  {
+   "link_id": 37621,
+   "wrong_place_id": 19750,
+   "shortcode": "DdsLgjrCoCB",
+   "media_id": 17724,
+   "wrong_place_name": "짱오락실 태왕스파크2호점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1965813963",
+    "name": "짱오락실 대구동성로점",
+    "address": "대구 중구 공평동 55-54",
+    "road_address": "대구 중구 동성로6길 36",
+    "latitude": 35.868589631455066,
+    "longitude": 128.59725660606938,
+    "category": "가정,생활 > 여가시설 > 오락실",
+    "telephone": "070-7777-2937",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1965813963",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "카드 주소는 동성로6길 36 인데 붙은 장소는 같은 상호의 다른 지점(태왕스파크2호점, 동성로6길 61)이다. 카카오에 동성로6길 36 의 짱오락실 대구동성로점(영업 중)이 있다."
+  },
+  {
+   "link_id": 37622,
+   "wrong_place_id": 19751,
+   "shortcode": "DdsLgjrCoCB",
+   "media_id": 17724,
+   "wrong_place_name": "카페노리터 홍대점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1884654863",
+    "name": "노리터 대구동성로점",
+    "address": "대구 중구 공평동 61-4",
+    "road_address": "대구 중구 동성로4길 73",
+    "latitude": 35.8680954029432,
+    "longitude": 128.599183032841,
+    "category": "가정,생활 > 여가시설 > 보드카페",
+    "telephone": "070-4350-6777",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "아메리카노",
+      "price": 3300
+     },
+     {
+      "name": "카페라떼",
+      "price": 3800
+     },
+     {
+      "name": "바닐라라떼",
+      "price": 4000
+     },
+     {
+      "name": "초콜렛",
+      "price": 2000
+     },
+     {
+      "name": "카페모카",
+      "price": 3800
+     },
+     {
+      "name": "카라멜라떼",
+      "price": 4000
+     },
+     {
+      "name": "연유라떼",
+      "price": 4500
+     },
+     {
+      "name": "디카페인 콜드브루",
+      "price": 3800
+     },
+     {
+      "name": "아샷추",
+      "price": 3500
+     },
+     {
+      "name": "성인",
+      "price": 3000
+     },
+     {
+      "name": "청소년",
+      "price": 2000
+     },
+     {
+      "name": "청소년 주말/공휴일",
+      "price": 3000
+     },
+     {
+      "name": "평일 4시간 정액제",
+      "price": 7900
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1884654863",
+     "menus": "https://place.map.kakao.com/1884654863"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "대구 글의 카드인데 서울 마포구 홍대점이 붙었다. 카카오에 같은 주소(동성로4길 73 2-3층)의 노리터 대구동성로점(보드카페, 영업 중)이 있다."
+  },
+  {
+   "link_id": 37670,
+   "wrong_place_id": 19783,
+   "shortcode": "DbmelN0CSjl",
+   "media_id": 17732,
+   "wrong_place_name": "오드",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "560815245",
+    "name": "오드",
+    "address": "대구 중구 봉산동 37-4",
+    "road_address": "대구 중구 달구벌대로 2125-3",
+    "latitude": 35.8654436093731,
+    "longitude": 128.595842823007,
+    "category": "음식점 > 카페",
+    "telephone": "010-6804-6870",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "에티오피아 워시드",
+      "price": 6000
+     },
+     {
+      "name": "에티오피아 내추럴",
+      "price": 6500
+     },
+     {
+      "name": "에티오피아 디카페인",
+      "price": 6500
+     },
+     {
+      "name": "콜롬비아",
+      "price": 6500
+     },
+     {
+      "name": "케냐",
+      "price": 6500
+     },
+     {
+      "name": "브라질",
+      "price": 6500
+     },
+     {
+      "name": "카페오레",
+      "price": 6500
+     },
+     {
+      "name": "바닐라오레",
+      "price": 6500
+     },
+     {
+      "name": "오렌지 선라이즈",
+      "price": 6500
+     },
+     {
+      "name": "피치크러쉬",
+      "price": 6500
+     },
+     {
+      "name": "신데렐라",
+      "price": 6500
+     },
+     {
+      "name": "모히또",
+      "price": 6500
+     },
+     {
+      "name": "셜리템플",
+      "price": 6500
+     },
+     {
+      "name": "자몽에이드",
+      "price": 6500
+     },
+     {
+      "name": "쇼콜라",
+      "price": 6000
+     },
+     {
+      "name": "말차라떼",
+      "price": 6000
+     },
+     {
+      "name": "클래식 치즈케익",
+      "price": 8000
+     },
+     {
+      "name": "말차 치즈케익",
+      "price": 9000
+     },
+     {
+      "name": "초코 치즈케익",
+      "price": 9000
+     },
+     {
+      "name": "얼그레이 치즈케익",
+      "price": 9000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/560815245",
+     "menus": "https://place.map.kakao.com/560815245"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "붙은 장소는 인천 연수구 미용실이다. 카카오에 같은 주소의 카페 오드(560815245, 영업 중)가 있다."
+  },
+  {
+   "link_id": 37677,
+   "wrong_place_id": 19788,
+   "shortcode": "DbMk_5lDZ5H",
+   "media_id": 17731,
+   "wrong_place_name": "엔조이밀즈",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "문을 닫음. 사진 칸 「엔조이밀즈」(대구 동구 동부로34길 9)와 붙은 Google 장소는 같은 가게지만, 카카오에 이 가게가 없고 같은 주소 1층에 라이즈앤샤인(1722565832)이 2026-10 무렵 생겼으며 네이버 블로그에 「엔조이밀즈 [업종 변경]」(2026-09-18) 글이 있다. Google 지도는 영업 중으로 남아 있어 작업자(러키)에게 물었고, 업종 변경으로 보고 뺀다(2026-11-23 결정). Opus 판단은 same(needs_user)이었다.",
+   "external_place_id": "ChIJDwB9aADhZTUR9Cxe94Zif9c",
+   "country_code": "KR"
+  },
+  {
+   "link_id": 37687,
+   "wrong_place_id": 19798,
+   "shortcode": "DbMk_5lDZ5H",
+   "media_id": 17731,
+   "wrong_place_name": "청몽쪽갈비",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1231884976",
+    "name": "청몽쪽갈비",
+    "address": "대구 동구 신천동 314-4",
+    "road_address": "대구 동구 동부로30길 90",
+    "latitude": 35.8690789825969,
+    "longitude": 128.62899007341377,
+    "category": "음식점",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "01:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "01:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "01:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "01:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "01:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "01:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "01:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "된장찌개",
+      "price": null
+     },
+     {
+      "name": "김치전",
+      "price": null
+     },
+     {
+      "name": "어묵탕",
+      "price": null
+     },
+     {
+      "name": "날치알주먹밥",
+      "price": null
+     },
+     {
+      "name": "참치주먹밥",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1231884976",
+     "menus": "https://place.map.kakao.com/1231884976"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸 주소는 동구 동부로30길 90인데 붙은 장소는 중구 동덕로6길 13-3(대봉동)의 다른 지점이다. 카카오맵 웹에 칸 주소와 도로명이 같은 청몽쪽갈비(1231884976, 영업 중)가 있다(검색 API 에는 없어 웹 상세 좌표를 썼다)."
+  },
+  {
+   "link_id": 37696,
+   "wrong_place_id": 19807,
+   "shortcode": "DbMk_5lDZ5H",
+   "media_id": 17731,
+   "wrong_place_name": "심신",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "442991872",
+    "name": "스시심신",
+    "address": "대구 동구 신천동 426-1",
+    "road_address": "대구 동구 동부로32길 3",
+    "latitude": 35.876662824124494,
+    "longitude": 128.63059361967925,
+    "category": "음식점 > 일식 > 초밥,롤",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "크림새우(5P)",
+      "price": 8000
+     },
+     {
+      "name": "특선(12p)",
+      "price": 26000
+     },
+     {
+      "name": "모듬스시(10p)",
+      "price": 18000
+     },
+     {
+      "name": "반반초밥(광어,연어)(10p)",
+      "price": 18000
+     },
+     {
+      "name": "시마아지초밥(10p)",
+      "price": 30000
+     },
+     {
+      "name": "대방어초밥(10p)(계절메뉴)",
+      "price": 32000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/442991872",
+     "menus": "https://place.map.kakao.com/442991872"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸은 동대구 신천동의 스시심신인데 붙은 장소는 중구 교동1길 33-1의 회집 「심신」이다. 카카오맵 웹에 칸 주소와 도로명이 같은 스시심신(442991872, 영업 중, 초밥)이 있고, 네이버 지도도 같은 주소의 「스시 심신」이다."
+  },
+  {
+   "link_id": 37698,
+   "wrong_place_id": 19809,
+   "shortcode": "DbMk_5lDZ5H",
+   "media_id": 17731,
+   "wrong_place_name": "다담스시다이닝",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1301065940",
+    "name": "스시다담",
+    "address": "대구 동구 신천동 388-2",
+    "road_address": "대구 동구 동부로 162",
+    "latitude": 35.87725447258849,
+    "longitude": 128.63002555447707,
+    "category": "음식점 > 일식 > 초밥,롤",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "광어초밥(2p)",
+      "price": 4000
+     },
+     {
+      "name": "참돔초밥(2p)",
+      "price": 4500
+     },
+     {
+      "name": "연어초밥(2p)",
+      "price": 4000
+     },
+     {
+      "name": "참다랑어뱃살초밥(2p)",
+      "price": 6000
+     },
+     {
+      "name": "참다랑어속살초밥(2p)",
+      "price": 5000
+     },
+     {
+      "name": "장어초밥(2p)",
+      "price": 4000
+     },
+     {
+      "name": "소고기초밥(2p)",
+      "price": 4000
+     },
+     {
+      "name": "간장연어초밥(2p)",
+      "price": 4000
+     },
+     {
+      "name": "간장새우초밥(2p)",
+      "price": 4000
+     },
+     {
+      "name": "초새우초밥(2p)",
+      "price": 3500
+     },
+     {
+      "name": "생새우초밥(2p)",
+      "price": 3500
+     },
+     {
+      "name": "수제계란초밥(2p)",
+      "price": 3000
+     },
+     {
+      "name": "농어초밥(2p) (계절메뉴)",
+      "price": 4500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1301065940",
+     "menus": "https://place.map.kakao.com/1301065940"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸은 동대구의 스시다담인데 붙은 장소는 세종시 나성동의 다담스시다이닝이다. 카카오맵 웹에 칸 주소와 도로명이 같은 스시다담(1301065940, 영업 중)이 있고, 네이버 지도도 같은 주소의 「스시다담 동대구역점」이다."
+  },
+  {
+   "link_id": 37760,
+   "wrong_place_id": 19855,
+   "shortcode": "Df_zjjnTd81",
+   "media_id": 17752,
+   "wrong_place_name": "감자바위유원지",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "331311679",
+    "name": "감자유원지",
+    "address": "강원특별자치도 강릉시 임당동 103-12",
+    "road_address": "강원특별자치도 강릉시 경강로2115번길 7",
+    "latitude": 37.75635390970558,
+    "longitude": 128.89738644267254,
+    "category": "음식점 > 한식",
+    "telephone": "070-4256-5218",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "메밀 김밥 필 무렵",
+      "price": 11000
+     },
+     {
+      "name": "항정살 감자 솥밥",
+      "price": 13000
+     },
+     {
+      "name": "감자눈카레우동",
+      "price": 11500
+     },
+     {
+      "name": "포파누들",
+      "price": 9500
+     },
+     {
+      "name": "감자스프",
+      "price": 4500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/331311679",
+     "menus": "https://place.map.kakao.com/331311679"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "강릉 맛집 글의 4번 칸인데 화천의 유원지 감자바위유원지가 붙었다. 카카오에 강릉 임당동 감자유원지(음식점 한식, 영업 중, 메뉴 감자 솥밥과 감자스프)가 있다."
+  },
+  {
+   "link_id": 37761,
+   "wrong_place_id": 19856,
+   "shortcode": "Df_zjjnTd81",
+   "media_id": 17752,
+   "wrong_place_name": "벌교꼬막포차",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1394793505",
+    "name": "강릉꼬막포차",
+    "address": "강원특별자치도 강릉시 옥천동 223",
+    "road_address": "강원특별자치도 강릉시 옥천로 48",
+    "latitude": 37.759775755287045,
+    "longitude": 128.90110258622542,
+    "category": "음식점 > 한식 > 해물,생선 > 조개",
+    "telephone": "010-2489-2728",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "꼬막무침",
+      "price": 37000
+     },
+     {
+      "name": "육사시미",
+      "price": 35000
+     },
+     {
+      "name": "꼬막무침+육사시미 (2인분)",
+      "price": 52000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1394793505",
+     "menus": "https://place.map.kakao.com/1394793505"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "강릉 글인데 서울 중랑구 벌교꼬막포차가 붙었다. 네이버의 강릉 동부시장 「꼬막포차」(옥천로 48 1층 44호)와 같은 주소의 카카오 강릉꼬막포차가 영업 중이고, 메뉴에 영상의 육사시미가 있다."
+  },
+  {
+   "link_id": 37804,
+   "wrong_place_id": 19886,
+   "shortcode": "CgWoB4ShUyy",
+   "media_id": 17766,
+   "wrong_place_name": "원주허브팜",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "문을 닫음. 사진 칸 원주허브팜과 붙은 Google 장소(원주시 무실동 887-82)는 같은 곳이지만, 구글 지도 장소 화면이 「폐업함」을 보이고(2026-11-23 본 세션 확인) 카카오와 네이버 지도에도 없다. 문 닫은 가게가 붙었으면 뺀다(2026-11-09 기준). Opus 판단은 same 이었다.",
+   "external_place_id": "ChIJw-j2CpB2YzURHmIrux6PyEQ",
+   "country_code": "KR"
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "CgWoB4ShUyy",
+   "media_id": 17766,
+   "order": 6,
+   "name_in_post": "인제 속삭이는자작나무숲",
+   "place": {
+    "kakao_place_id": "27301455",
+    "name": "원대리자작나무숲",
+    "address": "강원특별자치도 인제군 인제읍 원대리 산 75-22",
+    "road_address": null,
+    "latitude": 37.988190793167696,
+    "longitude": 128.19898760828082,
+    "category": "여행 > 관광,명소 > 숲",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "slide_02.jpg 칸6 「인제 속삭이는자작나무숲, 자연과 하나되는 자작나무숲, 033-461-9696」",
+   "reason": "아이와 갈 곳 목록의 한 칸으로 소개했다. 인제의 「속삭이는 자작나무숲」은 원대리 자작나무숲이고 카카오의 대표 장소 원대리자작나무숲(27301455, 영업 중)을 골랐다(주차장, 안내소 같은 딸린 시설은 고르지 않음). 카카오맵에 운영시간 설명이 붙어 영업시간은 비웠다."
+  },
+  {
+   "shortcode": "CgWoB4ShUyy",
+   "media_id": 17766,
+   "order": 21,
+   "name_in_post": "고성 하늬라벤더팜",
+   "place": {
+    "kakao_place_id": "8127461",
+    "name": "하늬라벤더팜",
+    "address": "강원특별자치도 고성군 간성읍 어천리 786-5",
+    "road_address": "강원특별자치도 고성군 간성읍 꽃대마을길 175",
+    "latitude": 38.34854934190946,
+    "longitude": 128.41523655694047,
+    "category": "서비스,산업 > 농업 > 원예업",
+    "telephone": "033-681-0005",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "라벤더시즌(성인)",
+      "price": 8000
+     },
+     {
+      "name": "라벤더시즌(청소년)",
+      "price": 7000
+     },
+     {
+      "name": "라벤더시즌(우대)",
+      "price": 7000
+     },
+     {
+      "name": "라벤더시즌(단체)(성인,청소년,우대)",
+      "price": 6000
+     },
+     {
+      "name": "비시즌(성인)",
+      "price": 5000
+     },
+     {
+      "name": "비시즌(청소년)",
+      "price": 4000
+     },
+     {
+      "name": "비시즌(우대)",
+      "price": 4000
+     },
+     {
+      "name": "비시즌(단체)",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/8127461",
+     "menus": "https://place.map.kakao.com/8127461"
+    }
+   },
+   "seen": "slide_06.jpg 칸21 「고성 하늬라벤더팜, 허브 라벤더 목장, 033-681-0005」",
+   "reason": "목록의 한 칸으로 소개했다. 카카오 하늬라벤더팜(8127461, 영업 중) 전화가 칸 전화와 같다. 같은 주소의 축제, 주차장, 전시관 항목이 아닌 본 장소를 골랐다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "CgWoB4ShUyy",
+   "media_id": 17766,
+   "list_total": 28,
+   "list": [
+    {
+     "position": 1,
+     "name": "애니메이션박물관",
+     "link_id": 37793,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "알파카월드",
+     "link_id": 37794,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "소노벨 비발디파크",
+     "link_id": 37795,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "동키캐슬",
+     "link_id": 37796,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "이상원미술관",
+     "link_id": 37797,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "인제 속삭이는자작나무숲",
+     "link_id": null,
+     "add_kakao_id": "27301455",
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "강원특별자치도자연환경연구공원",
+     "link_id": 37798,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "홍천은행나무숲",
+     "link_id": 37799,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "평창무이예술관",
+     "link_id": 37800,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "대관령아기동물농장",
+     "link_id": 37801,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "숲속에동물농장",
+     "link_id": 37802,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "강릉통일공원",
+     "link_id": 37803,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "원주허브팜",
+     "link_id": 37804,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "얼라이브하트 속초점",
+     "link_id": 37805,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "원주역사박물관",
+     "link_id": 37806,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "대관령 하늘목장",
+     "link_id": 37807,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "고성통일전망타워",
+     "link_id": 37808,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "DMZ박물관",
+     "link_id": 37809,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "화진포해양박물관",
+     "link_id": 37810,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "오산리 선사유적박물관",
+     "link_id": 37811,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "고성 하늬라벤더팜",
+     "link_id": null,
+     "add_kakao_id": "8127461",
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "정동진레일바이크",
+     "link_id": 37812,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 23,
+     "name": "벅스랜드",
+     "link_id": 37813,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "오잉크팜",
+     "link_id": 37814,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 25,
+     "name": "화암동굴",
+     "link_id": 37815,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 26,
+     "name": "태백석탄박물관",
+     "link_id": 37816,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 27,
+     "name": "정선아리랑시장",
+     "link_id": 37817,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 28,
+     "name": "태백고생대자연사박물관",
+     "link_id": 37818,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}
