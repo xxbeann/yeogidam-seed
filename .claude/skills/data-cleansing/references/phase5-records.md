@@ -48,7 +48,7 @@ Claude in Chrome 으로 노션을 열고, 화면 입력 대신 노션 내부 API
 
 - 세 zone README(`_rdsfailed`, `_linkaudit`, `_placeinfo`)의 이번 회차 절 끝에 「운영 반영」 한 단락: 넣은 시각(UTC), batch 와 고치기 이름, 새 장소 번호, 넣은 뒤 실패 수, 기록 커밋.
 - `seed/STATUS.md`, `seed/TODO.md` 의 이번 회차 「- [ ]」 를 「- [x]」 로 바꾸고 반영 사실을 붙인다.
-- 새 장소 목록: 넣은 뒤 서버에서 새 장소 번호를 읽어야 하면(5번 정리 명령 앞에 읽기 한 줄을 붙일 수 있다) `zones/_rdsfailed/new_places_<날짜>.tsv`, `zones/_linkaudit/new_places_<날짜>.tsv` 에 `place_id, map_provider, external_place_id, name, shortcode, made_by` 칸으로 적는다.
+- 새 장소 목록: 5번 정리 명령(`cleanup.txt`)이 앞에서 읽기 때 최대 장소 id 뒤의 장소를 읽는다. 그 출력 가운데 seed 의 장소 ID 와 맞는 줄(읽기 뒤 앱이 만든 장소는 뺌)을 `zones/_rdsfailed/new_places_<날짜>.tsv`, `zones/_linkaudit/new_places_<날짜>.tsv` 에 `place_id, map_provider, external_place_id, name, shortcode, made_by` 칸으로 적는다.
 - 연결 감사로 장소가 하나도 남지 않아 실패가 된 게시물이 있으면 `rds_failed.tsv` 에 더하고 `scripts/failed_posts.py` 를 다시 돌린다(기준 시각은 그대로).
 
 ## 4. data-migration 기록

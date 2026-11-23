@@ -21,6 +21,8 @@ def read_after(path):
     m = re.search(r"after_json: (\{.*\})\s*$", text, re.M) or re.search(r"^(\{\"kind\": \"after\".*\})\s*$", text, re.M)
     if not m:
         raise SystemExit("after_json 줄을 찾지 못했습니다. after.sh 출력 끝의 「after_json: {...}」 줄을 파일에 넣어 주세요.")
+    if "??" in m.group(1):
+        raise SystemExit("after_json 에 ? 로 깨진 글자가 있습니다. 셸 로캘이 C 이면 pbpaste 가 한글을 깨뜨리니 decode_read.py --after 로 다시 저장해 주세요.")
     return json.loads(m.group(1))
 
 

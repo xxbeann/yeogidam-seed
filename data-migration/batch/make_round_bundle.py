@@ -306,7 +306,12 @@ def main():
               "media": d["media"], "relinkMedia": d["rel_media"], "reportMedia": report_media}
     expect["checkAssertsTotal"] = sum(expect["checkAsserts"].values())
     rl.dump_private_json(os.path.join(out_dir, "expect.json"), expect)
-    cleanup = (f"cd ~/yeogidam-migration && ts=$(cat {rnd.bundle}/dump.txt) && rm before-fix-$ts.sql stage-before-fix-$ts.sql "
+    # 넣은 뒤 새 장소 번호를 seed new_places_<날짜>.tsv 에 적도록 읽기 때 최대 장소 id 뒤의 장소를 먼저 읽는다.
+    # my.cnf 에는 데이터베이스 이름이 없어서 yeogidam 을 붙인다(2026-11-23). 읽기 뒤 앱이 만든 장소도 함께 나오니 seed 의 장소 ID 와 맞는 줄만 적는다.
+    place_after = summary.get("nextPlaceFrom")
+    read_new = (f"mysql --defaults-extra-file=my.cnf --ssl --default-character-set=utf8mb4 --table yeogidam "
+                f"-e \"SELECT id, map_provider, external_place_id, name FROM places WHERE id > {int(place_after)} ORDER BY id\" && ") if place_after else ""
+    cleanup = (f"cd ~/yeogidam-migration && {read_new}ts=$(cat {rnd.bundle}/dump.txt) && rm before-fix-$ts.sql stage-before-fix-$ts.sql "
                f"&& rm -r {rnd.read_name} {rnd.bundle} && rm {rnd.read_name}.tgz {rnd.bundle}.tgz {rnd.bundle}.b64 && ls -la\n")
     rl.write_private(os.path.join(out_dir, "cleanup.txt"), cleanup)
     print(f"묶음 {rnd.bundle}: 고치기 {', '.join(fixes)}, tgz {len(tgz)}바이트, 덩어리 {len(parts)}개, b64 sha256 {b64_sha[:16]}")

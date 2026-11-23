@@ -37,7 +37,7 @@ open work/ssm/batch_20261123/steps.html
 
 - 고치기마다 assert 가 모두 ok 이고, 회차 batch 의 요약(places_new, media_converted, shares_converted, saved_new, links_new)과 표지 고치기의 places_get_cover, 연결 고치기의 rows_changed 와 맞춰 보기 표(wrong_still_linked 0, correct_linked, adds_out_of_order 0, wrong_links_left 0), 영업시간의 places_filled 가 seed 결과와 같은지 본다.
 - 넣은 뒤 확인: 운영 실패 게시물이 `expect.json` 의 `failedAfter` 와 같고 `failed_media_ids` 가 seed `rds_failed.tsv` 와 같은지, 새 기준 시각 뒤 실패(`failed_after_new_cp`)와 batch 10 경우가 0 인지, 제보 게시물 연결이 검사 결과대로인지, `dup_external` 이 0 인지.
-- 맨 끝 `after_json:` 줄을 `work/read/<읽기 폴더>/after.txt` 에 저장한다. 작업자가 화면 전체를 복사했다고 하면 `pbpaste > work/read/<읽기 폴더>/after.txt`.
+- 맨 끝 `after_json:` 줄을 `work/read/<읽기 폴더>/after.txt` 에 저장한다. 작업자가 화면 끝까지 복사했다고 하면 `python3 batch/decode_read.py --round <회차> --after` 로 저장한다. 이 명령은 클립보드를 UTF-8 로 읽어 `after_json:` 줄만 옮기고, 글자가 깨졌으면 멈춘다. 셸 로캘이 C 이면 `pbpaste > 파일` 이 한글을 ? 로 바꾸고, `make_records.py` 도 그런 파일은 받지 않는다(2026-11-23).
 
 ## 멈췄을 때
 

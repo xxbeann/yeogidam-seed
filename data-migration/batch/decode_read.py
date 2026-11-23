@@ -5,6 +5,7 @@
 
 사용(data-migration/에서):
   python3 batch/decode_read.py --round 2026-11-23 --part 0 --sha16 1a2b3c4d5e6f7a8b   # 클립보드(pbpaste)에서 조각 0 을 받는다
+  python3 batch/decode_read.py --round 2026-11-23 --after   # 넣은 뒤 클립보드의 after.sh 출력에서 after_json 줄을 after.txt 로 저장한다
   python3 batch/decode_read.py --round 2026-11-23 --part 1 --sha16 ... --file part1.txt  # 파일에서 받는다
   python3 batch/decode_read.py --round 2026-11-23 --unpack                              # 받은 조각을 이어 풀고 요약을 찍는다
   python3 batch/decode_read.py --round 2026-11-23 --show                                # 풀어 둔 counts.txt 를 회원 번호를 가려 찍는다
@@ -19,6 +20,7 @@ import glob
 import gzip
 import hashlib
 import io
+import json
 import lzma
 import os
 import re
@@ -42,6 +44,10 @@ def take_part(rnd, n, sha16, path):
         raw = subprocess.run(["pbpaste"], capture_output=True, check=True).stdout.decode("ascii", errors="strict")
     # 복사할 때 앞뒤 머리 줄이 함께 잡혀도 조각만 남긴다(조각은 공백 없는 base64 한 줄이다).
     lines = [clean(x) for x in raw.splitlines() if clean(x) and B64.match(clean(x)) and len(clean(x)) > 100]
+    if not lines and sha16:
+        # 마지막 조각은 짧을 수 있다(2026-11-23 둘째 조각 12자). 긴 줄이 없으면 화면 sha 와 같은 짧은 base64 줄만 받는다.
+        lines = [clean(x) for x in raw.splitlines() if clean(x) and B64.match(clean(x))
+                 and hashlib.sha256(clean(x).encode("ascii")).hexdigest()[:16] == sha16.lower()]
     if len(lines) != 1:
         raise SystemExit(f"base64 조각 한 줄을 찾지 못했습니다(후보 {len(lines)}줄). show.sh 가 찍은 긴 줄 하나만 복사해 주세요.")
     part = lines[0]
@@ -114,6 +120,24 @@ def show(rnd):
         print(mask_counts(open(path, encoding="utf-8").read()))
 
 
+def save_after(rnd):
+    """클립보드의 after.sh 출력에서 after_json 줄을 work/read/<읽기 폴더>/after.txt 로 옮긴다.
+    셸 로캘이 C 이면 pbpaste 가 한글을 ? 로 바꾸므로(2026-11-23) LANG 을 UTF-8 로 두고 읽는다."""
+    env = dict(os.environ, LANG="en_US.UTF-8", LC_ALL="en_US.UTF-8")
+    raw = subprocess.run(["pbpaste"], capture_output=True, check=True, env=env).stdout.decode("utf-8", errors="strict")
+    found = [x.strip() for x in raw.splitlines() if x.strip().startswith("after_json: {")]
+    if len(found) != 1:
+        raise SystemExit(f"after_json 줄을 찾지 못했습니다(후보 {len(found)}줄). after.sh 출력 끝까지 복사해 주세요.")
+    data = json.loads(found[0].split("after_json: ", 1)[1])
+    if data.get("round") != rnd.name:
+        raise SystemExit(f"after_json 의 회차({data.get('round')})가 {rnd.name} 과 다릅니다.")
+    if "??" in found[0]:
+        raise SystemExit("after_json 에 ? 로 깨진 글자가 있습니다. 클립보드를 UTF-8 로 읽지 못했으니 다시 복사해 주세요.")
+    dest = os.path.join(rnd.read_dir, "after.txt")
+    rl.write_private(dest, found[0] + "\n")
+    print(f"after_json 을 {dest} 에 저장했습니다(batch {[b['id'] for b in data.get('batches', [])]}, 실패 게시물 {data.get('failedMedia')}).")
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--round", required=True)
@@ -122,10 +146,13 @@ def main():
     p.add_argument("--file", help="클립보드 대신 읽을 파일")
     p.add_argument("--unpack", action="store_true")
     p.add_argument("--show", action="store_true")
+    p.add_argument("--after", action="store_true", help="클립보드의 after.sh 출력에서 after_json 줄을 after.txt 로 저장한다")
     args = p.parse_args()
     rnd = rl.Round(args.round)
     if args.part is not None:
         take_part(rnd, args.part, args.sha16, args.file)
+    if args.after:
+        save_after(rnd)
     if args.unpack:
         unpack(rnd)
     elif args.show:
