@@ -1,0 +1,448 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-24T18:52:49+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 26개에 앱이 붙인 장소 연결 118건 감사(2026-11-24 09:33:32 UTC 조회, media_places.id 37820~37970 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "Google 지도는 영업 중이어도 카카오와 네이버에 없고 같은 주소에 새 가게가 영업하면 작업자 결정으로 뺀다(후지야마 37862, 2026-11-24 러키, 11-23 엔조이밀즈와 같은 꼴).",
+  "제주 목록 칸에 다른 도의 같은 이름 장소가 붙었으면 칸 지번의 제주 가게로 바꾸고, 제주 가게가 카카오에 없으면 뺀다(페블비치를 페를로로, 백온 뺌)."
+ ],
+ "items": [
+  {
+   "link_id": 37862,
+   "wrong_place_id": 19922,
+   "shortcode": "DO8F4_MgcV_",
+   "media_id": 17774,
+   "wrong_place_name": "후지야마",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "문을 닫음. 캡션 칸 「#후지야마 📍 서울 중구 을지로3가 322-3」과 붙은 Google 장소 후지야마(수표로 48-15)는 같은 가게지만, 카카오와 네이버에 후지야마가 없고 같은 주소에 사천약방(2110058046)이 영업 중이며 후지야마 블로그 글은 2026-03 까지, 사천약방 글은 2026-09 부터 있다. 구글 지도는 영업 중으로 남아 있어(2026-11-24 본 세션 확인) 러키에게 물었고, 2026-11-23 엔조이밀즈와 같은 꼴로 보고 뺀다(2026-11-24 결정).",
+   "external_place_id": "ChIJ4S_KsiajfDURUXetc3DHeag",
+   "country_code": "KR"
+  },
+  {
+   "link_id": 37951,
+   "wrong_place_id": 19994,
+   "shortcode": "DfgZ7OUic75",
+   "media_id": 17804,
+   "wrong_place_name": "백온",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸의 백온은 서귀포시 하효동 1303 의 양식당(전복게우 리조또)인데 경북 고령군 성산면의 농자재 업체 백온이 붙었다. 카카오 검색 API 와 카카오맵 웹에 제주 백온은 없고, 같은 지번(칠십리로658번길 27-13)에는 다른 가게 오 솔레미오(682088127, 103호)만 있다. 네이버 지역 검색에는 백온이 같은 건물 102호 이탈리아음식점으로 따로 있어 오 솔레미오의 옛 상호도 아니다. 그래서 옳은 가게를 카카오에서 찾지 못했다(카카오에 없음)."
+  },
+  {
+   "link_id": 37960,
+   "wrong_place_id": 20003,
+   "shortcode": "DfgZ7OUic75",
+   "media_id": 17804,
+   "wrong_place_name": "페블비치",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "334369411",
+    "name": "페를로",
+    "address": "제주특별자치도 서귀포시 안덕면 덕수리 2155-4",
+    "road_address": "제주특별자치도 서귀포시 안덕면 덕수회관로74번길 33",
+    "latitude": 33.2567316823866,
+    "longitude": 126.306136087347,
+    "category": "음식점 > 양식 > 이탈리안",
+    "telephone": "010-5752-9501",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "문어보말파스타",
+      "price": 26500
+     },
+     {
+      "name": "풍기피자",
+      "price": 27000
+     },
+     {
+      "name": "흑돼지 잠봉 피자",
+      "price": 29000
+     },
+     {
+      "name": "성게어란파스타",
+      "price": 26500
+     },
+     {
+      "name": "흑돼지라구파스타",
+      "price": null
+     },
+     {
+      "name": "흑돼지스테이크",
+      "price": null
+     },
+     {
+      "name": "달고기 fish스테이크",
+      "price": null
+     },
+     {
+      "name": "돼지목살스테이크세트 (2인)",
+      "price": 87000
+     },
+     {
+      "name": "돼지목살스테이크세트 (3인)",
+      "price": 98000
+     },
+     {
+      "name": "한우 채끝등심 스테이크 세트 (2인)",
+      "price": 108000
+     },
+     {
+      "name": "한우 채끝등심 스테이크 세트( 3인)",
+      "price": 120000
+     },
+     {
+      "name": "돼지목살스테이크 (280g)",
+      "price": 45000
+     },
+     {
+      "name": "한우 채끝등심 스테이크 (200g)",
+      "price": 68000
+     },
+     {
+      "name": "마르게리따",
+      "price": 25000
+     },
+     {
+      "name": "콰트로포르마지",
+      "price": 27000
+     },
+     {
+      "name": "미니 청귤 샐러드",
+      "price": 10500
+     },
+     {
+      "name": "아마트리치아나",
+      "price": 25000
+     },
+     {
+      "name": "흑돼지 까르보나라",
+      "price": 25000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/334369411",
+     "menus": "https://place.map.kakao.com/334369411"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸은 서귀포시 안덕면 덕수리 2155-4 의 페를로(돌문어보말파스타)인데 강원 양양군의 모텔 페블비치가 붙었다. 카카오의 페를로(334369411)는 지번이 칸 주소와 같고 음식점 분류이며 영업 중이고, 메뉴에 칸의 추천 메뉴 문어보말파스타가 있다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DgFpmoeN4sf",
+   "media_id": 17791,
+   "order": 6,
+   "name_in_post": "앙투레누스",
+   "place": {
+    "kakao_place_id": "2116437843",
+    "name": "앙트레누스",
+    "address": "경기 고양시 일산서구 대화동 2133-11",
+    "road_address": "경기 고양시 일산서구 일산로695번길 12",
+    "latitude": 37.6804808450789,
+    "longitude": 126.753741674867,
+    "category": "음식점 > 카페",
+    "telephone": "010-2163-0054",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "얼그레이크림",
+      "price": 5500
+     },
+     {
+      "name": "카페앙트레",
+      "price": 5000
+     },
+     {
+      "name": "잠봉뵈르",
+      "price": 7000
+     },
+     {
+      "name": "카페라떼",
+      "price": 4500
+     },
+     {
+      "name": "애플파이",
+      "price": 4500
+     },
+     {
+      "name": "아메리카노",
+      "price": 4000
+     },
+     {
+      "name": "플랫화이트",
+      "price": 5000
+     },
+     {
+      "name": "레모네이드",
+      "price": 5000
+     },
+     {
+      "name": "에스프레소",
+      "price": 4000
+     },
+     {
+      "name": "크림에스프레소",
+      "price": 4500
+     },
+     {
+      "name": "바닐라라떼",
+      "price": 5000
+     },
+     {
+      "name": "핸드드립",
+      "price": 6000
+     },
+     {
+      "name": "플랫슈페너",
+      "price": 5000
+     },
+     {
+      "name": "초코라떼",
+      "price": 5000
+     },
+     {
+      "name": "밀크티",
+      "price": 5000
+     },
+     {
+      "name": "말차라떼",
+      "price": 5000
+     },
+     {
+      "name": "루이보스바닐라",
+      "price": 4000
+     },
+     {
+      "name": "레드베리",
+      "price": 4000
+     },
+     {
+      "name": "크림브륄레",
+      "price": 5000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2116437843",
+     "menus": "https://place.map.kakao.com/2116437843"
+    }
+   },
+   "seen": "캡션 「➏ 앙투레누스」, 영상 f08 의 디저트 진열장과 자막 「대화도서관에서 책 빌리고 가는 곳」",
+   "reason": "캡션이 여섯째 칸으로 적은 카페다. 카카오에서 이름이 겹치는 후보는 대화동의 앙트레누스(Entre nous 표기 차이) 하나뿐이고, 영상 자막의 대화도서관과 같은 대화동이며 카카오맵 영업 중(status Y)이다. 네이버 지역 검색도 같은 주소의 카페 앙트레누스를 보여 준다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DgFpmoeN4sf",
+   "media_id": 17791,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "월트코너샵 일산밤리단길점",
+     "link_id": 37878,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "커피브라이언",
+     "link_id": 37879,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "카페몬타나",
+     "link_id": 37880,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "메이드인집시",
+     "link_id": 37881,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "시카사",
+     "link_id": 37882,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "앙투레누스",
+     "link_id": null,
+     "add_kakao_id": "2116437843",
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}

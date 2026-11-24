@@ -1,0 +1,56 @@
+[
+ {
+  "code": "DfNIcIHk5cu",
+  "media_id": 17781,
+  "round": "2026-11-24",
+  "decision": "attach",
+  "reason": "도쿄 신바시 라멘집 「天然だし醤油そば山もと」 한 곳을 소개한 캐러셀이라 구글 지도의 같은 가게를 붙임. 위치 태그 「山本のハンバーグ 新橋食堂」는 같은 건물 1층의 다른 가게라 붙이지 않음.",
+  "places": [
+   {
+    "order": 0,
+    "name_in_post": "天然だし醤油そば山もと",
+    "google_place_id": "ChIJP5Pd5l2LGGAR2vfL0f_8PJI",
+    "name": "天然だし 醤油そば 山もと",
+    "local_name": "天然だし 醤油そば 山もと",
+    "country_code": "JP",
+    "address": "일본 〒105-0004 Tokyo, Minato City, Shinbashi, 2 Chome−4−5 不二ビルディング新橋 2F",
+    "latitude": 35.6678596,
+    "longitude": 139.7557595,
+    "category": "라멘 전문점",
+    "existing_place_id": null,
+    "address_place": false,
+    "source": "구글 지도 장소 화면(2026-11-24 본 세션 확인)",
+    "note": null,
+    "google_name": "天然だし 醤油そば 山もと",
+    "evidence": "캡션 첫 줄 「新橋「天然だし醤油そば山もと」さん」과 사진의 간판 「醤油そば 山もと」, 「2階 昼限定営業」. 구글 지도 「天然だし醤油そば 山もと 新橋」 검색이 신바시 2-4-5 不二ビルディング新橋 2층의 이 가게를 열었고, 위치 태그 가게(같은 건물 1층)와 층만 다름. 기능 ID 0x60188b5de6dd933f:0x923cfcffd1cbf7da 를 Places API 장소 ID 로 바꿨고 그 ID 로 다시 열어 같은 가게를 확인함."
+   }
+  ]
+ },
+ {
+  "code": "DgFXpWQoPbh",
+  "media_id": 17782,
+  "round": "2026-11-24",
+  "decision": "attach",
+  "reason": "도쿄 아카사카 라멘집 「Ramen翡翠」 한 곳을 소개한 캐러셀이라 구글 지도의 같은 가게를 붙임.",
+  "places": [
+   {
+    "order": 0,
+    "name_in_post": "Ramen翡翠",
+    "google_place_id": "ChIJw39xUQCLGGARxnxP4jHukFY",
+    "name": "라멘 히스이",
+    "local_name": "Ramen 翡翠",
+    "country_code": "JP",
+    "address": "201 3 Chome-14-2 Akasaka, Minato City, Tokyo 107-0052 일본",
+    "latitude": 35.6738629,
+    "longitude": 139.7373808,
+    "category": "라멘 전문점",
+    "existing_place_id": null,
+    "address_place": false,
+    "source": "구글 지도 장소 화면(2026-11-24 본 세션 확인)",
+    "note": null,
+    "google_name": "Ramen 翡翠",
+    "evidence": "캡션 「【店名】Ramen翡翠」, 「【アクセス】赤坂駅 徒歩3分」, 계정 태그 ramen_hisui. 구글 지도 「Ramen翡翠 赤坂」 검색이 아카사카 3-14-2 의 라멘 히스이를 열었음. 기능 ID 0x60188b0051717fc3:0x5690ee31e24f7cc6 를 Places API 장소 ID 로 바꿨고 그 ID 로 다시 열어 같은 가게를 확인함."
+   }
+  ]
+ }
+]

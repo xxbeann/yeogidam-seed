@@ -1,0 +1,920 @@
+[
+ {
+  "code": "DfyO_VQAI8C",
+  "handle": "likelion.official",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "AI NLP 엔지니어 부트캠프 모집 광고 소개이고 찾아가 먹거나 즐길 장소가 없는 글이라서 뽑지 않음(캡션이 「10주로 완성하는 RAG·LLM 실무 경험,」, 「AI NLP 엔지니어 부트캠프🔥」, 「✅ 역 도보 2분 거리 전문 교육장」, 「📌 모집 일정」 「~ 2026.12.21(월) 18시」를 적고 가게 이름과 주소가 없으며, 위치 태그와 계정 태그가 없고, 영상 표지와 프레임 14장은 「AI 엔지니어 채용 공고 역량 다 준비됐나요?」 체크리스트, 「멋사 AI NLP 부트캠프에서는 10주면 돼요」, 「12월 21일(월) 18시 모집 마감」, 「12.23 개강 · 동대문역사문화공원역 도보 2분」, 「지금 지원하기」 버튼 같은 광고 화면뿐이라 소개한 가게가 보이지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "w_parse/lion_a.jpg",
+   "w_parse/lion_b.jpg"
+  ]
+ },
+ {
+  "code": "DfLtzEYIDoi",
+  "handle": "min.ddo_o",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "올리브영 블랙 프라이데이 추천 상품 네 가지 소개이고 매장이 아니라 상품을 소개한 글이라서 뽑지 않음(캡션이 「올리브영 블랙 프라이데이때」 「사야 할 추천템 4가지 모아왔습니다」 아래 「1️⃣ 쿠보타 딸기 찹쌀떡」, 「2️⃣ 가히 블루콰티카 솔리드 퍼퓸」, 「3️⃣ 체이싱래빗 글로우 프렙 비타 버블 마스크」, 「4️⃣ 필리밀리 멀티 트래블 파우치 헬로키티」를 적고 매장 이름이나 지점, 주소가 없으며, 위치 태그와 계정 태그가 없고, 영상 표지 「11월 올영 블랙프라이데이 꼭 사야하는 추천템 4가지」와 프레임 18장은 책상 위에서 네 상품을 보여 주는 장면과 상품 이름 자막, 「올영 블프 기간 11/1 ~ 11/7 13,000원으로 구매 가능」 자막뿐이라 매장 간판이나 지점이 보이지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg",
+   "w_parse/oy_a.jpg",
+   "w_parse/oy_b.jpg"
+  ]
+ },
+ {
+  "code": "DfNIcIHk5cu",
+  "handle": "sukeyu_jimanuri",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "天然だし醤油そば山もと",
+    "search_name": "天然だし醤油そば 山もと",
+    "address_raw": null,
+    "hint": "東京都港区新橋",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "slide_00.jpg ~ slide_05.jpg, slide_02_f01.jpg, slide_02_f02.jpg: 청화 무늬 그릇의 간장 라멘(차슈, 맛달걀, 김, 멘마)과 국물 클로즈업뿐이고 글자 없음",
+     "slide_06.jpg: 탁상 메뉴판 「天然だし 醤油そば 山もと Shoyu Ramen」 아래 醤油そば 「出汁醤油そば 600円」, 「味玉出汁醤油そば 780円」, 「チャーシュー出汁醤油そば 980円」, 「特製出汁醤油そば 1,380円」, まぜそば 「醤油まぜそば 750円」, 「味玉醤油まぜそば 930円」, 「チャーシュー醤油まぜそば 1,180円」, 「特製醤油まぜそば 1,430円」, 昆布水つけそば 「昆布水つけそば 800円」, 「味玉昆布水つけそば 980円」, 「チャーシュー昆布水つけそば 1,180円」, 「特製昆布水つけそば 1,480円」, 「土鍋ご飯とご飯のあて 200円」, 「呑める餃子4個 350円」, 追加 토핑(味玉 180円, チャーシュー 380円, 穂先メンマ 150円, 有明の海苔 280円, 麺大盛り 180円). 가격이 엔이라 원 단위 price 에 넣지 않고 null 로 두었고, 추가 토핑은 메뉴로 적지 않음",
+     "slide_07.jpg: 계단 입구 나무 간판 「醤油そば 山もと Shoyu Ramen」 「昼限定営業」, 같은 기둥에 다른 가게 「餃子・おでん・土鍋ごはん 上の山本」 판과 「営業中」 판",
+     "slide_08.jpg: 길가 입간판 「醤油そば 山もと Shoyu Ramen」 「2階 昼限定営業」. 시각이 없어 영업시간은 적지 않음",
+     "위치 태그 「山本のハンバーグ 新橋食堂」(新橋2-4-5不二ビルディング新橋1F)는 캡션 가게와 이름이 다른 가게라 붙이지 않고 주소도 옮기지 않음. 간판이 「2階」라 같은 건물 2층일 수 있으나 사진으로 확인되지 않음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "slide_00.jpg",
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_02_f01.jpg",
+   "slide_02_f02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg",
+   "slide_07.jpg",
+   "slide_08.jpg",
+   "w_parse/yamamoto_a.jpg",
+   "w_parse/yamamoto_b.jpg"
+  ]
+ },
+ {
+  "code": "DgFXpWQoPbh",
+  "handle": "aaayaaa181818",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "Ramen翡翠",
+    "search_name": "Ramen 翡翠",
+    "address_raw": null,
+    "hint": "東京都港区赤坂",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": null,
+    "seen": [
+     "slide_00.jpg: 「赤坂 ロバート馬場×Ramen翡翠」 제목과 「天城黒豚と鬼北きじのスープ（塩or醤油）」 설명, 오른쪽 아래 「Ramen翡翠」 글자",
+     "slide_01.jpg ~ slide_04.jpg, slide_03_f01.jpg ~ slide_03_f07.jpg, slide_04_f01.jpg ~ slide_04_f09.jpg, slide_08.jpg: 완탕과 차슈를 올린 시오 라멘과 국물 클로즈업뿐이고 글자 없음",
+     "slide_05.jpg, slide_06.jpg: 벽에 걸린 물총새 그림과 「HISUI」 글씨",
+     "slide_07.jpg: 「東京・赤坂の超新星 Ramen翡翠監修 地鶏だし塩らーめん」 컵라면 광고판(ローソン 288円)은 편의점 상품이라 메뉴로 적지 않음",
+     "slide_08.jpg: 「本日のコラボメニュー」 판의 「醤油ラーメン ¥3000」, 「塩ラーメン ¥3,000」, 「SPトッピング」, 「本日のごはん」은 콜라보 기간 한정과 그날 메뉴라 menus 에 적지 않음",
+     "영업시간은 캡션 「【営業時間】11:30~15:00」와 「定休日 日・月」로 화~토 11:30~15:00, 일 월 휴무로 적고 「不規則に夜営業も有り」는 적지 않음. 캡션 【オーダー】의 「塩ラーメン 3,000円」은 콜라보 한정 메뉴라 적지 않음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "slide_00.jpg",
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_03_f01.jpg",
+   "slide_03_f02.jpg",
+   "slide_03_f03.jpg",
+   "slide_03_f04.jpg",
+   "slide_03_f05.jpg",
+   "slide_03_f06.jpg",
+   "slide_03_f07.jpg",
+   "slide_04.jpg",
+   "slide_04_f01.jpg",
+   "slide_04_f02.jpg",
+   "slide_04_f03.jpg",
+   "slide_04_f04.jpg",
+   "slide_04_f05.jpg",
+   "slide_04_f06.jpg",
+   "slide_04_f07.jpg",
+   "slide_04_f08.jpg",
+   "slide_04_f09.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg",
+   "slide_07.jpg",
+   "slide_08.jpg",
+   "w_parse/hisui_a.jpg",
+   "w_parse/hisui_b.jpg",
+   "w_parse/hisui_c.jpg"
+  ]
+ },
+ {
+  "code": "DfHF22wzbhh",
+  "handle": "minsajang_",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "전자레인지 알리오올리오 레시피와 올리브오일 공구 소개이고 레시피와 공구 상품만 다룬 글이라서 뽑지 않음(캡션이 「해외에서 핫한 그 레시피! 직접 만들어봤는데...」, 「🔥영상속 갓성비 유기농 올리브오일 만원대로 최저가 공구중🙋🏻‍♀️」, 「➡️프로필 링크에서 구매 가능합니다!」와 「🛒 재료」, 「👩‍🍳 만드는 법」 여섯 단계만 적고 가게 이름과 주소가 없으며, 위치 태그와 계정 태그가 없고, 영상 표지 「해외에서 난리난 렌지로 만드는 알리오올리오」와 프레임 15장은 집 주방에서 마늘 오일과 파스타를 만드는 장면, 「FINCA LA ROCA」 올리브오일 병, 「민사장」 표시와 만드는 과정 자막뿐이라 가게 간판이나 주소가 보이지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "w_parse/pasta_a.jpg",
+   "w_parse/pasta_b.jpg"
+  ]
+ },
+ {
+  "code": "DgFKexFz7Sf",
+  "handle": "azossii",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "중국관",
+    "search_name": "중국관",
+    "address_raw": null,
+    "hint": "성수역",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "유니짜장",
+      "price": 10000
+     }
+    ],
+    "seen": [
+     "cover.jpg, f01.jpg ~ f03.jpg, w_parse/DgFKexFz7Sf/g001.jpg ~ g006.jpg(목록 확대 list_top.jpg, list_bottom.jpg, line21.jpg, line40.jpg): 짜장면과 탕수육 화면 위 「서울 중식노포 도장깨기 리스트」 목록 1~40번이 캡션 1~40번과 이름, 괄호 속 역이나 동네, 메뉴, 가격이 모두 같고 캡션과 다른 칸이 없음. 21번 「중국소흘」과 40번 「촬댄양꼬치」는 영상 글자가 흐려 캡션 표기를 그대로 씀"
+    ]
+   },
+   {
+    "name_as_written": "가담",
+    "search_name": "가담",
+    "address_raw": null,
+    "hint": "압구정역",
+    "order": 1,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "정식",
+      "price": 22000
+     }
+    ]
+   },
+   {
+    "name_as_written": "가원",
+    "search_name": "가원",
+    "address_raw": null,
+    "hint": "망원역",
+    "order": 2,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "삼선간짜장",
+      "price": 9000
+     }
+    ]
+   },
+   {
+    "name_as_written": "중국",
+    "search_name": "중국",
+    "address_raw": null,
+    "hint": "서촌",
+    "order": 3,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "짬뽕",
+      "price": 8000
+     }
+    ]
+   },
+   {
+    "name_as_written": "복향원판점",
+    "search_name": "복향원판점",
+    "address_raw": null,
+    "hint": "충무로역",
+    "order": 4,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "경장육술",
+      "price": 17000
+     }
+    ]
+   },
+   {
+    "name_as_written": "백두산양꼬치",
+    "search_name": "백두산양꼬치",
+    "address_raw": null,
+    "hint": "청구역",
+    "order": 5,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "마파두부",
+      "price": 22000
+     }
+    ]
+   },
+   {
+    "name_as_written": "대관원",
+    "search_name": "대관원",
+    "address_raw": null,
+    "hint": "영등포구청역",
+    "order": 6,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "삼선간짜장",
+      "price": 10000
+     }
+    ]
+   },
+   {
+    "name_as_written": "동해반점",
+    "search_name": "동해반점",
+    "address_raw": null,
+    "hint": "구로디지털단지역",
+    "order": 7,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "삼선간짜장",
+      "price": 10000
+     }
+    ]
+   },
+   {
+    "name_as_written": "신풍양꼬치",
+    "search_name": "신풍양꼬치",
+    "address_raw": null,
+    "hint": "신도림역",
+    "order": 8,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "건두부무침",
+      "price": 8000
+     }
+    ]
+   },
+   {
+    "name_as_written": "줘마양다리구이",
+    "search_name": "줘마양다리구이",
+    "address_raw": null,
+    "hint": "대림역",
+    "order": 9,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "양다리 1kg",
+      "price": 39000
+     }
+    ]
+   },
+   {
+    "name_as_written": "월래순교자관",
+    "search_name": "월래순교자관",
+    "address_raw": null,
+    "hint": "가산디지털단지역",
+    "order": 10,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "군만두",
+      "price": 8000
+     }
+    ]
+   },
+   {
+    "name_as_written": "동순각",
+    "search_name": "동순각",
+    "address_raw": null,
+    "hint": "영등포역",
+    "order": 11,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "삼선간짜장",
+      "price": 8000
+     }
+    ]
+   },
+   {
+    "name_as_written": "주",
+    "search_name": "주",
+    "address_raw": null,
+    "hint": "방배동",
+    "order": 12,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "탕수육",
+      "price": 33000
+     }
+    ]
+   },
+   {
+    "name_as_written": "두만강샤브샤브",
+    "search_name": "두만강샤브샤브",
+    "address_raw": null,
+    "hint": "낙성대역",
+    "order": 13,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "지삼선",
+      "price": 12000
+     }
+    ]
+   },
+   {
+    "name_as_written": "중화요리팔공",
+    "search_name": "중화요리팔공",
+    "address_raw": null,
+    "hint": "봉천역",
+    "order": 14,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "유린기",
+      "price": 33000
+     }
+    ]
+   },
+   {
+    "name_as_written": "옛날짜장",
+    "search_name": "옛날짜장",
+    "address_raw": null,
+    "hint": "신대방동",
+    "order": 15,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "고기튀김",
+      "price": 18000
+     }
+    ]
+   },
+   {
+    "name_as_written": "홍등롱",
+    "search_name": "홍등롱",
+    "address_raw": null,
+    "hint": "서강대역",
+    "order": 16,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "탕수육",
+      "price": 16000
+     }
+    ]
+   },
+   {
+    "name_as_written": "일화성",
+    "search_name": "일화성",
+    "address_raw": null,
+    "hint": "연희동",
+    "order": 17,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "고추간짜장",
+      "price": 10000
+     }
+    ]
+   },
+   {
+    "name_as_written": "니하우객잔",
+    "search_name": "니하우객잔",
+    "address_raw": null,
+    "hint": "서대문역",
+    "order": 18,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "깐풍기",
+      "price": 17000
+     }
+    ]
+   },
+   {
+    "name_as_written": "장가구",
+    "search_name": "장가구",
+    "address_raw": null,
+    "hint": "응암역",
+    "order": 19,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "양장피",
+      "price": 29000
+     }
+    ],
+    "seen": [
+     "위치 태그 「장가구」(pk 109021440669008, 주소 없음, 응암역 근처 좌표)가 이 칸과 같은 가게라 따로 넣지 않음"
+    ]
+   },
+   {
+    "name_as_written": "중국소흘",
+    "search_name": "중국소흘",
+    "address_raw": null,
+    "hint": "연신내역",
+    "order": 20,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "지삼선",
+      "price": 18000
+     }
+    ]
+   },
+   {
+    "name_as_written": "만만",
+    "search_name": "만만",
+    "address_raw": null,
+    "hint": "회현역",
+    "order": 21,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "유니짜장",
+      "price": 8000
+     }
+    ]
+   },
+   {
+    "name_as_written": "명화원",
+    "search_name": "명화원",
+    "address_raw": null,
+    "hint": "삼각지역",
+    "order": 22,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "탕수육",
+      "price": 20000
+     }
+    ]
+   },
+   {
+    "name_as_written": "외백",
+    "search_name": "외백",
+    "address_raw": null,
+    "hint": "마포역",
+    "order": 23,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "탕수육",
+      "price": 29000
+     }
+    ]
+   },
+   {
+    "name_as_written": "승환이네",
+    "search_name": "승환이네",
+    "address_raw": null,
+    "hint": "공덕역",
+    "order": 24,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "탕수육",
+      "price": 22000
+     }
+    ]
+   },
+   {
+    "name_as_written": "오향만두",
+    "search_name": "오향만두",
+    "address_raw": null,
+    "hint": "연희동",
+    "order": 25,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "군만두",
+      "price": 8000
+     }
+    ]
+   },
+   {
+    "name_as_written": "이품",
+    "search_name": "이품",
+    "address_raw": null,
+    "hint": "연희동",
+    "order": 26,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "탕수육",
+      "price": 22000
+     }
+    ]
+   },
+   {
+    "name_as_written": "오향가",
+    "search_name": "오향가",
+    "address_raw": null,
+    "hint": "경찰병원역",
+    "order": 27,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "짬뽕밥",
+      "price": 12000
+     }
+    ]
+   },
+   {
+    "name_as_written": "황실짜장",
+    "search_name": "황실짜장",
+    "address_raw": null,
+    "hint": "천호역",
+    "order": 28,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "삼선간짜장",
+      "price": 7000
+     }
+    ]
+   },
+   {
+    "name_as_written": "수정궁",
+    "search_name": "수정궁",
+    "address_raw": null,
+    "hint": "방학역",
+    "order": 29,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "군만두",
+      "price": 9000
+     }
+    ]
+   },
+   {
+    "name_as_written": "안동반점",
+    "search_name": "안동반점",
+    "address_raw": null,
+    "hint": "보문역",
+    "order": 30,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "탕수육",
+      "price": 15000
+     }
+    ]
+   },
+   {
+    "name_as_written": "송림원",
+    "search_name": "송림원",
+    "address_raw": null,
+    "hint": "한성대입구역",
+    "order": 31,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "간짜장",
+      "price": 9000
+     }
+    ]
+   },
+   {
+    "name_as_written": "신신원",
+    "search_name": "신신원",
+    "address_raw": null,
+    "hint": "동대문역",
+    "order": 32,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "삼선간짜장",
+      "price": 10000
+     }
+    ]
+   },
+   {
+    "name_as_written": "태화루",
+    "search_name": "태화루",
+    "address_raw": null,
+    "hint": "동대입구역",
+    "order": 33,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "탕수육",
+      "price": 18000
+     }
+    ]
+   },
+   {
+    "name_as_written": "일미향",
+    "search_name": "일미향",
+    "address_raw": null,
+    "hint": "금호동",
+    "order": 34,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "간짜장",
+      "price": 6000
+     }
+    ]
+   },
+   {
+    "name_as_written": "하하",
+    "search_name": "하하",
+    "address_raw": null,
+    "hint": "공덕역",
+    "order": 35,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "가지튀김",
+      "price": 18000
+     }
+    ]
+   },
+   {
+    "name_as_written": "차이나타운",
+    "search_name": "차이나타운",
+    "address_raw": null,
+    "hint": "홍제역",
+    "order": 36,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "삼치물만두",
+      "price": 12000
+     }
+    ]
+   },
+   {
+    "name_as_written": "진아춘",
+    "search_name": "진아춘",
+    "address_raw": null,
+    "hint": "광화문역",
+    "order": 37,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "삼선짜장",
+      "price": 10000
+     }
+    ]
+   },
+   {
+    "name_as_written": "한성대양꼬치",
+    "search_name": "한성대양꼬치",
+    "address_raw": null,
+    "hint": "한성대입구역",
+    "order": 38,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "탕수육",
+      "price": 20000
+     }
+    ]
+   },
+   {
+    "name_as_written": "촬댄양꼬치",
+    "search_name": "촬댄양꼬치",
+    "address_raw": null,
+    "hint": "왕십리역",
+    "order": 39,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "탕수육",
+      "price": 25000
+     }
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "w_parse/china.jpg",
+   "w_parse/DgFKexFz7Sf/g001.jpg",
+   "w_parse/DgFKexFz7Sf/g002.jpg",
+   "w_parse/DgFKexFz7Sf/g003.jpg",
+   "w_parse/DgFKexFz7Sf/g004.jpg",
+   "w_parse/DgFKexFz7Sf/g005.jpg",
+   "w_parse/DgFKexFz7Sf/g006.jpg",
+   "w_parse/DgFKexFz7Sf/list_top.jpg",
+   "w_parse/DgFKexFz7Sf/list_bottom.jpg",
+   "w_parse/DgFKexFz7Sf/line21.jpg",
+   "w_parse/DgFKexFz7Sf/line40.jpg"
+  ]
+ }
+]
