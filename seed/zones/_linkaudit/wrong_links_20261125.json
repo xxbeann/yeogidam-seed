@@ -1,0 +1,797 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-25T21:31:04+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 27개에 앱이 붙인 장소 연결 57건 감사(2026-11-25 11:59:42 UTC 조회, media_places.id 37971~38099 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "사진 목록 글의 해외 가게는 구글 지도에서 찾아 Google 장소로 붙인다(도쿄 맛집 9곳, 2026-11-19 기준).",
+  "가는 길 안내로 적힌 주차장과 지하철 출구는 게시물이 소개한 장소가 아니라 뺀다(불암산 공영주차장, 러키 결정 2026-11-25).",
+  "캡션에 없고 영상 속 구글 지도 카드로 나온 곳은 붙이고, 간판 글자가 확실하지 않은 가게는 붙이지 않는다(긴자 여행 글, 러키 결정 2026-11-25)."
+ ],
+ "items": [
+  {
+   "link_id": 38053,
+   "wrong_place_id": 20086,
+   "shortcode": "DgFR6_IlNo0",
+   "media_id": 17809,
+   "wrong_place_name": "도로시앤샌드위치",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJ2e9xbMKMGGARtOepBa7GTfc",
+    "name": "앤 샌드위치",
+    "local_name": "&sandwich.",
+    "category": "음식점",
+    "address": "일본 〒160-0022 Tokyo, Shinjuku City, Shinjuku, 1 Chome−5−7 スキラ御苑 １F",
+    "latitude": 35.6880433,
+    "longitude": 139.710608,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "already_linked": null,
+   "reason": "게시물은 도쿄 맛집 9곳을 사진 카드로 소개했고 서울 세종대로의 도로시앤샌드위치는 어디에도 없다. 이름이 겹치는 칸은 8번째 카드의 신주쿠 「& sandwich.」라 구글 지도의 같은 가게(신주쿠 1-5-7 スキラ御苑 1F)로 바꾼다(2026-11-19 해외 장소 기준)."
+  },
+  {
+   "link_id": 38066,
+   "wrong_place_id": 6225,
+   "shortcode": "DgG1WCtEz6d",
+   "media_id": 17825,
+   "wrong_place_name": "신세계백화점 강남점",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "게시물은 아태 100대 카페에 든 한국 매장 13곳을 소개했고 신세계백화점 강남점은 카테고릭이 입점한 건물과 행사 장소로만 나온다. 행사도 카테고릭 매장에서 열리고 카테고릭은 이미 붙어 있어(38068) 백화점 연결은 뺀다."
+  },
+  {
+   "link_id": 38078,
+   "wrong_place_id": 18559,
+   "shortcode": "DgG1WCtEz6d",
+   "media_id": 17825,
+   "wrong_place_name": "지엠엘 도산",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1473889041",
+    "name": "지엠엘 gml",
+    "address": "서울 용산구 한남동 729-15",
+    "road_address": "서울 용산구 한남대로27가길 22 3층",
+    "latitude": 37.53772566145386,
+    "longitude": 127.00281961253171,
+    "category": "음식점 > 카페",
+    "telephone": "02-792-2024",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "플라이츠 커피",
+      "price": null
+     },
+     {
+      "name": "싱글 필터 커피",
+      "price": 12000
+     },
+     {
+      "name": "브루 카푸치노 (ONLY HOT)",
+      "price": 13000
+     },
+     {
+      "name": "오레그랏세",
+      "price": 11000
+     },
+     {
+      "name": "말차그랏세",
+      "price": 12000
+     },
+     {
+      "name": "말차 오레 (ONLY HOT)",
+      "price": 12000
+     },
+     {
+      "name": "스티븐 스미스 티메이커 - No.14 블랙 라벤더",
+      "price": 8000
+     },
+     {
+      "name": "스티븐 스미스 티메이커 - No.67 메도우(카모마일)",
+      "price": 8000
+     },
+     {
+      "name": "스티븐 스미스 티메이커 - No.320 부케",
+      "price": 8000
+     },
+     {
+      "name": "매니폴드 - 오리엔탈 시트러스",
+      "price": 8000
+     },
+     {
+      "name": "A.C 퍼치스 티핸들 - 루이보스 바닐라",
+      "price": 8000
+     },
+     {
+      "name": "A.C 퍼치스 티핸들 - 화이트 템플",
+      "price": 8000
+     },
+     {
+      "name": "히비스커스 체리 에이드",
+      "price": 8000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1473889041",
+     "menus": "https://place.map.kakao.com/1473889041"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "아시아 태평양 100대 카페 목록 사진 카드 12번 칸 GML 의 위치가 서울 용산구 한남동인데 강남 신사동의 지엠엘 도산이 붙어 있다. 카카오의 한남동 매장 지엠엘 gml(1473889041, 한남대로27가길 22 3층, 영업 중)으로 바꾼다. Sonnet 은 캡션의 「GML」만 보고 같음으로 봤고, Opus 가 사진 카드에서 찾아 알렸다."
+  },
+  {
+   "link_id": 38082,
+   "wrong_place_id": 20097,
+   "shortcode": "DgJhg8kuLtj",
+   "media_id": 17829,
+   "wrong_place_name": "스시잔마이 신주쿠히가시구치점",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJkw1pEXSNGGARAFLIbmQHc5I",
+    "name": "Shinjuku Sushi inase",
+    "local_name": "新宿 鮨 いなせ",
+    "category": "음식점 > 일식",
+    "address": "일본 〒160-0022 Tokyo, Shinjuku City, Shinjuku, 3 Chome−34−15 ニューシンジュクビル 地下1階 Basement 1",
+    "latitude": 35.6904862,
+    "longitude": 139.7031463,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "already_linked": null,
+   "reason": "캡션이 소개한 스시집은 「신주쿠 스시 이나세」이고 영상의 셰프 조리복에 「いなせ」 자수가 있다. 스시잔마이 신주쿠히가시구치점이 잘못 붙어 있어 구글 지도의 Shinjuku Sushi inase(신주쿠 3-34-15 B1)로 바꾼다.",
+   "external_place_id": "ChIJKYrrHtqMGGAR3E9BmfWPf3c",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 38097,
+   "wrong_place_id": 20103,
+   "shortcode": "DgFGKiBTWHq",
+   "media_id": 17839,
+   "wrong_place_name": "불암산나비정원",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "불암산나비정원(중계동 산 42-3 체험학습장)은 캡션과 영상 어디에도 없어 글이 소개하지 않은 장소다. 빼고, 글이 소개한 불암산은 빠진 칸으로 붙인다."
+  },
+  {
+   "link_id": 38098,
+   "wrong_place_id": 20104,
+   "shortcode": "DgFGKiBTWHq",
+   "media_id": 17839,
+   "wrong_place_name": "불암산 공영주차장",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션의 출발지 안내 「불암산 공영주차장 (덕릉로94길 73)」에서 붙은 주차장이라 게시물이 소개한 장소가 아니다. 게시물이 소개한 불암산은 빠진 칸으로 붙이고, 주차장은 러키 결정(2026-11-24 회차 다음 날, 2026-11-25)대로 뺀다."
+  },
+  {
+   "link_id": 38099,
+   "wrong_place_id": 20105,
+   "shortcode": "DgFGKiBTWHq",
+   "media_id": 17839,
+   "wrong_place_name": "상계역 4호선 1번출구",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "지하철 출구는 가는 길 안내일 뿐 글이 소개한 장소가 아니라 뺀다(위치 태그나 글 속 낱말에서 잘못 붙은 연결)."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DgHbbdmE6e9",
+   "media_id": 17807,
+   "order": 2,
+   "name_in_post": "수무카",
+   "place": null,
+   "seen": "캡션 2번 칸과 slide_03.jpg 「2.수무카, 서울 중구 청파로 437 2층」",
+   "reason": "목록이 소개한 티하우스다. 카카오 검색 API(「수무카」, 「청파로 437」), 카카오맵 웹(「수무카」, 「sumuka」), 네이버 지역 검색에 없고, 청파로 437 에는 분식집만 있다. 네이버 블로그들이 「지도에 안 나오는 찻집」, 「지도 미등록」, 간판 없는 곳으로 적어서 붙일 장소가 없다."
+  },
+  {
+   "shortcode": "DgFR6_IlNo0",
+   "media_id": 17809,
+   "order": 1,
+   "name_in_post": "BASO OMOTESANDO",
+   "place": null,
+   "seen": null,
+   "reason": "사진 카드 1번 칸. 게시물이 사진 카드로 소개한 도쿄 가게라 구글 지도의 같은 가게를 붙인다(2026-11-19 해외 장소 기준).",
+   "google": {
+    "google_place_id": "ChIJxU5FezuNGGAROz5rHlN-5wM",
+    "name": "BASO OMOTESANDO",
+    "local_name": "BASO 表参道",
+    "category": "음식점",
+    "address": "6 Chome-11-7 Jingumae, Shibuya, Tokyo 150-0001 일본",
+    "latitude": 35.6670267,
+    "longitude": 139.7050077,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "found_shop": null
+  },
+  {
+   "shortcode": "DgFR6_IlNo0",
+   "media_id": 17809,
+   "order": 2,
+   "name_in_post": "L'OMBELICO / TRUNK(HOTEL) YOYOGI PARK",
+   "place": null,
+   "seen": null,
+   "reason": "사진 카드 2번 칸. 게시물이 사진 카드로 소개한 도쿄 가게라 구글 지도의 같은 가게를 붙인다(2026-11-19 해외 장소 기준).",
+   "google": {
+    "google_place_id": "ChIJJ5wGktmNGGARgLn4nllVDK8",
+    "name": "L’OMBELICO／TRUNK(HOTEL) YOYOGI PARK",
+    "local_name": "L'OMBELICO",
+    "category": "음식점",
+    "address": "일본 〒151-0063 Tokyo, Shibuya, Tomigaya, 1 Chome−15−2 1F TRUNK(HOTEL) YOYOGI PARK内",
+    "latitude": 35.6668094,
+    "longitude": 139.6923539,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "found_shop": null
+  },
+  {
+   "shortcode": "DgFR6_IlNo0",
+   "media_id": 17809,
+   "order": 3,
+   "name_in_post": "카츠동야 즈이초",
+   "place": null,
+   "seen": null,
+   "reason": "사진 카드 3번 칸. 게시물이 사진 카드로 소개한 도쿄 가게라 구글 지도의 같은 가게를 붙인다(2026-11-19 해외 장소 기준).",
+   "google": {
+    "google_place_id": "ChIJCZkGEqyMGGAR72gGFgeNxEE",
+    "name": "카츠동야 즈이초",
+    "local_name": "かつどん屋 瑞兆",
+    "category": "음식점",
+    "address": "일본 〒150-0042 Tokyo, Shibuya, Udagawacho, 41−26 パピエビル",
+    "latitude": 35.662703,
+    "longitude": 139.6953601,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "found_shop": null
+  },
+  {
+   "shortcode": "DgFR6_IlNo0",
+   "media_id": 17809,
+   "order": 4,
+   "name_in_post": "弁才天 GINZASIX店",
+   "place": null,
+   "seen": null,
+   "reason": "사진 카드 4번 칸. 게시물이 사진 카드로 소개한 도쿄 가게라 구글 지도의 같은 가게를 붙인다(2026-11-19 해외 장소 기준).",
+   "google": {
+    "google_place_id": "ChIJe6Ea7jaLGGARwy_6xMchYws",
+    "name": "Kakuouzan Fruits Daifuku Benzaiten GINZA SIX Store",
+    "local_name": "覚王山フルーツ大福 弁才天 GINZASIX店",
+    "category": "음식점",
+    "address": "일본 〒104-0061 Tokyo, Chuo City, Ginza, 6 Chome−10−1 ＧＩＮＺＡＳＩＸ 地下２階",
+    "latitude": 35.6695798,
+    "longitude": 139.763947,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "found_shop": null
+  },
+  {
+   "shortcode": "DgFR6_IlNo0",
+   "media_id": 17809,
+   "order": 5,
+   "name_in_post": "らぁ麺 牡蠣と貝 築地本店",
+   "place": null,
+   "seen": null,
+   "reason": "사진 카드 5번 칸. 게시물이 사진 카드로 소개한 도쿄 가게라 구글 지도의 같은 가게를 붙인다(2026-11-19 해외 장소 기준).",
+   "google": {
+    "google_place_id": "ChIJD1tMwoWLGGARmEUmZXQ5iyY",
+    "name": "라멘 카키토카이",
+    "local_name": "らぁ麺 牡蠣と貝 築地本店",
+    "category": "음식점",
+    "address": "일본 〒104-0045 Tokyo, Chuo City, Tsukiji, 3 Chome−16−9 アーバンメイツビル １F",
+    "latitude": 35.6662798,
+    "longitude": 139.7711916,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "found_shop": null
+  },
+  {
+   "shortcode": "DgFR6_IlNo0",
+   "media_id": 17809,
+   "order": 6,
+   "name_in_post": "Turret COFFEE Tsukiji",
+   "place": null,
+   "seen": null,
+   "reason": "사진 카드 6번 칸. 게시물이 사진 카드로 소개한 도쿄 가게라 구글 지도의 같은 가게를 붙인다(2026-11-19 해외 장소 기준).",
+   "google": {
+    "google_place_id": "ChIJW4Hi46OLGGARZVuuNeN6hxs",
+    "name": "터렛 커피",
+    "local_name": "Turret COFFEE",
+    "category": "음식점 > 카페",
+    "address": "2 Chome-12-6 Tsukiji, Chuo City, Tokyo 104-0045 일본",
+    "latitude": 35.6680392,
+    "longitude": 139.7719961,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "found_shop": null
+  },
+  {
+   "shortcode": "DgFR6_IlNo0",
+   "media_id": 17809,
+   "order": 7,
+   "name_in_post": "#ヒロキヤ渋谷",
+   "place": null,
+   "seen": null,
+   "reason": "사진 카드 7번 칸. 게시물이 사진 카드로 소개한 도쿄 가게라 구글 지도의 같은 가게를 붙인다(2026-11-19 해외 장소 기준).",
+   "google": {
+    "google_place_id": "ChIJvWYFNE2NGGARoTs6u2K3rCE",
+    "name": "히로키야",
+    "local_name": "#ヒロキヤ渋谷",
+    "category": "음식점",
+    "address": "일본 〒150-0042 Tokyo, Shibuya, Udagawacho, 34−6 1F",
+    "latitude": 35.6611939,
+    "longitude": 139.6963244,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "found_shop": null
+  },
+  {
+   "shortcode": "DgFR6_IlNo0",
+   "media_id": 17809,
+   "order": 9,
+   "name_in_post": "Cois Espresso Club 本店",
+   "place": null,
+   "seen": null,
+   "reason": "사진 카드 9번 칸. 게시물이 사진 카드로 소개한 도쿄 가게라 구글 지도의 같은 가게를 붙인다(2026-11-19 해외 장소 기준).",
+   "google": {
+    "google_place_id": "ChIJh5oD3UGNGGAR6AYNrdfu7v0",
+    "name": "cois espresso club",
+    "local_name": "cois espresso club 本店",
+    "category": "음식점 > 카페",
+    "address": "永井ビル 1階, 1 Chome-6-11 Shinjuku, Shinjuku City, Tokyo 160-0022 일본",
+    "latitude": 35.6883544,
+    "longitude": 139.7105611,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "found_shop": null
+  },
+  {
+   "shortcode": "Df69cikPNvz",
+   "media_id": 17832,
+   "order": 1,
+   "name_in_post": "Mugi to Olive",
+   "place": null,
+   "seen": null,
+   "reason": "캡션 1번 칸 「📍Mugi to Olive」. 게시물이 사진 카드로 소개한 도쿄 가게라 구글 지도의 같은 가게를 붙인다(2026-11-19 해외 장소 기준).",
+   "google": {
+    "google_place_id": "ChIJSRvys-eLGGARzwqQ4I3g03o",
+    "name": "무기토 올리브 긴자점",
+    "local_name": "むぎとオリーブ 銀座店",
+    "category": "음식점",
+    "address": "6 Chome-12-12 Ginza, Chuo City, Tokyo 104-0061 일본",
+    "latitude": 35.6690038,
+    "longitude": 139.7643604,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "found_shop": null
+  },
+  {
+   "shortcode": "Df69cikPNvz",
+   "media_id": 17832,
+   "order": 3,
+   "name_in_post": "Kyukyodo",
+   "place": null,
+   "seen": null,
+   "reason": "캡션 3번 칸(鳩居堂, 영상 지도 카드와 입구 간판). 게시물이 사진 카드로 소개한 도쿄 가게라 구글 지도의 같은 가게를 붙인다(2026-11-19 해외 장소 기준).",
+   "google": {
+    "google_place_id": "ChIJ_bJzcOaLGGARRuKxKriDhUs",
+    "name": "도쿄 규쿄도 긴자 본점",
+    "local_name": "東京鳩居堂 銀座本店",
+    "category": "상점",
+    "address": "일본 〒104-0061 Tokyo, Chuo City, Ginza, 5 Chome−7−4 鳩居堂ビル",
+    "latitude": 35.6710891,
+    "longitude": 139.7646112,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "found_shop": null
+  },
+  {
+   "shortcode": "Df69cikPNvz",
+   "media_id": 17832,
+   "order": 6,
+   "name_in_post": "Conrad Tokyo",
+   "place": null,
+   "seen": null,
+   "reason": "캡션에는 없고 영상 속 구글 지도 카드로 나온 곳이다. 러키 결정(2026-11-25, 지도 카드 둘만 붙임)대로 붙인다.",
+   "google": {
+    "google_place_id": "ChIJlUTqGMOLGGAR4mDGvlHTzgU",
+    "name": "콘래드 도쿄",
+    "local_name": "コンラッド東京",
+    "category": "숙박 > 호텔",
+    "address": "1 Chome-9-1 Higashishinbashi, Minato City, Tokyo 105-7337 일본",
+    "latitude": 35.6628932,
+    "longitude": 139.7612899,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "found_shop": null
+  },
+  {
+   "shortcode": "Df69cikPNvz",
+   "media_id": 17832,
+   "order": 7,
+   "name_in_post": "Marunouchi Street Park",
+   "place": null,
+   "seen": null,
+   "reason": "캡션에는 없고 영상 속 구글 지도 카드로 나온 곳이다. 러키 결정(2026-11-25, 지도 카드 둘만 붙임)대로 붙인다. 간판이 확실하지 않아 붙이지 않은 7번 칸을 빼서 칸 번호를 7로 당겼다.",
+   "google": {
+    "google_place_id": "ChIJx5eyUACLGGARP8WqPDNwmjw",
+    "name": "Marunouchi Street Park",
+    "local_name": "丸の内ストリートパーク",
+    "category": "관광명소",
+    "address": "2 Chome-2-2 Marunouchi, Chiyoda City, Tokyo 100-0005 일본",
+    "latitude": 35.6800674,
+    "longitude": 139.7628525,
+    "telephone": null,
+    "country_code": "JP",
+    "existing_place_id": null,
+    "source": "구글 지도 장소 화면(2026-11-25 본 세션 확인)",
+    "note": null
+   },
+   "found_shop": null
+  },
+  {
+   "shortcode": "DgFGKiBTWHq",
+   "media_id": 17839,
+   "order": 1,
+   "name_in_post": "불암산",
+   "place": {
+    "kakao_place_id": "7904690",
+    "name": "불암산",
+    "address": "경기 남양주시 별내동 산 97",
+    "road_address": null,
+    "latitude": 37.66367185054125,
+    "longitude": 127.09527259635534,
+    "category": "여행 > 관광,명소 > 산",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "캡션 「불암산 추천드립니다!」, 「📍 Best Sunset Spot in Seoul | Buramsan」, cover.jpg 「NIGHT IN SEOUL Buramsan」, 위치 태그 「불암산 석천암」",
+   "reason": "글이 소개한 곳은 불암산 산행이다. 카카오 검색 API 의 「불암산」(7904690, 여행 > 관광,명소 > 산, 별내동 산 97)은 영업 중(status Y)이고 수도권에 같은 이름의 산은 이것 하나다(다른 하나는 광양). 카카오맵에 영업시간과 메뉴가 없고 캡션에도 없어 null 이다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "Df69cikPNvz",
+   "media_id": 17832,
+   "list_total": 7,
+   "list": [
+    {
+     "position": 1,
+     "name": "Mugi to Olive",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJSRvys-eLGGARzwqQ4I3g03o"
+    },
+    {
+     "position": 2,
+     "name": "Sapporo The Bar",
+     "link_id": 38090,
+     "add_kakao_id": null,
+     "add_google_id": null
+    },
+    {
+     "position": 3,
+     "name": "Kyukyodo",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJ_bJzcOaLGGARRuKxKriDhUs"
+    },
+    {
+     "position": 4,
+     "name": "CIBONE CASE",
+     "link_id": 38091,
+     "add_kakao_id": null,
+     "add_google_id": null
+    },
+    {
+     "position": 5,
+     "name": "TWOMARU COFFEE",
+     "link_id": 38092,
+     "add_kakao_id": null,
+     "add_google_id": null
+    },
+    {
+     "position": 6,
+     "name": "Conrad Tokyo",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJlUTqGMOLGGAR4mDGvlHTzgU"
+    },
+    {
+     "position": 7,
+     "name": "Marunouchi Street Park",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJx5eyUACLGGARP8WqPDNwmjw"
+    }
+   ]
+  },
+  {
+   "shortcode": "DgFGKiBTWHq",
+   "media_id": 17839,
+   "list_total": 1,
+   "list": [
+    {
+     "position": 1,
+     "name": "불암산",
+     "link_id": null,
+     "add_kakao_id": "7904690",
+     "add_google_id": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgFR6_IlNo0",
+   "media_id": 17809,
+   "list_total": 9,
+   "list": [
+    {
+     "position": 1,
+     "name": "BASO",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJxU5FezuNGGAROz5rHlN-5wM"
+    },
+    {
+     "position": 2,
+     "name": "L'OMBELICO",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJJ5wGktmNGGARgLn4nllVDK8"
+    },
+    {
+     "position": 3,
+     "name": "즈이초",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJCZkGEqyMGGAR72gGFgeNxEE"
+    },
+    {
+     "position": 4,
+     "name": "벤자이텐",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJe6Ea7jaLGGARwy_6xMchYws"
+    },
+    {
+     "position": 5,
+     "name": "카키토카이",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJD1tMwoWLGGARmEUmZXQ5iyY"
+    },
+    {
+     "position": 6,
+     "name": "터렛 커피",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJW4Hi46OLGGARZVuuNeN6hxs"
+    },
+    {
+     "position": 7,
+     "name": "히로키야",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJvWYFNE2NGGARoTs6u2K3rCE"
+    },
+    {
+     "position": 8,
+     "name": "& sandwich.",
+     "link_id": 38053,
+     "add_kakao_id": null,
+     "add_google_id": null
+    },
+    {
+     "position": 9,
+     "name": "cois",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJh5oD3UGNGGAR6AYNrdfu7v0"
+    }
+   ]
+  },
+  {
+   "shortcode": "DgHbbdmE6e9",
+   "media_id": 17807,
+   "list_total": 9,
+   "list": [
+    {
+     "position": 1,
+     "name": "아도 티하우스",
+     "link_id": 38044,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "수무카",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "카카오와 네이버 지도에 없음(지도 미등록 찻집)"
+    },
+    {
+     "position": 3,
+     "name": "온고지신",
+     "link_id": 38045,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "델픽",
+     "link_id": 38046,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "편강율 티하우스",
+     "link_id": 38047,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "차차티클럽 북촌라운지",
+     "link_id": 38048,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "티에리스 티라운지",
+     "link_id": 38049,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "만월다방 한강",
+     "link_id": 38050,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "티솔로지 성수",
+     "link_id": 38051,
+     "add_kakao_id": null,
+     "note": "카카오에서 포인트투파이브세컨드 성수 하우스로 등록된 티룸"
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}

@@ -41770,6 +41770,84 @@
      "price": 16000
     }
    ]
+  },
+  {
+   "kakao_place_id": "1457576178",
+   "name": "타코이스트",
+   "category": "음식점 > 한식",
+   "road_address": "전남광주통합특별시 동구 제봉로 114",
+   "address": "전남광주통합특별시 동구 장동 98-1",
+   "latitude": 35.14851683780657,
+   "longitude": 126.92218423944803,
+   "telephone": null,
+   "source_address": "전남광주 동구 장동 98-1",
+   "thumbnail_file": "media/DgHuctcTdIv/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "21:30"
+      }
+     ]
+    }
+   ],
+   "menus": null
   }
  ],
  "reels": [
@@ -43727,6 +43805,23 @@
    "rds_media_id": 17793,
    "group": "B_spring",
    "round": "2026-11-24"
+  },
+  {
+   "shortcode": "DgHuctcTdIv",
+   "canonical_url": "https://www.instagram.com/reel/DgHuctcTdIv/",
+   "author_username": "cutlery.mag",
+   "description": "동명동 신상 느좋 퓨전타코집 등장 🌮\n\n데이트 코스로 강추드리는 느좋 타코집. 퓨전이라 타코+한식 느낌의 색다른 맛이에요! 사이드메뉴도 다양하고 내부 분위기도 너무 좋아서 벌써 n번째 방문 중….🫪\n\n🏷️ 타코이스트 @tacoist \n\n• 전남광주 동구 장동 98-1\n• 11:30 - 21:30\n\n#광주맛집 #광주맛집추천 #동명동맛집 #동명동데이트 #타코이스트",
+   "thumbnail_file": "media/DgHuctcTdIv/cover.jpg",
+   "kakao_place_ids": [
+    "1457576178"
+   ],
+   "taken_at": 1795515955,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17835,
+   "group": "B_spring",
+   "round": "2026-11-25"
   }
  ]
 }

@@ -41854,5 +41854,69 @@
     }
    ]
   }
+ ],
+ "DgHuctcTdIv": [
+  {
+   "order": 0,
+   "name_as_written": "타코이스트",
+   "search_name": "타코이스트",
+   "address_raw": "전남광주 동구 장동 98-1",
+   "hint": "광주 동구 동명동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.1485764193836,
+     "lng": 126.922186816536
+    }
+   ],
+   "region_strong": [
+    "동구",
+    "광주"
+   ],
+   "region_soft": [
+    "전남광주",
+    "장동",
+    "동명동"
+   ],
+   "picked": {
+    "kakao_place_id": "1457576178",
+    "name": "타코이스트",
+    "category": "음식점 > 한식",
+    "road_address": "전남광주통합특별시 동구 제봉로 114",
+    "address": "장동 98-1",
+    "latitude": 35.14851683780657,
+    "longitude": 126.92218423944803,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 7
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1457576178",
+     "name": "타코이스트",
+     "category": "음식점 > 한식",
+     "road_address": "전남광주통합특별시 동구 제봉로 114",
+     "address": "장동 98-1",
+     "latitude": 35.14851683780657,
+     "longitude": 126.92218423944803,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 7
+     }
+    }
+   ]
+  }
  ]
 }

@@ -1,33 +1,33 @@
 {
- "snapshotUtc": "2026-11-24 09:33:32.192375",
- "lastShareUtc": "2026-11-24 09:24:24.499929",
- "maxMediaPlacesId": 37970,
+ "snapshotUtc": "2026-11-25 11:59:42.091684",
+ "lastShareUtc": "2026-11-25 11:35:03.673296",
+ "maxMediaPlacesId": 38099,
  "placesByProvider": {
-  "KAKAO": 13270,
-  "GOOGLE": 417
+  "KAKAO": 13323,
+  "GOOGLE": 426
  },
- "lastExtractedMediaUtc": "2026-11-24 09:24:24.494595",
- "extractedSucceededMedia": 1258,
- "previousMaxMediaPlacesId": 37819,
+ "lastExtractedMediaUtc": "2026-11-25 11:35:03.660535",
+ "extractedSucceededMedia": 1285,
+ "previousMaxMediaPlacesId": 37970,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "러키 2026-11-24(배치 작업)",
+ "auditedBy": "러키 2026-11-25(배치 작업)",
  "counts": {
-  "links": 118,
-  "same": 115,
-  "wrong": 3,
-  "same_by_code": 21,
-  "same_by_sonnet": 9,
-  "same_by_opus": 85,
+  "links": 57,
+  "same": 50,
+  "wrong": 7,
+  "same_by_code": 18,
+  "same_by_sonnet": 23,
+  "same_by_opus": 9,
   "wrong_with_correct": 1,
   "wrong_already_linked": 0,
-  "wrong_google_correct": 0,
+  "wrong_google_correct": 2,
   "prev_audit_items": 0,
-  "wrong_no_correct": 2,
+  "wrong_no_correct": 4,
   "wrong_google": 1,
   "overseas_only": 0,
-  "adds": 1,
-  "adds_found": 1,
-  "adds_not_found": 0
+  "adds": 14,
+  "adds_found": 13,
+  "adds_not_found": 1
  },
  "history": [
   {
@@ -444,6 +444,38 @@
     "overseas_only": 0,
     "adds": 2,
     "adds_found": 2,
+    "adds_not_found": 0
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-24 09:33:32.192375",
+   "lastShareUtc": "2026-11-24 09:24:24.499929",
+   "maxMediaPlacesId": 37970,
+   "placesByProvider": {
+    "KAKAO": 13270,
+    "GOOGLE": 417
+   },
+   "lastExtractedMediaUtc": "2026-11-24 09:24:24.494595",
+   "extractedSucceededMedia": 1258,
+   "previousMaxMediaPlacesId": 37819,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "러키 2026-11-24(배치 작업)",
+   "counts": {
+    "links": 118,
+    "same": 115,
+    "wrong": 3,
+    "same_by_code": 21,
+    "same_by_sonnet": 9,
+    "same_by_opus": 85,
+    "wrong_with_correct": 1,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 2,
+    "wrong_google": 1,
+    "overseas_only": 0,
+    "adds": 1,
+    "adds_found": 1,
     "adds_not_found": 0
    }
   }
