@@ -1033,3 +1033,10 @@ data-migration 이 정콩 확인 뒤 seed f8f0300 의 `wrong_links_20261122.json
 - `wrong_links_20261125.json` 의 `items` 는 바꾸거나 뺄 연결 7건, `adds` 는 빠진 칸 14개(붙일 13곳), `lists` 는 칸을 더하는 게시물 4개의 칸 순서다.
 - `link_review_20261125.json` 은 연결 57건 모두의 판단과 근거다.
 - `checkpoint.json` 은 다음 감사 기준(media_places.id 38099)과 이번 숫자이고, 16차 값은 `history` 에 더했다.
+
+### 운영 반영 (17차)
+
+러키 확인 뒤 seed e97ba0e 의 `wrong_links_20261125.json` 을 relink_linkaudit_20261125 로 넣었다(2026-11-25 12:35 UTC 에 실패 게시물 batch 59 와 같은 묶음, 확인 12개 ok). Google 장소 14곳의 값은 `fetch_google_places.py` 가 Places API 에서 받았다.
+
+- 바꿈 3건(앤 샌드위치 20107, Shinjuku Sushi inase 20108, 운영에 있던 지엠엘 gml 16604)과 뺌 4건이 들어가 잘못 붙은 연결은 0건이고, 실패로 바뀐 게시물은 없다.
+- 빠진 칸 13곳이 칸 순서대로 붙어 도쿄 사진 목록 글은 9곳, 긴자 글은 7곳, 불암산 글은 1곳(불암산 20120)이 되었다. 운영에 있던 L'OMBELICO(19058)와 무기토 올리브 긴자점(19150)은 연결만 더했고, 새 장소는 13곳(20107, 20108, 20110~20120, 20109 는 쓰지 않은 번호)이며 `new_places_20261125.tsv` 에 있다.
