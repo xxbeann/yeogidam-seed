@@ -1087,3 +1087,10 @@ data-migration 이 정콩 확인 뒤 seed f8f0300 의 `wrong_links_20261122.json
 - `wrong_links_20261126.json` 의 `items` 는 바꾸거나 뺄 연결 13건, `adds` 는 빠진 칸 13개(붙일 6곳), `lists` 는 칸 순서다.
 - `link_review_20261126.json` 은 연결 189건 모두의 판단과 근거다.
 - `checkpoint.json` 은 다음 감사 기준(media_places.id 38320)과 이번 숫자이고, 17차 값은 `history` 에 더했다.
+
+### 운영 반영 (18차)
+
+러키 확인 뒤 seed bb9f7d0 의 `wrong_links_20261126.json` 을 relink_linkaudit_20261126 으로 넣었다(2026-11-26 15:02 UTC 에 실패 게시물 batch 61 과 같은 묶음, 확인 12개 ok). Google 장소 값은 `fetch_google_places.py` 가 Places API 에서 받았다.
+
+- 바꿈 5건과 뺌 8건이 들어가 잘못 붙은 연결은 0건이고, 후쿠오카 72곳 모음 17871 은 장소가 남지 않아 실패가 되었다. 무사시는 운영에 있던 暁 天神店(20157)으로 바꿨다.
+- 빠진 칸 6곳이 칸 순서대로 붙었다. 새 장소는 10곳(20278~20281, 20285~20290)이고 `new_places_20261126.tsv` 에 있다.
