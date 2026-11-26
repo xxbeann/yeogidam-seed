@@ -1,33 +1,33 @@
 {
- "snapshotUtc": "2026-11-25 11:59:42.091684",
- "lastShareUtc": "2026-11-25 11:35:03.673296",
- "maxMediaPlacesId": 38099,
+ "snapshotUtc": "2026-11-26 14:13:02.597099",
+ "lastShareUtc": "2026-11-26 13:49:58.924554",
+ "maxMediaPlacesId": 38320,
  "placesByProvider": {
-  "KAKAO": 13323,
-  "GOOGLE": 426
+  "KAKAO": 13389,
+  "GOOGLE": 522
  },
- "lastExtractedMediaUtc": "2026-11-25 11:35:03.660535",
- "extractedSucceededMedia": 1285,
- "previousMaxMediaPlacesId": 37970,
+ "lastExtractedMediaUtc": "2026-11-26 13:49:58.919271",
+ "extractedSucceededMedia": 1342,
+ "previousMaxMediaPlacesId": 38099,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "러키 2026-11-25(배치 작업)",
+ "auditedBy": "러키 2026-11-26(배치 작업)",
  "counts": {
-  "links": 57,
-  "same": 50,
-  "wrong": 7,
-  "same_by_code": 18,
-  "same_by_sonnet": 23,
-  "same_by_opus": 9,
-  "wrong_with_correct": 1,
+  "links": 189,
+  "same": 176,
+  "wrong": 13,
+  "same_by_code": 30,
+  "same_by_sonnet": 19,
+  "same_by_opus": 127,
+  "wrong_with_correct": 0,
   "wrong_already_linked": 0,
-  "wrong_google_correct": 2,
+  "wrong_google_correct": 5,
   "prev_audit_items": 0,
-  "wrong_no_correct": 4,
-  "wrong_google": 1,
+  "wrong_no_correct": 8,
+  "wrong_google": 6,
   "overseas_only": 0,
-  "adds": 14,
-  "adds_found": 13,
-  "adds_not_found": 1
+  "adds": 13,
+  "adds_found": 6,
+  "adds_not_found": 7
  },
  "history": [
   {
@@ -477,6 +477,38 @@
     "adds": 1,
     "adds_found": 1,
     "adds_not_found": 0
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-25 11:59:42.091684",
+   "lastShareUtc": "2026-11-25 11:35:03.673296",
+   "maxMediaPlacesId": 38099,
+   "placesByProvider": {
+    "KAKAO": 13323,
+    "GOOGLE": 426
+   },
+   "lastExtractedMediaUtc": "2026-11-25 11:35:03.660535",
+   "extractedSucceededMedia": 1285,
+   "previousMaxMediaPlacesId": 37970,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "러키 2026-11-25(배치 작업)",
+   "counts": {
+    "links": 57,
+    "same": 50,
+    "wrong": 7,
+    "same_by_code": 18,
+    "same_by_sonnet": 23,
+    "same_by_opus": 9,
+    "wrong_with_correct": 1,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 2,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 4,
+    "wrong_google": 1,
+    "overseas_only": 0,
+    "adds": 14,
+    "adds_found": 13,
+    "adds_not_found": 1
    }
   }
  ]

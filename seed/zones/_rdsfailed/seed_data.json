@@ -779,6 +779,81 @@
    "note": null,
    "address_place": false,
    "thumbnail_file": "media/DgFXpWQoPbh/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJ7wCfP-6MGGAR8MPeVfbUjL4",
+   "name": "히로미야 3호점",
+   "local_name": "焼肉ヒロミヤ 3号店",
+   "country_code": "JP",
+   "address": "2-9 Sumiyoshicho, Shinjuku City, Tokyo 162-0065 일본",
+   "latitude": 35.6919724,
+   "longitude": 139.7206151,
+   "category": "음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-26 본 세션 확인)",
+   "note": null,
+   "address_place": false,
+   "thumbnail_file": "media/DgJtrDCoPpM/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJ92ANc-SLGGARids33N1xoJM",
+   "name": "긴자 텐류 본점",
+   "local_name": "銀座天龍 本店",
+   "country_code": "JP",
+   "address": "일본 〒104-0061 Tokyo, Chuo City, Ginza, 2 Chome−5−19 ヒューリック銀座二丁目ビル ４F",
+   "latitude": 35.6742214,
+   "longitude": 139.7669194,
+   "category": "음식점 > 중식",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-26 본 세션 확인)",
+   "note": null,
+   "address_place": false,
+   "thumbnail_file": "media/DanHjv2z-1E/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJ5YLQoUaRQTURfaucyEejZKk",
+   "name": "식당 우메보시 텐진미나미",
+   "local_name": "食堂うめぼし 天神南",
+   "country_code": "JP",
+   "address": "일본 〒810-0004 Fukuoka, Chuo Ward, Watanabedori, 5 Chome−25−11 財津ビル 1F",
+   "latitude": 33.5884455,
+   "longitude": 130.4029431,
+   "category": "음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-26 본 세션 확인)",
+   "note": null,
+   "address_place": false,
+   "thumbnail_file": "media/DelwgZPhlr0/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJP9UULwCRQTURWuqCapiPqUw",
+   "name": "Tropical Fruit Parlor",
+   "local_name": "南国フルーツパーラー",
+   "country_code": "JP",
+   "address": "일본 〒810-0001 Fukuoka, Chuo Ward, Tenjin, ２丁目２番地２０ 警固神社社務所ビル２階",
+   "latitude": 33.5872969,
+   "longitude": 130.3995483,
+   "category": "음식점 > 디저트",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-26 본 세션 확인)",
+   "note": null,
+   "address_place": false,
+   "thumbnail_file": "media/Df91wl_p8ah/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJrzUd7r6RQTURJdG7o6TxEMs",
+   "name": "우동 타이라",
+   "local_name": "うどん平",
+   "country_code": "JP",
+   "address": "5 Chome-10-7 Sumiyoshi, Hakata Ward, Fukuoka, 812-0018 일본",
+   "latitude": 33.5831793,
+   "longitude": 130.4160407,
+   "category": "음식점 > 일식",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-11-26 본 세션 확인)",
+   "note": null,
+   "address_place": false,
+   "thumbnail_file": "media/Df91wl_p8ah/cover.jpg"
   }
  ],
  "seed_user_id": null,
@@ -41848,6 +41923,133 @@
     }
    ],
    "menus": null
+  },
+  {
+   "kakao_place_id": "98492223",
+   "name": "코코제누",
+   "category": "음식점 > 카페",
+   "road_address": "경기 군포시 산본로343번길 9",
+   "address": "경기 군포시 산본동 1132-3",
+   "latitude": 37.36061352568356,
+   "longitude": 126.93174816158816,
+   "telephone": null,
+   "source_address": "경기 군포시 산본로343번길 9",
+   "thumbnail_file": "media/DgLtMUWEomI/slide_00.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "카페모카",
+     "price": null
+    },
+    {
+     "name": "아메리카노",
+     "price": null
+    },
+    {
+     "name": "카페라떼",
+     "price": null
+    },
+    {
+     "name": "바닐라라떼",
+     "price": null
+    },
+    {
+     "name": "리얼초코카페모카",
+     "price": null
+    },
+    {
+     "name": "자몽에이드",
+     "price": null
+    },
+    {
+     "name": "유자애플에이드",
+     "price": null
+    },
+    {
+     "name": "딸기",
+     "price": null
+    },
+    {
+     "name": "페스츄리",
+     "price": null
+    },
+    {
+     "name": "후르츠파베",
+     "price": null
+    },
+    {
+     "name": "플레인요거트",
+     "price": null
+    },
+    {
+     "name": "두바이초콜릿",
+     "price": null
+    }
+   ]
   }
  ],
  "reels": [
@@ -43822,6 +44024,99 @@
    "rds_media_id": 17835,
    "group": "B_spring",
    "round": "2026-11-25"
+  },
+  {
+   "shortcode": "DgJtrDCoPpM",
+   "canonical_url": "https://www.instagram.com/p/DgJtrDCoPpM/",
+   "author_username": "ddaeunnn",
+   "description": "도쿄 숨겨진 맛집 소개 하나더 갈게요 ❤️\n4년전에 처음 방문하고 잊고 살다가 다시 재방문....\n일단 무조건 예약 필수구요 맛 보장 \n코스요리처럼 내어주시는데 고기 퀄리티가 좋고 만족도 최상이에요 \n여기서 부터 밑줄 쫙쫙 \n⭐️⭐️⭐️알콜 무제한이에요⭐️⭐️⭐️\n술꾼 + 밥꾼들 여기 무조건 저장해🥩",
+   "thumbnail_file": "media/DgJtrDCoPpM/slide_00.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJ7wCfP-6MGGAR8MPeVfbUjL4"
+   ],
+   "taken_at": 1795582294,
+   "media_type": 8,
+   "app_failure_reason": "PROCESSING_FAILED",
+   "unresolved_places": [],
+   "rds_media_id": 17841,
+   "group": "B_spring",
+   "round": "2026-11-26"
+  },
+  {
+   "shortcode": "DanHjv2z-1E",
+   "canonical_url": "https://www.instagram.com/reel/DanHjv2z-1E/",
+   "author_username": "choiza11",
+   "description": "육즙 폭발하는 바나나만한 교자!\n\n구경할것도 살것도 많은 긴자. 구석구석 먹을것도 참 많은 동네다.\n\n살인적인 택시비 덕에 언제나 엄청나게 걷게 되는 도쿄여행. 끼니 사이에 충전겸 리프레쉬도 할겸 시원하게 맥주한잔 하면서 먹기 좋은 교자 맛집을 소개한다\n\n오전 11시부터 저녁까지 브레이크도 없이 운영되는 중식당 텐류.\n\n거짓말 조금 보태서 바나나만한 교자. 사이즈 만큼 육즙도 팡팡 터진다. 고기 듬뿍 들어간 소도 간이 딱 적당해서 별다른 소스 안찍고 그냥 먹어도 충분히 맛있다. 점보 사이즈 만두가 8개나 제공되는데 간식으로 둘이 먹기 딱 좋은 양.\n\n시원한 선토리 프리미엄 몰츠 한 모금에 육즙 줄줄 흐르는 교자 한입 싹 베어물면 잠시 극락. 매장도 크고 냉방도 훌륭해 매우 쾌적한 시간을 보낼 수 있었다.\n\n같이 시킨 스윗엔사워포크는 맛이 없다라기 보다 한국 탕수육이랑 비교해 좀 많이 빠지는 상황. 나올때 계산하면서 보니 교자랑 볶음밥을 시킨 테이블이 많았다. 다음엔 볶음밥을 꼭 같이 시켜서 먹어봐야겠다.\n\n끝으로 좋은 맛집을 제보해준 워크맨쉽 밴드 마스터 킬라송 @workmanship_seoul 에게 감사의 마음을 전한다.\n\n#최자맛집 #도쿄로드 #교자 #긴자",
+   "thumbnail_file": "media/DanHjv2z-1E/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJ92ANc-SLGGARids33N1xoJM"
+   ],
+   "taken_at": 1783684280,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17844,
+   "group": "B_spring",
+   "round": "2026-11-26"
+  },
+  {
+   "shortcode": "DelwgZPhlr0",
+   "canonical_url": "https://www.instagram.com/reel/DelwgZPhlr0/",
+   "author_username": "fukkun_gourmet",
+   "description": "ぷるぷる熱々の絶品肉豆腐ランチ🍽️\n\n【店名】食堂うめぼし天神南\n\n・肉豆腐定食　¥1000\nご飯おかわり自由\n\n是非行ってみてください👍\n──────────────\n【住所】福岡県福岡市中央区渡辺通5-25-11 \n【アクセス】天神南駅から徒歩2分\n【営業時間】11:30〜0:00\n【定休日】不定休\n【予算】¥1000〜\n【支払い方法】現金、QR決済\n──────────────\n【fukkun_gourmet】\n\nいつも投稿を見て頂きありがとうございます！\n\nこのアカウントでは\n「もうデートや女子会で困らない」を\nテーマに福岡の飲食店を発信しています！\n\nフォローはこちらから⇨@fukkun_gourmet\n\n──────────────\n#食堂うめぼし\n#福岡グルメ \n#福岡ランチ\n#天神グルメ\n#天神ランチ",
+   "thumbnail_file": "media/DelwgZPhlr0/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJ5YLQoUaRQTURfaucyEejZKk"
+   ],
+   "taken_at": 1792228388,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17855,
+   "group": "B_spring",
+   "round": "2026-11-26"
+  },
+  {
+   "shortcode": "DgLtMUWEomI",
+   "canonical_url": "https://www.instagram.com/p/DgLtMUWEomI/",
+   "author_username": "choco.log_official",
+   "description": "🍫 진짜 맛집은 숨어 있다, 코코제누\n\n군포 산본에서 발견한 초콜릿 맛집!\n초콜릿 음료부터 수제 초콜릿까지 만날 수 있는 곳✨\n\n🥤 오리지널 다크\n다크 초콜릿 베이스의 진하고 깊은 초콜릿 음료\n\n🍯 허니 헤이즐\n은은한 꿀 향과 헤이즐넛의 고소한 조합\n\n☕ 카푸치노\n커피와 시나몬 향이 어우러진 초콜릿\n\n🌿 쑥 흑임자\n쑥과 흑임자의 고소함을 담은 초콜릿\n\n귀여운 컵케이크 모양의 봉봉 초콜릿 9종과\n다양한 맛으로 즐기는 아망드 쇼콜라까지!\n\n핑크 톤 인테리어와 파스텔 소품이 매력적인 공간✨\n\n📍 코코제누\n경기 군포시 산본로343번길 9\n\n🕐 매일 10:30–20:30\n\n#코코제누 #산본카페 #군포카페 #산본맛집 #초콜릿카페",
+   "thumbnail_file": "media/DgLtMUWEomI/slide_00.jpg",
+   "kakao_place_ids": [
+    "98492223"
+   ],
+   "taken_at": 1795649101,
+   "media_type": 8,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 17876,
+   "group": "B_spring",
+   "round": "2026-11-26"
+  },
+  {
+   "shortcode": "Df91wl_p8ah",
+   "canonical_url": "https://www.instagram.com/reel/Df91wl_p8ah/",
+   "author_username": "zumal.kii",
+   "description": "#내돈내산 후쿠오카 N번째 1박 2일 먹여행 하루동안 먹은 것들 가져왔어요 ~ 😻\n후쿠오카 가면 꼭 먹어야 하는 메뉴들로 몽땅 먹고왔으니 여행에 참고하세요 !!! \n\n#후쿠오카 #후쿠오카맛집 #후쿠오카여행 #후쿠오카음식",
+   "thumbnail_file": "media/Df91wl_p8ah/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJP9UULwCRQTURWuqCapiPqUw",
+    "ChIJrzUd7r6RQTURJdG7o6TxEMs"
+   ],
+   "taken_at": 1795184063,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_EXTRACTED",
+   "unresolved_places": [
+    "모토무라 규카츠",
+    "야키니쿠 규타"
+   ],
+   "rds_media_id": 17892,
+   "group": "B_spring",
+   "round": "2026-11-26"
   }
  ]
 }

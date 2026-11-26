@@ -41918,5 +41918,207 @@
     }
    ]
   }
+ ],
+ "DgJtrDCoPpM": [
+  {
+   "order": 0,
+   "name_as_written": "焼肉ヒロミヤ 3号店",
+   "search_name": "焼肉ヒロミヤ 3号店",
+   "address_raw": null,
+   "hint": "東京",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DanHjv2z-1E": [
+  {
+   "order": 0,
+   "name_as_written": "텐류",
+   "search_name": "天龍 銀座",
+   "address_raw": null,
+   "hint": "東京都中央区銀座",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "location_tag",
+     "lat": 35.6708,
+     "lng": 139.7656
+    }
+   ],
+   "region_strong": [],
+   "region_soft": [],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DelwgZPhlr0": [
+  {
+   "order": 0,
+   "name_as_written": "食堂うめぼし天神南",
+   "search_name": "食堂うめぼし 天神南",
+   "address_raw": "福岡県福岡市中央区渡辺通5-25-11",
+   "hint": "福岡市中央区 天神南駅",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "location_tag",
+     "lat": 33.589306179044,
+     "lng": 130.40412375193
+    }
+   ],
+   "region_strong": [],
+   "region_soft": [],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DgLtMUWEomI": [
+  {
+   "order": 0,
+   "name_as_written": "코코제누",
+   "search_name": "코코제누",
+   "address_raw": "경기 군포시 산본로343번길 9",
+   "hint": "군포 산본",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.360621910043,
+     "lng": 126.931756507125
+    }
+   ],
+   "region_strong": [
+    "경기",
+    "군포시"
+   ],
+   "region_soft": [
+    "군포",
+    "산본"
+   ],
+   "picked": {
+    "kakao_place_id": "98492223",
+    "name": "코코제누",
+    "category": "음식점 > 카페",
+    "road_address": "경기 군포시 산본로343번길 9",
+    "address": "산본동 1132-3",
+    "latitude": 37.36061352568356,
+    "longitude": 126.93174816158816,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "98492223",
+     "name": "코코제누",
+     "category": "음식점 > 카페",
+     "road_address": "경기 군포시 산본로343번길 9",
+     "address": "산본동 1132-3",
+     "latitude": 37.36061352568356,
+     "longitude": 126.93174816158816,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    }
+   ]
+  }
+ ],
+ "Df91wl_p8ah": [
+  {
+   "order": 0,
+   "name_as_written": "모토무라규카츠",
+   "search_name": "모토무라 규카츠",
+   "address_raw": null,
+   "hint": "福岡",
+   "phone": null,
+   "from": "video",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 1,
+   "name_as_written": "남국과일팔러",
+   "search_name": "남국과일팔러",
+   "address_raw": null,
+   "hint": "福岡",
+   "phone": null,
+   "from": "video",
+   "confidence": "medium",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 2,
+   "name_as_written": "야키니쿠 규타",
+   "search_name": "야키니쿠 규타",
+   "address_raw": null,
+   "hint": "福岡",
+   "phone": null,
+   "from": "video",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 3,
+   "name_as_written": "우동 타이라",
+   "search_name": "우동 타이라",
+   "address_raw": null,
+   "hint": "福岡",
+   "phone": null,
+   "from": "video",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
  ]
 }
