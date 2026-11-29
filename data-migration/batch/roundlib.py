@@ -5,7 +5,7 @@
   읽기 폴더          ex1122, ex1122_2                (data-migration/work/read/ 아래, 서버 ~/yeogidam-migration/ 아래)
   내보내기 꼬리표    1122_1, 1122_2                  (work/failed_<꼬리표>/, work/link_audit_<꼬리표>/, work/place_details_<꼬리표>/)
   고치기 이름        relink_linkaudit_20261122, relink_linkaudit_20261122_2, place-info-20261122, place-info-20261122-2,
-                     cover_20261122, cover_20261122_2
+                     cover_20261122, cover_20261122_2, meta_20261122, meta_20261122_2
   넣기 묶음          batch_20261122, batch_20261122_2
   seed 파일          wrong_links_20261122.json, wrong_links_20261122-2.json, place_info_20261122.json, place_info_20261122_2.json
 """
@@ -48,6 +48,7 @@ class Round:
         self.relink_fix = f"relink_linkaudit_{self.ymd}{suffix}"
         self.place_info_fix = f"place-info-{self.ymd}" + (f"-{self.seq}" if self.seq > 1 else "")
         self.cover_fix = f"cover_{self.ymd}{suffix}"
+        self.meta_fix = f"meta_{self.ymd}{suffix}"
         self.bundle = f"batch_{self.ymd}{suffix}"
         self.wrong_links = os.path.join(SEED, "zones", "_linkaudit", f"wrong_links_{self.ymd}" + (f"-{self.seq}" if self.seq > 1 else "") + ".json")
         self.place_info = os.path.join(SEED, "zones", "_placeinfo", f"place_info_{self.ymd}{suffix}.json")

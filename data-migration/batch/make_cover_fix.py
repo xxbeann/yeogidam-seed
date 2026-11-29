@@ -184,13 +184,14 @@ def build_sql(rnd, items):
     return preflight, batch
 
 
-def build_upload(rnd, items):
+def build_upload(rnd, items, fix=None, log="upload.txt"):
+    fix = fix or rnd.cover_fix
     bucket, region = bucket_and_region()
     files = "\n".join(f'    "{os.path.basename(it["webp"])} {it["size"]}"' for it in items)
     names = ", ".join(f"{it['shortcode']}({it['media_id']})" for it in items)
     return f"""#!/bin/bash
-# {rnd.cover_fix}: {names} 표지 WebP 를 S3 에 올린다(캠퍼스 밖이라 upload_thumbnails.py 대신 SSM 묶음, batch/make_cover_fix.py 가 만듦).
-# 이미 있는 키는 덮지 않고(키 가운데 하나라도 있으면 하나도 올리지 않음), 올린 뒤 키와 크기를 다시 읽는다. 출력은 upload.txt 에도 남는다.
+# {fix}: {names} 표지 WebP 를 S3 에 올린다(캠퍼스 밖이라 upload_thumbnails.py 대신 SSM 묶음, batch/make_cover_fix.py 가 만듦).
+# 이미 있는 키는 덮지 않고(키 가운데 하나라도 있으면 하나도 올리지 않음), 올린 뒤 키와 크기를 다시 읽는다. 출력은 {log} 에도 남는다.
 set -euo pipefail
 cd "$(dirname "$0")"
 umask 077
@@ -218,7 +219,7 @@ list() {{ aws s3api list-objects-v2 --bucket "$BUCKET" --prefix "$1" --region "$
         echo "$after" | awk -v k="$PREFIX/$file" -v s="$size" '$1 == k && $2 == s {{ ok = 1 }} END {{ exit ok ? 0 : 1 }}' || {{ echo "멈춤: 키나 크기가 다릅니다"; exit 1; }}
     done
     echo "== 올리기 끝: 표지 {len(items)}장 =="
-}} 2>&1 | tee upload.txt
+}} 2>&1 | tee {log}
 """
 
 

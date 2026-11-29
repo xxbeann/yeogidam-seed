@@ -7,10 +7,11 @@
 기본 고치기와 순서는 work/batch/ 에 있는 것만 이 순서로 넣는다.
   1. 회차 batch(work/batch/<회차>/, make_batch.py)            실패 게시물에 장소를 붙인다
   2. 표지 고치기(work/batch/cover_<날짜>/, make_cover_fix.py)  회차 batch 로 성공한 게시물의 표지
+  2-1. 캡션 되돌리기(work/batch/meta_<날짜>/, make_meta_fix.py)  로그인 문구 캡션과 표지 고치기가 맡지 않은 표지
   3. 연결 고치기(work/batch/relink_linkaudit_<날짜>/, make_relink.py)  성공 게시물 검사 결과
   4. 영업시간과 메뉴(work/batch/place-info-<날짜>/, make_place_info.py)
 make_ssm_bundle.py 의 표준 묶음(run.sh, 고치기마다 확인 부분)에 넣기 전 영향 조회(impact.sh)와 넣은 뒤 확인 조회(after.sh)를 더하고,
-표지 고치기가 있으면 WebP 와 upload.sh 도 넣는다. 결과는 work/ssm/<묶음>/ 의 steps.html(단계마다 복사 버튼), steps.txt,
+표지 고치기와 캡션 되돌리기가 있으면 WebP 와 upload.sh, upload-meta.sh 도 넣는다. 결과는 work/ssm/<묶음>/ 의 steps.html(단계마다 복사 버튼), steps.txt,
 payload-N.txt, expect.json(확인 기준), cleanup.txt(넣은 뒤 서버 정리 명령)다.
 넣은 뒤 확인 조회 끝에 찍히는 after_json 한 줄은 make_records.py 가 읽어 노션 기록과 다음 회차 기준값을 만든다.
 """
@@ -131,7 +132,7 @@ def after_sql(rnd, d, fixes, state, report_media):
     cp = rl.checked_until()
     last = int(state["lastBatchId"])
     mids = ", ".join(str(m["media_id"]) for m in d["media"])
-    fix_names = [f for f in fixes if f.startswith(("relink_", "cover_"))]
+    fix_names = [f for f in fixes if f.startswith(("relink_", "cover_", "meta_"))]
     lines = [f"-- {rnd.name} 묶음을 넣은 뒤 확인(읽기만). 새 기준 시각은 seed checked_until {cp}이다. 회원 번호와 캡션은 찍지 않는다.",
              "SET SESSION group_concat_max_len = 1000000;", "SET time_zone = '+00:00';", "START TRANSACTION READ ONLY;",
              "SELECT UTC_TIMESTAMP(6) AS now_utc,",
@@ -222,7 +223,8 @@ def main():
     args = p.parse_args()
     rnd = rl.Round(args.round)
     state = rl.load_state()
-    fixes = args.fixes or [f for f in (rnd.name, rnd.cover_fix, rnd.relink_fix, rnd.place_info_fix) if os.path.isdir(os.path.join(BATCH_DIR, f))]
+    fixes = args.fixes or [f for f in (rnd.name, rnd.cover_fix, rnd.meta_fix, rnd.relink_fix, rnd.place_info_fix)
+                           if os.path.isdir(os.path.join(BATCH_DIR, f))]
     if not fixes:
         raise SystemExit("넣을 고치기가 없습니다. 3단계 도구를 먼저 돌립니다.")
     for fix in fixes:
@@ -238,6 +240,15 @@ def main():
         for f in cover["files"]:
             extras.append((f["name"], open(f["path"], "rb").read(), 0o600))
         extras.append(("upload.sh", open(os.path.join(BATCH_DIR, rnd.cover_fix, "upload.sh"), "rb").read(), 0o700))
+    uploads = ["upload.sh"] if cover else []
+    if rnd.meta_fix in fixes:
+        meta = rl.load_json(os.path.join(BATCH_DIR, rnd.meta_fix, "files.json"))
+        if meta["files"]:
+            for f in meta["files"]:
+                extras.append((f["name"], open(f["path"], "rb").read(), 0o600))
+            extras.append(("upload-meta.sh", open(os.path.join(BATCH_DIR, rnd.meta_fix, "upload-meta.sh"), "rb").read(), 0o700))
+            uploads.append("upload-meta.sh")
+            cover = {"files": (cover or {"files": []})["files"] + meta["files"]}
     impact = impact_sql(rnd, d)
     after = after_sql(rnd, d, fixes, state, report_media)
     extras += [("impact.sh", SH.format(round=rnd.name, what="넣기 전 영향 조회", out="impact.txt", sql="impact.sql", end="영향 조회 끝: 위 확인 출력과 함께 화면을 보내 주세요").encode(), 0o700),
@@ -280,7 +291,8 @@ def main():
                         "bash run.sh check && bash impact.sh", "화면 출력을 Claude Code 창에 그대로 보내 주세요. 숫자를 맞춰 본 뒤 다음 단계를 말씀드립니다."))
         elif cmd == "bash run.sh dump" and cover:
             out.append(("표지 올리기와 덤프 남기기", f"표지 WebP {len(cover['files'])}장을 S3에 올리고(이미 있는 키면 하나도 올리지 않고 멈추며, 올린 뒤 키와 크기를 다시 읽음) 이어서 " + desc,
-                        "bash upload.sh && bash run.sh dump", "Claude Code가 확인 출력을 맞춰 본 뒤 말씀드리면 돌립니다. 「올리기 끝」과 Dump completed 두 줄을 봅니다."))
+                        " && ".join(f"bash {u}" for u in uploads) + " && bash run.sh dump",
+                        "Claude Code가 확인 출력을 맞춰 본 뒤 말씀드리면 돌립니다. 「올리기 끝」과 Dump completed 두 줄을 봅니다."))
         elif cmd == "bash run.sh dump":
             out.append((title, desc, cmd, "Claude Code가 확인 출력을 맞춰 본 뒤 말씀드리면 돌립니다. Dump completed 두 줄을 봅니다."))
         elif cmd == "bash run.sh apply":
