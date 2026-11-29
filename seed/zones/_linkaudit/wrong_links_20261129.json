@@ -1,6 +1,6 @@
 {
  "version": 1,
- "createdAt": "2026-11-29T17:09:15+09:00",
+ "createdAt": "2026-11-29T17:21:01+09:00",
  "scope": "운영 EXTRACTED 성공 게시물 632개에 앱이 붙인 장소 연결 1606건 감사(2026-11-29 06:19:14 UTC 조회, media_places.id 38321~40091 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
  "rules": [
   "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
@@ -23669,252 +23669,246 @@
      "position": 1,
      "name": "태평소국밥",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)"
+     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)",
+     "add_kakao_id": null
     },
     {
      "position": 2,
      "name": "현암뚝방구이",
      "link_id": null,
-     "add_kakao_id": "12265528",
-     "note": null
+     "note": null,
+     "add_kakao_id": "12265528"
     },
     {
      "position": 3,
      "name": "오씨칼국수",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)"
+     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)",
+     "add_kakao_id": null
     },
     {
      "position": 4,
      "name": "진로집",
      "link_id": null,
-     "add_kakao_id": "12468740",
-     "note": null
+     "note": null,
+     "add_kakao_id": "12468740"
     },
     {
      "position": 5,
      "name": "오문창순대국밥",
      "link_id": null,
-     "add_kakao_id": "26975999",
-     "note": null
+     "note": null,
+     "add_kakao_id": "26975999"
     },
     {
      "position": 6,
      "name": "올래국수",
      "link_id": null,
-     "add_kakao_id": "23182716",
-     "note": null
+     "note": null,
+     "add_kakao_id": "23182716"
     },
     {
      "position": 7,
      "name": "무글",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)"
+     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)",
+     "add_kakao_id": null
     },
     {
      "position": 8,
      "name": "플라잉팬",
      "link_id": null,
-     "add_kakao_id": "8606163",
-     "note": null
+     "note": null,
+     "add_kakao_id": "8606163"
     },
     {
      "position": 9,
      "name": "머스탱",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)"
+     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)",
+     "add_kakao_id": null
     },
     {
      "position": 10,
      "name": "카라멜",
      "link_id": null,
-     "add_kakao_id": "47037155",
-     "note": null
+     "note": null,
+     "add_kakao_id": "47037155"
     },
     {
      "position": 11,
      "name": "도프차일드키친",
      "link_id": null,
-     "add_kakao_id": "414560365",
-     "note": null
+     "note": null,
+     "add_kakao_id": "414560365"
     },
     {
      "position": 12,
      "name": "에그그",
      "link_id": null,
-     "add_kakao_id": "452072690",
-     "note": null
+     "note": null,
+     "add_kakao_id": "452072690"
     },
     {
      "position": 13,
      "name": "연이자카야",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)"
+     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)",
+     "add_kakao_id": null
     },
     {
      "position": 14,
      "name": "스스메르",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)"
+     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)",
+     "add_kakao_id": null
     },
     {
      "position": 15,
      "name": "스시쿠루마",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)"
+     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)",
+     "add_kakao_id": null
     },
     {
      "position": 16,
      "name": "일이공생돈까스",
      "link_id": null,
-     "add_kakao_id": "27538076",
-     "note": null
+     "note": null,
+     "add_kakao_id": "27538076"
     },
     {
      "position": 17,
      "name": "키레이",
      "link_id": null,
-     "add_kakao_id": "344988671",
-     "note": null
+     "note": null,
+     "add_kakao_id": "344988671"
     },
     {
      "position": 18,
      "name": "오사카오코노미야끼",
      "link_id": null,
-     "add_kakao_id": "27499973",
-     "note": null
+     "note": null,
+     "add_kakao_id": "27499973"
     },
     {
      "position": 19,
      "name": "태화장",
      "link_id": null,
-     "add_kakao_id": "10033021",
-     "note": null
+     "note": null,
+     "add_kakao_id": "10033021"
     },
     {
      "position": 20,
      "name": "중국성",
      "link_id": null,
-     "add_kakao_id": "9421463",
-     "note": null
+     "note": null,
+     "add_kakao_id": "9421463"
     },
     {
      "position": 21,
      "name": "홍콩구락부",
      "link_id": null,
-     "add_kakao_id": "1626580338",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1626580338"
     },
     {
      "position": 22,
      "name": "태화원",
      "link_id": null,
-     "add_kakao_id": "14878942",
-     "note": null
+     "note": null,
+     "add_kakao_id": "14878942"
     },
     {
      "position": 23,
      "name": "희락반점",
      "link_id": null,
-     "add_kakao_id": "8670704",
-     "note": null
+     "note": null,
+     "add_kakao_id": "8670704"
     },
     {
      "position": 24,
      "name": "미미",
      "link_id": null,
-     "add_kakao_id": "17077479",
-     "note": null
+     "note": null,
+     "add_kakao_id": "17077479"
     },
     {
      "position": 25,
      "name": "작전기지",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)"
+     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)",
+     "add_kakao_id": null
     },
     {
      "position": 26,
      "name": "오동빌304호",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)"
+     "note": "카카오에서 붙일 장소를 못 찾음(adds 이유 참고)",
+     "add_kakao_id": null
     },
     {
      "position": 27,
      "name": "땡큐베리머치",
      "link_id": null,
-     "add_kakao_id": "1328180335",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1328180335"
     },
     {
      "position": 28,
      "name": "콜드버터베이크샵",
      "link_id": null,
-     "add_kakao_id": "673022665",
-     "note": null
+     "note": null,
+     "add_kakao_id": "673022665"
     },
     {
      "position": 29,
      "name": "바이닐042",
      "link_id": null,
-     "add_kakao_id": "2135491195",
-     "note": null
+     "note": null,
+     "add_kakao_id": "2135491195"
     },
     {
      "position": 30,
      "name": "카페캠페인",
      "link_id": null,
-     "add_kakao_id": "565089539",
-     "note": null
+     "note": null,
+     "add_kakao_id": "565089539"
     },
     {
      "position": 31,
      "name": "성심당 먹물방망이",
      "link_id": 39020,
-     "add_kakao_id": null,
      "note": "성심당 칸의 빵 메뉴 여섯 개(31~36)는 성심당 한 곳이라 본점 연결 39020 하나로 둠"
     },
     {
      "position": 32,
      "name": "성심당 토요빵",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "성심당 메뉴, 31번 칸과 같은 성심당"
     },
     {
      "position": 33,
      "name": "성심당 보문산메아리",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "성심당 메뉴, 31번 칸과 같은 성심당"
     },
     {
      "position": 34,
      "name": "성심당 카카오순정",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "성심당 메뉴, 31번 칸과 같은 성심당"
     },
     {
      "position": 35,
      "name": "성심당 잠봉뵈르",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "성심당 메뉴, 31번 칸과 같은 성심당"
     },
     {
      "position": 36,
      "name": "성심당 순수롤",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "성심당 메뉴, 31번 칸과 같은 성심당"
     }
    ]
@@ -24103,50 +24097,48 @@
      "position": 1,
      "name": "도군샤부",
      "link_id": 38966,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "덮덮밥",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "체인, 대전 매장 세 곳이라 고를 수 없음"
+     "note": "체인, 대전 매장 세 곳이라 고를 수 없음",
+     "add_kakao_id": null
     },
     {
      "position": 3,
      "name": "킨토토",
      "link_id": null,
-     "add_kakao_id": "1167148493",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1167148493"
     },
     {
      "position": 4,
      "name": "영칼로리포케",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "체인, 대전 매장 열두 곳"
+     "note": "체인, 대전 매장 열두 곳",
+     "add_kakao_id": null
     },
     {
      "position": 5,
      "name": "키츠네유부",
      "link_id": 38967,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "서브웨이",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "체인, 대전 매장 다수"
+     "note": "체인, 대전 매장 다수",
+     "add_kakao_id": null
     },
     {
      "position": 7,
      "name": "고피자",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "체인, 대전 매장 두 곳"
+     "note": "체인, 대전 매장 두 곳",
+     "add_kakao_id": null
     }
    ]
   },
@@ -24362,280 +24354,241 @@
      "position": 1,
      "name": "관저당",
      "link_id": 38975,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "몽심",
      "link_id": 38976,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "파셀",
      "link_id": 38977,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "하디앤소프티",
      "link_id": 38978,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "시오네베이크샵",
      "link_id": 38979,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "콜드버터베이크샵",
      "link_id": 38980,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "그린베이커리",
      "link_id": 38981,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "투드커피",
      "link_id": 38982,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 9,
      "name": "피크 베이크샵",
      "link_id": 38983,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "정동문화사",
      "link_id": 38984,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 11,
      "name": "뮤제 베이커리",
      "link_id": 38985,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 12,
      "name": "블루본즈베이크플레이스",
      "link_id": 38986,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 13,
      "name": "땡큐베리머치",
      "link_id": 38987,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 14,
      "name": "성심당",
      "link_id": 38988,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 15,
      "name": "성심당 케익부띠끄",
      "link_id": 38989,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 16,
      "name": "하레하레",
      "link_id": 38990,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 17,
      "name": "캔디콥스하우스",
      "link_id": 38991,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 18,
      "name": "손수베이커리",
      "link_id": 38992,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 19,
      "name": "꾸드뱅",
      "link_id": 38993,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 20,
      "name": "하루팡",
      "link_id": 38994,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 21,
      "name": "목화제과",
      "link_id": 38995,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 22,
      "name": "베이크오프",
      "link_id": 38996,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 23,
      "name": "로로네베이커리",
      "link_id": 38997,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 24,
      "name": "베이커리하모니",
      "link_id": 38998,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 25,
      "name": "미미제과점",
      "link_id": 38999,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 26,
      "name": "롤라베이커리",
      "link_id": null,
-     "add_kakao_id": "1555450649",
-     "note": "사용자 확인 필요(롤라 대청호 매장인지)"
+     "note": "사용자 확인 필요(롤라 대청호 매장인지)",
+     "add_kakao_id": "1555450649"
     },
     {
      "position": 27,
      "name": "오븐브라더스",
      "link_id": 39000,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 28,
      "name": "다람당",
      "link_id": 39001,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 29,
      "name": "햐로",
      "link_id": 39002,
-     "add_kakao_id": null,
      "note": "하로월드를 햐로 1960882180 으로 바꿈"
     },
     {
      "position": 30,
      "name": "남선당",
      "link_id": 39003,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 31,
      "name": "굿베이글",
      "link_id": 39004,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 32,
      "name": "비머스트",
      "link_id": 39005,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 33,
      "name": "더 베이커",
      "link_id": 39006,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 34,
      "name": "후하우스",
      "link_id": 39007,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 35,
      "name": "작은빵집 토포",
      "link_id": 39008,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 36,
      "name": "오디너리베이크샵",
      "link_id": 39009,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 37,
      "name": "좋다",
      "link_id": 39010,
-     "add_kakao_id": null,
      "note": "뺌, 갈마동 케이크집 좋다를 찾지 못함"
     },
     {
      "position": 38,
      "name": "노른자제과점",
      "link_id": 39011,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 39,
      "name": "원잇투메종탄방",
      "link_id": 39012,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 40,
      "name": "붕어제작소",
      "link_id": 39013,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -24802,98 +24755,85 @@
      "position": 1,
      "name": "영종도 예단포둘레길",
      "link_id": 40023,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "송도 롱비치파크",
      "link_id": 40024,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "무의도 환상의 길",
      "link_id": 40025,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "굴업도 개머리언덕",
      "link_id": 40026,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "강화도 광성보",
      "link_id": 40027,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "대청도 서풍받이",
      "link_id": 40028,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "인천 고려산 진달래꽃",
      "link_id": 40029,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "장봉도 벚꽃길",
      "link_id": null,
-     "add_kakao_id": "18376834",
-     "note": "사용자 확인 뒤 장봉도 섬으로 붙일지 정함"
+     "note": "사용자 확인 뒤 장봉도 섬으로 붙일지 정함",
+     "add_kakao_id": "18376834"
     },
     {
      "position": 9,
      "name": "영흥도 노가리해변",
      "link_id": 40030,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "수봉공원 벚꽃 라이트업",
      "link_id": 40031,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 11,
      "name": "월미도 월미공원전망대",
      "link_id": 40032,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 12,
      "name": "석모도 칠면초군락지",
      "link_id": 40033,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 13,
      "name": "강화도 카페 메타포레스트",
      "link_id": 40034,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 14,
      "name": "강화도 백련사 은행나무",
      "link_id": 40035,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -24907,78 +24847,69 @@
      "position": 1,
      "name": "50page",
      "link_id": 39307,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "커스텀필름",
      "link_id": 39308,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "픽스",
      "link_id": 39309,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "포토그래피",
      "link_id": 39310,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "리브리에블랙",
      "link_id": 39311,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "사진일기",
      "link_id": null,
-     "add_kakao_id": "2047023438",
-     "note": null
+     "note": null,
+     "add_kakao_id": "2047023438"
     },
     {
      "position": 7,
      "name": "이터널로그",
      "link_id": 39312,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "하우알유두잉",
      "link_id": 39313,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 9,
      "name": "영카이브",
      "link_id": 39314,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "샷업",
      "link_id": 39315,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 11,
      "name": "뉴스토리페이퍼",
      "link_id": null,
-     "add_kakao_id": "1576209963",
-     "note": "메이드파니 안 포토부스"
+     "note": "메이드파니 안 포토부스",
+     "add_kakao_id": "1576209963"
     }
    ]
   },
@@ -24991,224 +24922,195 @@
      "position": 1,
      "name": "영종면옥",
      "link_id": 39932,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "제주도야지해초쌈",
      "link_id": 39933,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "통큰조개구이",
      "link_id": 39934,
-     "add_kakao_id": null,
-     "note": "연결 39934(부산 통큰조개구이)는 잘못 붙어 뺌, 영종도 가게는 카카오에 없음"
+     "note": "연결 39934(부산 통큰조개구이)는 잘못 붙어 뺌, 영종도 가게는 카카오에 없음",
+     "add_kakao_id": null
     },
     {
      "position": 4,
      "name": "날라멘",
      "link_id": 39935,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "짱구네빨간거",
      "link_id": null,
-     "add_kakao_id": "184692498",
-     "note": null
+     "note": null,
+     "add_kakao_id": "184692498"
     },
     {
      "position": 6,
      "name": "모리",
      "link_id": 39936,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "동해막국수",
      "link_id": 39937,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "조은칼국수",
      "link_id": 39938,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 9,
      "name": "거해짬뽕순두부",
      "link_id": 39939,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "우치노카츠",
      "link_id": 39940,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 11,
      "name": "김영화부대찌개",
      "link_id": 39941,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 12,
      "name": "작약도",
      "link_id": 39942,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 13,
      "name": "사운즈오브선셋",
      "link_id": 39943,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 14,
      "name": "빌리앤오티스",
      "link_id": 39944,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 15,
      "name": "메이드림",
      "link_id": 39945,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 16,
      "name": "자연도소금빵",
      "link_id": 39946,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 17,
      "name": "비얀코",
      "link_id": 39947,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 18,
      "name": "왓소요",
      "link_id": 39948,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 19,
      "name": "엠클리프",
      "link_id": 39949,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 20,
      "name": "차덕분",
      "link_id": 39950,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 21,
      "name": "베토벤하우스",
      "link_id": 39951,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 22,
      "name": "미음",
      "link_id": 39952,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 23,
      "name": "아울스커피",
      "link_id": 39953,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 24,
      "name": "동양염전",
      "link_id": 39954,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 25,
      "name": "예단포둘레길",
      "link_id": 39955,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 26,
      "name": "씨사이드레일바이크",
      "link_id": 39956,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 27,
      "name": "왕산마리나항",
      "link_id": 39957,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 28,
      "name": "을왕리해수욕장",
      "link_id": 39958,
-     "add_kakao_id": null,
      "note": "연결 39958 을 을왕리해수욕장(9320981)으로 바꿈"
     },
     {
      "position": 29,
      "name": "선녀바위해수욕장",
      "link_id": null,
-     "add_kakao_id": "12644123",
-     "note": null
+     "note": null,
+     "add_kakao_id": "12644123"
     },
     {
      "position": 30,
      "name": "인스파이어리조트",
      "link_id": 39959,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 31,
      "name": "하늘정원",
      "link_id": 39960,
-     "add_kakao_id": null,
      "note": "대상 밖이지만 확인 필요: 연결 39960 은 중산동 884-24 꽃집 하늘정원인데 slide_03.jpg 칸은 「하늘정원 [중구 운서동 2847-4]」(인천국제공항 하늘정원, 카카오 24323791, 운서동 2848-6)이라 다른 장소로 보임"
     },
     {
      "position": 32,
      "name": "낙조대",
      "link_id": 39961,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -25222,50 +25124,47 @@
      "position": 1,
      "name": "홍예문",
      "link_id": null,
-     "add_kakao_id": "8176025",
-     "note": "사용자 확인 필요"
+     "note": "사용자 확인 필요",
+     "add_kakao_id": "8176025"
     },
     {
      "position": 2,
      "name": "답동성당",
      "link_id": 40019,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "신포시장",
      "link_id": 40020,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "광신제면소",
      "link_id": null,
-     "add_kakao_id": "149465097",
-     "note": "사용자 확인 필요"
+     "note": "사용자 확인 필요",
+     "add_kakao_id": "149465097"
     },
     {
      "position": 5,
      "name": "시장관사",
      "link_id": null,
-     "add_kakao_id": "971299818",
-     "note": "사용자 확인 필요"
+     "note": "사용자 확인 필요",
+     "add_kakao_id": "971299818"
     },
     {
      "position": 6,
      "name": "자유공원",
      "link_id": 40021,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "카페1920",
      "link_id": null,
-     "add_kakao_id": "535347103",
-     "note": "사용자 확인 필요"
+     "note": "사용자 확인 필요",
+     "add_kakao_id": "535347103"
     }
    ]
   },
@@ -25278,448 +25177,385 @@
      "position": 1,
      "name": "어여와순두부",
      "link_id": 38647,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "둥지터",
      "link_id": 38648,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "충만쭈꾸미",
      "link_id": 38649,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "달빛에구운고등어",
      "link_id": 38650,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "산더미 미성돼지국밥",
      "link_id": 38651,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "두투미",
      "link_id": 38652,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "대왕암 돌미역 칼국수",
      "link_id": 38653,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "철이족발",
      "link_id": 38654,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 9,
      "name": "산너머남촌",
      "link_id": 38655,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "오리엔탈 무거면옥",
      "link_id": 38656,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 11,
      "name": "만상",
      "link_id": 38657,
-     "add_kakao_id": null,
      "note": "만상식당(13082585)으로 바꿈"
     },
     {
      "position": 12,
      "name": "언양기와집불고기",
      "link_id": 38658,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 13,
      "name": "선바위미나리삼겹살집",
      "link_id": 38659,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 14,
      "name": "퐁당퐁당",
      "link_id": 38660,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 15,
      "name": "할미레스토랑",
      "link_id": 38661,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 16,
      "name": "전복명가",
      "link_id": 38662,
-     "add_kakao_id": null,
      "note": "울산 전복명가(670675140)로 바꿈"
     },
     {
      "position": 17,
      "name": "착한식당",
      "link_id": 38663,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 18,
      "name": "왕콩수제두부전문점",
      "link_id": 38664,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 19,
      "name": "또바기쌈밥",
      "link_id": 38665,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 20,
      "name": "예나르",
      "link_id": 38666,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 21,
      "name": "보리향",
      "link_id": 38667,
-     "add_kakao_id": null,
      "note": "울산 보리향(483211845)으로 바꿈"
     },
     {
      "position": 22,
      "name": "오감의 언덕집",
      "link_id": 38668,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 23,
      "name": "소연정",
      "link_id": 38669,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 24,
      "name": "마당집",
      "link_id": 38670,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 25,
      "name": "복산돈까스",
      "link_id": 38671,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 26,
      "name": "산큐",
      "link_id": 38672,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 27,
      "name": "울산은하수",
      "link_id": 38673,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 28,
      "name": "파센토",
      "link_id": 38674,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 29,
      "name": "봄경",
      "link_id": 38675,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 30,
      "name": "멘모찌",
      "link_id": 38676,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 31,
      "name": "윤슬다이닝",
      "link_id": 38677,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 32,
      "name": "만담",
      "link_id": 38678,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 33,
      "name": "야타이오지상",
      "link_id": 38679,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 34,
      "name": "이리카츠",
      "link_id": 38680,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 35,
      "name": "해바라기",
      "link_id": 38681,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 36,
      "name": "우게츠",
      "link_id": 38682,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 37,
      "name": "요부코",
      "link_id": 38683,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 38,
      "name": "요미치",
      "link_id": 38684,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 39,
      "name": "나고야일식",
      "link_id": 38685,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 40,
      "name": "오롯소반",
      "link_id": 38686,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 41,
      "name": "화덕517",
      "link_id": 38687,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 42,
      "name": "헤이다이닝",
      "link_id": 38688,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 43,
      "name": "라자냐5F",
      "link_id": 38689,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 44,
      "name": "바이트 미 피자",
      "link_id": 38690,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 45,
      "name": "938",
      "link_id": 38691,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 46,
      "name": "수컷웅",
      "link_id": 38692,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 47,
      "name": "마이페이보릿파스타",
      "link_id": 38693,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 48,
      "name": "버터라이스클럽",
      "link_id": 38694,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 49,
      "name": "포테이토 랩",
      "link_id": 38695,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 50,
      "name": "더 다이닝빌라",
      "link_id": 38696,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 51,
      "name": "센시",
      "link_id": 38697,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 52,
      "name": "리아노",
      "link_id": 38698,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 53,
      "name": "노아레스토랑",
      "link_id": 38699,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 54,
      "name": "휘넬리",
      "link_id": 38700,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 55,
      "name": "퍼니오웰",
      "link_id": 38701,
-     "add_kakao_id": null,
      "note": "영업종료로 빼는 쪽을 권함(사용자 확인)"
     },
     {
      "position": 56,
      "name": "오스레피시",
      "link_id": null,
-     "add_kakao_id": "688434525",
-     "note": null
+     "note": null,
+     "add_kakao_id": "688434525"
     },
     {
      "position": 57,
      "name": "동천향",
      "link_id": 38702,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 58,
      "name": "중화용호",
      "link_id": 38703,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 59,
      "name": "부갑일방",
      "link_id": 38704,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 60,
      "name": "셔셔",
      "link_id": 38705,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 61,
      "name": "더짬뽕",
      "link_id": 38706,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 62,
      "name": "중국성 옥동",
      "link_id": 38707,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 63,
      "name": "울산대왕암돌짬뽕",
      "link_id": 38708,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 64,
      "name": "손가",
      "link_id": 38709,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -25733,84 +25569,73 @@
      "position": 1,
      "name": "부뚜막 산채돌솥밥",
      "link_id": 38728,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "어여와순두부",
      "link_id": null,
-     "add_kakao_id": "532534462",
-     "note": null
+     "note": null,
+     "add_kakao_id": "532534462"
     },
     {
      "position": 3,
      "name": "다올밥상",
      "link_id": 38729,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "새울산식당",
      "link_id": 38730,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "보리밥집 보리로404",
      "link_id": 38731,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "보성기사식당",
      "link_id": 38732,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "숙이가 밥 하는 날",
      "link_id": 38733,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "예가네숯불갈비",
      "link_id": 38734,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 9,
      "name": "종가돼지국밥집",
      "link_id": 38735,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "차양미락",
      "link_id": 38736,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 11,
      "name": "콩이파리",
      "link_id": 38737,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 12,
      "name": "효정밥상",
      "link_id": 38738,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -25824,15 +25649,14 @@
      "position": 1,
      "name": "오로라 나이트 마켓",
      "link_id": 39989,
-     "add_kakao_id": null,
      "note": "인스파이어 오로라(1876512608)로 바꿈"
     },
     {
      "position": 2,
      "name": "인스파이어 하이파이 식당",
      "link_id": null,
-     "add_kakao_id": "321006413",
-     "note": null
+     "note": null,
+     "add_kakao_id": "321006413"
     }
    ]
   },
@@ -25845,70 +25669,61 @@
      "position": 1,
      "name": "우육면",
      "link_id": 39991,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "배다리 헌책방거리",
      "link_id": 39992,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "아벨서점",
      "link_id": 39993,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "한미서점",
      "link_id": 39994,
-     "add_kakao_id": null,
      "note": "아벨서점 칸에서 함께 찍고 가라고 소개"
     },
     {
      "position": 5,
      "name": "빨래터카페",
      "link_id": 39995,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "버블파이 잡화점",
      "link_id": 39996,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "오프닝포트",
      "link_id": 39997,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "신포시장",
      "link_id": null,
-     "add_kakao_id": "18524984",
-     "note": "영상 📍 칸, 캡션 8번 자리"
+     "note": "영상 📍 칸, 캡션 8번 자리",
+     "add_kakao_id": "18524984"
     },
     {
      "position": 9,
      "name": "신포야채치킨",
      "link_id": 39998,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "타르트야",
      "link_id": 39999,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -25922,57 +25737,50 @@
      "position": 1,
      "name": "봉브레드",
      "link_id": 39596,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "효레의식당",
      "link_id": 39597,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "대경중고서점",
      "link_id": 39598,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "강원도막걸리술빵 찐빵땟거리점",
      "link_id": 39599,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "예스닭강정",
      "link_id": 39600,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "육구방앗간",
      "link_id": 39601,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "천짬뽕",
      "link_id": 39602,
-     "add_kakao_id": null,
      "note": "천잔 1호점을 속초 천짬뽕(1737411939)으로 바꿈"
     },
     {
      "position": 8,
      "name": "씨스파 풀빌라",
      "link_id": null,
-     "add_kakao_id": "20750793",
-     "note": null
+     "note": null,
+     "add_kakao_id": "20750793"
     }
    ]
   },
@@ -25985,106 +25793,100 @@
      "position": 1,
      "name": "부자피자 1호점(한남)",
      "link_id": 39463,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "광화문미진 본점(종각)",
      "link_id": null,
-     "add_kakao_id": "21326655",
-     "note": null
+     "note": null,
+     "add_kakao_id": "21326655"
     },
     {
      "position": 3,
      "name": "냐항바바바(가양역)",
      "link_id": 39465,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "매운여자(신당)",
      "link_id": null,
-     "add_kakao_id": "16038851",
-     "note": null
+     "note": null,
+     "add_kakao_id": "16038851"
     },
     {
      "position": 5,
      "name": "소크(Soak)(신당)",
      "link_id": 39464,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "쭈꾸미술관(사당)",
      "link_id": null,
-     "add_kakao_id": "783645830",
-     "note": null
+     "note": null,
+     "add_kakao_id": "783645830"
     },
     {
      "position": 7,
      "name": "광나루유황오리주물럭(군자)",
      "link_id": null,
-     "add_kakao_id": "15518071",
-     "note": null
+     "note": null,
+     "add_kakao_id": "15518071"
     },
     {
      "position": 8,
      "name": "시너리(사당)",
      "link_id": null,
-     "add_kakao_id": "1386852651",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1386852651"
     },
     {
      "position": 9,
      "name": "앤드밀(청담)",
      "link_id": null,
-     "add_kakao_id": "924823985",
-     "note": null
+     "note": null,
+     "add_kakao_id": "924823985"
     },
     {
      "position": 10,
      "name": "우디집(압구정로데오)",
      "link_id": 39467,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 11,
      "name": "삼각산(삼각지)",
      "link_id": null,
-     "add_kakao_id": "390638293",
-     "note": null
+     "note": null,
+     "add_kakao_id": "390638293"
     },
     {
      "position": 12,
      "name": "차고버거(방이)",
      "link_id": 39469,
-     "add_kakao_id": null,
      "note": "연결 39469(버즈앤밀)를 차고버거(1645311420)로 바꿈"
     },
     {
      "position": 13,
      "name": "파톰디저트스튜디오(가양역)",
      "link_id": 39468,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 14,
      "name": "라메종(군자)",
      "link_id": null,
-     "add_kakao_id": "1940833495",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1940833495"
     },
     {
      "position": 15,
      "name": "앤드밀 성수",
      "link_id": null,
-     "add_kakao_id": "646281876",
-     "note": "No.9 칸 덧붙임, 사용자 확인"
+     "note": "No.9 칸 덧붙임, 사용자 확인",
+     "add_kakao_id": "646281876"
     }
    ]
   },
@@ -26097,14 +25899,13 @@
      "position": 1,
      "name": "탄드르하우스 1호점",
      "link_id": null,
-     "add_kakao_id": "226135103",
-     "note": null
+     "note": null,
+     "add_kakao_id": "226135103"
     },
     {
      "position": 2,
      "name": "탄드르하우스 2호점",
      "link_id": 39905,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -26118,35 +25919,31 @@
      "position": 1,
      "name": "강남활어",
      "link_id": 39585,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "덕신한식뷔페",
      "link_id": 39586,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "치커리생구이",
      "link_id": 39587,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "온천골손반죽막국수토종닭",
      "link_id": null,
-     "add_kakao_id": "12402975",
-     "note": null
+     "note": null,
+     "add_kakao_id": "12402975"
     },
     {
      "position": 5,
      "name": "고기싸롱",
      "link_id": 39588,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -26160,49 +25957,44 @@
      "position": 1,
      "name": "데이릿 용산점",
      "link_id": 38581,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "모노카의 다락방",
      "link_id": 38582,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "브레니 칸틴 파이",
      "link_id": null,
-     "add_kakao_id": "1779161315",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1779161315"
     },
     {
      "position": 4,
      "name": "딥하우스 용산",
      "link_id": 38583,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "브로트아트 용산점",
      "link_id": null,
-     "add_kakao_id": "1528656517",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1528656517"
     },
     {
      "position": 6,
      "name": "픽셀 퍼 인치",
      "link_id": 38584,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "PATH B. EXIT6 general store",
      "link_id": 38585,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -26216,29 +26008,28 @@
      "position": 1,
      "name": "스시 치이카와 팝업",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "끝난 기간 한정 팝업, 카카오 행사 장소와 건물 이름 없음"
+     "note": "끝난 기간 한정 팝업, 카카오 행사 장소와 건물 이름 없음",
+     "add_kakao_id": null
     },
     {
      "position": 2,
      "name": "아트박스 성수역점",
      "link_id": 39399,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "나가노마켓 SEOUL",
      "link_id": null,
-     "add_kakao_id": "592357766",
-     "note": null
+     "note": null,
+     "add_kakao_id": "592357766"
     },
     {
      "position": 4,
      "name": "에고쇼룸",
      "link_id": null,
-     "add_kakao_id": "1396314519",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1396314519"
     }
    ]
   },
@@ -26251,63 +26042,55 @@
      "position": 1,
      "name": "강릉길감자",
      "link_id": 39343,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "보가도버터",
      "link_id": null,
-     "add_kakao_id": "862759478",
-     "note": null
+     "note": null,
+     "add_kakao_id": "862759478"
     },
     {
      "position": 3,
      "name": "아쿠아산타",
      "link_id": 39344,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "캣앤에프",
      "link_id": 39345,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "호과당",
      "link_id": 39346,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "한정선",
      "link_id": 39347,
-     "add_kakao_id": null,
      "note": "코드가 맞다고 넘긴 연결이지만 붙은 한정선(14394729, 연무장17길 14, 분류 기업)은 캡션과 slide_08 의 지번 성수동2가 316-74 와 다르다. 그 지번의 가게는 한정선 성수본점(1754511299, 연무장길 43-1, 디저트카페)이라 본 세션이 다시 보기를 권함"
     },
     {
      "position": 7,
      "name": "마망젤라또",
      "link_id": 39348,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "피제리아앤",
      "link_id": 39349,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 9,
      "name": "뵈르뵈르",
      "link_id": 39350,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -26321,169 +26104,154 @@
      "position": 1,
      "name": "함양집",
      "link_id": 38779,
-     "add_kakao_id": null,
      "note": "보문점이 붙음, 황리단점으로 바꿈"
     },
     {
      "position": 2,
      "name": "치즈몽땅 황금 십원빵",
      "link_id": null,
-     "add_kakao_id": "84991718",
-     "note": null
+     "note": null,
+     "add_kakao_id": "84991718"
     },
     {
      "position": 3,
      "name": "황남 쫀드기",
      "link_id": null,
-     "add_kakao_id": "1894459600",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1894459600"
     },
     {
      "position": 4,
      "name": "술술 방앗간",
      "link_id": null,
-     "add_kakao_id": "263699861",
-     "note": null
+     "note": null,
+     "add_kakao_id": "263699861"
     },
     {
      "position": 5,
      "name": "그때 그 사진관",
      "link_id": 38780,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "국립 경주 박물관",
      "link_id": 38781,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "진가네 대구 갈비",
      "link_id": 38782,
-     "add_kakao_id": null,
      "note": "대상 밖(code_same) 연결이지만 영상 자막 주소는 북정로 5 이고 붙은 진가네대구갈비 8845016 은 양정로290번길 11(동천동)이라 다른 곳이다. 북정로 5 는 카카오 「대구갈비 본점」(7815624)이다."
     },
     {
      "position": 8,
      "name": "게스트 하우스 소풍",
      "link_id": null,
-     "add_kakao_id": "99230486",
-     "note": null
+     "note": null,
+     "add_kakao_id": "99230486"
     },
     {
      "position": 9,
      "name": "동궁과 월지",
      "link_id": 38783,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "신라제면",
      "link_id": 38784,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 11,
      "name": "하우해브유빈",
      "link_id": null,
-     "add_kakao_id": "275022679",
-     "note": null
+     "note": null,
+     "add_kakao_id": "275022679"
     },
     {
      "position": 12,
      "name": "1894 사랑채",
      "link_id": null,
-     "add_kakao_id": "1765040108",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1765040108"
     },
     {
      "position": 13,
      "name": "경주 대릉원",
      "link_id": 38785,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 14,
      "name": "천마총",
      "link_id": 38786,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 15,
      "name": "미피 스토어",
      "link_id": 38787,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 16,
      "name": "황리단길 생활 문화 센터",
      "link_id": 38788,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 17,
      "name": "경주 교촌 마을",
      "link_id": 38789,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 18,
      "name": "녹진",
      "link_id": 38790,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 19,
      "name": "첨성대",
      "link_id": 38791,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 20,
      "name": "불국사 밀면",
      "link_id": 38792,
-     "add_kakao_id": null,
      "note": "불국정떡갈비가 붙음, 불국사밀면으로 바꿈"
     },
     {
      "position": 21,
      "name": "불국사",
      "link_id": 38793,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 22,
      "name": "황리단길",
      "link_id": null,
-     "add_kakao_id": "627627078",
-     "note": null
+     "note": null,
+     "add_kakao_id": "627627078"
     },
     {
      "position": 23,
      "name": "리틀 포레스트",
      "link_id": null,
-     "add_kakao_id": "422975565",
-     "note": null
+     "note": null,
+     "add_kakao_id": "422975565"
     },
     {
      "position": 24,
      "name": "황남 우엉 김밥",
      "link_id": null,
-     "add_kakao_id": "433901433",
-     "note": null
+     "note": null,
+     "add_kakao_id": "433901433"
     }
    ]
   },
@@ -26496,169 +26264,168 @@
      "position": 1,
      "name": "성심당 본점(칸 제목)",
      "link_id": 38918,
-     "add_kakao_id": null,
      "note": "기준점, 빼는 쪽으로 두고 사용자 확인"
     },
     {
      "position": 2,
      "name": "땡큐베리머치",
      "link_id": null,
-     "add_kakao_id": "1328180335",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1328180335"
     },
     {
      "position": 3,
      "name": "콜드버터베이크샵",
      "link_id": null,
-     "add_kakao_id": "673022665",
-     "note": null
+     "note": null,
+     "add_kakao_id": "673022665"
     },
     {
      "position": 4,
      "name": "로로네베이커리",
      "link_id": null,
-     "add_kakao_id": "885751001",
-     "note": null
+     "note": null,
+     "add_kakao_id": "885751001"
     },
     {
      "position": 5,
      "name": "크리켓사운드",
      "link_id": null,
-     "add_kakao_id": "658626745",
-     "note": null
+     "note": null,
+     "add_kakao_id": "658626745"
     },
     {
      "position": 6,
      "name": "정식당",
      "link_id": null,
-     "add_kakao_id": "9937270",
-     "note": null
+     "note": null,
+     "add_kakao_id": "9937270"
     },
     {
      "position": 7,
      "name": "홀리데이세븐펍",
      "link_id": null,
-     "add_kakao_id": "1597186217",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1597186217"
     },
     {
      "position": 8,
      "name": "덤블링",
      "link_id": null,
-     "add_kakao_id": "762507783",
-     "note": null
+     "note": null,
+     "add_kakao_id": "762507783"
     },
     {
      "position": 9,
      "name": "우리칼국수",
      "link_id": null,
-     "add_kakao_id": "8467030",
-     "note": null
+     "note": null,
+     "add_kakao_id": "8467030"
     },
     {
      "position": 10,
      "name": "성심당 DCC점(칸 제목)",
      "link_id": null,
-     "add_kakao_id": "1148545656",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1148545656"
     },
     {
      "position": 11,
      "name": "피브완",
      "link_id": null,
-     "add_kakao_id": "791508891",
-     "note": null
+     "note": null,
+     "add_kakao_id": "791508891"
     },
     {
      "position": 12,
      "name": "그린베이커리",
      "link_id": null,
-     "add_kakao_id": "907048988",
-     "note": null
+     "note": null,
+     "add_kakao_id": "907048988"
     },
     {
      "position": 13,
      "name": "오씨칼국수 도룡점",
      "link_id": null,
-     "add_kakao_id": "1611588363",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1611588363"
     },
     {
      "position": 14,
      "name": "가림소담",
      "link_id": null,
-     "add_kakao_id": "1163682558",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1163682558"
     },
     {
      "position": 15,
      "name": "성심당 대전역점(칸 제목)",
      "link_id": null,
-     "add_kakao_id": "21537026",
-     "note": null
+     "note": null,
+     "add_kakao_id": "21537026"
     },
     {
      "position": 16,
      "name": "미들커피",
      "link_id": null,
-     "add_kakao_id": "1017559074",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1017559074"
     },
     {
      "position": 17,
      "name": "정동문화사",
      "link_id": null,
-     "add_kakao_id": "1846629815",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1846629815"
     },
     {
      "position": 18,
      "name": "김화칼국수",
      "link_id": null,
-     "add_kakao_id": "12512189",
-     "note": null
+     "note": null,
+     "add_kakao_id": "12512189"
     },
     {
      "position": 19,
      "name": "진심만두",
      "link_id": null,
-     "add_kakao_id": "546622311",
-     "note": null
+     "note": null,
+     "add_kakao_id": "546622311"
     },
     {
      "position": 20,
      "name": "성심당 롯데백화점 대전점(칸 제목)",
      "link_id": null,
-     "add_kakao_id": "1513470800",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1513470800"
     },
     {
      "position": 21,
      "name": "목화제과",
      "link_id": null,
-     "add_kakao_id": "2008533187",
-     "note": null
+     "note": null,
+     "add_kakao_id": "2008533187"
     },
     {
      "position": 22,
      "name": "봉슈",
      "link_id": null,
-     "add_kakao_id": "1646440707",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1646440707"
     },
     {
      "position": 23,
      "name": "모선",
      "link_id": null,
-     "add_kakao_id": "2121875947",
-     "note": null
+     "note": null,
+     "add_kakao_id": "2121875947"
     },
     {
      "position": 24,
      "name": "촌놈들 연탄구이",
      "link_id": null,
-     "add_kakao_id": "196021787",
-     "note": null
+     "note": null,
+     "add_kakao_id": "196021787"
     }
    ]
   },
@@ -26671,42 +26438,37 @@
      "position": 1,
      "name": "봉골라브런치바",
      "link_id": 38928,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "사카",
      "link_id": null,
-     "add_kakao_id": "474344078",
-     "note": null
+     "note": null,
+     "add_kakao_id": "474344078"
     },
     {
      "position": 3,
      "name": "러버커피하우스",
      "link_id": 38929,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "하우스 오브 하우스",
      "link_id": 38930,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "나오트커피",
      "link_id": 38931,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "더웨어",
      "link_id": 38932,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -26720,70 +26482,63 @@
      "position": 1,
      "name": "떼헤브",
      "link_id": null,
-     "add_kakao_id": "1580431076",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1580431076"
     },
     {
      "position": 2,
      "name": "마띠에르",
      "link_id": null,
-     "add_kakao_id": "782133904",
-     "note": null
+     "note": null,
+     "add_kakao_id": "782133904"
     },
     {
      "position": 3,
      "name": "플리 파티세리",
      "link_id": 39294,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "르니드 파티세리",
      "link_id": 39295,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "키릴",
      "link_id": 39296,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "알롱지서울",
      "link_id": 39297,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "파티세리 오델리스",
      "link_id": 39298,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "옹뚜",
      "link_id": null,
-     "add_kakao_id": "575778224",
-     "note": null
+     "note": null,
+     "add_kakao_id": "575778224"
     },
     {
      "position": 9,
      "name": "코히루 약수",
      "link_id": 39299,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "파티스리 데시데",
      "link_id": 39300,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -26797,15 +26552,14 @@
      "position": 1,
      "name": "뚱땅찌개&갈비찜 광산점",
      "link_id": 39247,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "뚱땅찌개&갈비찜 전남대 본점",
      "link_id": null,
-     "add_kakao_id": "1434986865",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1434986865"
     }
    ]
   },
@@ -26860,148 +26614,138 @@
      "position": 1,
      "name": "송학",
      "link_id": 38710,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "벼슬촌삼계탕",
      "link_id": 38711,
-     "add_kakao_id": null,
      "note": "사진 주소 명촌4길 10, 카카오 명촌4길 8 은 붙은 필지(816-1, 816-3)"
     },
     {
      "position": 3,
      "name": "다담숯불고기",
      "link_id": 38712,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "명촌국수",
      "link_id": 38713,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "대박막창",
      "link_id": 38714,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "만성호선주집",
      "link_id": 38716,
-     "add_kakao_id": null,
      "note": "사진 주소 산하중앙2로 27-6(정자동 262)과 카카오 정자1길 67(정자동 20)이 약 500m 다름, 울산에 한 곳뿐이라 둠"
     },
     {
      "position": 7,
      "name": "오륙도갈매기",
      "link_id": 38717,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "풍경채",
      "link_id": 38715,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 9,
      "name": "손내밀면",
      "link_id": 38718,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "구워먹는포장촌",
      "link_id": null,
-     "add_kakao_id": "1244958461",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1244958461"
     },
     {
      "position": 11,
      "name": "욕쟁이할매집",
      "link_id": null,
-     "add_kakao_id": "11863323",
-     "note": null
+     "note": null,
+     "add_kakao_id": "11863323"
     },
     {
      "position": 12,
      "name": "호찐빵",
      "link_id": 38719,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 13,
      "name": "거제전통국밥",
      "link_id": null,
-     "add_kakao_id": "1040501362",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1040501362"
     },
     {
      "position": 14,
      "name": "모이세막창",
      "link_id": null,
-     "add_kakao_id": "249136500",
-     "note": null
+     "note": null,
+     "add_kakao_id": "249136500"
     },
     {
      "position": 15,
      "name": "보리밭",
      "link_id": null,
-     "add_kakao_id": "21228153",
-     "note": null
+     "note": null,
+     "add_kakao_id": "21228153"
     },
     {
      "position": 16,
      "name": "소담소담",
      "link_id": null,
-     "add_kakao_id": "1152254563",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1152254563"
     },
     {
      "position": 17,
      "name": "봉계막창",
      "link_id": null,
-     "add_kakao_id": "15309191",
-     "note": null
+     "note": null,
+     "add_kakao_id": "15309191"
     },
     {
      "position": 18,
      "name": "송림참숯생오리",
      "link_id": null,
-     "add_kakao_id": "27467015",
-     "note": null
+     "note": null,
+     "add_kakao_id": "27467015"
     },
     {
      "position": 19,
      "name": "크루아타이깐엥",
      "link_id": null,
-     "add_kakao_id": "206742026",
-     "note": null
+     "note": null,
+     "add_kakao_id": "206742026"
     },
     {
      "position": 20,
      "name": "장작명가초벌갈비",
      "link_id": null,
-     "add_kakao_id": "19901504",
-     "note": null
+     "note": null,
+     "add_kakao_id": "19901504"
     },
     {
      "position": 21,
      "name": "금마루막창",
      "link_id": null,
-     "add_kakao_id": "36652346",
-     "note": null
+     "note": null,
+     "add_kakao_id": "36652346"
     }
    ]
   },
@@ -27014,218 +26758,202 @@
      "position": 1,
      "name": "후쿠오카공항 도착",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "이동 기준(공항)이라 붙이지 않음"
     },
     {
      "position": 2,
      "name": "하카타역",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 빠진 칸, found_shop"
+     "note": "해외 빠진 칸, found_shop",
+     "add_google_id": "ChIJdbP55seRQTURkIu5RT0r4i4"
     },
     {
      "position": 3,
      "name": "캐널시티 하카타",
      "link_id": 39203,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "텐진",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 빠진 칸, found_shop"
+     "note": "해외 빠진 칸, found_shop",
+     "add_google_id": "ChIJdaaw2I2RQTURZx5SLoy1OgQ"
     },
     {
      "position": 5,
      "name": "나카스 야타이",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 빠진 칸, found_shop"
+     "note": "해외 빠진 칸, found_shop",
+     "add_google_id": "ChIJRbuyypWRQTURbITjwMeuLnM"
     },
     {
      "position": 6,
      "name": "유후인노모리 특급열차",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "열차라 붙이지 않음"
     },
     {
      "position": 7,
      "name": "유후인",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 빠진 칸(지역), found_shop"
+     "note": "해외 빠진 칸(지역), found_shop",
+     "add_google_id": "ChIJ0ZDlF9qtRjURarRwoPcjsFA"
     },
     {
      "position": 8,
      "name": "유노츠보 거리",
      "link_id": 39204,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 9,
      "name": "긴린코 호수",
      "link_id": 39205,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "카페 & 온천(족욕)",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "가게 이름 없음"
     },
     {
      "position": 11,
      "name": "모모치 해변",
      "link_id": 39208,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 12,
      "name": "후쿠오카타워",
      "link_id": 39209,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 13,
      "name": "오호리 공원",
      "link_id": 39206,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 14,
      "name": "점심 맛집(오호리 주변)",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "가게 이름 없음"
     },
     {
      "position": 15,
      "name": "후쿠오카 성터",
      "link_id": 39207,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 16,
      "name": "아크로스 후쿠오카",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 빠진 칸, found_shop"
+     "note": "해외 빠진 칸, found_shop",
+     "add_google_id": "ChIJyapPiJGRQTURiUqCGjPcUF0"
     },
     {
      "position": 17,
      "name": "텐진 저녁 & 쇼핑",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "4번 칸과 같은 곳"
     },
     {
      "position": 18,
      "name": "하카타 쇼핑(하카타역 주변)",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "2번 칸과 같은 곳"
     },
     {
      "position": 19,
      "name": "쿠시다 신사",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 빠진 칸, found_shop"
+     "note": "해외 빠진 칸, found_shop",
+     "add_google_id": "ChIJV2pTquqRQTURpI1FhH5siaE"
     },
     {
      "position": 20,
      "name": "점심 맛집(하카타역 주변)",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "가게 이름 없음"
     },
     {
      "position": 21,
      "name": "캐널시티 하카타(마지막 쇼핑)",
      "link_id": 39203,
-     "add_kakao_id": null,
      "note": "3번 칸과 같은 연결"
     },
     {
      "position": 22,
      "name": "후쿠오카공항 출발",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "이동 기준(공항)이라 붙이지 않음"
     },
     {
      "position": 23,
      "name": "미야코 호텔 하카타",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 빠진 칸, found_shop"
+     "note": "해외 빠진 칸, found_shop",
+     "add_google_id": "ChIJlcknT8iRQTURycShRMUTenA"
     },
     {
      "position": 24,
      "name": "더 블러썸 하카타 프리미어",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 빠진 칸, found_shop"
+     "note": "해외 빠진 칸, found_shop",
+     "add_google_id": "ChIJ9yX8lJyRQTURlJxzdI5_KrA"
     },
     {
      "position": 25,
      "name": "하카타 잇소우 본점",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 빠진 칸, found_shop"
+     "note": "해외 빠진 칸, found_shop",
+     "add_google_id": "ChIJUR_XzPiRQTURld2g_9CGqto"
     },
     {
      "position": 26,
      "name": "모츠나베 라쿠텐치(하카타역점)",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 빠진 칸, found_shop"
+     "note": "해외 빠진 칸, found_shop",
+     "add_kakao_id": null
     },
     {
      "position": 27,
      "name": "원조 하카타 멘타이쥬",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 빠진 칸, found_shop"
+     "note": "해외 빠진 칸, found_shop",
+     "add_google_id": "ChIJk7fg25ORQTUR_LiBkFzRC94"
     },
     {
      "position": 28,
      "name": "스시 사카바 사카나노타츠진",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 빠진 칸, 가게 실재 확인 필요"
+     "note": "해외 빠진 칸, 가게 실재 확인 필요",
+     "add_kakao_id": null
     },
     {
      "position": 29,
      "name": "벳푸",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "근교 카드, found_shop"
+     "note": "근교 카드, found_shop",
+     "add_google_id": "ChIJxySfUBimRjURImdrJRj4yIk"
     },
     {
      "position": 30,
      "name": "다자이후",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "근교 카드, found_shop"
+     "note": "근교 카드, found_shop",
+     "add_google_id": "ChIJTdqpTrmbQTURxI83fYOhDkI"
     },
     {
      "position": 31,
      "name": "구마모토",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "근교 카드, found_shop"
+     "note": "근교 카드, found_shop",
+     "add_google_id": "ChIJTxvxrBT0QDURMVzPm9HOURo"
     }
    ]
   },
@@ -27238,35 +26966,31 @@
      "position": 1,
      "name": "알렉산티노",
      "link_id": null,
-     "add_kakao_id": "1038665709",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1038665709"
     },
     {
      "position": 2,
      "name": "길동 지미스테이블",
      "link_id": 39422,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "성수 스시라온",
      "link_id": 39423,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "사당 신스이",
      "link_id": 39424,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "인천 검단 설카츠",
      "link_id": 39425,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -27280,77 +27004,67 @@
      "position": 1,
      "name": "강화초지진",
      "link_id": 39840,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "강화집",
      "link_id": 39841,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "용흥궁",
      "link_id": 39842,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "성공회강화성당",
      "link_id": 39843,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "강화고려궁지",
      "link_id": 39844,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "골목순대국",
      "link_id": null,
-     "add_kakao_id": "703384507",
-     "note": null
+     "note": null,
+     "add_kakao_id": "703384507"
     },
     {
      "position": 7,
      "name": "연화농원",
      "link_id": 39845,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "분오리돈대",
      "link_id": 39846,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 9,
      "name": "동막해변",
      "link_id": 39847,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "토가",
      "link_id": 39848,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 11,
      "name": "장화리일몰조망지",
      "link_id": 39849,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -27364,49 +27078,46 @@
      "position": 1,
      "name": "서울레코드",
      "link_id": 39783,
-     "add_kakao_id": null,
      "note": "서울레코드펍을 서울레코드 8430119 로 바꿈"
     },
     {
      "position": 2,
      "name": "레인리포트레인보우",
      "link_id": null,
-     "add_kakao_id": "1620441418",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1620441418"
     },
     {
      "position": 3,
      "name": "블루엘리펀트익선",
      "link_id": null,
-     "add_kakao_id": "1538148197",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1538148197"
     },
     {
      "position": 4,
      "name": "포토랩플러스라이브러리",
      "link_id": null,
-     "add_kakao_id": "1128779082",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1128779082"
     },
     {
      "position": 5,
      "name": "파머스반브레드",
      "link_id": null,
-     "add_kakao_id": "1848338206",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1848338206"
     },
     {
      "position": 6,
      "name": "오죽이네",
      "link_id": 39784,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "율곡로궁궐담장길",
      "link_id": 39785,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -27420,49 +27131,44 @@
      "position": 1,
      "name": "안양 복무춘",
      "link_id": null,
-     "add_kakao_id": "16945252",
-     "note": null
+     "note": null,
+     "add_kakao_id": "16945252"
     },
     {
      "position": 2,
      "name": "한성대 옛날 중국집",
      "link_id": 39413,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "망원 강동원",
      "link_id": null,
-     "add_kakao_id": "16471669",
-     "note": null
+     "note": null,
+     "add_kakao_id": "16471669"
     },
     {
      "position": 4,
      "name": "대전 초월짬뽕",
      "link_id": 39414,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "충주 평화루",
      "link_id": 39415,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "인천 미광",
      "link_id": 39416,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "아산 목화반점",
      "link_id": 39417,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -27476,175 +27182,155 @@
      "position": 1,
      "name": "아트호텔고쿠라",
      "link_id": 39173,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "모지코게스트하우스",
      "link_id": 39174,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "카이텐스시 헤이시로",
      "link_id": 39175,
-     "add_kakao_id": null,
      "note": "텐진 효탄 스시를 뺌, 平四郎 지점 특정 불가"
     },
     {
      "position": 4,
      "name": "시로야 베이커리",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 칸, adds found_shop(シロヤ 小倉店)"
+     "note": "해외 칸, adds found_shop(シロヤ 小倉店)",
+     "add_google_id": "ChIJYQZZQ0y_QzURDmyXDJDJ2OM"
     },
     {
      "position": 5,
      "name": "코메다커피 가쓰야마공원점",
      "link_id": 39176,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "고쿠라성",
      "link_id": 39177,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "탄가시장",
      "link_id": 39178,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "차차타운 고쿠라",
      "link_id": 39179,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 9,
      "name": "로쿠노야 다이코쿠점",
      "link_id": 39180,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "리버스",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 칸, adds found_shop 후보(REVERSE), 사용자 확인"
+     "note": "해외 칸, adds found_shop 후보(REVERSE), 사용자 확인",
+     "add_google_id": "ChIJP5UpulK_QzUReUCkW-bqrTQ"
     },
     {
      "position": 11,
      "name": "커리혼포 모지코레트로점",
      "link_id": 39181,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 12,
      "name": "Ikoi cafe",
      "link_id": 39182,
-     "add_kakao_id": null,
      "note": "사이타마 Ikoi cafe 를 모지코 いこい 로 바꿈(overseas_place)"
     },
     {
      "position": 13,
      "name": "구 모지세관",
      "link_id": 39183,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 14,
      "name": "블루윙모지",
      "link_id": 39184,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 15,
      "name": "대련우호기념관",
      "link_id": 39185,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 16,
      "name": "미나토하우스",
      "link_id": 39186,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 17,
      "name": "바나나맨동상",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 칸, adds found_shop(バナナマン像)"
+     "note": "해외 칸, adds found_shop(バナナマン像)",
+     "add_google_id": "ChIJwS20O8mXQzUR4TVGxDzWMEo"
     },
     {
      "position": 18,
      "name": "카메야마 하치만구",
      "link_id": 39187,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 19,
      "name": "아카마신궁",
      "link_id": 39188,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 20,
      "name": "하이카랏토요코초",
      "link_id": 39189,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 21,
      "name": "스시유칸 가라토점",
      "link_id": 39190,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 22,
      "name": "고쿠라역 카시와우동",
      "link_id": 39191,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 23,
      "name": "고쿠라역999 차장씨의 좌석벤치",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 칸, adds found_shop"
+     "note": "해외 칸, adds found_shop",
+     "add_google_id": "ChIJyzVz1Ai_QzURPB9TxWOSxMA"
     },
     {
      "position": 24,
      "name": "캡틴하록동상",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 칸, adds found_shop"
+     "note": "해외 칸, adds found_shop",
+     "add_google_id": "ChIJ5wFuYEm_QzUR42Jcp0eWdyc"
     },
     {
      "position": 25,
      "name": "크라운밀란 쿄마치점",
      "link_id": 39192,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -27658,92 +27344,82 @@
      "position": 1,
      "name": "진격의 거인 파이널 시즌 팝업스토어 (AK플라자 홍대 4층 LIMITION)",
      "link_id": 39333,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "러브라이브 15주년 기념 전시회 (어브스튜디오)",
      "link_id": 39334,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "카드캡터체리 콜라보카페 (무신사 스페이스 서울숲)",
      "link_id": 39335,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "블리치 천년혈전편 팝업스토어 (롯데시네마 건대입구 3층 브이스퀘어)",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "11-29 끝나는 팝업이고 카카오 행사 장소가 없어 붙이지 않음(adds 에 null)"
+     "note": "11-29 끝나는 팝업이고 카카오 행사 장소가 없어 붙이지 않음(adds 에 null)",
+     "add_kakao_id": null
     },
     {
      "position": 5,
      "name": "도쿄리벤저스 팝업 아시아 투어 (OU-EN KR)",
      "link_id": 39336,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "해리포터 호그와트 특별전 (더서울라이티움)",
      "link_id": 39337,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "마법소녀 마도카 마기카 팝업스토어 (JS스토어 2층)",
      "link_id": 39338,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "산리오 냥냥클럽 팝업스토어 (용산 아이파크몰 6층)",
      "link_id": 39339,
-     "add_kakao_id": null,
      "note": "건담베이스 아이파크점을 아이파크몰 용산점(7990380)으로 바꿈"
     },
     {
      "position": 9,
      "name": "주술회전PLAZA 5주년 팝업스토어 (새틀라이트 플러스)",
      "link_id": 39340,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "봇치더록! 할로윈 콜라보카페 (애니메이트카페 잠실롯데점)",
      "link_id": 39341,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 11,
      "name": "피치핏 25주년 기념 특별전 (한강로3가 40-999)",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "11-29 끝나는 전시, 주소는 8번 칸과 같은 아이파크몰 용산점이라 따로 붙이지 않음(adds 에 null)"
+     "note": "11-29 끝나는 전시, 주소는 8번 칸과 같은 아이파크몰 용산점이라 따로 붙이지 않음(adds 에 null)",
+     "add_kakao_id": null
     },
     {
      "position": 12,
      "name": "쿠로코의 농구 팝업스토어 (AK플라자 홍대 4층 LIMITION)",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "1번 칸과 같은 AK플라자 홍대(link 39333)"
     },
     {
      "position": 13,
      "name": "이루마군 콜라보카페 (애니메이트 카페 홍대점, 롯데잠실점)",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "잠실은 10번 칸과 같은 카페라 롯데백화점 잠실점 link 39342 를 빼고 애니메이트 잠실롯데점(link 39341)으로 둠, 홍대는 사용자 확인(adds 의 needs_user)"
+     "note": "잠실은 10번 칸과 같은 카페라 롯데백화점 잠실점 link 39342 를 빼고 애니메이트 잠실롯데점(link 39341)으로 둠, 홍대는 사용자 확인(adds 의 needs_user)",
+     "add_kakao_id": "1569179864"
     }
    ]
   },
@@ -27819,63 +27495,55 @@
      "position": 1,
      "name": "카페그려",
      "link_id": 39099,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "루미에르",
      "link_id": 39100,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "피스떼",
      "link_id": 39101,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "멜로",
      "link_id": 39102,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "콜드버터베이크샵",
      "link_id": 39103,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "콜마르브레드",
      "link_id": 39104,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "커닝",
      "link_id": 39105,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "아이스치즈튀김호떡",
      "link_id": null,
-     "add_kakao_id": "1780277685",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1780277685"
     },
     {
      "position": 9,
      "name": "티오커피",
      "link_id": 39106,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -27889,56 +27557,50 @@
      "position": 1,
      "name": "도브러브쿠키",
      "link_id": 38831,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "헤비브레드",
      "link_id": 38832,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "11월의 발자국 부천 본점",
      "link_id": null,
-     "add_kakao_id": "2086723330",
-     "note": null
+     "note": null,
+     "add_kakao_id": "2086723330"
     },
     {
      "position": 4,
      "name": "레이니르",
      "link_id": 38833,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "조아저씨빵집",
      "link_id": 38834,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "마므레 크로와상",
      "link_id": null,
-     "add_kakao_id": "1630483547",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1630483547"
     },
     {
      "position": 7,
      "name": "베이커리호프",
      "link_id": 38835,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "과자섬",
      "link_id": 38836,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -27952,42 +27614,37 @@
      "position": 1,
      "name": "어제의 카레",
      "link_id": 38844,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "소브",
      "link_id": 38845,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "하우스 오브 와일드",
      "link_id": 38846,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "토끼풀",
      "link_id": 38847,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "쟈니덤블링",
      "link_id": null,
-     "add_kakao_id": "721715250",
-     "note": null
+     "note": null,
+     "add_kakao_id": "721715250"
     },
     {
      "position": 6,
      "name": "이태원교집합",
      "link_id": 38848,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -28001,70 +27658,63 @@
      "position": 1,
      "name": "MUKAI",
      "link_id": 38521,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "Mikkeller",
      "link_id": 38522,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "BONGEN",
      "link_id": 38523,
-     "add_kakao_id": null,
      "note": "스키 용품점이 붙어 BONGEN COFFEE 銀座本丸로 바꿀 칸"
     },
     {
      "position": 4,
      "name": "SOBA UDON SHIRAISHI",
      "link_id": 38524,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "29 TERRACE",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "지점 두 곳이라 특정 못 함"
+     "note": "지점 두 곳이라 특정 못 함",
+     "add_kakao_id": null
     },
     {
      "position": 6,
      "name": "串いろいろとわっぱ飯 民家",
      "link_id": 38525,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "NARUKIYO IZAKAYA",
      "link_id": 38526,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "NEGISHI",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "체인이라 매장 특정 못 함"
+     "note": "체인이라 매장 특정 못 함",
+     "add_kakao_id": null
     },
     {
      "position": 9,
      "name": "UOGASHI NIHON ICHI SHINBASHI STATION",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "found_shop 魚がし日本一 新橋駅ビル店"
+     "note": "found_shop 魚がし日本一 新橋駅ビル店",
+     "add_google_id": "ChIJOWFTtumLGGARWKXGWnT2lTM"
     },
     {
      "position": 10,
      "name": "TSUKIJI SANDAI",
      "link_id": 38527,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -28078,42 +27728,37 @@
      "position": 1,
      "name": "모지코 레트로",
      "link_id": 39134,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "탄가시장",
      "link_id": 39135,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "고쿠라성",
      "link_id": 39136,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "사라쿠라산",
      "link_id": 39137,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "이치란라멘",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 칸, adds found_shop(一蘭 小倉店)"
+     "note": "해외 칸, adds found_shop(一蘭 小倉店)",
+     "add_google_id": "ChIJN3YKq02_QzURDjgdd1XM2IY"
     },
     {
      "position": 6,
      "name": "다이와 로이넷 호텔 고쿠라 에키마에",
      "link_id": 39138,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -28225,22 +27870,22 @@
      "position": 1,
      "name": "IZAKAYA 나무 (구로디지털단지 외관)",
      "link_id": null,
-     "add_kakao_id": "85802679",
-     "note": null
+     "note": null,
+     "add_kakao_id": "85802679"
     },
     {
      "position": 2,
      "name": "IZAKAYA 나무 (사당 외관)",
      "link_id": null,
-     "add_kakao_id": "1961278829",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1961278829"
     },
     {
      "position": 3,
      "name": "IZAKAYA 나무 NAMU (가든빌딩 외관)",
      "link_id": null,
-     "add_kakao_id": "1549058717",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1549058717"
     }
    ]
   },
@@ -28253,49 +27898,44 @@
      "position": 1,
      "name": "오카야마성",
      "link_id": 39169,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "오카야마 고라쿠엔",
      "link_id": 39170,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "구라시키 붓가케 우동(후루이치 나카점)",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외 칸, adds order 3 found_shop"
+     "note": "해외 칸, adds order 3 found_shop",
+     "add_google_id": "ChIJmzD_UUFWUTURZChSfEMg2Ow"
     },
     {
      "position": 4,
      "name": "구라시키 미관지구",
      "link_id": 39171,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "오하라 미술관",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "미관지구 카드 속 권유, adds order 5 found_shop, 사용자 확인"
+     "note": "미관지구 카드 속 권유, adds order 5 found_shop, 사용자 확인",
+     "add_google_id": "ChIJVVXFlUdWUTUR0eP250FshZ0"
     },
     {
      "position": 6,
      "name": "미관지구 골목 속 소품샵",
      "link_id": null,
-     "add_kakao_id": null,
      "note": "가게 이름 없이 골목 소품샵들을 묶어 소개한 칸이라 붙이지 않음(사진에 SNOOPY 茶屋, 미피 상품만 보임)"
     },
     {
      "position": 7,
      "name": "YAMAU COFFEE STAND",
      "link_id": 39172,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -28309,29 +27949,26 @@
      "position": 1,
      "name": "커피원",
      "link_id": 38609,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "스코프 2호점",
      "link_id": 38610,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "효자베이커리",
      "link_id": 38611,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "라파리나 서촌본점",
      "link_id": null,
-     "add_kakao_id": "320328582",
-     "note": null
+     "note": null,
+     "add_kakao_id": "320328582"
     }
    ]
   },
@@ -28344,28 +27981,26 @@
      "position": 1,
      "name": "대도34 실버테라피",
      "link_id": 38753,
-     "add_kakao_id": null,
      "note": "거울공주실버를 실버테라피(1076609583)로 바꿈"
     },
     {
      "position": 2,
      "name": "D동 b1 88호 마리오40",
      "link_id": null,
-     "add_kakao_id": "50663900",
-     "note": null
+     "note": null,
+     "add_kakao_id": "50663900"
     },
     {
      "position": 3,
      "name": "커먼프라자 33 공주악세사리",
      "link_id": null,
-     "add_kakao_id": "1318100547",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1318100547"
     },
     {
      "position": 4,
      "name": "C동 3층 벨키친",
      "link_id": 38754,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -28379,70 +28014,61 @@
      "position": 1,
      "name": "파티세리 오델리스",
      "link_id": 39114,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "떼헤브",
      "link_id": 39115,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "파티스리 데시데",
      "link_id": 39116,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "키릴",
      "link_id": 39117,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "옹뚜",
      "link_id": null,
-     "add_kakao_id": "575778224",
-     "note": null
+     "note": null,
+     "add_kakao_id": "575778224"
     },
     {
      "position": 6,
      "name": "알롱지서울",
      "link_id": 39118,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "르니드 파티세리",
      "link_id": 39119,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 8,
      "name": "코히루 약수",
      "link_id": 39120,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 9,
      "name": "마띠에르",
      "link_id": 39121,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 10,
      "name": "르몽블랑",
      "link_id": 39122,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -28456,49 +28082,45 @@
      "position": 1,
      "name": "하카타 호타루",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외, found_shop null(도쿄 지점 둘, 단서 없음)"
+     "note": "해외, found_shop null(도쿄 지점 둘, 단서 없음)",
+     "add_kakao_id": null
     },
     {
      "position": 2,
      "name": "미야자키 풍토 쿠완네",
      "link_id": 38487,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 3,
      "name": "잇타이칸",
      "link_id": 38488,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "무기토올리브",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외, found_shop 긴자본점"
+     "note": "해외, found_shop 긴자본점",
+     "add_google_id": "ChIJSRvys-eLGGARzwqQ4I3g03o"
     },
     {
      "position": 5,
      "name": "머시랜드 오모테산도",
      "link_id": null,
-     "add_kakao_id": null,
-     "note": "해외, found_shop Marcy Land Omotesando"
+     "note": "해외, found_shop Marcy Land Omotesando",
+     "add_google_id": "ChIJ224dxzKNGGARr5-wiWj1gD4"
     },
     {
      "position": 6,
      "name": "센트레 더 베이커리",
      "link_id": 38489,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 7,
      "name": "아자부다이힐즈 지하1층 마켓",
      "link_id": 38490,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -28638,42 +28260,37 @@
      "position": 1,
      "name": "동은성",
      "link_id": 38755,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "럭키페니 다이너",
      "link_id": null,
-     "add_kakao_id": "311511047",
-     "note": null
+     "note": null,
+     "add_kakao_id": "311511047"
     },
     {
      "position": 3,
      "name": "피그로",
      "link_id": 38756,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "바시락",
      "link_id": 38757,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 5,
      "name": "텐동 쿠모",
      "link_id": 38758,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 6,
      "name": "김씨네타코",
      "link_id": 38759,
-     "add_kakao_id": null,
      "note": null
     }
    ]
@@ -28687,28 +28304,25 @@
      "position": 1,
      "name": "DDP 매거진 라이브러리",
      "link_id": 40050,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 2,
      "name": "DDP 라운지",
      "link_id": null,
-     "add_kakao_id": "1547169150",
-     "note": null
+     "note": null,
+     "add_kakao_id": "1547169150"
     },
     {
      "position": 3,
      "name": "에베레스트 동대문점",
      "link_id": 40051,
-     "add_kakao_id": null,
      "note": null
     },
     {
      "position": 4,
      "name": "스타벅스 동대문디자인플라자점",
      "link_id": 40052,
-     "add_kakao_id": null,
      "note": null
     }
    ]
