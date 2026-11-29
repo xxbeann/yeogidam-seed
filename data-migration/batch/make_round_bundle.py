@@ -220,6 +220,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--round", required=True)
     p.add_argument("--fixes", nargs="*", help="넣을 고치기 폴더 이름(넣을 순서대로). 없으면 회차 이름 규칙으로 찾는다")
+    p.add_argument("--uploaded", action="store_true", help="표지를 이미 S3 에 올렸을 때(넣기 중 멈춰 다시 묶을 때). WebP 와 올리기 스크립트를 넣지 않는다")
     args = p.parse_args()
     rnd = rl.Round(args.round)
     state = rl.load_state()
@@ -235,13 +236,13 @@ def main():
     extra_dir = rl.private_dir(os.path.join(rl.DM, "work", "ssm", rnd.bundle, "extra"))
     extras = []   # (묶음 안 이름, 내용 bytes, 권한)
     cover = None
-    if rnd.cover_fix in fixes:
+    if rnd.cover_fix in fixes and not args.uploaded:
         cover = rl.load_json(os.path.join(BATCH_DIR, rnd.cover_fix, "files.json"))
         for f in cover["files"]:
             extras.append((f["name"], open(f["path"], "rb").read(), 0o600))
         extras.append(("upload.sh", open(os.path.join(BATCH_DIR, rnd.cover_fix, "upload.sh"), "rb").read(), 0o700))
     uploads = ["upload.sh"] if cover else []
-    if rnd.meta_fix in fixes:
+    if rnd.meta_fix in fixes and not args.uploaded:
         meta = rl.load_json(os.path.join(BATCH_DIR, rnd.meta_fix, "files.json"))
         if meta["files"]:
             for f in meta["files"]:

@@ -132,8 +132,8 @@ def build_sql(rnd, items):
              f"-- 회차 batch를 되돌릴 때는 이 표지부터 비운다. 회차 {rnd.name} batch를 넣은 뒤에 돌린다(batch/make_cover_fix.py).\n"
              + head +
              f"SET @bid = (SELECT MAX(id) FROM mg_batch WHERE note LIKE {q('%회차 ' + rnd.name + ',%')} AND finished_at IS NOT NULL);\n\n"
-             "-- 표지를 쓸 장소: 이번 회차 batch가 새로 넣었고(map_place.inserted) 게시물 하나에 붙었으며 사진이 없는 장소.\n"
-             "-- place_id가 기본 키라 두 게시물에 함께 붙은 장소가 있으면 여기서 멈춘다.\n"
+             "-- 표지를 쓸 장소: 이번 회차 batch가 새로 넣었고(map_place.inserted) 사진이 없는 장소. 두 게시물에 함께 붙은 장소는\n"
+             "-- media_id가 작은 게시물의 표지를 쓴다(2026-11-29-2 회차에서 제주 글 둘이 같은 새 장소를 써서 기본 키 중복으로 멈춤).\n"
              "DROP TEMPORARY TABLE IF EXISTS cover_places;\n"
              "CREATE TEMPORARY TABLE cover_places (\n"
              "    place_id  BIGINT       NOT NULL PRIMARY KEY,\n"
@@ -141,12 +141,14 @@ def build_sql(rnd, items):
              "    thumb_key VARCHAR(255) NOT NULL\n"
              ");\n"
              "INSERT INTO cover_places (place_id, media_id, thumb_key)\n"
-             "SELECT mm.place_id, c.media_id, c.thumb_key\n"
-             "FROM map_place mm\n"
-             "JOIN yeogidam.media_places mp ON mp.place_id = mm.place_id\n"
-             "JOIN cover_media c ON c.media_id = mp.media_id\n"
-             "JOIN yeogidam.places p ON p.id = mm.place_id\n"
-             "WHERE mm.batch_id = @bid AND mm.inserted = 1 AND p.thumbnail_key IS NULL AND p.thumbnail_source IS NULL;\n\n"
+             "SELECT x.place_id, x.media_id, x.thumb_key FROM (\n"
+             "    SELECT mm.place_id, c.media_id, c.thumb_key, ROW_NUMBER() OVER (PARTITION BY mm.place_id ORDER BY c.media_id) AS rn\n"
+             "    FROM map_place mm\n"
+             "    JOIN yeogidam.media_places mp ON mp.place_id = mm.place_id\n"
+             "    JOIN cover_media c ON c.media_id = mp.media_id\n"
+             "    JOIN yeogidam.places p ON p.id = mm.place_id\n"
+             "    WHERE mm.batch_id = @bid AND mm.inserted = 1 AND p.thumbnail_key IS NULL AND p.thumbnail_source IS NULL\n"
+             ") x WHERE x.rn = 1;\n\n"
              "SELECT @bid AS batch_id, COUNT(*) AS places_get_cover FROM cover_places;\n"
              "SELECT media_id, COUNT(*) AS places_get_cover FROM cover_places GROUP BY media_id ORDER BY media_id;\n"
              "SELECT IF(NOT EXISTS (SELECT 1 FROM mg_fix_backup WHERE fix = @fix), 'ok',\n"
@@ -227,6 +229,8 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--round", required=True)
     p.add_argument("--media", type=int, nargs="*", help="표지를 넣을 운영 media_id(없으면 failed.json 의 표지 없는 게시물)")
+    p.add_argument("--after-batch", action="store_true",
+                   help="회차 batch 가 이미 들어간 뒤 표지 고치기만 다시 넣을 때. 확인 부분을 batch.sql 의 트랜잭션 앞부분(성공 게시물 기준)으로 만든다")
     args = p.parse_args()
     rnd = rl.Round(args.round)
     items = pick(rnd, args.media)
@@ -235,6 +239,8 @@ def main():
         return
     prepare(items)
     preflight, batch = build_sql(rnd, items)
+    if args.after_batch:   # 넣기 중 멈춰 회차 batch 만 들어갔을 때(exceptions.md): 실패 게시물 확인 대신 batch 뒤 확인을 미리 돌린다
+        preflight = batch[:batch.index("START TRANSACTION;")]
     out = rl.private_dir(os.path.join(rl.DM, "work", "batch", rnd.cover_fix))
     rl.write_private(os.path.join(out, "preflight.sql"), preflight)
     rl.write_private(os.path.join(out, "batch.sql"), batch)
