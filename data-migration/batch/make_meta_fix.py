@@ -65,6 +65,8 @@ def pick(rnd, skip):
             problems.append(f"{mid} {t['shortcode']}: 작성자가 100자를 넘습니다")
         needs_cover = t["thumb"] == "N" and mid not in by_cover
         src = r.get("cover_file")
+        if src and not os.path.isabs(src):   # seed 단계는 저장소 뿌리 기준 경로로 적는다
+            src = os.path.join(rl.REPO, src)
         if needs_cover and not (src and os.path.exists(src)):
             problems.append(f"{mid} {t['shortcode']}: 표지가 없는 게시물인데 cover_file 이 없습니다({src})")
             continue
