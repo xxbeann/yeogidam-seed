@@ -172,6 +172,11 @@ def list_rows(lists, adds):
                 raise SystemExit(f"{shortcode} {e['position']}칸: link_id는 정수여야 합니다 {link_id}")
             if link_id is not None or key is not None:
                 rows.append((shortcode, e["position"], link_id, key))
+    # 2026-11-29: 같은 연결을 두 칸에 적은 lists(DdohxcOhAoi 캐널시티 하카타)가 넣기 확인의 rl_order 고유 키에서야 멈췄다.
+    seen = [row[2] for row in rows if row[2] is not None]
+    twice = sorted({x for x in seen if seen.count(x) > 1})
+    if twice:
+        raise SystemExit(f"lists 에 같은 연결이 두 칸 이상 있습니다(연결 하나는 한 칸에만 둡니다): {twice}")
     return rows
 
 
