@@ -11,7 +11,18 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import roundcfg as rc
 
-READ = rc.DM / "work" / "read" / f"ex{rc.TAG}"
+def _read_dir():
+    """1단계 읽기 폴더(work/read/<이름>/)를 summary.json 의 round 로 찾는다(이름이 ex1129_2, ex1130 처럼 회차마다 다르다)."""
+    for d in sorted((rc.DM / "work" / "read").glob("*/summary.json")):
+        try:
+            if json.loads(d.read_text(encoding="utf-8")).get("round") == rc.ROUND:
+                return d.parent
+        except ValueError:
+            continue
+    return rc.DM / "work" / "read" / f"ex{rc.TAG}"
+
+
+READ = _read_dir()
 ZONES = ["_rdsfailed", "_linkaudit", "_usershare", "_userpartial", "_expo"]
 if not (READ / "login_caption.tsv").exists():
     raise SystemExit(f"{READ / 'login_caption.tsv'} 이 없습니다. 1단계 읽기가 로그인 문구 캡션 목록을 만들지 않았으면 이 스크립트는 돌리지 않아도 됩니다.")
