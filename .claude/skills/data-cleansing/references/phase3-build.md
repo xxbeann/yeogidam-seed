@@ -9,6 +9,7 @@ seed 단계 결과로 운영에 넣을 고치기를 만든다. 고치기마다 `
 | 회차 batch | 실패 게시물에 장소를 찾았을 때 | `python3 batch/make_batch.py --round <회차>` | `work/batch/<회차>/` |
 | Google 장소 값 | 회차 batch 나 연결 고치기에 Google 장소가 있을 때(먼저) | `python3 batch/fetch_google_places.py --file <seed 사본>` | `work/failed_<꼬리표>/google_places.json` |
 | 표지 고치기 | 운영에 표지가 없던 게시물을 성공시킬 때 | `python3 batch/make_cover_fix.py --round <회차>` | `work/batch/cover_<날짜>/` |
+| 캡션 되돌리기 | 운영 캡션이 인스타 로그인 안내 문구로 저장된 게시물이 있을 때(표지 고치기 뒤) | `python3 batch/make_meta_fix.py --round <회차>` | `work/batch/meta_<날짜>/` |
 | 연결 고치기 | 검사에서 바꿀 연결이나 빠진 칸이 있을 때 | `python3 batch/make_relink.py --file ../seed/zones/_linkaudit/wrong_links_<날짜>.json --fix relink_linkaudit_<날짜>` | `work/batch/relink_linkaudit_<날짜>/` |
 | 영업시간과 메뉴 | 값이 있는 장소가 있을 때 | `python3 batch/make_place_info.py --file ../seed/zones/_placeinfo/place_info_<날짜>.json --name place-info-<날짜>` | `work/batch/place-info-<날짜>/` |
 
@@ -29,8 +30,13 @@ seed 단계 결과로 운영에 넣을 고치기를 만든다. 고치기마다 `
 ## 표지 고치기
 
 - `make_cover_fix.py` 는 `work/failed_<꼬리표>/failed.json` 에서 운영 표지가 없던 게시물(`hasThumbnail` false) 가운데 이번 회차에 성공하는 게시물을 고른다. seed 가 받은 첫 화면(`seed/zones/_rdsfailed/media/<code>/cover.jpg` 나 `slide_00.jpg`)을 `prepare_thumbnails.py --only instagram` 으로 긴 변 640px WebP 로 만들고, 넣기 묶음에 들어갈 `upload.sh` 와 SQL 을 쓴다.
-- SQL 은 회차 batch 뒤에 돌아 게시물 `thumbnail_key` 를 넣고, 같은 게시물에 붙은 장소 가운데 이번 batch 가 새로 넣었고 사진이 없는 장소에도 그 표지(INSTAGRAM)를 쓴다. 운영에 있던 장소의 사진은 그대로 둔다. 원래 값은 mg_fix_backup 에 남는다.
+- SQL 은 회차 batch 뒤에 돌아 게시물 `thumbnail_key` 를 넣고, 같은 게시물에 붙은 장소 가운데 이번 batch 가 새로 넣었고 사진이 없는 장소에도 그 표지(INSTAGRAM)를 쓴다. 두 게시물에 함께 붙은 새 장소는 media_id 가 작은 게시물의 표지를 쓴다(2026-11-29-2 에 기본 키 중복으로 멈춘 뒤 고침). 운영에 있던 장소의 사진은 그대로 둔다. 원래 값은 mg_fix_backup 에 남는다.
 - 표지를 미리 S3 에 올리지 않는다. 넣기 단계에서 작업자가 덤프 직전에 `bash upload.sh` 로 올린다.
+
+## 캡션 되돌리기(2026-11-29-2)
+
+- 운영 서버가 인스타 일반 게시물 페이지에서 로그인 페이지로 돌려지면 앱이 로그인 안내 문구(「Instagram을 다시 방문…」)를 캡션으로 저장하고 작성자를 비우며 릴스 표지를 못 받는다. 1단계 뒤 운영에서 그런 게시물 목록을 `work/read/<읽기 폴더>/login_caption.tsv`(media_id, shortcode, thumb N/T)로 읽어 두고, seed 단계에 원본 캡션과 작성자와 첫 화면을 `work/seedwork/<회차>/meta_restore.json` 으로 받는다(원문 캡션은 seed 커밋에 넣지 않는다).
+- `make_meta_fix.py` 는 캡션이 아직 로그인 문구인 행만 바꾸고, 표지 고치기(`cover_<날짜>/files.json`)가 맡지 않은 표지 없는 게시물에 표지를 넣으며(`upload-meta.sh`), 원래 값은 mg_fix_backup 에 남긴다. `make_cover_fix.py` 를 먼저 돌린다.
 
 ## 연결 고치기와 영업시간
 

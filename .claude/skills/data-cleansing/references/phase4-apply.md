@@ -24,7 +24,7 @@ open work/ssm/batch_20261123/steps.html
 5. Claude 가 맞다고 하고 작업자가 넣기로 정하면: 표지가 있으면 `bash upload.sh && bash run.sh dump`, 없으면 `bash run.sh dump`.
 6. `bash run.sh apply && bash after.sh` → 출력을 Claude 에게 보낸다.
 
-작업자가 허락하면 Claude 가 크롬(Claude in Chrome)으로 Session Manager 를 열어 2~4번(덩어리 붙여 넣기, 풀기, check 와 impact)을 칠 수 있고, 5번과 6번(upload, dump, apply)은 작업자가 직접 돌린다. 덩어리는 세 개씩(36,000자 이하) 클립보드로 붙여 넣고, 붙여 넣는 글 끝에 `wc -c < batch_<날짜>.b64` 를 찍는 줄을 함께 넣어 누적 크기와 맞춘다. 여섯 개(72,000자)를 한 번에 넣으면 다 들어가기 전에 다음 명령이 섞인다(2026-11-29). 확인에서 멈춰 고치기 하나만 다시 만들었으면 묶음 전체 대신 바뀐 파일(그 `batch-*.sql`, `PREFLIGHT`, `SHA256SUMS`)만 tar.xz 로 올려 묶음 폴더에 풀고 `bash run.sh unpack` 뒤 check 를 다시 돌린다.
+작업자가 허락하면 Claude 가 크롬(Claude in Chrome)으로 Session Manager 를 열어 2~4번(덩어리 붙여 넣기, 풀기, check 와 impact)을 칠 수 있고, 5번과 6번(upload, dump, apply)은 작업자가 직접 돌린다. 덩어리는 세 개씩(36,000자 이하) 클립보드로 붙여 넣고, 붙여 넣는 글 끝에 `wc -c < batch_<날짜>.b64` 를 찍는 줄을 함께 넣어 누적 크기와 맞춘다. 여섯 개(72,000자)를 한 번에 넣으면 다 들어가기 전에 다음 명령이 섞이거나 터미널이 멈춘다(2026-11-29, 11-29-2). 작업자와 클립보드를 같이 쓰므로, 덩어리는 `cat > pin.txt <<'ZZEND'` 로 먼저 받고 `echo '<sha256>  pin.txt' | sha256sum -c && bash pin.txt; rm -f pin.txt` 로 sha 가 맞을 때만 돌린다(2026-11-29-2 에 클립보드가 바뀌어 다른 글이 명령으로 한 번 실행됨). 표지가 많으면 묶음이 커지므로(WebP 22장에 덩어리 96개) 넣기 전에 작업자에게 시간을 알린다. 확인에서 멈춰 고치기 하나만 다시 만들었으면 묶음 전체 대신 바뀐 파일(그 `batch-*.sql`, `PREFLIGHT`, `SHA256SUMS`)만 tar.xz 로 올려 묶음 폴더에 풀고 `bash run.sh unpack` 뒤 check 를 다시 돌린다.
 
 ## 확인 출력 맞추기(4번)
 
@@ -49,7 +49,7 @@ open work/ssm/batch_20261123/steps.html
 | check 의 assert stop | 읽기 뒤 운영이 바뀌었거나 seed 와 운영이 다름 | 멈춘 assert 이름으로 원인을 찾는다. 운영에 쓰인 것은 없다 |
 | `덤프가 없습니다` | dump 전에 apply 를 돌림 | dump 부터 돌린다 |
 | `upload.sh` 의 「이미 있는 키」 | 표지가 이미 올라가 있음 | 덮지 않는다. 같은 파일인지(크기) 확인하고 작업자와 정한다 |
-| apply 중 한 고치기의 assert stop | 그 고치기는 트랜잭션이 되돌려지고 뒤 고치기는 돌지 않음 | 앞에서 들어간 고치기는 그대로다. 출력으로 어디까지 들어갔는지 정리하고, 남은 고치기만 묶은 새 묶음(`--fixes`)을 만든다 |
+| apply 중 한 고치기의 assert stop | 그 고치기는 트랜잭션이 되돌려지고 뒤 고치기는 돌지 않음 | 앞에서 들어간 고치기는 그대로다. 출력으로 어디까지 들어갔는지 정리하고, 남은 고치기만 묶은 새 묶음(`--fixes`)을 만든다. 회차 batch 만 들어갔으면 `make_cover_fix.py --after-batch` 로 표지 고치기 확인을 batch 뒤 기준으로 다시 만들고, 표지를 이미 올렸으면 `make_round_bundle.py --uploaded` 로 WebP 를 빼고 묶는다. 서버의 앞 묶음 폴더는 `<묶음>-part1` 로 옮겨 두고 새 묶음에서 덤프부터 다시 돌린다(2026-11-29-2) |
 | 넣은 뒤 확인이 어긋남 | 예상과 다른 결과 | 덤프를 지우지 않고 작업자에게 알린다. 되돌리기는 `exceptions.md` |
 
 ## 넣은 뒤
