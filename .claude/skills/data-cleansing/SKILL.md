@@ -50,7 +50,7 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 자세한 순서와 문제 풀이는 `references/phase1-read.md` 에 있다.
 
 1. `cd data-migration && python3 batch/make_read.py --round <회차> --copy` 로 읽기 묶음을 만들고 붙여 넣을 명령을 클립보드에 넣는다. 기준값(실패 기준 시각, 연결 감사 id, 장소 id, 제보 id)은 seed 와 `round_state.json` 에서 읽는다.
-2. 작업자가 Session Manager(ec2-user, `~/yeogidam-migration`)에 붙여 넣으면 서버가 결과를 조각으로 찍는다. 작업자가 조각 한 줄을 복사했다고 하면 `python3 batch/decode_read.py --round <회차> --part <번호> --sha16 <화면의 16자>` 로 클립보드에서 받는다. 조각이 여럿이면 `bash ~/yeogidam-migration/<읽기 폴더>/show.sh <번호>` 로 다음 조각을 찍게 한다.
+2. 작업자가 Session Manager(ec2-user, `~/yeogidam-migration`)에 붙여 넣으면 서버가 결과를 조각으로 찍는다. 작업자가 조각 한 줄을 복사했다고 하면 `python3 batch/decode_read.py --round <회차> --part <번호> --sha16 <화면의 16자>` 로 클립보드에서 받는다. 조각이 여럿이면 `bash ~/yeogidam-migration/<읽기 폴더>/show.sh <번호>` 로 다음 조각을 찍게 하고, 넷 이상이면 `show.sh 1 3` 처럼 세 개씩 이어 찍어 `--through 3` 으로 받는다. 작업자가 허락하면 Claude 가 크롬으로 Session Manager 를 열어 읽기 명령만 직접 칠 수 있다(`phase1-read.md` 3번).
 3. 다 받으면 `python3 batch/decode_read.py --round <회차> --unpack`, 이어서 `python3 batch/build_exports.py --round <회차>` 를 돌린다. 세 목록(`work/failed_<꼬리표>/`, `work/link_audit_<꼬리표>/`, `work/place_details_<꼬리표>/`)과 `work/read/<읽기 폴더>/summary.json` 이 생긴다.
 4. 작업자에게 결론부터 짧게 알린다: 새 제보 수, 새 실패 게시물 수(사유, 표지 없음), 성공 게시물 검사 게시물과 연결 수, 영업시간과 메뉴 대상 장소 수, 운영 실패 수와 seed 실패 목록이 맞는지. 회원 번호는 말하지 않는다.
 

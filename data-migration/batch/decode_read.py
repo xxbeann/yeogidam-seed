@@ -7,6 +7,7 @@
   python3 batch/decode_read.py --round 2026-11-23 --part 0 --sha16 1a2b3c4d5e6f7a8b   # 클립보드(pbpaste)에서 조각 0 을 받는다
   python3 batch/decode_read.py --round 2026-11-23 --after   # 넣은 뒤 클립보드의 after.sh 출력에서 after_json 줄을 after.txt 로 저장한다
   python3 batch/decode_read.py --round 2026-11-23 --part 1 --sha16 ... --file part1.txt  # 파일에서 받는다
+  python3 batch/decode_read.py --round 2026-11-29 --part 1 --through 4 --sha16 ...       # show.sh 1 4 가 이어 찍은 조각 1~4 를 한 번에 받는다
   python3 batch/decode_read.py --round 2026-11-23 --unpack                              # 받은 조각을 이어 풀고 요약을 찍는다
   python3 batch/decode_read.py --round 2026-11-23 --show                                # 풀어 둔 counts.txt 를 회원 번호를 가려 찍는다
 
@@ -36,7 +37,10 @@ def clean(text):
     return re.sub(r"\s+", "", text)
 
 
-def take_part(rnd, n, sha16, path):
+PART_CHARS = 50000  # run.sh 의 split -b 50000 과 같아야 한다
+
+
+def take_part(rnd, n, sha16, path, through=None):
     if path:
         with open(path, encoding="ascii", errors="strict") as f:
             raw = f.read()
@@ -54,9 +58,20 @@ def take_part(rnd, n, sha16, path):
     got = hashlib.sha256(part.encode("ascii")).hexdigest()[:16]
     if sha16 and got != sha16.lower():
         raise SystemExit(f"조각 {n} 의 sha256 앞 16자가 다릅니다: 받은 값 {got}, 화면 값 {sha16}. 다시 복사해 주세요.")
-    dest = os.path.join(rnd.read_dir, "parts", f"part-{n:02d}.b64")
-    rl.write_private(dest, part)
-    print(f"조각 {n}: {len(part)}자, sha256 앞 16자 {got}" + (" (화면 값과 같음)" if sha16 else " (화면 값을 주지 않아 대조하지 않음)"))
+    if through is None or through == n:
+        dest = os.path.join(rnd.read_dir, "parts", f"part-{n:02d}.b64")
+        rl.write_private(dest, part)
+        print(f"조각 {n}: {len(part)}자, sha256 앞 16자 {got}" + (" (화면 값과 같음)" if sha16 else " (화면 값을 주지 않아 대조하지 않음)"))
+        return
+    # 조각 여럿을 한 줄로 이어 찍은 경우(2026-11-29 조각 9개): 50,000자씩 다시 나눠 조각마다 저장한다.
+    count = through - n + 1
+    pieces = [part[i:i + PART_CHARS] for i in range(0, len(part), PART_CHARS)]
+    if len(pieces) != count or any(len(x) != PART_CHARS for x in pieces[:-1]):
+        raise SystemExit(f"이어 찍은 줄 {len(part)}자는 조각 {count}개({n}~{through})로 나뉘지 않습니다. 다시 복사해 주세요.")
+    for k, piece in enumerate(pieces):
+        rl.write_private(os.path.join(rnd.read_dir, "parts", f"part-{n + k:02d}.b64"), piece)
+    print(f"조각 {n}~{through}: {len(part)}자, sha256 앞 16자 {got}" + (" (화면 값과 같음)" if sha16 else " (화면 값을 주지 않아 대조하지 않음)")
+          + f", 조각 {count}개로 나눠 저장")
 
 
 def unpack(rnd):
@@ -142,6 +157,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--round", required=True)
     p.add_argument("--part", type=int)
+    p.add_argument("--through", type=int, help="조각 여럿을 한 줄로 이어 찍었을 때 마지막 조각 번호(show.sh <첫 번호> <마지막 번호>)")
     p.add_argument("--sha16", help="show.sh 가 조각 머리 줄에 찍은 sha256 앞 16자")
     p.add_argument("--file", help="클립보드 대신 읽을 파일")
     p.add_argument("--unpack", action="store_true")
@@ -150,7 +166,7 @@ def main():
     args = p.parse_args()
     rnd = rl.Round(args.round)
     if args.part is not None:
-        take_part(rnd, args.part, args.sha16, args.file)
+        take_part(rnd, args.part, args.sha16, args.file, args.through)
     if args.after:
         save_after(rnd)
     if args.unpack:
