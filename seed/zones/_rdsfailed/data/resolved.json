@@ -70650,5 +70650,7489 @@
     }
    ]
   }
+ ],
+ "Clm6V8juqW1": [
+  {
+   "order": 0,
+   "name_as_written": "순임이네주막",
+   "search_name": "순임이네주막",
+   "address_raw": "광주 서구 내방로338번길 2",
+   "hint": "광주 서구",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.1572811507096,
+     "lng": 126.877508270391
+    }
+   ],
+   "region_strong": [
+    "광주",
+    "서구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "12749585",
+    "name": "순임이네주막",
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "road_address": "전남광주통합특별시 서구 내방로338번길 2",
+    "address": "전남광주통합특별시 서구 화정동 73-18",
+    "latitude": 35.1572807925408,
+    "longitude": 126.877510575752,
+    "telephone": "062-365-9145",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "12749585",
+     "name": "순임이네주막",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "전남광주통합특별시 서구 내방로338번길 2",
+     "address": "전남광주통합특별시 서구 화정동 73-18",
+     "latitude": 35.1572807925408,
+     "longitude": 126.877510575752,
+     "telephone": "062-365-9145",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "선술집 왕대포",
+   "search_name": "선술집 왕대포",
+   "address_raw": "광주 서구 죽봉대로120번길 4-1",
+   "hint": "광주 서구",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.1638333909852,
+     "lng": 126.884285054172
+    }
+   ],
+   "region_strong": [
+    "광주",
+    "서구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "9135305",
+    "name": "선술집왕대포",
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "road_address": "전남광주통합특별시 서구 죽봉대로120번길 4-1",
+    "address": "전남광주통합특별시 서구 광천동 81-3",
+    "latitude": 35.163818706349886,
+    "longitude": 126.88429286809692,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 2
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "9135305",
+     "name": "선술집왕대포",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "전남광주통합특별시 서구 죽봉대로120번길 4-1",
+     "address": "전남광주통합특별시 서구 광천동 81-3",
+     "latitude": 35.163818706349886,
+     "longitude": 126.88429286809692,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2
+     }
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "창신식당",
+   "search_name": "창신식당",
+   "address_raw": "광주 서구 금화로492번길 18-1",
+   "hint": "광주 서구",
+   "phone": "365-6745",
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.1502770562062,
+     "lng": 126.893038677357
+    }
+   ],
+   "region_strong": [
+    "광주",
+    "서구"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "far",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "366352349",
+     "name": "창신식당",
+     "category": "음식점 > 한식",
+     "road_address": "전남광주통합특별시 여수시 서교4길 9-10",
+     "address": "서교동 280-73",
+     "latitude": 34.74156688448393,
+     "longitude": 127.7289883308751,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 88717
+     }
+    },
+    {
+     "kakao_place_id": "267628871",
+     "name": "창신식당",
+     "category": "음식점 > 한식",
+     "road_address": "경남 거제시 거제중앙로17길 3",
+     "address": "경남 거제시 고현동 122-3",
+     "latitude": 34.884837682745,
+     "longitude": 128.624537800401,
+     "telephone": "055-637-1160",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 160417
+     }
+    },
+    {
+     "kakao_place_id": "467754164",
+     "name": "창신식당",
+     "category": "음식점 > 한식",
+     "road_address": "경북 칠곡군 북삼읍 금오대로6길 7",
+     "address": "북삼읍 인평리 1089-4",
+     "latitude": 36.06871339071872,
+     "longitude": 128.34750500871968,
+     "telephone": "054-977-1861",
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 166484
+     }
+    },
+    {
+     "kakao_place_id": "578635955",
+     "name": "창신식당",
+     "category": "음식점 > 한식",
+     "road_address": "부산 강서구 가락대로 704",
+     "address": "부산 강서구 생곡동 1594-7",
+     "latitude": 35.1363645851352,
+     "longitude": 128.869729152709,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 179736
+     }
+    },
+    {
+     "kakao_place_id": "15817802",
+     "name": "창신식당",
+     "category": "음식점 > 한식",
+     "road_address": "경북 경주시 탈해로47번길 10",
+     "address": "경북 경주시 동천동 879-2",
+     "latitude": 35.8507137722986,
+     "longitude": 129.2283421015,
+     "telephone": "054-742-8338",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 225286
+     }
+    },
+    {
+     "kakao_place_id": "25639961",
+     "name": "창신식당",
+     "category": "음식점 > 한식",
+     "road_address": "경북 포항시 북구 기계면 기계로 596",
+     "address": "경북 포항시 북구 기계면 지가리 1074-2",
+     "latitude": 36.0900450089169,
+     "longitude": 129.159021376453,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 229929
+     }
+    },
+    {
+     "kakao_place_id": "1170547415",
+     "name": "팔육정육식당",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "경기 수원시 장안구 수성로 331",
+     "address": "경기 수원시 장안구 정자동 82-16",
+     "latitude": 37.2924076591023,
+     "longitude": 127.007959881694,
+     "telephone": "031-278-0003",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 238417
+     }
+    },
+    {
+     "kakao_place_id": "16428374",
+     "name": "창신고기마트식육식당",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "경북 영주시 선비로79번길 40-12",
+     "address": "경북 영주시 휴천동 305",
+     "latitude": 36.813638502468216,
+     "longitude": 128.6222025679619,
+     "telephone": "054-635-0844",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 241686
+     }
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "나노포차",
+   "search_name": "나노포차",
+   "address_raw": "광주광역시 동구 구성로152번길 20",
+   "hint": "광주 동구",
+   "phone": "222-6332",
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.1489007294257,
+     "lng": 126.912289723088
+    }
+   ],
+   "region_strong": [
+    "광주",
+    "동구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "23700727",
+    "name": "나노포차",
+    "category": "음식점 > 술집 > 실내포장마차",
+    "road_address": "전남광주통합특별시 동구 구성로152번길 20",
+    "address": "전남광주통합특별시 동구 호남동 3-7",
+    "latitude": 35.148961620736706,
+    "longitude": 126.91223346962708,
+    "telephone": "062-222-6332",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 8
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "23700727",
+     "name": "나노포차",
+     "category": "음식점 > 술집 > 실내포장마차",
+     "road_address": "전남광주통합특별시 동구 구성로152번길 20",
+     "address": "전남광주통합특별시 동구 호남동 3-7",
+     "latitude": 35.148961620736706,
+     "longitude": 126.91223346962708,
+     "telephone": "062-222-6332",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 8
+     }
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "name_as_written": "꼬부기",
+   "search_name": "꼬부기",
+   "address_raw": "광주 북구 양일로305번길 22",
+   "hint": "광주 북구",
+   "phone": "574-7272",
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.2043562355266,
+     "lng": 126.896719929007
+    }
+   ],
+   "region_strong": [
+    "광주",
+    "북구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "16970837",
+    "name": "꼬부기",
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "road_address": "전남광주통합특별시 북구 양일로305번길 22",
+    "address": "전남광주통합특별시 북구 일곡동 844-6",
+    "latitude": 35.2043638853492,
+    "longitude": 126.896706192209,
+    "telephone": "062-574-7272",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 2
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "16970837",
+     "name": "꼬부기",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "전남광주통합특별시 북구 양일로305번길 22",
+     "address": "전남광주통합특별시 북구 일곡동 844-6",
+     "latitude": 35.2043638853492,
+     "longitude": 126.896706192209,
+     "telephone": "062-574-7272",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2
+     }
+    },
+    {
+     "kakao_place_id": "662958809",
+     "name": "꼬부기마카롱",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "제주특별자치도 제주시 오현길 35",
+     "address": "제주특별자치도 제주시 이도일동 1696-3",
+     "latitude": 33.508144555915,
+     "longitude": 126.526223411803,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 191651
+     }
+    },
+    {
+     "kakao_place_id": "7167140",
+     "name": "꼬부기",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "제주특별자치도 제주시 신광로 44-1",
+     "address": "제주특별자치도 제주시 연동 261-19",
+     "latitude": 33.4881771203109,
+     "longitude": 126.48991699142,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 194450
+     }
+    },
+    {
+     "kakao_place_id": "637645054",
+     "name": "꼬부기보따리",
+     "category": "문화,예술 > 미술,공예",
+     "road_address": "경기 양주시 고읍남로39번길 131-19",
+     "address": "경기 양주시 광사동 686-5",
+     "latitude": 37.7886253061834,
+     "longitude": 127.082731281444,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 287838
+     }
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "name_as_written": "백수간재미",
+   "search_name": "백수간재미",
+   "address_raw": "광주광역시 남구 사직길 8",
+   "hint": "광주 남구",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.1428933083295,
+     "lng": 126.914521359939
+    }
+   ],
+   "region_strong": [
+    "광주",
+    "남구"
+   ],
+   "region_soft": [
+    "사직길"
+   ],
+   "picked": {
+    "kakao_place_id": "12640420",
+    "name": "백수간재미",
+    "category": "음식점 > 한식 > 해물,생선",
+    "road_address": "전남광주통합특별시 남구 사직길 8",
+    "address": "전남광주통합특별시 남구 사동 112-4",
+    "latitude": 35.142901597800595,
+    "longitude": 126.9145169619001,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "12640420",
+     "name": "백수간재미",
+     "category": "음식점 > 한식 > 해물,생선",
+     "road_address": "전남광주통합특별시 남구 사직길 8",
+     "address": "전남광주통합특별시 남구 사동 112-4",
+     "latitude": 35.142901597800595,
+     "longitude": 126.9145169619001,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    }
+   ]
+  },
+  {
+   "order": 6,
+   "name_as_written": "물레방아소주방",
+   "search_name": "물레방아소주방",
+   "address_raw": "광주 동구 천변우로 363-42",
+   "hint": "광주 동구",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.1486438758612,
+     "lng": 126.91221263058
+    }
+   ],
+   "region_strong": [
+    "광주",
+    "동구"
+   ],
+   "region_soft": [
+    "천변우로"
+   ],
+   "picked": {
+    "kakao_place_id": "15407844",
+    "name": "물레방아소주방",
+    "category": "음식점 > 술집",
+    "road_address": "전남광주통합특별시 동구 천변우로 363-44",
+    "address": "전남광주통합특별시 동구 호남동 31-70",
+    "latitude": 35.14868042018131,
+    "longitude": 126.9122666941645,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 6
+    }
+   },
+   "method": "caption_address_300",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "15407844",
+     "name": "물레방아소주방",
+     "category": "음식점 > 술집",
+     "road_address": "전남광주통합특별시 동구 천변우로 363-44",
+     "address": "전남광주통합특별시 동구 호남동 31-70",
+     "latitude": 35.14868042018131,
+     "longitude": 126.9122666941645,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 6
+     }
+    },
+    {
+     "kakao_place_id": "1362599940",
+     "name": "물레방아소주방",
+     "category": "음식점 > 한식 > 해물,생선",
+     "road_address": "부산 부산진구 부전로96번길 37",
+     "address": "부산 부산진구 부전동 474-44",
+     "latitude": 35.1587354302584,
+     "longitude": 129.05677080059,
+     "telephone": "051-808-9617",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 194970
+     }
+    }
+   ]
+  },
+  {
+   "order": 7,
+   "name_as_written": "태양슈퍼",
+   "search_name": "태양슈퍼",
+   "address_raw": "광주광역시 동구 구성로152번길 20",
+   "hint": "광주 동구",
+   "phone": "234-2555",
+   "from": "image",
+   "confidence": "medium",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.1489007294257,
+     "lng": 126.912289723088
+    }
+   ],
+   "region_strong": [
+    "광주",
+    "동구"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "far",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "9496318",
+     "name": "태양슈퍼",
+     "category": "가정,생활 > 슈퍼마켓",
+     "road_address": "충북 청주시 상당구 단재로 21-1",
+     "address": "충북 청주시 상당구 석교동 93-3",
+     "latitude": 36.626409051318085,
+     "longitude": 127.49299252068502,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 172418
+     }
+    },
+    {
+     "kakao_place_id": "16755572",
+     "name": "태양슈퍼",
+     "category": "가정,생활 > 슈퍼마켓",
+     "road_address": "대구 수성구 청호로92길 12",
+     "address": "대구 수성구 범어동 64-13",
+     "latitude": 35.8562517409504,
+     "longitude": 128.64265292658,
+     "telephone": "053-752-6980",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 175272
+     }
+    },
+    {
+     "kakao_place_id": "8617789",
+     "name": "태양슈퍼",
+     "category": "가정,생활 > 슈퍼마켓",
+     "road_address": "충남 당진시 합덕읍 합우로 119",
+     "address": "충남 당진시 합덕읍 운산리 282-3",
+     "latitude": 36.8092643200197,
+     "longitude": 126.772726809917,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 185051
+     }
+    },
+    {
+     "kakao_place_id": "1333825288",
+     "name": "태양슈퍼",
+     "category": "가정,생활 > 슈퍼마켓",
+     "road_address": "경남 양산시 중앙로 232",
+     "address": "경남 양산시 북부동 148-19",
+     "latitude": 35.350448916392,
+     "longitude": 129.04119612004,
+     "telephone": "055-386-6787",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 194610
+     }
+    },
+    {
+     "kakao_place_id": "864591325",
+     "name": "태양슈퍼",
+     "category": "가정,생활 > 슈퍼마켓",
+     "road_address": "경북 경주시 금성로 223",
+     "address": "경북 경주시 사정동 49-10",
+     "latitude": 35.8373648319403,
+     "longitude": 129.206965988814,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 221393
+     }
+    },
+    {
+     "kakao_place_id": "16487022",
+     "name": "태양슈퍼",
+     "category": "가정,생활 > 슈퍼마켓",
+     "road_address": "경기 성남시 수정구 수정로136번길 24-1",
+     "address": "수진동 585",
+     "latitude": 37.43996018394503,
+     "longitude": 127.13600129249107,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 255542
+     }
+    },
+    {
+     "kakao_place_id": "16565923",
+     "name": "태양슈퍼",
+     "category": "가정,생활 > 슈퍼마켓",
+     "road_address": "인천 미추홀구 노적산로 60",
+     "address": "인천 미추홀구 학익동 522-18",
+     "latitude": 37.4407884073369,
+     "longitude": 126.655986485939,
+     "telephone": "032-873-8335",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 255879
+     }
+    },
+    {
+     "kakao_place_id": "773907393",
+     "name": "태양슈퍼",
+     "category": "가정,생활 > 슈퍼마켓",
+     "road_address": "충북 제천시 송학면 송학로 290",
+     "address": "충북 제천시 송학면 무도리 142-9",
+     "latitude": 37.187394428347034,
+     "longitude": 128.27137828801548,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 257409
+     }
+    }
+   ]
+  },
+  {
+   "order": 8,
+   "name_as_written": "한마음 포장마차",
+   "search_name": "한마음 포장마차",
+   "address_raw": "광주광역시 동구 서석로10번길 10",
+   "hint": "광주 동구",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.1444093565865,
+     "lng": 126.915360135632
+    }
+   ],
+   "region_strong": [
+    "광주",
+    "동구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "16603586",
+    "name": "한마음",
+    "category": "음식점 > 술집 > 실내포장마차",
+    "road_address": "전남광주통합특별시 동구 서석로10번길 10",
+    "address": "전남광주통합특별시 동구 불로동 185-3",
+    "latitude": 35.1443876324517,
+    "longitude": 126.915358182868,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 2
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "16603586",
+     "name": "한마음",
+     "category": "음식점 > 술집 > 실내포장마차",
+     "road_address": "전남광주통합특별시 동구 서석로10번길 10",
+     "address": "전남광주통합특별시 동구 불로동 185-3",
+     "latitude": 35.1443876324517,
+     "longitude": 126.915358182868,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2
+     }
+    },
+    {
+     "kakao_place_id": "18064567",
+     "name": "한마음실내마차",
+     "category": "음식점 > 술집 > 실내포장마차",
+     "road_address": "대전 대덕구 비래동로32번길 3",
+     "address": "대전 대덕구 비래동 137-22",
+     "latitude": 36.3566339307674,
+     "longitude": 127.4509457099,
+     "telephone": "042-633-6614",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 143196
+     }
+    },
+    {
+     "kakao_place_id": "27585662",
+     "name": "한마음포차",
+     "category": "음식점 > 술집 > 실내포장마차",
+     "road_address": "경북 김천시 중앙시장3길 11",
+     "address": "경북 김천시 모암동 157-8",
+     "latitude": 36.11894375311841,
+     "longitude": 128.1253463710954,
+     "telephone": "054-434-4454",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 153949
+     }
+    },
+    {
+     "kakao_place_id": "544643823",
+     "name": "포차천국 청주가경점",
+     "category": "음식점 > 술집 > 실내포장마차 > 포차천국",
+     "road_address": "충북 청주시 흥덕구 장구봉로 71",
+     "address": "충북 청주시 흥덕구 가경동 1515",
+     "latitude": 36.623164832635766,
+     "longitude": 127.44180353600923,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 171132
+     }
+    },
+    {
+     "kakao_place_id": "864789614",
+     "name": "공간포차",
+     "category": "음식점 > 술집 > 실내포장마차",
+     "road_address": "충북 청주시 서원구 수곡로 74",
+     "address": "충북 청주시 서원구 수곡동 777",
+     "latitude": 36.61848634001431,
+     "longitude": 127.47206908517983,
+     "telephone": "043-288-4786",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 171411
+     }
+    },
+    {
+     "kakao_place_id": "221983664",
+     "name": "한마음실내포장",
+     "category": "음식점 > 술집 > 실내포장마차",
+     "road_address": "경북 경산시 원효로22길 15",
+     "address": "경북 경산시 계양동 671-5",
+     "latitude": 35.8212953260564,
+     "longitude": 128.749176999314,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 182301
+     }
+    },
+    {
+     "kakao_place_id": "1906175540",
+     "name": "한마음포차",
+     "category": "음식점 > 술집 > 실내포장마차",
+     "road_address": "충남 당진시 당진중앙2로 25-21",
+     "address": "충남 당진시 읍내동 558-124",
+     "latitude": 36.8923953751038,
+     "longitude": 126.626786251529,
+     "telephone": "010-3719-8353",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 196092
+     }
+    },
+    {
+     "kakao_place_id": "1506004913",
+     "name": "금순포차",
+     "category": "음식점 > 술집 > 실내포장마차",
+     "road_address": "서울 구로구 개봉로23가길 76",
+     "address": "서울 구로구 개봉동 182-11",
+     "latitude": 37.4947533998803,
+     "longitude": 126.860197118466,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 261393
+     }
+    }
+   ]
+  }
+ ],
+ "Db15TCWpNAO": [
+  {
+   "order": 0,
+   "name_as_written": "아르떼뮤지엄 제주",
+   "search_name": "아르떼뮤지엄 제주",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1508345156",
+     "name": "아르떼뮤지엄 제주",
+     "category": "문화,예술 > 문화시설 > 미술관",
+     "road_address": "제주특별자치도 제주시 애월읍 어림비로 478",
+     "address": "제주특별자치도 제주시 애월읍 어음리 1503",
+     "latitude": 33.39670048068425,
+     "longitude": 126.34501060259869,
+     "telephone": "1899-5008",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1936486320",
+     "name": "아르떼뮤지엄 제주 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "제주특별자치도 제주시 애월읍 어림비로 478",
+     "address": "제주특별자치도 제주시 애월읍 어음리 1503",
+     "latitude": 33.3966984960157,
+     "longitude": 126.344976221896,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "249286465",
+     "name": "세븐일레븐 제주아르떼뮤지엄점",
+     "category": "가정,생활 > 편의점 > 세븐일레븐",
+     "road_address": "제주특별자치도 제주시 애월읍 어림비로 478",
+     "address": "제주특별자치도 제주시 애월읍 어음리 1503",
+     "latitude": 33.3966984960157,
+     "longitude": 126.344976221896,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "넥슨뮤지엄",
+   "search_name": "넥슨뮤지엄",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "20303776",
+    "name": "넥슨뮤지엄",
+    "category": "문화,예술 > 문화시설 > 박물관",
+    "road_address": null,
+    "address": "제주특별자치도 제주시 노형동 86",
+    "latitude": 33.47176036535081,
+    "longitude": 126.4849881396272,
+    "telephone": "064-745-1994",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "20303776",
+     "name": "넥슨뮤지엄",
+     "category": "문화,예술 > 문화시설 > 박물관",
+     "road_address": null,
+     "address": "제주특별자치도 제주시 노형동 86",
+     "latitude": 33.47176036535081,
+     "longitude": 126.4849881396272,
+     "telephone": "064-745-1994",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "아쿠아플라넷 제주",
+   "search_name": "아쿠아플라넷 제주",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "865788928",
+    "name": "아쿠아플라넷 제주기프트샵",
+    "category": "여행 > 기념품판매",
+    "road_address": "제주특별자치도 서귀포시 성산읍 섭지코지로 95",
+    "address": "성산읍 고성리 127-3",
+    "latitude": 33.43297785163433,
+    "longitude": 126.92779756921182,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "web:region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "23150855",
+     "name": "아쿠아플라넷 제주",
+     "category": "문화,예술 > 문화시설 > 아쿠아리움",
+     "road_address": "제주특별자치도 서귀포시 성산읍 섭지코지로 95",
+     "address": "제주특별자치도 서귀포시 성산읍 고성리 127-3",
+     "latitude": 33.433068041140075,
+     "longitude": 126.92784588473428,
+     "telephone": "1833-7001",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1936443855",
+     "name": "아쿠아플라넷제주 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 성산읍 고성리 127-3",
+     "latitude": 33.43201985583601,
+     "longitude": 126.92697466354038,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "23121319",
+     "name": "아쿠아플라넷제주 오션아레나",
+     "category": "문화,예술 > 문화시설 > 전시관",
+     "road_address": "제주특별자치도 서귀포시 성산읍 섭지코지로 95",
+     "address": "제주특별자치도 서귀포시 성산읍 고성리 127-3",
+     "latitude": 33.43283222244499,
+     "longitude": 126.92854397231575,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "23121320",
+     "name": "아쿠아플라넷제주 마린사이언스",
+     "category": "문화,예술 > 문화시설 > 전시관",
+     "road_address": "제주특별자치도 서귀포시 성산읍 섭지코지로 93-15",
+     "address": "제주특별자치도 서귀포시 성산읍 고성리 127-1",
+     "latitude": 33.4333272042563,
+     "longitude": 126.926988623388,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "23121314",
+     "name": "아쿠아플라넷제주 오션데크",
+     "category": "여행 > 관광,명소 > 테마파크 > 테마파크시설",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 성산읍 고성리 127-1",
+     "latitude": 33.433399971659554,
+     "longitude": 126.92808110995341,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "23121312",
+     "name": "아쿠아플라넷제주 오름언덕",
+     "category": "여행 > 관광,명소 > 테마파크 > 테마파크시설",
+     "road_address": "제주특별자치도 서귀포시 성산읍 섭지코지로 93-15",
+     "address": "제주특별자치도 서귀포시 성산읍 고성리 127-1",
+     "latitude": 33.4333015801492,
+     "longitude": 126.926347741725,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "23121313",
+     "name": "아쿠아플라넷제주 상고지언덕",
+     "category": "여행 > 관광,명소 > 테마파크 > 테마파크시설",
+     "road_address": "제주특별자치도 서귀포시 성산읍 섭지코지로 95",
+     "address": "제주특별자치도 서귀포시 성산읍 고성리 127-3",
+     "latitude": 33.4323501253276,
+     "longitude": 126.927449682392,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "23150902",
+     "name": "아쿠아플라넷제주 사람쉼팡",
+     "category": "여행 > 관광,명소 > 테마파크 > 테마파크시설",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 성산읍 고성리 169-1",
+     "latitude": 33.4325347753884,
+     "longitude": 126.928692611806,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "제주항공우주박물관",
+   "search_name": "제주항공우주박물관",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "19585161",
+     "name": "제주항공우주박물관",
+     "category": "문화,예술 > 문화시설 > 박물관",
+     "road_address": "제주특별자치도 서귀포시 안덕면 항공우주로 83",
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 39",
+     "latitude": 33.30434979065973,
+     "longitude": 126.29979361226792,
+     "telephone": "064-800-2000",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "25971704",
+     "name": "제주항공우주박물관 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 산 39",
+     "latitude": 33.3048644969513,
+     "longitude": 126.30121541241,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "26844316",
+     "name": "제주항공우주박물관 하역장",
+     "category": "서비스,산업 > 보관,저장",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 산 39",
+     "latitude": 33.304210562447444,
+     "longitude": 126.29972600672669,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "26856073",
+     "name": "제주항공우주박물관 직원주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 산 39",
+     "latitude": 33.3048158796683,
+     "longitude": 126.298986737749,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "805760184",
+     "name": "제주항공우주박물관2 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 서귀포시 안덕면 항공우주로 83",
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 산 39",
+     "latitude": 33.30420749461933,
+     "longitude": 126.29966160793006,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "2032201510",
+     "name": "제주항공우주박물관 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 서귀포시 안덕면 항공우주로 83",
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 산 39",
+     "latitude": 33.30426796008362,
+     "longitude": 126.2996718618401,
+     "telephone": "1670-2690",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1697942987",
+     "name": "날쌘카페 제주그림카페점",
+     "category": "음식점 > 카페 > 날쌘카페",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 산 39",
+     "latitude": 33.3042419356347,
+     "longitude": 126.299693544308,
+     "telephone": "064-794-9224",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "name_as_written": "헬로키티아일랜드",
+   "search_name": "헬로키티아일랜드",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "26608807",
+     "name": "헬로키티아일랜드",
+     "category": "문화,예술 > 문화시설 > 박물관",
+     "road_address": "제주특별자치도 서귀포시 안덕면 한창로 340",
+     "address": "제주특별자치도 서귀포시 안덕면 상창리 1963-2",
+     "latitude": 33.29003004949448,
+     "longitude": 126.35208364601434,
+     "telephone": "064-792-6114",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1507367454",
+     "name": "헬로키티아일랜드 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 안덕면 상창리 1963-2",
+     "latitude": 33.2897816283662,
+     "longitude": 126.352164924733,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1634404682",
+     "name": "헬로키티아일랜드 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 서귀포시 안덕면 한창로 334",
+     "address": "제주특별자치도 서귀포시 안덕면 상창리 1960",
+     "latitude": 33.2885968071455,
+     "longitude": 126.35266428579835,
+     "telephone": "1522-1782",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "name_as_written": "스튜디오 지브리展 in Jeju",
+   "search_name": "스튜디오 지브리展 in Jeju",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "low",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 6,
+   "name_as_written": "아이바가든",
+   "search_name": "아이바가든",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "991620828",
+     "name": "아이바가든",
+     "category": "문화,예술 > 문화시설 > 전시관",
+     "road_address": "제주특별자치도 제주시 애월읍 고성남서길 10",
+     "address": "제주특별자치도 제주시 애월읍 고성리 937",
+     "latitude": 33.433399444386886,
+     "longitude": 126.42201811764059,
+     "telephone": "064-752-1000",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1219315415",
+     "name": "뮤지엄아이바가든",
+     "category": "문화,예술 > 문화시설",
+     "road_address": "제주특별자치도 제주시 애월읍 고성남서길 8",
+     "address": "제주특별자치도 제주시 애월읍 고성리 937",
+     "latitude": 33.433936831361,
+     "longitude": 126.421445707034,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 7,
+   "name_as_written": "제주홀릭뮤지엄",
+   "search_name": "제주홀릭뮤지엄",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1292537515",
+    "name": "제주홀릭뮤지엄",
+    "category": "문화,예술 > 문화시설 > 전시관",
+    "road_address": "제주특별자치도 제주시 애월읍 평화로 2835",
+    "address": "제주특별자치도 제주시 애월읍 광령리 100-3",
+    "latitude": 33.4565974412374,
+    "longitude": 126.44168769626148,
+    "telephone": "0503-7152-5524",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1292537515",
+     "name": "제주홀릭뮤지엄",
+     "category": "문화,예술 > 문화시설 > 전시관",
+     "road_address": "제주특별자치도 제주시 애월읍 평화로 2835",
+     "address": "제주특별자치도 제주시 애월읍 광령리 100-3",
+     "latitude": 33.4565974412374,
+     "longitude": 126.44168769626148,
+     "telephone": "0503-7152-5524",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 8,
+   "name_as_written": "제주현대미술관",
+   "search_name": "제주현대미술관",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "692496157",
+    "name": "무더위,한파쉼터 제주현대미술관(생태미술교육관)",
+    "category": "치안기관 > 대피시설 > 무더위,한파쉼터",
+    "road_address": "제주특별자치도 제주시 한경면 저지14길 35",
+    "address": "한경면 저지리 2114-63",
+    "latitude": 33.33989010846615,
+    "longitude": 126.26560890192438,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "web:region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "15786539",
+     "name": "제주현대미술관",
+     "category": "문화,예술 > 문화시설 > 미술관",
+     "road_address": "제주특별자치도 제주시 한경면 저지14길 35",
+     "address": "제주특별자치도 제주시 한경면 저지리 2114-63",
+     "latitude": 33.33966276456556,
+     "longitude": 126.26558503039344,
+     "telephone": "064-710-7801",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1360322030",
+     "name": "제주현대미술관 분관",
+     "category": "문화,예술 > 문화시설 > 미술관",
+     "road_address": "제주특별자치도 제주시 한경면 저지12길 100",
+     "address": "제주특별자치도 제주시 한경면 저지리 2120-167",
+     "latitude": 33.3373346470284,
+     "longitude": 126.266468167029,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1817061381",
+     "name": "제주현대미술관 1평미술관",
+     "category": "문화,예술 > 문화시설 > 미술관",
+     "road_address": "제주특별자치도 제주시 한경면 저지14길 35",
+     "address": "제주특별자치도 제주시 한경면 저지리 2114-63",
+     "latitude": 33.339898063658524,
+     "longitude": 126.265581981238,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "264578587",
+     "name": "제주현대미술관 야외공연장",
+     "category": "문화,예술 > 문화시설 > 공연장,연극극장",
+     "road_address": null,
+     "address": "제주특별자치도 제주시 한경면 저지리 2114-64",
+     "latitude": 33.3394905800268,
+     "longitude": 126.265436094398,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "25109075",
+     "name": "제주현대미술관 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": null,
+     "address": "제주특별자치도 제주시 한경면 저지리 2114-68",
+     "latitude": 33.33835768339643,
+     "longitude": 126.26565828425034,
+     "telephone": "1661-9408",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "577416676",
+     "name": "제주현대미술관 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 제주시 한경면 저지14길 35",
+     "address": "제주특별자치도 제주시 한경면 저지리 2114-63",
+     "latitude": 33.33973653339345,
+     "longitude": 126.2657100873109,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "692496157",
+     "name": "무더위,한파쉼터 제주현대미술관(생태미술교육관)",
+     "category": "치안기관 > 대피시설 > 무더위,한파쉼터",
+     "road_address": "제주특별자치도 제주시 한경면 저지14길 35",
+     "address": "한경면 저지리 2114-63",
+     "latitude": 33.33989010846615,
+     "longitude": 126.26560890192438,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "866503655",
+     "name": "크로플카페 도이",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "제주특별자치도 제주시 한경면 저지14길 35",
+     "address": "제주특별자치도 제주시 한경면 저지리 2114-63",
+     "latitude": 33.33987264738437,
+     "longitude": 126.26524813196485,
+     "telephone": "010-3702-4139",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 9,
+   "name_as_written": "제주민속자연사박물관",
+   "search_name": "제주민속자연사박물관",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "8067497",
+     "name": "제주특별자치도 민속자연사박물관",
+     "category": "문화,예술 > 문화시설 > 박물관",
+     "road_address": "제주특별자치도 제주시 삼성로 40",
+     "address": "제주특별자치도 제주시 일도이동 996-1",
+     "latitude": 33.50634978864898,
+     "longitude": 126.53151855420744,
+     "telephone": "064-710-7708",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "18119016",
+     "name": "제주특별자치도 민속자연사박물관 매표소",
+     "category": "서비스,산업 > 관리,운영 > 매표소",
+     "road_address": "제주특별자치도 제주시 삼성로 40",
+     "address": "제주특별자치도 제주시 일도이동 996-1",
+     "latitude": 33.5060238769975,
+     "longitude": 126.530688387949,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "901497384",
+     "name": "제주특별자치도 민속자연사박물관 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "제주특별자치도 제주시 삼성로 40",
+     "address": "제주특별자치도 제주시 일도이동 996-1",
+     "latitude": 33.5062457867404,
+     "longitude": 126.530243784152,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1805641022",
+     "name": "제주특별자치도 민속자연사박물관 제주바다전시관",
+     "category": "문화,예술 > 문화시설 > 전시관",
+     "road_address": "제주특별자치도 제주시 삼성로 40",
+     "address": "제주특별자치도 제주시 일도이동 996-1",
+     "latitude": 33.5062687122383,
+     "longitude": 126.53153621071,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "18119008",
+     "name": "제주특별자치도 민속자연사박물관 주차장2",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "제주특별자치도 제주시 삼성로 40",
+     "address": "제주특별자치도 제주시 일도이동 996-1",
+     "latitude": 33.5060857872822,
+     "longitude": 126.529895951305,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "18119012",
+     "name": "제주도 민속자연사박물관 1주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "제주특별자치도 제주시 삼성로 40",
+     "address": "제주특별자치도 제주시 일도이동 996-1",
+     "latitude": 33.5064768016296,
+     "longitude": 126.530298500042,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "10005900",
+     "name": "한국자유총연맹 제주특별자치도지부",
+     "category": "사회,공공기관 > 단체,협회",
+     "road_address": "제주특별자치도 제주시 삼성로 46",
+     "address": "제주특별자치도 제주시 일도이동 968-2",
+     "latitude": 33.5067310201497,
+     "longitude": 126.530766364809,
+     "telephone": "064-751-0191",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "994056471",
+     "name": "카페 직 민속자연사박물관점",
+     "category": "음식점 > 카페",
+     "road_address": "제주특별자치도 제주시 삼성로 40",
+     "address": "제주특별자치도 제주시 일도이동 996-1",
+     "latitude": 33.50631427501752,
+     "longitude": 126.53166403648703,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 10,
+   "name_as_written": "테디베어뮤지엄",
+   "search_name": "테디베어뮤지엄",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "8559375",
+     "name": "테디베어뮤지엄 제주점",
+     "category": "문화,예술 > 문화시설 > 박물관 > 테디베어뮤지엄",
+     "road_address": "제주특별자치도 서귀포시 중문관광로110번길 31",
+     "address": "제주특별자치도 서귀포시 색달동 2889",
+     "latitude": 33.2502959457555,
+     "longitude": 126.412163077718,
+     "telephone": "064-738-7600",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1875540548",
+     "name": "테디베어뮤지엄 제주점 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "제주특별자치도 서귀포시 중문관광로110번길 31",
+     "address": "제주특별자치도 서귀포시 색달동 2889",
+     "latitude": 33.2504110524618,
+     "longitude": 126.412481009733,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1687204492",
+     "name": "테디베어뮤지엄 여수점",
+     "category": "문화,예술 > 문화시설 > 박물관 > 테디베어뮤지엄",
+     "road_address": "전남광주통합특별시 여수시 소라면 안심산길 155",
+     "address": "전남광주통합특별시 여수시 소라면 죽림리 116",
+     "latitude": 34.7489345548432,
+     "longitude": 127.640559688366,
+     "telephone": "061-808-5151",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1867344066",
+     "name": "테디베어뮤지엄 군산점",
+     "category": "문화,예술 > 문화시설 > 박물관 > 테디베어뮤지엄",
+     "road_address": "전북특별자치도 군산시 구영7길 37",
+     "address": "전북특별자치도 군산시 월명동 6-2",
+     "latitude": 35.9856695163772,
+     "longitude": 126.709425974147,
+     "telephone": "063-446-9000",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1641502197",
+     "name": "테디베어뮤지엄 군산점 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "전북특별자치도 군산시 구영7길 37",
+     "address": "전북특별자치도 군산시 월명동 6-4",
+     "latitude": 35.9855026905027,
+     "longitude": 126.709385557018,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1585478587",
+     "name": "테디베어뮤지엄샵",
+     "category": "가정,생활 > 유아 > 장난감,완구",
+     "road_address": "전북특별자치도 군산시 구영6길 40",
+     "address": "전북특별자치도 군산시 월명동 6-26",
+     "latitude": 35.9858030921306,
+     "longitude": 126.709133846111,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1229764884",
+     "name": "테디베어뮤지엄",
+     "category": "서비스,산업 > 제조업 > 생활용품제조",
+     "road_address": "서울 강남구 언주로 866",
+     "address": "서울 강남구 신사동 636-2",
+     "latitude": 37.52760797922378,
+     "longitude": 127.03394843598481,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1917270191",
+     "name": "여수 테디베어뮤지엄 주차타워 1층 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "전남광주통합특별시 여수시 소라면 안심산길 155",
+     "address": "전남광주통합특별시 여수시 소라면 죽림리 116",
+     "latitude": 34.74904658192912,
+     "longitude": 127.640682866727,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 11,
+   "name_as_written": "제주교육박물관",
+   "search_name": "제주교육박물관",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "10799984",
+     "name": "제주교육박물관",
+     "category": "문화,예술 > 문화시설 > 박물관",
+     "road_address": "제주특별자치도 제주시 오복4길 25",
+     "address": "제주특별자치도 제주시 이도이동 539-14",
+     "latitude": 33.4946731533432,
+     "longitude": 126.537972321229,
+     "telephone": "064-720-9114",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1783803057",
+     "name": "제주교육박물관 독도체험관",
+     "category": "교육,학문 > 교육단체 > 체험학습장",
+     "road_address": "제주특별자치도 제주시 오복4길 25",
+     "address": "제주특별자치도 제주시 이도이동 968",
+     "latitude": 33.4945471894947,
+     "longitude": 126.538041859655,
+     "telephone": "064-720-9155",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "946301865",
+     "name": "제주교육박물관 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "제주특별자치도 제주시 오복4길 25",
+     "address": "제주특별자치도 제주시 이도이동 539-14",
+     "latitude": 33.4944769536097,
+     "longitude": 126.537823787809,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "277403882",
+     "name": "제주교육박물관 전시동안내실",
+     "category": "서비스,산업 > 관리,운영 > 문화시설관리운영",
+     "road_address": "제주특별자치도 제주시 오복4길 25",
+     "address": "제주특별자치도 제주시 이도이동 539-14",
+     "latitude": 33.494478621593,
+     "longitude": 126.538029310801,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "27356672",
+     "name": "제주교육박물관 제주어전시관",
+     "category": "문화,예술 > 문화시설 > 전시관",
+     "road_address": "제주특별자치도 제주시 오복4길 25",
+     "address": "제주특별자치도 제주시 이도이동 968",
+     "latitude": 33.4945614863312,
+     "longitude": 126.538007349039,
+     "telephone": "064-720-9114",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1504281962",
+     "name": "제주교육박물관 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 제주시 오복4길 25",
+     "address": "제주특별자치도 제주시 이도이동 539-14",
+     "latitude": 33.49451743045976,
+     "longitude": 126.53755670404496,
+     "telephone": "1670-2690",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1211710733",
+     "name": "제주교육박물관 2 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 제주시 오복4길 25",
+     "address": "제주특별자치도 제주시 이도이동 539-14",
+     "latitude": 33.4943858722961,
+     "longitude": 126.538302052093,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "2065055659",
+     "name": "제주교육박물관 3 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 제주시 오복4길 25",
+     "address": "제주특별자치도 제주시 이도이동 539-14",
+     "latitude": 33.4943858722961,
+     "longitude": 126.538302052093,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 12,
+   "name_as_written": "제주도립미술관",
+   "search_name": "제주도립미술관",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "10801589",
+     "name": "제주도립미술관",
+     "category": "문화,예술 > 문화시설 > 미술관",
+     "road_address": "제주특별자치도 제주시 1100로 2894-78",
+     "address": "제주특별자치도 제주시 연동 680-7",
+     "latitude": 33.4525846506737,
+     "longitude": 126.489644694081,
+     "telephone": "064-710-4300",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1441427076",
+     "name": "제주도립미술관 주차장2",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "제주특별자치도 제주시 1100로 2894-78",
+     "address": "제주특별자치도 제주시 연동 680-7",
+     "latitude": 33.4529650459698,
+     "longitude": 126.488313065155,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1087334432",
+     "name": "제주도립미술관 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 제주시 1100로 2894-78",
+     "address": "제주특별자치도 제주시 연동 680-7",
+     "latitude": 33.453066693145516,
+     "longitude": 126.4882565386283,
+     "telephone": "1661-9408",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "200740158",
+     "name": "제주도립미술관 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "제주특별자치도 제주시 1100로 2894-78",
+     "address": "연동 680-7",
+     "latitude": 33.45256778466253,
+     "longitude": 126.48817772636983,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "693305672",
+     "name": "무더위,한파쉼터 제주도립미술관(1층로비)",
+     "category": "치안기관 > 대피시설 > 무더위,한파쉼터",
+     "road_address": "제주특별자치도 제주시 1100로 2894-78",
+     "address": "연동 680-7",
+     "latitude": 33.452620412633046,
+     "longitude": 126.4895713463358,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "27400232",
+     "name": "제주도립김창열미술관",
+     "category": "문화,예술 > 문화시설 > 미술관",
+     "road_address": "제주특별자치도 제주시 한림읍 용금로 883-5",
+     "address": "제주특별자치도 제주시 한림읍 월림리 115-23",
+     "latitude": 33.339076850787045,
+     "longitude": 126.26866200776473,
+     "telephone": "064-710-4150",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 13,
+   "name_as_written": "본태박물관",
+   "search_name": "본태박물관",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "18539729",
+     "name": "본태박물관",
+     "category": "문화,예술 > 문화시설 > 박물관",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 69",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 380",
+     "latitude": 33.30377089594179,
+     "longitude": 126.39247966305703,
+     "telephone": "064-792-8108",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1065621603",
+     "name": "본태박물관 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 69",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 380",
+     "latitude": 33.3039513278448,
+     "longitude": 126.392502033991,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1489297407",
+     "name": "본태박물관 뮤지엄샵",
+     "category": "가정,생활 > 생활용품점",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 69",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 380",
+     "latitude": 33.3039380140673,
+     "longitude": 126.392545075366,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1689661754",
+     "name": "본태박물관 테라스바",
+     "category": "음식점 > 카페",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 69",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 380",
+     "latitude": 33.3039597359402,
+     "longitude": 126.392562104403,
+     "telephone": "064-792-8108",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "61583081",
+     "name": "본태박물관 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 69",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 380",
+     "latitude": 33.3039173305922,
+     "longitude": 126.392002986953,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "583365863",
+     "name": "SK핀크스(본태박물관) 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로 863",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 산 62-3",
+     "latitude": 33.30321259647301,
+     "longitude": 126.39151718812026,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "832285258",
+     "name": "본태박물관 2 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 69",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 380",
+     "latitude": 33.3039552595206,
+     "longitude": 126.392568577798,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 14,
+   "name_as_written": "유동룡미술관",
+   "search_name": "유동룡미술관",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "268167132",
+    "name": "유동룡미술관",
+    "category": "문화,예술 > 문화시설 > 미술관",
+    "road_address": "제주특별자치도 제주시 한림읍 용금로 906-10",
+    "address": "제주특별자치도 제주시 한림읍 월림리 115-161",
+    "latitude": 33.3406221246391,
+    "longitude": 126.270797423461,
+    "telephone": "0507-1385-2678",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "268167132",
+     "name": "유동룡미술관",
+     "category": "문화,예술 > 문화시설 > 미술관",
+     "road_address": "제주특별자치도 제주시 한림읍 용금로 906-10",
+     "address": "제주특별자치도 제주시 한림읍 월림리 115-161",
+     "latitude": 33.3406221246391,
+     "longitude": 126.270797423461,
+     "telephone": "0507-1385-2678",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "720442957",
+     "name": "저지돌담민박",
+     "category": "여행 > 숙박 > 민박",
+     "road_address": "제주특별자치도 제주시 한경면 저지12길 8-1",
+     "address": "제주특별자치도 제주시 한경면 저지리 532-12",
+     "latitude": 33.340904590378216,
+     "longitude": 126.25805542636414,
+     "telephone": "010-8569-8873",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "576024355",
+     "name": "이타미준건축문화재단",
+     "category": "사회,공공기관 > 단체,협회",
+     "road_address": "제주특별자치도 제주시 한림읍 용금로 906-10",
+     "address": "제주특별자치도 제주시 한림읍 월림리 115-161",
+     "latitude": 33.3405887103675,
+     "longitude": 126.270788034453,
+     "telephone": "02-597-0100",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 15,
+   "name_as_written": "비자림",
+   "search_name": "비자림",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "7912085",
+     "name": "비자림",
+     "category": "여행 > 관광,명소 > 자연휴양림",
+     "road_address": "제주특별자치도 제주시 구좌읍 비자숲길 55",
+     "address": "제주특별자치도 제주시 구좌읍 평대리 3161-1",
+     "latitude": 33.4904083697986,
+     "longitude": 126.80998754971,
+     "telephone": "064-710-7912",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "20517008",
+     "name": "비자림 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "제주특별자치도 제주시 구좌읍 비자숲길 55",
+     "address": "제주특별자치도 제주시 구좌읍 평대리 3161-1",
+     "latitude": 33.491304229082985,
+     "longitude": 126.8109475864626,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "2045964776",
+     "name": "비자림국수집",
+     "category": "음식점 > 한식 > 국수",
+     "road_address": "제주특별자치도 제주시 구좌읍 비자숲길 46",
+     "address": "제주특별자치도 제주시 구좌읍 평대리 3163-3",
+     "latitude": 33.492749630491,
+     "longitude": 126.810442995354,
+     "telephone": "064-782-1782",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "146117131",
+     "name": "비자림미담",
+     "category": "음식점 > 한식 > 해물,생선",
+     "road_address": "제주특별자치도 제주시 구좌읍 비자숲길 13",
+     "address": "제주특별자치도 제주시 구좌읍 평대리 3200-4",
+     "latitude": 33.4955694905882,
+     "longitude": 126.812580457675,
+     "telephone": "010-5362-9535",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "310531098",
+     "name": "비자림 만나책방",
+     "category": "음식점 > 카페 > 테마카페 > 북카페",
+     "road_address": "제주특별자치도 제주시 구좌읍 비자숲길 13",
+     "address": "제주특별자치도 제주시 구좌읍 평대리 3200-4",
+     "latitude": 33.4953681030719,
+     "longitude": 126.812362442166,
+     "telephone": "070-8657-0003",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "2091139315",
+     "name": "비자림비자숲길15",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "제주특별자치도 제주시 구좌읍 비자숲길 15-5",
+     "address": "제주특별자치도 제주시 구좌읍 평대리 3200-5",
+     "latitude": 33.4950862068087,
+     "longitude": 126.81256428132826,
+     "telephone": "010-2774-1351",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "841856169",
+     "name": "비자림민박펜션",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "제주특별자치도 제주시 구좌읍 비자림로 2235-8",
+     "address": "제주특별자치도 제주시 구좌읍 평대리 3212",
+     "latitude": 33.49540809848127,
+     "longitude": 126.80786746124197,
+     "telephone": "010-3855-4866",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "759583680",
+     "name": "비자림의아침펜션",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "제주특별자치도 제주시 구좌읍 비자숲길 15-2",
+     "address": "제주특별자치도 제주시 구좌읍 평대리 3200-5",
+     "latitude": 33.4951905449198,
+     "longitude": 126.812400488795,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 16,
+   "name_as_written": "절물자연휴양림",
+   "search_name": "절물자연휴양림",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "8067359",
+     "name": "절물자연휴양림",
+     "category": "여행 > 관광,명소 > 자연휴양림",
+     "road_address": "제주특별자치도 제주시 명림로 584",
+     "address": "제주특별자치도 제주시 봉개동 산 78-1",
+     "latitude": 33.4391525898214,
+     "longitude": 126.628011263739,
+     "telephone": "064-728-1510",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "26395566",
+     "name": "절물자연휴양림 공영주차장",
+     "category": "교통,수송 > 교통시설 > 주차장 > 공영주차장",
+     "road_address": "제주특별자치도 제주시 명림로 584",
+     "address": "제주특별자치도 제주시 봉개동 산 78-1",
+     "latitude": 33.440295091361,
+     "longitude": 126.628969963074,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "26355403",
+     "name": "절물자연휴양림 매표소",
+     "category": "서비스,산업 > 관리,운영 > 매표소",
+     "road_address": "제주특별자치도 제주시 명림로 584",
+     "address": "제주특별자치도 제주시 봉개동 산 78-1",
+     "latitude": 33.43947726928683,
+     "longitude": 126.62985312820089,
+     "telephone": "064-728-1510",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "20673190",
+     "name": "절물자연휴양림 장생의숲길",
+     "category": "여행 > 관광,명소 > 등산로",
+     "road_address": null,
+     "address": "제주특별자치도 제주시 봉개동 산 78-1",
+     "latitude": 33.4369788890587,
+     "longitude": 126.624742788738,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "17582076",
+     "name": "절물자연휴양림 새우란공원",
+     "category": "여행 > 관광,명소 > 자연휴양림",
+     "road_address": "제주특별자치도 제주시 명림로 584",
+     "address": "제주특별자치도 제주시 봉개동 산 78-1",
+     "latitude": 33.4389150322939,
+     "longitude": 126.629371584916,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "17577211",
+     "name": "절물자연휴양림 숲속의집",
+     "category": "여행 > 관광지부속시설",
+     "road_address": "제주특별자치도 제주시 명림로 584",
+     "address": "제주특별자치도 제주시 봉개동 산 78-37",
+     "latitude": 33.4367880439976,
+     "longitude": 126.628434297614,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1556225735",
+     "name": "절물자연휴양림 유아숲체험원",
+     "category": "교육,학문 > 교육단체 > 체험학습장",
+     "road_address": "제주특별자치도 제주시 명림로 584",
+     "address": "제주특별자치도 제주시 봉개동 산 78-1",
+     "latitude": 33.4400493458694,
+     "longitude": 126.625202753639,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "18097562",
+     "name": "절물자연휴양림 안내데스크",
+     "category": "여행 > 관광,명소 > 관광안내소",
+     "road_address": "제주특별자치도 제주시 명림로 584",
+     "address": "제주특별자치도 제주시 봉개동 산 78-1",
+     "latitude": 33.439309823061,
+     "longitude": 126.629937720921,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 17,
+   "name_as_written": "사려니숲길",
+   "search_name": "사려니숲길",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "26319779",
+     "name": "사려니숲길",
+     "category": "여행 > 관광,명소 > 숲",
+     "road_address": null,
+     "address": "제주특별자치도 제주시 조천읍 교래리 산 137-1",
+     "latitude": 33.422032834994496,
+     "longitude": 126.62649730394567,
+     "telephone": "064-900-8800",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "22015562",
+     "name": "사려니숲길 입구",
+     "category": "교통,수송 > 입출구",
+     "road_address": null,
+     "address": "제주특별자치도 제주시 봉개동 산 78-1",
+     "latitude": 33.4229052931571,
+     "longitude": 126.62609896821581,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "26563988",
+     "name": "한라산둘레길 사려니숲길",
+     "category": "여행 > 관광,명소 > 도보여행",
+     "road_address": null,
+     "address": "제주특별자치도 제주시 조천읍 교래리 산 137-1",
+     "latitude": 33.403808951745944,
+     "longitude": 126.64757589909885,
+     "telephone": "064-784-4280",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1314532155",
+     "name": "사려니숲길 탐방안내소",
+     "category": "여행 > 관광,명소 > 관광안내소",
+     "road_address": null,
+     "address": "제주특별자치도 제주시 봉개동 2750-2",
+     "latitude": 33.4340265094679,
+     "longitude": 126.637296126149,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "166327192",
+     "name": "사려니숲길 붉은오름 입구 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 표선면 가시리 산 158-4",
+     "latitude": 33.395513551765724,
+     "longitude": 126.68491161396528,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1122906837",
+     "name": "사려니숲길 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 표선면 가시리 산 158-4",
+     "latitude": 33.3945767543118,
+     "longitude": 126.68525894884,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1116719278",
+     "name": "사려니숲길 탐방안내소 화장실",
+     "category": "가정,생활 > 화장실",
+     "road_address": null,
+     "address": "제주특별자치도 제주시 봉개동 2750-2",
+     "latitude": 33.4342969567844,
+     "longitude": 126.63728424762,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "27296459",
+     "name": "사려니숲길 붉은오름 입구",
+     "category": "교통,수송 > 입출구",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 표선면 가시리 산 158-4",
+     "latitude": 33.3951713343846,
+     "longitude": 126.685067629425,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 18,
+   "name_as_written": "머체왓숲길",
+   "search_name": "머체왓숲길",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "888251334",
+    "name": "머체왓숲길 영농조합법인",
+    "category": "음식점",
+    "road_address": "제주특별자치도 서귀포시 남원읍 서성로 755",
+    "address": "남원읍 한남리 1622-3",
+    "latitude": 33.33052169129821,
+    "longitude": 126.67390240142187,
+    "telephone": "064-805-3112",
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "web:region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "26563993",
+     "name": "한남리머체왓숲길",
+     "category": "여행 > 관광,명소 > 도보여행",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 남원읍 한남리 1622-3",
+     "latitude": 33.332348080994805,
+     "longitude": 126.6663210996524,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "19611949",
+     "name": "머체왓숲길 방문객지원센터",
+     "category": "여행 > 관광,명소 > 관광안내소",
+     "road_address": "제주특별자치도 서귀포시 남원읍 서성로 755",
+     "address": "제주특별자치도 서귀포시 남원읍 한남리 1622-3",
+     "latitude": 33.3305433864355,
+     "longitude": 126.673923801999,
+     "telephone": "064-805-3113",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "888251334",
+     "name": "머체왓숲길 영농조합법인",
+     "category": "음식점",
+     "road_address": "제주특별자치도 서귀포시 남원읍 서성로 755",
+     "address": "남원읍 한남리 1622-3",
+     "latitude": 33.33052169129821,
+     "longitude": 126.67390240142187,
+     "telephone": "064-805-3112",
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 19,
+   "name_as_written": "한라생태숲",
+   "search_name": "한라생태숲",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "11426355",
+     "name": "한라생태숲",
+     "category": "여행 > 관광,명소 > 숲",
+     "road_address": "제주특별자치도 제주시 516로 2596",
+     "address": "제주특별자치도 제주시 용강동 산 14-1",
+     "latitude": 33.4312933427524,
+     "longitude": 126.597699641656,
+     "telephone": "064-710-8688",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "17578366",
+     "name": "한라생태숲 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "제주특별자치도 제주시 516로 2596",
+     "address": "제주특별자치도 제주시 용강동 산 14-1",
+     "latitude": 33.4303537711359,
+     "longitude": 126.596005011562,
+     "telephone": "064-710-2775",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "17583340",
+     "name": "한라생태숲 수생식물원",
+     "category": "여행 > 관광,명소 > 수목원,식물원",
+     "road_address": "제주특별자치도 제주시 516로 2596",
+     "address": "제주특별자치도 제주시 용강동 산 14-1",
+     "latitude": 33.4323610788415,
+     "longitude": 126.597772138253,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1556157044",
+     "name": "한라생태숲 유아숲체험원",
+     "category": "교육,학문 > 교육단체 > 체험학습장",
+     "road_address": "제주특별자치도 제주시 516로 2596",
+     "address": "제주특별자치도 제주시 용강동 산 14-1",
+     "latitude": 33.432718546970506,
+     "longitude": 126.5962403039719,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "18049003",
+     "name": "한라생태숲 화장실",
+     "category": "가정,생활 > 화장실",
+     "road_address": "제주특별자치도 제주시 516로 2596",
+     "address": "제주특별자치도 제주시 용강동 산 14-1",
+     "latitude": 33.4306354320562,
+     "longitude": 126.596115537578,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "17580585",
+     "name": "한라생태숲 참꽃나무숲",
+     "category": "여행 > 관광지부속시설",
+     "road_address": "제주특별자치도 제주시 516로 2596",
+     "address": "제주특별자치도 제주시 용강동 산 14-1",
+     "latitude": 33.4321673023479,
+     "longitude": 126.596960092771,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "17582107",
+     "name": "한라생태숲 벚나무숲",
+     "category": "여행 > 관광지부속시설",
+     "road_address": "제주특별자치도 제주시 516로 2596",
+     "address": "제주특별자치도 제주시 용강동 산 14-1",
+     "latitude": 33.4308047552806,
+     "longitude": 126.599396568487,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "17580587",
+     "name": "한라생태숲 산열매나무숲",
+     "category": "여행 > 관광지부속시설",
+     "road_address": "제주특별자치도 제주시 516로 2596",
+     "address": "제주특별자치도 제주시 용강동 산 14-1",
+     "latitude": 33.4318475368301,
+     "longitude": 126.600677851794,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 20,
+   "name_as_written": "고살리숲길",
+   "search_name": "고살리숲길",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "775207906",
+    "name": "고살리숲길",
+    "category": "여행 > 관광,명소 > 숲",
+    "road_address": null,
+    "address": "제주특별자치도 서귀포시 남원읍 하례리 산 53-3",
+    "latitude": 33.316875537617314,
+    "longitude": 126.59788668901292,
+    "telephone": "064-733-8009",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "775207906",
+     "name": "고살리숲길",
+     "category": "여행 > 관광,명소 > 숲",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 남원읍 하례리 산 53-3",
+     "latitude": 33.316875537617314,
+     "longitude": 126.59788668901292,
+     "telephone": "064-733-8009",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 21,
+   "name_as_written": "산양큰엉곶",
+   "search_name": "산양큰엉곶",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1901034660",
+     "name": "산양큰엉곶",
+     "category": "여행 > 관광,명소",
+     "road_address": null,
+     "address": "제주특별자치도 제주시 한경면 청수리 956-6",
+     "latitude": 33.290923074330145,
+     "longitude": 126.25063105774011,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "455951745",
+     "name": "산양큰엉곶",
+     "category": "교육,학문 > 교육단체 > 체험학습장",
+     "road_address": "제주특별자치도 제주시 한경면 연명로 187-12",
+     "address": "제주특별자치도 제주시 한경면 청수리 산 6-1",
+     "latitude": 33.29161633558529,
+     "longitude": 126.25091821398367,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "2068697830",
+     "name": "산양큰엉곶 임시주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": null,
+     "address": "제주특별자치도 제주시 한경면 청수리 957",
+     "latitude": 33.2909179581027,
+     "longitude": 126.249782993453,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 22,
+   "name_as_written": "무상찻집",
+   "search_name": "무상찻집",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1575289135",
+    "name": "무상찻집",
+    "category": "음식점 > 카페 > 전통찻집",
+    "road_address": "제주특별자치도 제주시 서광로5길 10",
+    "address": "제주특별자치도 제주시 용담일동 2826",
+    "latitude": 33.50100143047981,
+    "longitude": 126.51439440888899,
+    "telephone": "010-3898-1314",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1575289135",
+     "name": "무상찻집",
+     "category": "음식점 > 카페 > 전통찻집",
+     "road_address": "제주특별자치도 제주시 서광로5길 10",
+     "address": "제주특별자치도 제주시 용담일동 2826",
+     "latitude": 33.50100143047981,
+     "longitude": 126.51439440888899,
+     "telephone": "010-3898-1314",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 23,
+   "name_as_written": "서귀다원",
+   "search_name": "서귀다원",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "26631209",
+    "name": "서귀다원",
+    "category": "여행 > 관광,명소 > 관광농원",
+    "road_address": "제주특별자치도 서귀포시 516로 717",
+    "address": "제주특별자치도 서귀포시 상효동 1155-17",
+    "latitude": 33.31214790486826,
+    "longitude": 126.5969204599543,
+    "telephone": "064-733-0632",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "26631209",
+     "name": "서귀다원",
+     "category": "여행 > 관광,명소 > 관광농원",
+     "road_address": "제주특별자치도 서귀포시 516로 717",
+     "address": "제주특별자치도 서귀포시 상효동 1155-17",
+     "latitude": 33.31214790486826,
+     "longitude": 126.5969204599543,
+     "telephone": "064-733-0632",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "754502712",
+     "name": "감귤체험 카페 귤한편",
+     "category": "음식점 > 카페",
+     "road_address": "제주특별자치도 서귀포시 516로 387",
+     "address": "제주특별자치도 서귀포시 토평동 1755-3",
+     "latitude": 33.28621583463673,
+     "longitude": 126.59236130261935,
+     "telephone": "064-767-0516",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 24,
+   "name_as_written": "수망다원",
+   "search_name": "수망다원",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1838214127",
+    "name": "수망다원",
+    "category": "음식점 > 카페",
+    "road_address": null,
+    "address": "제주특별자치도 서귀포시 남원읍 수망리 535-5",
+    "latitude": 33.33680805286927,
+    "longitude": 126.71821765438644,
+    "telephone": "064-739-8033",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1838214127",
+     "name": "수망다원",
+     "category": "음식점 > 카페",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 남원읍 수망리 535-5",
+     "latitude": 33.33680805286927,
+     "longitude": 126.71821765438644,
+     "telephone": "064-739-8033",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 25,
+   "name_as_written": "이립",
+   "search_name": "이립",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "996391995",
+    "name": "이립",
+    "category": "음식점 > 카페",
+    "road_address": "제주특별자치도 제주시 한경면 청수로 82-10",
+    "address": "제주특별자치도 제주시 한경면 청수리 1359",
+    "latitude": 33.314884216199,
+    "longitude": 126.24931359657,
+    "telephone": "064-772-7070",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "996391995",
+     "name": "이립",
+     "category": "음식점 > 카페",
+     "road_address": "제주특별자치도 제주시 한경면 청수로 82-10",
+     "address": "제주특별자치도 제주시 한경면 청수리 1359",
+     "latitude": 33.314884216199,
+     "longitude": 126.24931359657,
+     "telephone": "064-772-7070",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1584310198",
+     "name": "이립",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 강서구 마곡중앙6로 66",
+     "address": "서울 강서구 마곡동 727-599",
+     "latitude": 37.5599146254881,
+     "longitude": 126.834358697182,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1313546630",
+     "name": "이립",
+     "category": "서비스,산업 > 식품",
+     "road_address": "경기 하남시 하남대로 947",
+     "address": "경기 하남시 풍산동 618",
+     "latitude": 37.545888568016785,
+     "longitude": 127.19363289894214,
+     "telephone": "070-7007-8810",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "84858417",
+     "name": "한식요리주점 이립",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "대전 유성구 온천북로33번길 13",
+     "address": "대전 유성구 봉명동 634-2",
+     "latitude": 36.3574039626278,
+     "longitude": 127.346584696631,
+     "telephone": "010-2144-8631",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1144850536",
+     "name": "이립에이앤씨",
+     "category": "서비스,산업 > 건설,건축 > 건축설계,컨설팅",
+     "road_address": "서울 송파구 법원로9길 26",
+     "address": "서울 송파구 문정동 645-2",
+     "latitude": 37.484362281645375,
+     "longitude": 127.11726077551782,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1586462797",
+     "name": "이립인터내셔널",
+     "category": "서비스,산업 > 무역업,중개업",
+     "road_address": "경기 오산시 내삼미로80번길 12-1",
+     "address": "경기 오산시 수청동 628-2",
+     "latitude": 37.1691913418978,
+     "longitude": 127.06728100858504,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1046759920",
+     "name": "이립래쉬",
+     "category": "가정,생활 > 미용 > 메이크업",
+     "road_address": "경기 화성시 동탄구 동탄대로5길 15",
+     "address": "경기 화성시 동탄구 송동 725-4",
+     "latitude": 37.16610382775649,
+     "longitude": 127.10512207877713,
+     "telephone": "0503-7154-0271",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "572105703",
+     "name": "이립 대전관평점",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "대전 유성구 관들2길 22",
+     "address": "대전 유성구 관평동 1103",
+     "latitude": 36.4251216061716,
+     "longitude": 127.390894067229,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 26,
+   "name_as_written": "유람위드북스",
+   "search_name": "유람위드북스",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "528690715",
+    "name": "유람위드북스",
+    "category": "음식점 > 카페 > 테마카페 > 북카페",
+    "road_address": "제주특별자치도 제주시 한경면 조수동2길 54-36",
+    "address": "제주특별자치도 제주시 한경면 조수리 43-1",
+    "latitude": 33.33973832927272,
+    "longitude": 126.23479379532915,
+    "telephone": "070-4227-6640",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "528690715",
+     "name": "유람위드북스",
+     "category": "음식점 > 카페 > 테마카페 > 북카페",
+     "road_address": "제주특별자치도 제주시 한경면 조수동2길 54-36",
+     "address": "제주특별자치도 제주시 한경면 조수리 43-1",
+     "latitude": 33.33973832927272,
+     "longitude": 126.23479379532915,
+     "telephone": "070-4227-6640",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 27,
+   "name_as_written": "순아커피",
+   "search_name": "순아커피",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "440194716",
+    "name": "순아",
+    "category": "음식점 > 카페",
+    "road_address": "제주특별자치도 제주시 관덕로 32-1",
+    "address": "제주특별자치도 제주시 삼도이동 72-3",
+    "latitude": 33.5130727433318,
+    "longitude": 126.522724369306,
+    "telephone": "010-3692-5342",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "440194716",
+     "name": "순아",
+     "category": "음식점 > 카페",
+     "road_address": "제주특별자치도 제주시 관덕로 32-1",
+     "address": "제주특별자치도 제주시 삼도이동 72-3",
+     "latitude": 33.5130727433318,
+     "longitude": 126.522724369306,
+     "telephone": "010-3692-5342",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 28,
+   "name_as_written": "마음에온",
+   "search_name": "마음에온",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "522395014",
+     "name": "마음에온",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "제주특별자치도 제주시 칠성로길 29-1",
+     "address": "제주특별자치도 제주시 일도일동 1301-4",
+     "latitude": 33.51457911505602,
+     "longitude": 126.52596338859892,
+     "telephone": "010-6605-0953",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1647125514",
+     "name": "마음에온한림",
+     "category": "부동산 > 주거시설 > 빌라,주택",
+     "road_address": "제주특별자치도 제주시 한림읍 한림상로 142-5",
+     "address": "제주특별자치도 제주시 한림읍 한림리 1599",
+     "latitude": 33.411480807729575,
+     "longitude": 126.26815251038323,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1852982901",
+     "name": "마음에온도순아파트",
+     "category": "부동산 > 주거시설 > 아파트",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 도순동 789-3",
+     "latitude": 33.2537834078207,
+     "longitude": 126.47099157799,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1561737199",
+     "name": "마음에온함덕아파트",
+     "category": "부동산 > 주거시설 > 아파트",
+     "road_address": "제주특별자치도 제주시 조천읍 조함해안로 642",
+     "address": "제주특별자치도 제주시 조천읍 함덕리 4177",
+     "latitude": 33.541052203274106,
+     "longitude": 126.67859205566607,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1355935502",
+     "name": "마음에온삼도1차",
+     "category": "부동산 > 주거시설 > 빌라,주택",
+     "road_address": "제주특별자치도 제주시 충효4길 9",
+     "address": "제주특별자치도 제주시 삼도일동 793-9",
+     "latitude": 33.50756103816528,
+     "longitude": 126.51822579397779,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1494373198",
+     "name": "마음에온",
+     "category": "서비스,산업 > 전문대행 > 공간대여",
+     "road_address": "경기 수원시 영통구 덕영대로1555번길 16",
+     "address": "경기 수원시 영통구 영통동 971-1",
+     "latitude": 37.2467947164795,
+     "longitude": 127.061584816525,
+     "telephone": "010-5811-1119",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1251824210",
+     "name": "마음에온 삼도2차",
+     "category": "부동산 > 주거시설 > 빌라,주택",
+     "road_address": "제주특별자치도 제주시 남중서1길 24",
+     "address": "제주특별자치도 제주시 삼도이동 240-23",
+     "latitude": 33.506788090957976,
+     "longitude": 126.52351438744824,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1064153581",
+     "name": "마음에온신례아파트",
+     "category": "부동산 > 주거시설 > 아파트",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 남원읍 신례리 830-2",
+     "latitude": 33.2829433612164,
+     "longitude": 126.631487823442,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 29,
+   "name_as_written": "제주당",
+   "search_name": "제주당",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "808417339",
+    "name": "제주당",
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "road_address": "제주특별자치도 제주시 애월읍 월각로 927",
+    "address": "제주특별자치도 제주시 애월읍 봉성리 산 35",
+    "latitude": 33.3544721055684,
+    "longitude": 126.355834145436,
+    "telephone": "064-792-1322",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "808417339",
+     "name": "제주당",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "제주특별자치도 제주시 애월읍 월각로 927",
+     "address": "제주특별자치도 제주시 애월읍 봉성리 산 35",
+     "latitude": 33.3544721055684,
+     "longitude": 126.355834145436,
+     "telephone": "064-792-1322",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1084281849",
+     "name": "여기가제주당",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 영등포구 국회대로 639-1",
+     "address": "서울 영등포구 영등포동8가 29-11",
+     "latitude": 37.525815094056,
+     "longitude": 126.905124728392,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "686950700",
+     "name": "재주당 동명점",
+     "category": "음식점 > 한식",
+     "road_address": "전남광주통합특별시 동구 장동로43번길 11",
+     "address": "전남광주통합특별시 동구 동명동 143-55",
+     "latitude": 35.1485374232804,
+     "longitude": 126.926275396763,
+     "telephone": "0503-7150-9106",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "9451783",
+     "name": "재주당",
+     "category": "서비스,산업 > 인쇄,복사",
+     "road_address": "전남광주통합특별시 보성군 보성읍 중앙로 94",
+     "address": "전남광주통합특별시 보성군 보성읍 보성리 763-3",
+     "latitude": 34.770036734823414,
+     "longitude": 127.08101998936122,
+     "telephone": "061-852-3772",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "398558508",
+     "name": "새별별하",
+     "category": "여행 > 숙박 > 민박",
+     "road_address": "제주특별자치도 제주시 애월읍 봉성동4길 439",
+     "address": "제주특별자치도 제주시 애월읍 봉성리 331-9",
+     "latitude": 33.3841884413677,
+     "longitude": 126.338611052984,
+     "telephone": "010-5584-6875",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 30,
+   "name_as_written": "마일스",
+   "search_name": "마일스",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1417537098",
+     "name": "마일스",
+     "category": "음식점 > 카페",
+     "road_address": "제주특별자치도 제주시 애월읍 고내로7길 46-1",
+     "address": "제주특별자치도 제주시 애월읍 고내리 1113",
+     "latitude": 33.4669637347603,
+     "longitude": 126.3374634420376,
+     "telephone": "010-9214-6645",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "8360006",
+     "name": "마일스디오빌아파트",
+     "category": "부동산 > 주거시설 > 아파트",
+     "road_address": "서울 강남구 학동로 165",
+     "address": "서울 강남구 논현동 58-2",
+     "latitude": 37.51388524961937,
+     "longitude": 127.02888504582305,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1454424295",
+     "name": "블루마일스커피로스터즈",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "서울 노원구 동일로190길 65",
+     "address": "서울 노원구 공릉동 392-21",
+     "latitude": 37.6265567785179,
+     "longitude": 127.076658438651,
+     "telephone": "02-979-1003",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "417805541",
+     "name": "마일스 탑동점",
+     "category": "음식점 > 술집 > 와인바",
+     "road_address": "제주특별자치도 제주시 탑동로2길 3",
+     "address": "제주특별자치도 제주시 삼도이동 1261-6",
+     "latitude": 33.5177046841553,
+     "longitude": 126.523315693739,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "19102225",
+     "name": "마일스디오빌세탁소",
+     "category": "가정,생활 > 세탁소",
+     "road_address": "서울 강남구 학동로 165",
+     "address": "서울 강남구 논현동 58-2",
+     "latitude": 37.5138608995188,
+     "longitude": 127.02897891817763,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "241863576",
+     "name": "투마일스",
+     "category": "서비스,산업 > 인터넷,IT > 소프트웨어",
+     "road_address": "서울 서초구 양재천로23길 15",
+     "address": "서울 서초구 양재동 92-1",
+     "latitude": 37.4781694967649,
+     "longitude": 127.040619015928,
+     "telephone": "02-6925-1308",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "836569838",
+     "name": "마일스어학원",
+     "category": "교육,학문 > 학원 > 어학원",
+     "road_address": "경기 용인시 수지구 고기로 91",
+     "address": "경기 용인시 수지구 동천동 121-3",
+     "latitude": 37.34532974463095,
+     "longitude": 127.0928589334607,
+     "telephone": "031-276-8205",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1417647240",
+     "name": "더마일스",
+     "category": "서비스,산업 > 정보통신",
+     "road_address": "경기 성남시 분당구 판교역로192번길 14-1",
+     "address": "경기 성남시 분당구 삼평동 661",
+     "latitude": 37.39744669674847,
+     "longitude": 127.11178903641476,
+     "telephone": "070-5213-5566",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 31,
+   "name_as_written": "야원",
+   "search_name": "야원",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "8468598",
+    "name": "야원",
+    "category": "음식점 > 카페",
+    "road_address": "제주특별자치도 제주시 조천읍 번영로 1218",
+    "address": "제주특별자치도 제주시 조천읍 대흘리 1197-56",
+    "latitude": 33.469501610886,
+    "longitude": 126.665056306711,
+    "telephone": "010-2699-2733",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "8468598",
+     "name": "야원",
+     "category": "음식점 > 카페",
+     "road_address": "제주특별자치도 제주시 조천읍 번영로 1218",
+     "address": "제주특별자치도 제주시 조천읍 대흘리 1197-56",
+     "latitude": 33.469501610886,
+     "longitude": 126.665056306711,
+     "telephone": "010-2699-2733",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "280681688",
+     "name": "야원",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "전남광주통합특별시 북구 양산택지로33번길 15",
+     "address": "전남광주통합특별시 북구 양산동 170",
+     "latitude": 35.2095523550532,
+     "longitude": 126.877666046984,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "25313650",
+     "name": "야원",
+     "category": "부동산 > 지명",
+     "road_address": null,
+     "address": "충북 충주시 살미면 세성리",
+     "latitude": 36.9091640486161,
+     "longitude": 127.952016769173,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1566803438",
+     "name": "야원빌",
+     "category": "부동산 > 주거시설 > 빌라,주택",
+     "road_address": "경남 창원시 진해구 동진로35번길 20-3",
+     "address": "경남 창원시 진해구 석동 187-12",
+     "latitude": 35.1536720869871,
+     "longitude": 128.701943164709,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "23992904",
+     "name": "야원빌딩",
+     "category": "부동산 > 빌딩",
+     "road_address": "서울 성북구 보국문로 43",
+     "address": "서울 성북구 정릉동 404-14",
+     "latitude": 37.6081722752754,
+     "longitude": 127.009889269317,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "10581723",
+     "name": "야원노래연습장",
+     "category": "가정,생활 > 여가시설 > 노래방",
+     "road_address": "전남광주통합특별시 순천시 장자보1길 82",
+     "address": "전남광주통합특별시 순천시 연향동 1362-1",
+     "latitude": 34.947407488300705,
+     "longitude": 127.51632583295525,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "2119851322",
+     "name": "KT플라자 정릉동 정릉시장입구점",
+     "category": "서비스,산업 > 정보통신 > KT > KT플라자",
+     "road_address": "서울 성북구 보국문로 43",
+     "address": "서울 성북구 정릉동 404-14",
+     "latitude": 37.6082371469031,
+     "longitude": 127.009884747774,
+     "telephone": "02-919-9481",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1103379198",
+     "name": "정릉손정신건강의학과의원",
+     "category": "의료,건강 > 병원 > 정신건강의학과",
+     "road_address": "서울 성북구 보국문로 43",
+     "address": "서울 성북구 정릉동 404-14",
+     "latitude": 37.60823354417717,
+     "longitude": 127.00987002436933,
+     "telephone": "02-918-7582",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 32,
+   "name_as_written": "테라로사",
+   "search_name": "테라로사",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "low",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "653849031",
+     "name": "테라로사 경포호수점",
+     "category": "음식점 > 카페 > 커피전문점 > 테라로사",
+     "road_address": "강원특별자치도 강릉시 난설헌로 145",
+     "address": "강원특별자치도 강릉시 포남동 933",
+     "latitude": 37.78784984270989,
+     "longitude": 128.90748944290655,
+     "telephone": "1668-2764",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "25161792",
+     "name": "테라로사 서귀포점",
+     "category": "음식점 > 카페 > 커피전문점 > 테라로사",
+     "road_address": "제주특별자치도 서귀포시 칠십리로658번길 27-16",
+     "address": "제주특별자치도 서귀포시 하효동 1306-1",
+     "latitude": 33.249468016578184,
+     "longitude": 126.61876114152955,
+     "telephone": "1668-2764",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "21604864",
+     "name": "테라로사 서종점",
+     "category": "음식점 > 카페 > 커피전문점 > 테라로사",
+     "road_address": "경기 양평군 서종면 북한강로 992",
+     "address": "경기 양평군 서종면 문호리 623",
+     "latitude": 37.624698025453625,
+     "longitude": 127.35528536911004,
+     "telephone": "1668-2764",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "16685252",
+     "name": "테라로사 사천해변점",
+     "category": "음식점 > 카페 > 커피전문점 > 테라로사",
+     "road_address": "강원특별자치도 강릉시 사천면 순포안길 6",
+     "address": "강원특별자치도 강릉시 사천면 산대월리 158-4",
+     "latitude": 37.82240531616526,
+     "longitude": 128.88503564607134,
+     "telephone": "1668-2764",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "24725284",
+     "name": "테라로사 광화문점",
+     "category": "음식점 > 카페 > 커피전문점 > 테라로사",
+     "road_address": "서울 종로구 종로1길 50",
+     "address": "서울 종로구 중학동 19",
+     "latitude": 37.57482524736088,
+     "longitude": 126.97982728286621,
+     "telephone": "1668-2764",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1860681564",
+     "name": "테라로사 포스코센터점",
+     "category": "음식점 > 카페 > 커피전문점 > 테라로사",
+     "road_address": "서울 강남구 테헤란로 440",
+     "address": "서울 강남구 대치동 892",
+     "latitude": 37.5059647440212,
+     "longitude": 127.055879763068,
+     "telephone": "1668-2764",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "752977632",
+     "name": "테라로사 수영점",
+     "category": "음식점 > 카페 > 커피전문점 > 테라로사",
+     "road_address": "부산 수영구 구락로123번길 20",
+     "address": "부산 수영구 망미동 475-1",
+     "latitude": 35.17660538519599,
+     "longitude": 129.11468429520318,
+     "telephone": "1668-2764",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1526605585",
+     "name": "테라로사 경주점",
+     "category": "음식점 > 카페 > 커피전문점 > 테라로사",
+     "road_address": "경북 경주시 포석로 988",
+     "address": "경북 경주시 황남동 463-6",
+     "latitude": 35.8296691510212,
+     "longitude": 129.209947126629,
+     "telephone": "1668-2764",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 33,
+   "name_as_written": "블랙이쉬레드",
+   "search_name": "블랙이쉬레드",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1594806917",
+    "name": "블랙이쉬레드",
+    "category": "음식점 > 카페",
+    "road_address": "제주특별자치도 제주시 애월읍 하소로 769-10",
+    "address": "제주특별자치도 제주시 애월읍 유수암리 2915",
+    "latitude": 33.4160016615883,
+    "longitude": 126.398570317844,
+    "telephone": "1551-6601",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1594806917",
+     "name": "블랙이쉬레드",
+     "category": "음식점 > 카페",
+     "road_address": "제주특별자치도 제주시 애월읍 하소로 769-10",
+     "address": "제주특별자치도 제주시 애월읍 유수암리 2915",
+     "latitude": 33.4160016615883,
+     "longitude": 126.398570317844,
+     "telephone": "1551-6601",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 34,
+   "name_as_written": "카페올리",
+   "search_name": "카페올리",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "961605125",
+     "name": "카페올리",
+     "category": "음식점 > 양식",
+     "road_address": "서울 양천구 오목로4길 15",
+     "address": "서울 양천구 신월동 519-17",
+     "latitude": 37.521047828725,
+     "longitude": 126.841281705566,
+     "telephone": "070-7537-1509",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "693444265",
+     "name": "카페 올리",
+     "category": "음식점 > 카페",
+     "road_address": "경북 울진군 후포면 정실1길 48-7",
+     "address": "경북 울진군 후포면 삼율리 250-42",
+     "latitude": 36.6748839100496,
+     "longitude": 129.44157990908,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1106119339",
+     "name": "카페올리",
+     "category": "음식점 > 카페",
+     "road_address": "부산 북구 만덕3로 13",
+     "address": "부산 북구 만덕동 706-18",
+     "latitude": 35.2125951114978,
+     "longitude": 129.025668485108,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1288122161",
+     "name": "올리델리카페",
+     "category": "음식점 > 카페",
+     "road_address": "경남 통영시 도남로 195",
+     "address": "경남 통영시 도남동 227-38",
+     "latitude": 34.8293846830744,
+     "longitude": 128.425877796703,
+     "telephone": "010-2854-9200",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 35,
+   "name_as_written": "유지커피웍스",
+   "search_name": "유지커피웍스",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "224146839",
+    "name": "유지커피웍스",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "제주특별자치도 제주시 오남로 297",
+    "address": "제주특별자치도 제주시 오라이동 48-5",
+    "latitude": 33.4698652330534,
+    "longitude": 126.514712291599,
+    "telephone": "064-901-3999",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "224146839",
+     "name": "유지커피웍스",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "제주특별자치도 제주시 오남로 297",
+     "address": "제주특별자치도 제주시 오라이동 48-5",
+     "latitude": 33.4698652330534,
+     "longitude": 126.514712291599,
+     "telephone": "064-901-3999",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 36,
+   "name_as_written": "로미뮤직하우스",
+   "search_name": "로미뮤직하우스",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "937059170",
+    "name": "로미뮤직하우스",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "제주특별자치도 제주시 조천읍 선교로 106",
+    "address": "제주특별자치도 제주시 조천읍 선흘리 626-2",
+    "latitude": 33.4880209413391,
+    "longitude": 126.708001783873,
+    "telephone": "010-4238-1122",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "937059170",
+     "name": "로미뮤직하우스",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "제주특별자치도 제주시 조천읍 선교로 106",
+     "address": "제주특별자치도 제주시 조천읍 선흘리 626-2",
+     "latitude": 33.4880209413391,
+     "longitude": 126.708001783873,
+     "telephone": "010-4238-1122",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 37,
+   "name_as_written": "바이닐제주",
+   "search_name": "바이닐제주",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1281164533",
+    "name": "바이닐 제주",
+    "category": "음식점 > 카페 > 테마카페",
+    "road_address": "제주특별자치도 제주시 한림읍 한림로 470",
+    "address": "제주특별자치도 제주시 한림읍 옹포리 643",
+    "latitude": 33.4013891471407,
+    "longitude": 126.251049282131,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1281164533",
+     "name": "바이닐 제주",
+     "category": "음식점 > 카페 > 테마카페",
+     "road_address": "제주특별자치도 제주시 한림읍 한림로 470",
+     "address": "제주특별자치도 제주시 한림읍 옹포리 643",
+     "latitude": 33.4013891471407,
+     "longitude": 126.251049282131,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "731534534",
+     "name": "064바이닐",
+     "category": "음식점 > 술집 > 칵테일바",
+     "road_address": "제주특별자치도 제주시 우정로4길 35",
+     "address": "제주특별자치도 제주시 외도일동 439-1",
+     "latitude": 33.491103338566,
+     "longitude": 126.427307891615,
+     "telephone": "010-7249-7778",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 38,
+   "name_as_written": "유콜잇러브",
+   "search_name": "유콜잇러브",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1133360730",
+    "name": "유콜잇러브",
+    "category": "음식점 > 카페",
+    "road_address": "제주특별자치도 제주시 월랑로8길 22",
+    "address": "제주특별자치도 제주시 노형동 1052-3",
+    "latitude": 33.4897103044258,
+    "longitude": 126.478122348874,
+    "telephone": "0507-1388-9262",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1133360730",
+     "name": "유콜잇러브",
+     "category": "음식점 > 카페",
+     "road_address": "제주특별자치도 제주시 월랑로8길 22",
+     "address": "제주특별자치도 제주시 노형동 1052-3",
+     "latitude": 33.4897103044258,
+     "longitude": 126.478122348874,
+     "telephone": "0507-1388-9262",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "27376562",
+     "name": "유콜잇러브펜션",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "경기 양평군 청운면 도원길 119",
+     "address": "경기 양평군 청운면 도원리 599-5",
+     "latitude": 37.5517869559664,
+     "longitude": 127.79755939269,
+     "telephone": "070-7757-2345",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 39,
+   "name_as_written": "20세기소년",
+   "search_name": "20세기소년",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "937762235",
+    "name": "20세기소년",
+    "category": "음식점 > 술집",
+    "road_address": "제주특별자치도 제주시 동광로1길 2",
+    "address": "제주특별자치도 제주시 이도일동 1258-10",
+    "latitude": 33.50139279024543,
+    "longitude": 126.5296027763398,
+    "telephone": "064-759-4451",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "937762235",
+     "name": "20세기소년",
+     "category": "음식점 > 술집",
+     "road_address": "제주특별자치도 제주시 동광로1길 2",
+     "address": "제주특별자치도 제주시 이도일동 1258-10",
+     "latitude": 33.50139279024543,
+     "longitude": 126.5296027763398,
+     "telephone": "064-759-4451",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 40,
+   "name_as_written": "내도음악상가",
+   "search_name": "내도음악상가",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1401334934",
+    "name": "내도음악상가",
+    "category": "음식점 > 술집 > 와인바",
+    "road_address": "제주특별자치도 제주시 테우해안로 106",
+    "address": "제주특별자치도 제주시 내도동 452-14",
+    "latitude": 33.49787555711603,
+    "longitude": 126.44563264281084,
+    "telephone": "0507-1338-9262",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1401334934",
+     "name": "내도음악상가",
+     "category": "음식점 > 술집 > 와인바",
+     "road_address": "제주특별자치도 제주시 테우해안로 106",
+     "address": "제주특별자치도 제주시 내도동 452-14",
+     "latitude": 33.49787555711603,
+     "longitude": 126.44563264281084,
+     "telephone": "0507-1338-9262",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 41,
+   "name_as_written": "언플러그",
+   "search_name": "언플러그",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "2100571271",
+    "name": "언플러그",
+    "category": "음식점 > 술집 > 와인바",
+    "road_address": "제주특별자치도 제주시 해안마을길 43",
+    "address": "제주특별자치도 제주시 해안동 2077-5",
+    "latitude": 33.45951538649307,
+    "longitude": 126.45412496140918,
+    "telephone": "010-2255-3212",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "2100571271",
+     "name": "언플러그",
+     "category": "음식점 > 술집 > 와인바",
+     "road_address": "제주특별자치도 제주시 해안마을길 43",
+     "address": "제주특별자치도 제주시 해안동 2077-5",
+     "latitude": 33.45951538649307,
+     "longitude": 126.45412496140918,
+     "telephone": "010-2255-3212",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "18283742",
+     "name": "언플러그",
+     "category": "가정,생활 > 유아 > 장난감,완구",
+     "road_address": "대전 중구 보문로291번길 12",
+     "address": "대전 중구 선화동 290-3",
+     "latitude": 36.3282551290515,
+     "longitude": 127.42001121019696,
+     "telephone": "042-254-0400",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "936984171",
+     "name": "언플러그 안국",
+     "category": "여행 > 숙박",
+     "road_address": "서울 종로구 율곡로10길 11",
+     "address": "서울 종로구 권농동 127-1",
+     "latitude": 37.5770160607236,
+     "longitude": 126.991215214824,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "15102915",
+     "name": "언플러그",
+     "category": "문화,예술 > 음악 > 악기판매점",
+     "road_address": "서울 양천구 목동중앙북로5길 33",
+     "address": "서울 양천구 목동 604-8",
+     "latitude": 37.5498097639924,
+     "longitude": 126.866189404758,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "2124605459",
+     "name": "언플러그",
+     "category": "가정,생활 > 패션 > 패션잡화점",
+     "road_address": "서울 성동구 연무장7길 7",
+     "address": "서울 성동구 성수동2가 316-60",
+     "latitude": 37.5433930407077,
+     "longitude": 127.054459301109,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1925902168",
+     "name": "언플러그 사운드테라피",
+     "category": "스포츠,레저 > 요가,필라테스 > 필라테스",
+     "road_address": "서울 강남구 강남대로78길 12",
+     "address": "서울 강남구 역삼동 831-24",
+     "latitude": 37.4948475342843,
+     "longitude": 127.030367000094,
+     "telephone": "02-553-2363",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1653646047",
+     "name": "언플러그 플리마켓 팝업 롯데몰수지점",
+     "category": "가정,생활 > 취미 > 취미용품점",
+     "road_address": "경기 용인시 수지구 성복2로 38",
+     "address": "경기 용인시 수지구 성복동 789",
+     "latitude": 37.31363373359095,
+     "longitude": 127.08116667914464,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1128963283",
+     "name": "SLB샐러드 언플러그PC점",
+     "category": "음식점 > 샐러드 > SLB샐러드",
+     "road_address": "충남 천안시 서북구 두정로 220",
+     "address": "충남 천안시 서북구 두정동 1322",
+     "latitude": 36.833273174504,
+     "longitude": 127.141423749342,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 42,
+   "name_as_written": "마틸다",
+   "search_name": "마틸다",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "26463066",
+     "name": "마틸다",
+     "category": "음식점 > 술집 > 칵테일바",
+     "road_address": "제주특별자치도 제주시 애월읍 고내1길 33",
+     "address": "제주특별자치도 제주시 애월읍 고내리 841",
+     "latitude": 33.46569614224088,
+     "longitude": 126.3342728419857,
+     "telephone": "064-799-3629",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "27301520",
+     "name": "마틸다",
+     "category": "음식점 > 양식",
+     "road_address": "서울 용산구 회나무로13가길 40",
+     "address": "서울 용산구 이태원동 249-15",
+     "latitude": 37.540863592239035,
+     "longitude": 126.99177729416564,
+     "telephone": "02-790-5714",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "243606687",
+     "name": "마틸다",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "대구 중구 동덕로 65",
+     "address": "대구 중구 대봉동 19-12",
+     "latitude": 35.86068205832695,
+     "longitude": 128.60368463708497,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "3982117",
+     "name": "마틸다",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "전남광주통합특별시 구례군 토지면 문수길 567",
+     "address": "전남광주통합특별시 구례군 토지면 문수리 92-4",
+     "latitude": 35.25307399439973,
+     "longitude": 127.53018762583048,
+     "telephone": "010-7134-8383",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "231695504",
+     "name": "마틸다",
+     "category": "가정,생활 > 패션 > 의류판매",
+     "road_address": "서울 강남구 강남대로 지하 396",
+     "address": "서울 강남구 역삼동 858",
+     "latitude": 37.49799358999362,
+     "longitude": 127.02775936633672,
+     "telephone": "02-538-0525",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "827283789",
+     "name": "마틸다",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "경기 용인시 수지구 문인로 76",
+     "address": "경기 용인시 수지구 풍덕천동 661-10",
+     "latitude": 37.3333097367825,
+     "longitude": 127.09433022876,
+     "telephone": "010-4221-0995",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1769963492",
+     "name": "스윗마틸다",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "세종특별자치시 보듬4로 9",
+     "address": "세종특별자치시 도담동 653",
+     "latitude": 36.514653926495626,
+     "longitude": 127.25942483992198,
+     "telephone": "044-867-4173",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "795513667",
+     "name": "마틸다",
+     "category": "가정,생활 > 미용",
+     "road_address": "경기 의정부시 장곡로 598",
+     "address": "경기 의정부시 신곡동 760-1",
+     "latitude": 37.7497600490345,
+     "longitude": 127.069294158146,
+     "telephone": "010-2669-4886",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 43,
+   "name_as_written": "월간레코드",
+   "search_name": "월간레코드",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "271695280",
+    "name": "월간레코드",
+    "category": "음식점 > 카페",
+    "road_address": "제주특별자치도 서귀포시 성산읍 일출로 230",
+    "address": "제주특별자치도 서귀포시 성산읍 성산리 399-46",
+    "latitude": 33.4599539426205,
+    "longitude": 126.930716096923,
+    "telephone": "0502-5551-9499",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "271695280",
+     "name": "월간레코드",
+     "category": "음식점 > 카페",
+     "road_address": "제주특별자치도 서귀포시 성산읍 일출로 230",
+     "address": "제주특별자치도 서귀포시 성산읍 성산리 399-46",
+     "latitude": 33.4599539426205,
+     "longitude": 126.930716096923,
+     "telephone": "0502-5551-9499",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 44,
+   "name_as_written": "리버브제주",
+   "search_name": "리버브제주",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1105323131",
+    "name": "리버브제주",
+    "category": "음식점 > 카페 > 테마카페",
+    "road_address": "제주특별자치도 제주시 한림읍 한림해안로 648",
+    "address": "제주특별자치도 제주시 한림읍 귀덕리 3189",
+    "latitude": 33.4421626817133,
+    "longitude": 126.281100020282,
+    "telephone": "064-796-3189",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1105323131",
+     "name": "리버브제주",
+     "category": "음식점 > 카페 > 테마카페",
+     "road_address": "제주특별자치도 제주시 한림읍 한림해안로 648",
+     "address": "제주특별자치도 제주시 한림읍 귀덕리 3189",
+     "latitude": 33.4421626817133,
+     "longitude": 126.281100020282,
+     "telephone": "064-796-3189",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "Dd76p66s0OV": [
+  {
+   "order": 0,
+   "name_as_written": "모찌상점",
+   "search_name": "모찌상점",
+   "address_raw": null,
+   "hint": "제주",
+   "phone": null,
+   "from": "caption",
+   "confidence": "medium",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1069136613",
+    "name": "모찌상점",
+    "category": "음식점 > 간식 > 떡,한과",
+    "road_address": "제주특별자치도 서귀포시 중정로73번길 16",
+    "address": "제주특별자치도 서귀포시 서귀동 271-28",
+    "latitude": 33.2495560776292,
+    "longitude": 126.56405650491,
+    "telephone": "0503-7154-9908",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1069136613",
+     "name": "모찌상점",
+     "category": "음식점 > 간식 > 떡,한과",
+     "road_address": "제주특별자치도 서귀포시 중정로73번길 16",
+     "address": "제주특별자치도 서귀포시 서귀동 271-28",
+     "latitude": 33.2495560776292,
+     "longitude": 126.56405650491,
+     "telephone": "0503-7154-9908",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "736671866",
+     "name": "모찌상점",
+     "category": "가정,생활 > 패션 > 패션잡화점",
+     "road_address": "전북특별자치도 군산시 중앙로 196",
+     "address": "전북특별자치도 군산시 중앙로1가 5-13",
+     "latitude": 35.9882782147344,
+     "longitude": 126.709645956152,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "2094893786",
+     "name": "조효상점",
+     "category": "음식점 > 카페",
+     "road_address": "서울 서초구 강남대로8길 39-15",
+     "address": "서울 서초구 양재동 332-1",
+     "latitude": 37.469290391314786,
+     "longitude": 127.04219455690371,
+     "telephone": "070-4047-4010",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "797094036",
+     "name": "이디야커피 대전둔산이편한세상점",
+     "category": "음식점 > 카페 > 커피전문점 > 이디야커피",
+     "road_address": "대전 서구 계룡로629번길 62",
+     "address": "대전 서구 탄방동 75-16",
+     "latitude": 36.341017642657974,
+     "longitude": 127.39461038341352,
+     "telephone": "042-523-8208",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "274631602",
+     "name": "백설상점",
+     "category": "음식점 > 간식 > 떡,한과",
+     "road_address": "경남 창원시 진해구 진해대로 752",
+     "address": "경남 창원시 진해구 석동 543-3",
+     "latitude": 35.1588175162782,
+     "longitude": 128.697423751888,
+     "telephone": "0502-5554-1623",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "2130924767",
+     "name": "이디야커피 울산천상점",
+     "category": "음식점 > 카페 > 커피전문점 > 이디야커피",
+     "road_address": "울산 울주군 범서읍 천상길 17",
+     "address": "울산 울주군 범서읍 천상리 317-1",
+     "latitude": 35.5617049719474,
+     "longitude": 129.229682958459,
+     "telephone": "052-245-4159",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "DeMJ2pHPALB": [
+  {
+   "order": 0,
+   "name_as_written": "모모쥬 동물원 제주신화월드점",
+   "search_name": "모모쥬 동물원 제주신화월드점",
+   "address_raw": "안덕면 서광리 산35-16",
+   "hint": "제주 안덕면 서광리 신화월드",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 33.3058830576944,
+     "lng": 126.312239462722
+    }
+   ],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [
+    "안덕면",
+    "서광리",
+    "신화월드"
+   ],
+   "picked": {
+    "kakao_place_id": "616836970",
+    "name": "모모쥬동물원",
+    "category": "여행 > 관광,명소 > 동물원",
+    "road_address": "제주특별자치도 서귀포시 안덕면 신화역사로304번길 98",
+    "address": "제주특별자치도 서귀포시 안덕면 서광리 산 35-16",
+    "latitude": 33.30506591604544,
+    "longitude": 126.31243217006045,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 93
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "616836970",
+     "name": "모모쥬동물원",
+     "category": "여행 > 관광,명소 > 동물원",
+     "road_address": "제주특별자치도 서귀포시 안덕면 신화역사로304번길 98",
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 산 35-16",
+     "latitude": 33.30506591604544,
+     "longitude": 126.31243217006045,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 93
+     }
+    }
+   ]
+  }
+ ],
+ "Deysx58h2tW": [
+  {
+   "order": 0,
+   "name_as_written": "한림수협 다목적어업인종합지원센터",
+   "search_name": "한림수협 다목적어업인종합지원센터",
+   "address_raw": null,
+   "hint": "제주 한림",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [
+    "한림"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "488274364",
+     "name": "한림수협 다목적어업인종합지원센터",
+     "category": "사회,공공기관 > 단체,협회 > 협동,소비조합 > 수산업협동조합중앙회",
+     "road_address": "제주특별자치도 제주시 한림읍 한림해안로 127",
+     "address": "제주특별자치도 제주시 한림읍 한림리 1328-53",
+     "latitude": 33.4147330768992,
+     "longitude": 126.260137408448,
+     "telephone": "064-795-0375",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "469084426",
+     "name": "한림수협 다목적어업인종합지원센터 사우나",
+     "category": "가정,생활 > 목욕탕,사우나",
+     "road_address": "제주특별자치도 제주시 한림읍 한림해안로 127",
+     "address": "제주특별자치도 제주시 한림읍 한림리 1328-53",
+     "latitude": 33.414773518033684,
+     "longitude": 126.26011556396304,
+     "telephone": "064-795-0600",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "DdSKt3DzXx2": [
+  {
+   "order": 0,
+   "name_as_written": "넉둥베기",
+   "search_name": "넉둥베기",
+   "address_raw": "제주 제주시 용담일동 306-23",
+   "hint": "제주시 용담일동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 33.5097707283328,
+     "lng": 126.512482513981
+    }
+   ],
+   "region_strong": [
+    "제주",
+    "제주시"
+   ],
+   "region_soft": [
+    "용담일동"
+   ],
+   "picked": {
+    "kakao_place_id": "1933923001",
+    "name": "넉둥베기 별관",
+    "category": "음식점 > 한식",
+    "road_address": null,
+    "address": "제주특별자치도 제주시 용담일동 306-23",
+    "latitude": 33.50969158274676,
+    "longitude": 126.51248607899478,
+    "telephone": "064-743-2585",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 9
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1933923001",
+     "name": "넉둥베기 별관",
+     "category": "음식점 > 한식",
+     "road_address": null,
+     "address": "제주특별자치도 제주시 용담일동 306-23",
+     "latitude": 33.50969158274676,
+     "longitude": 126.51248607899478,
+     "telephone": "064-743-2585",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 9
+     }
+    },
+    {
+     "kakao_place_id": "455216502",
+     "name": "넉둥베기고사리육개장",
+     "category": "음식점 > 한식",
+     "road_address": "제주특별자치도 제주시 서문로 9-1",
+     "address": "제주특별자치도 제주시 용담일동 306-5",
+     "latitude": 33.509770591028676,
+     "longitude": 126.51263093248274,
+     "telephone": "064-743-2585",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 14
+     }
+    }
+   ]
+  }
+ ],
+ "DgR8hwrPDsP": [
+  {
+   "order": 0,
+   "name_as_written": "博多名代 吉塚うなぎ屋",
+   "search_name": "吉塚うなぎ屋",
+   "address_raw": null,
+   "hint": "일본 후쿠오카",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "후쿠오카"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DgT2mEYSSvJ": [
+  {
+   "order": 0,
+   "name_as_written": "이태원사랑채",
+   "search_name": "이태원사랑채",
+   "address_raw": "서울 마포구 양화로6길 73 1층 102호, 103호",
+   "hint": "합정 서울 마포구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5486228696036,
+     "lng": 126.91831258774
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [
+    "합정"
+   ],
+   "picked": {
+    "kakao_place_id": "613873928",
+    "name": "이태원사랑채",
+    "category": "음식점 > 한식",
+    "road_address": "서울 마포구 양화로6길 73",
+    "address": "서교동 400-13",
+    "latitude": 37.54862476295792,
+    "longitude": 126.91831439628163,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "613873928",
+     "name": "이태원사랑채",
+     "category": "음식점 > 한식",
+     "road_address": "서울 마포구 양화로6길 73",
+     "address": "서교동 400-13",
+     "latitude": 37.54862476295792,
+     "longitude": 126.91831439628163,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "2077551047",
+     "name": "이태원사랑채",
+     "category": "음식점 > 한식",
+     "road_address": "서울 용산구 이태원로19길 6-10",
+     "address": "서울 용산구 이태원동 119-30",
+     "latitude": 37.5347440393506,
+     "longitude": 126.992395721783,
+     "telephone": "010-2043-7897",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 6712
+     }
+    }
+   ]
+  }
+ ],
+ "Df4MbFzs6BL": [
+  {
+   "order": 0,
+   "name_as_written": "수종사",
+   "search_name": "수종사",
+   "address_raw": "경기 남양주시 조안면 수종사길 186",
+   "hint": "남양주 조안면",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5712353880814,
+     "lng": 127.302252240336
+    },
+    {
+     "kind": "location_tag",
+     "lat": 37.571043271117,
+     "lng": 127.30238903644
+    }
+   ],
+   "region_strong": [
+    "경기",
+    "남양주시"
+   ],
+   "region_soft": [
+    "조안면",
+    "수종사길",
+    "남양주"
+   ],
+   "picked": {
+    "kakao_place_id": "8428120",
+    "name": "수종사",
+    "category": "문화,예술 > 종교 > 불교 > 절,사찰",
+    "road_address": "경기 남양주시 조안면 수종사길 186",
+    "address": "경기 남양주시 조안면 송촌리 1060",
+    "latitude": 37.5710504197847,
+    "longitude": 127.302285338611,
+    "telephone": "031-576-8411",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 21,
+     "location_tag": 9
+    }
+   },
+   "method": "caption_address_300",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "8428120",
+     "name": "수종사",
+     "category": "문화,예술 > 종교 > 불교 > 절,사찰",
+     "road_address": "경기 남양주시 조안면 수종사길 186",
+     "address": "경기 남양주시 조안면 송촌리 1060",
+     "latitude": 37.5710504197847,
+     "longitude": 127.302285338611,
+     "telephone": "031-576-8411",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 21,
+      "location_tag": 9
+     }
+    },
+    {
+     "kakao_place_id": "12651694",
+     "name": "수종사 오층석탑",
+     "category": "여행 > 관광,명소 > 문화유적 > 탑,비석",
+     "road_address": "경기 남양주시 조안면 수종사길 186",
+     "address": "경기 남양주시 조안면 송촌리 1060",
+     "latitude": 37.5711291263555,
+     "longitude": 127.302512050067,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 26,
+      "location_tag": 14
+     }
+    },
+    {
+     "kakao_place_id": "972831582",
+     "name": "수종사 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "경기 남양주시 조안면 수종사길 186",
+     "address": "경기 남양주시 조안면 송촌리 1060",
+     "latitude": 37.5687109230876,
+     "longitude": 127.301784626036,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 284,
+      "location_tag": 265
+     }
+    },
+    {
+     "kakao_place_id": "1928097933",
+     "name": "정선곤드레본가",
+     "category": "음식점 > 한식",
+     "road_address": "경기 남양주시 와부읍 고래산로86번길 29",
+     "address": "경기 남양주시 와부읍 월문리 56-5",
+     "latitude": 37.6082309488461,
+     "longitude": 127.279876900718,
+     "telephone": "0502-5553-7393",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 4562,
+      "location_tag": 4586
+     }
+    }
+   ]
+  }
+ ],
+ "DgTppEeS6JW": [
+  {
+   "order": 0,
+   "name_as_written": "히요리호텔",
+   "search_name": "히요리호텔",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 1,
+   "name_as_written": "오카이도 상점가",
+   "search_name": "오카이도 상점가",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 2,
+   "name_as_written": "미쓰코시 백화점",
+   "search_name": "미쓰코시 백화점",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "medium",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "16498799",
+     "name": "미쯔꼬시타운",
+     "category": "가정,생활 > 패션 > 의류판매",
+     "road_address": "서울 용산구 이태원로16길 6",
+     "address": "서울 용산구 이태원동 60-3",
+     "latitude": 37.5339627639932,
+     "longitude": 126.990876319026,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "에히메의 식탁 1970",
+   "search_name": "에히메의 식탁 1970",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 4,
+   "name_as_written": "마쓰야마 성",
+   "search_name": "마쓰야마 성",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 5,
+   "name_as_written": "모토야마",
+   "search_name": "모토야마",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 6,
+   "name_as_written": "후지 그랜드 쇼핑몰",
+   "search_name": "후지 그랜드 쇼핑몰",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 7,
+   "name_as_written": "도고온천",
+   "search_name": "도고온천",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "video",
+   "confidence": "medium",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "7837436",
+     "name": "도고온천역",
+     "category": "교통,수송 > 기차,철도 > 기차역",
+     "road_address": "충남 아산시 도고면 온천대로 304",
+     "address": "충남 아산시 도고면 시전리 364-2",
+     "latitude": 36.7495673979861,
+     "longitude": 126.889660739915,
+     "telephone": "1544-7788",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "8628616",
+     "name": "도고온천주유소",
+     "category": "교통,수송 > 자동차 > 주유,가스 > 주유소 > S-OIL",
+     "road_address": "충남 아산시 도고면 온천대로 342",
+     "address": "충남 아산시 도고면 시전리 346-4",
+     "latitude": 36.75165774754512,
+     "longitude": 126.89234082649895,
+     "telephone": "041-533-5189",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "27265804",
+     "name": "도고온천모두캠핑장",
+     "category": "여행 > 숙박 > 야영,캠핑장",
+     "road_address": "충남 아산시 도고면 도고온천로 207-20",
+     "address": "충남 아산시 도고면 신언리 8-5",
+     "latitude": 36.7660341696038,
+     "longitude": 126.880067657306,
+     "telephone": "010-2857-2040",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "22853540",
+     "name": "도고온천역 (폐역)",
+     "category": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+     "road_address": "충남 아산시 도고면 아산만로 199-7",
+     "address": "충남 아산시 도고면 신언리 142-1",
+     "latitude": 36.761132906213255,
+     "longitude": 126.86725853765208,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "8257470",
+     "name": "도고온천초등학교",
+     "category": "교육,학문 > 학교 > 초등학교",
+     "road_address": "충남 아산시 도고면 도고면로 73",
+     "address": "충남 아산시 도고면 신언리 60-1",
+     "latitude": 36.7577902698563,
+     "longitude": 126.876089150228,
+     "telephone": "041-542-0029",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "18756376",
+     "name": "도고온천유황돈정육점",
+     "category": "가정,생활 > 식품판매 > 정육점",
+     "road_address": "충남 아산시 도고면 도고면로147번길 3",
+     "address": "충남 아산시 도고면 기곡리 244-4",
+     "latitude": 36.76049970740027,
+     "longitude": 126.88207425601583,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "18517946",
+     "name": "의료법인 광덕의료재단 도고온천 요양병원",
+     "category": "의료,건강 > 병원 > 노인,요양병원",
+     "road_address": "충남 아산시 도고면 온천대로 697",
+     "address": "도고면 와산리 53-3",
+     "latitude": 36.765312927040696,
+     "longitude": 126.92325655418082,
+     "telephone": "041-542-8118",
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "10304978",
+     "name": "도고별장 스파피아",
+     "category": "여행 > 관광,명소 > 온천",
+     "road_address": "충남 아산시 도고면 도고면로 188",
+     "address": "충남 아산시 도고면 기곡리 288-1",
+     "latitude": 36.76341470799215,
+     "longitude": 126.88471408266263,
+     "telephone": "041-544-9560",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 8,
+   "name_as_written": "도고온천 상점가",
+   "search_name": "도고온천 상점가",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 9,
+   "name_as_written": "도고 밀크 치즈케이크",
+   "search_name": "도고 밀크 치즈케이크",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "video",
+   "confidence": "medium",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 10,
+   "name_as_written": "덴푸라고텐",
+   "search_name": "덴푸라고텐",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "109748881",
+     "name": "텐",
+     "category": "음식점 > 술집 > 일본식주점",
+     "road_address": "서울 동작구 상도로 3",
+     "address": "서울 동작구 대방동 399-7",
+     "latitude": 37.50009229011915,
+     "longitude": 126.92097627454866,
+     "telephone": "02-3152-0999",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1181274101",
+     "name": "텐",
+     "category": "음식점 > 술집",
+     "road_address": "서울 노원구 노해로83길 10-11",
+     "address": "서울 노원구 상계동 326-2",
+     "latitude": 37.65606296705483,
+     "longitude": 127.06488814011064,
+     "telephone": "010-4000-4963",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1317850720",
+     "name": "만텐",
+     "category": "음식점 > 술집 > 일본식주점",
+     "road_address": "강원특별자치도 춘천시 퇴계로93번길 18",
+     "address": "강원특별자치도 춘천시 퇴계동 396-30",
+     "latitude": 37.86334047840198,
+     "longitude": 127.73198948644507,
+     "telephone": "033-263-7282",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "546936896",
+     "name": "미사텐",
+     "category": "음식점 > 일식",
+     "road_address": "경기 하남시 미사강변동로84번길 29",
+     "address": "경기 하남시 망월동 1129-2",
+     "latitude": 37.5632525757668,
+     "longitude": 127.194725924407,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "645989298",
+     "name": "오사카텐",
+     "category": "음식점 > 술집 > 일본식주점",
+     "road_address": "경기 고양시 일산동구 백석로86번길 74-12",
+     "address": "경기 고양시 일산동구 백석동 1261-5",
+     "latitude": 37.645262771775,
+     "longitude": 126.78975323052,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1900050092",
+     "name": "텐뽀끼",
+     "category": "음식점 > 분식 > 떡볶이",
+     "road_address": "제주특별자치도 제주시 조천읍 평사길 24",
+     "address": "제주특별자치도 제주시 조천읍 함덕리 249-2",
+     "latitude": 33.5437089089977,
+     "longitude": 126.674341100859,
+     "telephone": "0503-7154-0474",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "822488717",
+     "name": "신바시만텐",
+     "category": "음식점 > 술집 > 일본식주점",
+     "road_address": "서울 강남구 선릉로93길 18",
+     "address": "서울 강남구 역삼동 697-11",
+     "latitude": 37.5052154096484,
+     "longitude": 127.046901526901,
+     "telephone": "02-552-2584",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1429986490",
+     "name": "텐비어",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "전북특별자치도 완주군 봉동읍 둔산2로 57",
+     "address": "전북특별자치도 완주군 봉동읍 둔산리 889-5",
+     "latitude": 35.9603874298464,
+     "longitude": 127.123102209192,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 11,
+   "name_as_written": "돈키호테",
+   "search_name": "돈키호테",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "low",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "532881986",
+     "name": "돈키호테",
+     "category": "가정,생활 > 패션 > 패션잡화점 > 안경,렌즈",
+     "road_address": "서울 중구 남대문시장길 25-8",
+     "address": "서울 중구 남대문로4가 3-3",
+     "latitude": 37.56036654001183,
+     "longitude": 126.97746004400635,
+     "telephone": "02-771-2823",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "29683452",
+     "name": "돈키호테",
+     "category": "음식점 > 양식 > 스페인음식",
+     "road_address": "전북특별자치도 군산시 구영6길 111-7",
+     "address": "전북특별자치도 군산시 영화동 18-63",
+     "latitude": 35.9887045915856,
+     "longitude": 126.710804336076,
+     "telephone": "010-3076-7467",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "183298674",
+     "name": "돈키호테",
+     "category": "음식점 > 양식",
+     "road_address": "서울 동작구 사당로 243-5",
+     "address": "서울 동작구 사당동 323-4",
+     "latitude": 37.483453740851,
+     "longitude": 126.974972003193,
+     "telephone": "070-4065-5988",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "26274110",
+     "name": "돈키호테",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "대전 동구 계족로 4",
+     "address": "대전 동구 효동 132-12",
+     "latitude": 36.3154521811159,
+     "longitude": 127.440762302859,
+     "telephone": "0502-5553-4732",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "170007203",
+     "name": "돈키호테",
+     "category": "서비스,산업 > 식품 > 식품가공,제조",
+     "road_address": "부산 강서구 경전철로 215",
+     "address": "부산 강서구 대저2동 1157-2",
+     "latitude": 35.1978684773125,
+     "longitude": 128.96336375797,
+     "telephone": "051-759-9280",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "541940104",
+     "name": "돈키호테",
+     "category": "가정,생활 > 유흥시설 > 유흥주점",
+     "road_address": "서울 종로구 수표로28길 5",
+     "address": "서울 종로구 낙원동 90",
+     "latitude": 37.5728983033875,
+     "longitude": 126.988723039793,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "341355614",
+     "name": "돈키호테",
+     "category": "가정,생활 > 패션 > 의류판매",
+     "road_address": "서울 마포구 어울마당로 51",
+     "address": "서울 마포구 서교동 403-6",
+     "latitude": 37.54965894542614,
+     "longitude": 126.92071801495457,
+     "telephone": "02-326-2317",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "21811680",
+     "name": "돈키호테",
+     "category": "음식점 > 일식 > 돈까스,우동",
+     "road_address": "전남광주통합특별시 북구 동문대로 70",
+     "address": "전남광주통합특별시 북구 두암동 700-23",
+     "latitude": 35.1703512850273,
+     "longitude": 126.922053671801,
+     "telephone": "062-261-7579",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 12,
+   "name_as_written": "빌트모어 커피",
+   "search_name": "빌트모어 커피",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 13,
+   "name_as_written": "오즈 성",
+   "search_name": "오즈 성",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마 근교 오즈",
+   "phone": null,
+   "from": "video",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마",
+    "근교",
+    "오즈"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1768213041",
+     "name": "오즈의성 어린이서점",
+     "category": "문화,예술 > 도서 > 서점",
+     "road_address": "서울 동작구 동작대로21길 36",
+     "address": "서울 동작구 사당동 1006-20",
+     "latitude": 37.48399074482546,
+     "longitude": 126.97968213214351,
+     "telephone": "010-4842-3570",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 14,
+   "name_as_written": "반센소",
+   "search_name": "반센소",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마 근교 오즈",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마",
+    "근교",
+    "오즈"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 15,
+   "name_as_written": "시모나다 역",
+   "search_name": "시모나다 역",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 16,
+   "name_as_written": "우나기 오구라",
+   "search_name": "우나기 오구라",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 17,
+   "name_as_written": "코메다 커피",
+   "search_name": "코메다 커피",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "low",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 18,
+   "name_as_written": "고이치",
+   "search_name": "고이치",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마",
+   "phone": null,
+   "from": "caption",
+   "confidence": "medium",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "12009254",
+     "name": "겐코 아주대점",
+     "category": "음식점 > 일식 > 일본식라면",
+     "road_address": "경기 수원시 팔달구 아주로47번길 12",
+     "address": "경기 수원시 팔달구 우만동 59",
+     "latitude": 37.2792296218474,
+     "longitude": 127.043028636315,
+     "telephone": "031-212-5297",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "Df9LKlSSd_8": [
+  {
+   "order": 0,
+   "name_as_written": "무한조개 의정부점",
+   "search_name": "무한조개 의정부점",
+   "address_raw": "경기 의정부시 용민로 192 2층 208호",
+   "hint": "의정부 민락동",
+   "phone": "0507-1312-9647",
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.7457689162711,
+     "lng": 127.093584122824
+    }
+   ],
+   "region_strong": [
+    "경기",
+    "의정부시"
+   ],
+   "region_soft": [
+    "용민로",
+    "의정부",
+    "민락동"
+   ],
+   "picked": {
+    "kakao_place_id": "1369822892",
+    "name": "무한조개 의정부점",
+    "category": "음식점 > 한식 > 해물,생선 > 조개",
+    "road_address": "경기 의정부시 용민로 192",
+    "address": "경기 의정부시 민락동 806-1",
+    "latitude": 37.7457212705734,
+    "longitude": 127.093678009725,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 10
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1369822892",
+     "name": "무한조개 의정부점",
+     "category": "음식점 > 한식 > 해물,생선 > 조개",
+     "road_address": "경기 의정부시 용민로 192",
+     "address": "경기 의정부시 민락동 806-1",
+     "latitude": 37.7457212705734,
+     "longitude": 127.093678009725,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 10
+     }
+    },
+    {
+     "kakao_place_id": "152553072",
+     "name": "249무한조개 강서점",
+     "category": "음식점 > 한식 > 해물,생선 > 조개",
+     "road_address": "서울 강서구 화곡로58길 19-9",
+     "address": "서울 강서구 화곡동 1115-1",
+     "latitude": 37.5533096805853,
+     "longitude": 126.852204384379,
+     "telephone": "070-7575-2490",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 30159
+     }
+    },
+    {
+     "kakao_place_id": "1795578059",
+     "name": "무한조개 부천점",
+     "category": "음식점 > 한식 > 해물,생선 > 조개",
+     "road_address": "경기 부천시 원미구 신흥로 277",
+     "address": "경기 부천시 원미구 중동 3-75",
+     "latitude": 37.5083947726748,
+     "longitude": 126.774614443288,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 38546
+     }
+    },
+    {
+     "kakao_place_id": "21573899",
+     "name": "무한조개구이따조",
+     "category": "음식점 > 한식 > 해물,생선 > 조개",
+     "road_address": "경기 부천시 원미구 부일로 382",
+     "address": "경기 부천시 원미구 중동 793",
+     "latitude": 37.4870803163439,
+     "longitude": 126.77258217795556,
+     "telephone": "032-663-9233",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 40334
+     }
+    },
+    {
+     "kakao_place_id": "266931125",
+     "name": "바다언니무한조개구이",
+     "category": "음식점 > 한식 > 해물,생선 > 조개",
+     "road_address": "인천 남동구 문화서로18번길 37",
+     "address": "인천 남동구 구월동 1371-9",
+     "latitude": 37.4468404575105,
+     "longitude": 126.698184619337,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 48150
+     }
+    },
+    {
+     "kakao_place_id": "418496513",
+     "name": "무한조개 북수원점",
+     "category": "음식점 > 한식 > 해물,생선 > 조개",
+     "road_address": "경기 수원시 장안구 파장로 1",
+     "address": "경기 수원시 장안구 송죽동 258-3",
+     "latitude": 37.30345914545986,
+     "longitude": 126.9999232996385,
+     "telephone": "010-5282-5883",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 49871
+     }
+    },
+    {
+     "kakao_place_id": "110293620",
+     "name": "수원무한조개무한리필 서수원점",
+     "category": "음식점 > 한식 > 해물,생선 > 조개",
+     "road_address": "경기 수원시 권선구 서수원로 531",
+     "address": "경기 수원시 권선구 금곡동 1129",
+     "latitude": 37.2730769337778,
+     "longitude": 126.958414674072,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 53896
+     }
+    },
+    {
+     "kakao_place_id": "1937193514",
+     "name": "무한조개 오산점",
+     "category": "음식점 > 한식 > 해물,생선 > 조개",
+     "road_address": "경기 오산시 운천로 3",
+     "address": "경기 오산시 원동 299-1",
+     "latitude": 37.143013346021,
+     "longitude": 127.074073078507,
+     "telephone": "010-7630-8192",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 67045
+     }
+    }
+   ]
+  }
+ ],
+ "Df_VGdZTR2m": [
+  {
+   "order": 0,
+   "name_as_written": "내고향강원도",
+   "search_name": "내고향강원도",
+   "address_raw": "인천 제물포구 연안부두로75번길 27-2",
+   "hint": "인천 제물포구, 인천 중구 연안부두",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.4523090497973,
+     "lng": 126.600947606807
+    }
+   ],
+   "region_strong": [
+    "인천",
+    "제물포구",
+    "중구"
+   ],
+   "region_soft": [
+    "연안부두"
+   ],
+   "picked": {
+    "kakao_place_id": "11597189",
+    "name": "내고향강원도",
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "road_address": "인천 제물포구 연안부두로75번길 34",
+    "address": "인천 제물포구 항동7가 58-42",
+    "latitude": 37.45158339061045,
+    "longitude": 126.60175263207255,
+    "telephone": "032-883-4547",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 108
+    }
+   },
+   "method": "caption_address_300",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "11597189",
+     "name": "내고향강원도",
+     "category": "음식점 > 한식 > 해물,생선 > 회",
+     "road_address": "인천 제물포구 연안부두로75번길 34",
+     "address": "인천 제물포구 항동7가 58-42",
+     "latitude": 37.45158339061045,
+     "longitude": 126.60175263207255,
+     "telephone": "032-883-4547",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 108
+     }
+    },
+    {
+     "kakao_place_id": "10185701",
+     "name": "내고향강원도",
+     "category": "음식점 > 한식",
+     "road_address": "대전 서구 문정로170번길 39",
+     "address": "대전 서구 둔산동 1969",
+     "latitude": 36.349583556981145,
+     "longitude": 127.39806920172911,
+     "telephone": "042-489-3484",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 141628
+     }
+    },
+    {
+     "kakao_place_id": "1622024036",
+     "name": "내고향풍천장어",
+     "category": "음식점 > 한식 > 해물,생선 > 장어",
+     "road_address": "강원특별자치도 춘천시 남면 소주고개로 111",
+     "address": "강원특별자치도 춘천시 남면 후동리 470",
+     "latitude": 37.747453690457625,
+     "longitude": 127.62026533865892,
+     "telephone": "033-262-9224",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 95609
+     }
+    },
+    {
+     "kakao_place_id": "15407886",
+     "name": "내고향막국수",
+     "category": "음식점 > 한식 > 국수",
+     "road_address": "강원특별자치도 홍천군 남면 양덕원로 53-1",
+     "address": "강원특별자치도 홍천군 남면 양덕원리 142-28",
+     "latitude": 37.613961032204,
+     "longitude": 127.768245532146,
+     "telephone": "033-432-9088",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 104487
+     }
+    },
+    {
+     "kakao_place_id": "982400953",
+     "name": "내고향왕산뼈다귀",
+     "category": "음식점 > 한식 > 감자탕",
+     "road_address": "강원특별자치도 춘천시 옛경춘로 777",
+     "address": "강원특별자치도 춘천시 삼천동 43-3",
+     "latitude": 37.8667164678512,
+     "longitude": 127.706592426254,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 107684
+     }
+    },
+    {
+     "kakao_place_id": "371427002",
+     "name": "내고향쌀국수",
+     "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+     "road_address": "강원특별자치도 원주시 문막읍 원문로 1660",
+     "address": "강원특별자치도 원주시 문막읍 건등리 1488",
+     "latitude": 37.31735594645271,
+     "longitude": 127.82860792975433,
+     "telephone": "010-8569-5240",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 109499
+     }
+    },
+    {
+     "kakao_place_id": "27170038",
+     "name": "내고향한식부페",
+     "category": "음식점 > 뷔페 > 한식뷔페",
+     "road_address": "강원특별자치도 춘천시 약사고개길 13",
+     "address": "강원특별자치도 춘천시 죽림동 32",
+     "latitude": 37.87751272012757,
+     "longitude": 127.72578169446926,
+     "telephone": "033-252-5268",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 109718
+     }
+    },
+    {
+     "kakao_place_id": "15317510",
+     "name": "내고향손두부",
+     "category": "음식점 > 한식 > 두부전문점",
+     "road_address": "강원특별자치도 홍천군 북방면 홍천로 100-1",
+     "address": "강원특별자치도 홍천군 북방면 하화계리 산 39-12",
+     "latitude": 37.6952397252872,
+     "longitude": 127.857970842663,
+     "telephone": "033-434-5191",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 114026
+     }
+    }
+   ]
+  }
+ ],
+ "DgT6_VnOYHl": [
+  {
+   "order": 0,
+   "name_as_written": "Sento",
+   "search_name": "Sento",
+   "address_raw": null,
+   "hint": "일산",
+   "phone": null,
+   "from": "video",
+   "confidence": "medium",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일산"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1895038169",
+     "name": "센토 로스터스",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "경기 성남시 분당구 벌말로49번길 12",
+     "address": "경기 성남시 분당구 야탑동 283-8",
+     "latitude": 37.412626676708,
+     "longitude": 127.137010276192,
+     "telephone": "0503-7154-3248",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "18755005",
+     "name": "센토이발",
+     "category": "가정,생활 > 이발소",
+     "road_address": "경기 고양시 일산동구 풍산로 27",
+     "address": "경기 고양시 일산동구 풍동 1152-5",
+     "latitude": 37.67085623784044,
+     "longitude": 126.78786180797186,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "19111415",
+     "name": "센토",
+     "category": "가정,생활 > 패션 > 패션잡화점",
+     "road_address": "경남 거창군 거창읍 중앙로 143",
+     "address": "경남 거창군 거창읍 중앙리 133-5",
+     "latitude": 35.6874348857654,
+     "longitude": 127.913731482515,
+     "telephone": "055-943-3951",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1862082921",
+     "name": "센토빌",
+     "category": "부동산 > 주거시설 > 빌라,주택",
+     "road_address": "부산 남구 유엔평화로70번길 32",
+     "address": "부산 남구 대연동 966-6",
+     "latitude": 35.127664165450675,
+     "longitude": 129.09208556633425,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "70218007",
+     "name": "벨라센토",
+     "category": "가정,생활 > 미용 > 화장품",
+     "road_address": "경기 화성시 동탄구 동탄대로 637",
+     "address": "경기 화성시 동탄구 영천동 산 852-2",
+     "latitude": 37.2107605289505,
+     "longitude": 127.098240978318,
+     "telephone": "070-4680-3080",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1454024183",
+     "name": "센토바디케어",
+     "category": "가정,생활 > 미용 > 체형관리",
+     "road_address": "경기 고양시 일산동구 풍산로 27",
+     "address": "경기 고양시 일산동구 풍동 1152-5",
+     "latitude": 37.6708544318156,
+     "longitude": 126.787859546149,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "9042720",
+     "name": "센토인터내셔날",
+     "category": "교통,수송",
+     "road_address": "경기 고양시 일산동구 호수로 672",
+     "address": "경기 고양시 일산동구 장항동 750-1",
+     "latitude": 37.6614646722074,
+     "longitude": 126.765162824302,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "12841670",
+     "name": "센토인터내셔날",
+     "category": "교통,수송 > 운송",
+     "road_address": "서울 강서구 양천로 400-12",
+     "address": "서울 강서구 등촌동 849",
+     "latitude": 37.56532883439677,
+     "longitude": 126.84575834327252,
+     "telephone": "02-784-4001",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "DaM2b13yjiT": [
+  {
+   "order": 0,
+   "name_as_written": "백양숯불갈비이수점",
+   "search_name": "백양숯불갈비 이수점",
+   "address_raw": "서울 동작구 동작대로27다길 12 1층",
+   "hint": "이수역 서울 동작구",
+   "phone": "070-4133-0704",
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.4870242823014,
+     "lng": 126.98034865008
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "동작구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "1616871993",
+    "name": "백양숯불갈비 이수점",
+    "category": "음식점 > 한식 > 육류,고기 > 갈비",
+    "road_address": "서울 동작구 동작대로27다길 12",
+    "address": "서울 동작구 사당동 140-22",
+    "latitude": 37.48702455256618,
+    "longitude": 126.9803484238691,
+    "telephone": "070-4133-0704",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1616871993",
+     "name": "백양숯불갈비 이수점",
+     "category": "음식점 > 한식 > 육류,고기 > 갈비",
+     "road_address": "서울 동작구 동작대로27다길 12",
+     "address": "서울 동작구 사당동 140-22",
+     "latitude": 37.48702455256618,
+     "longitude": 126.9803484238691,
+     "telephone": "070-4133-0704",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "657391661",
+     "name": "백양숯불갈비 강서구청점",
+     "category": "음식점 > 한식 > 육류,고기 > 갈비 > 백양숯불갈비",
+     "road_address": "서울 강서구 화곡로60길 32",
+     "address": "서울 강서구 화곡동 1115-15",
+     "latitude": 37.5532258970715,
+     "longitude": 126.852933364005,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 13434
+     }
+    },
+    {
+     "kakao_place_id": "1990636254",
+     "name": "백양숯불갈비 들안길점",
+     "category": "음식점 > 한식 > 육류,고기 > 갈비 > 백양숯불갈비",
+     "road_address": "대구 수성구 들안로2길 10",
+     "address": "대구 수성구 두산동 171-1",
+     "latitude": 35.8313510093192,
+     "longitude": 128.617509829453,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 234980
+     }
+    },
+    {
+     "kakao_place_id": "162838486",
+     "name": "백양숯불갈비 울산성남점",
+     "category": "음식점 > 한식 > 육류,고기 > 갈비 > 백양숯불갈비",
+     "road_address": "울산 중구 동헌앞길 1",
+     "address": "울산 중구 성남동 94-12",
+     "latitude": 35.5551937580622,
+     "longitude": 129.320186682374,
+     "telephone": "052-248-8447",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 299747
+     }
+    },
+    {
+     "kakao_place_id": "9798258",
+     "name": "백양숯불갈비 울산삼산점",
+     "category": "음식점 > 한식 > 육류,고기 > 갈비 > 백양숯불갈비",
+     "road_address": "울산 남구 삼산중로 26",
+     "address": "울산 남구 달동 1299-3",
+     "latitude": 35.53596206366133,
+     "longitude": 129.3365781501006,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 302319
+     }
+    },
+    {
+     "kakao_place_id": "323201435",
+     "name": "백양숯불갈비 김해어방점",
+     "category": "음식점 > 한식 > 육류,고기 > 갈비 > 백양숯불갈비",
+     "road_address": "경남 김해시 인제로 139",
+     "address": "경남 김해시 어방동 400-1",
+     "latitude": 35.2409889291307,
+     "longitude": 128.90374414136,
+     "telephone": "010-2359-7439",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 303355
+     }
+    },
+    {
+     "kakao_place_id": "495508686",
+     "name": "백양숯불갈비 덕천점",
+     "category": "음식점 > 한식 > 육류,고기 > 갈비",
+     "road_address": "부산 북구 덕천1길 33-1",
+     "address": "부산 북구 덕천동 401-22",
+     "latitude": 35.2101674935942,
+     "longitude": 129.007326164264,
+     "telephone": "010-8075-3455",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 311512
+     }
+    },
+    {
+     "kakao_place_id": "1282582414",
+     "name": "백양숯불갈비",
+     "category": "음식점 > 한식 > 육류,고기 > 갈비 > 백양숯불갈비",
+     "road_address": "부산 금정구 부산대학로50번길 8",
+     "address": "부산 금정구 장전동 417-34",
+     "latitude": 35.2316212769376,
+     "longitude": 129.086130561421,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 313750
+     }
+    }
+   ]
+  }
+ ],
+ "DfNBl9rOMEm": [
+  {
+   "order": 0,
+   "name_as_written": "유지커피웍스",
+   "search_name": "유지커피웍스",
+   "address_raw": null,
+   "hint": "제주 제주시",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주",
+    "제주시"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "224146839",
+    "name": "유지커피웍스",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "제주특별자치도 제주시 오남로 297",
+    "address": "제주특별자치도 제주시 오라이동 48-5",
+    "latitude": 33.4698652330534,
+    "longitude": 126.514712291599,
+    "telephone": "064-901-3999",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "224146839",
+     "name": "유지커피웍스",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "제주특별자치도 제주시 오남로 297",
+     "address": "제주특별자치도 제주시 오라이동 48-5",
+     "latitude": 33.4698652330534,
+     "longitude": 126.514712291599,
+     "telephone": "064-901-3999",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "본태박물관",
+   "search_name": "본태박물관",
+   "address_raw": null,
+   "hint": "제주 안덕면",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [
+    "안덕면"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "18539729",
+     "name": "본태박물관",
+     "category": "문화,예술 > 문화시설 > 박물관",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 69",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 380",
+     "latitude": 33.30377089594179,
+     "longitude": 126.39247966305703,
+     "telephone": "064-792-8108",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1065621603",
+     "name": "본태박물관 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 69",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 380",
+     "latitude": 33.3039513278448,
+     "longitude": 126.392502033991,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1489297407",
+     "name": "본태박물관 뮤지엄샵",
+     "category": "가정,생활 > 생활용품점",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 69",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 380",
+     "latitude": 33.3039380140673,
+     "longitude": 126.392545075366,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1689661754",
+     "name": "본태박물관 테라스바",
+     "category": "음식점 > 카페",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 69",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 380",
+     "latitude": 33.3039597359402,
+     "longitude": 126.392562104403,
+     "telephone": "064-792-8108",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "61583081",
+     "name": "본태박물관 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 69",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 380",
+     "latitude": 33.3039173305922,
+     "longitude": 126.392002986953,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "583365863",
+     "name": "SK핀크스(본태박물관) 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로 863",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 산 62-3",
+     "latitude": 33.30321259647301,
+     "longitude": 126.39151718812026,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "832285258",
+     "name": "본태박물관 2 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 69",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 380",
+     "latitude": 33.3039552595206,
+     "longitude": 126.392568577798,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "방주교회",
+   "search_name": "방주교회",
+   "address_raw": null,
+   "hint": "제주 안덕면",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [
+    "안덕면"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "27004813",
+     "name": "방주교회",
+     "category": "문화,예술 > 종교 > 기독교 > 교회",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 113",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 427",
+     "latitude": 33.305048981119,
+     "longitude": 126.387439255121,
+     "telephone": "064-794-0611",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "10397878",
+     "name": "방주교회",
+     "category": "문화,예술 > 종교 > 기독교 > 교회",
+     "road_address": "서울 서초구 방배천로24길 8",
+     "address": "서울 서초구 방배동 425-2",
+     "latitude": 37.48455000647121,
+     "longitude": 126.9837998563609,
+     "telephone": "02-586-9191",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "10394958",
+     "name": "방주교회",
+     "category": "문화,예술 > 종교 > 기독교 > 교회",
+     "road_address": "서울 마포구 마포대로 173-16",
+     "address": "서울 마포구 아현동 773",
+     "latitude": 37.5510512388892,
+     "longitude": 126.953271202851,
+     "telephone": "02-362-7716",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1407913203",
+     "name": "방주교회",
+     "category": "문화,예술 > 종교 > 기독교 > 교회",
+     "road_address": null,
+     "address": "경기 안산시 단원구 대부남동 1369-39",
+     "latitude": 37.229143551992635,
+     "longitude": 126.56726127956274,
+     "telephone": "032-885-1004",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "11476607",
+     "name": "방주교회",
+     "category": "문화,예술 > 종교 > 기독교 > 교회",
+     "road_address": "경기 남양주시 화도읍 마치로 330",
+     "address": "경기 남양주시 화도읍 묵현리 372-56",
+     "latitude": 37.6555490395992,
+     "longitude": 127.283167445089,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1681936211",
+     "name": "방주교회",
+     "category": "문화,예술 > 종교 > 기독교 > 교회",
+     "road_address": "전남광주통합특별시 서구 화정로293번길 29-1",
+     "address": "전남광주통합특별시 서구 농성동 647-5",
+     "latitude": 35.1517839799503,
+     "longitude": 126.886434593909,
+     "telephone": "062-373-0191",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "7888003",
+     "name": "방주교회",
+     "category": "문화,예술 > 종교 > 기독교 > 교회",
+     "road_address": "경기 의왕시 한직골길 46",
+     "address": "경기 의왕시 청계동 996-9",
+     "latitude": 37.3891200306856,
+     "longitude": 126.999950313943,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "10410296",
+     "name": "방주교회",
+     "category": "문화,예술 > 종교 > 기독교 > 교회",
+     "road_address": "경남 김해시 한림면 금곡로81번길 4",
+     "address": "경남 김해시 한림면 장방리 2063",
+     "latitude": 35.33485258738365,
+     "longitude": 128.8060960659099,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "수풍석미술관",
+   "search_name": "수풍석미술관",
+   "address_raw": null,
+   "hint": "제주 안덕면",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [
+    "안덕면"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "27037109",
+     "name": "수풍석뮤지엄",
+     "category": "문화,예술 > 문화시설 > 박물관",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 79",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 791",
+     "latitude": 33.301083784777056,
+     "longitude": 126.39168014026598,
+     "telephone": "010-7145-2366",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "27082388",
+     "name": "수풍석박물관 수뮤지엄",
+     "category": "문화,예술 > 문화시설 > 미술관",
+     "road_address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 79",
+     "address": "제주특별자치도 서귀포시 안덕면 상천리 791",
+     "latitude": 33.301428657017915,
+     "longitude": 126.38810019213486,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "name_as_written": "제주도립 김창열미술관",
+   "search_name": "제주도립 김창열미술관",
+   "address_raw": null,
+   "hint": "제주 한림읍",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [
+    "한림읍"
+   ],
+   "picked": {
+    "kakao_place_id": "27400232",
+    "name": "제주도립김창열미술관",
+    "category": "문화,예술 > 문화시설 > 미술관",
+    "road_address": "제주특별자치도 제주시 한림읍 용금로 883-5",
+    "address": "제주특별자치도 제주시 한림읍 월림리 115-23",
+    "latitude": 33.339076850787045,
+    "longitude": 126.26866200776473,
+    "telephone": "064-710-4150",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "27400232",
+     "name": "제주도립김창열미술관",
+     "category": "문화,예술 > 문화시설 > 미술관",
+     "road_address": "제주특별자치도 제주시 한림읍 용금로 883-5",
+     "address": "제주특별자치도 제주시 한림읍 월림리 115-23",
+     "latitude": 33.339076850787045,
+     "longitude": 126.26866200776473,
+     "telephone": "064-710-4150",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "name_as_written": "유동룡미술관",
+   "search_name": "유동룡미술관",
+   "address_raw": null,
+   "hint": "제주 한림읍",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [
+    "한림읍"
+   ],
+   "picked": {
+    "kakao_place_id": "268167132",
+    "name": "유동룡미술관",
+    "category": "문화,예술 > 문화시설 > 미술관",
+    "road_address": "제주특별자치도 제주시 한림읍 용금로 906-10",
+    "address": "제주특별자치도 제주시 한림읍 월림리 115-161",
+    "latitude": 33.3406221246391,
+    "longitude": 126.270797423461,
+    "telephone": "0507-1385-2678",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "268167132",
+     "name": "유동룡미술관",
+     "category": "문화,예술 > 문화시설 > 미술관",
+     "road_address": "제주특별자치도 제주시 한림읍 용금로 906-10",
+     "address": "제주특별자치도 제주시 한림읍 월림리 115-161",
+     "latitude": 33.3406221246391,
+     "longitude": 126.270797423461,
+     "telephone": "0507-1385-2678",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "720442957",
+     "name": "저지돌담민박",
+     "category": "여행 > 숙박 > 민박",
+     "road_address": "제주특별자치도 제주시 한경면 저지12길 8-1",
+     "address": "제주특별자치도 제주시 한경면 저지리 532-12",
+     "latitude": 33.340904590378216,
+     "longitude": 126.25805542636414,
+     "telephone": "010-8569-8873",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "576024355",
+     "name": "이타미준건축문화재단",
+     "category": "사회,공공기관 > 단체,협회",
+     "road_address": "제주특별자치도 제주시 한림읍 용금로 906-10",
+     "address": "제주특별자치도 제주시 한림읍 월림리 115-161",
+     "latitude": 33.3405887103675,
+     "longitude": 126.270788034453,
+     "telephone": "02-597-0100",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 6,
+   "name_as_written": "오설록 티뮤지엄",
+   "search_name": "오설록 티뮤지엄",
+   "address_raw": null,
+   "hint": "제주 안덕면",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [
+    "안덕면"
+   ],
+   "picked": {
+    "kakao_place_id": "18098039",
+    "name": "오설록티뮤지엄 주차장",
+    "category": "교통,수송 > 교통시설 > 주차장",
+    "road_address": null,
+    "address": "제주특별자치도 서귀포시 안덕면 서광리 1224",
+    "latitude": 33.30507922404204,
+    "longitude": 126.28947565854715,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "web:region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "11332661",
+     "name": "오설록 티뮤지엄",
+     "category": "음식점 > 카페 > 오설록 티하우스",
+     "road_address": "제주특별자치도 서귀포시 안덕면 신화역사로 15",
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 1235-1",
+     "latitude": 33.30591960370196,
+     "longitude": 126.28949031798007,
+     "telephone": "064-794-5312",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1787225538",
+     "name": "오설록티뮤지엄 주차장2",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 1224-55",
+     "latitude": 33.30475615742165,
+     "longitude": 126.2894245921259,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "27376609",
+     "name": "오설록티뮤지엄 티스톤",
+     "category": "교육,학문 > 교육단체 > 체험학습장",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 1235-1",
+     "latitude": 33.30618015069173,
+     "longitude": 126.28980281233274,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "18094511",
+     "name": "오설록티뮤지엄 출입구2",
+     "category": "교통,수송 > 입출구",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 1224-31",
+     "latitude": 33.3051435717311,
+     "longitude": 126.289376353311,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "18095469",
+     "name": "오설록티뮤지엄 출입구3",
+     "category": "교통,수송 > 입출구",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 1241-7",
+     "latitude": 33.3057724346292,
+     "longitude": 126.290874488997,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "773670595",
+     "name": "오설록티뮤지엄 주차장 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 2489-45",
+     "latitude": 33.304522943160585,
+     "longitude": 126.28805963180771,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "2039055886",
+     "name": "오설록티뮤지엄 주차장 2 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 2489-45",
+     "latitude": 33.304431297445,
+     "longitude": 126.288115136402,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "18098039",
+     "name": "오설록티뮤지엄 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 안덕면 서광리 1224",
+     "latitude": 33.30507922404204,
+     "longitude": 126.28947565854715,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 7,
+   "name_as_written": "유민 아르누보 뮤지엄",
+   "search_name": "유민 아르누보 뮤지엄",
+   "address_raw": null,
+   "hint": "제주 성산읍",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [
+    "성산읍"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "17580245",
+     "name": "유민 아르누보 뮤지엄",
+     "category": "문화,예술 > 문화시설 > 미술관",
+     "road_address": "제주특별자치도 서귀포시 성산읍 섭지코지로 107",
+     "address": "제주특별자치도 서귀포시 성산읍 고성리 21",
+     "latitude": 33.4291971800154,
+     "longitude": 126.932230895342,
+     "telephone": "064-731-7791",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1639916804",
+     "name": "휘닉스제주 유민아르누보뮤지엄",
+     "category": "문화,예술 > 문화시설 > 미술관",
+     "road_address": null,
+     "address": "제주특별자치도 서귀포시 성산읍 고성리 21",
+     "latitude": 33.4291710326191,
+     "longitude": 126.932229840372,
+     "telephone": "064-731-7791",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 8,
+   "name_as_written": "글라스하우스",
+   "search_name": "글라스하우스",
+   "address_raw": null,
+   "hint": "제주 성산읍",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "제주"
+   ],
+   "region_soft": [
+    "성산읍"
+   ],
+   "picked": {
+    "kakao_place_id": "17581830",
+    "name": "휘닉스아일랜드 글라스하우스",
+    "category": "여행 > 관광,명소 > 테마파크 > 테마파크시설",
+    "road_address": null,
+    "address": "제주특별자치도 서귀포시 성산읍 고성리 46",
+    "latitude": 33.4291691830636,
+    "longitude": 126.933813743835,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "822466099",
+     "name": "글라스하우스",
+     "category": "음식점 > 카페",
+     "road_address": "강원특별자치도 고성군 토성면 천진해변길 43",
+     "address": "강원특별자치도 고성군 토성면 천진리 111",
+     "latitude": 38.260522318987555,
+     "longitude": 128.55995241138274,
+     "telephone": "033-637-0406",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "26099396",
+     "name": "글라스하우스",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "경기 부천시 오정구 원종로36번길 26",
+     "address": "경기 부천시 오정구 원종동 222-22",
+     "latitude": 37.522871992458796,
+     "longitude": 126.8038541618997,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "747475236",
+     "name": "글라스하우스",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "제주특별자치도 서귀포시 대정읍 가파로 155",
+     "address": "제주특별자치도 서귀포시 대정읍 가파리 1-1",
+     "latitude": 33.170249739585,
+     "longitude": 126.277839808086,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "27532932",
+     "name": "글라스하우스",
+     "category": "가정,생활 > 패션 > 패션잡화점 > 안경,렌즈",
+     "road_address": "전남광주통합특별시 광산구 수등로258번길 2",
+     "address": "전남광주통합특별시 광산구 신가동 1015-6",
+     "latitude": 35.18482792330253,
+     "longitude": 126.8368676125331,
+     "telephone": "062-952-4551",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1420161922",
+     "name": "글라스하우스",
+     "category": "가정,생활 > 패션 > 패션잡화점 > 안경,렌즈",
+     "road_address": "경기 수원시 권선구 금곡로102번길 20",
+     "address": "경기 수원시 권선구 금곡동 1082-1",
+     "latitude": 37.2733399545388,
+     "longitude": 126.941214564573,
+     "telephone": "031-291-9566",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1553030991",
+     "name": "글라스하우스",
+     "category": "문화,예술 > 문화시설",
+     "road_address": "서울 양천구 목동동로 257",
+     "address": "서울 양천구 목동 916",
+     "latitude": 37.5266503573845,
+     "longitude": 126.875137489506,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "16707582",
+     "name": "글라스하우스",
+     "category": "가정,생활 > 패션 > 패션잡화점",
+     "road_address": "서울 구로구 새말로 102",
+     "address": "서울 구로구 구로동 26",
+     "latitude": 37.505513547619,
+     "longitude": 126.891367185843,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "269259518",
+     "name": "글라스하우스",
+     "category": "가정,생활 > 패션 > 패션잡화점 > 안경,렌즈",
+     "road_address": "전북특별자치도 전주시 덕진구 천마산로 44",
+     "address": "전북특별자치도 전주시 덕진구 송천동2가 186-23",
+     "latitude": 35.86376886642128,
+     "longitude": 127.12614023141248,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "DgSX-MnT8pq": [
+  {
+   "order": 0,
+   "name_as_written": "마포365천문대",
+   "search_name": "마포365천문대",
+   "address_raw": "서울시 마포구 토정로 98",
+   "hint": "서울 마포구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5443419889037,
+     "lng": 126.921824772209
+    }
+   ],
+   "region_strong": [
+    "서울시",
+    "마포구",
+    "서울"
+   ],
+   "region_soft": [
+    "토정로"
+   ],
+   "picked": {
+    "kakao_place_id": "1105630173",
+    "name": "마포365천문대",
+    "category": "여행 > 관광,명소 > 천문대",
+    "road_address": "서울 마포구 토정로 98",
+    "address": "서울 마포구 당인동 1-30",
+    "latitude": 37.5443383818383,
+    "longitude": 126.921820136558,
+    "telephone": "070-4352-4587",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 1
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1105630173",
+     "name": "마포365천문대",
+     "category": "여행 > 관광,명소 > 천문대",
+     "road_address": "서울 마포구 토정로 98",
+     "address": "서울 마포구 당인동 1-30",
+     "latitude": 37.5443383818383,
+     "longitude": 126.921820136558,
+     "telephone": "070-4352-4587",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 1
+     }
+    }
+   ]
+  }
+ ],
+ "Dfs4-UOSwys": [
+  {
+   "order": 0,
+   "name_as_written": "카페야원",
+   "search_name": "카페야원",
+   "address_raw": "제주시 조천읍 번영로 1218",
+   "hint": "제주 조천읍 대흘리",
+   "phone": "0507-1415-1733",
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 33.4695081134668,
+     "lng": 126.664926972843
+    }
+   ],
+   "region_strong": [
+    "제주시",
+    "제주"
+   ],
+   "region_soft": [
+    "조천읍",
+    "번영로",
+    "대흘리"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1763490902",
+     "name": "원카페",
+     "category": "음식점 > 카페",
+     "road_address": "제주특별자치도 제주시 첨단로3길 10",
+     "address": "제주특별자치도 제주시 영평동 2169-2",
+     "latitude": 33.4546577846503,
+     "longitude": 126.572457312607,
+     "telephone": "064-726-0110",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 8735
+     }
+    },
+    {
+     "kakao_place_id": "185830234",
+     "name": "원클래스스터디카페",
+     "category": "서비스,산업 > 전문대행 > 공간대여 > 스터디카페,스터디룸",
+     "road_address": "제주특별자치도 제주시 일주동로 194",
+     "address": "제주특별자치도 제주시 화북일동 2034-6",
+     "latitude": 33.5185155180869,
+     "longitude": 126.566336346059,
+     "telephone": "064-758-1581",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 10643
+     }
+    },
+    {
+     "kakao_place_id": "711813754",
+     "name": "카페더원",
+     "category": "음식점 > 카페",
+     "road_address": "경남 창원시 성산구 삼귀로486번길 19-6",
+     "address": "경남 창원시 성산구 귀산동 608",
+     "latitude": 35.1561291203845,
+     "longitude": 128.609486460434,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 258965
+     }
+    },
+    {
+     "kakao_place_id": "807762179",
+     "name": "멘토즈스터디카페 율하원메이저점",
+     "category": "서비스,산업 > 전문대행 > 공간대여 > 스터디카페,스터디룸 > 멘토즈",
+     "road_address": "경남 김해시 율하로 482",
+     "address": "경남 김해시 장유동 875-1",
+     "latitude": 35.16750823444389,
+     "longitude": 128.82733516947116,
+     "telephone": "055-326-0982",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 274005
+     }
+    },
+    {
+     "kakao_place_id": "21298300",
+     "name": "카페원플러스원",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "부산 중구 흑교로 6",
+     "address": "부산 중구 부평동2가 58-2",
+     "latitude": 35.09992518311263,
+     "longitude": 129.02520652512652,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 282634
+     }
+    },
+    {
+     "kakao_place_id": "275740186",
+     "name": "카페원플러스원 논공현풍점",
+     "category": "음식점 > 카페 > 커피전문점",
+     "road_address": "대구 달성군 논공읍 논공로15길 16-18",
+     "address": "대구 달성군 논공읍 북리 803-71",
+     "latitude": 35.7296170357338,
+     "longitude": 128.442658491341,
+     "telephone": "053-614-5342",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 299374
+     }
+    },
+    {
+     "kakao_place_id": "1839650070",
+     "name": "카페원플러스원프리미엄",
+     "category": "음식점 > 카페",
+     "road_address": "경남 양산시 삽량로 175",
+     "address": "경남 양산시 중부동 708-3",
+     "latitude": 35.3353441091067,
+     "longitude": 129.025765487709,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 299911
+     }
+    },
+    {
+     "kakao_place_id": "1449745122",
+     "name": "카페원플러스원 울산덕하점",
+     "category": "음식점 > 카페",
+     "road_address": "울산 울주군 청량읍 신덕하2길 5",
+     "address": "울산 울주군 청량읍 상남리 587-1",
+     "latitude": 35.4921630731365,
+     "longitude": 129.305925500457,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 330402
+     }
+    }
+   ]
+  }
  ]
 }

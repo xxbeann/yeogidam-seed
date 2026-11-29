@@ -1,0 +1,2027 @@
+[
+ {
+  "code": "Clm6V8juqW1",
+  "handle": "roadney_",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "순임이네주막",
+    "search_name": "순임이네주막",
+    "address_raw": "광주 서구 내방로338번길 2",
+    "hint": "광주 서구",
+    "order": 0,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "slide_00.jpg: 표지 「광주 찐 노포맛집 모음집」 글자 뒤 사진은 명덕식당 가게 앞이지만 카드가 아니고 캡션 해시태그 9곳에도 없어 뽑지 않음. slide_01 ~ slide_09 는 장마다 「동네 이름 가게 이름」과 주소 한 줄을 짝지은 카드라 장 순서대로 9곳을 뽑음(캡션 해시태그 9곳과 같음)",
+     "slide_01.jpg: 「화정동 순임이네주막」, 「광주 서구 내방로338번길 2」, 간판 「순임이네 주막」(간판 전화번호는 앞자리가 가려져 적지 않음)"
+    ]
+   },
+   {
+    "name_as_written": "선술집 왕대포",
+    "search_name": "선술집 왕대포",
+    "address_raw": "광주 서구 죽봉대로120번길 4-1",
+    "hint": "광주 서구",
+    "order": 1,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "slide_02.jpg: 「광천동 선술집 왕대포」, 「광주 서구 죽봉대로120번길 4-1」, 간판 「선술집 왕대포」"
+    ]
+   },
+   {
+    "name_as_written": "창신식당",
+    "search_name": "창신식당",
+    "address_raw": "광주 서구 금화로492번길 18-1",
+    "hint": "광주 서구",
+    "order": 2,
+    "from": "image",
+    "confidence": "high",
+    "phone": "365-6745",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "slide_03.jpg: 「농성동 창신식당」, 「광주 서구 금화로492번길 18-1」, 출입문 「창신식당 T.365-6745」(지역번호 없이 적힌 그대로)"
+    ]
+   },
+   {
+    "name_as_written": "나노포차",
+    "search_name": "나노포차",
+    "address_raw": "광주광역시 동구 구성로152번길 20",
+    "hint": "광주 동구",
+    "order": 3,
+    "from": "image",
+    "confidence": "high",
+    "phone": "222-6332",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "slide_04.jpg: 「충장로 나노포차」, 「광주광역시 동구 구성로152번길 20」, 간판 「나노포차 T.222-6332」(지역번호 없이 적힌 그대로)"
+    ]
+   },
+   {
+    "name_as_written": "꼬부기",
+    "search_name": "꼬부기",
+    "address_raw": "광주 북구 양일로305번길 22",
+    "hint": "광주 북구",
+    "order": 4,
+    "from": "image",
+    "confidence": "high",
+    "phone": "574-7272",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "slide_05.jpg: 「일곡동 꼬부기」, 「광주 북구 양일로305번길 22」, 간판 「퓨전 소주방 꼬부기 T.574-7272」(지역번호 없이 적힌 그대로)"
+    ]
+   },
+   {
+    "name_as_written": "백수간재미",
+    "search_name": "백수간재미",
+    "address_raw": "광주광역시 남구 사직길 8",
+    "hint": "광주 남구",
+    "order": 5,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "slide_06.jpg: 「양림동 백수간재미」, 「광주광역시 남구 사직길 8」, 간판 「백수간재미」"
+    ]
+   },
+   {
+    "name_as_written": "물레방아소주방",
+    "search_name": "물레방아소주방",
+    "address_raw": "광주 동구 천변우로 363-42",
+    "hint": "광주 동구",
+    "order": 6,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "slide_07.jpg: 「충장로 물레방아소주방」, 「광주 동구 천변우로 363-42」, 간판 「물레방아 소주방」과 건물 번호판 「363-42」"
+    ]
+   },
+   {
+    "name_as_written": "태양슈퍼",
+    "search_name": "태양슈퍼",
+    "address_raw": "광주광역시 동구 구성로152번길 20",
+    "hint": "광주 동구",
+    "order": 7,
+    "from": "image",
+    "confidence": "medium",
+    "phone": "234-2555",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "slide_08.jpg: 「충장로 태양슈퍼」, 「광주광역시 동구 구성로152번길 20」, 간판 「태양슈퍼 T.234-2555」와 안쪽 간판 「태양식당」. 카드 주소가 slide_04 나노포차 카드와 글자 하나까지 같아서(w_parse/zoom/Clm_s04_addr.jpg, Clm_s08_addr.jpg 로 확대 확인) 카드 주소가 잘못 들어갔을 수 있으니, 확정 때 이 주소로 나노포차와 결과를 나눠 쓰지 말고 이름이 겹치는 후보만 고를 것"
+    ]
+   },
+   {
+    "name_as_written": "한마음 포장마차",
+    "search_name": "한마음 포장마차",
+    "address_raw": "광주광역시 동구 서석로10번길 10",
+    "hint": "광주 동구",
+    "order": 8,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "slide_09.jpg: 「구시청 한마음 포장마차」, 「광주광역시 동구 서석로10번길 10」, 간판 「한마음 포장마차」(캡션 해시태그는 「#한마음포창마차」로 오타)"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "slide_00.jpg",
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg",
+   "slide_07.jpg",
+   "slide_08.jpg",
+   "slide_09.jpg",
+   "w_parse/zoom/Clm_s04_addr.jpg",
+   "w_parse/zoom/Clm_s08_addr.jpg"
+  ]
+ },
+ {
+  "code": "Db15TCWpNAO",
+  "handle": "karinikepapa",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "아르떼뮤지엄 제주",
+    "search_name": "아르떼뮤지엄 제주",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 0,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「2026년 최신판 제주 비 오는 날 아이와 가기 좋은 곳」 안내 그림. 칸 다섯 개(아이와 함께 11, 실내 관광지 12, 숲길 7, 감성 카페 14, LP바 9)를 칸 순서대로, 칸 안에서는 열마다 위에서 아래로 읽었고, 실내 관광지 칸에서 앞 칸과 겹치는 8곳은 한 번만 적어 45곳. 끝의 「등」은 이름에서 뺌. 확대 확인은 w_parse/zoom/Db15_cafe.jpg, Db15_lp.jpg",
+     "0.jpg: 「아이와 함께 가기 좋은 곳」 칸의 「아르떼뮤지엄 제주」"
+    ]
+   },
+   {
+    "name_as_written": "넥슨뮤지엄",
+    "search_name": "넥슨뮤지엄",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 1,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「아이와 함께 가기 좋은 곳」 칸의 「넥슨뮤지엄」"
+    ]
+   },
+   {
+    "name_as_written": "아쿠아플라넷 제주",
+    "search_name": "아쿠아플라넷 제주",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 2,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「아이와 함께 가기 좋은 곳」 칸의 「아쿠아플라넷 제주」"
+    ]
+   },
+   {
+    "name_as_written": "제주항공우주박물관",
+    "search_name": "제주항공우주박물관",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 3,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「아이와 함께 가기 좋은 곳」 칸의 「제주항공우주박물관」"
+    ]
+   },
+   {
+    "name_as_written": "헬로키티아일랜드",
+    "search_name": "헬로키티아일랜드",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 4,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「아이와 함께 가기 좋은 곳」 칸의 「헬로키티아일랜드」"
+    ]
+   },
+   {
+    "name_as_written": "스튜디오 지브리展 in Jeju",
+    "search_name": "스튜디오 지브리展 in Jeju",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 5,
+    "from": "image",
+    "confidence": "low",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「아이와 함께 가기 좋은 곳」 칸의 「스튜디오 지브리展 in Jeju」. 전시 이름이라 카카오에 장소가 없을 수 있음"
+    ]
+   },
+   {
+    "name_as_written": "아이바가든",
+    "search_name": "아이바가든",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 6,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「아이와 함께 가기 좋은 곳」 칸의 「아이바가든」"
+    ]
+   },
+   {
+    "name_as_written": "제주홀릭뮤지엄",
+    "search_name": "제주홀릭뮤지엄",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 7,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「아이와 함께 가기 좋은 곳」 칸의 「제주홀릭뮤지엄」"
+    ]
+   },
+   {
+    "name_as_written": "제주현대미술관",
+    "search_name": "제주현대미술관",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 8,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「아이와 함께 가기 좋은 곳」 칸의 「제주현대미술관」"
+    ]
+   },
+   {
+    "name_as_written": "제주민속자연사박물관",
+    "search_name": "제주민속자연사박물관",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 9,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「아이와 함께 가기 좋은 곳」 칸의 「제주민속자연사박물관」"
+    ]
+   },
+   {
+    "name_as_written": "테디베어뮤지엄",
+    "search_name": "테디베어뮤지엄",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 10,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「아이와 함께 가기 좋은 곳」 칸의 「테디베어뮤지엄」"
+    ]
+   },
+   {
+    "name_as_written": "제주교육박물관",
+    "search_name": "제주교육박물관",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 11,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「비 오는 날 가기 좋은 실내 관광지」 칸의 「제주교육박물관」"
+    ]
+   },
+   {
+    "name_as_written": "제주도립미술관",
+    "search_name": "제주도립미술관",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 12,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「비 오는 날 가기 좋은 실내 관광지」 칸의 「제주도립미술관」"
+    ]
+   },
+   {
+    "name_as_written": "본태박물관",
+    "search_name": "본태박물관",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 13,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「비 오는 날 가기 좋은 실내 관광지」 칸의 「본태박물관」"
+    ]
+   },
+   {
+    "name_as_written": "유동룡미술관",
+    "search_name": "유동룡미술관",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 14,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「비 오는 날 가기 좋은 실내 관광지」 칸의 「유동룡미술관」"
+    ]
+   },
+   {
+    "name_as_written": "비자림",
+    "search_name": "비자림",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 15,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「비 그치면 가기 좋은 숲길」 칸의 「비자림」"
+    ]
+   },
+   {
+    "name_as_written": "절물자연휴양림",
+    "search_name": "절물자연휴양림",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 16,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「비 그치면 가기 좋은 숲길」 칸의 「절물자연휴양림」"
+    ]
+   },
+   {
+    "name_as_written": "사려니숲길",
+    "search_name": "사려니숲길",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 17,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「비 그치면 가기 좋은 숲길」 칸의 「사려니숲길」"
+    ]
+   },
+   {
+    "name_as_written": "머체왓숲길",
+    "search_name": "머체왓숲길",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 18,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「비 그치면 가기 좋은 숲길」 칸의 「머체왓숲길」"
+    ]
+   },
+   {
+    "name_as_written": "한라생태숲",
+    "search_name": "한라생태숲",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 19,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「비 그치면 가기 좋은 숲길」 칸의 「한라생태숲」"
+    ]
+   },
+   {
+    "name_as_written": "고살리숲길",
+    "search_name": "고살리숲길",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 20,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「비 그치면 가기 좋은 숲길」 칸의 「고살리숲길」"
+    ]
+   },
+   {
+    "name_as_written": "산양큰엉곶",
+    "search_name": "산양큰엉곶",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 21,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「비 그치면 가기 좋은 숲길」 칸의 「산양큰엉곶」"
+    ]
+   },
+   {
+    "name_as_written": "무상찻집",
+    "search_name": "무상찻집",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 22,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「무상찻집」"
+    ]
+   },
+   {
+    "name_as_written": "서귀다원",
+    "search_name": "서귀다원",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 23,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「서귀다원」"
+    ]
+   },
+   {
+    "name_as_written": "수망다원",
+    "search_name": "수망다원",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 24,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「수망다원」"
+    ]
+   },
+   {
+    "name_as_written": "이립",
+    "search_name": "이립",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 25,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「이립」"
+    ]
+   },
+   {
+    "name_as_written": "유람위드북스",
+    "search_name": "유람위드북스",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 26,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「유람위드북스」"
+    ]
+   },
+   {
+    "name_as_written": "순아커피",
+    "search_name": "순아커피",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 27,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「순아커피」"
+    ]
+   },
+   {
+    "name_as_written": "마음에온",
+    "search_name": "마음에온",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 28,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「마음에온」"
+    ]
+   },
+   {
+    "name_as_written": "제주당",
+    "search_name": "제주당",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 29,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「제주당」"
+    ]
+   },
+   {
+    "name_as_written": "마일스",
+    "search_name": "마일스",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 30,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「마일스」"
+    ]
+   },
+   {
+    "name_as_written": "야원",
+    "search_name": "야원",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 31,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「야원」"
+    ]
+   },
+   {
+    "name_as_written": "테라로사",
+    "search_name": "테라로사",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 32,
+    "from": "image",
+    "confidence": "low",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「테라로사」. 지점 없는 체인 이름이라 제주 지점을 고르지 못하면 미확정으로 둘 것"
+    ]
+   },
+   {
+    "name_as_written": "블랙이쉬레드",
+    "search_name": "블랙이쉬레드",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 33,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「블랙이쉬레드」"
+    ]
+   },
+   {
+    "name_as_written": "카페올리",
+    "search_name": "카페올리",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 34,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「카페올리」"
+    ]
+   },
+   {
+    "name_as_written": "유지커피웍스",
+    "search_name": "유지커피웍스",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 35,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 감성 카페」 칸의 「유지커피웍스 등」"
+    ]
+   },
+   {
+    "name_as_written": "로미뮤직하우스",
+    "search_name": "로미뮤직하우스",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 36,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 LP바」 칸의 「로미뮤직하우스」"
+    ]
+   },
+   {
+    "name_as_written": "바이닐제주",
+    "search_name": "바이닐제주",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 37,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 LP바」 칸의 「바이닐제주」"
+    ]
+   },
+   {
+    "name_as_written": "유콜잇러브",
+    "search_name": "유콜잇러브",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 38,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 LP바」 칸의 「유콜잇러브」"
+    ]
+   },
+   {
+    "name_as_written": "20세기소년",
+    "search_name": "20세기소년",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 39,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 LP바」 칸의 「20세기소년」"
+    ]
+   },
+   {
+    "name_as_written": "내도음악상가",
+    "search_name": "내도음악상가",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 40,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 LP바」 칸의 「내도음악상가」"
+    ]
+   },
+   {
+    "name_as_written": "언플러그",
+    "search_name": "언플러그",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 41,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 LP바」 칸의 「언플러그」"
+    ]
+   },
+   {
+    "name_as_written": "마틸다",
+    "search_name": "마틸다",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 42,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 LP바」 칸의 「마틸다」"
+    ]
+   },
+   {
+    "name_as_written": "월간레코드",
+    "search_name": "월간레코드",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 43,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 LP바」 칸의 「월간레코드」"
+    ]
+   },
+   {
+    "name_as_written": "리버브제주",
+    "search_name": "리버브제주",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 44,
+    "from": "image",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.jpg: 「제주 LP바」 칸의 「리버브제주 등」"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "0.jpg",
+   "w_parse/zoom/Db15_cafe.jpg",
+   "w_parse/zoom/Db15_lp.jpg"
+  ]
+ },
+ {
+  "code": "Dd76p66s0OV",
+  "handle": "eats_editor",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "모찌상점",
+    "search_name": "모찌상점",
+    "address_raw": null,
+    "hint": "제주",
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "과일모찌 도시락",
+      "price": 12000
+     }
+    ],
+    "seen": [
+     "캡션 「🏷️모찌상점」, 「한 박스에 12,000원」",
+     "cover.jpg: 자막 「과일모찌 도시락도 판다는데」",
+     "f03.jpg, f06.jpg: 가게 간판 「복실이네 모찌상점」과 「mochi shop」, 자막 「제주도 넘버완 과일모찌」",
+     "지점과 동네: 2초 프레임과 1초 프레임 12장(w_parse/Dd76p66s0OV/sheet_0.jpg, sheet_1.jpg), 마지막 장면 확대(full_end.jpg, zoom_sign.jpg, zoom_right.jpg)까지 봤지만 간판에 지점명이 없고, 옆 가게 간판의 일본어 글자도 흐려 동네를 읽지 못해 hint 는 캡션의 「제주」만 둠. 가게 간판 이름이 「복실이네 모찌상점」이라 확정 때 이 이름과 겹치는 후보를 고를 것",
+     "f05.jpg: 진열대 가격표(무화과, 복숭아 모찌 4,500 KRW 등)는 한글 이름이 흐려 메뉴로 적지 않음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "w_parse/Dd76p66s0OV/sheet_0.jpg",
+   "w_parse/Dd76p66s0OV/sheet_1.jpg",
+   "w_parse/Dd76p66s0OV/full_end.jpg",
+   "w_parse/Dd76p66s0OV/zoom_sign.jpg",
+   "w_parse/Dd76p66s0OV/zoom_right.jpg",
+   "w_parse/zoom/Dd76_f05_tags.jpg",
+   "w_parse/zoom/Dd76_f06_right.jpg"
+  ]
+ },
+ {
+  "code": "DeMJ2pHPALB",
+  "handle": "jurere_sister",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "모모쥬 동물원 제주신화월드점",
+    "search_name": "모모쥬 동물원 제주신화월드점",
+    "address_raw": "안덕면 서광리 산35-16",
+    "hint": "제주 안덕면 서광리 신화월드",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "opening_hours_text": "10:00~19:00",
+    "menus": [
+     {
+      "name": "입장료 공통",
+      "price": 18000
+     },
+     {
+      "name": "입장료 제주도민",
+      "price": 15000
+     }
+    ],
+    "seen": [
+     "캡션 「📍모모쥬 동물원 제주신화월드점 • 안덕면 서광리 산35-16 • 10:00~19:00 • 입장료 공통 18,000 제주도민 15,000 (온라인 예매시 2시간 15,000)」, 「✔️신화월드(무료입장) 안에 있어요」. 온라인 예매가는 지시대로 메뉴에 넣지 않음",
+     "f07.jpg: 사육사 옷 글자 「MoMoZoo」, 자막 「게다가 생태설명회도」",
+     "cover.jpg ~ f09.jpg: 자막 「귤 카피바라!」, 「바로 온천욕 즐기는」, 「알파카, 토끼, 원숭이」, 「여긴 꼭 들려보세요」"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "w_parse/sheets/DeMJ2pHPALB_0.jpg"
+  ]
+ },
+ {
+  "code": "Deysx58h2tW",
+  "handle": "little_joy.zip",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "한림수협 다목적어업인종합지원센터",
+    "search_name": "한림수협 다목적어업인종합지원센터",
+    "address_raw": null,
+    "hint": "제주 한림",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "모둠회",
+      "price": null
+     },
+     {
+      "name": "고등어회",
+      "price": 24000
+     },
+     {
+      "name": "갈치회",
+      "price": 9000
+     }
+    ],
+    "seen": [
+     "캡션 「📍 한림수협 다목적어업인종합지원센터」, 「✔️ 모둠회 3만 원대부터 ✔️ 고등어회 24,000원 ✔️ 갈치회 9,000원」(모둠회는 범위라 가격 null)",
+     "f06.jpg: 회 포장 가격표 「모둠회 17800 한림수산업협동조합」, 자막 「고등어는 한마리에 이만사천원」",
+     "f04.jpg, f05.jpg: 자막 「애월쪽으로 가면 바로 떠주는 모둠회가 3만원부터」. f02.jpg 의 「하나로마트」는 먼저 가 본 다른 곳이라 뽑지 않음",
+     "f08.jpg 「지수수산」, f10.jpg 「두리호 자연산 활어회 전문점」은 센터 안 가게 간판이라 따로 뽑지 않음. f11.jpg: 건물 밤 사진과 자막 「찍고가야하는 내비 위치 캡션에 써드릴게요」"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "w_parse/sheets/Deysx58h2tW_0.jpg",
+   "w_parse/sheets/Deysx58h2tW_1.jpg",
+   "w_parse/zoom/Deys_subs.jpg"
+  ]
+ },
+ {
+  "code": "DdSKt3DzXx2",
+  "handle": "junghyun.lg",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "넉둥베기",
+    "search_name": "넉둥베기",
+    "address_raw": "제주 제주시 용담일동 306-23",
+    "hint": "제주시 용담일동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "접짝뼈국",
+      "price": 13000
+     },
+     {
+      "name": "고사리육개장",
+      "price": 10000
+     },
+     {
+      "name": "산적구이",
+      "price": 8000
+     }
+    ],
+    "seen": [
+     "캡션 끝 「접짝뼈국 13,000원 고사리육개장 10,000원 산적구이 8,000원 넉둥베기 제주 제주시 용담일동 306-23」",
+     "cover.jpg ~ f05.jpg: 접짝뼈국 먹는 장면뿐이고 화면 글자 없음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "w_parse/sheets/DdSKt3DzXx2_0.jpg"
+  ]
+ },
+ {
+  "code": "DgR8hwrPDsP",
+  "handle": "soonha.life",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "博多名代 吉塚うなぎ屋",
+    "search_name": "吉塚うなぎ屋",
+    "address_raw": null,
+    "hint": "일본 후쿠오카",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "캡션 「요시즈카 우나기야(吉塚うなぎ屋)」, 「📍 博多名代 吉塚うなぎ屋」, 위치 태그 「吉塚うなぎ屋」(33.59593, 130.41047)",
+     "f01.jpg: 세로 간판 「博多名代 吉塚うなぎ屋」, 자막 「후쿠오카 첫날 저녁은 장어!」",
+     "cover.jpg, f03.jpg: 자막 「150년 전통, 요시즈카 우나기야 150年の伝統, 吉塚うなぎ屋」. 해외 장소라 확정은 본 세션이 구글 지도에서 함"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg",
+   "f19.jpg",
+   "f20.jpg",
+   "f21.jpg",
+   "f22.jpg",
+   "f23.jpg",
+   "w_parse/sheets/DgR8hwrPDsP_0.jpg",
+   "w_parse/sheets/DgR8hwrPDsP_1.jpg",
+   "w_parse/sheets/DgR8hwrPDsP_2.jpg"
+  ]
+ },
+ {
+  "code": "DgT2mEYSSvJ",
+  "handle": "sowon_yam2",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "이태원사랑채",
+    "search_name": "이태원사랑채",
+    "address_raw": "서울 마포구 양화로6길 73 1층 102호, 103호",
+    "hint": "합정 서울 마포구",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "김치전",
+      "price": null
+     },
+     {
+      "name": "콩나물 전",
+      "price": null
+     },
+     {
+      "name": "곱창전골",
+      "price": null
+     }
+    ],
+    "seen": [
+     "캡션 「여기가 간판이름은 이태원사랑채지만 합정에 있는 곳으로」, 「< 이태원사랑채 합정 > *위치 : 서울 마포구 양화로6길 73 1층 102호, 103호」",
+     "cover.jpg ~ f02.jpg: 자막 「간판 이름 보고 가지마세요」",
+     "f11.jpg 「김치전+수육」, f12.jpg 「콩나물 전」, f14.jpg 「곱창전골도」 자막과 캡션 「곱창전골」을 가격 없이 메뉴로 적음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "w_parse/sheets/DgT2mEYSSvJ_0.jpg",
+   "w_parse/sheets/DgT2mEYSSvJ_1.jpg"
+  ]
+ },
+ {
+  "code": "Df4MbFzs6BL",
+  "handle": "6_phot",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "수종사",
+    "search_name": "수종사",
+    "address_raw": "경기 남양주시 조안면 수종사길 186",
+    "hint": "남양주 조안면",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "캡션 「이곳은 남양주에 위치한 “수종사”입니다.」, 「📍 경기 남양주시 조안면 수종사길 186」, 위치 태그 「수종사」. 캡션의 「수종사 주차장」은 지시대로 따로 뽑지 않음",
+     "cover.jpg: 자막 「차 타고 도착하는 운해 명소」, f01.jpg 「POV: 미쳐버린 대한민국 운해 근황」"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "w_parse/sheets/Df4MbFzs6BL_0.jpg"
+  ]
+ },
+ {
+  "code": "DgTppEeS6JW",
+  "handle": "jiheeee0425",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "히요리호텔",
+    "search_name": "히요리호텔",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "영상 46장(2초)과 0.5초 프레임 179장 중 필요한 구간(w_parse/DgTppEeS6JW/r_*.jpg)을 봄. 캡션 DAY 1 ~ 3 순서대로 적고, 영상에서 위치 표시로 따로 나온 도고온천, 도고 밀크 치즈케이크, 오즈 성을 그 자리에 더함. f02.jpg 의 공항 가게와 f44.jpg, f45.jpg 의 마쓰야마 공항 출국 안내는 일정 칸이 아니라 뽑지 않음",
+     "DAY 1. f04.jpg: 위치 표시 「📍히요리 호텔」, 자막 「시내와 가까워서 도보로 다니기 너무 편함」"
+    ]
+   },
+   {
+    "name_as_written": "오카이도 상점가",
+    "search_name": "오카이도 상점가",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 1,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "f05.jpg: 아케이드 간판 「大街道 OKAIDO」, 위치 표시 「📍오카이도 상점가」, 자막 「돈키호테, 드럭스토어 등 다양한 쇼핑을 즐길 수 있는 곳」"
+    ]
+   },
+   {
+    "name_as_written": "미쓰코시 백화점",
+    "search_name": "미쓰코시 백화점",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 2,
+    "from": "caption",
+    "confidence": "medium",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "영상 2초 프레임과 0.5초 프레임(w_parse/DgTppEeS6JW/r_mitsu.jpg)에 나오지 않아 캡션 이름만 적음"
+    ]
+   },
+   {
+    "name_as_written": "에히메의 식탁 1970",
+    "search_name": "에히메의 식탁 1970",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 3,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "f06.jpg ~ f08.jpg: 위치 표시 「📍에히메의 식탁 1970」, 자막 「수도꼭지를 틀면 귤 쥬스가 콸콸」"
+    ]
+   },
+   {
+    "name_as_written": "마쓰야마 성",
+    "search_name": "마쓰야마 성",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 4,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "f09.jpg, f10.jpg: 위치 표시 「📍마쓰야마 성」, 자막 「리프트 타고 올라가면 마쓰야마 성 도착」"
+    ]
+   },
+   {
+    "name_as_written": "모토야마",
+    "search_name": "모토야마",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 5,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "f12.jpg: 가게 앞 간판 「宇和島鯛めし もとやま」, 위치 표시 「📍모토야마」, 자막 「마쓰야마 명물 도미밥 (타이메시)」"
+    ]
+   },
+   {
+    "name_as_written": "후지 그랜드 쇼핑몰",
+    "search_name": "후지 그랜드 쇼핑몰",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 6,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "캡션 「후지 그랜드 쇼핑몰 (GU, 칼디, 다이소)」의 괄호는 입점 가게라 따로 뽑지 않음. f14.jpg, f15.jpg: 위치 표시 「📍후지 그랜드 쇼핑몰」, 자막 「GU, 칼디, 다이소, 마켓 등 쇼핑하기 좋은 곳」, 「건물 바로 앞에 위치한 미스터 도넛」(미스터 도넛은 뽑지 않음)"
+    ]
+   },
+   {
+    "name_as_written": "도고온천",
+    "search_name": "도고온천",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 7,
+    "from": "video",
+    "confidence": "medium",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "캡션에는 「도고온천 상점가」만 있지만 f18.jpg 에 따로 위치 표시 「📍도고온천」과 자막 「영화 ‘센과 치히로의 행방불명’ 배경지 오랜 전통을 지닌 온천」이 나와 온천 건물을 한 곳으로 더함(지시 밖 판단)"
+    ]
+   },
+   {
+    "name_as_written": "도고온천 상점가",
+    "search_name": "도고온천 상점가",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 8,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "f20.jpg ~ f22.jpg: 위치 표시 「📍도고온천 상점가」, 자막 「다양한 기념품과 먹거리가 있어 시간 보내기 좋은 곳」"
+    ]
+   },
+   {
+    "name_as_written": "도고 밀크 치즈케이크",
+    "search_name": "도고 밀크 치즈케이크",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 9,
+    "from": "video",
+    "confidence": "medium",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "캡션 「도고온천 상점가 (귤 아이스크림, 푸딩 추천)」의 귤 아이스크림 가게가 f23.jpg, f24.jpg 에 위치 표시 「📍도고온천 상점가 도고 밀크 치즈케이크」, 자막 「귤이 통째로 들어간 치즈케이크가 시그니처」, 「귤 아이스크림 완전 추천」으로 나와 가게 한 곳으로 더함(지시 밖 판단)"
+    ]
+   },
+   {
+    "name_as_written": "덴푸라고텐",
+    "search_name": "덴푸라고텐",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 10,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "f19.jpg: 위치 표시 「📍덴푸라고텐」, 자막 「눈 앞에서 바로 튀겨주는 튀김 찐 맛집」"
+    ]
+   },
+   {
+    "name_as_written": "돈키호테",
+    "search_name": "돈키호테",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 11,
+    "from": "caption",
+    "confidence": "low",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "지점 없는 체인. 영상 2초 프레임과 0.5초 프레임(w_parse/DgTppEeS6JW/r_donki.jpg)에 돈키호테 장면이 없어 지점을 읽지 못함. f05.jpg 오카이도 상점가 자막 「돈키호테, 드럭스토어 등 다양한 쇼핑을 즐길 수 있는 곳」만 있음"
+    ]
+   },
+   {
+    "name_as_written": "빌트모어 커피",
+    "search_name": "빌트모어 커피",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 12,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "DAY 2. f25.jpg ~ f27.jpg: 가게 간판 「BILTMORE COFFEE」, 위치 표시 「📍Biltmore Coffee」, 자막 「분위기 너무 좋은 프렌치토스트 맛집」"
+    ]
+   },
+   {
+    "name_as_written": "오즈 성",
+    "search_name": "오즈 성",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마 근교 오즈",
+    "order": 13,
+    "from": "video",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "캡션 「우치코」, 「오즈」는 지시대로 마을 이름이라 뽑지 않았지만, 「오즈」 칸의 영상 f31.jpg 에 위치 표시 「📍오즈 성」과 자막 「영화 스즈메의 문단속 영화 배경지」가 나와 성 한 곳으로 적음(지시 밖 판단). 우치코 칸 f28.jpg ~ f30.jpg 는 위치 표시가 「📍우치코」뿐이라 뽑지 않음"
+    ]
+   },
+   {
+    "name_as_written": "반센소",
+    "search_name": "반센소",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마 근교 오즈",
+    "order": 14,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "0.5초 프레임(w_parse/DgTppEeS6JW/r_bansen.jpg): 위치 표시 「📍반센소」, 자막 「고풍스러운 옛 별장 (입장권 필요)」. 캡션 순서와 영상에서 오즈 다음이라 hint 에 오즈를 둠. f33.jpg 「골목에 놓여져있는 소타의자」는 장소가 아님"
+    ]
+   },
+   {
+    "name_as_written": "시모나다 역",
+    "search_name": "시모나다 역",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 15,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "f34.jpg ~ f36.jpg: 역 이름판 「下灘」, 위치 표시 「📍시모나다 역」, 자막 「마쓰야마 필수 포토 스팟」"
+    ]
+   },
+   {
+    "name_as_written": "우나기 오구라",
+    "search_name": "우나기 오구라",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 16,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "f37.jpg: 가게 노렌 「小椋 うなぎ」, 위치 표시 「📍우나기 오구라」, 자막 「저녁으로 든든한 한 끼」"
+    ]
+   },
+   {
+    "name_as_written": "코메다 커피",
+    "search_name": "코메다 커피",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 17,
+    "from": "caption",
+    "confidence": "low",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "DAY 3. 0.5초 프레임(w_parse/DgTppEeS6JW/r_komeda.jpg): 간판 「コメダ珈琲店」, 위치 표시 「📍코메다 커피」. 간판 끝의 작은 지점 글자는 확대(komeda_top.jpg, kb.jpg)해도 읽지 못해 이름만 적음"
+    ]
+   },
+   {
+    "name_as_written": "고이치",
+    "search_name": "고이치",
+    "address_raw": null,
+    "hint": "일본 에히메 마쓰야마",
+    "order": 18,
+    "from": "caption",
+    "confidence": "medium",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "f41.jpg ~ f43.jpg: 위치 표시 「📍고이치」, 자막 「가성비 좋은 치킨 난반 맛집」. f41.jpg 건물 간판은 「ホルモン焼肉酒場 ときわ亭」이고 아래 붉은 천막에 「間借りの」와 「…:00 ~ 17:00 …中無休」가 보여 그 가게 자리를 빌려 쓰는 가게로 보이지만 고이치의 일본어 이름은 화면에 없음. 영업시간은 앞자리가 가려져 적지 않음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg",
+   "f19.jpg",
+   "f20.jpg",
+   "f21.jpg",
+   "f22.jpg",
+   "f23.jpg",
+   "f24.jpg",
+   "f25.jpg",
+   "f26.jpg",
+   "f27.jpg",
+   "f28.jpg",
+   "f29.jpg",
+   "f30.jpg",
+   "f31.jpg",
+   "f32.jpg",
+   "f33.jpg",
+   "f34.jpg",
+   "f35.jpg",
+   "f36.jpg",
+   "f37.jpg",
+   "f38.jpg",
+   "f39.jpg",
+   "f40.jpg",
+   "f41.jpg",
+   "f42.jpg",
+   "f43.jpg",
+   "f44.jpg",
+   "f45.jpg",
+   "w_parse/sheets/DgTppEeS6JW_0.jpg",
+   "w_parse/sheets/DgTppEeS6JW_1.jpg",
+   "w_parse/sheets/DgTppEeS6JW_2.jpg",
+   "w_parse/sheets/DgTppEeS6JW_3.jpg",
+   "w_parse/sheets/DgTppEeS6JW_4.jpg",
+   "w_parse/sheets/DgTppEeS6JW_5.jpg",
+   "w_parse/DgTppEeS6JW/r_mitsu.jpg",
+   "w_parse/DgTppEeS6JW/r_donki.jpg",
+   "w_parse/DgTppEeS6JW/r_bansen.jpg",
+   "w_parse/DgTppEeS6JW/r_komeda.jpg",
+   "w_parse/DgTppEeS6JW/komeda_top.jpg",
+   "w_parse/DgTppEeS6JW/kb.jpg"
+  ]
+ },
+ {
+  "code": "Df9LKlSSd_8",
+  "handle": "phy6553",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "무한조개 의정부점",
+    "search_name": "무한조개 의정부점",
+    "address_raw": "경기 의정부시 용민로 192 2층 208호",
+    "hint": "의정부 민락동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "phone": "0507-1312-9647",
+    "opening_hours": null,
+    "opening_hours_text": "17:00 ~ 24:00 ( L.O 23:55 )",
+    "menus": [
+     {
+      "name": "석화+조개+고기+셀프바 무제한",
+      "price": 29500
+     }
+    ],
+    "seen": [
+     "캡션 「❤️ 무한조개 의정부점 🚩 경기 의정부시 용민로 192 2층 208호 ⏰ 17:00 ~ 24:00 ( L.O 23:55 ) 📞 0507-1312-9647」",
+     "cover.jpg: 「석화+조개+고기+셀프바 2만원대에 싹 다 무제한!?」, f04.jpg: 자막 「29,500원이요! ( 심지어 시간 무제한 )」(w_parse/zoom/Df9_f04_price.jpg 로 확대 확인)"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg",
+   "w_parse/sheets/Df9LKlSSd_8_0.jpg",
+   "w_parse/sheets/Df9LKlSSd_8_1.jpg",
+   "w_parse/zoom/Df9_f04_price.jpg"
+  ]
+ },
+ {
+  "code": "Df_VGdZTR2m",
+  "handle": "incheon_rinrin",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "내고향강원도",
+    "search_name": "내고향강원도",
+    "address_raw": "인천 제물포구 연안부두로75번길 27-2",
+    "hint": "인천 제물포구, 인천 중구 연안부두",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "캡션 「📍상호 : 내고향강원도 📍주소 : 인천 제물포구 연안부두로75번길 27-2」, 「연안부두 내고향강원도 추천드립니다!」. 위치 태그는 도시 이름 「인천」뿐",
+     "cover.jpg: 「모임장소 60첩 풀코스」, 「인천 제물포」. f01.jpg 입구 위 「식신로드」, 「생생정보 TODAY …천국」은 방송 홍보물이라 가게 이름으로 읽지 않음",
+     "f32.jpg ~ f34.jpg 자막 「4인 메뉴를 시키시면 이 갑각류는 선택하실 수 있어요」 외에 메뉴 이름과 가격이 없어 menus 는 null"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg",
+   "f19.jpg",
+   "f20.jpg",
+   "f21.jpg",
+   "f22.jpg",
+   "f23.jpg",
+   "f24.jpg",
+   "f25.jpg",
+   "f26.jpg",
+   "f27.jpg",
+   "f28.jpg",
+   "f29.jpg",
+   "f30.jpg",
+   "f31.jpg",
+   "f32.jpg",
+   "f33.jpg",
+   "f34.jpg",
+   "f35.jpg",
+   "f36.jpg",
+   "f37.jpg",
+   "f38.jpg",
+   "f39.jpg",
+   "f40.jpg",
+   "f41.jpg",
+   "f42.jpg",
+   "f43.jpg",
+   "f44.jpg",
+   "f45.jpg",
+   "w_parse/sheets/Df_VGdZTR2m_0.jpg",
+   "w_parse/sheets/Df_VGdZTR2m_1.jpg",
+   "w_parse/sheets/Df_VGdZTR2m_2.jpg",
+   "w_parse/sheets/Df_VGdZTR2m_3.jpg"
+  ]
+ },
+ {
+  "code": "DgT6_VnOYHl",
+  "handle": "jiwwwwwooooo",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "Sento",
+    "search_name": "Sento",
+    "address_raw": null,
+    "hint": "일산",
+    "order": 0,
+    "from": "video",
+    "confidence": "medium",
+    "opening_hours": null,
+    "opening_hours_text": "24시간입니다",
+    "menus": null,
+    "seen": [
+     "캡션은 「🤫」 하나이고 위치 태그 「경제적 자유 만들기」(37.4214, 126.9851)는 장소가 아님",
+     "cover.jpg: 「Since 2000 일산에 오래된 일본풍 사우나..」",
+     "0.5초 프레임(w_parse/DgT6_VnOYHl/odd_0.jpg 의 d002 ~ d003, 확대 sento.jpg): 건물 정면 간판 「Sento」, 자막 「시간이 멈춘 일본풍 목욕탕..」. 건물 정면 간판 글자라 이름으로 뽑았지만 일본어로 목욕탕을 뜻하는 낱말이기도 해서 confidence 는 medium",
+     "f03.jpg: 안쪽 식당 안내 「식당 영업종료 시간(저녁8시)」, 「목요일은 식당 휴무입니다」, 「팔빙수 미숫가루」는 안의 식당 것이라 영업시간과 메뉴로 적지 않음. 마지막 장면(d066) 자막 「단골들만 있는거같더라구요.. 24시간입니다」"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "w_parse/sheets/DgT6_VnOYHl_0.jpg",
+   "w_parse/sheets/DgT6_VnOYHl_1.jpg",
+   "w_parse/sheets/DgT6_VnOYHl_2.jpg",
+   "w_parse/DgT6_VnOYHl/odd_0.jpg",
+   "w_parse/DgT6_VnOYHl/odd_1.jpg",
+   "w_parse/DgT6_VnOYHl/odd_2.jpg",
+   "w_parse/DgT6_VnOYHl/sento.jpg"
+  ]
+ },
+ {
+  "code": "DaM2b13yjiT",
+  "handle": "wonpick___",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "백양숯불갈비이수점",
+    "search_name": "백양숯불갈비 이수점",
+    "address_raw": "서울 동작구 동작대로27다길 12 1층",
+    "hint": "이수역 서울 동작구",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "phone": "070-4133-0704",
+    "opening_hours": null,
+    "opening_hours_text": "16:30 오픈",
+    "menus": [
+     {
+      "name": "생갈비 (300g)",
+      "price": null
+     },
+     {
+      "name": "양념갈비 (300g)",
+      "price": null
+     },
+     {
+      "name": "갈비 반반 SET",
+      "price": null
+     }
+    ],
+    "seen": [
+     "캡션 「#백양숯불갈비이수점」, 「📍 주소: 서울 동작구 동작대로27다길 12 1층 (이수역 13번 출구 근처)」, 「⏰ 영업시간: 16:30 오픈」, 「📞 전화번호: 070-4133-0704」, 「생갈비(300g) + 양념갈비(300g) 다 맛볼 수 있는 **’갈비 반반 SET‘**」. 계정 태그 「baekyang_isu」",
+     "f15.jpg: 간판 「백양숯불갈비 이수점」, 세움 배너 「양념갈비 3,600원」, 「생갈비 4,200원」(w_parse/zoom/DaM2_f15_banner.jpg). 배너 가격은 양이 적혀 있지 않아 300g 메뉴 가격으로 적지 않음",
+     "f05.jpg, f06.jpg: 자막 「1,000원」, 「500원」은 공깃밥 장면이지만 메뉴 이름이 없어 적지 않음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "w_parse/sheets/DaM2b13yjiT_0.jpg",
+   "w_parse/sheets/DaM2b13yjiT_1.jpg",
+   "w_parse/sheets/DaM2b13yjiT_2.jpg",
+   "w_parse/zoom/DaM2_f15_banner.jpg"
+  ]
+ },
+ {
+  "code": "DfNBl9rOMEm",
+  "handle": "id_log_archive",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "유지커피웍스",
+    "search_name": "유지커피웍스",
+    "address_raw": null,
+    "hint": "제주 제주시",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "캡션 1 ~ 9번과 괄호 동네(제주시, 안덕면, 한림읍, 성산읍)를 번호 순서대로 적음. cover.jpg 「제주 가면 무조건 가봐야 할 건축 9곳」, f02.jpg 와 f10.jpg 지도 「제주 건축공간 9곳」 목록이 캡션 9곳과 같음",
+     "1번. 영상 2초 프레임에는 이 칸 장면이 없고 f10.jpg, f11.jpg 끝 지도 목록 「1 유지커피웍스」"
+    ]
+   },
+   {
+    "name_as_written": "본태박물관",
+    "search_name": "본태박물관",
+    "address_raw": null,
+    "hint": "제주 안덕면",
+    "order": 1,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "2번. f03.jpg: 「2. 본태박물관 Bonte Museum」"
+    ]
+   },
+   {
+    "name_as_written": "방주교회",
+    "search_name": "방주교회",
+    "address_raw": null,
+    "hint": "제주 안덕면",
+    "order": 2,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "3번. f04.jpg: 「3. 방주교회 Bangju Church」"
+    ]
+   },
+   {
+    "name_as_written": "수풍석미술관",
+    "search_name": "수풍석미술관",
+    "address_raw": null,
+    "hint": "제주 안덕면",
+    "order": 3,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "4번. f05.jpg: 「4. 수풍석미술관 Water, Wind & Stone Museums」, 「사전 예약으로만 관람 가능한 공간」"
+    ]
+   },
+   {
+    "name_as_written": "제주도립 김창열미술관",
+    "search_name": "제주도립 김창열미술관",
+    "address_raw": null,
+    "hint": "제주 한림읍",
+    "order": 4,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "5번. f06.jpg: 「5. 제주도립 김창열미술관 Kim Tschang-Yeul Art Museum」"
+    ]
+   },
+   {
+    "name_as_written": "유동룡미술관",
+    "search_name": "유동룡미술관",
+    "address_raw": null,
+    "hint": "제주 한림읍",
+    "order": 5,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "6번. 영상 2초 프레임에는 이 칸 장면이 없고 f10.jpg, f11.jpg 끝 지도 목록 「6 유동룡미술관」"
+    ]
+   },
+   {
+    "name_as_written": "오설록 티뮤지엄",
+    "search_name": "오설록 티뮤지엄",
+    "address_raw": null,
+    "hint": "제주 안덕면",
+    "order": 6,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "입장료",
+      "price": 0
+     }
+    ],
+    "seen": [
+     "7번. f07.jpg: 「7. 오설록 티뮤지엄 Osulloc Tea Museum」, 「무료입장으로 즐기는 녹차밭과 차 문화」. 캡션 「입장료 0원」을 메뉴로 적음"
+    ]
+   },
+   {
+    "name_as_written": "유민 아르누보 뮤지엄",
+    "search_name": "유민 아르누보 뮤지엄",
+    "address_raw": null,
+    "hint": "제주 성산읍",
+    "order": 7,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "8번. f08.jpg: 「8. 유민 아르누보 뮤지엄 Yumin Art Nouveau Museum」"
+    ]
+   },
+   {
+    "name_as_written": "글라스하우스",
+    "search_name": "글라스하우스",
+    "address_raw": null,
+    "hint": "제주 성산읍",
+    "order": 8,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "9번. f09.jpg: 「9. 글라스하우스 Glass House」"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "w_parse/sheets/DfNBl9rOMEm_0.jpg",
+   "w_parse/sheets/DfNBl9rOMEm_1.jpg"
+  ]
+ },
+ {
+  "code": "DgSX-MnT8pq",
+  "handle": "mang1gyung",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "마포365천문대",
+    "search_name": "마포365천문대",
+    "address_raw": "서울시 마포구 토정로 98",
+    "hint": "서울 마포구",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "캡션 「*장소: 서울시 마포구 토정로 98 (마포365천문대)」, 「성인 기준 단돈 5천원이면 참여 가능합니다」(메뉴 이름이 아니라 적지 않음). 위치 태그 「마포구」",
+     "0.jpg: pexel 별 사진 위 글자 「마포 365 천문대」, 「5천원으로 별 보는, 마포구 한강뷰 천문대」, 「MANGWONGYUNG」(올린 계정 표시)"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "0.jpg"
+  ]
+ },
+ {
+  "code": "Dfs4-UOSwys",
+  "handle": "mingddo.jeju",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "카페야원",
+    "search_name": "카페야원",
+    "address_raw": "제주시 조천읍 번영로 1218",
+    "hint": "제주 조천읍 대흘리",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "phone": "0507-1415-1733",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "seen": [
+     "캡션 「📌 카페야원 @jejucafeyawon 📍 제주시 조천읍 번영로 1218 🕗 매일 11:00 ~ 18:00 📞 0507-1415-1733」, 해시태그 「#야원 #카페야원」, 위치 태그 「대흘리」, 계정 태그 「jejucafeyawon」",
+     "cover.jpg: 「비 올때 더 운치있는 고즈넉한 제주 한옥 카페」, f01.jpg 「Rainy day cafe in jeju」. 메뉴 이름과 가격은 없음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "w_parse/sheets/Dfs4-UOSwys_0.jpg"
+  ]
+ }
+]

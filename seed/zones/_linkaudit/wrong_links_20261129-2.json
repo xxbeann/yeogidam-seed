@@ -1,0 +1,2291 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-29T23:11:00+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 20개에 앱이 붙인 장소 연결 275건 감사(2026-11-29 13:17:30 UTC 조회, media_places.id 40092~41669 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "2026-11-29 15:01 KST 부터 운영 서버에서 인스타 게시물 페이지가 로그인 페이지로 돌려져, 대상 20개 가운데 15개는 운영 캡션이 로그인 안내 문구였다. 이 게시물들은 노트북에서 받은 원본 캡션으로 대조했다.",
+  "같은 상호 같은 도시 매장이어도 글의 동네와 매장 사진이 지점 단서가 되면 그 동네 지점으로 바꾼다(예당 맛집 글의 공차 교보타워점을 예술의전당점으로, 정콩 2026-11-29).",
+  "카카오에 없는 명소 칸에 근처 다른 장소가 붙었으면 칸 지번과 같은 카카오 장소로 바꾼다(싱계물공원 칸을 신창풍차해안도로로, 2026-11-29 장봉도 기준).",
+  "해외의 옳은 가게가 구글 지도에서 「임시 휴업」이어도 폐업함 표시가 없으면 붙인다(오사카 湯あみ, 﨑ちゃんラーメン)."
+ ],
+ "items": [
+  {
+   "link_id": 41397,
+   "wrong_place_id": 22036,
+   "shortcode": "DgUR2pdjzAO",
+   "media_id": 18646,
+   "wrong_place_name": "酒場 YOSOMI",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJg0HTGJnnAGARnIJph9xLM4s",
+    "name": "おでん酒場 湯あみ (Yuami, Oden-Sakaba)",
+    "local_name": "ゆあみ",
+    "category": "음식점",
+    "address": "6-2 Naniwacho, Kita Ward, Osaka, 530-0022 일본",
+    "latitude": 34.7076787,
+    "longitude": 135.5100082,
+    "telephone": "+81 6-7777-5398",
+    "country_code": "JP",
+    "business_status": "임시 휴업",
+    "source": "구글 지도 장소 화면(2026-11-29 seed-data 확인)",
+    "note": "구글 지도 장소 화면에 「임시 휴업」 표시가 있습니다(덴고나카자키도리 상점가 1층)."
+   },
+   "already_linked": null,
+   "reason": "사진 칸은 「Yuami, Oden-Sakaba」(おでん酒場 湯あみ, 오사카 기타구 나니와초 6-2, 오뎅 국물 우동)인데, 붙은 장소는 이름이 다른 兎我野町의 酒場 YOSOMI 다. 웹(foodle)에서 湯あみ 주소를 확인했다. 구글 지도에서 옳은 가게를 찾았다(본 세션). 구글 지도에 「임시 휴업」 표시가 있지만 폐업은 아니라 붙인다.",
+   "external_place_id": "ChIJy2mTWJ_nAGARPxxxrDfhCBI",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 41399,
+   "wrong_place_id": 22038,
+   "shortcode": "DgUR2pdjzAO",
+   "media_id": 18646,
+   "wrong_place_name": "이치란 도톤보리점 별관",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJfRvwDADnAGARIwoRg1c8sG8",
+    "name": "sakichan ramen",
+    "local_name": "﨑ちゃんラーメン",
+    "category": "음식점",
+    "address": "1 Chome-5-1 Minamihonmachi, Chuo Ward, Osaka, 541-0054 일본",
+    "latitude": 34.6829396,
+    "longitude": 135.5083842,
+    "telephone": "+81 6-6266-3312",
+    "country_code": "JP",
+    "business_status": "임시 휴업",
+    "source": "구글 지도 장소 화면(2026-11-29 seed-data 확인)",
+    "note": "구글 지도 장소 화면에 「임시 휴업」 표시가 있고, 리뷰에 밤에는 야키니쿠 가게 자리라고 적혀 있습니다."
+   },
+   "already_linked": null,
+   "reason": "사진 칸은 「sakichan ramen, 고기 듬뿍 들어간 중식 스타일 라멘」(붉은 테 그릇)인데, 붙은 장소는 돈코츠 체인 이치란 도톤보리점 별관이라 다른 가게다. 웹 검색(일본어, 한국어, 영어)으로는 sakichan ramen 의 주소를 찾지 못했다. 구글 지도에서 옳은 가게를 찾았다(본 세션). 구글 지도에 「임시 휴업」 표시가 있지만 폐업은 아니라 붙인다.",
+   "external_place_id": "ChIJK7TL6RTnAGARYiifaSOuOFM",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 41402,
+   "wrong_place_id": 22041,
+   "shortcode": "DgUR2pdjzAO",
+   "media_id": 18646,
+   "wrong_place_name": "월도프 아스토리아 오사카",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJUWEbKRr7AGARQ4xTSnrNM1I",
+    "name": "New Astoria (ニューアストリア)",
+    "local_name": "ニューアストリア",
+    "category": "카페",
+    "address": "일본 〒560-0082 Osaka, Toyonaka, Shinsenri Higashimachi, 1 Chome−3, せんちゅうパル専門店街 B1階",
+    "latitude": 34.8091217,
+    "longitude": 135.4951324,
+    "telephone": "+81 6-6831-2537",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-11-29 seed-data 확인)",
+    "note": null
+   },
+   "already_linked": null,
+   "reason": "사진 칸은 「New Astoria, 55년 전통 카츠산도 맛집」인 킷사텐 ニューアストリア 인데, 붙은 장소는 이름 일부만 겹치는 호텔 월도프 아스토리아 오사카다. 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "ChIJ5YDVAwDnAGARnv2oTYJOmo0",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 41405,
+   "wrong_place_id": 22044,
+   "shortcode": "DgUR2pdjzAO",
+   "media_id": 18646,
+   "wrong_place_name": "마루호 베이커리",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJbXeDQaOMGGARjHwIrR1NiuQ",
+    "name": "마루호",
+    "local_name": "燻製居酒屋まるほ",
+    "category": "음식점",
+    "address": "일본 〒150-0001 Tokyo, Shibuya, Jingumae, 3 Chome−21−21 とびたビル B1F",
+    "latitude": 35.6706831,
+    "longitude": 139.7075436,
+    "telephone": "+81 3-6459-2674",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-11-29 seed-data 확인)",
+    "note": null
+   },
+   "already_linked": null,
+   "reason": "사진 칸은 「마루호, 수제 훈제햄으로 만든 치즈카츠 정식」인데, 붙은 장소는 이타바시 오야구치의 빵집 마루호 베이커리(1965년쯤 문을 연 동네 빵집)라 다른 가게다. 웹 검색으로는 칸의 정식집 주소를 찾지 못했다. 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "ChIJ-2yQIzTtGGAR_YWCi30Nsp8",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 41415,
+   "wrong_place_id": 22053,
+   "shortcode": "DgUR2pdjzAO",
+   "media_id": 18646,
+   "wrong_place_name": "우나기 도코로 야마미치",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJryJ6dne4QzURjFAW9odOyfY",
+    "name": "いち川 (Ichikawa, 장어)",
+    "local_name": "うなぎ処 いち川 戸畑店",
+    "category": "음식점",
+    "address": "2 Chome-11-9 Shinike, Tobata Ward, Kitakyushu, Fukuoka 804-0082 일본",
+    "latitude": 33.8977834,
+    "longitude": 130.8263389,
+    "telephone": "+81 93-882-5200",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-11-29 seed-data 확인)",
+    "note": null
+   },
+   "already_linked": null,
+   "reason": "사진 칸은 「우나기토코로 이치카와」(이치카와)인데 붙은 장소는 이름이 다른 야쿠인의 うなぎ処 山道(야마미치)다. 후쿠오카현의 이름난 장어집 いち川(기타큐슈 도바타구)이 칸 이름과 맞는다. 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "ChIJ-ZkDcMGRQTUR6k-tO2_IDqA",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 41450,
+   "wrong_place_id": 22082,
+   "shortcode": "C9KO1gQyXrk",
+   "media_id": 18653,
+   "wrong_place_name": "신창풍차해안도로싱계물휴게소오징어덕장",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "26239274",
+    "name": "신창풍차해안도로",
+    "address": "제주특별자치도 제주시 한경면 신창리 1322-1",
+    "road_address": null,
+    "latitude": 33.343081026740045,
+    "longitude": 126.17420604655737,
+    "category": "여행 > 관광,명소 > 드라이브코스",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "카드 「싱계물공원」(신창리 1322-1)에 공원 옆 오징어덕장 음식점이 붙었다. 싱계물공원은 카카오에 없고 카드 지번과 같은 카카오 장소가 신창풍차해안도로라, 길 이름 장소가 없을 때 감싸는 장소를 붙인 2026-11-29 장봉도 기준대로 신창풍차해안도로로 바꾼다(본 세션)"
+  },
+  {
+   "link_id": 41461,
+   "wrong_place_id": 22093,
+   "shortcode": "C9KO1gQyXrk",
+   "media_id": 18653,
+   "wrong_place_name": "형제해안도로",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "11055702",
+    "name": "사계해변",
+    "address": "제주특별자치도 서귀포시 안덕면 사계리",
+    "road_address": null,
+    "latitude": 33.2286582703756,
+    "longitude": 126.3085978558,
+    "category": "여행 > 관광,명소 > 해수욕장,해변",
+    "telephone": "064-760-4372",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "카드는 사계리 바닷가(노란 사암 해안)를 소개했는데 붙은 장소는 드라이브코스 형제해안도로다. 카카오 검색 API 에서 「사계해안」은 형제해안도로 하나만 돌려주지만, 카카오맵에 해수욕장,해변 분류의 사계해변(11055702, 안덕면 사계리, 영업 중)이 있고 네이버도 같은 바닷가를 「사계해안」(해수욕장,해변)으로 적어서 사계해변으로 바꾼다."
+  },
+  {
+   "link_id": 41476,
+   "wrong_place_id": 22106,
+   "shortcode": "DfMKfDWTcf8",
+   "media_id": 18655,
+   "wrong_place_name": "행복떡방",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "2003202449",
+    "name": "동문떡방",
+    "address": "제주특별자치도 제주시 일도일동 1144-7",
+    "road_address": "제주특별자치도 제주시 동문로4길 18",
+    "latitude": 33.51225017323841,
+    "longitude": 126.52734406945916,
+    "category": "가정,생활 > 식품판매",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "5가지 맛 냉동 10개 작은포장",
+      "price": 12000
+     },
+     {
+      "name": "5가지 맛 냉동 25개 작은박스",
+      "price": 23000
+     },
+     {
+      "name": "5가지 맛 냉동 48개 큰박스",
+      "price": 40000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2003202449",
+     "menus": "DfMKfDWTcf8"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션과 영상의 가게는 제주 동문시장의 동문떡방인데 붙은 장소는 충남 서산시 동문동의 행복떡방이다. 검색 API 에는 없고 카카오맵 웹에 동문떡방(2003202449, 제주시 동문로4길 18, 영업 중)이 있으며, 네이버 지역 검색도 같은 주소를 동문재래시장 안 동문떡방으로 적는다. 영업시간은 카카오맵, 메뉴는 카카오맵에 없어 영상 속 가격표(5가지 맛 냉동 세 가지)에서 적었다."
+  },
+  {
+   "link_id": 41545,
+   "wrong_place_id": 19994,
+   "shortcode": "DfYrilSm7Pz",
+   "media_id": 18665,
+   "wrong_place_name": "백온",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "46번 칸은 서귀포시 하효동 1303 의 양식당 백온(전복게우 리조또)인데, 붙은 장소는 경북 고령군 성산면의 농자재 업체 백온이다. 카카오 검색 API 와 카카오맵 웹에는 서귀포 백온이 없고(같은 건물 칠십리로658번길 27-13 에는 1층 103호 오 솔레미오와 2층 갤러리레브만 있음), 네이버 지역 검색에만 1층 102호 백온(이탈리아음식)으로 있어서 옳은 카카오 장소를 붙이지 못하고 연결을 뺀다."
+  },
+  {
+   "link_id": 41588,
+   "wrong_place_id": 22148,
+   "shortcode": "DgUx_fRifaY",
+   "media_id": 18672,
+   "wrong_place_name": "공차 교보타워점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1912176769",
+    "name": "공차 예술의전당점",
+    "address": "서울 서초구 서초동 700",
+    "road_address": "서울 서초구 남부순환로 2406",
+    "latitude": 37.4802398358305,
+    "longitude": 127.014215012998,
+    "category": "음식점 > 카페 > 공차",
+    "telephone": "02-581-3346",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "21:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "솔티드 고구마 밀크티",
+      "price": null
+     },
+     {
+      "name": "미니펄 망고 밀크",
+      "price": null
+     },
+     {
+      "name": "미니펄 딸기 밀크티",
+      "price": null
+     },
+     {
+      "name": "피스타치오 밀크티",
+      "price": null
+     },
+     {
+      "name": "제주 그린 밀크티",
+      "price": null
+     },
+     {
+      "name": "브라운슈가 쥬얼리 밀크티",
+      "price": null
+     },
+     {
+      "name": "딸기 쥬얼리 밀크티",
+      "price": null
+     },
+     {
+      "name": "얼그레이 밀크티",
+      "price": null
+     },
+     {
+      "name": "자스민 밀크티",
+      "price": null
+     },
+     {
+      "name": "우롱 밀크티",
+      "price": null
+     },
+     {
+      "name": "블랙 밀크티",
+      "price": null
+     },
+     {
+      "name": "타로 밀크티",
+      "price": null
+     },
+     {
+      "name": "초콜렛 밀크티",
+      "price": null
+     },
+     {
+      "name": "초코바른 초코 스무디",
+      "price": null
+     },
+     {
+      "name": "초코바른 제주 그린 스무디",
+      "price": null
+     },
+     {
+      "name": "초코바른 피스타치오 스무디",
+      "price": null
+     },
+     {
+      "name": "밀크 쿠앤크 스무디",
+      "price": null
+     },
+     {
+      "name": "브라운슈가 쥬얼리 치즈폼 스무디",
+      "price": null
+     },
+     {
+      "name": "미니펄 망고 크러쉬",
+      "price": null
+     },
+     {
+      "name": "미니펄 딸기 크러쉬",
+      "price": null
+     },
+     {
+      "name": "타로 스무디",
+      "price": null
+     },
+     {
+      "name": "레몬 요구르트 스무디",
+      "price": null
+     },
+     {
+      "name": "초코멜로 스무디",
+      "price": null
+     },
+     {
+      "name": "초콜렛 쿠키&크림 스무디",
+      "price": null
+     },
+     {
+      "name": "딸기 쿠키 스무디",
+      "price": null
+     },
+     {
+      "name": "딸기 쥬얼리 요구르트 크러쉬",
+      "price": null
+     },
+     {
+      "name": "제주 그린 스무디",
+      "price": null
+     },
+     {
+      "name": "망고 스무디",
+      "price": null
+     },
+     {
+      "name": "청포도 스무디",
+      "price": null
+     },
+     {
+      "name": "자스민티",
+      "price": null
+     },
+     {
+      "name": "우롱티",
+      "price": null
+     },
+     {
+      "name": "블랙티",
+      "price": null
+     },
+     {
+      "name": "얼그레이티",
+      "price": null
+     },
+     {
+      "name": "허니 자몽 블랙티",
+      "price": null
+     },
+     {
+      "name": "청포도 크림치즈폼",
+      "price": null
+     },
+     {
+      "name": "레몬 자스민티",
+      "price": null
+     },
+     {
+      "name": "레몬 요구르트",
+      "price": null
+     },
+     {
+      "name": "청귤 스파클링 티",
+      "price": null
+     },
+     {
+      "name": "자몽 요구르트",
+      "price": null
+     },
+     {
+      "name": "패션 프룻 히비스커스",
+      "price": null
+     },
+     {
+      "name": "자몽 자스민티",
+      "price": null
+     },
+     {
+      "name": "청포도 자스민티",
+      "price": null
+     },
+     {
+      "name": "망고 주스",
+      "price": null
+     },
+     {
+      "name": "망고 요구르트",
+      "price": null
+     },
+     {
+      "name": "아메리카노",
+      "price": null
+     },
+     {
+      "name": "카페 스무디 with 블랙티(공차치노)",
+      "price": null
+     },
+     {
+      "name": "얼그레이 아메리카노",
+      "price": null
+     },
+     {
+      "name": "카페 모카",
+      "price": null
+     },
+     {
+      "name": "공차 슈페너",
+      "price": null
+     },
+     {
+      "name": "바닐라 카페라떼",
+      "price": null
+     },
+     {
+      "name": "카페라떼",
+      "price": null
+     },
+     {
+      "name": "사리곰탕 펄국",
+      "price": null
+     },
+     {
+      "name": "머쉬룸 수프",
+      "price": null
+     },
+     {
+      "name": "신라면툼바 펄볶이",
+      "price": null
+     },
+     {
+      "name": "밀크티 롤 크레이프",
+      "price": null
+     },
+     {
+      "name": "솔티트 황치즈 쫀득바",
+      "price": null
+     },
+     {
+      "name": "블랙 스모어 쫀득바",
+      "price": null
+     },
+     {
+      "name": "아이스 밀크티 펄케이크",
+      "price": null
+     },
+     {
+      "name": "투움바 소시지 브리또",
+      "price": null
+     },
+     {
+      "name": "스모크 불고기 브리또",
+      "price": null
+     },
+     {
+      "name": "시그니처 스콘",
+      "price": null
+     },
+     {
+      "name": "불맛 매콤 바비큐 브리또",
+      "price": null
+     },
+     {
+      "name": "요규르트 쿠키 슈스틱",
+      "price": null
+     },
+     {
+      "name": "초코 쿠키 슈스틱",
+      "price": null
+     },
+     {
+      "name": "오리지널 펄볶이",
+      "price": null
+     },
+     {
+      "name": "바질 토마토 크림치즈 베이글 샌드위치",
+      "price": null
+     },
+     {
+      "name": "어니언 크림 치즈 베이글 샌드위치",
+      "price": null
+     },
+     {
+      "name": "연유 크림 카스텔라",
+      "price": null
+     },
+     {
+      "name": "그릴드 핫치킨 브리또",
+      "price": null
+     },
+     {
+      "name": "스틱 치즈케익",
+      "price": null
+     },
+     {
+      "name": "쿠키 앤 크림 스틱 치즈케익",
+      "price": null
+     },
+     {
+      "name": "블랙티 공빵(블랙티 공차 앙금빵)",
+      "price": null
+     },
+     {
+      "name": "우유 공빵(우유 공차 앙금빵)",
+      "price": null
+     },
+     {
+      "name": "트러플 베이글칩",
+      "price": null
+     },
+     {
+      "name": "솔티드 버터 고구마 칩",
+      "price": null
+     },
+     {
+      "name": "리얼 브라우니 쿠키",
+      "price": null
+     },
+     {
+      "name": "마카다미아 쿠키",
+      "price": null
+     },
+     {
+      "name": "초코칩 청크 쿠키",
+      "price": null
+     },
+     {
+      "name": "발아통밀 두부 과자",
+      "price": null
+     },
+     {
+      "name": "팥붕 밀크티 아이스크림",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1912176769",
+     "menus": "https://place.map.kakao.com/1912176769"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "예당 근처 맛집 글의 카페 카드가 공차 매장 사진과 「시간 애매할 땐 공차에서」를 적었고 같은 카드의 테라로사가 예술의전당점이라, 강남역 교보타워점 대신 같은 비타민스테이션의 공차 예술의전당점으로 바꾼다(정콩 결정)"
+  },
+  {
+   "link_id": 41597,
+   "wrong_place_id": 22154,
+   "shortcode": "DgUIVz5yII6",
+   "media_id": 18675,
+   "wrong_place_name": "백양숯불갈비 수영직영점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1616871993",
+    "name": "백양숯불갈비 이수점",
+    "address": "서울 동작구 사당동 140-22",
+    "road_address": "서울 동작구 동작대로27다길 12",
+    "latitude": 37.48702455256618,
+    "longitude": 126.9803484238691,
+    "category": "음식점 > 한식 > 육류,고기 > 갈비",
+    "telephone": "070-4133-0704",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "23:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "23:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "23:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "23:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "23:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "23:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "갈비 반반 SET (600g)",
+      "price": 23400
+     },
+     {
+      "name": "⭐️하루 한정 판매⭐️ 양념목살 SET (600g)",
+      "price": 23400
+     },
+     {
+      "name": "진짜 생갈비(100g)",
+      "price": 4200
+     },
+     {
+      "name": "진짜 양념갈비(100g)",
+      "price": 3600
+     },
+     {
+      "name": "살얼음냉면",
+      "price": 6900
+     },
+     {
+      "name": "양푼이 김치찌개",
+      "price": 6900
+     },
+     {
+      "name": "머슴밥",
+      "price": 1000
+     },
+     {
+      "name": "마님밥",
+      "price": 500
+     },
+     {
+      "name": "진국 된장찌개",
+      "price": 6900
+     },
+     {
+      "name": "불냉면",
+      "price": 6900
+     },
+     {
+      "name": "비빔냉면",
+      "price": 6900
+     },
+     {
+      "name": "양념 목살(100g)",
+      "price": 3600
+     },
+     {
+      "name": "껍데기 (150g)",
+      "price": 6900
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1616871993",
+     "menus": "https://place.map.kakao.com/1616871993"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션의 가게는 이수역 백양숯불갈비 이수점인데 붙은 장소는 같은 체인의 부산 수영직영점이다. 카카오 검색 API 의 백양숯불갈비 이수점(1616871993, 사당동 140-22, 영업 중)이 캡션 지번과 같고, 카카오맵 영업시간 16:30~23:30 도 캡션과 맞는다."
+  },
+  {
+   "link_id": 41642,
+   "wrong_place_id": 19994,
+   "shortcode": "DfWiNZGFZ3g",
+   "media_id": 18678,
+   "wrong_place_name": "백온",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "46번 칸은 서귀포시 하효동 1303 의 양식당 백온(전복게우 리조또)인데, 붙은 장소는 경북 고령군 성산면의 농자재 업체 백온이다. 카카오 검색 API 와 카카오맵 웹에는 서귀포 백온이 없고(같은 건물 칠십리로658번길 27-13 에는 1층 103호 오 솔레미오와 2층 갤러리레브만 있음), 네이버 지역 검색에만 1층 102호 백온(이탈리아음식)으로 있어서 옳은 카카오 장소를 붙이지 못하고 연결을 뺀다."
+  },
+  {
+   "link_id": 41651,
+   "wrong_place_id": 20003,
+   "shortcode": "DfWiNZGFZ3g",
+   "media_id": 18678,
+   "wrong_place_name": "페블비치",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "334369411",
+    "name": "페를로",
+    "address": "제주특별자치도 서귀포시 안덕면 덕수리 2155-4",
+    "road_address": "제주특별자치도 서귀포시 안덕면 덕수회관로74번길 33",
+    "latitude": 33.2567316823866,
+    "longitude": 126.306136087347,
+    "category": "음식점 > 양식 > 이탈리안",
+    "telephone": "010-5752-9501",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "문어보말파스타",
+      "price": 26500
+     },
+     {
+      "name": "풍기피자",
+      "price": 27000
+     },
+     {
+      "name": "흑돼지 잠봉 피자",
+      "price": 29000
+     },
+     {
+      "name": "성게어란파스타",
+      "price": 26500
+     },
+     {
+      "name": "흑돼지라구파스타",
+      "price": null
+     },
+     {
+      "name": "흑돼지스테이크",
+      "price": null
+     },
+     {
+      "name": "달고기 fish스테이크",
+      "price": null
+     },
+     {
+      "name": "돼지목살스테이크세트 (2인)",
+      "price": 87000
+     },
+     {
+      "name": "돼지목살스테이크세트 (3인)",
+      "price": 98000
+     },
+     {
+      "name": "한우 채끝등심 스테이크 세트 (2인)",
+      "price": 108000
+     },
+     {
+      "name": "한우 채끝등심 스테이크 세트( 3인)",
+      "price": 120000
+     },
+     {
+      "name": "돼지목살스테이크 (280g)",
+      "price": 45000
+     },
+     {
+      "name": "한우 채끝등심 스테이크 (200g)",
+      "price": 68000
+     },
+     {
+      "name": "마르게리따",
+      "price": 25000
+     },
+     {
+      "name": "콰트로포르마지",
+      "price": 27000
+     },
+     {
+      "name": "미니 청귤 샐러드",
+      "price": 10500
+     },
+     {
+      "name": "아마트리치아나",
+      "price": 25000
+     },
+     {
+      "name": "흑돼지 까르보나라",
+      "price": 25000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/334369411",
+     "menus": "https://place.map.kakao.com/334369411"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "55번 칸은 서귀포시 안덕면 덕수리 2155-4 의 페를로(돌문어보말 파스타)인데, 붙은 장소는 강원 양양군 강현면의 숙박 업소 페블비치다. 카카오 페를로(334369411, 이탈리안)는 지번이 칸 주소와 같고 카카오맵에서 영업 중이며, 운영에는 같은 목록의 18665 에 붙은 장소 20078 로 이미 있다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DgUR2pdjzAO",
+   "media_id": 18646,
+   "order": 9,
+   "name_in_post": "야키토리 타카하시",
+   "place": null,
+   "seen": "slide_03.jpg 1칸 「야키토리 타카하시」",
+   "reason": "게시물이 일본 맛집 목록의 한 칸으로 소개한 가게다. 사진 칸 이름과 오야코동, 미슐랭 설명이 맞는 가게를 웹에서 찾았다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJqUx8-_qKGGARjJy8rHEs_Lo",
+    "name": "ぎたろう軍鶏 炭火焼鳥 たかはし",
+    "local_name": "ぎたろう軍鶏 炭火焼鳥たかはし",
+    "category": "음식점",
+    "address": "일본 〒141-0031 Tokyo, Shinagawa City, Nishigotanda, 1 Chome−7−1 リビオ五反田プラグマＧタワー",
+    "latitude": 35.625129,
+    "longitude": 139.7238073,
+    "telephone": "+81 3-5436-9677",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-11-29 seed-data 확인)",
+    "note": null
+   },
+   "found_shop": {
+    "name": "ぎたろう軍鶏 炭火焼鳥 たかはし",
+    "local_name": "ぎたろう軍鶏 炭火焼鳥 たかはし",
+    "address": "東京都品川区西五反田1-7-1 リビオ五反田プラグマGタワー 2F (五反田駅)",
+    "note": "slide_03.jpg 1칸 「야키토리 타카하시, 미슐랭 받은 야키토리집의 오야코동」. Retty 가 「별 받은 야키토리집이 내는 점심 오야코동(군계와 반숙 달걀)」 가게로 이곳을 적었습니다. 미슐랭 1스타 焼鳥 髙はし(니혼바시 2-10-11 2F)는 1만 2천 엔 코스만 내고 오야코동 기록이 없어 고르지 않았습니다."
+   }
+  },
+  {
+   "shortcode": "DgUR2pdjzAO",
+   "media_id": 18646,
+   "order": 10,
+   "name_in_post": "규탄아라",
+   "place": null,
+   "seen": "slide_03.jpg 2칸 「규탄아라」",
+   "reason": "게시물이 일본 맛집 목록의 한 칸으로 소개한 가게다. 사진 칸 「규탄아라」(牛たん 荒)는 매장이 하나라 그 매장을 적었다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJ5x3BD9GMGGAR-vCOwmC-pOM",
+    "name": "牛たん 荒 新宿西口店",
+    "local_name": "牛たん 荒 新宿店",
+    "category": "음식점",
+    "address": "일본 〒160-0023 Tokyo, Shinjuku City, Nishishinjuku, 1 Chome−16−4 地下二階",
+    "latitude": 35.6889147,
+    "longitude": 139.6980057,
+    "telephone": "+81 3-5339-7203",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-11-29 seed-data 확인)",
+    "note": null
+   },
+   "found_shop": {
+    "name": "牛たん 荒 新宿西口店",
+    "local_name": "牛たん 荒",
+    "address": "東京都新宿区西新宿1-16-4 井門西新宿ビル B2",
+    "note": "slide_03.jpg 2칸 「규탄아라, 우설정식」. 웹에서 찾은 牛たん 荒 매장은 신주쿠니시구치점 한 곳뿐입니다."
+   }
+  },
+  {
+   "shortcode": "DgUR2pdjzAO",
+   "media_id": 18646,
+   "order": 11,
+   "name_in_post": "야키토리 타카하시",
+   "place": null,
+   "seen": "slide_03.jpg 3칸 「야키토리 타카하시」",
+   "reason": "게시물이 일본 맛집 목록의 한 칸으로 소개한 가게다. 사진 칸 이름은 9번 칸과 같은 「야키토리 타카하시」인데 설명은 「눈 앞에서 만들어주는 단품 초밥집」이고 사진도 참치 초밥이라, 글쓴이가 이름을 잘못 적은 칸으로 보여 가게를 특정할 단서가 없다. found_shop 은 null 로 둔다."
+  },
+  {
+   "shortcode": "DgUR2pdjzAO",
+   "media_id": 18646,
+   "order": 16,
+   "name_in_post": "오와리야",
+   "place": null,
+   "seen": "slide_04.jpg 4칸 「오와리야」",
+   "reason": "게시물이 일본 맛집 목록의 한 칸으로 소개한 가게다. 사진 칸 「오와리야, 대왕 새우튀김 소바」는 아사쿠사의 尾張屋 인데, 같은 이름의 본점(아사쿠사 1-7-1)과 지점이 같은 가미나리몬 거리에 있어 칸의 사진과 글로 어느 매장인지 가를 수 없다. found_shop 은 null 로 둔다."
+  },
+  {
+   "shortcode": "DgUR2pdjzAO",
+   "media_id": 18646,
+   "order": 20,
+   "name_in_post": "스아게",
+   "place": null,
+   "seen": "slide_05.jpg 4칸 「스아게」",
+   "reason": "게시물이 일본 맛집 목록의 한 칸으로 소개한 가게다. 사진 칸 「스아게, 수프카레」(그릇에 Suage)는 삿포로에 본점 Suage+, Suage2, Suage4 등 여러 매장이 있어 칸에서 매장을 가를 단서가 없다. found_shop 은 null 로 둔다."
+  },
+  {
+   "shortcode": "DgUR2pdjzAO",
+   "media_id": 18646,
+   "order": 24,
+   "name_in_post": "돈까스 와코",
+   "place": null,
+   "seen": "slide_06.jpg 4칸 「돈까스 와코」",
+   "reason": "게시물이 일본 맛집 목록의 한 칸으로 소개한 가게다. 사진 칸 「돈까스 와코」는 체인 とんかつ和幸 이고 삿포로에 스텔라플레이스, 폴타운, 아리오, 라소라 매장이 있어 칸에서 매장을 가를 단서가 없다. found_shop 은 null 로 둔다."
+  },
+  {
+   "shortcode": "DgTvnR-zQCT",
+   "media_id": 18647,
+   "order": 3,
+   "name_in_post": "스시 사카바 사시스",
+   "place": null,
+   "seen": "캡션 DAY 1 셋째 칸 「스시 사카바 사시스」, 영상 13~23초 간판 「酒場 さしす」(검은 간판에 돼지 그림, 천장에 나무 격자)와 「점심은 초밥 먹으러 왔어요」 자막",
+   "reason": "캡션과 영상이 소개한 가게라 빠진 칸이다. すし酒場 さしす 는 체인이고, 타베로그상 텐진점(今泉1-13-21)은 17:00 부터라 점심 자막과 맞지 않지만 하카타역 두 지점 가운데 하나를 고를 단서가 영상에 없어 found_shop 을 비우고 묻는다. 영상 프레임의 검은 간판(すし酒場 돼지 さしす), 검은 사선 격자 천장, 파란 줄 흰 노렌이 구글 지도 사진의 원 후쿠오카 빌딩점과 같고 11시에 열어 점심 방문과 맞아 이 지점을 붙인다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJp55_RgCRQTURIOB9OXP7uVQ",
+    "name": "스시 사카바 사시스(すし酒場 さしす)",
+    "local_name": "すし酒場さしすワンビル店",
+    "category": "음식점",
+    "address": "일본 〒810-0001 Fukuoka, Chuo Ward, Tenjin, 1 Chome−11−1 B1F 103 区画",
+    "latitude": 33.5910081,
+    "longitude": 130.3997905,
+    "telephone": "+81 92-401-8875",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-11-29 seed-data 확인)",
+    "note": "브리프가 적은 하카타역 두 지점이 아니라 덴진의 원 후쿠오카 빌딩 지하 1층 지점입니다."
+   },
+   "found_shop": {
+    "name": "すし酒場さしすワンビル店"
+   }
+  },
+  {
+   "shortcode": "DfW7izAS0Nv",
+   "media_id": 18649,
+   "order": 3,
+   "name_in_post": "디퍼 댄 크레페",
+   "place": null,
+   "seen": "캡션 3번 「디퍼 댄 크레페, 크레페맛집」과 f12~f17 자막",
+   "reason": "캡션 3번 「디퍼 댄 크레페」와 영상 자막이 캐널시티점을 소개했고, 디퍼 댄 공식 매장 목록에 캐널시티 오파 B1F 매장이 있다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJaxduH76RQTURxiTmK0rbiuY",
+    "name": "Dipper Dan キャナルオーパ店 +PLUS+",
+    "local_name": "디퍼 댄 크레페 캐널시티 하카타점",
+    "category": "카페",
+    "address": "일본 〒812-0018 Fukuoka, Hakata Ward, Sumiyoshi, 1 Chome−2−22 キャナルシティオーパＢ１Ｆ",
+    "latitude": 33.5903371,
+    "longitude": 130.4108216,
+    "telephone": "+81 92-263-2306",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-11-29 seed-data 확인)",
+    "note": null
+   },
+   "found_shop": {
+    "name": "Dipper Dan キャナルオーパ店 +PLUS+",
+    "local_name": "ディッパーダン キャナルオーパ店",
+    "address": "福岡県福岡市博多区住吉1-2-22 キャナルシティオーパ B1F",
+    "note": "f12~f17 자막 「디퍼 댄 크레페, 캐널시티점과 텐진점에 있는 1등 크레페맛집」. 공식 사이트 매장 목록(dipperdan.jp/shop/373/)의 캐널시티 매장입니다."
+   }
+  },
+  {
+   "shortcode": "DfW7izAS0Nv",
+   "media_id": 18649,
+   "order": 4,
+   "name_in_post": "디퍼 댄 크레페",
+   "place": null,
+   "seen": "캡션 3번 「디퍼 댄 크레페, 크레페맛집」과 f12~f17 자막",
+   "reason": "같은 자막이 텐진점도 함께 소개해 2026-11-11 기준대로 두 번째 칸으로 적었다. 디퍼 댄 공식 매장 목록에서 덴진 주소 매장은 イオンショッパーズ福岡店 하나뿐이다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJ9R6KoXCRQTURlrUvlqHiFoM",
+    "name": "Dipper Dan イオンショッパーズ福岡店",
+    "local_name": "디퍼 댄 크레페",
+    "category": "카페",
+    "address": "4 Chome-4-11 Tenjin, Chuo Ward, Fukuoka, 810-0001 일본",
+    "latitude": 33.5935234,
+    "longitude": 130.3980562,
+    "telephone": "+81 92-791-8240",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-11-29 seed-data 확인)",
+    "note": null
+   },
+   "found_shop": {
+    "name": "Dipper Dan イオンショッパーズ福岡店",
+    "local_name": "ディッパーダン イオンショッパーズ福岡店",
+    "address": "福岡県福岡市中央区天神4-4-11 イオンショッパーズ福岡店 1F",
+    "note": "같은 자막의 「텐진점」. 공식 사이트 매장 목록(dipperdan.jp/shop/6787/)에서 덴진 주소를 가진 매장은 이곳 하나입니다."
+   }
+  },
+  {
+   "shortcode": "DfWiNZGFZ3g",
+   "media_id": 18678,
+   "order": 36,
+   "name_in_post": "잇칸시타",
+   "place": {
+    "kakao_place_id": "1365667514",
+    "name": "잇칸시타",
+    "address": "제주특별자치도 제주시 애월읍 신엄리 950",
+    "road_address": "제주특별자치도 제주시 애월읍 신엄안2길 54-1",
+    "latitude": 33.477072763391675,
+    "longitude": 126.37023772476917,
+    "category": "음식점 > 일식",
+    "telephone": "064-713-5450",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:50"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "텐동정식",
+      "price": 18000
+     },
+     {
+      "name": "지라시스시정식",
+      "price": 21000
+     },
+     {
+      "name": "사케동정식",
+      "price": 18000
+     },
+     {
+      "name": "미소메로동정식",
+      "price": 20000
+     },
+     {
+      "name": "잇칸규동정식",
+      "price": 18000
+     },
+     {
+      "name": "마구로우니동정식",
+      "price": 29000
+     },
+     {
+      "name": "네기토로우니동정식",
+      "price": 28000
+     },
+     {
+      "name": "돈테키정식",
+      "price": 18000
+     },
+     {
+      "name": "오늘의생선구이정식",
+      "price": 21000
+     },
+     {
+      "name": "밀푀유나베정식",
+      "price": 18000
+     },
+     {
+      "name": "스끼야끼정식",
+      "price": 19000
+     },
+     {
+      "name": "유자크림새우(5pcs)",
+      "price": 7000
+     },
+     {
+      "name": "낫또",
+      "price": 5000
+     },
+     {
+      "name": "마로구이타다끼",
+      "price": 33000
+     },
+     {
+      "name": "마로구이",
+      "price": 27000
+     },
+     {
+      "name": "스끼야끼",
+      "price": 30000
+     },
+     {
+      "name": "밀푀유나떼",
+      "price": 30000
+     },
+     {
+      "name": "유자크림새우",
+      "price": 22000
+     },
+     {
+      "name": "대파크림고로케",
+      "price": 20000
+     },
+     {
+      "name": "모듬야채튀김",
+      "price": 25000
+     },
+     {
+      "name": "차돌숙주볶음",
+      "price": 18000
+     },
+     {
+      "name": "볶음우동",
+      "price": 19000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1365667514",
+     "menus": "https://place.map.kakao.com/1365667514"
+    }
+   },
+   "seen": "slide_05.jpg 의 36번 칸 「잇칸시타, 제주시 애월읍 신엄리 950」(추천 메뉴 마구로우니동)",
+   "reason": "36번 칸 「잇칸시타, 제주시 애월읍 신엄리 950」(마구로우니동)이 이 글에만 붙지 않았다. 카카오 잇칸시타(1365667514, 일식)는 지번이 칸 주소와 같고 카카오맵에서 영업 중이며, 운영에는 같은 목록의 18665 에 붙은 장소 19985 로 이미 있다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DfW7izAS0Nv",
+   "media_id": 18649,
+   "list_total": 4,
+   "list": [
+    {
+     "position": 1,
+     "name": "이몬네 하카타점",
+     "link_id": 41429,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "이모야 킨지로 天神地下街店",
+     "link_id": 41430,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "디퍼 댄 크레페 (캐널시티점)",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 을 적음",
+     "add_google_id": "ChIJaxduH76RQTURxiTmK0rbiuY"
+    },
+    {
+     "position": 4,
+     "name": "디퍼 댄 크레페 (텐진점)",
+     "link_id": null,
+     "note": "해외 빠진 칸, 3번 칸 자막이 함께 소개한 두 번째 매장",
+     "add_google_id": "ChIJ9R6KoXCRQTURlrUvlqHiFoM"
+    }
+   ]
+  },
+  {
+   "shortcode": "DfWiNZGFZ3g",
+   "media_id": 18678,
+   "list_total": 64,
+   "list": [
+    {
+     "position": 1,
+     "name": "각지불",
+     "address_in_post": "제주시 조천읍 교래리 217",
+     "link_id": 41598,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "곰막식당",
+     "address_in_post": "제주시 구좌읍 동복리 667-1",
+     "link_id": 41599,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "다랑시",
+     "address_in_post": "제주시 일도이동 1032-2",
+     "link_id": 41600,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "마녀상회",
+     "address_in_post": "서귀포시 대정읍 무릉리 3815-1",
+     "link_id": 41601,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "몰질식육식당",
+     "address_in_post": "서귀포시 강정동 4521-8",
+     "link_id": 41602,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "미풍해장국",
+     "address_in_post": "제주시 삼도이동 143-2",
+     "link_id": 41603,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "사계흑돼지",
+     "address_in_post": "서귀포시 안덕면 사계리 933-3",
+     "link_id": 41604,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "상록식당",
+     "address_in_post": "서귀포시 토평동 1310-20",
+     "link_id": 41605,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "서현해장국",
+     "address_in_post": "제주시 애월읍 구엄리 607-4",
+     "link_id": 41606,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "수희식당",
+     "address_in_post": "서귀포시 서귀동 447",
+     "link_id": 41607,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "오조해녀의집",
+     "address_in_post": "서귀포시 성산읍 오조리 3",
+     "link_id": 41608,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "옥돔식당",
+     "address_in_post": "서귀포시 대정읍 하모리 1067-23",
+     "link_id": 41609,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "용두네해장국",
+     "address_in_post": "제주시 용담삼동 2384",
+     "link_id": 41610,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "우진해장국",
+     "address_in_post": "제주시 삼도이동 831",
+     "link_id": 41611,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "이조은식당",
+     "address_in_post": "서귀포시 색달동 2476-3",
+     "link_id": 41612,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "제주순풍해장국",
+     "address_in_post": "제주시 노형동 668",
+     "link_id": 41613,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "촌촌해녀촌",
+     "address_in_post": "제주시 구좌읍 동복리 1502",
+     "link_id": 41614,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "통일가든",
+     "address_in_post": "제주시 조천읍 조천리 2210-4",
+     "link_id": 41615,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "평대성게국수",
+     "address_in_post": "제주시 구좌읍 평대리 1945-2",
+     "link_id": 41616,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "한라식당",
+     "address_in_post": "제주시 이도이동 1176-116",
+     "link_id": 41617,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "한라원",
+     "address_in_post": "서귀포시 안덕면 서광리 산2",
+     "link_id": 41618,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "신해바라기분식",
+     "address_in_post": "제주시 일도일동 1342-4",
+     "link_id": 41619,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 23,
+     "name": "화산",
+     "address_in_post": "서귀포시 안덕면 서광리 산35-16",
+     "link_id": 41620,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "화성식당",
+     "address_in_post": "제주시 삼양이동 2137-26",
+     "link_id": 41621,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 25,
+     "name": "다람쥐식탁",
+     "address_in_post": "제주시 한림읍 동명리 1580-7",
+     "link_id": 41622,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 26,
+     "name": "데미안",
+     "address_in_post": "제주시 한경면 조수리 1621",
+     "link_id": 41623,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 27,
+     "name": "동경밥상",
+     "address_in_post": "제주시 애월읍 하귀1리 1620-5",
+     "link_id": 41624,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 28,
+     "name": "미나미비요리",
+     "address_in_post": "서귀포시 남원읍 위미리 936-7",
+     "link_id": 41625,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 29,
+     "name": "부온",
+     "address_in_post": "제주시 이도이동 2000-7",
+     "link_id": 41626,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 30,
+     "name": "서황",
+     "address_in_post": "제주시 애월읍 소길리 794-1",
+     "link_id": 41627,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 31,
+     "name": "스스럼",
+     "address_in_post": "제주시 이도이동 1179-18",
+     "link_id": 41628,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 32,
+     "name": "스시오하요",
+     "address_in_post": "제주시 용담이동 359-54",
+     "link_id": 41629,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 33,
+     "name": "시월",
+     "address_in_post": "제주시 이도이동 1989-9",
+     "link_id": 41630,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 34,
+     "name": "온오프",
+     "address_in_post": "제주시 우도면 연평리 690",
+     "link_id": 41631,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 35,
+     "name": "우동카덴",
+     "address_in_post": "제주시 조천읍 교래리 550-1",
+     "link_id": 41632,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 36,
+     "name": "잇칸시타",
+     "address_in_post": "제주시 애월읍 신엄리 950",
+     "link_id": null,
+     "note": "연결이 없어 잇칸시타(운영 19985)를 새로 붙임",
+     "add_kakao_id": "1365667514"
+    },
+    {
+     "position": 37,
+     "name": "초리",
+     "address_in_post": "제주시 삼도이동 197",
+     "link_id": 41633,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 38,
+     "name": "코미세",
+     "address_in_post": "서귀포시 서호동 1615-3",
+     "link_id": 41634,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 39,
+     "name": "킷사핫피엔도",
+     "address_in_post": "제주시 삼도일동 529-3",
+     "link_id": 41635,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 40,
+     "name": "협재수우동",
+     "address_in_post": "제주시 한림읍 협재리 1706-1",
+     "link_id": 41636,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 41,
+     "name": "달이뜨는식탁",
+     "address_in_post": "제주시 구좌읍 월정리 885",
+     "link_id": 41637,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 42,
+     "name": "둘레길",
+     "address_in_post": "제주시 한림읍 금능리 1420",
+     "link_id": 41638,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 43,
+     "name": "도우보이",
+     "address_in_post": "제주시 구좌읍 송당리 351-5",
+     "link_id": 41639,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 44,
+     "name": "리보스코화덕피자",
+     "address_in_post": "제주시 연동 1315",
+     "link_id": 41640,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 45,
+     "name": "반디파스타",
+     "address_in_post": "제주시 조천읍 함덕리 1004-29",
+     "link_id": 41641,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 46,
+     "name": "백온",
+     "address_in_post": "서귀포시 하효동 1303",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "붙은 백온은 경북 고령 농자재 업체라 뺌. 서귀포 하효동 백온은 카카오에 없고 네이버에만 있어 붙이지 못함 연결을 빼는 칸"
+    },
+    {
+     "position": 47,
+     "name": "소렉",
+     "address_in_post": "제주시 연동 272-37",
+     "link_id": 41643,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 48,
+     "name": "식당마요네즈",
+     "address_in_post": "제주시 노형동 1068-5",
+     "link_id": 41644,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 49,
+     "name": "양가형제",
+     "address_in_post": "제주시 한경면 청수리 746-8",
+     "link_id": 41645,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 50,
+     "name": "양식당",
+     "address_in_post": "제주시 용담이동 924-11",
+     "link_id": 41646,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 51,
+     "name": "예예예",
+     "address_in_post": "제주시 이도이동 314",
+     "link_id": 41647,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 52,
+     "name": "와산살롱",
+     "address_in_post": "제주시 조천읍 와산리 1636-1",
+     "link_id": 41648,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 53,
+     "name": "조이스제주",
+     "address_in_post": "서귀포시 안덕면 서광리 1903-1",
+     "link_id": 41649,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 54,
+     "name": "컬쳐드",
+     "address_in_post": "제주시 아라이동 3003-10",
+     "link_id": 41650,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 55,
+     "name": "페를로",
+     "address_in_post": "서귀포시 안덕면 덕수리 2155-4",
+     "link_id": 41651,
+     "add_kakao_id": null,
+     "note": "붙은 페블비치(강원 양양 숙박)를 페를로(334369411, 운영 20078)로 바꿈"
+    },
+    {
+     "position": 56,
+     "name": "하하호호",
+     "address_in_post": "제주시 우도면 연평리 859",
+     "link_id": 41652,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 57,
+     "name": "강정중국집",
+     "address_in_post": "서귀포시 강정동 2881-19",
+     "link_id": 41653,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 58,
+     "name": "구락",
+     "address_in_post": "서귀포시 대정읍 상모리 3834-1",
+     "link_id": 41654,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 59,
+     "name": "그시절그짬뽕",
+     "address_in_post": "제주시 한림읍 한림리 1346-9",
+     "link_id": 41655,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 60,
+     "name": "송림반점",
+     "address_in_post": "제주시 삼도이동 857-1",
+     "link_id": 41656,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 61,
+     "name": "애월 왕서방",
+     "address_in_post": "제주시 애월읍 신엄리 757-2",
+     "link_id": 41657,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 62,
+     "name": "연태만",
+     "address_in_post": "제주시 이도일동 1701-5",
+     "link_id": 41658,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 63,
+     "name": "짬뽕에취한날",
+     "address_in_post": "제주시 연동 311-21",
+     "link_id": 41659,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 64,
+     "name": "협재면차롱",
+     "address_in_post": "제주시 한림읍 협재리 1898",
+     "link_id": 41660,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgTvnR-zQCT",
+   "media_id": 18647,
+   "list_total": 4,
+   "list": [
+    {
+     "position": 1,
+     "name": "돈테키 부타야 쇼쿠도",
+     "link_id": 41425,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "킷사 베니스",
+     "link_id": 41426,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "스시 사카바 사시스",
+     "link_id": null,
+     "note": "빠진 해외 칸, 체인 지점을 가를 단서가 없어 사용자에게 묻는다(adds order 3)",
+     "add_google_id": "ChIJp55_RgCRQTURIOB9OXP7uVQ"
+    },
+    {
+     "position": 4,
+     "name": "멘야 잇시 라멘",
+     "link_id": 41427,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgUR2pdjzAO",
+   "media_id": 18646,
+   "list_total": 36,
+   "list": [
+    {
+     "position": 1,
+     "name": "야키니쿠 우치다 오사카",
+     "link_id": 41395,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "Grill Lamp-tei",
+     "link_id": 41396,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "Yuami, Oden-Sakaba",
+     "link_id": 41397,
+     "add_kakao_id": null,
+     "note": "지금 연결은 다른 가게라 overseas_place 의 가게로 바꿀 칸"
+    },
+    {
+     "position": 4,
+     "name": "메종플러스",
+     "link_id": 41398,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "sakichan ramen",
+     "link_id": 41399,
+     "add_kakao_id": null,
+     "note": "지금 연결은 다른 가게라 overseas_place 의 가게로 바꿀 칸"
+    },
+    {
+     "position": 6,
+     "name": "katsudon chiyo",
+     "link_id": 41400,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "에도보리 야키부타",
+     "link_id": 41401,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "New Astoria",
+     "link_id": 41402,
+     "add_kakao_id": null,
+     "note": "지금 연결은 다른 가게라 overseas_place 의 가게로 바꿀 칸"
+    },
+    {
+     "position": 9,
+     "name": "야키토리 타카하시",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 을 적음",
+     "add_google_id": "ChIJqUx8-_qKGGARjJy8rHEs_Lo"
+    },
+    {
+     "position": 10,
+     "name": "규탄아라",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 을 적음",
+     "add_google_id": "ChIJ5x3BD9GMGGAR-vCOwmC-pOM"
+    },
+    {
+     "position": 11,
+     "name": "야키토리 타카하시",
+     "link_id": null,
+     "note": "해외 빠진 칸, 매장을 특정할 단서가 없어 붙이지 않음",
+     "add_kakao_id": null
+    },
+    {
+     "position": 12,
+     "name": "마리코테이",
+     "link_id": 41403,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "나나다이에메토라",
+     "link_id": 41404,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "마루호",
+     "link_id": 41405,
+     "add_kakao_id": null,
+     "note": "지금 연결은 다른 가게라 overseas_place 의 가게로 바꿀 칸"
+    },
+    {
+     "position": 15,
+     "name": "L'ambiance douce",
+     "link_id": 41406,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "오와리야",
+     "link_id": null,
+     "note": "해외 빠진 칸, 매장을 특정할 단서가 없어 붙이지 않음",
+     "add_kakao_id": null
+    },
+    {
+     "position": 17,
+     "name": "돈베이",
+     "link_id": 41407,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "스스키노 징기스칸 유우히",
+     "link_id": 41408,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "Storehouse Osakaya",
+     "link_id": 41409,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "스아게",
+     "link_id": null,
+     "note": "해외 빠진 칸, 매장을 특정할 단서가 없어 붙이지 않음",
+     "add_kakao_id": null
+    },
+    {
+     "position": 21,
+     "name": "라멘신겐",
+     "link_id": 41410,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "잇핀 스텔라플레이스점",
+     "link_id": 41411,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 23,
+     "name": "테시카가라멘 요코쵸점",
+     "link_id": 41412,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "돈까스 와코",
+     "link_id": null,
+     "note": "해외 빠진 칸, 매장을 특정할 단서가 없어 붙이지 않음",
+     "add_kakao_id": null
+    },
+    {
+     "position": 25,
+     "name": "Gingano champon",
+     "link_id": 41413,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 26,
+     "name": "원조 하카타 멘타이쥬",
+     "link_id": 41414,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 27,
+     "name": "우나기토코로 이치카와",
+     "link_id": 41415,
+     "add_kakao_id": null,
+     "note": "지금 연결은 다른 가게라 overseas_place 의 가게로 바꿀 칸"
+    },
+    {
+     "position": 28,
+     "name": "라이라이",
+     "link_id": 41416,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 29,
+     "name": "시나리",
+     "link_id": 41417,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 30,
+     "name": "야타이 코킨짱",
+     "link_id": 41418,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 31,
+     "name": "하카타 아카쵸코베",
+     "link_id": 41419,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 32,
+     "name": "Ganso Nagahamaya",
+     "link_id": 41420,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 33,
+     "name": "얀바루소바",
+     "link_id": 41421,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 34,
+     "name": "Maeda Shokudou Nago",
+     "link_id": 41422,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 35,
+     "name": "간소 우미부도우 만자모점",
+     "link_id": 41423,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 36,
+     "name": "미카사 마쓰야마점",
+     "link_id": 41424,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}

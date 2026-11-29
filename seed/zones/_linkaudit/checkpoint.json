@@ -1,33 +1,33 @@
 {
- "snapshotUtc": "2026-11-29 06:19:14.756355",
- "lastShareUtc": "2026-11-29 06:01:08.868566",
- "maxMediaPlacesId": 40091,
+ "snapshotUtc": "2026-11-29 13:17:30.928245",
+ "lastShareUtc": "2026-11-29 13:05:59.213798",
+ "maxMediaPlacesId": 41669,
  "placesByProvider": {
-  "KAKAO": 14448,
-  "GOOGLE": 753
+  "KAKAO": 14906,
+  "GOOGLE": 811
  },
- "lastExtractedMediaUtc": "2026-11-29 06:01:08.856767",
- "extractedSucceededMedia": 1973,
- "previousMaxMediaPlacesId": 38320,
+ "lastExtractedMediaUtc": "2026-11-29 13:05:59.212856",
+ "extractedSucceededMedia": 1987,
+ "previousMaxMediaPlacesId": 40091,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "정콩 2026-11-29(배치 작업, seed-data 세션)",
+ "auditedBy": "정콩 2026-11-29-2(배치 작업, seed-data 세션)",
  "counts": {
-  "links": 1606,
-  "same": 1509,
-  "wrong": 97,
-  "same_by_code": 628,
-  "same_by_sonnet": 340,
-  "same_by_opus": 538,
-  "wrong_with_correct": 57,
-  "wrong_already_linked": 1,
-  "wrong_google_correct": 6,
+  "links": 275,
+  "same": 262,
+  "wrong": 13,
+  "same_by_code": 7,
+  "same_by_sonnet": 22,
+  "same_by_opus": 233,
+  "wrong_with_correct": 6,
+  "wrong_already_linked": 0,
+  "wrong_google_correct": 5,
   "prev_audit_items": 0,
-  "wrong_no_correct": 33,
-  "wrong_google": 13,
+  "wrong_no_correct": 2,
+  "wrong_google": 5,
   "overseas_only": 0,
-  "adds": 187,
-  "adds_found": 147,
-  "adds_not_found": 40
+  "adds": 10,
+  "adds_found": 6,
+  "adds_not_found": 4
  },
  "history": [
   {
@@ -541,6 +541,38 @@
     "adds": 13,
     "adds_found": 6,
     "adds_not_found": 7
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-29 06:19:14.756355",
+   "lastShareUtc": "2026-11-29 06:01:08.868566",
+   "maxMediaPlacesId": 40091,
+   "placesByProvider": {
+    "KAKAO": 14448,
+    "GOOGLE": 753
+   },
+   "lastExtractedMediaUtc": "2026-11-29 06:01:08.856767",
+   "extractedSucceededMedia": 1973,
+   "previousMaxMediaPlacesId": 38320,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "정콩 2026-11-29(배치 작업, seed-data 세션)",
+   "counts": {
+    "links": 1606,
+    "same": 1509,
+    "wrong": 97,
+    "same_by_code": 628,
+    "same_by_sonnet": 340,
+    "same_by_opus": 538,
+    "wrong_with_correct": 57,
+    "wrong_already_linked": 1,
+    "wrong_google_correct": 6,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 33,
+    "wrong_google": 13,
+    "overseas_only": 0,
+    "adds": 187,
+    "adds_found": 147,
+    "adds_not_found": 40
    }
   }
  ]
