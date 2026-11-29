@@ -51,9 +51,15 @@ def main():
     seed_ids = rl.rds_failed_ids()
     got_ids = sorted(after.get("failedMediaIds") or [])
     problems = []
-    if got_ids != seed_ids:
-        problems.append(f"운영 실패 게시물 목록이 seed rds_failed.tsv 와 다릅니다: 운영에만 {sorted(set(got_ids) - set(seed_ids))}, seed 에만 {sorted(set(seed_ids) - set(got_ids))}")
-    if after["failedAfterCheckpoint"]:
+    # 읽은 뒤 새로 실패한 게시물(새 기준 시각 뒤 공유)은 다음 회차 대상이라 이번 기록의 실패 수에서 빼고 따로 적는다(exceptions.md,
+    # 2026-11-29 18645). 읽을 때 이미 실패였는데 seed 목록에 없는 게시물이나 seed 에만 있는 게시물은 그대로 멈춘다.
+    extra = sorted(set(got_ids) - set(seed_ids))
+    later = [x for x in extra if x not in set(summary.get("failedIdsNotInSeed") or [])]
+    if not (later == extra and len(later) <= after["failedAfterCheckpoint"]):
+        later = []
+    if got_ids != seed_ids and not (later and set(got_ids) - set(later) == set(seed_ids)):
+        problems.append(f"운영 실패 게시물 목록이 seed rds_failed.tsv 와 다릅니다: 운영에만 {extra}, seed 에만 {sorted(set(seed_ids) - set(got_ids))}")
+    if after["failedAfterCheckpoint"] and not later:
         problems.append(f"새 기준 시각 뒤 실패 공유가 {after['failedAfterCheckpoint']}건 있습니다(다음 회차 대상인지 봅니다).")
     if after["batch10"]:
         problems.append(f"게시물은 성공인데 공유만 실패한 경우(batch 10)가 {after['batch10']}건 있습니다.")
@@ -64,7 +70,8 @@ def main():
     checked = rl.checked_until()
     kst = rl.utc_to_kst(checked)
     md = rnd.kst_label()
-    n_failed = after["failedMedia"]
+    n_failed = after["failedMedia"] - len(later)
+    n_failed_shares = after["failedShares"] - (after["failedAfterCheckpoint"] if later else 0)
     round_batch = next((b for b in batches if kind(b) == "round"), None)
     rows = []
     for b in batches:
@@ -87,8 +94,10 @@ def main():
     old_md = "/".join(str(int(x)) for x in state["lastRound"].split("-")[1:3])
     lines = [f"# {rnd.name} 회차 기록", ""]
     lines += ["## 넣은 뒤 확인", ""]
-    lines += [f"- {x}" for x in problems] if problems else ["- 운영 실패 게시물 목록이 seed rds_failed.tsv 와 같고, 새 기준 시각 뒤 실패와 batch 10 경우는 0이며, 새 batch 는 모두 끝났습니다."]
-    lines += ["", f"- 운영 실패 게시물 {n_failed}, 실패 공유 {after['failedShares']}, 새 기준 시각 뒤 공유 {after['sharesAfterCheckpoint']}건",
+    lines += [f"- {x}" for x in problems] if problems else ["- 운영 실패 게시물 목록이 seed rds_failed.tsv 와 같고, 새 기준 시각 뒤 실패와 batch 10 경우는 0이며, 새 batch 는 모두 끝났습니다."
+                                                            if not later else
+                                                            f"- 운영 실패 게시물 목록은 seed rds_failed.tsv {len(seed_ids)}개에 읽은 뒤 새로 실패한 {later}(새 기준 시각 뒤 공유, 다음 회차 대상)를 더한 것과 같고, batch 10 경우는 0이며, 새 batch 는 모두 끝났습니다. 기록의 실패 수는 seed 목록 수 {n_failed}입니다."]
+    lines += ["", f"- 운영 실패 게시물 {after['failedMedia']}, 실패 공유 {after['failedShares']}, 새 기준 시각 뒤 공유 {after['sharesAfterCheckpoint']}건",
               f"- 영업시간이 있는 장소 {after['placesWithHours']:,}곳, 메뉴가 있는 장소 {after['placesWithMenus']:,}곳, Google 장소 {after['googlePlaces']}곳",
               f"- 새 batch: " + (", ".join(f"{b['id']}({kind(b)})" for b in batches) or "없음"),
               f"- 고치기 백업: " + json.dumps(after.get("fixes") or {}, ensure_ascii=False), ""]
@@ -122,7 +131,7 @@ def main():
     if args.write_state:
         state.update({"lastRound": rnd.name, "lastReadUtc": summary["snapshotUtc"], "nextPlaceFrom": summary["nextPlaceFrom"],
                       "nextReportFrom": summary["nextReportFrom"], "lastBatchId": max([b["id"] for b in batches] + [state["lastBatchId"]]),
-                      "failedMedia": n_failed, "failedShares": after["failedShares"], "inProgress": None})
+                      "failedMedia": n_failed, "failedShares": n_failed_shares, "inProgress": None})
         cfg_path = os.path.join(rl.DM, "work", "seedwork", rnd.name, "round.json")
         if os.path.exists(cfg_path):   # 이번 회차 seed 단계 차수(연결 감사, 장소 채우기)를 다음 회차가 이어 쓰게 남긴다
             cfg = rl.load_json(cfg_path)

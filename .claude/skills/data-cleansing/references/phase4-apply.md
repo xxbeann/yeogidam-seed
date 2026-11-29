@@ -24,6 +24,8 @@ open work/ssm/batch_20261123/steps.html
 5. Claude 가 맞다고 하고 작업자가 넣기로 정하면: 표지가 있으면 `bash upload.sh && bash run.sh dump`, 없으면 `bash run.sh dump`.
 6. `bash run.sh apply && bash after.sh` → 출력을 Claude 에게 보낸다.
 
+작업자가 허락하면 Claude 가 크롬(Claude in Chrome)으로 Session Manager 를 열어 2~4번(덩어리 붙여 넣기, 풀기, check 와 impact)을 칠 수 있고, 5번과 6번(upload, dump, apply)은 작업자가 직접 돌린다. 덩어리는 세 개씩(36,000자 이하) 클립보드로 붙여 넣고, 붙여 넣는 글 끝에 `wc -c < batch_<날짜>.b64` 를 찍는 줄을 함께 넣어 누적 크기와 맞춘다. 여섯 개(72,000자)를 한 번에 넣으면 다 들어가기 전에 다음 명령이 섞인다(2026-11-29). 확인에서 멈춰 고치기 하나만 다시 만들었으면 묶음 전체 대신 바뀐 파일(그 `batch-*.sql`, `PREFLIGHT`, `SHA256SUMS`)만 tar.xz 로 올려 묶음 폴더에 풀고 `bash run.sh unpack` 뒤 check 를 다시 돌린다.
+
 ## 확인 출력 맞추기(4번)
 
 - 모든 `assert_*: ok` 인지, 수가 `expect.json` 의 `checkAssertsTotal` 과 같은지 센다. `stop` 이나 `ERROR 1242 (Subquery returns more than 1 row)` 는 assert 가 멈춘 것이다.
@@ -35,7 +37,7 @@ open work/ssm/batch_20261123/steps.html
 
 ## 넣기 출력 맞추기(6번)
 
-- 고치기마다 assert 가 모두 ok 이고, 회차 batch 의 요약(places_new, media_converted, shares_converted, saved_new, links_new)과 표지 고치기의 places_get_cover, 연결 고치기의 rows_changed 와 맞춰 보기 표(wrong_still_linked 0, correct_linked, adds_out_of_order 0, wrong_links_left 0), 영업시간의 places_filled 가 seed 결과와 같은지 본다.
+- 고치기마다 assert 가 모두 ok 이고, 회차 batch 의 요약(places_new, media_converted, shares_converted, saved_new, links_new)과 표지 고치기의 places_get_cover, 연결 고치기의 rows_changed 와 맞춰 보기 표(wrong_still_linked 0, correct_linked, adds_out_of_order 0, wrong_links_left 0), 영업시간의 places_filled 가 seed 결과와 같은지 본다. 영업시간과 메뉴의 hours_kept, menus_kept 는 확인 때 0 이어도, 같은 묶음의 회차 batch 와 연결 고치기가 같은 장소를 먼저 채우면 넣을 때 0 보다 클 수 있다(2026-11-29 29칸, 26칸). not_matching_filled 가 0 이면 된다.
 - 넣은 뒤 확인: 운영 실패 게시물이 `expect.json` 의 `failedAfter` 와 같고 `failed_media_ids` 가 seed `rds_failed.tsv` 와 같은지, 새 기준 시각 뒤 실패(`failed_after_new_cp`)와 batch 10 경우가 0 인지, 제보 게시물 연결이 검사 결과대로인지, `dup_external` 이 0 인지.
 - 맨 끝 `after_json:` 줄을 `work/read/<읽기 폴더>/after.txt` 에 저장한다. 작업자가 화면 끝까지 복사했다고 하면 `python3 batch/decode_read.py --round <회차> --after` 로 저장한다. 이 명령은 클립보드를 UTF-8 로 읽어 `after_json:` 줄만 옮기고, 글자가 깨졌으면 멈춘다. 셸 로캘이 C 이면 `pbpaste > 파일` 이 한글을 ? 로 바꾸고, `make_records.py` 도 그런 파일은 받지 않는다(2026-11-23).
 
