@@ -20,7 +20,8 @@ SELECT JSON_OBJECT('kind', 'failed', 'mediaId', m.id, 'shortcode', m.media_short
   'caption', m.caption)
 FROM media m
 WHERE m.extraction_status = 'FAILED'
-  AND (SELECT MAX(s.created_at) FROM shared_media s WHERE s.media_id = m.id) > '{{CHECKED_UNTIL}}'
+  -- media with no shared_media rows left (member left or post deleted) is compared by media created_at (2026-11-29: 18121, 18125 were missed)
+  AND COALESCE((SELECT MAX(s.created_at) FROM shared_media s WHERE s.media_id = m.id), m.created_at) > '{{CHECKED_UNTIL}}'
 ORDER BY m.id;
 WITH audit_media AS (
   SELECT m.id FROM media m

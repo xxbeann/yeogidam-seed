@@ -124,6 +124,8 @@ def main():
     # 1. 새 실패 게시물
     def shared_by(ids):
         ids = [x for x in (ids or "").split(",") if x]
+        if not ids:
+            return "공유 없음"  # 공유 행이 모두 없어진 실패 게시물(회원 탈퇴나 게시글 삭제)
         return "팀 계정" if ids and all(acc.get(x, {}).get("group") == "team" for x in ids) else "팀 밖 회원"
     failed = [{"mediaId": r["mediaId"], "shortcode": r["shortcode"], "failureReason": r["failureReason"], "sourceType": r["sourceType"],
                "extractionVersion": r["extractionVersion"], "hasThumbnail": bool(r["thumbnailKey"]), "createdAt": r["createdAt"],
