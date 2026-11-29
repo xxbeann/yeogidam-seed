@@ -154,6 +154,9 @@ def list_rows(lists, adds):
     for item in lists:
         shortcode, entries = pick(item, "shortcode"), pick(item, "list") or []
         listed = [key for key in (slot_key(e, shortcode) for e in entries) if key]
+        if not listed and add_keys.get(shortcode):
+            # 2026-11-29: Google 칸에 add_google_id 가 빠진 lists 를 건너뛰어 칸 순서가 빠졌고, 넣기 확인 assert_add_order 에서야 멈췄다.
+            raise SystemExit(f"{shortcode}: adds 에 붙일 장소가 {len(add_keys[shortcode])}곳 있는데 lists 에 add_kakao_id 나 add_google_id 칸이 없습니다.")
         if not listed:
             continue
         positions = [e.get("position") for e in entries]
