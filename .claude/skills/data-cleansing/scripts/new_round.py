@@ -4,7 +4,7 @@
   python3 .claude/skills/data-cleansing/scripts/new_round.py --round 2026-11-23 --operator 러키
 
 하는 일
-  1. data-migration/work/seedwork/<회차>/ 에 roundcfg.py 와 본보기(linkaudit/, placeinfo/, rdsfailed/)를 복사한다.
+  1. data-migration/work/seedwork/<회차>/ 에 roundcfg.py, login_captions.py 와 본보기(linkaudit/, placeinfo/, rdsfailed/)를 복사한다.
   2. round.json 을 쓴다. 회차 이름 규칙, 회차를 시작할 때의 커밋(base_commit), 감사 차수, 새 제보 게시물(report_media),
      사진과 카카오까지 다시 볼 Google 연결(seed_check)을 미리 채운다. 코드가 넘기면 안 되는 연결(force), 사용자 결정, 설명 글은
      seed 단계를 하면서 본 세션이 더한다(references/phase2-seed.md).
@@ -64,7 +64,8 @@ def main():
     if os.path.exists(os.path.join(work, "round.json")) and not args.force:
         raise SystemExit(f"이미 만든 작업 폴더가 있습니다: {work} (다시 만들려면 --force, 설정과 지시문을 덮어씀)")
     rl.private_dir(work)
-    shutil.copyfile(os.path.join(TEMPLATES, "roundcfg.py"), os.path.join(work, "roundcfg.py"))
+    for name in ("roundcfg.py", "login_captions.py"):
+        shutil.copyfile(os.path.join(TEMPLATES, name), os.path.join(work, name))
     for sub in ("linkaudit", "placeinfo", "rdsfailed"):
         dst = rl.private_dir(os.path.join(work, sub))
         for name in os.listdir(os.path.join(TEMPLATES, sub)):

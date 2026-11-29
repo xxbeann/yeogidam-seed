@@ -6,7 +6,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 import roundcfg as rc
 SRC = rc.WORK_PD
-M = json.load(open(SRC / "media.json"))["media"]; P = {x["placeId"]: x for x in json.load(open(SRC / "places.json"))["places"]}
+M = rc.load_media(SRC / "media.json")["media"]; P = {x["placeId"]: x for x in json.load(open(SRC / "places.json"))["places"]}
 SIG = {
  "time_range": re.compile(r"(?:[01]?\d|2[0-4])\s*(?::|시)\s*\d{0,2}\s*(?:분)?\s*(?:~|-|–|—|부터|to)\s*(?:익일|새벽|오전|오후)?\s*(?:[01]?\d|2[0-4])\s*(?::|시)"),
  "hours_word": re.compile(r"영업|운영\s*시간|오픈|OPEN|open|Open|마감|CLOSE|close|휴무|쉬어요|쉽니다|정기\s*휴|브레이크|break|BREAK|라스트\s*오더|L\.?O|매일|연중무휴|24\s*시간|⏰|🕐|🕒|🕙|⏱"),

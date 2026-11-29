@@ -6,7 +6,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 import roundcfg as rc
-d = json.load(open(rc.WORK_AUDIT / "media.json"))
+d = rc.load_media(rc.WORK_AUDIT / "media.json")
 TOP = {"서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "경기", "강원", "충북", "충남", "전북", "전남", "경북", "경남", "제주", "전남광주통합특별시", "강원특별자치도", "전북특별자치도", "제주특별자치도", "세종특별자치시"}
 # 여러 도시에 같은 이름이 있는 구, 동, 길(1차에서 올드하우스가 대전 중구 캡션에 서울 중구 장소로 넘어갔다)
 AMBIG = {"중구", "동구", "서구", "남구", "북구", "강서구", "강서", "신사", "신사동", "중앙", "중앙동", "중앙로", "중동", "남동", "북동", "서동", "동동",

@@ -6,7 +6,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 import roundcfg as rc
 SEED = rc.SEED
-d = json.load(open(rc.WORK_AUDIT / "media.json"))
+d = rc.load_media(rc.WORK_AUDIT / "media.json")
 M = {m["mediaId"]: m for m in d["media"]}
 auto = set(json.load(open(HERE / "auto_same.json"))["auto_same"])
 LA = rc.CFG.get("linkaudit", {})

@@ -11,7 +11,7 @@ import roundcfg as rc
 from normalize_place_info import normalize_hours, normalize_menus
 
 SRC = rc.WORK_PD
-M = {x["mediaId"]: x for x in json.load(open(SRC / "media.json"))["media"]}; P = {x["placeId"]: x for x in json.load(open(SRC / "places.json"))["places"]}
+M = {x["mediaId"]: x for x in rc.load_media(SRC / "media.json")["media"]}; P = {x["placeId"]: x for x in json.load(open(SRC / "places.json"))["places"]}
 A64 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_"
 def posted(mid):   # 인스타 게시 시각(미디어 ID 앞 41비트가 2011-08-24 기준 밀리초, 시드 taken_at 과 1분 안팎으로 맞음)
     n = 0

@@ -4,7 +4,8 @@
 
 | 폴더 | 파일 | 하는 일 |
 |---|---|---|
-| (뿌리) | `roundcfg.py` | 저장소 뿌리를 찾고 `round.json` 을 읽어 경로와 파일 이름을 정한다 |
+| (뿌리) | `roundcfg.py` | 저장소 뿌리를 찾고 `round.json` 을 읽어 경로와 파일 이름을 정한다. `load_media` 는 1단계 `media.json` 을 읽으면서 로그인 안내 문구 캡션을 `caption_override.json` 의 원본 캡션으로 바꾼다 |
+| (뿌리) | `login_captions.py` | 1단계 `login_caption.tsv` 의 게시물마다 받은 원본 캡션, 작성자, 첫 화면을 모아 `caption_override.json`(검사와 영업시간 채우기용)과 `meta_restore.json`(data-migration 의 캡션 되돌리기용, 권한 600)을 쓴다 |
 | `linkaudit/` | `prefilter.py`, `collect.py`, `final.py` | 코드 넘김, Sonnet 결과 모으기와 Opus 묶음 만들기, seed 결과 쓰기 |
 | `linkaudit/` | `SONNET.md`, `OPUS.md` | 캡션 대조와 사진 판독 서브에이전트 지시문 |
 | `placeinfo/` | `kakao.sh`, `prefilter.py`, `merge.py`, `combine.py`, `final.py`, `normalize_place_info.py` | 카카오맵 상세 읽기, 캡션 단서 고르기, 캡션 값 합치기, 카카오맵 먼저 합치기, seed 결과 쓰기 |

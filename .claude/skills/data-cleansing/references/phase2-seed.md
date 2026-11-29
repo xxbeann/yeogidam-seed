@@ -13,10 +13,11 @@
 1. **작업 폴더**: `python3 .claude/skills/data-cleansing/scripts/new_round.py --round <회차> --operator <작업자>`. `data-migration/work/seedwork/<회차>/` 에 `round.json`, `linkaudit/`, `placeinfo/`, `rdsfailed/` 가 생기고 seed `targets.tsv` 두 개에 회차 줄이 더해진다.
 2. **허락 받기**: AskUserQuestion 하나로 묻는다. 로그인한 크롬으로 인스타 게시물 읽기(공개 페이지에서 열리지 않는 게시물만), 사진과 영상 프레임 받기, 끝나면 seed 파일 커밋과 push. 새 실패 게시물마다 원본 링크를 함께 보인다.
 3. **뒤에서 돌릴 것**(허락 뒤 바로): `bash data-migration/work/seedwork/<회차>/rdsfailed/fetch.sh`(두 zone 게시물 받기와 프레임), `bash .../placeinfo/kakao.sh`(대상 장소 카카오맵 상세, 2초 간격). Bash 도구의 `run_in_background` 로 돌린다.
-4. **연결 감사 먼저**(2b): Sonnet 캡션 대조 → Opus 사진 판독 → 판단 정리 → `linkaudit/final.py`. 이 결과의 잘못 붙은 연결을 영업시간 채우기에서 뺀다.
-5. **실패 게시물**(2a): 로그인 크롬으로 열리지 않던 게시물 읽기 → 청크 → 판독(Opus) → 확정 → 감사 → 영업시간과 메뉴 → build → 실패 목록.
-6. **영업시간과 메뉴**(2c): 카카오맵 값 + 캡션 값(Sonnet) → 합치기 → 감사 → `placeinfo/final.py`.
-7. **커밋**: 지난 회차 줄이 바뀌지 않았는지 보고(`git diff --stat seed/`, 세 결과 파일의 지난 줄) seed 경로만 한 커밋으로 올린다.
+4. **로그인 문구 캡션**(1단계 읽기 폴더에 `login_caption.tsv` 가 있을 때): 받기가 끝난 뒤 `python3 data-migration/work/seedwork/<회차>/login_captions.py` 를 돌린다. 2026-11-29 15:01 KST 부터 운영 서버에서 인스타 게시물 페이지가 로그인 페이지로 돌려져 앱이 「Instagram을 다시 방문해주셔서 감사합니다」를 캡션으로 저장한 게시물이 생겼다. 스크립트가 쓴 `caption_override.json` 을 연결 감사와 영업시간 채우기 스크립트가 운영 캡션 대신 읽고(로그인 문구 캡션인데 원본이 없으면 멈춘다), `meta_restore.json` 은 data-migration 이 운영 캡션, 작성자, 빈 표지를 되돌리는 데 쓴다. 원본 캡션은 운영에 되돌릴 값이라 seed 커밋 파일에는 넣지 않는다. 공개 페이지로 받지 못한 게시물은 로그인 크롬으로 먼저 받는다(2a 3번).
+5. **연결 감사 먼저**(2b): Sonnet 캡션 대조 → Opus 사진 판독 → 판단 정리 → `linkaudit/final.py`. 이 결과의 잘못 붙은 연결을 영업시간 채우기에서 뺀다.
+6. **실패 게시물**(2a): 로그인 크롬으로 열리지 않던 게시물 읽기 → 청크 → 판독(Opus) → 확정 → 감사 → 영업시간과 메뉴 → build → 실패 목록.
+7. **영업시간과 메뉴**(2c): 카카오맵 값 + 캡션 값(Sonnet) → 합치기 → 감사 → `placeinfo/final.py`.
+8. **커밋**: 지난 회차 줄이 바뀌지 않았는지 보고(`git diff --stat seed/`, 세 결과 파일의 지난 줄) seed 경로만 한 커밋으로 올린다.
 
 연결 감사와 실패 게시물은 서로 기다리지 않으니 서브에이전트로 함께 돌려도 된다. 다만 브라우저(로그인 크롬, 구글 지도)는 한 번에 서브에이전트 하나에만 맡긴다.
 

@@ -46,3 +46,22 @@ def git_show(path, commit=None):
     commit = commit or CFG["base_commit"]
     out = subprocess.run(["git", "-C", str(ROOT), "show", f"{commit}:{path}"], capture_output=True, text=True, check=True)
     return out.stdout
+
+
+# 2026-11-29 15:01 KST 부터 운영 서버에서 인스타 게시물 페이지가 로그인 페이지로 돌려져, 앱이 로그인 안내 문구를 캡션으로 저장한 게시물이 생겼다.
+# 검사와 영업시간 채우기는 운영 캡션 대신 노트북에서 받은 원본 캡션으로 한다(login_captions.py 가 caption_override.json 을 쓴다).
+LOGIN_CAPTION_MARK = "Instagram을 다시 방문해주셔서 감사합니다"
+CAPTION_OVERRIDE = HERE / "caption_override.json"
+
+
+def load_media(path):
+    """1단계가 읽은 media.json 을 읽고, 운영 캡션이 로그인 안내 문구인 게시물은 caption_override.json({shortcode: 원본 캡션})의 캡션으로 바꾼다."""
+    d = json.loads(Path(path).read_text(encoding="utf-8"))
+    ov = json.loads(CAPTION_OVERRIDE.read_text(encoding="utf-8")) if CAPTION_OVERRIDE.exists() else {}
+    for m in d.get("media", []):
+        if m.get("shortcode") in ov:
+            m["opsCaption"] = m.get("caption")
+            m["caption"] = ov[m["shortcode"]]
+        elif LOGIN_CAPTION_MARK in (m.get("caption") or ""):
+            raise SystemExit(f"{m.get('shortcode')}: 운영 캡션이 로그인 안내 문구인데 caption_override.json 에 원본 캡션이 없습니다(login_captions.py 를 먼저 돌린다).")
+    return d

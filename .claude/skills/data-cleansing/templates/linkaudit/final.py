@@ -12,7 +12,7 @@ import roundcfg as rc
 LA = rc.CFG.get("linkaudit", {})
 OUT = rc.LINKAUDIT
 SRC = rc.WORK_AUDIT
-d = json.load(open(SRC / "media.json"))
+d = rc.load_media(SRC / "media.json")
 M = {m["mediaId"]: m for m in d["media"]}
 L = {p["linkId"]: (m, p) for m in d["media"] for p in m["places"]}
 auto = set(json.load(open(HERE / "auto_same.json"))["auto_same"])
