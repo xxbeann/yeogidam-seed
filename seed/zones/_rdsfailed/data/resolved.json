@@ -78134,5 +78134,352 @@
     }
    ]
   }
+ ],
+ "Df8l2GZSNgV": [
+  {
+   "order": 0,
+   "name_as_written": "해피니스",
+   "search_name": "해피니스",
+   "address_raw": "서울 종로구 대학로11길 40 세훈빌딩 1층",
+   "hint": "서울 종로구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5824361359714,
+     "lng": 126.999689453446
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "세훈빌딩"
+   ],
+   "picked": {
+    "kakao_place_id": "1770240772",
+    "name": "해피니스 대학로점",
+    "category": "음식점 > 중식 > 중국요리",
+    "road_address": "서울 종로구 대학로11길 40",
+    "address": "서울 종로구 명륜4가 164-1",
+    "latitude": 37.5824358656802,
+    "longitude": 126.99968979309,
+    "telephone": "02-743-1811",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1770240772",
+     "name": "해피니스 대학로점",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "서울 종로구 대학로11길 40",
+     "address": "서울 종로구 명륜4가 164-1",
+     "latitude": 37.5824358656802,
+     "longitude": 126.99968979309,
+     "telephone": "02-743-1811",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1694349805",
+     "name": "해피니스무역",
+     "category": "가정,생활 > 패션 > 패션잡화점",
+     "road_address": "서울 중구 남대문시장4길 28-4",
+     "address": "서울 중구 남창동 50-42",
+     "latitude": 37.5590077581614,
+     "longitude": 126.977053009852,
+     "telephone": "010-8088-5970",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3281
+     }
+    },
+    {
+     "kakao_place_id": "1978832315",
+     "name": "희희 더블해피니스",
+     "category": "음식점 > 중식",
+     "road_address": "서울 성동구 연무장길 39-25",
+     "address": "서울 성동구 성수동2가 316-38",
+     "latitude": 37.5435085925086,
+     "longitude": 127.053971685836,
+     "telephone": "0507-1387-3322",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 6452
+     }
+    },
+    {
+     "kakao_place_id": "693959559",
+     "name": "해피니스디저트 건대점",
+     "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+     "road_address": "서울 광진구 아차산로30길 31",
+     "address": "서울 광진구 자양동 6-58",
+     "latitude": 37.53940393450117,
+     "longitude": 127.0674187594055,
+     "telephone": "0503-7151-4578",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 7651
+     }
+    },
+    {
+     "kakao_place_id": "12116163",
+     "name": "해피니스",
+     "category": "부동산 > 주거시설 > 빌라,주택",
+     "road_address": "서울 강남구 삼성로107길 12-8",
+     "address": "서울 강남구 삼성동 118-20",
+     "latitude": 37.5119092527342,
+     "longitude": 127.052653842219,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 9127
+     }
+    },
+    {
+     "kakao_place_id": "21689162",
+     "name": "해피니스",
+     "category": "서비스,산업 > 제조업 > 전기,전자 > 생활가전제조 > 온돌,전기장판",
+     "road_address": "경기 수원시 팔달구 정조로 735",
+     "address": "경기 수원시 팔달구 중동 94",
+     "latitude": 37.273538149277,
+     "longitude": 127.016240509197,
+     "telephone": "070-4693-1080",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 34379
+     }
+    },
+    {
+     "kakao_place_id": "668301954",
+     "name": "해피니스",
+     "category": "서비스,산업 > 전문대행 > 청소대행",
+     "road_address": "경북 영주시 선비로 111",
+     "address": "경북 영주시 휴천동 642-50",
+     "latitude": 36.8148646963097,
+     "longitude": 128.622208277486,
+     "telephone": "0502-5550-1022",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 167140
+     }
+    },
+    {
+     "kakao_place_id": "86395593",
+     "name": "해피니스",
+     "category": "부동산 > 주거시설 > 빌라,주택",
+     "road_address": "전남광주통합특별시 광산구 첨단중앙로152번길 6-21",
+     "address": "전남광주통합특별시 광산구 쌍암동 668-12",
+     "latitude": 35.21866296023251,
+     "longitude": 126.84446100714045,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 263206
+     }
+    }
+   ]
+  }
+ ],
+ "DfQWlzlS2ZD": [
+  {
+   "order": 0,
+   "name_as_written": "모어 테이블",
+   "search_name": "모어테이블",
+   "address_raw": "서울 마포구 양화로16길 30 3층",
+   "hint": "서울 마포구 홍대",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5529312969789,
+     "lng": 126.921146629866
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [
+    "홍대"
+   ],
+   "picked": {
+    "kakao_place_id": "15446843",
+    "name": "모어테이블",
+    "category": "음식점 > 한식",
+    "road_address": "서울 마포구 양화로16길 30",
+    "address": "서교동 369-36",
+    "latitude": 37.55293346028539,
+    "longitude": 126.92114798562092,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "15446843",
+     "name": "모어테이블",
+     "category": "음식점 > 한식",
+     "road_address": "서울 마포구 양화로16길 30",
+     "address": "서교동 369-36",
+     "latitude": 37.55293346028539,
+     "longitude": 126.92114798562092,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1935343024",
+     "name": "모어테이블",
+     "category": "가정,생활 > 통신판매 > 인터넷쇼핑몰",
+     "road_address": "경기 화성시 병점구 병점동로134번길 35",
+     "address": "경기 화성시 병점구 진안동 853-18",
+     "latitude": 37.2173365110894,
+     "longitude": 127.038868745189,
+     "telephone": "010-9343-2750",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 38739
+     }
+    },
+    {
+     "kakao_place_id": "445230554",
+     "name": "원모어테이블",
+     "category": "음식점 > 카페",
+     "road_address": "대전 유성구 원신흥남로 34",
+     "address": "대전 유성구 원신흥동 545-6",
+     "latitude": 36.3353586029176,
+     "longitude": 127.338365016003,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 140373
+     }
+    }
+   ]
+  }
+ ],
+ "Da45mTEvxMz": [
+  {
+   "order": 0,
+   "name_as_written": "익선정육",
+   "search_name": "익선정육",
+   "address_raw": "서울 종로구 수표로28길 39 1층",
+   "hint": "서울 종로구 익선동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5732475046276,
+     "lng": 126.990492986863
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "익선동"
+   ],
+   "picked": {
+    "kakao_place_id": "1583518350",
+    "name": "익선정육",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "서울 종로구 돈화문로11다길 9",
+    "address": "서울 종로구 돈의동 19",
+    "latitude": 37.57288044278863,
+    "longitude": 126.99053650222191,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 41
+    }
+   },
+   "method": "caption_address_300",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1583518350",
+     "name": "익선정육",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "서울 종로구 돈화문로11다길 9",
+     "address": "서울 종로구 돈의동 19",
+     "latitude": 37.57288044278863,
+     "longitude": 126.99053650222191,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 41
+     }
+    },
+    {
+     "kakao_place_id": "1059474118",
+     "name": "이백점정육식당 익선본점",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "서울 종로구 돈화문로11나길 31-4",
+     "address": "서울 종로구 익선동 126-3",
+     "latitude": 37.5740796157936,
+     "longitude": 126.98991827002,
+     "telephone": "02-741-2468",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 105
+     }
+    },
+    {
+     "kakao_place_id": "2007725031",
+     "name": "금성한우정육식당",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "경남 창원시 진해구 백구로 75",
+     "address": "경남 창원시 진해구 익선동 26",
+     "latitude": 35.1511759087637,
+     "longitude": 128.657538541732,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 307908
+     }
+    }
+   ]
+  }
  ]
 }

@@ -1,0 +1,246 @@
+[
+ {
+  "code": "DgUDd3oTeCC",
+  "handle": "owolcouple",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "서울 실내 테마파크 데이트 영상 소개이고 캡션과 영상 어디에도 장소 이름을 적지 않음이라서 뽑지 않음(캡션 「다음주에 또 가자고....?🎡」, 영상 자막 「서울에 3000평 테마파크가 생겼다」, 「남친이 더 좋아한 액티비티 데이트」, 0.25초 간격 첫 8초 프레임에도 간판 글자 없음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg"
+  ]
+ },
+ {
+  "code": "Df8l2GZSNgV",
+  "handle": "matbangeae",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "해피니스",
+    "search_name": "해피니스",
+    "address_raw": "서울 종로구 대학로11길 40 세훈빌딩 1층",
+    "hint": "서울 종로구",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "동파육",
+      "price": null
+     },
+     {
+      "name": "돌짜장",
+      "price": null
+     },
+     {
+      "name": "탕수육",
+      "price": null
+     }
+    ],
+    "seen": [
+     "캡션 「🍚<해피니스> 🍚서울 종로구 대학로11길 40 세훈빌딩 1층」, 「젤리동파육」, 「돌짜장」, 「탕수육」",
+     "f13.jpg: 간판 「HAPPINESS 祝您幸」, 자막 「대학로에서 손꼽힐만 하네」"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg"
+  ]
+ },
+ {
+  "code": "DfQWlzlS2ZD",
+  "handle": "jiho_table",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "모어 테이블",
+    "search_name": "모어테이블",
+    "address_raw": "서울 마포구 양화로16길 30 3층",
+    "hint": "서울 마포구 홍대",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "한우쉬림프 큐브스테이크",
+      "price": null
+     },
+     {
+      "name": "감바스",
+      "price": null
+     }
+    ],
+    "seen": [
+     "캡션 「🏠 모어 테이블 서울 마포구 양화로16길 30 3층」, 「9,900원에 스테이크 올라가는 파스타」(점심 리뷰 이벤트라 메뉴 가격으로 적지 않음), 「한우쉬림프 큐프스테이크, 감바스」",
+     "f13.jpg: 계산대 간판 「MORE TABLE PASTA BRUNCH COFFEE」"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg"
+  ]
+ },
+ {
+  "code": "Da45mTEvxMz",
+  "handle": "muk_quest",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "익선정육",
+    "search_name": "익선정육",
+    "address_raw": "서울 종로구 수표로28길 39 1층",
+    "hint": "서울 종로구 익선동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "깍둑삼겹",
+      "price": null
+     },
+     {
+      "name": "육회",
+      "price": null
+     },
+     {
+      "name": "차돌박이",
+      "price": null
+     },
+     {
+      "name": "냉면",
+      "price": null
+     }
+    ],
+    "seen": [
+     "캡션 「#익선정육」, 「📌서울 종로구 수표로28길 39 1층」, 「🔎일-목 13:00-22:00 금-토 13:00-22:30」, 위치 태그 「익선동」",
+     "f02.jpg ~ f09.jpg: 야장 테이블, 깍둑삼겹과 육회, 냉면 장면"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg"
+  ]
+ }
+]

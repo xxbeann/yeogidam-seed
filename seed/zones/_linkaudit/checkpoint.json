@@ -1,33 +1,32 @@
 {
- "snapshotUtc": "2026-11-29 13:17:30.928245",
- "lastShareUtc": "2026-11-29 13:05:59.213798",
- "maxMediaPlacesId": 41669,
+ "snapshotUtc": "2026-11-29 15:08:44.191076",
+ "lastShareUtc": "2026-11-29 15:05:29.099841",
+ "maxMediaPlacesId": 41927,
  "placesByProvider": {
-  "KAKAO": 14906,
-  "GOOGLE": 811
+  "KAKAO": 14965,
+  "GOOGLE": 839
  },
- "lastExtractedMediaUtc": "2026-11-29 13:05:59.212856",
- "extractedSucceededMedia": 1987,
- "previousMaxMediaPlacesId": 40091,
+ "lastExtractedMediaUtc": "2026-11-29 15:05:29.057080",
+ "extractedSucceededMedia": 1989,
+ "previousMaxMediaPlacesId": 41669,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "정콩 2026-11-29-2(배치 작업, seed-data 세션)",
+ "auditedBy": "정콩 2026-11-30(배치 작업, seed-data 세션)",
  "counts": {
-  "links": 275,
-  "same": 262,
-  "wrong": 13,
-  "same_by_code": 7,
-  "same_by_sonnet": 22,
-  "same_by_opus": 233,
-  "wrong_with_correct": 6,
+  "links": 2,
+  "same": 2,
+  "same_by_code": 2,
+  "same_by_sonnet": 0,
+  "same_by_opus": 0,
+  "wrong_with_correct": 0,
   "wrong_already_linked": 0,
-  "wrong_google_correct": 5,
+  "wrong_google_correct": 0,
   "prev_audit_items": 0,
-  "wrong_no_correct": 2,
-  "wrong_google": 5,
+  "wrong_no_correct": 0,
+  "wrong_google": 0,
   "overseas_only": 0,
-  "adds": 10,
-  "adds_found": 6,
-  "adds_not_found": 4
+  "adds": 0,
+  "adds_found": 0,
+  "adds_not_found": 0
  },
  "history": [
   {
@@ -573,6 +572,38 @@
     "adds": 187,
     "adds_found": 147,
     "adds_not_found": 40
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-29 13:17:30.928245",
+   "lastShareUtc": "2026-11-29 13:05:59.213798",
+   "maxMediaPlacesId": 41669,
+   "placesByProvider": {
+    "KAKAO": 14906,
+    "GOOGLE": 811
+   },
+   "lastExtractedMediaUtc": "2026-11-29 13:05:59.212856",
+   "extractedSucceededMedia": 1987,
+   "previousMaxMediaPlacesId": 40091,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "정콩 2026-11-29-2(배치 작업, seed-data 세션)",
+   "counts": {
+    "links": 275,
+    "same": 262,
+    "wrong": 13,
+    "same_by_code": 7,
+    "same_by_sonnet": 22,
+    "same_by_opus": 233,
+    "wrong_with_correct": 6,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 5,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 2,
+    "wrong_google": 5,
+    "overseas_only": 0,
+    "adds": 10,
+    "adds_found": 6,
+    "adds_not_found": 4
    }
   }
  ]

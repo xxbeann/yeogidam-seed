@@ -1,0 +1,9 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-30T00:16:46+09:00",
+ "counts": {"links": 2, "same": 2, "same_by_code": 2, "same_by_sonnet": 0, "same_by_opus": 0, "wrong_with_correct": 0, "wrong_already_linked": 0, "wrong_google_correct": 0, "prev_audit_items": 0, "wrong_no_correct": 0, "wrong_google": 0, "overseas_only": 0, "adds": 0, "adds_found": 0, "adds_not_found": 0},
+ "items": [
+  {"link_id": 41670, "media_id": 18685, "shortcode": "DgTvw1UmoT4", "place_id": 18096, "place_name": "명동피자 명동본점", "stage": "코드", "verdict": "same", "seen": null, "reason": "장소 이름과 주소의 동네나 길 이름이 캡션에 함께 있음"},
+  {"link_id": 41927, "media_id": 18688, "shortcode": "DfrHkO9SkqX", "place_id": 22303, "place_name": "백양숯불갈비 분당서현점", "stage": "코드", "verdict": "same", "seen": null, "reason": "장소 이름과 주소의 동네나 길 이름이 캡션에 함께 있음"}
+ ]
+}
