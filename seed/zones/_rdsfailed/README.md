@@ -1408,3 +1408,84 @@ data-migration 이 정콩 확인 뒤 seed f8f0300 의 11-22 회차를 SSM 으로
 - 넣은 뒤 운영 실패 게시물은 93, 실패 공유는 161이고 목록은 `zones/_review/rds_failed.tsv` 93개와 같다. 새 장소의 영업시간과 메뉴는 다음 회차 영업시간과 메뉴 채우기(id 20272 뒤)에서 다룬다.
 - 넣기 전 덤프 둘과 묶음 파일은 넣은 뒤 확인이 맞아 같은 날 지웠다.
 
+
+## 2026-11-29 회차
+
+정콩이 맡은 11-29 배치 작업이다. 운영 읽기와 넣기는 data-migration 세션이 하고, seed 단계(받기, 판독, 확정, 감사)는 seed-data 세션이 맡았다(2026-11-29 정콩 「seed data랑 일 나눠서 하는거 아니야?」). 2026-11-29 06:19 UTC 읽기에서 기준 시각(2026-11-26 13:49:58.924554 UTC) 뒤에 새로 실패한 게시물 49개를 넘겼다. 실패 사유는 PLACE_NOT_EXTRACTED 25, PLACE_NOT_MATCHED 20, PROCESSING_FAILED 3, CONTENT_UNAVAILABLE 1 이고, 운영 표지가 없는 게시물은 DfoYrnByOCh, DfwTaZOpQPm 둘이다. 49개 가운데 28개는 한 회원이 공유했다. 같은 조회의 운영 실패 게시물은 144개, 실패 공유는 210건이었고, 새 제보는 없었다.
+
+### 순서에서 달라진 것 (11-29)
+
+1. 공개 페이지로 열리지 않은 셋 가운데 DfoYrnByOCh, DdqaCvIhOn9 는 정콩이 허락한 대로 로그인한 크롬의 인스타 웹 API 로 읽었다. DeOx8Erj78C 는 로그인해도 400 이라 `data/unavailable.json` 에 더했다(운영 캡션은 영어 회화 글이라 장소가 없다).
+2. 운영 실패 144개가 seed 실패 목록 93개와 새 실패 49개의 합보다 둘 많았다. 18121(DfmCPgKpaat), 18125(DgPVE4bPFFb)는 공유 행이 모두 없어진 게시물이라 「기준 시각 뒤 마지막 공유」로 고르는 읽기에서 빠졌고, data-migration 이 따로 읽어 같은 회차 `data/chunks/chunk_35.json` 으로 봤다(2026-11-06 batch 18 의 16841 과 같은 꼴). 다음 회차부터 data-migration 읽기가 공유가 없으면 media 생성 시각으로 비교한다.
+3. 판독은 Opus 셋이 16개씩 나눠 했다(`data/parsed/chunk_34.json`). 확정은 278칸 가운데 128칸이 바로 정해졌고(`data/review_decisions_auto_1129.json`), 150칸은 Opus 셋이 사진과 검색으로 감사했다(`data/review_decisions_1129.json`).
+4. 장소가 백 곳 넘게 나온 글 둘(울산 동네별 맛집 125칸, 서울 쇼핑 지도 126칸)은 시작 전에 정콩에게 물어 11-16 동성로 결정처럼 칸마다 찾아 감사한 뒤 붙였다.
+
+### 결과 (2026-11-29)
+
+51개 가운데 28개가 성공해 카카오 장소 257곳을 붙였고(이 zone 에 처음 들어간 장소 254곳, 영업시간 249곳, 메뉴 166곳), 23개는 실패로 두었다. 게시물은 123개, 카카오 장소는 684곳, 제외는 91개가 되었다.
+
+| shortcode | 운영 media_id | 원래 실패 사유 | 결과 | 장소 또는 뺀 이유 |
+|---|---|---|---|---|
+| DgG8FevE7pJ | 17944 | PLACE_NOT_EXTRACTED | 실패 | 위례 아파트 분양 광고이고 단지 이름을 댓글로만 알려 줌 |
+| Dd-5qAMxoqi | 17952 | PLACE_NOT_EXTRACTED | 실패 | 부산 사상 화덕 피자집 글인데 캡션과 0.5초 간격 프레임에 상호가 없음 |
+| DejcrBLssE3 | 17960 | PLACE_NOT_EXTRACTED | 실패 | 대전 피부관리샵 글이고 영상 끝 자막이 샵 정보를 댓글로만 준다고 함 |
+| DfYzAuxiSc8 | 17967 | PLACE_NOT_MATCHED | 성공 | 뚠뚠이수산 두산점 |
+| Dbu-xkPmFB8 | 17990 | PLACE_NOT_EXTRACTED | 성공 | 울산 동네별 맛집 123곳(행루즈버거 등) |
+| DdQ6s0WD1eP | 18045 | PLACE_NOT_EXTRACTED | 실패 | 매장 위치 없는 해외 브랜드 메뉴 광고 |
+| DgNJ_JoyArz | 18058 | PLACE_NOT_EXTRACTED | 성공 | 연잎한옥밥상(체부동) |
+| DgOLs1YHzvn | 18072 | PLACE_NOT_EXTRACTED | 실패 | 책 내용 카드뉴스 |
+| DafHM7oBYm9 | 18092 | PLACE_NOT_MATCHED | 성공 | 동백양과점 익선점 |
+| DfoYrnByOCh | 18095 | CONTENT_UNAVAILABLE | 성공 | 테테(대전 궁동, 운영 표지 없음) |
+| DfrKrREyNV- | 18102 | PROCESSING_FAILED | 성공 | 위지 |
+| DgPmAPdP3jP | 18103 | PLACE_NOT_EXTRACTED | 실패 | 다이소 목욕 용품 소개 |
+| De8yw1_qtEo | 18105 | PLACE_NOT_EXTRACTED | 실패 | 탄산온천 글이고 장소를 DM 으로만 알려 줌 |
+| Df2TM2fi-UB | 18108 | PLACE_NOT_EXTRACTED | 실패 | 사우나 글이고 위치를 고정 댓글에만 둠 |
+| DfmCPgKpaat | 18121 | PLACE_NOT_MATCHED | 성공 | 속천첫집(진해, 공유 없는 게시물) |
+| DgPVE4bPFFb | 18125 | PLACE_NOT_MATCHED | 성공 | 팔구제면소 창원직영점(공유 없는 게시물) |
+| C-wkusoB-Ig | 18199 | PLACE_NOT_MATCHED | 실패 | 유영이네삼촌카세는 문을 닫았고 그 주소에 다른 술집이 있음 |
+| DeOx8Erj78C | 18200 | PLACE_NOT_EXTRACTED | 실패 | 로그인해도 열리지 않음(운영 캡션은 영어 회화 글) |
+| DF1rURgTGRH | 18214 | PLACE_NOT_EXTRACTED | 성공 | 서울 쇼핑 지도 매장 108곳 |
+| DfUNRteJiYR | 18232 | PLACE_NOT_MATCHED | 성공 | 오프뷰티 성수메가팩토리점 |
+| DfDxxRMBelf | 18278 | PLACE_NOT_MATCHED | 성공 | 이정래식당 예술공원점 |
+| Dd2gPz3sw4p | 18292 | PLACE_NOT_MATCHED | 성공 | 오리굽는테라스 |
+| Dc3hxWXS0td | 18297 | PLACE_NOT_MATCHED | 실패 | 2026-09 에 연 디저트 팝업이 끝나 카카오와 네이버에 매장이 없음 |
+| DZmcnP1vkNC | 18316 | PLACE_NOT_MATCHED | 성공 | 우주인(캡션 도로명 오기, 실제 광명로893번길) |
+| DfD2DBVzHk4 | 18322 | PLACE_NOT_MATCHED | 성공 | 플레김밥&카페 |
+| DgM6kBJTeNZ | 18402 | PLACE_NOT_EXTRACTED | 실패 | 스파 세 곳 글이고 정보를 댓글로만 보내 줌 |
+| DfHiT_IhH_h | 18410 | PLACE_NOT_EXTRACTED | 실패 | 참숯가마 찜질방 DM 글 |
+| Dey8LYqgfnY | 18411 | PLACE_NOT_EXTRACTED | 실패 | 효도여행 숙소 DM 글 |
+| DfHMHIQv-Yc | 18412 | PLACE_NOT_EXTRACTED | 실패 | 찜질 장소 여러 곳 DM 글 |
+| DfEhRuphiyS | 18414 | PLACE_NOT_EXTRACTED | 실패 | 대나무 숯가마 DM 글 |
+| DeQYveQz14Y | 18424 | PLACE_NOT_EXTRACTED | 실패 | 황토 촌캉스 숙소 DM 글 |
+| Dcxh44qvQU3 | 18436 | PLACE_NOT_MATCHED | 성공 | 아일랜드캐슬호텔 |
+| DYMIpI9AN8y | 18438 | PLACE_NOT_EXTRACTED | 성공 | 스테이 패스포트 오키나와 료칸 인천 부평(입구 유리문 글자) |
+| Db77YFspe03 | 18441 | PLACE_NOT_EXTRACTED | 실패 | 충북 숯가마 DM 글 |
+| DZEsZ-0SvS- | 18443 | PLACE_NOT_MATCHED | 성공 | 플로우서울마사지앤스파 구로신림점 |
+| DU2EBtIAsg_ | 18448 | PLACE_NOT_EXTRACTED | 실패 | 근막 관리샵 글이고 샵 정보를 댓글 뒤에만 알려 줌 |
+| DU2JFpEEh_5 | 18449 | PLACE_NOT_EXTRACTED | 실패 | 효소 찜질방 DM 글 |
+| DQJVuEYEzzk | 18450 | PLACE_NOT_MATCHED | 성공 | 동해참숯목욕탕(정콩 결정) |
+| DfotPCWojME | 18476 | PLACE_NOT_MATCHED | 성공 | 윤차이 이문본점 |
+| DfjRoUxTDJF | 18511 | PLACE_NOT_MATCHED | 성공 | 달토끼짬뽕 루원시티점 |
+| DfY8dvTvNaI | 18512 | PLACE_NOT_MATCHED | 성공 | 삼광식당(부천) |
+| DemQugZMpPq | 18522 | PLACE_NOT_EXTRACTED | 실패 | 맛집 리스트를 DM 으로 보내 준다는 계정 홍보 글 |
+| DdqaCvIhOn9 | 18530 | PROCESSING_FAILED | 성공 | 떡튀순의중독자들1977 부천중동점 |
+| DcNzePXpsgm | 18558 | PLACE_NOT_MATCHED | 성공 | 개항LP(같은 주소 1층) |
+| DcDZcuARRk_ | 18560 | PLACE_NOT_MATCHED | 성공 | 여수낚시갈치 |
+| DbSosRXJmhx | 18575 | PLACE_NOT_MATCHED | 성공 | 뱃꼬동 해물포차 부평점 |
+| DZTQplSTjtX | 18582 | PLACE_NOT_MATCHED | 성공 | 오낙무쌈 |
+| DgTYiT0vmhQ | 18632 | PLACE_NOT_EXTRACTED | 실패 | 예능 방송 기사 카드 |
+| DdTnijFh7nG | 18635 | PLACE_NOT_EXTRACTED | 실패 | 도쿄 가챠샵인데 영상에 가게 이름과 주소가 없어 구글 지도에서 특정하지 못함 |
+| DgPvze_TbFU | 18639 | PLACE_NOT_MATCHED | 성공 | 지금제철 오이도본점 |
+| DfwTaZOpQPm | 18644 | PROCESSING_FAILED | 성공 | 오오수산 월미도본점(운영 표지 없음) |
+
+- 울산 동네별 맛집은 125칸 가운데 문을 닫은 두 칸(남원추어탕, 호계주택)을 빼고 123곳을 붙였다. 사진의 「피숏」은 키워 보니 「피슛」이라 그 가게를 붙였다.
+- 서울 쇼핑 지도는 126칸 가운데 108곳을 붙였다. 동네와 몰 이름을 지점 단서로 썼고, 그 동네에 매장이 둘 이상이면 게시물 날짜(2025-02) 뒤에 연 매장을 고르지 않았다. 뺀 18칸은 문을 닫았거나 옮긴 곳 11, 카카오에 없는 곳 4, 같은 가게라는 근거가 없거나 지점을 가를 수 없는 곳 3 이다.
+- 영업시간과 메뉴는 카카오맵 상세를 먼저 썼고(`data/place_info_1129.json`), 카카오맵 가격이 캡션과 자릿수만 다른 칸은 없었다.
+
+### 판단이 갈릴 수 있는 것 (11-29)
+
+- 장소가 백 곳 넘게 나온 동네 모음 글과 쇼핑 지도 글은 칸마다 찾아 붙였다(2026-11-29 정콩, 11-16 동성로 결정과 같음).
+- 카카오에 글의 이름이 없을 때, 운영사가 같은 편집샵(에크루를 벨벳트렁크로)과 같은 자리에서 이름만 바꾼 매장(그라스소사이어티를 벨리에 서울숲 스토어로)은 붙였다(2026-11-29 정콩).
+- 같은 구 안에서 옮긴 가게(울산 손가, 하하보리밥)는 옮긴 새 자리로 붙였다(2026-11-29 정콩, 11-15 야스티 커피와 같은 꼴).
+- 찜질방 이름의 장소가 카카오에 없고 바로 옆 번지에 간판과 같은 이름의 목욕탕이 있으면 그 목욕탕을 붙였다(2026-11-29 정콩, 동해참숯).
+- 카카오에 옛 이름으로만 남은 같은 주소 매장(에버닌 스테어스를 러드로)은 2026-11-11 기준대로 옛 이름 장소로 붙였다.

@@ -1,33 +1,33 @@
 {
- "snapshotUtc": "2026-11-26 14:13:02.597099",
- "lastShareUtc": "2026-11-26 13:49:58.924554",
- "maxMediaPlacesId": 38320,
+ "snapshotUtc": "2026-11-29 06:19:14.756355",
+ "lastShareUtc": "2026-11-29 06:01:08.868566",
+ "maxMediaPlacesId": 40091,
  "placesByProvider": {
-  "KAKAO": 13389,
-  "GOOGLE": 522
+  "KAKAO": 14448,
+  "GOOGLE": 753
  },
- "lastExtractedMediaUtc": "2026-11-26 13:49:58.919271",
- "extractedSucceededMedia": 1342,
- "previousMaxMediaPlacesId": 38099,
+ "lastExtractedMediaUtc": "2026-11-29 06:01:08.856767",
+ "extractedSucceededMedia": 1973,
+ "previousMaxMediaPlacesId": 38320,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "러키 2026-11-26(배치 작업)",
+ "auditedBy": "정콩 2026-11-29(배치 작업, seed-data 세션)",
  "counts": {
-  "links": 189,
-  "same": 176,
-  "wrong": 13,
-  "same_by_code": 30,
-  "same_by_sonnet": 19,
-  "same_by_opus": 127,
-  "wrong_with_correct": 0,
-  "wrong_already_linked": 0,
-  "wrong_google_correct": 5,
+  "links": 1606,
+  "same": 1509,
+  "wrong": 97,
+  "same_by_code": 628,
+  "same_by_sonnet": 340,
+  "same_by_opus": 538,
+  "wrong_with_correct": 57,
+  "wrong_already_linked": 1,
+  "wrong_google_correct": 6,
   "prev_audit_items": 0,
-  "wrong_no_correct": 8,
-  "wrong_google": 6,
+  "wrong_no_correct": 33,
+  "wrong_google": 13,
   "overseas_only": 0,
-  "adds": 13,
-  "adds_found": 6,
-  "adds_not_found": 7
+  "adds": 187,
+  "adds_found": 147,
+  "adds_not_found": 40
  },
  "history": [
   {
@@ -509,6 +509,38 @@
     "adds": 14,
     "adds_found": 13,
     "adds_not_found": 1
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-26 14:13:02.597099",
+   "lastShareUtc": "2026-11-26 13:49:58.924554",
+   "maxMediaPlacesId": 38320,
+   "placesByProvider": {
+    "KAKAO": 13389,
+    "GOOGLE": 522
+   },
+   "lastExtractedMediaUtc": "2026-11-26 13:49:58.919271",
+   "extractedSucceededMedia": 1342,
+   "previousMaxMediaPlacesId": 38099,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "러키 2026-11-26(배치 작업)",
+   "counts": {
+    "links": 189,
+    "same": 176,
+    "wrong": 13,
+    "same_by_code": 30,
+    "same_by_sonnet": 19,
+    "same_by_opus": 127,
+    "wrong_with_correct": 0,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 5,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 8,
+    "wrong_google": 6,
+    "overseas_only": 0,
+    "adds": 13,
+    "adds_found": 6,
+    "adds_not_found": 7
    }
   }
  ]

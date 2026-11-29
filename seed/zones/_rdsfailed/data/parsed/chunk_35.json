@@ -1,0 +1,186 @@
+[
+ {
+  "code": "DfmCPgKpaat",
+  "handle": "eat_dm",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "속천첫집",
+    "search_name": "속천첫집",
+    "address_raw": "경남 창원시 진해구 여좌로21번길 20-3 1층",
+    "hint": "창원시 진해구",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "굴칼국수",
+      "price": null
+     },
+     {
+      "name": "굴방아전",
+      "price": null
+     },
+     {
+      "name": "굴보쌈",
+      "price": null
+     },
+     {
+      "name": "전복물회",
+      "price": null
+     },
+     {
+      "name": "전복죽",
+      "price": null
+     }
+    ],
+    "seen": [
+     "캡션 「📍 속천첫집 🏠 경남 창원시 진해구 여좌로21번길 20-3 1층」, 「⏰ 화금 11:30~19:00 (라스트오더 18:35) ⏰ 토일 12:00~21:00 (라스트오더 20:35) ❌ 매주 월요일 휴무」",
+     "f05.jpg: 벽 메뉴판과 굴칼국수, 굴방아전 장면, 자막 「진해 사람들은 좋겠다」"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg"
+  ]
+ },
+ {
+  "code": "DgPVE4bPFFb",
+  "handle": "changwon_elly",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "팔구제면소 창원직영점",
+    "search_name": "팔구제면소 창원직영점",
+    "address_raw": "경남 창원시 성산구 중앙대로 89, 1층",
+    "hint": "창원시 성산구 중앙동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "계란 & 불오뎅 폭탄 김밥",
+      "price": 5000
+     },
+     {
+      "name": "한돈 수육",
+      "price": 9500
+     },
+     {
+      "name": "칼국수",
+      "price": 8500
+     },
+     {
+      "name": "수제돈까스",
+      "price": 9500
+     }
+    ],
+    "seen": [
+     "캡션 「📍 팔구제면소 창원직영점 (경남 창원시 성산구 중앙대로 89, 1층) (경남 창원시 성산구 중앙동 96-3)」와 메뉴 가격(칼국수는 「8,500원부터」)",
+     "f03.jpg: 자막 「(이마트 3분거리) 칼국수집이 있다길래」"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg"
+  ]
+ }
+]
