@@ -1,6 +1,6 @@
 {
  "version": 1,
- "createdAt": "2026-11-29T17:21:01+09:00",
+ "createdAt": "2026-11-29T17:24:18+09:00",
  "counts": {"links": 1606, "same": 1509, "wrong": 97, "same_by_code": 628, "same_by_sonnet": 340, "same_by_opus": 538, "wrong_with_correct": 57, "wrong_already_linked": 1, "wrong_google_correct": 6, "prev_audit_items": 0, "wrong_no_correct": 33, "wrong_google": 13, "overseas_only": 0, "adds": 187, "adds_found": 147, "adds_not_found": 40},
  "items": [
   {"link_id": 38486, "media_id": 17910, "shortcode": "DgNOqwmkwHw", "place_id": 20355, "place_name": "마루노우치 마이 플라자", "stage": "seed-data 확인", "verdict": "wrong", "seen": "캡션 「긴자 메이지야스다 마루노우치 ☕️ 오래된 건물에 도라야키가 유명한 카페」, slide_00~17 의 明治生命館 1층 홀과 도라야키 세트", "reason": "캡션이 소개한 곳은 明治生命館 1층의 카페 「明治安田CAFE 丸の内」(2025-11-22 개업, 千代田区丸の内2-1-1 明治生命館1階)이고, 붙은 마루노우치 마이 플라자는 그 건물이 속한 상업 단지 전체라 칸의 가게가 아니다. 사진의 홀과 도라야키 세트가 이 카페와 맞다. 지점 표기 「긴자」는 글쓴이 착오이고 같은 상호 지점은 없다. 구글 지도에서 옳은 가게를 찾았다(본 세션).", "kakao_alt": null},
