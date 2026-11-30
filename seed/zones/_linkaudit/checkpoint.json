@@ -1,32 +1,33 @@
 {
- "snapshotUtc": "2026-11-29 15:08:44.191076",
- "lastShareUtc": "2026-11-29 15:05:29.099841",
- "maxMediaPlacesId": 41927,
+ "snapshotUtc": "2026-11-30 07:20:54.880061",
+ "lastShareUtc": "2026-11-30 07:20:47.406767",
+ "maxMediaPlacesId": 42279,
  "placesByProvider": {
-  "KAKAO": 14965,
-  "GOOGLE": 839
+  "KAKAO": 15220,
+  "GOOGLE": 854
  },
- "lastExtractedMediaUtc": "2026-11-29 15:05:29.057080",
- "extractedSucceededMedia": 1989,
- "previousMaxMediaPlacesId": 41669,
+ "lastExtractedMediaUtc": "2026-11-30 07:20:47.405773",
+ "extractedSucceededMedia": 2080,
+ "previousMaxMediaPlacesId": 41927,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "정콩 2026-11-30(배치 작업, seed-data 세션)",
+ "auditedBy": "정콩 2026-11-30-2(배치 작업)",
  "counts": {
-  "links": 2,
-  "same": 2,
-  "same_by_code": 2,
-  "same_by_sonnet": 0,
-  "same_by_opus": 0,
-  "wrong_with_correct": 0,
+  "links": 349,
+  "same": 338,
+  "wrong": 11,
+  "same_by_code": 109,
+  "same_by_sonnet": 34,
+  "same_by_opus": 195,
+  "wrong_with_correct": 8,
   "wrong_already_linked": 0,
   "wrong_google_correct": 0,
   "prev_audit_items": 0,
-  "wrong_no_correct": 0,
-  "wrong_google": 0,
+  "wrong_no_correct": 3,
+  "wrong_google": 1,
   "overseas_only": 0,
-  "adds": 0,
-  "adds_found": 0,
-  "adds_not_found": 0
+  "adds": 62,
+  "adds_found": 58,
+  "adds_not_found": 4
  },
  "history": [
   {
@@ -604,6 +605,37 @@
     "adds": 10,
     "adds_found": 6,
     "adds_not_found": 4
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-29 15:08:44.191076",
+   "lastShareUtc": "2026-11-29 15:05:29.099841",
+   "maxMediaPlacesId": 41927,
+   "placesByProvider": {
+    "KAKAO": 14965,
+    "GOOGLE": 839
+   },
+   "lastExtractedMediaUtc": "2026-11-29 15:05:29.057080",
+   "extractedSucceededMedia": 1989,
+   "previousMaxMediaPlacesId": 41669,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "정콩 2026-11-30(배치 작업, seed-data 세션)",
+   "counts": {
+    "links": 2,
+    "same": 2,
+    "same_by_code": 2,
+    "same_by_sonnet": 0,
+    "same_by_opus": 0,
+    "wrong_with_correct": 0,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 0,
+    "wrong_google": 0,
+    "overseas_only": 0,
+    "adds": 0,
+    "adds_found": 0,
+    "adds_not_found": 0
    }
   }
  ]

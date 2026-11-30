@@ -1,0 +1,739 @@
+[
+ {
+  "code": "DQSp2cnE14w",
+  "handle": "sojutrip",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "남도식당",
+    "search_name": "남도식당",
+    "address_raw": "서울 종로구 종로 374-1",
+    "hint": "서울 종로구 동묘",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "통닭 (1마리)",
+      "price": 5000
+     },
+     {
+      "name": "통닭 (2마리)",
+      "price": 9000
+     },
+     {
+      "name": "통닭 (3마리)",
+      "price": 13000
+     },
+     {
+      "name": "생맥주 (300cc)",
+      "price": 3000
+     },
+     {
+      "name": "생맥주 (500cc)",
+      "price": 4000
+     },
+     {
+      "name": "생맥주 (1000cc)",
+      "price": 8000
+     },
+     {
+      "name": "소주 (현금가)",
+      "price": 3500
+     },
+     {
+      "name": "막걸리 (현금가)",
+      "price": 3000
+     },
+     {
+      "name": "짜장면",
+      "price": 3500
+     },
+     {
+      "name": "우동",
+      "price": 3500
+     },
+     {
+      "name": "간짜장",
+      "price": 6000
+     },
+     {
+      "name": "짬뽕",
+      "price": 6000
+     },
+     {
+      "name": "해물우동",
+      "price": 6500
+     },
+     {
+      "name": "콩국수",
+      "price": 6000
+     },
+     {
+      "name": "비빔냉면",
+      "price": 6000
+     },
+     {
+      "name": "물냉면",
+      "price": 6000
+     },
+     {
+      "name": "군만두 (8개)",
+      "price": 3000
+     },
+     {
+      "name": "물만두",
+      "price": 3000
+     },
+     {
+      "name": "탕수육 (1인분)",
+      "price": 4000
+     },
+     {
+      "name": "비빔밥",
+      "price": 5000
+     },
+     {
+      "name": "김치찌개",
+      "price": 6000
+     },
+     {
+      "name": "된장찌개",
+      "price": 6000
+     },
+     {
+      "name": "순두부",
+      "price": 6000
+     },
+     {
+      "name": "육계장",
+      "price": 6000
+     },
+     {
+      "name": "닭곰탕",
+      "price": 6000
+     },
+     {
+      "name": "닭계장",
+      "price": 6000
+     },
+     {
+      "name": "선지국밥",
+      "price": 6000
+     },
+     {
+      "name": "머리국밥",
+      "price": 6000
+     },
+     {
+      "name": "짜장밥",
+      "price": 6000
+     },
+     {
+      "name": "짬뽕밥",
+      "price": 7000
+     },
+     {
+      "name": "볶음밥",
+      "price": 7000
+     },
+     {
+      "name": "잡채밥",
+      "price": 7000
+     },
+     {
+      "name": "돈까스",
+      "price": 7000
+     },
+     {
+      "name": "제육덮밥",
+      "price": 8000
+     },
+     {
+      "name": "오징어덮밥",
+      "price": 8000
+     },
+     {
+      "name": "낙지덮밥",
+      "price": 10000
+     },
+     {
+      "name": "동태찌개",
+      "price": 6000
+     },
+     {
+      "name": "조기찌개",
+      "price": 6000
+     },
+     {
+      "name": "소머리곰탕",
+      "price": 8000
+     },
+     {
+      "name": "돼지머리곰탕",
+      "price": 6000
+     },
+     {
+      "name": "미니족발",
+      "price": 7000
+     }
+    ],
+    "seen": [
+     "캡션 「상호 : 남도식당」, 「주소 : 서울 종로구 종로 374-1」, 「사장님, 28,500원 맞아요?」, 위치 태그 「동묘」(동네 이름이라 hint 로 씀). 관수동 수표로20길의 다른 남도식당과 헷갈리지 않게 캡션 주소를 그대로 둠",
+     "f01.jpg: 실내 벽 현수막 「남도 통닭」, 「통닭 1마리 5,000, 2마리 9,000, 3마리 13,000」, 「생맥주 300CC 3,000, 500CC 4,000, 1000CC 8,000」, 「소주(현금가) 3,500」, 「막걸리(현금가) 3,000」(w_parse/crop/DQSp2cnE14w/f01.jpg 확대). 바깥 간판은 영상에 나오지 않음",
+     "f02.jpg: 벽 메뉴판 「짜장면 3500」, 「우동 3500」, 「간짜장 6000」, 「짬뽕 6000」, 「해물우동 6500」, 「콩국수 6,000」, 「비빔,물냉면 6,000」(비빔냉면과 물냉면으로 나눔), 「군만두(8개) 3,000」, 「물만두 3,000」, 「탕수육(1인분) 4,000」, 「통닭(1마리) 5,000」, 「비빔밥 5,000」부터 「머리국밥 6,000」, 「짜장밥 6,000」부터 「조기찌개 6,000」, 「모든 음식은 셀프, 선불입니다」, 옆 흰 종이 「소머리곰탕 8,000원」, 「돼지머리곰탕 6,000원」(w_parse/crop/DQSp2cnE14w/menu_left2.jpg, menu_mid2.jpg, menu_right2.jpg 확대). 흰 스티커로 가린 두 칸(「...반 5,000」, 맨 아래 6,000)과 왼쪽이 잘린 「...계장」, 「...합탕」은 이름을 다 읽지 못해 적지 않음",
+     "f03.jpg: 노란 벽 식당 안, 자막 「한식과 중식을 넘나드는 기상천외한」",
+     "f04.jpg, f05.jpg: 자막 「짜장면 3,500원, 탕수육 1인분 4,000원,」, f06.jpg: 자막 「물냉면 6,000원, 미니족발 7,000원,」(미니족발은 메뉴판에서 보이지 않아 자막 값으로 적음), f10.jpg: 자막 「믿기지 않겠지만 28,500원이었습니다.」",
+     "전화번호는 현수막, 메뉴판, 자막 어디에도 없음(w_parse/dense/DQSp2cnE14w_2/ 0.5초 간격 57장으로 영상 끝까지 확인)"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg"
+  ]
+ },
+ {
+  "code": "DgUrgEYkqwb",
+  "handle": "by__martinn",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "치히로 과자점 연남",
+    "search_name": "치히로 과자점 연남",
+    "address_raw": "서울 마포구 연희로 29 1층",
+    "hint": "서울 마포구 연남동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "솔티드 휘낭시에",
+      "price": null
+     },
+     {
+      "name": "플레인(시그니처) 휘낭시에",
+      "price": null
+     },
+     {
+      "name": "고구마 휘낭시에",
+      "price": 4200
+     },
+     {
+      "name": "피스타치오 & 라즈베리 휘낭시에",
+      "price": 4200
+     },
+     {
+      "name": "바닐라 까눌레",
+      "price": 4900
+     }
+    ],
+    "seen": [
+     "캡션 「📍치히로 과자점 연남」, 「📌서울 마포구 연희로 29 1층」, 「치히로과자점(ちひろ菓子店)이 한국 첫 매장을 연남동에 오픈했습니다」, 「한국 연남동 매장의 한정 메뉴는 바로 솔티드 휘낭시에!」, 계정 태그 chihirosweets_yeonnam. 「오사카 신마치에서 시작해서」와 「일본 현지에서 25곳을 오픈」은 브랜드 소개라 일본 매장은 뽑지 않음",
+     "slide_00.jpg: 가게 간판 「CHIHIRO」, 「ちひろ菓子店」, 사진 글자 「일본 타베로그 3.8 구움과자 전문점」, 「치히로, 국내 최초 1호점 연남동 오픈」",
+     "slide_02.jpg: 진열장 가격표 「ちひろフィナンシェ 플레인(시그니처)」(가격이 안 보여 null), 「ちひろフィナンシェ 고구마 ₩4,200」, 「ちひろフィナンシェ 피스타치오 & 라즈베리 ₩4,200」, 「カヌレ 바닐라 까눌레 ₩4,900」(w_parse/crop/DgUrgEYkqwb/s02_top.jpg, s02_left.jpg, s02_right.jpg, s02_bot.jpg 확대). 휘낭시에 가격표는 맛 이름만 적혀 있어 이름 뒤에 휘낭시에를 붙임",
+     "캡션의 「휘낭시에, 까눌레, 치즈케이크 등」은 일본 브랜드 소개라 메뉴에 따로 적지 않았고, 오픈 기념 해피백(에코백, 휘낭시에 랜덤 3종 2BOX, 솔티 버터 사브레 2종)은 선착순 판매라 메뉴에 적지 않음. slide_05.jpg 선물 상자 가격표 「...기프트(5종) ₩21,000」은 이름 앞이 잘려 적지 않음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "slide_00.jpg",
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg",
+   "slide_07.jpg",
+   "slide_08.jpg"
+  ]
+ },
+ {
+  "code": "DfR1OKpsnhH",
+  "handle": "subuhae._",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "11월 제철 수산물 7가지 정보 영상 소개이고 영상에 가게 간판, 상호, 주소가 나오지 않아 장소가 없는 글이라서 뽑지 않음(캡션 「11월에 꼭 먹어야 할 제철 수산물 7가지! 🐟🔥」, 「호래기부터 삼치, 가숭어, 홍가리비, 도루묵, 과메기, 양미리까지!」, 「20년 수산 전문가가 추천하는 11월 제철 해산물!」. 영상은 가슴에 「수부해」 자수를 단 조리복 차림 진행자가 흰 타일 벽 주방에서 설명하는 장면과 수산물 사진, 자막 「11월에 꼭 먹어야 할 제철수산물 7가지!!」, 「호래기」, 「대삼치」, 「가숭어」, 「홍가리비」, 「도루묵」, 「과메기」, 「양미리」, 「진정한 수산물의 시작은 겨울이다」뿐이고, 2초 간격 프레임과 1초 간격 88초 뒤 끝까지 가게 간판이나 위치 표시가 없음. 위치 태그 「수부해」(포항 좌표)는 계정 이름과 같은 태그이고 영상에 그 가게가 나오지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg",
+   "f19.jpg",
+   "f20.jpg",
+   "f21.jpg",
+   "f22.jpg",
+   "f23.jpg",
+   "f24.jpg",
+   "f25.jpg",
+   "f26.jpg",
+   "f27.jpg",
+   "f28.jpg",
+   "f29.jpg",
+   "f30.jpg",
+   "f31.jpg",
+   "f32.jpg",
+   "f33.jpg",
+   "f34.jpg",
+   "f35.jpg",
+   "f36.jpg",
+   "f37.jpg",
+   "f38.jpg",
+   "f39.jpg",
+   "f40.jpg",
+   "f41.jpg",
+   "f42.jpg",
+   "f43.jpg",
+   "f44.jpg",
+   "f45.jpg"
+  ]
+ },
+ {
+  "code": "DdLpbQXAi0i",
+  "handle": "parkseoul7",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "순옥포차",
+    "search_name": "순옥포차",
+    "address_raw": "서울 동대문구 제기동 575-2",
+    "hint": "서울 동대문구 제기동 경동시장",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "오징어",
+      "price": 10000
+     },
+     {
+      "name": "노가리",
+      "price": 7000
+     },
+     {
+      "name": "쥐포",
+      "price": 5000
+     },
+     {
+      "name": "골뱅이",
+      "price": 10000
+     },
+     {
+      "name": "비빔국수",
+      "price": 5000
+     },
+     {
+      "name": "소주",
+      "price": 4000
+     },
+     {
+      "name": "맥주",
+      "price": 4000
+     },
+     {
+      "name": "막걸리",
+      "price": 4000
+     },
+     {
+      "name": "청하",
+      "price": 5000
+     },
+     {
+      "name": "음료수",
+      "price": 2000
+     },
+     {
+      "name": "햄",
+      "price": 5000
+     },
+     {
+      "name": "김치찌개",
+      "price": 8000
+     },
+     {
+      "name": "새우 (10개)",
+      "price": 7000
+     },
+     {
+      "name": "튀김만두",
+      "price": 6000
+     },
+     {
+      "name": "오징어",
+      "price": 9000
+     },
+     {
+      "name": "계란말이",
+      "price": 5000
+     },
+     {
+      "name": "두부",
+      "price": 5000
+     },
+     {
+      "name": "물만두",
+      "price": 8000
+     },
+     {
+      "name": "조기",
+      "price": 6000
+     },
+     {
+      "name": "동태전",
+      "price": 10000
+     },
+     {
+      "name": "갈치",
+      "price": 6000
+     },
+     {
+      "name": "김치전",
+      "price": 5000
+     },
+     {
+      "name": "황도",
+      "price": 5000
+     },
+     {
+      "name": "번데기",
+      "price": 5000
+     },
+     {
+      "name": "포도",
+      "price": 6000
+     },
+     {
+      "name": "칼국수",
+      "price": 5000
+     },
+     {
+      "name": "닭발",
+      "price": 6000
+     }
+    ],
+    "seen": [
+     "캡션 「*네이버에 순옥포차 자리*」, 「주소:서울 동대문구 제기동 575-2」, 해시태그 「#경동시장」, 「#포장마차」, 「#청량리맛집」. 위치 태그와 계정 태그 없음",
+     "f02.jpg: 바깥 간판은 「포차」 두 글자와 무늬 판뿐이고 가게 이름이 없음(w_parse/dense/DdLpbQXAi0i_4_0/d_012.jpg, w_parse/crop/DdLpbQXAi0i/sign12.jpg 확대)",
+     "f03.jpg: 출입문 손글씨 「포장마차」, 빨간 글자 「포차」, 세로 「영업중」, 「통제구역」, 「CCTV 녹화중」(w_parse/crop/DdLpbQXAi0i/door16.jpg 확대). 간판과 문에 「순옥」이라는 이름은 없음",
+     "f05.jpg, f21.jpg, w_parse/dense/DdLpbQXAi0i_4_0/d_032.jpg: 노란 벽 메뉴판 「오징어 1.0」, 「노가리 7.0」, 「쥐포 5.0 (국산임)」, 「안주는 실력없어도 정성임」, 「골뱅이 1.0」, 「비빔국수 5.0」, 「소주 4000」, 「맥주 4000」, 「막걸리 4000」, 「청하 5000」, 「음료수 2000」, 흰 차림표 「햄 5.0」, 「김치찌게 8.0」, 「새우 7000(10개)」, 「튀김만두 6.0」, 「오징어 9.0」, 「계란말이 5.0」, 「두부 5.0」, 「물만두 8.0」, 「조기 6.0 (국산)」, 「동태전 1.0」, 「갈치 6.0 (국산)」, 「김치전 5.0」, 「황도 5.0」, 「번데기 5.0」, 「포도 6.0」, 「칼국수 5.0」, 「닭발 6.0」, 「감사합니다 포차에서」(w_parse/crop/DdLpbQXAi0i/board32.jpg, paper32.jpg, f21.jpg 확대). 1.0 은 10,000원, 5.0 은 5,000원으로 읽었고, 오징어는 노란 판과 흰 차림표에 값이 달라 둘 다 적음",
+     "메뉴판 왼쪽 종이는 은행 계좌와 예금주라 옮기지 않았고, 전화번호는 간판, 문, 메뉴판, 자막 어디에도 없음(0.25초 간격 첫 14초 56장과 1초 간격 88초 뒤 끝까지 77장 확인)",
+     "자막 「칼국수 5,000원이야」, 「새우도 10개 7,000원인데」, 「추가 주문한 새우찜 7,000원」, 「청량리 으른 멋쟁이들 집합소」. 「옥수수가 기본 안주」와 「메뉴판에 묵이 없는데..」, 「아 서비스로」의 옥수수와 묵은 기본 안주와 서비스라 메뉴에 적지 않음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg",
+   "f19.jpg",
+   "f20.jpg",
+   "f21.jpg",
+   "f22.jpg",
+   "f23.jpg",
+   "f24.jpg",
+   "f25.jpg",
+   "f26.jpg",
+   "f27.jpg",
+   "f28.jpg",
+   "f29.jpg",
+   "f30.jpg",
+   "f31.jpg",
+   "f32.jpg",
+   "f33.jpg",
+   "f34.jpg",
+   "f35.jpg",
+   "f36.jpg",
+   "f37.jpg",
+   "f38.jpg",
+   "f39.jpg",
+   "f40.jpg",
+   "f41.jpg",
+   "f42.jpg",
+   "f43.jpg",
+   "f44.jpg",
+   "f45.jpg"
+  ]
+ },
+ {
+  "code": "DYMVomBDK4Y",
+  "handle": "yubu_darak_okjeong",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "유부다락 옥정본점",
+    "search_name": "유부다락 옥정본점",
+    "address_raw": null,
+    "hint": "양주 옥정",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "대왕 유부초밥",
+      "price": null
+     }
+    ],
+    "seen": [
+     "입력 chunk 의 caption 은 null 이라 운영 캡션(data-migration/work/failed_1130_2/failed.json)을 읽음: 「📍 유부다락 옥정본점」, 「🚗 파스텔시티 지하주차장 무료 이용 가능」, 「양주 옥정에서 제대로 된 유부초밥 찾는다면 유부다락으로 놀러오세요 🙌」, 「대왕 유부초밥 위에 꽉 채운 토핑들✨ 단짠우삼겹, 한우육회, 생연어, 날치알까지」, 해시태그 「#양주맛집」, 「#옥정맛집」",
+     "0.jpg: 나무판에 담은 토핑 유부초밥 열네 개 사진이고, 가게 이름이나 주소 글자는 없음(판 글자 「made in Vietnam」뿐)",
+     "글쓴이 계정 yubu_darak_okjeong 은 가게 계정으로 보임. 주소가 없어 지역은 캡션의 「양주 옥정」을 hint 로 쓰고, 파스텔시티는 주차 안내라 주소로 적지 않음. 메뉴는 캡션의 대왕 유부초밥이고 토핑 네 가지는 메뉴 이름이 따로 없어 seen 에만 적음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "0.jpg"
+  ]
+ },
+ {
+  "code": "DeloVIPhdFb",
+  "handle": "sukso_unnie",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "서울 근교 글램핑장 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음(캡션이 「📌 숙소 정보가 궁금하신 분들은 아무 댓글이나 남겨주세요.☺️」, 「⚠️ DM이 길을 잃지 않도록 팔로우 먼저 부탁드려요! 🥹💌」를 적고 글램핑장 이름과 주소가 없으며, 위치 태그와 계정 태그가 없음. 영상 표지는 「지하철 타고 빈손으로 갔는데 바비큐에 조식까지?」 자막과 글램핑 객실 사진이고, PARSE_GUIDE 14번대로 프레임에서 이름을 찾지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg"
+  ]
+ },
+ {
+  "code": "Des2IdIggf4",
+  "handle": "food_william",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "광선집 마곡 발산역직영점",
+    "search_name": "광선집 마곡 발산역직영점",
+    "address_raw": "서울 강서구 강서로 415",
+    "hint": "서울 강서구 마곡 발산역",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "꼬들살",
+      "price": null
+     },
+     {
+      "name": "보들살",
+      "price": null
+     },
+     {
+      "name": "제주 오겹살",
+      "price": null
+     }
+    ],
+    "seen": [
+     "캡션 「📍광선집 마곡 발산역직영점」, 「📍서울 강서구 강서로 415」, 「꼬들꼬들 씹는 맛이 매력적인 꼬들살, 부드러운 육즙의 보들살, 고소함 가득한 제주 오겹살까지🤤」, 해시태그 「#광선집마곡발산역직영점」",
+     "f03.jpg ~ f13.jpg: 화면 글자 「Gourmet magazine Cinematic review」, 「광선집 발산역 직영점」",
+     "f14.jpg: 유리창 간판 「광선집 REAL MEAT CLUB」, 「OPEN KITCHEN」. 메뉴판과 영업시간은 영상에 없고 메뉴는 캡션 세 가지이며 가격이 없어 null"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg"
+  ]
+ },
+ {
+  "code": "DgVbtckMDoN",
+  "handle": "cungnhau.hg",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "꿍냐우",
+    "search_name": "꿍냐우",
+    "address_raw": null,
+    "hint": null,
+    "order": 0,
+    "from": "video",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "아롱사태 쌀국수",
+      "price": null
+     },
+     {
+      "name": "얼큰 쌀국수",
+      "price": null
+     },
+     {
+      "name": "반쎄오",
+      "price": null
+     },
+     {
+      "name": "퍼싸오",
+      "price": null
+     }
+    ],
+    "seen": [
+     "캡션 「🍜 아롱사태 쌀국수」, 「🌶️ 얼큰 쌀국수」, 「🫓 반쎄오」, 「🥢 퍼싸오」, 「처음 오셨다면 이 네 가지부터 드셔보세요.」, 「오늘도 맛있게 준비해둘게요.🫶」이고 가게 이름과 주소는 없음",
+     "f01.jpg ~ f03.jpg: 자막 「분명히 현지의 맛이었는데..?」, 「여권 없이 갈 수 있는 베트남 요리 전문점」, 촬영자 표시 「@JJ.TasteStudio」(가게 이름으로 쓰지 않음)",
+     "f04.jpg ~ f30.jpg: 화면 위 위치 표시 「📍꿍냐우」(w_parse/crop/DgVbtckMDoN/pin.jpg 확대), f05.jpg: 천장 네온 「Cùng Nhau」",
+     "f29.jpg, f30.jpg, w_parse/dense/DgVbtckMDoN_4_49/d_029.jpg ~ d_040.jpg: 입구 네온 간판 「Cùng Nhau」, 「꿍냐우」(w_parse/crop/DgVbtckMDoN/door.jpg 확대). 문 유리 아래의 작은 안내 글자는 어두워 읽지 못함(w_parse/crop/DgVbtckMDoN/doortext.jpg)",
+     "계정 이름 cungnhau.hg 는 단서로만 적고 가게 이름으로 쓰지 않음. 지점명과 지역은 캡션과 화면 어디에도 없어 hint 를 비움(0.25초 간격 첫 9초와 49초 뒤 끝까지 확인)"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg",
+   "f19.jpg",
+   "f20.jpg",
+   "f21.jpg",
+   "f22.jpg",
+   "f23.jpg",
+   "f24.jpg",
+   "f25.jpg",
+   "f26.jpg",
+   "f27.jpg",
+   "f28.jpg",
+   "f29.jpg",
+   "f30.jpg"
+  ]
+ },
+ {
+  "code": "DgQ_P3UzzIT",
+  "handle": "anjungmin0504",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "코다리정식 식당 영상 소개이고 캡션이 없고 화면에도 가게 이름을 적지 않음이라서 뽑지 않음(캡션 없음, 위치 태그와 계정 태그 없음. 모든 프레임 자막이 「코다리정식 1인 15,000원」, 「코다리+솥밥+시래기+무+가래떡」, 「+막걸리무한 +셀프바 무한」이고, 셀프바 안내판 「적당히 드실 만큼만」, 탁자 차림표의 「지평막걸리」 문구와 「35,000」 가격 말고는 간판이나 상호가 0.25초 간격 29장에도 나오지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg"
+  ]
+ },
+ {
+  "code": "Dfliom4hjmw",
+  "handle": "ahnzi_mozi",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "조석식을 주는 서울 근교 펜션 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음(캡션이 「[댓글+공유] DM문의 폭발한 바로 그곳!」, 「❤️댓글 ➡️ 예약정보 ✔️추천객실 ✔️주변여행 이용팁 보내드릴게요」를 적고 펜션 이름과 주소가 없으며, 위치 태그와 계정 태그가 없음. 영상 표지는 「다시 돌아왔습니다」 자막과 고기 접시를 든 사람이고, PARSE_GUIDE 14번대로 프레임에서 이름을 찾지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg"
+  ]
+ }
+]

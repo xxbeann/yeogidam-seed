@@ -78481,5 +78481,405 @@
     }
    ]
   }
+ ],
+ "DQSp2cnE14w": [
+  {
+   "order": 0,
+   "name_as_written": "남도식당",
+   "search_name": "남도식당",
+   "address_raw": "서울 종로구 종로 374-1",
+   "hint": "서울 종로구 동묘",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5736893412123,
+     "lng": 127.019225031923
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "종로구"
+   ],
+   "region_soft": [
+    "종로",
+    "동묘"
+   ],
+   "picked": null,
+   "method": "far",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1625264046",
+     "name": "남도식당",
+     "category": "음식점 > 한식",
+     "road_address": "서울 종로구 수표로20길 18",
+     "address": "서울 종로구 관수동 38-2",
+     "latitude": 37.5698837265749,
+     "longitude": 126.990459908655,
+     "telephone": "02-2266-7470",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2570
+     }
+    },
+    {
+     "kakao_place_id": "1098121135",
+     "name": "남도식당",
+     "category": "음식점 > 한식",
+     "road_address": "서울 종로구 삼봉로 80-12",
+     "address": "서울 종로구 청진동 48-2",
+     "latitude": 37.57195947182217,
+     "longitude": 126.98159734588835,
+     "telephone": "02-734-0719",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3322
+     }
+    },
+    {
+     "kakao_place_id": "8247612",
+     "name": "남도식당",
+     "category": "음식점 > 한식 > 해물,생선 > 추어",
+     "road_address": "서울 중구 정동길 41-3",
+     "address": "서울 중구 정동 11-4",
+     "latitude": 37.5659381749535,
+     "longitude": 126.972599151885,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4199
+     }
+    },
+    {
+     "kakao_place_id": "21298933",
+     "name": "남도",
+     "category": "음식점 > 한식 > 해물,생선",
+     "road_address": "서울 서대문구 신촌역로 16",
+     "address": "서울 서대문구 대현동 27-63",
+     "latitude": 37.558042227690336,
+     "longitude": 126.9433208188628,
+     "telephone": "02-313-9498",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 6913
+     }
+    },
+    {
+     "kakao_place_id": "20089802",
+     "name": "남도식당",
+     "category": "음식점 > 한식",
+     "road_address": "서울 강남구 강남대로62길 23 지하1층",
+     "address": "역삼동 836-24",
+     "latitude": 37.49082910734715,
+     "longitude": 127.03346138832387,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 9299
+     }
+    },
+    {
+     "kakao_place_id": "1799230571",
+     "name": "남도식당",
+     "category": "음식점 > 한식",
+     "road_address": "서울 서초구 효령로49길 25",
+     "address": "서울 서초구 서초동 1531-9",
+     "latitude": 37.4850020961195,
+     "longitude": 127.010035827868,
+     "telephone": "02-525-8539",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 9895
+     }
+    },
+    {
+     "kakao_place_id": "702430251",
+     "name": "남도식당",
+     "category": "음식점 > 한식",
+     "road_address": "서울 강동구 양재대로103길 25 1층",
+     "address": "성내동 380-8",
+     "latitude": 37.53304425652165,
+     "longitude": 127.13670868406527,
+     "telephone": "02-470-3224",
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 11300
+     }
+    },
+    {
+     "kakao_place_id": "235504328",
+     "name": "남도식당",
+     "category": "음식점 > 한식",
+     "road_address": "서울 영등포구 영등포로35길 3",
+     "address": "서울 영등포구 영등포동6가 80-1",
+     "latitude": 37.5204918390217,
+     "longitude": 126.903845288909,
+     "telephone": "02-2068-8862",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 11767
+     }
+    }
+   ]
+  }
+ ],
+ "DgUrgEYkqwb": [
+  {
+   "order": 0,
+   "name_as_written": "치히로 과자점 연남",
+   "search_name": "치히로 과자점 연남",
+   "address_raw": "서울 마포구 연희로 29 1층",
+   "hint": "서울 마포구 연남동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5614785192644,
+     "lng": 126.926745926502
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "마포구"
+   ],
+   "region_soft": [
+    "연희로",
+    "연남동"
+   ],
+   "picked": {
+    "kakao_place_id": "757062776",
+    "name": "치히로과자점 연남",
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "road_address": "서울 마포구 연희로 29",
+    "address": "서울 마포구 동교동 113-37",
+    "latitude": 37.5614785193346,
+    "longitude": 126.926746039684,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "757062776",
+     "name": "치히로과자점 연남",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "서울 마포구 연희로 29",
+     "address": "서울 마포구 동교동 113-37",
+     "latitude": 37.5614785193346,
+     "longitude": 126.926746039684,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
+ ],
+ "DdLpbQXAi0i": [
+  {
+   "order": 0,
+   "name_as_written": "순옥포차",
+   "search_name": "순옥포차",
+   "address_raw": "서울 동대문구 제기동 575-2",
+   "hint": "서울 동대문구 제기동 경동시장",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5816898665742,
+     "lng": 127.042706799761
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "동대문구"
+   ],
+   "region_soft": [
+    "제기동"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DYMVomBDK4Y": [
+  {
+   "order": 0,
+   "name_as_written": "유부다락 옥정본점",
+   "search_name": "유부다락 옥정본점",
+   "address_raw": null,
+   "hint": "양주 옥정",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "양주",
+    "옥정"
+   ],
+   "picked": {
+    "kakao_place_id": "387319147",
+    "name": "유부다락",
+    "category": "음식점 > 일식 > 초밥,롤",
+    "road_address": "경기 양주시 옥정로 196",
+    "address": "경기 양주시 옥정동 963-13",
+    "latitude": 37.818899711095916,
+    "longitude": 127.09195549617954,
+    "telephone": "010-2157-0408",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "387319147",
+     "name": "유부다락",
+     "category": "음식점 > 일식 > 초밥,롤",
+     "road_address": "경기 양주시 옥정로 196",
+     "address": "경기 양주시 옥정동 963-13",
+     "latitude": 37.818899711095916,
+     "longitude": 127.09195549617954,
+     "telephone": "010-2157-0408",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "Des2IdIggf4": [
+  {
+   "order": 0,
+   "name_as_written": "광선집 마곡 발산역직영점",
+   "search_name": "광선집 마곡 발산역직영점",
+   "address_raw": "서울 강서구 강서로 415",
+   "hint": "서울 강서구 마곡 발산역",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5626171277266,
+     "lng": 126.839089694369
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "강서구"
+   ],
+   "region_soft": [
+    "강서로",
+    "마곡"
+   ],
+   "picked": {
+    "kakao_place_id": "898555600",
+    "name": "광선집 발산직영점",
+    "category": "음식점 > 한식 > 육류,고기",
+    "road_address": "서울 강서구 강서로 415",
+    "address": "서울 강서구 마곡동 793-2",
+    "latitude": 37.5626169472257,
+    "longitude": 126.839089468388,
+    "telephone": "0507-1460-0602",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "898555600",
+     "name": "광선집 발산직영점",
+     "category": "음식점 > 한식 > 육류,고기",
+     "road_address": "서울 강서구 강서로 415",
+     "address": "서울 강서구 마곡동 793-2",
+     "latitude": 37.5626169472257,
+     "longitude": 126.839089468388,
+     "telephone": "0507-1460-0602",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
+ ],
+ "DgVbtckMDoN": [
+  {
+   "order": 0,
+   "name_as_written": "꿍냐우",
+   "search_name": "꿍냐우",
+   "address_raw": null,
+   "hint": null,
+   "phone": null,
+   "from": "video",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "836508185",
+     "name": "꿍냐우",
+     "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+     "road_address": "경기 수원시 영통구 광교중앙로25번길 77",
+     "address": "경기 수원시 영통구 원천동 580-5",
+     "latitude": 37.276548638465,
+     "longitude": 127.050829719922,
+     "telephone": "070-7809-6900",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1445115345",
+     "name": "꿍냐우 행궁점",
+     "category": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+     "road_address": "경기 수원시 팔달구 화서문로16번길 27",
+     "address": "경기 수원시 팔달구 신풍동 121-18",
+     "latitude": 37.2841765974697,
+     "longitude": 127.00900999254,
+     "telephone": "031-243-0060",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
  ]
 }

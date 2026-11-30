@@ -1,0 +1,9660 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-30T17:07:51+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 91개에 앱이 붙인 장소 연결 349건 감사(2026-11-30 07:20:54 UTC 조회, media_places.id 41928~42279 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "앱의 국내 보조 검색이 붙인 Google 장소가 구글 지도에서 「폐업함」이고, 옮긴 새 자리가 카카오와 구글 지도에 모두 없으면 뺀다(42183 제주포슬, 2026-11-30 본 세션).",
+  "카카오에 옛 상호로만 있는 같은 가게는 옛 상호 장소로 붙인다는 2026-11-11 기준대로, 꼬꼬식닭 자리에 새 이름으로 연 문래 돈솥(그릇에 꼬꼬식닭 글자)은 꼬꼬식닭 장소로 바꾸고 옛 가게의 카카오맵 영업시간과 메뉴는 넣지 않는다(42275).",
+  "게시 뒤 같은 도시 안에서 옮긴 가게는 19차 기준대로 같음으로 둔다(42017 수제홍과일모찌, 42095 동성식당, 42158 히나타, 42257 만두의전설)."
+ ],
+ "items": [
+  {
+   "link_id": 41967,
+   "wrong_place_id": 22329,
+   "shortcode": "DeHSH9-TUih",
+   "media_id": 18694,
+   "wrong_place_name": "더베스트 제주 성산 호텔",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1262889468",
+    "name": "더호텔",
+    "address": "제주특별자치도 서귀포시 서귀동 420-7",
+    "road_address": "제주특별자치도 서귀포시 명동로 11",
+    "latitude": 33.2473224331442,
+    "longitude": 126.563198427644,
+    "category": "여행 > 숙박 > 여관,모텔",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션과 영상의 숙소는 서귀포 올레시장 5분 거리의 「더 호텔」이고, 붙은 곳은 성산읍의 더베스트 제주 성산 호텔이다. 카카오 더호텔(명동로 11, 서귀동)의 사진 속 검은 외벽과 THE HOTEL 간판이 영상 건물과 같다."
+  },
+  {
+   "link_id": 41978,
+   "wrong_place_id": 22340,
+   "shortcode": "Df4sHAlNQi1",
+   "media_id": 18695,
+   "wrong_place_name": "소롱코지제주",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "소롱코지제주(남원읍 태위로 463-5 민박)는 캡션 목록과 영상 자막 어디에도 없다. 캡션은 마노르블랑에서 끊겨 33곳 가운데 24곳만 보인다. 게시물 어디에도 없는 장소라 뺀다(2026-11-22 기준, 본 세션)."
+  },
+  {
+   "link_id": 41989,
+   "wrong_place_id": 22350,
+   "shortcode": "Df4sHAlNQi1",
+   "media_id": 18695,
+   "wrong_place_name": "제주동백마을숲",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션 칸 주소 신흥리 2083 은 붙은 제주동백마을숲(신흥리 1599-1, 동백마을 군락)에서 북쪽으로 약 2.6km 떨어진 곳(폴개협동조합 블루베리농장 근처)이다. 그 주소에는 카카오와 네이버에 「신흥리동백숲」 장소가 없어 옳은 장소를 null 로 둔다(캡션 주소에서 먼 후보는 고르지 않는다)."
+  },
+  {
+   "link_id": 42001,
+   "wrong_place_id": 22359,
+   "shortcode": "DflW9TKivNE",
+   "media_id": 18700,
+   "wrong_place_name": "스테이어라이브",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "461679821",
+    "name": "조식",
+    "address": "제주특별자치도 제주시 애월읍 어음리 3459-1",
+    "road_address": "제주특별자치도 제주시 애월읍 어림비로 272",
+    "latitude": 33.4105274568492,
+    "longitude": 126.333184687957,
+    "category": "음식점 > 카페",
+    "telephone": "010-8654-0494",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "15:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "조식 플레터",
+      "price": 20000
+     },
+     {
+      "name": "프렌치토스트",
+      "price": 16000
+     },
+     {
+      "name": "크로아상샌드위치",
+      "price": 12000
+     },
+     {
+      "name": "핸드드립커피",
+      "price": 7000
+     },
+     {
+      "name": "탄산음료 자몽,레몬",
+      "price": 8000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/461679821",
+     "menus": "https://place.map.kakao.com/461679821"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸은 어림비로 272 의 카페 조식인데 이름과 주소가 다른 게스트하우스 스테이어라이브(어림비로 229)가 붙었다. 카카오 조식(461679821)의 도로명이 칸 주소와 같고 영업 중이다."
+  },
+  {
+   "link_id": 42149,
+   "wrong_place_id": 20003,
+   "shortcode": "DXtkqV8D0nM",
+   "media_id": 18706,
+   "wrong_place_name": "페블비치",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "334369411",
+    "name": "페를로",
+    "address": "제주특별자치도 서귀포시 안덕면 덕수리 2155-4",
+    "road_address": "제주특별자치도 서귀포시 안덕면 덕수회관로74번길 33",
+    "latitude": 33.2567316823866,
+    "longitude": 126.306136087347,
+    "category": "음식점 > 양식 > 이탈리안",
+    "telephone": "010-5752-9501",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:45"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "20:45"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "문어보말파스타",
+      "price": 26500
+     },
+     {
+      "name": "풍기피자",
+      "price": 27000
+     },
+     {
+      "name": "흑돼지 잠봉 피자",
+      "price": 29000
+     },
+     {
+      "name": "성게어란파스타",
+      "price": 26500
+     },
+     {
+      "name": "흑돼지라구파스타",
+      "price": null
+     },
+     {
+      "name": "흑돼지스테이크",
+      "price": null
+     },
+     {
+      "name": "달고기 fish스테이크",
+      "price": null
+     },
+     {
+      "name": "돼지목살스테이크세트 (2인)",
+      "price": 87000
+     },
+     {
+      "name": "돼지목살스테이크세트 (3인)",
+      "price": 98000
+     },
+     {
+      "name": "한우 채끝등심 스테이크 세트 (2인)",
+      "price": 108000
+     },
+     {
+      "name": "한우 채끝등심 스테이크 세트( 3인)",
+      "price": 120000
+     },
+     {
+      "name": "돼지목살스테이크 (280g)",
+      "price": 45000
+     },
+     {
+      "name": "한우 채끝등심 스테이크 (200g)",
+      "price": 68000
+     },
+     {
+      "name": "마르게리따",
+      "price": 25000
+     },
+     {
+      "name": "콰트로포르마지",
+      "price": 27000
+     },
+     {
+      "name": "미니 청귤 샐러드",
+      "price": 10500
+     },
+     {
+      "name": "아마트리치아나",
+      "price": 25000
+     },
+     {
+      "name": "흑돼지 까르보나라",
+      "price": 25000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/334369411",
+     "menus": "https://place.map.kakao.com/334369411"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "안덕/대정 칸은 덕수리 2155-4 의 이탈리안 페를로인데 강원 양양의 모텔 페블비치가 붙었다. 카카오 페를로(334369411)의 지번이 칸과 같고 영업 중이다."
+  },
+  {
+   "link_id": 42169,
+   "wrong_place_id": 22497,
+   "shortcode": "DTuKv-Dk7Ac",
+   "media_id": 18712,
+   "wrong_place_name": "빵글빵글",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1383801809",
+    "name": "빵귿",
+    "address": "제주특별자치도 제주시 이도이동 2026-18",
+    "road_address": "제주특별자치도 제주시 구남동6길 45-1",
+    "latitude": 33.4870856032914,
+    "longitude": 126.535150477776,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": "064-757-0392",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "시오빵(소금빵)",
+      "price": 2700
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1383801809",
+     "menus": "https://place.map.kakao.com/1383801809"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "제주시 칸은 이도이동 2026-18 의 빵귿인데 광주 동구의 빵글빵글이 붙었다. 카카오 빵귿(1383801809)의 지번이 칸과 같고 영업 중이다."
+  },
+  {
+   "link_id": 42183,
+   "wrong_place_id": 22504,
+   "shortcode": "DTuKv-Dk7Ac",
+   "media_id": 18712,
+   "wrong_place_name": "제주포슬",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "빵지순례 지도 대정 칸 「제주포슬」(무릉리 940-4)에 붙은 Google 장소는 칸의 이름, 주소와 같지만 구글 지도 장소 화면에 「폐업함」으로 나온다. 가게는 2026년 2월 안덕면 녹차분재로 44-26 으로 옮겼다는 블로그 글이 있으나 새 자리는 카카오 검색 API, 카카오맵 웹, 구글 지도(제주포슬, 제주포슬 녹차분재로)에 없어, 문 닫은 장소를 빼는 기준대로 뺀다(본 세션)",
+   "external_place_id": "ChIJpWpEAgBpDDURXL317UP7GKw",
+   "country_code": "KR"
+  },
+  {
+   "link_id": 42240,
+   "wrong_place_id": 22543,
+   "shortcode": "DY1hrpxCK7M",
+   "media_id": 18793,
+   "wrong_place_name": "인생한우",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "968048714",
+    "name": "한우정육소 용두직영점",
+    "address": "서울 동대문구 용두동 45-6",
+    "road_address": "서울 동대문구 고산자로31길 6",
+    "latitude": 37.5768437188336,
+    "longitude": 127.037589963189,
+    "category": "음식점 > 한식 > 육류,고기",
+    "telephone": "02-2327-8744",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "1++프리미엄 살치살(200g)",
+      "price": 42900
+     },
+     {
+      "name": "1++프리미엄 치마살(200g)",
+      "price": 37900
+     },
+     {
+      "name": "2인 오늘의 추천부위(500g)",
+      "price": 49500
+     },
+     {
+      "name": "3인 오늘의 추천부위(800g)",
+      "price": 79200
+     },
+     {
+      "name": "4인 오늘의 추천부위(1.2kg)",
+      "price": 118800
+     },
+     {
+      "name": "5인 오늘의 추천부위(1.5kg)",
+      "price": 148500
+     },
+     {
+      "name": "6인 오늘의 추천부위(1.8kg)",
+      "price": 178200
+     },
+     {
+      "name": "한우소고기 (100g)",
+      "price": 9900
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/968048714",
+     "menus": "https://place.map.kakao.com/968048714"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "영상은 용두동 한우정육소인데 성동구 마장동의 인생한우가 붙었다. 카카오 한우정육소 용두직영점(968048714)의 도로명이 캡션 주소와 같고 전화(02-2327-8744)도 캡션 번호와 끝 여덟 자리가 같으며 영업 중이다."
+  },
+  {
+   "link_id": 42275,
+   "wrong_place_id": 22570,
+   "shortcode": "DgOugpbsg2q",
+   "media_id": 18816,
+   "wrong_place_name": "솥돈 문래점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1680938557",
+    "name": "꼬꼬식닭",
+    "address": "서울 영등포구 문래동4가 8-24",
+    "road_address": "서울 영등포구 도림로141가길 36",
+    "latitude": 37.5163644808305,
+    "longitude": 126.889576695931,
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+    "telephone": "02-2635-9255",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "모듬한판 500g",
+      "price": 37000
+     }
+    ],
+    "evidence": {
+     "opening_hours": null,
+     "menus": "DgOugpbsg2q"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "게시물 가게는 문래 돈솥이고, 네이버 지역 검색이 문래 돈솥을 도림로141가길 36 1층(문래동4가 8-24)으로 보여 주며 블로그는 2026-11 새로 연 삼겹살집이라고 적는다. 붙은 솥돈 문래점(도림로 434-4)은 이름과 주소가 다른 가게다. 카카오에는 돈솥이 없고 같은 주소에 옛 상호 꼬꼬식닭(1680938557, 영업 중)만 있으며 사진 그릇에도 꼬꼬식닭 글자가 있어, 옛 상호 장소로 붙인다는 2026-11-11 기준대로 꼬꼬식닭으로 바꾼다. 카카오맵 영업시간과 메뉴(닭도리탕 등)는 옛 가게 것이라 넣지 않고, 메뉴는 캡션의 모듬한판 값만 적었다."
+  },
+  {
+   "link_id": 42278,
+   "wrong_place_id": 22572,
+   "shortcode": "Dd-yTxgum8q",
+   "media_id": 18821,
+   "wrong_place_name": "농업회사법인더찬",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1952872674",
+    "name": "더찬중화요리",
+    "address": "경기 남양주시 오남읍 오남리 572-1",
+    "road_address": "경기 남양주시 오남읍 양지로 57",
+    "latitude": 37.6852656882551,
+    "longitude": 127.205971076843,
+    "category": "음식점 > 중식",
+    "telephone": "031-528-7840",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "짜장면",
+      "price": 6000
+     },
+     {
+      "name": "잡채밥",
+      "price": 10000
+     },
+     {
+      "name": "중화비빔밥",
+      "price": 10000
+     },
+     {
+      "name": "미니크림탕수육",
+      "price": 13000
+     },
+     {
+      "name": "간짜장",
+      "price": 9000
+     },
+     {
+      "name": "짬뽕",
+      "price": 10000
+     },
+     {
+      "name": "차돌짬뽕",
+      "price": 12000
+     },
+     {
+      "name": "삼선짬뽕",
+      "price": 14000
+     },
+     {
+      "name": "쟁반짜장 (2인)",
+      "price": 17000
+     },
+     {
+      "name": "쟁반짬뽕 (2인)",
+      "price": 18000
+     },
+     {
+      "name": "볶음밥",
+      "price": 8000
+     },
+     {
+      "name": "짬뽕밥",
+      "price": 9000
+     },
+     {
+      "name": "고추잡채 (대)",
+      "price": 30000
+     },
+     {
+      "name": "양장피 (대)",
+      "price": 28000
+     },
+     {
+      "name": "탕수육 (대)",
+      "price": 28000
+     },
+     {
+      "name": "깐풍기 (대)",
+      "price": 30000
+     },
+     {
+      "name": "멘보샤",
+      "price": 10000
+     },
+     {
+      "name": "제육덮밥",
+      "price": 8000
+     },
+     {
+      "name": "육개장짬뽕",
+      "price": 9000
+     },
+     {
+      "name": "불짬뽕",
+      "price": 13000
+     },
+     {
+      "name": "통오징어짬뽕",
+      "price": 14000
+     },
+     {
+      "name": "문어짬뽕",
+      "price": 18000
+     },
+     {
+      "name": "굴짬뽕",
+      "price": 12000
+     },
+     {
+      "name": "삼선간짜장",
+      "price": 12000
+     },
+     {
+      "name": "우동",
+      "price": 10000
+     },
+     {
+      "name": "삼선우동",
+      "price": 14000
+     },
+     {
+      "name": "쟁반짜장 (1인)",
+      "price": 10000
+     },
+     {
+      "name": "쟁반짬뽕",
+      "price": 11000
+     },
+     {
+      "name": "차돌짬뽕밥",
+      "price": 12000
+     },
+     {
+      "name": "삼선짬뽕밥",
+      "price": 14000
+     },
+     {
+      "name": "새우볶음밥",
+      "price": 10000
+     },
+     {
+      "name": "삼선볶음밥",
+      "price": 12000
+     },
+     {
+      "name": "잡탕밥",
+      "price": 14000
+     },
+     {
+      "name": "차돌육개장",
+      "price": 10000
+     },
+     {
+      "name": "돈까스",
+      "price": 10000
+     },
+     {
+      "name": "고추잡채 (소)",
+      "price": 22000
+     },
+     {
+      "name": "고추잡채 (중)",
+      "price": 25000
+     },
+     {
+      "name": "양장피 (소)",
+      "price": 20000
+     },
+     {
+      "name": "양장피 (중)",
+      "price": 25000
+     },
+     {
+      "name": "미니탕수육",
+      "price": 13000
+     },
+     {
+      "name": "미니깐풍탕수육",
+      "price": 13000
+     },
+     {
+      "name": "미니깐풍기",
+      "price": 13000
+     },
+     {
+      "name": "미니크림새우",
+      "price": 14000
+     },
+     {
+      "name": "미니칠리새우",
+      "price": 14000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1952872674",
+     "menus": "https://place.map.kakao.com/1952872674"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션은 짬뽕집 더찬(오남읍 양지로 57)인데 붙은 곳은 진건읍의 농업회사법인더찬(농업)이다. 카카오에서 양지로 57 에는 더찬중화요리(나동 2층, 중식)와 창성짬뽕(나동 1층)이 있고, 이름이 겹치는 더찬중화요리를 골랐다."
+  },
+  {
+   "link_id": 42279,
+   "wrong_place_id": 22573,
+   "shortcode": "Df3_S0pM0Cg",
+   "media_id": 18822,
+   "wrong_place_name": "쭈불리 본점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "2089501268",
+    "name": "쭈불리 안산고잔점",
+    "address": "경기 안산시 단원구 고잔동 726-8",
+    "road_address": "경기 안산시 단원구 광덕3로 167-10",
+    "latitude": 37.31325256706648,
+    "longitude": 126.83163447139049,
+    "category": "음식점 > 한식 > 해물,생선",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "투뿔 쭈대새",
+      "price": 18000
+     },
+     {
+      "name": "쭈꾸미 버터 소금구이",
+      "price": 15000
+     },
+     {
+      "name": "소불고기 한 접시",
+      "price": 11000
+     },
+     {
+      "name": "돈까스",
+      "price": 8000
+     },
+     {
+      "name": "멘보샤",
+      "price": 7000
+     },
+     {
+      "name": "점심 특선 (1인분)",
+      "price": 13500
+     },
+     {
+      "name": "쭈대",
+      "price": 17000
+     },
+     {
+      "name": "투뿔 쭈곱",
+      "price": 17000
+     },
+     {
+      "name": "투뿔 쭈차",
+      "price": 17000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2089501268",
+     "menus": "https://place.map.kakao.com/2089501268"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션과 영상이 안산 고잔 매장을 소개했는데 붙은 곳은 평택시의 쭈불리 본점이다. 검색 API 에는 없고 카카오맵 웹의 쭈불리 안산고잔점(광덕3로 167-10, 고잔동 726-8)이 안산 고잔의 쭈불리 하나다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DgUx3Mkk8eJ",
+   "media_id": 18689,
+   "order": 5,
+   "name_in_post": "미니말레 커피라움 과천청사점",
+   "place": {
+    "kakao_place_id": "625432958",
+    "name": "미니말레커피라움 과천청사점",
+    "address": "경기 과천시 중앙동 40-6",
+    "road_address": "경기 과천시 새술막길 10-19",
+    "latitude": 37.428901539027464,
+    "longitude": 126.99119187779186,
+    "category": "음식점 > 카페",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "헬싱키 라떼",
+      "price": 5400
+     },
+     {
+      "name": "아메리카노",
+      "price": 3800
+     },
+     {
+      "name": "보성 말차 라떼",
+      "price": 5400
+     },
+     {
+      "name": "리얼 벨지안 다크초콜릿",
+      "price": 5900
+     },
+     {
+      "name": "후르츠 라떼 (딸기 / 망고)",
+      "price": 4800
+     },
+     {
+      "name": "베이비치노",
+      "price": 3600
+     },
+     {
+      "name": "플랫 화이트",
+      "price": 4300
+     },
+     {
+      "name": "카푸치노",
+      "price": 4500
+     },
+     {
+      "name": "바닐라 라떼",
+      "price": 5000
+     },
+     {
+      "name": "카라멜 라떼",
+      "price": 5000
+     },
+     {
+      "name": "카페 모카",
+      "price": 5600
+     },
+     {
+      "name": "콜드브루",
+      "price": 4300
+     },
+     {
+      "name": "콜드브루 라떼",
+      "price": 5000
+     },
+     {
+      "name": "로열 밀크티",
+      "price": 5400
+     },
+     {
+      "name": "얼그레이 자몽티 / 레몬티",
+      "price": 5400
+     },
+     {
+      "name": "로열 블랙티",
+      "price": 5700
+     },
+     {
+      "name": "후르츠 에이드 (딸기 / 망고 / 레몬 / 자몽)",
+      "price": 4800
+     },
+     {
+      "name": "브리티쉬 아인슈페너",
+      "price": 5200
+     },
+     {
+      "name": "100% 생과일 주스",
+      "price": 6500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/625432958",
+     "menus": "https://place.map.kakao.com/625432958"
+    }
+   },
+   "seen": "slide_08.jpg 의 「5 미니말레 커피라움 과천청사점 | 과천정부청사역」, slide_09.jpg 간판",
+   "reason": "독서 스폿 9곳 가운데 다섯째 칸으로 소개한 카페다. 검색 API 에는 없고 카카오맵 웹의 미니말레커피라움 과천청사점(625432958, 새술막길 10-19, 중앙동)이 이름과 역이 맞고 영업 중이다."
+  },
+  {
+   "shortcode": "DeHSH9-TUih",
+   "media_id": 18694,
+   "order": 1,
+   "name_in_post": "도토리 제주점",
+   "place": {
+    "kakao_place_id": "1477915664",
+    "name": "도토리 제주",
+    "address": "제주특별자치도 제주시 애월읍 애월리 2527-3",
+    "road_address": "제주특별자치도 제주시 애월읍 애월로1길 24-9",
+    "latitude": 33.4632718467889,
+    "longitude": 126.309722813952,
+    "category": "음식점 > 카페",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1477915664",
+     "menus": null
+    }
+   },
+   "seen": "영상 1~2.5초 「📍도토리 제주점, 지브리 감성 베이커리 카페」",
+   "reason": "애월 해안 길 다음에 들른 베이커리 카페다. 카카오 「도토리 제주」(애월로1길 24-9, 카페)가 같은 영상의 픽업카페 애월점(애월로1길 24-15) 바로 옆이다."
+  },
+  {
+   "shortcode": "DeHSH9-TUih",
+   "media_id": 18694,
+   "order": 2,
+   "name_in_post": "픽업카페",
+   "place": {
+    "kakao_place_id": "1790120384",
+    "name": "픽업카페 애월점",
+    "address": "제주특별자치도 제주시 애월읍 애월리 2527-4",
+    "road_address": "제주특별자치도 제주시 애월읍 애월로1길 24-15",
+    "latitude": 33.46358591952652,
+    "longitude": 126.30978056282305,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": "070-7704-6555",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "명란마요 소금빵",
+      "price": 3800
+     },
+     {
+      "name": "매콤 명란 소금빵",
+      "price": 4300
+     },
+     {
+      "name": "이즈니 소금빵",
+      "price": 2800
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1790120384",
+     "menus": "https://place.map.kakao.com/1790120384"
+    }
+   },
+   "seen": "캡션 「애월 픽업카페 들렀다가」, 영상 3~4초 「📍픽업카페, 명란 소금빵」",
+   "reason": "캡션과 영상이 애월의 픽업카페를 소개했고, 카카오 픽업카페 애월점이 하나뿐이다."
+  },
+  {
+   "shortcode": "DeHSH9-TUih",
+   "media_id": 18694,
+   "order": 3,
+   "name_in_post": "어음리사진관",
+   "place": {
+    "kakao_place_id": "1467837218",
+    "name": "어음리사진관",
+    "address": "제주특별자치도 제주시 애월읍 어음리 2982-1",
+    "road_address": "제주특별자치도 제주시 애월읍 어음10길 14",
+    "latitude": 33.4025098754166,
+    "longitude": 126.337109250845,
+    "category": "문화,예술 > 사진 > 사진관,포토스튜디오 > 대여사진관",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "17:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1467837218",
+     "menus": null
+    }
+   },
+   "seen": "영상 4~5초 「📍어음리사진관, 스냅사진 3만 원부터인 가성비 사진관」",
+   "reason": "영상이 들른 곳으로 소개한 사진관이고 카카오에 같은 이름이 애월읍 어음리에 하나 있다."
+  },
+  {
+   "shortcode": "DeHSH9-TUih",
+   "media_id": 18694,
+   "order": 4,
+   "name_in_post": "다라상점",
+   "place": {
+    "kakao_place_id": "963912091",
+    "name": "다과상점",
+    "address": "제주특별자치도 제주시 애월읍 유수암리 1830",
+    "road_address": "제주특별자치도 제주시 애월읍 유수암로 51",
+    "latitude": 33.43832359210958,
+    "longitude": 126.4032845999544,
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "telephone": "0507-1482-0719",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "다과상커피",
+      "price": 6000
+     },
+     {
+      "name": "프렌치토스트",
+      "price": 9800
+     },
+     {
+      "name": "브라운치즈 크로플",
+      "price": 9500
+     },
+     {
+      "name": "뱅쇼(시즌음료)",
+      "price": 7000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/963912091",
+     "menus": "https://place.map.kakao.com/963912091"
+    }
+   },
+   "seen": "캡션 「고양이가 있는 조용한 분위기의 다라상점」, 영상 6~8초 「📍다과상점, 고양이가 있는 분좋카」",
+   "reason": "영상 자막 이름이 다과상점이고 카카오 다과상점(애월읍 유수암로 51, 카페)이 애월 코스와 맞는다. 다라상점은 카카오와 네이버에 없다."
+  },
+  {
+   "shortcode": "DeHSH9-TUih",
+   "media_id": 18694,
+   "order": 6,
+   "name_in_post": "제주망고집",
+   "place": {
+    "kakao_place_id": "862080937",
+    "name": "제주망고집",
+    "address": "제주특별자치도 서귀포시 안덕면 서광리 1759",
+    "road_address": "제주특별자치도 서귀포시 안덕면 중산간서로 2067",
+    "latitude": 33.28589473379865,
+    "longitude": 126.30379596370949,
+    "category": "서비스,산업 > 농업 > 과일,채소재배",
+    "telephone": "010-9418-3241",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "꿀미니",
+      "price": 25000
+     },
+     {
+      "name": "가정용 상품",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": null,
+     "menus": "https://place.map.kakao.com/862080937"
+    }
+   },
+   "seen": "영상 11~12초 「📍제주망고집, 동남아 과일 차원이 다른 맛」과 간판",
+   "reason": "영상 간판이 제주망고집이고 카카오 제주망고집이 같은 영상의 모모쥬 동물원과 같은 안덕면 서광리에 하나 있다."
+  },
+  {
+   "shortcode": "DeHSH9-TUih",
+   "media_id": 18694,
+   "order": 7,
+   "name_in_post": "마리조아",
+   "place": {
+    "kakao_place_id": "1830049305",
+    "name": "마리조아 중문점",
+    "address": "제주특별자치도 서귀포시 대포동 2232-1",
+    "road_address": "제주특별자치도 서귀포시 이어도로 215",
+    "latitude": 33.24159245082583,
+    "longitude": 126.44309058183192,
+    "category": "음식점 > 한식 > 육류,고기",
+    "telephone": "0502-5550-0318",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "조아코스",
+      "price": 39000
+     },
+     {
+      "name": "마리코스",
+      "price": 50000
+     },
+     {
+      "name": "사시미(150g)",
+      "price": 30000
+     },
+     {
+      "name": "육회(200g)",
+      "price": 30000
+     },
+     {
+      "name": "초밥",
+      "price": 15000
+     },
+     {
+      "name": "생구이(170g)",
+      "price": 30000
+     },
+     {
+      "name": "마까스",
+      "price": 15000
+     },
+     {
+      "name": "유황오리주무럭",
+      "price": 57000
+     },
+     {
+      "name": "샤브샤브(1인)",
+      "price": 20000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1830049305",
+     "menus": "https://place.map.kakao.com/1830049305"
+    }
+   },
+   "seen": "영상 13~16초 「📍마리조아, 말고기 코스 요리 조아」, 흰 건물과 색칠한 말 조형물 외관",
+   "reason": "카카오 마리조아는 본점(제주시 도련일동)과 중문점(대포동)이 있는데, 영상 외관의 흰 2층 건물과 색칠한 말 조형물이 중문점 카카오 사진과 같고 본점은 검은 외벽이라 중문점으로 골랐다."
+  },
+  {
+   "shortcode": "Df4sHAlNQi1",
+   "media_id": 18695,
+   "order": 5,
+   "name_in_post": "자연in PLANT827",
+   "place": {
+    "kakao_place_id": "1241494643",
+    "name": "플랜트827",
+    "address": "제주특별자치도 제주시 월평동 848",
+    "road_address": "제주특별자치도 제주시 월평4길 54-25",
+    "latitude": 33.46382548094422,
+    "longitude": 126.57252203311778,
+    "category": "음식점 > 카페",
+    "telephone": "064-745-0827",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "827라테",
+      "price": 7500
+     },
+     {
+      "name": "아메리카노",
+      "price": 6500
+     },
+     {
+      "name": "카페라테",
+      "price": 7000
+     },
+     {
+      "name": "바닐라빈라테",
+      "price": 7500
+     },
+     {
+      "name": "캐모마일",
+      "price": 7000
+     },
+     {
+      "name": "페퍼민트",
+      "price": 7000
+     },
+     {
+      "name": "유자생강차",
+      "price": 7500
+     },
+     {
+      "name": "제주잎차",
+      "price": 7000
+     },
+     {
+      "name": "아포가토",
+      "price": 7500
+     },
+     {
+      "name": "상하목장 아이스크림",
+      "price": 6500
+     },
+     {
+      "name": "제주말차라테",
+      "price": 7500
+     },
+     {
+      "name": "딸기라테",
+      "price": 8000
+     },
+     {
+      "name": "복숭아과육아이스티",
+      "price": 7000
+     },
+     {
+      "name": "복숭아에이드",
+      "price": 8000
+     },
+     {
+      "name": "착즙쥬스(제주당근/감귤)",
+      "price": 8000
+     },
+     {
+      "name": "초코라테",
+      "price": 7000
+     },
+     {
+      "name": "백향과에이드",
+      "price": 8000
+     },
+     {
+      "name": "복숭아레몬에이드",
+      "price": 8000
+     },
+     {
+      "name": "아이스크림라테",
+      "price": 8500
+     },
+     {
+      "name": "밀크티",
+      "price": 8000
+     },
+     {
+      "name": "아이스크림딸기라테",
+      "price": 9500
+     },
+     {
+      "name": "봄에스프레소",
+      "price": 7000
+     },
+     {
+      "name": "봄아메리카노",
+      "price": 7000
+     },
+     {
+      "name": "봄카페라테",
+      "price": 7500
+     },
+     {
+      "name": "봄바닐라빈라테",
+      "price": 8000
+     },
+     {
+      "name": "봄아포가토",
+      "price": 8500
+     },
+     {
+      "name": "플랜트라테",
+      "price": 7500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1241494643",
+     "menus": "https://place.map.kakao.com/1241494643"
+    }
+   },
+   "seen": "캡션 「📍자연in PLANT827 🏷️ 제주시 월평동 827」",
+   "reason": "카카오 플랜트827(월평동 848, 월평4길 54-25, 전화 끝자리 0827)이 칸 주소 월평동 827 에서 약 180m 안에 있는 같은 이름의 카페다."
+  },
+  {
+   "shortcode": "Df4sHAlNQi1",
+   "media_id": 18695,
+   "order": 15,
+   "name_in_post": "토평동동백길 (반반동백)",
+   "place": null,
+   "seen": "캡션 「📍토평동동백길 (반반동백) 🏷️ 서귀포시 토평동 1840-2」",
+   "reason": "블로그가 「토평동 반반동백길」로 부르는 길가 동백 명소인데, 카카오 검색 API, 카카오맵 웹, 네이버 지역 검색 모두 장소가 없고 칸 주소 반경 500m 에도 동백 장소가 없다."
+  },
+  {
+   "shortcode": "Df4sHAlNQi1",
+   "media_id": 18695,
+   "order": 17,
+   "name_in_post": "위미리동백 (사유지)",
+   "place": null,
+   "seen": "캡션 「📍위미리동백 (사유지) 🏷️ 서귀포시 남원읍 위미리 3760, 출입 가능 여부 확인!」",
+   "reason": "블로그가 「위미리 3760」으로만 부르는 사유지 동백밭이라 카카오와 네이버에 장소가 없다. 카카오 위미동백나무군락(위미리 903-1)은 약 5km 떨어진 다른 곳이라 고르지 않았다."
+  },
+  {
+   "shortcode": "Df4sHAlNQi1",
+   "media_id": 18695,
+   "order": 24,
+   "name_in_post": "마노르블랑",
+   "place": {
+    "kakao_place_id": "27199017",
+    "name": "마노르블랑",
+    "address": "제주특별자치도 서귀포시 안덕면 덕수리 2952",
+    "road_address": "제주특별자치도 서귀포시 안덕면 일주서로2100번길 46",
+    "latitude": 33.2548188842285,
+    "longitude": 126.294990785554,
+    "category": "여행 > 관광,명소 > 수목원,식물원",
+    "telephone": "064-794-0999",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "성인",
+      "price": 6000
+     },
+     {
+      "name": "학생",
+      "price": 4000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/27199017",
+     "menus": "https://place.map.kakao.com/27199017"
+    }
+   },
+   "seen": "캡션 「📍마노르블랑」(주소 칸 없음, 서귀포시 안덕 구역)",
+   "reason": "캡션 서귀포시 (남원/안덕) 구역의 칸이고 카카오 마노르블랑(안덕면 덕수리, 수목원)이 하나뿐이다."
+  },
+  {
+   "shortcode": "Df4sHAlNQi1",
+   "media_id": 18695,
+   "order": 25,
+   "name_in_post": "가시림",
+   "place": {
+    "kakao_place_id": "1615441814",
+    "name": "가시림 수목원",
+    "address": "제주특별자치도 서귀포시 표선면 가시리 3275",
+    "road_address": "제주특별자치도 서귀포시 표선면 녹산로5번길 171",
+    "latitude": 33.36115098259146,
+    "longitude": 126.7515953956103,
+    "category": "여행 > 관광,명소 > 수목원,식물원",
+    "telephone": "070-4281-0686",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "17:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "17:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "17:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "17:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "17:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:30",
+        "closesAt": "17:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "일반",
+      "price": 5200
+     },
+     {
+      "name": "청소년, 어린이",
+      "price": 4000
+     },
+     {
+      "name": "우대 할인",
+      "price": 4000
+     },
+     {
+      "name": "미취학 아동, 가시림 주민",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1615441814",
+     "menus": "https://place.map.kakao.com/1615441814"
+    }
+   },
+   "seen": "영상 1.5~3.5초 「📍가시림」 눈 덮인 동백",
+   "reason": "영상이 이름 자막과 함께 보여 준 동백 명소다. 카카오 가시림 수목원(표선면 가시리 3275)과 같은 주소의 가시림카페 가운데 동백 정원인 수목원을 골랐다."
+  },
+  {
+   "shortcode": "Df4sHAlNQi1",
+   "media_id": 18695,
+   "order": 26,
+   "name_in_post": "허브동산",
+   "place": {
+    "kakao_place_id": "23397740",
+    "name": "제주허브동산",
+    "address": "제주특별자치도 서귀포시 표선면 표선리 2608",
+    "road_address": "제주특별자치도 서귀포시 표선면 돈오름로 170",
+    "latitude": 33.33039388694988,
+    "longitude": 126.81518508108189,
+    "category": "여행 > 관광,명소 > 관광농원",
+    "telephone": "064-787-7362",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/23397740",
+     "menus": null
+    }
+   },
+   "seen": "영상 6~7.5초 「📍허브동산」 동백 터널",
+   "reason": "영상이 이름 자막과 함께 보여 준 동백 명소이고 제주의 허브동산은 카카오 제주허브동산(표선면 돈오름로 170) 하나다."
+  },
+  {
+   "shortcode": "Df4sHAlNQi1",
+   "media_id": 18695,
+   "order": 27,
+   "name_in_post": "와일드오차드",
+   "place": {
+    "kakao_place_id": "1767727139",
+    "name": "와일드오차드영농조합법인",
+    "address": "제주특별자치도 서귀포시 표선면 성읍리 2497",
+    "road_address": "제주특별자치도 서귀포시 표선면 성읍이리로57번길 34",
+    "latitude": 33.4184752891546,
+    "longitude": 126.779979806416,
+    "category": "서비스,산업 > 농업",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1767727139",
+     "menus": null
+    }
+   },
+   "seen": "영상 13~14초 「📍와일드오차드」 동백길",
+   "reason": "네이버가 관람, 체험 장소 와일드오차드를 성읍리 2497 로 적고, 카카오는 같은 주소를 와일드오차드영농조합법인으로 둔다. 같은 이름의 와일드오차드 청초밭(번영로 2570)은 음식점이라 고르지 않았다."
+  },
+  {
+   "shortcode": "Dfl7-u0D08-",
+   "media_id": 18699,
+   "order": 9,
+   "name_in_post": "수제홍과일모찌(하귀1리 195-11)",
+   "place": {
+    "kakao_place_id": "1024025969",
+    "name": "수제홍과일모찌 애월하귀점",
+    "address": "제주특별자치도 제주시 애월읍 하귀1리 195-11",
+    "road_address": "제주특별자치도 제주시 애월읍 하귀동남3길 15",
+    "latitude": 33.4838883724507,
+    "longitude": 126.413903925178,
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "telephone": "070-4548-5745",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "얼그레이크림라떼(only ICE)",
+      "price": 6000
+     },
+     {
+      "name": "우버샷라떼(only ICE)",
+      "price": 6500
+     },
+     {
+      "name": "카페라떼",
+      "price": 4500
+     },
+     {
+      "name": "아메리카노",
+      "price": 4000
+     },
+     {
+      "name": "바닐라라떼",
+      "price": 5000
+     },
+     {
+      "name": "우베라떼(only ICE)",
+      "price": 5000
+     },
+     {
+      "name": "제주호지차라떼(only ICE)",
+      "price": 5500
+     },
+     {
+      "name": "제주말차라떼",
+      "price": 5500
+     },
+     {
+      "name": "생강라떼",
+      "price": 6500
+     },
+     {
+      "name": "초코라떼",
+      "price": 5500
+     },
+     {
+      "name": "키위/파인애플 주스",
+      "price": 6500
+     },
+     {
+      "name": "통자몽주스",
+      "price": 6500
+     },
+     {
+      "name": "딸기/블루베리 스무디",
+      "price": 6000
+     },
+     {
+      "name": "자몽/청귤/유자 에이드",
+      "price": 6000
+     },
+     {
+      "name": "매실/레몬 에이드",
+      "price": 5000
+     },
+     {
+      "name": "캐모마일/민트 티",
+      "price": 5000
+     },
+     {
+      "name": "자몽/청귤/댕유자 티",
+      "price": 6000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1024025969",
+     "menus": "https://place.map.kakao.com/1024025969"
+    }
+   },
+   "seen": "slide_01.jpg 8번과 slide_08.jpg 3번 「연동 294-25 / 애월읍 하귀1리 195-11」",
+   "reason": "한 칸이 두 매장을 적어 두 번째 매장을 더했다. 카카오 수제홍과일모찌 애월하귀점 지번이 하귀1리 195-11 로 같다."
+  },
+  {
+   "shortcode": "Dfl7-u0D08-",
+   "media_id": 18699,
+   "order": 11,
+   "name_in_post": "행복밀(연동 293-116)",
+   "place": {
+    "kakao_place_id": "2000813915",
+    "name": "행복밀 2호점",
+    "address": "제주특별자치도 제주시 연동 293-116",
+    "road_address": "제주특별자치도 제주시 신대로16길 7",
+    "latitude": 33.4866523098213,
+    "longitude": 126.495369330228,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": "064-713-8361",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2000813915",
+     "menus": null
+    }
+   },
+   "seen": "slide_01.jpg 9번과 slide_03.jpg 6번 「삼도일동 553-4 / 연동 293-116」",
+   "reason": "한 칸이 두 매장을 적어 두 번째 매장을 더했다. 카카오 행복밀 2호점 지번이 연동 293-116 으로 같다."
+  },
+  {
+   "shortcode": "Dfl7-u0D08-",
+   "media_id": 18699,
+   "order": 20,
+   "name_in_post": "섬타르(연동 263-2)",
+   "place": {
+    "kakao_place_id": "635805766",
+    "name": "섬타르 신제주점",
+    "address": "제주특별자치도 제주시 연동 263-2",
+    "road_address": "제주특별자치도 제주시 연동6길 5",
+    "latitude": 33.4855109769623,
+    "longitude": 126.489446282784,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": "064-745-4467",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "카푸치노",
+      "price": null
+     },
+     {
+      "name": "커피",
+      "price": null
+     },
+     {
+      "name": "얼그레이",
+      "price": null
+     },
+     {
+      "name": "에이드",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/635805766",
+     "menus": "https://place.map.kakao.com/635805766"
+    }
+   },
+   "seen": "slide_02.jpg 8번 「제주시 노형동 1280-1 / 연동 263-2」",
+   "reason": "한 칸이 두 매장을 적어 두 번째 매장을 더했다. 카카오 섬타르 신제주점 지번이 연동 263-2 로 같다."
+  },
+  {
+   "shortcode": "Dfl7-u0D08-",
+   "media_id": 18699,
+   "order": 49,
+   "name_in_post": "용꽈배기(노형동 2594-6)",
+   "place": {
+    "kakao_place_id": "554201872",
+    "name": "용꽈배기 신제주점",
+    "address": "제주특별자치도 제주시 노형동 2594-6",
+    "road_address": "제주특별자치도 제주시 수덕5길 85-7",
+    "latitude": 33.48165754961665,
+    "longitude": 126.47158816233886,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": "064-742-8599",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "17:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "대파 꽈배기",
+      "price": 1200
+     },
+     {
+      "name": "매콤 잡채 고로케",
+      "price": 1500
+     },
+     {
+      "name": "팥도넛",
+      "price": 1200
+     },
+     {
+      "name": "핫도그",
+      "price": 1500
+     },
+     {
+      "name": "찹쌀 꽈배기",
+      "price": 800
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/554201872",
+     "menus": "https://place.map.kakao.com/554201872"
+    }
+   },
+   "seen": "slide_05.jpg 9번 「일도2동 1045-4 / 노형동 2594-6 등」",
+   "reason": "칸이 주소를 적은 두 매장 가운데 두 번째 매장을 더했다(「등」으로만 적은 삼양점은 주소가 없어 붙이지 않음). 카카오 용꽈배기 신제주점 지번이 노형동 2594-6 으로 같다."
+  },
+  {
+   "shortcode": "Dfl7-u0D08-",
+   "media_id": 18699,
+   "order": 52,
+   "name_in_post": "떡집똘래미",
+   "place": {
+    "kakao_place_id": "1912486772",
+    "name": "떡집똘래미",
+    "address": "제주특별자치도 서귀포시 서귀동 276-2",
+    "road_address": "제주특별자치도 서귀포시 중앙로54번길 38",
+    "latitude": 33.249772589949764,
+    "longitude": 126.56357683826768,
+    "category": "음식점 > 카페",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "커피",
+      "price": null
+     },
+     {
+      "name": "카페라떼",
+      "price": null
+     },
+     {
+      "name": "바닐라라떼",
+      "price": null
+     },
+     {
+      "name": "연유라떼",
+      "price": null
+     },
+     {
+      "name": "청귤에이드",
+      "price": null
+     },
+     {
+      "name": "딸바라떼",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1912486772",
+     "menus": "https://place.map.kakao.com/1912486772"
+    }
+   },
+   "seen": "slide_06.jpg 3번 「떡집똘래미, 서귀포시 서귀동 276-2」",
+   "reason": "사진 카드에 있는데 연결되지 않은 가게다. 검색 API 에는 없고 카카오맵 웹의 떡집똘래미 지번이 서귀동 276-2 로 같다."
+  },
+  {
+   "shortcode": "Dfl7-u0D08-",
+   "media_id": 18699,
+   "order": 62,
+   "name_in_post": "채색(노형동 3797-11)",
+   "place": {
+    "kakao_place_id": "1895433250",
+    "name": "채색 노형점",
+    "address": "제주특별자치도 제주시 노형동 3797-11",
+    "road_address": "제주특별자치도 제주시 정원로 8",
+    "latitude": 33.4813880205552,
+    "longitude": 126.478195929755,
+    "category": "음식점 > 카페",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "아메리카노",
+      "price": 4500
+     },
+     {
+      "name": "카페라떼",
+      "price": 5000
+     },
+     {
+      "name": "카페모카",
+      "price": 5500
+     },
+     {
+      "name": "바닐라빈라떼",
+      "price": 5500
+     },
+     {
+      "name": "아몬드라떼",
+      "price": 6000
+     },
+     {
+      "name": "딸기라떼",
+      "price": 6500
+     },
+     {
+      "name": "초코라떼",
+      "price": 6500
+     },
+     {
+      "name": "호지차라떼",
+      "price": 6500
+     },
+     {
+      "name": "우베라떼",
+      "price": 6500
+     },
+     {
+      "name": "오렌지당근주스",
+      "price": 7000
+     },
+     {
+      "name": "캐모마일",
+      "price": 5500
+     },
+     {
+      "name": "루이보스",
+      "price": 5500
+     },
+     {
+      "name": "얼그레이",
+      "price": 5500
+     },
+     {
+      "name": "쿨민트",
+      "price": 5500
+     },
+     {
+      "name": "후르츠드림",
+      "price": 5500
+     },
+     {
+      "name": "매실에이드",
+      "price": 6500
+     },
+     {
+      "name": "청귤에이드",
+      "price": 6500
+     },
+     {
+      "name": "오미자에이드",
+      "price": 6500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1895433250",
+     "menus": "https://place.map.kakao.com/1895433250"
+    }
+   },
+   "seen": "slide_07.jpg 3번 「이도이동 2004-3 / 노형동 3797-11」",
+   "reason": "한 칸이 두 매장을 적어 두 번째 매장을 더했다. 카카오 채색 노형점 지번이 노형동 3797-11 로 같다."
+  },
+  {
+   "shortcode": "Dfl7-u0D08-",
+   "media_id": 18699,
+   "order": 64,
+   "name_in_post": "고도.정",
+   "place": {
+    "kakao_place_id": "1092754968",
+    "name": "고도",
+    "address": "제주특별자치도 제주시 용담삼동 1173-1",
+    "road_address": "제주특별자치도 제주시 어영길 15",
+    "latitude": 33.5190015102507,
+    "longitude": 126.49496198674609,
+    "category": "음식점 > 카페",
+    "telephone": "0503-7154-4894",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "참외샐러드레어치즈케이크",
+      "price": 8500
+     },
+     {
+      "name": "콜드브루",
+      "price": 6000
+     },
+     {
+      "name": "오트밀크크림라떼",
+      "price": 7500
+     },
+     {
+      "name": "에스프레소",
+      "price": 5000
+     },
+     {
+      "name": "아메리카노",
+      "price": 5000
+     },
+     {
+      "name": "카페라떼",
+      "price": 5500
+     },
+     {
+      "name": "민트라떼",
+      "price": 6500
+     },
+     {
+      "name": "바닐라빈라떼",
+      "price": 6500
+     },
+     {
+      "name": "딸기레어치즈케이크",
+      "price": 9500
+     },
+     {
+      "name": "딸기마차크림케이크",
+      "price": 8500
+     },
+     {
+      "name": "보늬밤마차치즈케이크",
+      "price": 8500
+     },
+     {
+      "name": "레몬마들렌",
+      "price": 3500
+     },
+     {
+      "name": "초코쿠키",
+      "price": 3500
+     },
+     {
+      "name": "초코라떼",
+      "price": 7500
+     },
+     {
+      "name": "말차라떼",
+      "price": 7000
+     },
+     {
+      "name": "루이보스밀크티",
+      "price": 7000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1092754968",
+     "menus": "https://place.map.kakao.com/1092754968"
+    }
+   },
+   "seen": "slide_07.jpg 5번 「고도.정, 제주시 용담삼동 1173-1」(@kodo.jeong.jeju)",
+   "reason": "사진 카드에 있는데 연결되지 않은 가게다. 카카오 「고도」(카페)의 지번이 용담삼동 1173-1 로 같다."
+  },
+  {
+   "shortcode": "Dfl7-u0D08-",
+   "media_id": 18699,
+   "order": 73,
+   "name_in_post": "봉주르마담(연동 1400-1)",
+   "place": {
+    "kakao_place_id": "171555589",
+    "name": "봉주르마담 연동점",
+    "address": "제주특별자치도 제주시 연동 1400-1",
+    "road_address": "제주특별자치도 제주시 과원북4길 69",
+    "latitude": 33.4812252233671,
+    "longitude": 126.488891507476,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": "064-742-2900",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/171555589",
+     "menus": null
+    }
+   },
+   "seen": "slide_08.jpg 4번 「서귀포시 강정동 208-4 / 제주시 연동 1400-1」",
+   "reason": "한 칸이 두 매장을 적어 두 번째 매장을 더했다. 카카오 봉주르마담 연동점 지번이 연동 1400-1 로 같다."
+  },
+  {
+   "shortcode": "Dfl7-u0D08-",
+   "media_id": 18699,
+   "order": 77,
+   "name_in_post": "오늘제주(연동 252-1)",
+   "place": {
+    "kakao_place_id": "565051415",
+    "name": "오늘제주 신라면세점 제주점",
+    "address": "제주특별자치도 제주시 연동 252-18",
+    "road_address": "제주특별자치도 제주시 노연로 69",
+    "latitude": 33.4862858443428,
+    "longitude": 126.487577065412,
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "telephone": "064-745-5756",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/565051415",
+     "menus": null
+    }
+   },
+   "seen": "slide_08.jpg 7번 「제주시 오라이동 68-16 / 연동 252-1」",
+   "reason": "한 칸이 두 매장을 적어 두 번째 매장을 더했다. 연동의 오늘제주는 카카오 오늘제주 신라면세점 제주점(연동 252-18, 칸 지번에서 약 150m) 하나뿐이다."
+  },
+  {
+   "shortcode": "DflW9TKivNE",
+   "media_id": 18700,
+   "order": 7,
+   "name_in_post": "SOHAPPY",
+   "place": {
+    "kakao_place_id": "2106909178",
+    "name": "카페쏘해피",
+    "address": "제주특별자치도 제주시 삼도일동 526-3",
+    "road_address": "제주특별자치도 제주시 서광로13길 32",
+    "latitude": 33.50286276153354,
+    "longitude": 126.51797201707423,
+    "category": "음식점 > 카페",
+    "telephone": "070-4090-3407",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "아메리카노",
+      "price": 5000
+     },
+     {
+      "name": "카페라떼",
+      "price": 5500
+     },
+     {
+      "name": "초코라떼",
+      "price": 6000
+     },
+     {
+      "name": "티라미수",
+      "price": 6500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2106909178",
+     "menus": "https://place.map.kakao.com/2106909178"
+    }
+   },
+   "seen": "캡션 「🐶 SOHAPPY 📍 제주시 서광로13길 32」, slide_07.jpg 의 「SOHAPPY @제주시 서광로13길 32」(@sohappy.yangho)",
+   "reason": "가나디 카페 8곳 가운데 일곱째 칸이다. 카카오 카페쏘해피(2106909178)의 도로명이 칸 주소와 같고 영업 중이다."
+  },
+  {
+   "shortcode": "DfQuV1xo85c",
+   "media_id": 18701,
+   "order": 2,
+   "name_in_post": "솔엽수",
+   "place": {
+    "kakao_place_id": "58383555",
+    "name": "솔옆수",
+    "address": "제주특별자치도 서귀포시 표선면 세화리 283",
+    "road_address": "제주특별자치도 서귀포시 표선면 민속해안로 1",
+    "latitude": 33.30675409985247,
+    "longitude": 126.80631934416795,
+    "category": "음식점 > 카페",
+    "telephone": "0502-5550-3471",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "다쿠아즈(2개)",
+      "price": 7000
+     },
+     {
+      "name": "밀크티(시원하게만 가능해요)",
+      "price": 7000
+     },
+     {
+      "name": "레몬애플티에이드",
+      "price": 7000
+     },
+     {
+      "name": "핸드드립커피",
+      "price": null
+     },
+     {
+      "name": "콜드브루커피",
+      "price": 6500
+     },
+     {
+      "name": "잠봉뵈르",
+      "price": 12000
+     },
+     {
+      "name": "레드키위푸딩(시즌메뉴)",
+      "price": 6500
+     },
+     {
+      "name": "진짜사과주스",
+      "price": 6500
+     },
+     {
+      "name": "호지차",
+      "price": 6500
+     },
+     {
+      "name": "캐모마일차",
+      "price": 6000
+     },
+     {
+      "name": "엽서",
+      "price": 2000
+     },
+     {
+      "name": "포스터",
+      "price": 13000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/58383555",
+     "menus": "https://place.map.kakao.com/58383555"
+    }
+   },
+   "seen": "캡션 「📍 솔엽수 (표선면)」, slide_01.jpg 「솔엽수, 표선면, 따뜻한 감성의 가정집 분위기」와 흰 개",
+   "reason": "카카오 검색 API 에는 없고 카카오맵 웹과 네이버에 표선면 세화리 283(민속해안로 1)의 카페 「솔옆수」 하나만 있다. 카카오맵 사진의 흰 개와 가정집 실내가 사진 카드와 같아 같은 가게로 봤다."
+  },
+  {
+   "shortcode": "DeA6O0cEsHa",
+   "media_id": 18704,
+   "order": 5,
+   "name_in_post": "카페모멍트",
+   "place": {
+    "kakao_place_id": "647052695",
+    "name": "모멍트",
+    "address": "제주특별자치도 서귀포시 안덕면 사계리 1349",
+    "road_address": "제주특별자치도 서귀포시 안덕면 사계로 155",
+    "latitude": 33.2445036039976,
+    "longitude": 126.302038396125,
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "telephone": "010-4346-2871",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "아메리카노",
+      "price": 4500
+     },
+     {
+      "name": "카페라떼",
+      "price": 5000
+     },
+     {
+      "name": "로투스라떼",
+      "price": 6000
+     },
+     {
+      "name": "한라봉티",
+      "price": 5500
+     },
+     {
+      "name": "페퍼민트티",
+      "price": 5000
+     },
+     {
+      "name": "캐모마일티",
+      "price": 5000
+     },
+     {
+      "name": "말차딸기우유",
+      "price": 6500
+     },
+     {
+      "name": "인절미우유",
+      "price": 6000
+     },
+     {
+      "name": "초코우유",
+      "price": 6500
+     },
+     {
+      "name": "리치에이드",
+      "price": 7000
+     },
+     {
+      "name": "한라봉에이드",
+      "price": 7000
+     },
+     {
+      "name": "멍푸치노",
+      "price": 5000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/647052695",
+     "menus": "https://place.map.kakao.com/647052695"
+    }
+   },
+   "seen": "slide_05.jpg 의 「카페모멍트 | 안덕면, 서귀포시 안덕면 사계로 155, @momungt_cafe」",
+   "reason": "바나나푸딩 7곳 가운데 다섯째 칸이다. 카카오 모멍트(647052695, 디저트카페)의 도로명이 칸 주소와 같고 영업 중이다."
+  },
+  {
+   "shortcode": "DU9qUB9AX2c",
+   "media_id": 18709,
+   "order": 1,
+   "name_in_post": "꽃피는 산골",
+   "place": {
+    "kakao_place_id": "12628256",
+    "name": "꽃피는산골",
+    "address": "제주특별자치도 서귀포시 동홍동 648-8",
+    "road_address": "제주특별자치도 서귀포시 동홍중앙로 35",
+    "latitude": 33.25378262129837,
+    "longitude": 126.57175557655249,
+    "category": "음식점 > 한식",
+    "telephone": "064-762-5588",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "고추튀김",
+      "price": 22000
+     },
+     {
+      "name": "닭볶음탕",
+      "price": 30000
+     },
+     {
+      "name": "해물누룽지탕",
+      "price": 28000
+     },
+     {
+      "name": "돼지김치찌개",
+      "price": 27000
+     },
+     {
+      "name": "참치김치찌개",
+      "price": 25000
+     },
+     {
+      "name": "꽁치김치찌개",
+      "price": 25000
+     },
+     {
+      "name": "어묵탕",
+      "price": 20000
+     },
+     {
+      "name": "골뱅이무침",
+      "price": 25000
+     },
+     {
+      "name": "두부김치",
+      "price": 23000
+     },
+     {
+      "name": "뼈없는닭발",
+      "price": 23000
+     },
+     {
+      "name": "녹두전",
+      "price": 20000
+     },
+     {
+      "name": "김치전",
+      "price": 20000
+     },
+     {
+      "name": "먹태",
+      "price": 19000
+     },
+     {
+      "name": "노가리와땅콩",
+      "price": 19000
+     },
+     {
+      "name": "오징어와땅콩",
+      "price": 19000
+     },
+     {
+      "name": "아귀포와땅콩",
+      "price": 18000
+     },
+     {
+      "name": "고등어구이",
+      "price": 20000
+     },
+     {
+      "name": "대왕계란말이",
+      "price": 15000
+     },
+     {
+      "name": "아이스황도",
+      "price": 12000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/12628256",
+     "menus": "https://place.map.kakao.com/12628256"
+    }
+   },
+   "seen": "영상 2초 「1. 꽃피는 산골」과 네온 간판 「꽃피는산골」",
+   "reason": "카카오와 네이버의 꽃피는산골은 서귀포시 동홍중앙로 35 하나뿐이고, 같은 영상의 로즈마린도 서귀포라 맞는다."
+  },
+  {
+   "shortcode": "DU9qUB9AX2c",
+   "media_id": 18709,
+   "order": 2,
+   "name_in_post": "38포차",
+   "place": {
+    "kakao_place_id": "68359234",
+    "name": "제주 드림타워 스카이뷰 포차",
+    "address": "제주특별자치도 제주시 노형동 925",
+    "road_address": "제주특별자치도 제주시 노연로 12",
+    "latitude": 33.48526233719483,
+    "longitude": 126.48145977225215,
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "telephone": "1533-1234",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "13:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "13:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "13:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "13:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "13:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "13:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "13:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "선셋 플래터",
+      "price": 50000
+     },
+     {
+      "name": "포차 어묵탕",
+      "price": 22000
+     },
+     {
+      "name": "골뱅이 무침",
+      "price": 26000
+     },
+     {
+      "name": "두부 김치",
+      "price": 20000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/68359234",
+     "menus": "https://place.map.kakao.com/68359234"
+    }
+   },
+   "seen": "영상 9~13초 「2. 38포차」, 「써니: 제주 야경을 다 볼 수 있어」와 높은 곳에서 본 도시 야경",
+   "reason": "「38포차」라는 이름의 장소는 카카오와 네이버의 제주에 없고, 네이버 블로그 여러 편이 제주드림타워 38층의 「제주 드림타워 스카이뷰 포차」를 「드림타워 38포차」로 부른다. 영상의 높은 층 야경과도 맞아 이 가게로 봤다."
+  },
+  {
+   "shortcode": "DU9qUB9AX2c",
+   "media_id": 18709,
+   "order": 4,
+   "name_in_post": "20세기 소년",
+   "place": {
+    "kakao_place_id": "937762235",
+    "name": "20세기소년",
+    "address": "제주특별자치도 제주시 이도일동 1258-10",
+    "road_address": "제주특별자치도 제주시 동광로1길 2",
+    "latitude": 33.50139279024543,
+    "longitude": 126.5296027763398,
+    "category": "음식점 > 술집",
+    "telephone": "064-759-4451",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "19:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "19:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "19:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "19:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "19:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "19:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "맥주",
+      "price": null
+     },
+     {
+      "name": "칵테일",
+      "price": null
+     },
+     {
+      "name": "위스키",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/937762235",
+     "menus": "https://place.map.kakao.com/937762235"
+    }
+   },
+   "seen": "영상 24~29초 「4. 20세기 소년」, LP 벽과 「써니: LP 갯수가」, 신청곡 카드",
+   "reason": "카카오의 제주 20세기소년은 제주시 동광로1길 2 의 술집 하나뿐이다."
+  },
+  {
+   "shortcode": "DU9qUB9AX2c",
+   "media_id": 18709,
+   "order": 5,
+   "name_in_post": "태양상회",
+   "place": {
+    "kakao_place_id": "77421456",
+    "name": "태양상회",
+    "address": "제주특별자치도 제주시 삼도이동 1181",
+    "road_address": "제주특별자치도 제주시 중앙로2길 31",
+    "latitude": 33.5171941046457,
+    "longitude": 126.521606000201,
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "telephone": "010-3041-4812",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "아롱사태전골",
+      "price": 32000
+     },
+     {
+      "name": "부추우전",
+      "price": 18000
+     },
+     {
+      "name": "크림짬뽕",
+      "price": 18000
+     },
+     {
+      "name": "유자토마요",
+      "price": 7000
+     },
+     {
+      "name": "꼬막",
+      "price": 22000
+     },
+     {
+      "name": "코르곤졸라",
+      "price": 13000
+     },
+     {
+      "name": "라면국밥",
+      "price": 12000
+     },
+     {
+      "name": "불고기크림파스타",
+      "price": 18000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/77421456",
+     "menus": "https://place.map.kakao.com/77421456"
+    }
+   },
+   "seen": "영상 32초 「5. 태양상회」",
+   "reason": "카카오의 제주 태양상회는 제주시 중앙로2길 31 의 술집 하나뿐이다."
+  },
+  {
+   "shortcode": "DU9qUB9AX2c",
+   "media_id": 18709,
+   "order": 6,
+   "name_in_post": "도주제",
+   "place": {
+    "kakao_place_id": "1024305159",
+    "name": "도주제",
+    "address": "제주특별자치도 제주시 삼도이동 1036-2",
+    "road_address": "제주특별자치도 제주시 관덕로3길 9-1",
+    "latitude": 33.5139376881804,
+    "longitude": 126.521171867758,
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "16:30"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "16:30"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:30",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:30",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "16:30"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "16:30"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "16:30"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "01:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "세보네 라멘",
+      "price": 10000
+     },
+     {
+      "name": "모리 오뎅",
+      "price": 15000
+     },
+     {
+      "name": "에비 완탕",
+      "price": 12000
+     },
+     {
+      "name": "부타코오토우부",
+      "price": 3500
+     },
+     {
+      "name": "하라미",
+      "price": 3500
+     },
+     {
+      "name": "토리토로",
+      "price": 3500
+     },
+     {
+      "name": "혼마구로",
+      "price": 5500
+     },
+     {
+      "name": "세세리",
+      "price": 3500
+     },
+     {
+      "name": "난코츠",
+      "price": 3500
+     },
+     {
+      "name": "에비마키",
+      "price": 5000
+     },
+     {
+      "name": "마시멜로",
+      "price": 2000
+     },
+     {
+      "name": "쇼오유 타이라기(+치이즈한)",
+      "price": 12000
+     },
+     {
+      "name": "카라이 모모야키",
+      "price": 9000
+     },
+     {
+      "name": "에린기야키",
+      "price": 3000
+     },
+     {
+      "name": "멘타이코",
+      "price": 11000
+     },
+     {
+      "name": "바타이모",
+      "price": 5500
+     },
+     {
+      "name": "에비치이즈보오루",
+      "price": 7500
+     },
+     {
+      "name": "가라아게",
+      "price": 6500
+     },
+     {
+      "name": "카키 후라이",
+      "price": 6000
+     },
+     {
+      "name": "멘타이코 렌콘",
+      "price": 6500
+     },
+     {
+      "name": "시오카라 자가 바타",
+      "price": 9000
+     },
+     {
+      "name": "모찌아게(타래)",
+      "price": 5500
+     },
+     {
+      "name": "쿠시카츠 모리 (6ea)",
+      "price": 15000
+     },
+     {
+      "name": "텟판교오자",
+      "price": 7000
+     },
+     {
+      "name": "야끼라멘",
+      "price": 12000
+     },
+     {
+      "name": "카라이야끼라멘",
+      "price": 12000
+     },
+     {
+      "name": "쿠로부타카츠니",
+      "price": 10000
+     },
+     {
+      "name": "크리므그라탕",
+      "price": 12000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1024305159",
+     "menus": "https://place.map.kakao.com/1024305159"
+    }
+   },
+   "seen": "영상 35초 「6.도주제」",
+   "reason": "카카오 도주제(관덕로3길 9-1, 술집)와 같은 주소의 「도주제 분식」이 있는데, 술집 목록이라 술집 장소를 골랐다."
+  },
+  {
+   "shortcode": "DU9qUB9AX2c",
+   "media_id": 18709,
+   "order": 7,
+   "name_in_post": "스몰사운드",
+   "place": {
+    "kakao_place_id": "1417276721",
+    "name": "스몰사운드",
+    "address": "제주특별자치도 제주시 일도이동 52-8",
+    "road_address": "제주특별자치도 제주시 연수로3길 5",
+    "latitude": 33.5026346579203,
+    "longitude": 126.54344116392,
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "telephone": "010-5243-5062",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "일본식 닭전골",
+      "price": 24000
+     },
+     {
+      "name": "토마토짬뽕파스탕",
+      "price": 24000
+     },
+     {
+      "name": "치킨난반",
+      "price": 15000
+     },
+     {
+      "name": "수제 아이스크림",
+      "price": 7000
+     },
+     {
+      "name": "명란감자전 by.왓유플",
+      "price": 15000
+     },
+     {
+      "name": "칠리새우",
+      "price": 15000
+     },
+     {
+      "name": "비프커리",
+      "price": 14000
+     },
+     {
+      "name": "구운소세지한판",
+      "price": 19000
+     },
+     {
+      "name": "앤쵸비오일파스타",
+      "price": 13000
+     },
+     {
+      "name": "나폴리탄스파게티",
+      "price": 14000
+     },
+     {
+      "name": "아부라우동",
+      "price": 14000
+     },
+     {
+      "name": "얼큰해장라면",
+      "price": 11000
+     },
+     {
+      "name": "청어알히야야코",
+      "price": 12000
+     },
+     {
+      "name": "감자사라다",
+      "price": 9000
+     },
+     {
+      "name": "토마토절임",
+      "price": 9000
+     },
+     {
+      "name": "옥수수콘튀김",
+      "price": 12000
+     },
+     {
+      "name": "타코롤",
+      "price": 11000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1417276721",
+     "menus": "https://place.map.kakao.com/1417276721"
+    }
+   },
+   "seen": "영상 41초 「7. 스몰사운드」",
+   "reason": "카카오의 제주 스몰사운드는 제주시 연수로3길 5 의 술집 하나뿐이다."
+  },
+  {
+   "shortcode": "DU9qUB9AX2c",
+   "media_id": 18709,
+   "order": 8,
+   "name_in_post": "품앗이",
+   "place": {
+    "kakao_place_id": "215272895",
+    "name": "품앗이",
+    "address": "제주특별자치도 제주시 도남동 923-5",
+    "road_address": "제주특별자치도 제주시 서광로28길 50",
+    "latitude": 33.4969365207995,
+    "longitude": 126.52897044935,
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "닭볶음탕",
+      "price": 32000
+     },
+     {
+      "name": "국물제육볶음",
+      "price": 24000
+     },
+     {
+      "name": "두부김치",
+      "price": 20000
+     },
+     {
+      "name": "옛날계란말이",
+      "price": 17000
+     },
+     {
+      "name": "오겹냉제육",
+      "price": 21000
+     },
+     {
+      "name": "감자채전",
+      "price": 17000
+     },
+     {
+      "name": "순두부전골",
+      "price": 19000
+     },
+     {
+      "name": "오뎅탕",
+      "price": 20000
+     },
+     {
+      "name": "냉메밀국수",
+      "price": 9000
+     },
+     {
+      "name": "김치전",
+      "price": 17000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/215272895",
+     "menus": "https://place.map.kakao.com/215272895"
+    }
+   },
+   "seen": "영상 43초 「8. 품앗이」와 네온 간판",
+   "reason": "카카오 품앗이(서광로28길 50, 술집)를 네이버가 같은 주소의 「심야식당 품앗이」로 적는다. 제주의 품앗이 술집은 이 하나뿐이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 1,
+   "name_in_post": "가치",
+   "place": {
+    "kakao_place_id": "400897337",
+    "name": "가치",
+    "address": "제주특별자치도 제주시 용담일동 417",
+    "road_address": "제주특별자치도 제주시 동한두기길 17",
+    "latitude": 33.5164501901091,
+    "longitude": 126.515778409981,
+    "category": "음식점 > 술집 > 일본식주점",
+    "telephone": "0502-5550-7867",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "02:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "1인사시미",
+      "price": 28000
+     },
+     {
+      "name": "사바보우즈시",
+      "price": 16000
+     },
+     {
+      "name": "후토마끼half",
+      "price": 17000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/400897337",
+     "menus": "https://place.map.kakao.com/400897337"
+    }
+   },
+   "seen": "영상 약 4초의 「1. 가치」 자막(고등어봉초밥, 은갈치튀김, 문어 카다이프 요리)",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 제주시의 가치는 카카오에 일본식주점 가치(동한두기길 17) 하나뿐이고 영상 음식과 맞으며 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 2,
+   "name_in_post": "난산리식당",
+   "place": {
+    "kakao_place_id": "2011010781",
+    "name": "난산리식당",
+    "address": "제주특별자치도 서귀포시 성산읍 난산리 1054-1",
+    "road_address": "제주특별자치도 서귀포시 성산읍 난산로41번길 38",
+    "latitude": 33.3992063158406,
+    "longitude": 126.86792450235,
+    "category": "음식점 > 양식",
+    "telephone": "010-8238-4169",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "런치",
+      "price": 38000
+     },
+     {
+      "name": "디너",
+      "price": 68000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2011010781",
+     "menus": "https://place.map.kakao.com/2011010781"
+    }
+   },
+   "seen": "영상 약 12초의 「2. 난산리식당」 자막",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 난산리식당(성산읍 난산로41번길 38, 양식)이 하나뿐이고 영상의 양식 코스와 맞으며 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 3,
+   "name_in_post": "정대36",
+   "place": {
+    "kakao_place_id": "1915744055",
+    "name": "정대36",
+    "address": "제주특별자치도 제주시 이도이동 1187-12",
+    "road_address": "제주특별자치도 제주시 신성로 110",
+    "latitude": 33.4971047258839,
+    "longitude": 126.530529905195,
+    "category": "음식점 > 양식",
+    "telephone": "064-724-5725",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "라자냐",
+      "price": 15900
+     },
+     {
+      "name": "모듬돈가스",
+      "price": 13900
+     },
+     {
+      "name": "통베이컨 로제파스타",
+      "price": 14900
+     },
+     {
+      "name": "갓김치 새우 오일파스타",
+      "price": 15900
+     },
+     {
+      "name": "리코타 치즈 샐러드",
+      "price": 8900
+     },
+     {
+      "name": "경양식돈가스",
+      "price": 10900
+     },
+     {
+      "name": "미트볼 토마토 파스타",
+      "price": 13900
+     },
+     {
+      "name": "닭고기 크림 리조또",
+      "price": 14900
+     },
+     {
+      "name": "트러플 잠봉 크림파스타",
+      "price": 14900
+     },
+     {
+      "name": "치킨샐러드",
+      "price": 9900
+     },
+     {
+      "name": "알리오올리오",
+      "price": 11900
+     },
+     {
+      "name": "돌나물 우삼겹 샐러드",
+      "price": 12900
+     },
+     {
+      "name": "고추장 크림 삼겹살 파스타",
+      "price": 14900
+     },
+     {
+      "name": "돈가스플레이트",
+      "price": 25900
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1915744055",
+     "menus": "https://place.map.kakao.com/1915744055"
+    }
+   },
+   "seen": "영상 약 20초의 「3. 정대36」 자막",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 정대36(신성로 110)이 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 4,
+   "name_in_post": "엘리펀트힙",
+   "place": {
+    "kakao_place_id": "1239134112",
+    "name": "엘리펀트힙",
+    "address": "제주특별자치도 제주시 삼도이동 1261-11",
+    "road_address": "제주특별자치도 제주시 탑동로 20",
+    "latitude": 33.51746105336803,
+    "longitude": 126.52279499220094,
+    "category": "음식점 > 양식 > 이탈리안",
+    "telephone": "0507-1334-2877",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "13:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "13:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "13:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "13:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "13:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "에그인더헬",
+      "price": 13000
+     },
+     {
+      "name": "클래식프렌치토스트",
+      "price": 13900
+     },
+     {
+      "name": "감바스",
+      "price": 18900
+     },
+     {
+      "name": "아메리카노",
+      "price": 4500
+     },
+     {
+      "name": "아이스라떼",
+      "price": 5000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1239134112",
+     "menus": "https://place.map.kakao.com/1239134112"
+    }
+   },
+   "seen": "영상 약 26초의 「4. 엘리펀트힙」 자막",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 엘리펀트힙(탑동로 20)이 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 5,
+   "name_in_post": "식당 마요네즈",
+   "place": {
+    "kakao_place_id": "1525247686",
+    "name": "식당마요네즈",
+    "address": "제주특별자치도 제주시 노형동 1068-5",
+    "road_address": "제주특별자치도 제주시 다랑곶3길 18",
+    "latitude": 33.488918341383474,
+    "longitude": 126.4786780166973,
+    "category": "음식점 > 한식",
+    "telephone": "010-7444-9142",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "마요네즈 필라프",
+      "price": 13000
+     },
+     {
+      "name": "등심,안심돈카츠",
+      "price": 15000
+     },
+     {
+      "name": "매콤 크림 스파게티",
+      "price": 14500
+     },
+     {
+      "name": "아란치니",
+      "price": 9000
+     },
+     {
+      "name": "멘치카츠와 나폴리탄",
+      "price": 15000
+     },
+     {
+      "name": "돈테키 (목살 스테이크)",
+      "price": 14500
+     },
+     {
+      "name": "코돈부르 (치즈 야채 돈카츠)",
+      "price": 16000
+     },
+     {
+      "name": "토마토 치즈 스파게티",
+      "price": 14500
+     },
+     {
+      "name": "바질 크림 라이스",
+      "price": 14500
+     },
+     {
+      "name": "치즈 함바그 스테이크",
+      "price": 15000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1525247686",
+     "menus": "https://place.map.kakao.com/1525247686"
+    }
+   },
+   "seen": "영상 약 31초의 「5. 식당 마요네즈」 자막",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 식당마요네즈(다랑곶3길 18)가 제주에 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 6,
+   "name_in_post": "노타메노",
+   "place": {
+    "kakao_place_id": "1035575384",
+    "name": "노타메노 스키야키 제주공항점",
+    "address": "제주특별자치도 제주시 삼도이동 1091-1",
+    "road_address": "제주특별자치도 제주시 무근성7길 17",
+    "latitude": 33.514357607598605,
+    "longitude": 126.5201825617262,
+    "category": "음식점 > 일식",
+    "telephone": "070-4048-0310",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "16:30",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "제주 스키야키 (1인)",
+      "price": 28000
+     },
+     {
+      "name": "제주 재래흑돼지 난축맛돈",
+      "price": 18000
+     },
+     {
+      "name": "제주 토종 구엄유정란",
+      "price": 2000
+     },
+     {
+      "name": "제주 표고버섯",
+      "price": 2000
+     },
+     {
+      "name": "제주 말차 아이스크림",
+      "price": null
+     },
+     {
+      "name": "남원 신례명주 (잔)",
+      "price": 9000
+     },
+     {
+      "name": "구좌 키위술 (잔)",
+      "price": 7000
+     },
+     {
+      "name": "남원 미상25",
+      "price": 24000
+     },
+     {
+      "name": "구좌 성산포 소주",
+      "price": 18000
+     },
+     {
+      "name": "벚꽃/사려니 하이볼",
+      "price": 10000
+     },
+     {
+      "name": "노타메노소스",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1035575384",
+     "menus": "https://place.map.kakao.com/1035575384"
+    }
+   },
+   "seen": "영상 약 40초의 「6. 노타메노」 자막(스키야키)",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 노타메노 스키야키 제주공항점(무근성7길 17)이 하나뿐이고 영상의 스키야키와 맞으며 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 8,
+   "name_in_post": "바그다드",
+   "place": {
+    "kakao_place_id": "1892506702",
+    "name": "바그다드",
+    "address": "제주특별자치도 제주시 삼도이동 175-4",
+    "road_address": "제주특별자치도 제주시 관덕로8길 34",
+    "latitude": 33.5102672890012,
+    "longitude": 126.523269300585,
+    "category": "음식점 > 아시아음식 > 인도음식",
+    "telephone": "064-757-8182",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "치킨 마살라",
+      "price": 16800
+     },
+     {
+      "name": "로띠 (통밀난-Vegan)",
+      "price": 3500
+     },
+     {
+      "name": "갈릭 난",
+      "price": 3500
+     },
+     {
+      "name": "버터 난",
+      "price": 3500
+     },
+     {
+      "name": "버터 갈릭 난",
+      "price": 4000
+     },
+     {
+      "name": "차왈 (Korean rice)",
+      "price": 2000
+     },
+     {
+      "name": "바스마티 라이스 (Indian Rice)",
+      "price": 6000
+     },
+     {
+      "name": "지라 라이스",
+      "price": 7500
+     },
+     {
+      "name": "치킨 코르마",
+      "price": 16800
+     },
+     {
+      "name": "치킨 마크니",
+      "price": 16800
+     },
+     {
+      "name": "치킨 삭",
+      "price": 16800
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1892506702",
+     "menus": "https://place.map.kakao.com/1892506702"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 제주시 「바그다드(인도음식점 존맛탱)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 제주의 바그다드(관덕로8길 34, 인도음식)가 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 9,
+   "name_in_post": "세몰라",
+   "place": {
+    "kakao_place_id": "981558300",
+    "name": "세몰라",
+    "address": "제주특별자치도 제주시 삼도일동 510-17",
+    "road_address": "제주특별자치도 제주시 서광로11길 38",
+    "latitude": 33.5032942802867,
+    "longitude": 126.516726624636,
+    "category": "음식점 > 양식 > 이탈리안",
+    "telephone": "010-4940-0473",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "카치오에페페",
+      "price": 18000
+     },
+     {
+      "name": "비스크파스타",
+      "price": 24000
+     },
+     {
+      "name": "포르치니뇨끼",
+      "price": 20000
+     },
+     {
+      "name": "카놀리",
+      "price": 7000
+     },
+     {
+      "name": "시저샐러드",
+      "price": 10000
+     },
+     {
+      "name": "토마토마카프레제",
+      "price": 16000
+     },
+     {
+      "name": "아란치니(3pcs)",
+      "price": 13000
+     },
+     {
+      "name": "라자냐",
+      "price": 24000
+     },
+     {
+      "name": "티라미수",
+      "price": 9000
+     },
+     {
+      "name": "보따르가 파스타",
+      "price": 21000
+     },
+     {
+      "name": "까르보나라",
+      "price": 19000
+     },
+     {
+      "name": "콜라/스프라이트",
+      "price": 3000
+     },
+     {
+      "name": "글라스와인",
+      "price": 9000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/981558300",
+     "menus": "https://place.map.kakao.com/981558300"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 제주시 「세몰라, 모어댄댓, 양식당(양식)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 제주의 세몰라(서광로11길 38, 이탈리안)가 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 10,
+   "name_in_post": "모어댄댓",
+   "place": null,
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 제주시 「세몰라, 모어댄댓, 양식당(양식)」",
+   "reason": "게시물이 「그외 추천 식당」으로 소개한 양식집이다. 검색 API 「모어댄댓」, 「모어댄댓 제주」, 「모어 댄 댓」, 「mtt 제주」, 「엠티티 제주」와 카카오맵 웹 「모어댄댓」, 「모어댄댓 제주」, 「more than that 제주」, 「mtt 아라동」에 없고, 네이버 지역 검색에도 없으며 네이버 블로그에만 아라동 양식집으로 나온다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 11,
+   "name_in_post": "양식당",
+   "place": {
+    "kakao_place_id": "1573619068",
+    "name": "양식당",
+    "address": "제주특별자치도 제주시 용담이동 924-11",
+    "road_address": "제주특별자치도 제주시 성화로5길 5",
+    "latitude": 33.5115759110257,
+    "longitude": 126.503632690202,
+    "category": "음식점 > 양식",
+    "telephone": "064-901-2234",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "보말파스타",
+      "price": 17000
+     },
+     {
+      "name": "고사리오일파스타",
+      "price": 13000
+     },
+     {
+      "name": "누룽지파스타",
+      "price": 17000
+     },
+     {
+      "name": "알리오올리오",
+      "price": 11000
+     },
+     {
+      "name": "베이컨토마토리조또",
+      "price": 14000
+     },
+     {
+      "name": "베이컨크림파스타",
+      "price": 13000
+     },
+     {
+      "name": "토마토파스타",
+      "price": 13000
+     },
+     {
+      "name": "불고기크림리조또",
+      "price": 16000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1573619068",
+     "menus": "https://place.map.kakao.com/1573619068"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 제주시 「세몰라, 모어댄댓, 양식당(양식)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 제주시의 양식당(성화로5길 5, 양식)이 이름이 같은 하나뿐인 가게이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 12,
+   "name_in_post": "스누즈",
+   "place": {
+    "kakao_place_id": "1357514903",
+    "name": "스누즈",
+    "address": "제주특별자치도 제주시 이도이동 1947-1",
+    "road_address": "제주특별자치도 제주시 신설로5길 8",
+    "latitude": 33.493432984637366,
+    "longitude": 126.54441811270655,
+    "category": "음식점 > 아시아음식",
+    "telephone": "0503-7153-7556",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "칠리칠리뱅뱅",
+      "price": 36000
+     },
+     {
+      "name": "탄탄미엔",
+      "price": 18000
+     },
+     {
+      "name": "칭리 말라이",
+      "price": 16000
+     },
+     {
+      "name": "무르그 마크니",
+      "price": 14000
+     },
+     {
+      "name": "시리얼 버터 프라운",
+      "price": 23000
+     },
+     {
+      "name": "라알 마스",
+      "price": 18000
+     },
+     {
+      "name": "차지키 샐러드",
+      "price": 14000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1357514903",
+     "menus": "https://place.map.kakao.com/1357514903"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 제주시 「스누즈(아시아 음식)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 제주의 스누즈(신설로5길 8, 아시아음식)가 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 13,
+   "name_in_post": "그란데",
+   "place": {
+    "kakao_place_id": "26849479",
+    "name": "그란데",
+    "address": "제주특별자치도 제주시 아라일동 6105-13",
+    "road_address": "제주특별자치도 제주시 인다6길 42",
+    "latitude": 33.47492537489638,
+    "longitude": 126.5474649538035,
+    "category": "음식점 > 양식 > 멕시칸,브라질",
+    "telephone": "064-758-4091",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:30"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/26849479",
+     "menus": null
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 제주시 「그란데(멕시코 음식)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 제주시의 그란데(인다6길 42, 멕시칸)가 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 14,
+   "name_in_post": "스무",
+   "place": {
+    "kakao_place_id": "1634760122",
+    "name": "스무",
+    "address": "제주특별자치도 제주시 연동 312-57",
+    "road_address": "제주특별자치도 제주시 문송1길 6-1",
+    "latitude": 33.488011374588766,
+    "longitude": 126.49790080902943,
+    "category": "음식점 > 일식 > 돈까스,우동",
+    "telephone": "010-3904-0627",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "히레카츠",
+      "price": 13000
+     },
+     {
+      "name": "차슈동",
+      "price": 12000
+     },
+     {
+      "name": "치즈카츠",
+      "price": 13000
+     },
+     {
+      "name": "크림우동",
+      "price": 11000
+     },
+     {
+      "name": "로스카츠",
+      "price": 12000
+     },
+     {
+      "name": "소고기우동",
+      "price": 11000
+     },
+     {
+      "name": "규동",
+      "price": 12000
+     },
+     {
+      "name": "스무 특면",
+      "price": 12000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1634760122",
+     "menus": "https://place.map.kakao.com/1634760122"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 제주시 「스무(일식당)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 제주의 스무(문송1길 6-1, 일식)가 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 15,
+   "name_in_post": "도토리키친",
+   "place": {
+    "kakao_place_id": "158548436",
+    "name": "도토리키친 본점",
+    "address": "제주특별자치도 제주시 삼도이동 1158-1",
+    "road_address": "제주특별자치도 제주시 북성로 59",
+    "latitude": 33.51538650964344,
+    "longitude": 126.51860434812481,
+    "category": "음식점 > 한식 > 국수",
+    "telephone": "0507-1463-1021",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "17:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "청귤소바(Signature)",
+      "price": 11000
+     },
+     {
+      "name": "톳유부초밥 3p",
+      "price": 8000
+     },
+     {
+      "name": "[1인 set] 청귤소바 with 톳유부초밥(2p)",
+      "price": 16000
+     },
+     {
+      "name": "[1인 set] 청귤소바 with 새우감자고로케(2p)",
+      "price": 16000
+     },
+     {
+      "name": "냉소바",
+      "price": 10000
+     },
+     {
+      "name": "어린이소바set",
+      "price": 8000
+     },
+     {
+      "name": "어린이유부3ps",
+      "price": 8000
+     },
+     {
+      "name": "비프샐러드소바",
+      "price": 15500
+     },
+     {
+      "name": "토마토롤캬베츠",
+      "price": 18500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/158548436",
+     "menus": "https://place.map.kakao.com/158548436"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 제주시 「도토리키친(청귤소바)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 도토리키친 본점(북성로 59)이 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 16,
+   "name_in_post": "바오비",
+   "place": {
+    "kakao_place_id": "948441352",
+    "name": "바오비 제주",
+    "address": "제주특별자치도 제주시 이도일동 1465-1",
+    "road_address": "제주특별자치도 제주시 중앙로 88-6",
+    "latitude": 33.5105282664641,
+    "longitude": 126.523612279271,
+    "category": "음식점 > 중식 > 중국요리",
+    "telephone": "064-805-1088",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "Bao",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": null,
+     "menus": "https://place.map.kakao.com/948441352"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 제주시 「바오비(우육면, 바오)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 바오비 제주(중앙로 88-6)가 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 17,
+   "name_in_post": "집아페",
+   "place": {
+    "kakao_place_id": "1575226983",
+    "name": "집아페",
+    "address": "제주특별자치도 제주시 삼도일동 518-9",
+    "road_address": "제주특별자치도 제주시 서광로13길 3",
+    "latitude": 33.5003733168094,
+    "longitude": 126.517701710837,
+    "category": "음식점 > 일식 > 일식집",
+    "telephone": "010-8661-1746",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "소고기 스키야끼",
+      "price": 18000
+     },
+     {
+      "name": "특 초밥",
+      "price": 24000
+     },
+     {
+      "name": "모둠회",
+      "price": 18000
+     },
+     {
+      "name": "짬뽕 우동",
+      "price": 18000
+     },
+     {
+      "name": "부채살 큐브스테이크와 구운야채",
+      "price": 23000
+     },
+     {
+      "name": "깐풍 가라아게",
+      "price": 11000
+     },
+     {
+      "name": "게우크림새우",
+      "price": 18000
+     },
+     {
+      "name": "새우튀김롤 (4pcs)",
+      "price": 10000
+     },
+     {
+      "name": "특 모듬회",
+      "price": 35000
+     },
+     {
+      "name": "참치 뱃살 초밥 (6pcs)",
+      "price": 18000
+     },
+     {
+      "name": "모듬초밥 (12pcs)",
+      "price": 15000
+     },
+     {
+      "name": "감초밥",
+      "price": 14000
+     },
+     {
+      "name": "생선 머리 미역 지리",
+      "price": 18000
+     },
+     {
+      "name": "계란 박고지 김밥 (4pcs)",
+      "price": 7000
+     },
+     {
+      "name": "볶음우동",
+      "price": 17000
+     },
+     {
+      "name": "참돔머리 소금구이",
+      "price": 18000
+     },
+     {
+      "name": "우육 카레라이스",
+      "price": 15000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1575226983",
+     "menus": "https://place.map.kakao.com/1575226983"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 제주시 「집아페, 스시호시카이(일식)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 집아페(서광로13길 3, 일식집)가 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 18,
+   "name_in_post": "스시호시카이",
+   "place": {
+    "kakao_place_id": "23718318",
+    "name": "스시호시카이",
+    "address": "제주특별자치도 제주시 오라이동 959-1",
+    "road_address": "제주특별자치도 제주시 오남로 90",
+    "latitude": 33.4877647450573,
+    "longitude": 126.517521981565,
+    "category": "음식점 > 일식",
+    "telephone": "0507-1327-8838",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "18:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "18:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "18:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "18:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "18:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "18:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "18:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "런치 오마카세",
+      "price": 130000
+     },
+     {
+      "name": "디너 오마카세",
+      "price": 230000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/23718318",
+     "menus": "https://place.map.kakao.com/23718318"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 제주시 「집아페, 스시호시카이(일식)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 스시호시카이(오남로 90)가 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 19,
+   "name_in_post": "잉가이",
+   "place": {
+    "kakao_place_id": "300967626",
+    "name": "잉가이",
+    "address": "제주특별자치도 제주시 삼도이동 897",
+    "road_address": "제주특별자치도 제주시 무근성7길 1",
+    "latitude": 33.5130669936774,
+    "longitude": 126.51983665558365,
+    "category": "음식점 > 중식",
+    "telephone": "0507-1345-5721",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:40",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:40",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:40",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:40",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:40",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:40",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "칠리가지튀김(대)",
+      "price": 23000
+     },
+     {
+      "name": "홍콩식 볶음면",
+      "price": 8500
+     },
+     {
+      "name": "마파두부",
+      "price": 13000
+     },
+     {
+      "name": "소고기볶음",
+      "price": 25000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/300967626",
+     "menus": "https://place.map.kakao.com/300967626"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 제주시 「잉가이(아시아 음식 굳)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 잉가이(무근성7길 1)가 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 20,
+   "name_in_post": "적점",
+   "place": null,
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 제주시 「적점(쌀국수)」",
+   "reason": "게시물이 「그외 추천 식당」으로 소개한 쌀국수집이다. 카카오에 제주시 매장이 적점 제주(산지로 17)와 적점 구남점(구남동2길 19-6) 두 곳이고 영상에 지점 단서가 없어 고르지 않았다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 21,
+   "name_in_post": "루마카",
+   "place": {
+    "kakao_place_id": "408734639",
+    "name": "루마카",
+    "address": "제주특별자치도 서귀포시 서홍동 280-11",
+    "road_address": "제주특별자치도 서귀포시 홍중로 108",
+    "latitude": 33.26213207322493,
+    "longitude": 126.55592230982106,
+    "category": "음식점 > 양식 > 이탈리안",
+    "telephone": "0503-7150-0748",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "버섯크림감자뇨끼",
+      "price": 18900
+     },
+     {
+      "name": "감베리 올리오",
+      "price": 17000
+     },
+     {
+      "name": "페페로니피자",
+      "price": 17500
+     },
+     {
+      "name": "알리오 올리오",
+      "price": 15000
+     },
+     {
+      "name": "라구파스타",
+      "price": 17900
+     },
+     {
+      "name": "마르게리따 피자",
+      "price": 16000
+     },
+     {
+      "name": "새우크림파스타",
+      "price": 17500
+     },
+     {
+      "name": "스모크 고르곤졸라",
+      "price": 16900
+     },
+     {
+      "name": "루꼴라 프로슈토 피자",
+      "price": 18900
+     },
+     {
+      "name": "멜란자네",
+      "price": 18900
+     },
+     {
+      "name": "한우안심스테이크",
+      "price": 49000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/408734639",
+     "menus": "https://place.map.kakao.com/408734639"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 서귀포 「루마카, 세이모키친(뇨끼 맛집)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 루마카(서귀포 홍중로 108, 이탈리안)가 제주에 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 22,
+   "name_in_post": "세이모키친",
+   "place": {
+    "kakao_place_id": "1617308179",
+    "name": "세이모키친",
+    "address": "제주특별자치도 서귀포시 법환동 747-1",
+    "road_address": "제주특별자치도 서귀포시 김정문화로41번길 3",
+    "latitude": 33.251794629191906,
+    "longitude": 126.50908021098793,
+    "category": "음식점 > 양식 > 이탈리안",
+    "telephone": "0507-1433-5447",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "구운닭다리살과 트러플 크림 뇨끼",
+      "price": 21000
+     },
+     {
+      "name": "2인 스페셜 세트 메뉴",
+      "price": null
+     },
+     {
+      "name": "시그니처오일파스타",
+      "price": 19000
+     },
+     {
+      "name": "1등급 채끝스테이크 200g",
+      "price": null
+     },
+     {
+      "name": "1등급 안심 스테이크 170g",
+      "price": null
+     },
+     {
+      "name": "비앙코 콰트로 포르마지",
+      "price": 20000
+     },
+     {
+      "name": "클래식 마르게리따",
+      "price": 15000
+     },
+     {
+      "name": "점심세트",
+      "price": 38000
+     },
+     {
+      "name": "갈비찜w단호박 크림 리조토",
+      "price": 15000
+     },
+     {
+      "name": "리코타 치즈샐러드",
+      "price": 10000
+     },
+     {
+      "name": "라자냐",
+      "price": 25000
+     },
+     {
+      "name": "프로슈토 루꼴라 피자",
+      "price": 17000
+     },
+     {
+      "name": "부라타 토마토파스타",
+      "price": 18000
+     },
+     {
+      "name": "비스큐 새우 파스타",
+      "price": 17000
+     },
+     {
+      "name": "부라타 잠봉 피자",
+      "price": 20000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1617308179",
+     "menus": "https://place.map.kakao.com/1617308179"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 서귀포 「루마카, 세이모키친(뇨끼 맛집)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 세이모키친(김정문화로41번길 3, 이탈리안)이 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 23,
+   "name_in_post": "히나타",
+   "place": {
+    "kakao_place_id": "1197823391",
+    "name": "히나타",
+    "address": "제주특별자치도 서귀포시 서홍동 378-12",
+    "road_address": "제주특별자치도 서귀포시 장수로 87",
+    "latitude": 33.25598717655667,
+    "longitude": 126.55862447195884,
+    "category": "음식점 > 일식",
+    "telephone": "0503-7154-1557",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 서귀포 「히나타(라멘 맛집)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 검색 API 와 카카오맵 웹에서 서귀포의 히나타는 장수로 87(서홍동 378-12, 일식) 한 곳뿐이고 영업 중이다. 네이버 블로그(2026-06-08)에 히나타가 서홍동으로 이전했다는 글이 있어 게시물(2026-02) 때는 옛 자리였겠지만, 칸에 주소가 없고 같은 서귀포시 안의 이전이라 지금 매장을 붙였다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 24,
+   "name_in_post": "아리",
+   "place": {
+    "kakao_place_id": "122925359",
+    "name": "아리",
+    "address": "제주특별자치도 서귀포시 서홍동 1588-3",
+    "road_address": "제주특별자치도 서귀포시 홍중로 99",
+    "latitude": 33.2614071358727,
+    "longitude": 126.555409760565,
+    "category": "음식점 > 일식",
+    "telephone": "064-739-3183",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "에비텐동",
+      "price": 14000
+     },
+     {
+      "name": "아리스시",
+      "price": 21000
+     },
+     {
+      "name": "아리텐동",
+      "price": 10000
+     },
+     {
+      "name": "아리우동",
+      "price": 11000
+     },
+     {
+      "name": "아리소바",
+      "price": 11000
+     },
+     {
+      "name": "아나고텐동",
+      "price": 17000
+     },
+     {
+      "name": "온소바",
+      "price": 11000
+     },
+     {
+      "name": "계란초밥",
+      "price": 2000
+     },
+     {
+      "name": "새우초밥",
+      "price": 3000
+     },
+     {
+      "name": "크래미초밥",
+      "price": 3000
+     },
+     {
+      "name": "흰살초밥",
+      "price": 4000
+     },
+     {
+      "name": "연어초밥",
+      "price": 5000
+     },
+     {
+      "name": "참치초밥",
+      "price": 7000
+     },
+     {
+      "name": "민물장어초밥",
+      "price": 6000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/122925359",
+     "menus": "https://place.map.kakao.com/122925359"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 서귀포 「아리, 석경초밥(초밥 맛집)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 서귀포의 아리(홍중로 99, 일식)가 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 25,
+   "name_in_post": "석경초밥",
+   "place": {
+    "kakao_place_id": "545131202",
+    "name": "석경초밥",
+    "address": "제주특별자치도 서귀포시 서귀동 293-19",
+    "road_address": "제주특별자치도 서귀포시 중앙로42번길 8",
+    "latitude": 33.248341258544734,
+    "longitude": 126.562680437799,
+    "category": "음식점 > 일식 > 초밥,롤",
+    "telephone": "064-767-1562",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "참치회",
+      "price": 39000
+     },
+     {
+      "name": "모듬초밥 (12점)",
+      "price": 19000
+     },
+     {
+      "name": "롤초밥(8점)",
+      "price": 10000
+     },
+     {
+      "name": "참치초밥 (5점)",
+      "price": 10000
+     },
+     {
+      "name": "생연어회",
+      "price": 15000
+     },
+     {
+      "name": "수제새우튀김 (4마리)",
+      "price": 6000
+     },
+     {
+      "name": "수제오코노미야끼",
+      "price": 9000
+     },
+     {
+      "name": "열빙어구이(5마리)",
+      "price": 6000
+     },
+     {
+      "name": "메로구이",
+      "price": 18000
+     },
+     {
+      "name": "대구지리",
+      "price": 12000
+     },
+     {
+      "name": "활어회",
+      "price": 39000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/545131202",
+     "menus": "https://place.map.kakao.com/545131202"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 서귀포 「아리, 석경초밥(초밥 맛집)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 석경초밥(중앙로42번길 8)이 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 26,
+   "name_in_post": "로빙화",
+   "place": {
+    "kakao_place_id": "1658038483",
+    "name": "로빙화",
+    "address": "제주특별자치도 서귀포시 남원읍 남원리 1398-7",
+    "road_address": "제주특별자치도 서귀포시 남원읍 남태해안로 13",
+    "latitude": 33.2751034116361,
+    "longitude": 126.709252486264,
+    "category": "음식점 > 양식",
+    "telephone": "064-764-8883",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "비프 버거 세트",
+      "price": 20000
+     },
+     {
+      "name": "반반피자",
+      "price": 34000
+     },
+     {
+      "name": "흑돼지버거 세트",
+      "price": 18000
+     },
+     {
+      "name": "소시지&감자튀김",
+      "price": 15000
+     },
+     {
+      "name": "쉬림프 버거 세트",
+      "price": 22000
+     },
+     {
+      "name": "피자",
+      "price": 32000
+     },
+     {
+      "name": "굴라쉬",
+      "price": 15000
+     },
+     {
+      "name": "시저 샐러드",
+      "price": 14000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1658038483",
+     "menus": "https://place.map.kakao.com/1658038483"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 서귀포 「로빙화(수제버거, 피자 맛집)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 로빙화(남원읍 남태해안로 13, 양식)가 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 27,
+   "name_in_post": "제주 판타스틱버거",
+   "place": {
+    "kakao_place_id": "251708218",
+    "name": "제주판타스틱버거",
+    "address": "제주특별자치도 서귀포시 표선면 토산리 448-11",
+    "road_address": "제주특별자치도 서귀포시 표선면 토산중앙로15번길 6",
+    "latitude": 33.3084792976259,
+    "longitude": 126.778989375291,
+    "category": "음식점 > 양식 > 햄버거",
+    "telephone": "0507-1339-6990",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "화이트킹버거",
+      "price": 13500
+     },
+     {
+      "name": "인디언 커리 크림버거",
+      "price": 14500
+     },
+     {
+      "name": "베이직버거",
+      "price": 10800
+     },
+     {
+      "name": "스위트 파마산 포테이토",
+      "price": 7500
+     },
+     {
+      "name": "인디언 커리 크림 포테이토",
+      "price": 7500
+     },
+     {
+      "name": "베이직 포테이토",
+      "price": 5000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/251708218",
+     "menus": "https://place.map.kakao.com/251708218"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 서귀포 「제주 판타스틱버거」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 제주판타스틱버거(표선면 토산중앙로15번길 6)가 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "order": 28,
+   "name_in_post": "센트로",
+   "place": {
+    "kakao_place_id": "347012105",
+    "name": "센트로",
+    "address": "제주특별자치도 서귀포시 서귀동 172-4",
+    "road_address": "제주특별자치도 서귀포시 태평로 449",
+    "latitude": 33.2466488975268,
+    "longitude": 126.567579770359,
+    "category": "음식점 > 양식",
+    "telephone": "010-2811-7223",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "감자 뇨끼",
+      "price": 16000
+     },
+     {
+      "name": "토마토 조개 스튜",
+      "price": 16000
+     },
+     {
+      "name": "살치살 스테이크",
+      "price": 35000
+     },
+     {
+      "name": "로메인 샐러드",
+      "price": 8000
+     },
+     {
+      "name": "리코타치즈 샐러드",
+      "price": 8000
+     },
+     {
+      "name": "고르곤졸라 뇨끼",
+      "price": 16000
+     },
+     {
+      "name": "버섯 리조또",
+      "price": 15000
+     },
+     {
+      "name": "부채살 크림 리조또",
+      "price": 17000
+     },
+     {
+      "name": "마늘 오일",
+      "price": 11000
+     },
+     {
+      "name": "후추 파스타",
+      "price": 12000
+     },
+     {
+      "name": "앤초비 파스타",
+      "price": 13000
+     },
+     {
+      "name": "조개 파스타",
+      "price": 15000
+     },
+     {
+      "name": "바질 파스타",
+      "price": 15000
+     },
+     {
+      "name": "비스크 오일",
+      "price": 18000
+     },
+     {
+      "name": "굴파스타",
+      "price": 16000
+     },
+     {
+      "name": "토마토",
+      "price": 12000
+     },
+     {
+      "name": "토마토 베이컨 파스타",
+      "price": 15000
+     },
+     {
+      "name": "로제볼로네제",
+      "price": 15000
+     },
+     {
+      "name": "라자냐",
+      "price": 17000
+     },
+     {
+      "name": "베이컨 크림",
+      "price": 13000
+     },
+     {
+      "name": "비스크 크림",
+      "price": 17000
+     },
+     {
+      "name": "크렘브륄레",
+      "price": 6000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/347012105",
+     "menus": "https://place.map.kakao.com/347012105"
+    }
+   },
+   "seen": "영상 끝(약 56~59초) 「그외 추천 식당」 서귀포 「센트로(양식)」",
+   "reason": "게시물이 본편 7곳과 「그외 추천 식당」 21곳을 소개했다. 카카오 서귀포의 센트로(태평로 449, 양식)가 하나뿐이고 영업 중이다."
+  },
+  {
+   "shortcode": "DTuKv-Dk7Ac",
+   "media_id": 18712,
+   "order": 16,
+   "name_in_post": "가는곶세화",
+   "place": {
+    "kakao_place_id": "2018722964",
+    "name": "가는곶 세화",
+    "address": "제주특별자치도 제주시 구좌읍 세화리 1355-3",
+    "road_address": "제주특별자치도 제주시 구좌읍 세화14길 3",
+    "latitude": 33.5205026966635,
+    "longitude": 126.86067699725,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": "064-782-9006",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "썬드라이드토마토치아바타",
+      "price": 4500
+     },
+     {
+      "name": "제주토종흑보리사워도우",
+      "price": 8000
+     },
+     {
+      "name": "구운제주감자빵",
+      "price": 4000
+     },
+     {
+      "name": "에스프레소 (HOT)",
+      "price": 3800
+     },
+     {
+      "name": "아메리카노 (HOT)",
+      "price": 4000
+     },
+     {
+      "name": "아메리카노 (ICE)",
+      "price": 4300
+     },
+     {
+      "name": "카페라떼 (HOT)",
+      "price": 4500
+     },
+     {
+      "name": "카페라떼 (ICE)",
+      "price": 5000
+     },
+     {
+      "name": "바닐라라떼 (HOT)",
+      "price": 5000
+     },
+     {
+      "name": "바닐라라떼 (ICE)",
+      "price": 5500
+     },
+     {
+      "name": "카페모카 (HOT)",
+      "price": 5000
+     },
+     {
+      "name": "카페모카 (ICE)",
+      "price": 5500
+     },
+     {
+      "name": "우유 (HOT)",
+      "price": 3000
+     },
+     {
+      "name": "우유 (ICE)",
+      "price": 3000
+     },
+     {
+      "name": "제주생딸기우유 (ICE) (계절메뉴)",
+      "price": 5500
+     },
+     {
+      "name": "초코라떼 (HOT)",
+      "price": 4500
+     },
+     {
+      "name": "초코라떼 (ICE)",
+      "price": 5000
+     },
+     {
+      "name": "푸른콩라떼 (HOT)",
+      "price": 5000
+     },
+     {
+      "name": "푸른콩라떼 (ICE)",
+      "price": 5500
+     },
+     {
+      "name": "제주당근주스 (ICE)",
+      "price": 6000
+     },
+     {
+      "name": "백향과 차 (HOT)",
+      "price": 5000
+     },
+     {
+      "name": "백향과 에이드 (ICE)",
+      "price": 6000
+     },
+     {
+      "name": "풋귤차 (HOT)",
+      "price": 5000
+     },
+     {
+      "name": "풋귤에이드 (ICE)",
+      "price": 6000
+     },
+     {
+      "name": "제주유기농 호지차 (HOT)",
+      "price": 5000
+     },
+     {
+      "name": "골든메달사과주스 (ICE)",
+      "price": 4000
+     },
+     {
+      "name": "와인 한잔 (레드,화이트)",
+      "price": 7000
+     },
+     {
+      "name": "위스키 한잔",
+      "price": 10000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2018722964",
+     "menus": "https://place.map.kakao.com/2018722964"
+    }
+   },
+   "seen": "slide_05.jpg 의 「2 가는곶세화, 제주시 구좌읍 세화리 1355-3, 감자빵」, slide_01.jpg 지도의 「가는곶세화」",
+   "reason": "조천/구좌 빵지순례 둘째 칸이다. 카카오 가는곶 세화(2018722964)의 지번이 칸과 같고 영업 중이다."
+  },
+  {
+   "shortcode": "DTuKv-Dk7Ac",
+   "media_id": 18712,
+   "order": 22,
+   "name_in_post": "보룡제과",
+   "place": {
+    "kakao_place_id": "10375136",
+    "name": "보룡제과",
+    "address": "제주특별자치도 서귀포시 성산읍 고성리 2747-28",
+    "road_address": "제주특별자치도 서귀포시 성산읍 고성오조로 48-1",
+    "latitude": 33.44800698617015,
+    "longitude": 126.9152165669564,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": "064-782-5472",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "베이컨크림치즈",
+      "price": 5500
+     },
+     {
+      "name": "한라봉잠봉뵈르",
+      "price": 4800
+     },
+     {
+      "name": "초코초코빵",
+      "price": 3900
+     },
+     {
+      "name": "밤식빵",
+      "price": 5500
+     },
+     {
+      "name": "소보로앙버터",
+      "price": 3300
+     },
+     {
+      "name": "한라봉파운드",
+      "price": 4000
+     },
+     {
+      "name": "쵸코롤",
+      "price": 4000
+     },
+     {
+      "name": "호두롤",
+      "price": 4900
+     },
+     {
+      "name": "콘브레드",
+      "price": 3300
+     },
+     {
+      "name": "엄마의마음",
+      "price": 4900
+     },
+     {
+      "name": "치즈파운드",
+      "price": 2600
+     },
+     {
+      "name": "당근보리파운드",
+      "price": 4400
+     },
+     {
+      "name": "붓세",
+      "price": 2800
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/10375136",
+     "menus": "https://place.map.kakao.com/10375136"
+    }
+   },
+   "seen": "slide_07.jpg 의 「2 보룡제과, 서귀포시 성산읍 고성리 2747-28, 마늘바게트」",
+   "reason": "표선/성산 빵지순례 둘째 칸이다. 카카오 보룡제과(10375136)의 지번이 칸과 같고 영업 중이다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DTuKv-Dk7Ac",
+   "media_id": 18712,
+   "list_total": 24,
+   "list": [
+    {
+     "position": 1,
+     "name": "픽업카페",
+     "link_id": 42162,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "아라찐빵",
+     "link_id": 42163,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "행복밀",
+     "link_id": 42164,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "베이커블",
+     "link_id": 42165,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "진진제과",
+     "link_id": 42166,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "베이커리포그",
+     "link_id": 42167,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "아베베베이커리",
+     "link_id": 42168,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "빵귿",
+     "link_id": 42169,
+     "add_kakao_id": null,
+     "note": "광주 빵글빵글이 붙어 빵귿(1383801809)으로 바꿈"
+    },
+    {
+     "position": 9,
+     "name": "본조르노베이커리",
+     "link_id": 42170,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "레미콘",
+     "link_id": 42171,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "오늘제주",
+     "link_id": 42172,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "섬타르",
+     "link_id": 42173,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "베이커리카페70",
+     "link_id": 42174,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "봉주르마담",
+     "link_id": 42175,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "오드랑베이커리",
+     "link_id": 42176,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "가는곶세화",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "2018722964"
+    },
+    {
+     "position": 17,
+     "name": "rnr",
+     "link_id": 42177,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "이익새양과점",
+     "link_id": 42178,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "백한철꽈배기&식빵",
+     "link_id": 42179,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "바가텔",
+     "link_id": 42180,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "제일성심당",
+     "link_id": 42181,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "보룡제과",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "10375136"
+    },
+    {
+     "position": 23,
+     "name": "풍년떡집",
+     "link_id": 42182,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "제주포슬",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "연결을 빼는 칸"
+    }
+   ]
+  },
+  {
+   "shortcode": "DU9qUB9AX2c",
+   "media_id": 18709,
+   "list_total": 8,
+   "list": [
+    {
+     "position": 1,
+     "name": "꽃피는 산골",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "12628256"
+    },
+    {
+     "position": 2,
+     "name": "38포차",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "68359234"
+    },
+    {
+     "position": 3,
+     "name": "로즈마린",
+     "link_id": 42118,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "20세기 소년",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "937762235"
+    },
+    {
+     "position": 5,
+     "name": "태양상회",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "77421456"
+    },
+    {
+     "position": 6,
+     "name": "도주제",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1024305159"
+    },
+    {
+     "position": 7,
+     "name": "스몰사운드",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1417276721"
+    },
+    {
+     "position": 8,
+     "name": "품앗이",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "215272895"
+    }
+   ]
+  },
+  {
+   "shortcode": "DUsf_11Af2-",
+   "media_id": 18710,
+   "list_total": 28,
+   "list": [
+    {
+     "position": 1,
+     "name": "가치",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "400897337"
+    },
+    {
+     "position": 2,
+     "name": "난산리식당",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "2011010781"
+    },
+    {
+     "position": 3,
+     "name": "정대36",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1915744055"
+    },
+    {
+     "position": 4,
+     "name": "엘리펀트힙",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1239134112"
+    },
+    {
+     "position": 5,
+     "name": "식당 마요네즈",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1525247686"
+    },
+    {
+     "position": 6,
+     "name": "노타메노",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1035575384"
+    },
+    {
+     "position": 7,
+     "name": "프로젝트 064",
+     "link_id": 42119,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "바그다드",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1892506702"
+    },
+    {
+     "position": 9,
+     "name": "세몰라",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "981558300"
+    },
+    {
+     "position": 10,
+     "name": "모어댄댓",
+     "link_id": null,
+     "note": "카카오에 없음(네이버 블로그에만 아라동 가게)",
+     "add_kakao_id": null
+    },
+    {
+     "position": 11,
+     "name": "양식당",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1573619068"
+    },
+    {
+     "position": 12,
+     "name": "스누즈",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1357514903"
+    },
+    {
+     "position": 13,
+     "name": "그란데",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "26849479"
+    },
+    {
+     "position": 14,
+     "name": "스무",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1634760122"
+    },
+    {
+     "position": 15,
+     "name": "도토리키친",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "158548436"
+    },
+    {
+     "position": 16,
+     "name": "바오비",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "948441352"
+    },
+    {
+     "position": 17,
+     "name": "집아페",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1575226983"
+    },
+    {
+     "position": 18,
+     "name": "스시호시카이",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "23718318"
+    },
+    {
+     "position": 19,
+     "name": "잉가이",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "300967626"
+    },
+    {
+     "position": 20,
+     "name": "적점",
+     "link_id": null,
+     "note": "제주시 지점 두 곳(산지로, 구남동)이라 고르지 않음",
+     "add_kakao_id": null
+    },
+    {
+     "position": 21,
+     "name": "루마카",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "408734639"
+    },
+    {
+     "position": 22,
+     "name": "세이모키친",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1617308179"
+    },
+    {
+     "position": 23,
+     "name": "히나타",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1197823391"
+    },
+    {
+     "position": 24,
+     "name": "아리",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "122925359"
+    },
+    {
+     "position": 25,
+     "name": "석경초밥",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "545131202"
+    },
+    {
+     "position": 26,
+     "name": "로빙화",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1658038483"
+    },
+    {
+     "position": 27,
+     "name": "제주 판타스틱버거",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "251708218"
+    },
+    {
+     "position": 28,
+     "name": "센트로",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "347012105"
+    }
+   ]
+  },
+  {
+   "shortcode": "DeA6O0cEsHa",
+   "media_id": 18704,
+   "list_total": 7,
+   "list": [
+    {
+     "position": 1,
+     "name": "블레스파크",
+     "link_id": 42102,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "쿠키키",
+     "link_id": 42103,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "올드패션 서귀포",
+     "link_id": 42104,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "케피커피",
+     "link_id": 42105,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "카페모멍트",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "647052695"
+    },
+    {
+     "position": 6,
+     "name": "우리집",
+     "link_id": 42106,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "카페단단",
+     "link_id": 42107,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DeHSH9-TUih",
+   "media_id": 18694,
+   "list_total": 10,
+   "list": [
+    {
+     "position": 1,
+     "name": "도토리 제주점",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1477915664"
+    },
+    {
+     "position": 2,
+     "name": "픽업카페",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1790120384"
+    },
+    {
+     "position": 3,
+     "name": "어음리사진관",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1467837218"
+    },
+    {
+     "position": 4,
+     "name": "다라상점(영상 표기 다과상점)",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "963912091"
+    },
+    {
+     "position": 5,
+     "name": "모모쥬 동물원",
+     "link_id": 41966,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "제주망고집",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "862080937"
+    },
+    {
+     "position": 7,
+     "name": "마리조아",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1830049305"
+    },
+    {
+     "position": 8,
+     "name": "서귀포 더 호텔",
+     "link_id": 41967,
+     "add_kakao_id": null,
+     "note": "41967 을 더호텔(1262889468)로 바꿈"
+    },
+    {
+     "position": 9,
+     "name": "서귀포올레시장",
+     "link_id": 41968,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "제주약수터",
+     "link_id": 41969,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "Df4sHAlNQi1",
+   "media_id": 18695,
+   "list_total": 27,
+   "list": [
+    {
+     "position": 1,
+     "name": "카페글렌코",
+     "link_id": 41970,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "한국마사회 제주목장",
+     "link_id": 41971,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "스누피가든",
+     "link_id": 41972,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "길갈팜랜드",
+     "link_id": 41973,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "자연in PLANT827",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1241494643"
+    },
+    {
+     "position": 6,
+     "name": "이끼숲소길",
+     "link_id": 41974,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "통나무파크",
+     "link_id": 41975,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "훈식이네동백밭",
+     "link_id": 41976,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "휴애리",
+     "link_id": 41977,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "동백포레스트",
+     "link_id": 41984,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "돌낭예술원",
+     "link_id": 41979,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "숨도",
+     "link_id": 41980,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "아주르블루",
+     "link_id": 41981,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "윈드1947",
+     "link_id": 41982,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "토평동동백길 (반반동백)",
+     "link_id": null,
+     "note": "카카오와 네이버 지도에 장소 없음(토평동 1840-2 길가)",
+     "add_kakao_id": null
+    },
+    {
+     "position": 16,
+     "name": "머들정원",
+     "link_id": 41983,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "위미리동백 (사유지)",
+     "link_id": null,
+     "note": "카카오와 네이버 지도에 장소 없음(위미리 3760 사유지)",
+     "add_kakao_id": null
+    },
+    {
+     "position": 18,
+     "name": "동백수목원",
+     "link_id": 41985,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "볼고롱동백",
+     "link_id": 41986,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "동박낭",
+     "link_id": 41987,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "이승악오름",
+     "link_id": 41988,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "신흥리동백숲",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "41989 제주동백마을숲은 칸 주소(신흥리 2083)와 멀어 빼고, 그 주소에 카카오 장소 없음"
+    },
+    {
+     "position": 23,
+     "name": "카멜리아힐",
+     "link_id": 41990,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "마노르블랑",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "27199017"
+    },
+    {
+     "position": 25,
+     "name": "가시림(영상 자막)",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1615441814"
+    },
+    {
+     "position": 26,
+     "name": "허브동산(영상 자막)",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "23397740"
+    },
+    {
+     "position": 27,
+     "name": "와일드오차드(영상 자막)",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1767727139"
+    }
+   ]
+  },
+  {
+   "shortcode": "DfQuV1xo85c",
+   "media_id": 18701,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "우포포이",
+     "link_id": 42004,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "솔엽수",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "58383555"
+    },
+    {
+     "position": 3,
+     "name": "마트리모니오",
+     "link_id": 42005,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "골목카페 옥수",
+     "link_id": 42006,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "카페 유주",
+     "link_id": 42007,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "나이테, 나의 이로운 테이블",
+     "link_id": 42008,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "Dfl7-u0D08-",
+   "media_id": 18699,
+   "list_total": 79,
+   "list": [
+    {
+     "position": 1,
+     "name": "AVA아바",
+     "link_id": 42010,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "아벨롭",
+     "link_id": 42011,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "어머니빵집",
+     "link_id": 42012,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "운화당",
+     "link_id": 42013,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "쿡쿡제과",
+     "link_id": 42014,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "꼬망",
+     "link_id": 42015,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "아일랜드봉봉",
+     "link_id": 42016,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "수제홍과일모찌(연동 294-25, 본점)",
+     "link_id": 42017,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "수제홍과일모찌(애월읍 하귀1리 195-11)",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1024025969"
+    },
+    {
+     "position": 10,
+     "name": "행복밀(삼도일동 553-4)",
+     "link_id": 42018,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "행복밀(연동 293-116)",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "2000813915"
+    },
+    {
+     "position": 12,
+     "name": "베이커블",
+     "link_id": 42019,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "비주비주",
+     "link_id": 42020,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "집의기록상점",
+     "link_id": 42021,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "토토네",
+     "link_id": 42022,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "성산해나",
+     "link_id": 42023,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "겹겹의의도",
+     "link_id": 42024,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "스콘가게끌림",
+     "link_id": 42025,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "섬타르(노형동 1280-1)",
+     "link_id": 42026,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "섬타르(연동 263-2)",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "635805766"
+    },
+    {
+     "position": 21,
+     "name": "제로정류장",
+     "link_id": 42027,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "온오프베이크샵",
+     "link_id": 42028,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 23,
+     "name": "동글베이커리",
+     "link_id": 42029,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "진진제과",
+     "link_id": 42030,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 25,
+     "name": "양자매제과점",
+     "link_id": 42031,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 26,
+     "name": "픽업카페 행원점",
+     "link_id": 42032,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 27,
+     "name": "행복밀(샌드류 6번)",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "10, 11번 칸 행복밀과 같은 가게라 따로 붙이지 않음"
+    },
+    {
+     "position": 28,
+     "name": "카페덕자",
+     "link_id": 42033,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 29,
+     "name": "스스 SUSU",
+     "link_id": 42034,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 30,
+     "name": "토키",
+     "link_id": 42035,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 31,
+     "name": "롱앤플랫",
+     "link_id": 42036,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 32,
+     "name": "본조르노베이커리",
+     "link_id": 42037,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 33,
+     "name": "세빵스",
+     "link_id": 42038,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 34,
+     "name": "백마베이크",
+     "link_id": 42039,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 35,
+     "name": "레드와칠리페퍼스",
+     "link_id": 42040,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 36,
+     "name": "카페인사리",
+     "link_id": 42041,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 37,
+     "name": "규베이크",
+     "link_id": 42042,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 38,
+     "name": "섭씨제주",
+     "link_id": 42043,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 39,
+     "name": "수우미",
+     "link_id": 42044,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 40,
+     "name": "아라찐빵",
+     "link_id": 42045,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 41,
+     "name": "제주명품쑥보리빵",
+     "link_id": 42046,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 42,
+     "name": "풍년떡집",
+     "link_id": 42047,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 43,
+     "name": "정옥제과",
+     "link_id": 42048,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 44,
+     "name": "보물을담다",
+     "link_id": 42049,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 45,
+     "name": "건입떡집",
+     "link_id": 42050,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 46,
+     "name": "백한철꽈배기",
+     "link_id": 42051,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 47,
+     "name": "신촌핫도그",
+     "link_id": 42052,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 48,
+     "name": "용꽈배기(일도2동 1045-4)",
+     "link_id": 42053,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 49,
+     "name": "용꽈배기(노형동 2594-6)",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "554201872"
+    },
+    {
+     "position": 50,
+     "name": "토마틀",
+     "link_id": 42054,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 51,
+     "name": "나와산",
+     "link_id": 42055,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 52,
+     "name": "떡집똘래미",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1912486772"
+    },
+    {
+     "position": 53,
+     "name": "그럼외도",
+     "link_id": 42056,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 54,
+     "name": "초가헌",
+     "link_id": 42057,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 55,
+     "name": "카페도리로",
+     "link_id": 42058,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 56,
+     "name": "창고96",
+     "link_id": 42059,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 57,
+     "name": "사려니다방",
+     "link_id": 42060,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 58,
+     "name": "하영점빵",
+     "link_id": 42061,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 59,
+     "name": "시야에꽃",
+     "link_id": 42062,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 60,
+     "name": "라운드립스 제주",
+     "link_id": 42063,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 61,
+     "name": "채색(이도이동 2004-3)",
+     "link_id": 42064,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 62,
+     "name": "채색(노형동 3797-11)",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1895433250"
+    },
+    {
+     "position": 63,
+     "name": "파티세리도라지",
+     "link_id": 42065,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 64,
+     "name": "고도.정",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1092754968"
+    },
+    {
+     "position": 65,
+     "name": "비니프",
+     "link_id": 42066,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 66,
+     "name": "핑크베어",
+     "link_id": 42067,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 67,
+     "name": "올브렌스",
+     "link_id": 42068,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 68,
+     "name": "로즈모스케이크",
+     "link_id": 42069,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 69,
+     "name": "빵유소",
+     "link_id": 42070,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 70,
+     "name": "만첩",
+     "link_id": 42071,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 71,
+     "name": "수제홍과일모찌(기타 3번)",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "8, 9번 칸 수제홍과일모찌와 같은 가게라 따로 붙이지 않음"
+    },
+    {
+     "position": 72,
+     "name": "봉주르마담(강정동 208-4)",
+     "link_id": 42072,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 73,
+     "name": "봉주르마담(연동 1400-1)",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "171555589"
+    },
+    {
+     "position": 74,
+     "name": "제일성심당",
+     "link_id": 42073,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 75,
+     "name": "베이커리 포그",
+     "link_id": 42074,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 76,
+     "name": "오늘제주(오라이동 68-16)",
+     "link_id": 42075,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 77,
+     "name": "오늘제주(연동 252-1)",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "565051415"
+    },
+    {
+     "position": 78,
+     "name": "한라산도",
+     "link_id": 42076,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 79,
+     "name": "왕수네",
+     "link_id": 42077,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DflW9TKivNE",
+   "media_id": 18700,
+   "list_total": 8,
+   "list": [
+    {
+     "position": 1,
+     "name": "골목카페 옥수",
+     "link_id": 41997,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "마트리모니오",
+     "link_id": 41998,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "카페 유주",
+     "link_id": 41999,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "솔옆수",
+     "link_id": 42000,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "조식",
+     "link_id": 42001,
+     "add_kakao_id": null,
+     "note": "스테이어라이브가 붙어 조식(461679821)으로 바꿈"
+    },
+    {
+     "position": 6,
+     "name": "나이테, 나의 이로운 테이블",
+     "link_id": 42002,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "SOHAPPY",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "2106909178"
+    },
+    {
+     "position": 8,
+     "name": "라온펫카페",
+     "link_id": 42003,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgUx3Mkk8eJ",
+   "media_id": 18689,
+   "list_total": 9,
+   "list": [
+    {
+     "position": 1,
+     "name": "과천서점",
+     "link_id": 41940,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "행 로스터스",
+     "link_id": 41941,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "펄시커피 과천",
+     "link_id": 41942,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "연화책방",
+     "link_id": 41943,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "미니말레 커피라움 과천청사점",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "625432958"
+    },
+    {
+     "position": 6,
+     "name": "카페언트",
+     "link_id": 41944,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "썬하우스",
+     "link_id": 41945,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "카페로비117",
+     "link_id": 41946,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "케이오피피아이",
+     "link_id": 41947,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}
