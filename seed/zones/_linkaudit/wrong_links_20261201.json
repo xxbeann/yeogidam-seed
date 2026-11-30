@@ -1,0 +1,1139 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-01T07:29:06+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 22개에 앱이 붙인 장소 연결 57건 감사(2026-11-30 22:08:08 UTC 조회, media_places.id 42280~42595 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "영상 매장이 붙은 체인 지점과 다른 매장(맥드라이브 단독 건물과 건물 1층 매장)이어도 지점을 가를 단서가 없으면 11-09 기준대로 같은 도시 매장을 그대로 둔다(42571 맥도날드 서울시청점, 2026-12-01 정콩 결정).",
+  "카카오에 영업 중으로 남은 옳은 가게라도 같은 주소에 같은 분류의 새 가게가 올라오고 블로그 글이 옛 가게에서 끊기고 새 가게로 이어지면, 11-23 엔조이밀즈 기준대로 빼는 쪽을 권해 묻는다(42582 언프레임 해방촌점, 덥티 해방촌점, 2026-12-01 정콩 결정으로 뺌).",
+  "체인 신제품 모음 영상은 영상 간판에 지점 글자가 있으면 그 지점으로 바꾸고(42572 카페인중독 방학점), 게시물에 없는 장소(42573 홈플러스 메가푸드마켓 금천점)와 매장이 아닌 본사 사무실(42574 우지커피 본사)은 뺀다. 지점 단서가 없는 칸(메가MGC커피 직영점, 우지커피)은 붙이지 않는다.",
+  "사진 칸 표기가 캡션과 다르면 사진 칸 표기와 주소로 찾는다(푼크룸은 푼크툼, 미스터그린은 미스티그린, ATH B 는 PATH B). 같은 주소의 같은 가게 기록이 카카오에 여럿이면 운영에 이미 있는 장소를 고른다(1160853820 패스비 엑시트6 제너럴스토어)."
+ ],
+ "items": [
+  {
+   "link_id": 42572,
+   "wrong_place_id": 22670,
+   "shortcode": "DgUn35gzA-z",
+   "media_id": 18844,
+   "wrong_place_name": "카페인중독 신림본점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "41343609",
+    "name": "카페인중독 방학점",
+    "address": "서울 도봉구 방학동 680-22",
+    "road_address": "서울 도봉구 방학로2길 12",
+    "latitude": 37.66350678877468,
+    "longitude": 127.04099406991111,
+    "category": "음식점 > 카페 > 커피전문점 > 카페인중독",
+    "telephone": "070-4833-3013",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "02:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "두바이 초코와플",
+      "price": null
+     },
+     {
+      "name": "더블 초코 나무숲",
+      "price": null
+     },
+     {
+      "name": "햅쌀 크림 라떼",
+      "price": null
+     },
+     {
+      "name": "아메리카노",
+      "price": null
+     },
+     {
+      "name": "꿀 아메리카노",
+      "price": null
+     },
+     {
+      "name": "카페라떼",
+      "price": null
+     },
+     {
+      "name": "카페모카",
+      "price": null
+     },
+     {
+      "name": "바닐라빈 라떼",
+      "price": null
+     },
+     {
+      "name": "헤이즐넛 라떼",
+      "price": null
+     },
+     {
+      "name": "제주 말차 라떼",
+      "price": null
+     },
+     {
+      "name": "더블초코 라떼",
+      "price": null
+     },
+     {
+      "name": "딸기우유 라떼",
+      "price": null
+     },
+     {
+      "name": "사이공 라떼",
+      "price": null
+     },
+     {
+      "name": "자색고구마 라떼",
+      "price": null
+     },
+     {
+      "name": "밀크티 라떼",
+      "price": null
+     },
+     {
+      "name": "찜질방 미숫가루",
+      "price": null
+     },
+     {
+      "name": "아빠커피",
+      "price": null
+     },
+     {
+      "name": "디카페인 콜드브루",
+      "price": null
+     },
+     {
+      "name": "디카페인 콜드브루 라떼",
+      "price": null
+     },
+     {
+      "name": "디카페인 바닐라빈 크림 콜드브루 라떼",
+      "price": null
+     },
+     {
+      "name": "숙성 카페라떼",
+      "price": null
+     },
+     {
+      "name": "숙성 생초콜릿 라떼",
+      "price": null
+     },
+     {
+      "name": "숙성 메이플 시나몬 라떼",
+      "price": null
+     },
+     {
+      "name": "숙성 흑당밀크티",
+      "price": null
+     },
+     {
+      "name": "꿀 고구마 크림 라떼",
+      "price": null
+     },
+     {
+      "name": "숙성 꿀 고구마 라떼",
+      "price": null
+     },
+     {
+      "name": "꿀녹차",
+      "price": null
+     },
+     {
+      "name": "호박팥차",
+      "price": null
+     },
+     {
+      "name": "레몬티",
+      "price": null
+     },
+     {
+      "name": "루이보스 슈가플럼",
+      "price": null
+     },
+     {
+      "name": "페퍼민트",
+      "price": null
+     },
+     {
+      "name": "얼그레이",
+      "price": null
+     },
+     {
+      "name": "캐모마일",
+      "price": null
+     },
+     {
+      "name": "매실차",
+      "price": null
+     },
+     {
+      "name": "유자차",
+      "price": null
+     },
+     {
+      "name": "아이스티",
+      "price": null
+     },
+     {
+      "name": "꿀 수박주스",
+      "price": null
+     },
+     {
+      "name": "레드자몽 에이드",
+      "price": null
+     },
+     {
+      "name": "제주 천혜향 에이드",
+      "price": null
+     },
+     {
+      "name": "체리콕",
+      "price": null
+     },
+     {
+      "name": "매실 에이드",
+      "price": null
+     },
+     {
+      "name": "샤인머스캣 에이드",
+      "price": null
+     },
+     {
+      "name": "복숭아자두 에이드",
+      "price": null
+     },
+     {
+      "name": "레몬콕",
+      "price": null
+     },
+     {
+      "name": "레몬 에이드",
+      "price": null
+     },
+     {
+      "name": "생 꿀 토마토 주스",
+      "price": null
+     },
+     {
+      "name": "코코넛 스무디",
+      "price": null
+     },
+     {
+      "name": "코코넛 커피 스무디",
+      "price": null
+     },
+     {
+      "name": "딸기우유 스무디",
+      "price": null
+     },
+     {
+      "name": "제주 천헤향 스무디",
+      "price": null
+     },
+     {
+      "name": "갈배 스무디",
+      "price": null
+     },
+     {
+      "name": "메론나 스무디",
+      "price": null
+     },
+     {
+      "name": "블루베리 스무디",
+      "price": null
+     },
+     {
+      "name": "제주 말차 스무디",
+      "price": null
+     },
+     {
+      "name": "쿠앤크 스무디",
+      "price": null
+     },
+     {
+      "name": "딸기 요거트 스무디",
+      "price": null
+     },
+     {
+      "name": "블루베리 요거트 스무디",
+      "price": null
+     },
+     {
+      "name": "플레인 요거트 스무디",
+      "price": null
+     },
+     {
+      "name": "햅쌀 와플",
+      "price": null
+     },
+     {
+      "name": "소금우유 와플",
+      "price": null
+     },
+     {
+      "name": "누텔라 바나나 와플",
+      "price": null
+     },
+     {
+      "name": "로투스 비스코프 와플",
+      "price": null
+     },
+     {
+      "name": "애플 와플",
+      "price": null
+     },
+     {
+      "name": "누텔라 와플",
+      "price": null
+     },
+     {
+      "name": "생크림 와플",
+      "price": null
+     },
+     {
+      "name": "애플시나몬 와플",
+      "price": null
+     },
+     {
+      "name": "티라미수 와플",
+      "price": null
+     },
+     {
+      "name": "카야 생크림 와플",
+      "price": null
+     },
+     {
+      "name": "추억의 길거리 와플",
+      "price": null
+     },
+     {
+      "name": "카야 버터 와플",
+      "price": null
+     },
+     {
+      "name": "돼지바 와플",
+      "price": null
+     },
+     {
+      "name": "인절미 와플",
+      "price": null
+     },
+     {
+      "name": "딸기 와플",
+      "price": null
+     },
+     {
+      "name": "블루베리 와플",
+      "price": null
+     },
+     {
+      "name": "오레오 와플",
+      "price": null
+     },
+     {
+      "name": "맘모스 와플",
+      "price": null
+     },
+     {
+      "name": "붕어빵 와플",
+      "price": null
+     },
+     {
+      "name": "앙 버터 와플",
+      "price": null
+     },
+     {
+      "name": "티라미수 크로플",
+      "price": null
+     },
+     {
+      "name": "카야 버터 크로플",
+      "price": null
+     },
+     {
+      "name": "갈릭 크로플",
+      "price": null
+     },
+     {
+      "name": "로투스 비스코프 크로플",
+      "price": null
+     },
+     {
+      "name": "누텔라 크로플",
+      "price": null
+     },
+     {
+      "name": "누텔라 바나나 크로플",
+      "price": null
+     },
+     {
+      "name": "돼지바 크로플",
+      "price": null
+     },
+     {
+      "name": "인절미 크로플",
+      "price": null
+     },
+     {
+      "name": "햅쌀 크로플",
+      "price": null
+     },
+     {
+      "name": "전남친 크로플",
+      "price": null
+     },
+     {
+      "name": "전여친 크로플",
+      "price": null
+     },
+     {
+      "name": "플레인 크로플",
+      "price": null
+     },
+     {
+      "name": "생크림 토스트",
+      "price": null
+     },
+     {
+      "name": "콘 치즈 베이컨 계란빵",
+      "price": null
+     },
+     {
+      "name": "오리지널 계란빵",
+      "price": null
+     },
+     {
+      "name": "생 생크림빵",
+      "price": null
+     },
+     {
+      "name": "크룽지",
+      "price": null
+     },
+     {
+      "name": "산더미 라면땅(달콤)",
+      "price": null
+     },
+     {
+      "name": "산더미 라면땅(매콤)",
+      "price": null
+     },
+     {
+      "name": "카라멜 팝콘",
+      "price": null
+     },
+     {
+      "name": "밀크 초코 팝콘",
+      "price": null
+     },
+     {
+      "name": "카중 마요 토스트",
+      "price": null
+     },
+     {
+      "name": "카중 마요 햄 토스트",
+      "price": null
+     },
+     {
+      "name": "카중 마요 콘치즈 토스트",
+      "price": null
+     },
+     {
+      "name": "카중 갈릭 마요 토스트",
+      "price": null
+     },
+     {
+      "name": "카중 갈릭 마요 콘치즈 토스트",
+      "price": null
+     },
+     {
+      "name": "카중 갈릭 마요 햄 토스트",
+      "price": null
+     },
+     {
+      "name": "카야 토스트",
+      "price": null
+     },
+     {
+      "name": "카야 버터 토스트",
+      "price": null
+     },
+     {
+      "name": "에그마요 벽돌샌드위치",
+      "price": null
+     },
+     {
+      "name": "참치마요 벽돌샌드위치",
+      "price": null
+     },
+     {
+      "name": "에그참치모닝빵",
+      "price": null
+     },
+     {
+      "name": "에그포테이토 콘 샐러드빵",
+      "price": null
+     },
+     {
+      "name": "콘치폭 핫도그",
+      "price": null
+     },
+     {
+      "name": "갈릭 핫도그",
+      "price": null
+     },
+     {
+      "name": "너티 초코칩 크루키",
+      "price": null
+     },
+     {
+      "name": "트리플 초코 크루키",
+      "price": null
+     },
+     {
+      "name": "크루띠네",
+      "price": null
+     },
+     {
+      "name": "모카크루번",
+      "price": null
+     },
+     {
+      "name": "대구 흑당 꿀떡",
+      "price": null
+     },
+     {
+      "name": "꿀 고구마 빠스",
+      "price": null
+     },
+     {
+      "name": "플레인 소금빵",
+      "price": null
+     },
+     {
+      "name": "카스테라 크림 소금빵",
+      "price": null
+     },
+     {
+      "name": "말렌카 꿀 케이크(초코)",
+      "price": null
+     },
+     {
+      "name": "말렌카 꿀 케이크(월넛)",
+      "price": null
+     },
+     {
+      "name": "소보로페스츄리(플레인)",
+      "price": null
+     },
+     {
+      "name": "소보로페스츄리(단팥)",
+      "price": null
+     },
+     {
+      "name": "소보로페스츄리(보늬밤)",
+      "price": null
+     },
+     {
+      "name": "딸기 쿠키앤크림 쫀득쿠키",
+      "price": null
+     },
+     {
+      "name": "딸기 그래놀라 쫀득쿠키",
+      "price": null
+     },
+     {
+      "name": "대왕 카스텔라",
+      "price": null
+     },
+     {
+      "name": "로제 컵떡볶이",
+      "price": null
+     },
+     {
+      "name": "국물 컵떡볶이",
+      "price": null
+     },
+     {
+      "name": "매콤 까르보나라 컵떡볶이",
+      "price": null
+     },
+     {
+      "name": "추억의 깻잎 컵떡볶이",
+      "price": null
+     },
+     {
+      "name": "마늘 듬뿍 컵떡볶이",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/41343609",
+     "menus": "https://place.map.kakao.com/41343609"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "영상 매장 어닝에 「방학점」이 적혀 있어 카페인중독 방학점이다. 붙은 신림본점(관악구 봉천로6길 40)은 다른 지점이다. 카카오 검색 API 의 카페인중독 방학점(41343609, 도봉구 방학로2길 12, 모퉁이 1층)이 카카오맵에서 영업 중이다."
+  },
+  {
+   "link_id": 42573,
+   "wrong_place_id": 22671,
+   "shortcode": "DgUn35gzA-z",
+   "media_id": 18844,
+   "wrong_place_name": "홈플러스 메가푸드마켓 금천점",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "게시물이 소개하지 않은 장소다. 캡션 해시태그 「#메가커피오뎅탕」의 「메가」가 홈플러스 메가푸드마켓에 잘못 붙은 것으로 보인다. 셋째 칸의 메가MGC커피는 직영점이라는 자막뿐 지점 이름이나 주소 단서가 없어 옳은 매장을 고르지 않았다(adds 3번 칸에 못 찾음으로 남김)."
+  },
+  {
+   "link_id": 42574,
+   "wrong_place_id": 22672,
+   "shortcode": "DgUn35gzA-z",
+   "media_id": 18844,
+   "wrong_place_name": "우지커피 본사",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "넷째 칸은 우지커피 매장인데 붙은 곳은 송파구 문정동의 우지커피 본사(카카오 분류 서비스,산업 > 기업)로 매장이 아니다. 영상 외관에 지점 이름이나 주소 단서가 없고, 같은 영상의 카페인중독 방학점 반경 3km 안에만 우지커피가 15곳이 넘어(쌍문세라믹점, 창동점, 도봉법원점 등) 옳은 매장을 고를 수 없어 빼는 연결로 둔다."
+  },
+  {
+   "link_id": 42582,
+   "wrong_place_id": 22678,
+   "shortcode": "DR1RCHxkVrw",
+   "media_id": 18845,
+   "wrong_place_name": "언프레임",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "해방촌 칸 「언프레임」(사진 칸 주소 신흥로 97-1 1층)에 종로구 인사동4길 17 의 언프레임이 붙어 다른 지점이다. 칸 주소의 언프레임 해방촌점(320919990)은 카카오에 영업 상태 Y 로 남아 있지만, 같은 주소 1층에 같은 사진관 분류의 덥티 해방촌점(1728928724, 카카오 정보 갱신 2026-11-19)이 있고 네이버 블로그 글이 언프레임 해방촌점은 2026-06 까지, 덥티 해방촌은 2026-09 부터라 가게가 바뀐 것으로 보여, 11-23 엔조이밀즈 기준대로 빼는 쪽을 권해 여쭈었고 인사동 연결만 빼고 해방촌점은 붙이지 않기로 정했다(정콩 결정)."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DgUn35gzA-z",
+   "media_id": 18844,
+   "order": 3,
+   "name_in_post": "메가커피 오뎅탕(메가MGC커피 직영점)",
+   "place": null,
+   "seen": "영상 22~31초 자막 「세번째는 메가에서」, 「(직영점에서만 판매중입니다)」, 「하다하다 이제 오뎅탕까지 파는데요」, 매장 외관(계단 위 1층 MEGA MGC COFFEE 간판)",
+   "reason": "셋째 칸은 메가MGC커피 매장에서 오뎅탕을 산 장면이지만, 자막은 직영점이라는 말뿐이고 간판과 유리창에 지점 이름이나 주소가 없다. 같은 영상의 카페인중독 방학점 반경 1.5km 안에만 메가MGC커피가 15곳이 넘어 가장 가까운 곳을 고르지 않고 못 찾음으로 둔다."
+  },
+  {
+   "shortcode": "DR1RCHxkVrw",
+   "media_id": 18845,
+   "order": 12,
+   "name_in_post": "푼크룸",
+   "place": {
+    "kakao_place_id": "787987266",
+    "name": "푼크툼",
+    "address": "서울 마포구 서교동 399-7",
+    "road_address": "서울 마포구 양화로6길 57-6",
+    "latitude": 37.54886761118,
+    "longitude": 126.917707575552,
+    "category": "가정,생활 > 문구,사무용품",
+    "telephone": "070-8018-8304",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/787987266",
+     "menus": null
+    }
+   },
+   "seen": "캡션 「📍합정 ... 아우룸 - 푼크룸」, slide_03.jpg 합정 칸 「푼크룸 서울 마포구 양화로6길 57-6 3층」과 문구가 놓인 책상 사진",
+   "reason": "합정 코스 넷째 칸으로 소개한 곳이다. 카카오와 네이버에 「푼크룸」은 없고, 칸 주소 양화로6길 57-6 3층에 카카오 푼크툼(787987266, 문구, 서교동 399-7 3층, 영업 상태 Y)이 있으며 네이버도 같은 자리를 푼크툼(문구, 팬시용품)으로 적는다. 사진의 문구 책상과 분류가 맞고 주소와 층이 같아 표기만 다른 같은 가게로 봤다. 카카오맵 영업시간은 이번 주 일정(화요일 휴무)이다."
+  },
+  {
+   "shortcode": "DR1RCHxkVrw",
+   "media_id": 18845,
+   "order": 14,
+   "name_in_post": "미스터그린(사진 칸 표기 미스티그린)",
+   "place": {
+    "kakao_place_id": "1042621405",
+    "name": "미스티그린",
+    "address": "서울 영등포구 문래동2가 17-1",
+    "road_address": "서울 영등포구 도림로125길 16",
+    "latitude": 37.51295632031484,
+    "longitude": 126.89488201044246,
+    "category": "가정,생활 > 패션 > 패션잡화점 > 액세서리",
+    "telephone": "02-778-0985",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1042621405",
+     "menus": null
+    }
+   },
+   "seen": "캡션 「📍문래 킷사고구마 - 미스터그린」, slide_04.jpg 문래 칸 「미스티그린 서울 영등포구 도림로125길 16 1층」과 액세서리 진열 사진, 계정 태그 mistygreen_official",
+   "reason": "문래 코스 둘째 칸으로 소개한 액세서리 가게다. 캡션은 미스터그린이지만 사진 칸과 계정 태그가 미스티그린이고, 카카오 미스티그린(1042621405)의 도로명이 칸 주소와 같으며 영업 중(status Y)이다."
+  },
+  {
+   "shortcode": "DR1RCHxkVrw",
+   "media_id": 18845,
+   "order": 18,
+   "name_in_post": "ATH B. EXIT6 general store(사진 칸 표기 PATH B. EXIT6 general store)",
+   "place": {
+    "kakao_place_id": "1160853820",
+    "name": "패스비 엑시트6 제너럴스토어",
+    "address": "서울 용산구 한강로1가 286",
+    "road_address": "서울 용산구 한강대로 179",
+    "latitude": 37.5349006394688,
+    "longitude": 126.972845847763,
+    "category": "가정,생활 > 생활용품점 > 인테리어장식판매",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1160853820",
+     "menus": null
+    }
+   },
+   "seen": "캡션 「📍삼각지 무우키 - ATH B. EXIT6 general store」, slide_05.jpg 삼각지 칸 「PATH B. EXIT6 general store 용산구 한강대로 179 2층」과 매장 사진",
+   "reason": "삼각지 코스 둘째 칸으로 소개한 소품샵이다(캡션은 앞 글자 P 가 빠진 표기). 카카오에 같은 주소(한강대로 179 2층)의 같은 가게 기록이 셋(패스비 엑시트6 제너럴스토어 1160853820, PATH.B EXIT6 General store 414917152, 액시트6 488013814) 있고 모두 영업 상태 Y 인데, 1160853820 이 운영에 이미 있는 장소(17692, place_info_20261109)라 그것을 골랐다. 네이버도 같은 주소를 PATH B. EXIT6 general store 로 적는다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DR1RCHxkVrw",
+   "media_id": 18845,
+   "list_total": 20,
+   "list": [
+    {
+     "position": 1,
+     "name": "뮤통",
+     "link_id": 42575,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "오토마티코",
+     "link_id": 42576,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "에무시네마",
+     "link_id": 42577,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "캥거루",
+     "link_id": 42578,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "불필요상점",
+     "link_id": 42579,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "세몰리나클럽",
+     "link_id": 42580,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "어글라스오브",
+     "link_id": 42581,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "언프레임",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "연결을 빼는 칸"
+    },
+    {
+     "position": 9,
+     "name": "텀 커피하우스",
+     "link_id": 42583,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "오프아우어",
+     "link_id": 42584,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "아우룸",
+     "link_id": 42585,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "푼크룸",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "787987266"
+    },
+    {
+     "position": 13,
+     "name": "킷사고구마",
+     "link_id": 42586,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "미스터그린",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1042621405"
+    },
+    {
+     "position": 15,
+     "name": "솔트앤페퍼",
+     "link_id": 42587,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "다이어메이커",
+     "link_id": 42588,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "무우키",
+     "link_id": 42589,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "ATH B. EXIT6 general store",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1160853820"
+    },
+    {
+     "position": 19,
+     "name": "이피피룸",
+     "link_id": 42590,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "컴피 삼각지",
+     "link_id": 42591,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgUn35gzA-z",
+   "media_id": 18844,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "맥도날드 트리플 시즈닝(맥쉐이커 후라이)",
+     "link_id": 42571,
+     "add_kakao_id": null,
+     "note": "지점 단서 없음, 같은 도시 매장이라 그대로 둠(영상 매장은 맥드라이브 DT 건물)"
+    },
+    {
+     "position": 2,
+     "name": "카페인중독 초코설기와플",
+     "link_id": 42572,
+     "add_kakao_id": null,
+     "note": "신림본점을 방학점(41343609)으로 바꿈"
+    },
+    {
+     "position": 3,
+     "name": "메가커피 오뎅탕",
+     "link_id": 42573,
+     "add_kakao_id": null,
+     "note": "뺌, 홈플러스 메가푸드마켓 금천점이 붙었고 메가MGC커피 직영점은 매장 단서가 없어 못 찾음"
+    },
+    {
+     "position": 4,
+     "name": "우지커피 티라미수 초코라떼",
+     "link_id": 42574,
+     "add_kakao_id": null,
+     "note": "뺌, 우지커피 본사(기업)가 붙었고 매장 단서가 없어 못 찾음"
+    },
+    {
+     "position": 5,
+     "name": "연세우유 씨앗호떡맛 생크림빵",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "포장 빵 상품만 나오고 산 매장은 영상에 나오지 않아 붙일 장소가 없음"
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}

@@ -1,33 +1,33 @@
 {
- "snapshotUtc": "2026-11-30 07:20:54.880061",
- "lastShareUtc": "2026-11-30 07:20:47.406767",
- "maxMediaPlacesId": 42279,
+ "snapshotUtc": "2026-11-30 22:08:08.217090",
+ "lastShareUtc": "2026-11-30 21:37:35.126530",
+ "maxMediaPlacesId": 42595,
  "placesByProvider": {
-  "KAKAO": 15220,
-  "GOOGLE": 854
+  "KAKAO": 15317,
+  "GOOGLE": 858
  },
- "lastExtractedMediaUtc": "2026-11-30 07:20:47.405773",
- "extractedSucceededMedia": 2080,
- "previousMaxMediaPlacesId": 41927,
+ "lastExtractedMediaUtc": "2026-11-30 21:37:35.115293",
+ "extractedSucceededMedia": 2102,
+ "previousMaxMediaPlacesId": 42279,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "정콩 2026-11-30-2(배치 작업)",
+ "auditedBy": "정콩 2026-12-01(배치 작업)",
  "counts": {
-  "links": 349,
-  "same": 338,
-  "wrong": 11,
-  "same_by_code": 109,
-  "same_by_sonnet": 34,
-  "same_by_opus": 195,
-  "wrong_with_correct": 8,
+  "links": 57,
+  "same": 53,
+  "wrong": 4,
+  "same_by_code": 18,
+  "same_by_sonnet": 19,
+  "same_by_opus": 15,
+  "wrong_with_correct": 1,
   "wrong_already_linked": 0,
   "wrong_google_correct": 0,
   "prev_audit_items": 0,
   "wrong_no_correct": 3,
-  "wrong_google": 1,
+  "wrong_google": 0,
   "overseas_only": 0,
-  "adds": 62,
-  "adds_found": 58,
-  "adds_not_found": 4
+  "adds": 4,
+  "adds_found": 3,
+  "adds_not_found": 1
  },
  "history": [
   {
@@ -636,6 +636,38 @@
     "adds": 0,
     "adds_found": 0,
     "adds_not_found": 0
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-30 07:20:54.880061",
+   "lastShareUtc": "2026-11-30 07:20:47.406767",
+   "maxMediaPlacesId": 42279,
+   "placesByProvider": {
+    "KAKAO": 15220,
+    "GOOGLE": 854
+   },
+   "lastExtractedMediaUtc": "2026-11-30 07:20:47.405773",
+   "extractedSucceededMedia": 2080,
+   "previousMaxMediaPlacesId": 41927,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "정콩 2026-11-30-2(배치 작업)",
+   "counts": {
+    "links": 349,
+    "same": 338,
+    "wrong": 11,
+    "same_by_code": 109,
+    "same_by_sonnet": 34,
+    "same_by_opus": 195,
+    "wrong_with_correct": 8,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 3,
+    "wrong_google": 1,
+    "overseas_only": 0,
+    "adds": 62,
+    "adds_found": 58,
+    "adds_not_found": 4
    }
   }
  ]

@@ -2144,6 +2144,51 @@
    "note": "구글 지도 이름은 唐揚げ食堂ごいち(ごいち)이고, 주소가 0秒レモンサワーときわ亭 안입니다.",
    "address_place": false,
    "thumbnail_file": "media/DgTppEeS6JW/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJu2Rb2oyOA2ARex9EQw0KCEM",
+   "name": "鉢ノ葦葉",
+   "local_name": "鉢ノ葦葉",
+   "country_code": "JP",
+   "address": "1-12 Shirokitacho, Yokkaichi, Mie 510-0823 일본",
+   "latitude": 34.9653262,
+   "longitude": 136.6119055,
+   "category": "음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-12-01 seed-data 확인)",
+   "note": "구글 지도 표시 이름은 Hachinoashiha, 부제가 鉢ノ葦葉이고 분류는 일본라면 전문식당이다.",
+   "address_place": false,
+   "thumbnail_file": "media/Df4oae3Gdk9/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJGyMr0hvnAGAROuhYj3J4vGY",
+   "name": "鶏soba座銀 にぼし店",
+   "local_name": "鶏soba座銀 にぼし店",
+   "country_code": "JP",
+   "address": "3 Chome-9-6 Minamisenba, Chuo Ward, Osaka, 542-0081 일본",
+   "latitude": 34.6776623,
+   "longitude": 135.5011218,
+   "category": "음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-12-01 seed-data 확인)",
+   "note": "구글 지도 한국어 이름은 토리소바 자긴 니보시점이다. 오사카 후보는 본점(江戸堀 1-19-2), にぼし店(南船場 3-9-6), Zagin Suminoe(緑木 1-1-12) 세 곳이었다.",
+   "address_place": false,
+   "thumbnail_file": "media/DgXTeGNyFS3/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJK2DTSgDnAGARjn9LXJTGIlY",
+   "name": "POLPO INX",
+   "local_name": "POLPO INX",
+   "country_code": "JP",
+   "address": "4 Chome-10-15 Minamisenba, Chuo Ward, Osaka, 542-0081 일본",
+   "latitude": 34.6768414,
+   "longitude": 135.4981917,
+   "category": "음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-12-01 seed-data 확인)",
+   "note": "분류는 이탈리아 음식점이고, 화면의 영업 시작 시각(오후 6:00)이 캡션의 18:00 와 같다.",
+   "address_place": false,
+   "thumbnail_file": "media/DgFPUUugsvY/cover.jpg"
   }
  ],
  "seed_user_id": null,
@@ -78041,6 +78086,978 @@
      "price": 6000
     }
    ]
+  },
+  {
+   "kakao_place_id": "1968574408",
+   "name": "토터스",
+   "category": "음식점 > 카페",
+   "road_address": "서울 용산구 신흥로 81",
+   "address": "서울 용산구 용산동2가 18-3",
+   "latitude": 37.54532300567259,
+   "longitude": 126.98607929650342,
+   "telephone": "070-5220-2346",
+   "source_address": "서울 용산구 신흥로 81 1층",
+   "thumbnail_file": "media/Ddsfem1Cbqm/slide_00.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "21:20"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "21:20"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "21:20"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "21:20"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "21:20"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "21:20"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "21:20"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "두바이 초코 모찌 수플레",
+     "price": 21000
+    },
+    {
+     "name": "딸기 모찌 수플레",
+     "price": 18000
+    },
+    {
+     "name": "말차 티라미수 모찌 수플레 팬케이크",
+     "price": 15000
+    },
+    {
+     "name": "말차 수플레 팬케이크",
+     "price": 13000
+    },
+    {
+     "name": "푸플레",
+     "price": 11000
+    },
+    {
+     "name": "커스터드 푸딩",
+     "price": 6000
+    },
+    {
+     "name": "에스프레소",
+     "price": 4000
+    },
+    {
+     "name": "아메리카노",
+     "price": 5000
+    },
+    {
+     "name": "바닐라 라떼",
+     "price": 6000
+    },
+    {
+     "name": "라떼",
+     "price": 5500
+    },
+    {
+     "name": "아인슈페너",
+     "price": 6500
+    },
+    {
+     "name": "딸기크림라떼",
+     "price": 7000
+    },
+    {
+     "name": "초코라떼",
+     "price": 6500
+    },
+    {
+     "name": "밀크티",
+     "price": 7000
+    },
+    {
+     "name": "거봉녹차",
+     "price": 6000
+    },
+    {
+     "name": "체리홍차",
+     "price": 6000
+    },
+    {
+     "name": "티라미수 모찌 수플레 팬케이크",
+     "price": 15000
+    },
+    {
+     "name": "자색 고구마 모찌 수플레",
+     "price": 16000
+    },
+    {
+     "name": "플랫화이트",
+     "price": 5500
+    },
+    {
+     "name": "필터 커피",
+     "price": null
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1364425160",
+   "name": "타자기",
+   "category": "음식점 > 카페",
+   "road_address": "서울 용산구 신흥로 97-5",
+   "address": "서울 용산구 용산동2가 1-508",
+   "latitude": 37.5452318575497,
+   "longitude": 126.984882102732,
+   "telephone": "010-4445-8918",
+   "source_address": "서울 용산구 신흥로 97-5 내제 2층호",
+   "thumbnail_file": "media/Ddsfem1Cbqm/slide_00.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "13:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "초코타자기",
+     "price": 7000
+    },
+    {
+     "name": "바나나브레드",
+     "price": 7000
+    },
+    {
+     "name": "초코정복",
+     "price": 7000
+    },
+    {
+     "name": "아메리카노",
+     "price": 5500
+    },
+    {
+     "name": "카페라떼",
+     "price": 6000
+    },
+    {
+     "name": "팬지에이드",
+     "price": 7500
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1198490198",
+   "name": "어글라스오브",
+   "category": "음식점 > 술집 > 와인바",
+   "road_address": "서울 용산구 신흥로11길 63",
+   "address": "서울 용산구 용산동2가 19-1",
+   "latitude": 37.545183287590255,
+   "longitude": 126.98555313852923,
+   "telephone": "010-2645-0244",
+   "source_address": "서울 용산구 신흥로11길 63 1층 101호",
+   "thumbnail_file": "media/Ddsfem1Cbqm/slide_00.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "머그 솔트 티라미수",
+     "price": 8500
+    },
+    {
+     "name": "화이트 뱅쇼",
+     "price": 8000
+    },
+    {
+     "name": "바닐라•벌집꿀•그래놀라•위스키",
+     "price": 12000
+    },
+    {
+     "name": "라즈베리젤라또•화이트포트와인",
+     "price": 11000
+    },
+    {
+     "name": "글라스와인 (레드/화이트/모스카토/논알콜/포트)",
+     "price": null
+    },
+    {
+     "name": "보틀와인 (레드/화이트/모스카토)",
+     "price": null
+    },
+    {
+     "name": "바닐라•올리브유•소금•후추",
+     "price": 6500
+    },
+    {
+     "name": "바닐라•벌집꿀•그래놀라",
+     "price": 8000
+    },
+    {
+     "name": "바닐라•팝콘•카라멜•소금",
+     "price": 7500
+    },
+    {
+     "name": "미니바게트•카이막•벌집꿀",
+     "price": 9000
+    },
+    {
+     "name": "미니바게트•올리브오일•소금•후추",
+     "price": 5000
+    },
+    {
+     "name": "아메리카노",
+     "price": 5500
+    },
+    {
+     "name": "라떼",
+     "price": 6000
+    },
+    {
+     "name": "라즈베리 라떼",
+     "price": 7000
+    },
+    {
+     "name": "아이스크림 라떼",
+     "price": 8000
+    },
+    {
+     "name": "와인 에이드",
+     "price": 7000
+    },
+    {
+     "name": "듀어스 위스키 하이볼",
+     "price": 10000
+    },
+    {
+     "name": "바닐라•벌집꿀•그래놀라•콜드브루",
+     "price": 10000
+    },
+    {
+     "name": "말차젤라또•말돈소금",
+     "price": 7500
+    },
+    {
+     "name": "라즈베리젤라또•베리콩포트",
+     "price": 7500
+    },
+    {
+     "name": "에스프레소",
+     "price": 5500
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "469724609",
+   "name": "쉘터 해방촌",
+   "category": "음식점 > 카페",
+   "road_address": "서울 용산구 신흥로11길 49-12",
+   "address": "서울 용산구 용산동2가 19-11",
+   "latitude": 37.5446516920896,
+   "longitude": 126.985504583588,
+   "telephone": "0503-7151-8980",
+   "source_address": "서울 용산구 신흥로11길 49-12 3층",
+   "thumbnail_file": "media/Ddsfem1Cbqm/slide_00.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "13:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "13:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "13:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "13:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "13:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "13:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "13:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "겉바속쬰 수제쿠키",
+     "price": null
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "2087065941",
+   "name": "홍",
+   "category": "음식점 > 퓨전요리 > 퓨전중식",
+   "road_address": "서울 용산구 신흥로 95-17",
+   "address": "서울 용산구 용산동2가 1-488",
+   "latitude": 37.54511563689481,
+   "longitude": 126.98494662611176,
+   "telephone": "02-3789-4165",
+   "source_address": "서울 용산구 신흥로 95-17",
+   "thumbnail_file": "media/Ddsfem1Cbqm/slide_00.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "13:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "13:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "13:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "13:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "13:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "14:00"
+      },
+      {
+       "opensAt": "17:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "14:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:30"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "몽골리안 비프",
+     "price": 19000
+    },
+    {
+     "name": "스파이시 새우",
+     "price": 22000
+    },
+    {
+     "name": "사천가지",
+     "price": 17000
+    },
+    {
+     "name": "챠이니즈 그린",
+     "price": 15000
+    },
+    {
+     "name": "칠리새우",
+     "price": 22000
+    },
+    {
+     "name": "크림새우",
+     "price": 14000
+    },
+    {
+     "name": "상하이완탕롤",
+     "price": 10000
+    },
+    {
+     "name": "레몬치킨",
+     "price": 16000
+    },
+    {
+     "name": "볶음밥",
+     "price": 13000
+    },
+    {
+     "name": "새우 차우펀",
+     "price": 17000
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "573302645",
+   "name": "데니스모아",
+   "category": "음식점 > 양식",
+   "road_address": "서울 용산구 소월로20길 72",
+   "address": "서울 용산구 용산동2가 5-1128",
+   "latitude": 37.5436631141633,
+   "longitude": 126.984093725385,
+   "telephone": null,
+   "source_address": "서울 용산구 소월로20길 72 1층",
+   "thumbnail_file": "media/Ddsfem1Cbqm/slide_00.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "22:30"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "쉬림프골드피자(대)",
+     "price": 34900
+    },
+    {
+     "name": "포테이토골드피자(중)",
+     "price": 28500
+    },
+    {
+     "name": "치즈오븐스파게티",
+     "price": 14900
+    },
+    {
+     "name": "리치피자(대)",
+     "price": 31900
+    },
+    {
+     "name": "리치피자(중)",
+     "price": 27500
+    },
+    {
+     "name": "리치피자(소)",
+     "price": 14900
+    },
+    {
+     "name": "쉬림프골드피자(중)",
+     "price": 28500
+    },
+    {
+     "name": "쉬림프골드피자(소)",
+     "price": 15900
+    },
+    {
+     "name": "연어&로메인크림치즈피자",
+     "price": 21900
+    },
+    {
+     "name": "포테이토골드피자(대)",
+     "price": 34900
+    },
+    {
+     "name": "포테이토골드피자(소)",
+     "price": 15900
+    },
+    {
+     "name": "치즈크러스트피자(대)",
+     "price": 29900
+    },
+    {
+     "name": "치즈크러스트피자(중)",
+     "price": 24500
+    },
+    {
+     "name": "치즈크러스트피자(소)",
+     "price": 12900
+    },
+    {
+     "name": "라클레트스위티퐁듀치즈피자",
+     "price": 22900
+    },
+    {
+     "name": "프랑스가정식감자그리탕도피누아",
+     "price": 14900
+    },
+    {
+     "name": "홀 토마토 뇨끼 크라탕",
+     "price": 14900
+    },
+    {
+     "name": "크림파스타",
+     "price": 14900
+    },
+    {
+     "name": "크림치즈오븐스파게티",
+     "price": 15900
+    },
+    {
+     "name": "빠네크림파스타",
+     "price": 18900
+    },
+    {
+     "name": "리코타치즈샐러드",
+     "price": 14900
+    },
+    {
+     "name": "돈까스샐러드",
+     "price": 15900
+    },
+    {
+     "name": "생선까스",
+     "price": 13900
+    },
+    {
+     "name": "미트스파게티",
+     "price": 11900
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1429121422",
+   "name": "해방촌닭",
+   "category": "음식점 > 치킨",
+   "road_address": "서울 용산구 신흥로 97-5",
+   "address": "서울 용산구 용산동2가 1-508",
+   "latitude": 37.54521744806464,
+   "longitude": 126.9849330266929,
+   "telephone": "02-6396-2020",
+   "source_address": "서울 용산구 신흥로 97-5 신흥시장 1층",
+   "thumbnail_file": "media/Ddsfem1Cbqm/slide_00.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "13:00",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "13:00",
+       "closesAt": "23:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "한방통닭",
+     "price": 21000
+    },
+    {
+     "name": "마늘한방통닭",
+     "price": 25000
+    },
+    {
+     "name": "한방보양 세트",
+     "price": 37000
+    },
+    {
+     "name": "한방들기름 세트",
+     "price": 38000
+    },
+    {
+     "name": "한방실비골뱅이 세트",
+     "price": 40000
+    },
+    {
+     "name": "치킨러버 세트",
+     "price": 41000
+    },
+    {
+     "name": "마늘한방보양 세트",
+     "price": 41000
+    },
+    {
+     "name": "마늘한방들기름 세트",
+     "price": 42000
+    },
+    {
+     "name": "마늘한방실비골뱅이 세트",
+     "price": 44000
+    },
+    {
+     "name": "갈릭치킨러버 세트",
+     "price": 45000
+    },
+    {
+     "name": "양념한방통닭",
+     "price": 25000
+    },
+    {
+     "name": "중화한방통닭",
+     "price": 27000
+    },
+    {
+     "name": "닭죽한방통닭",
+     "price": 27000
+    },
+    {
+     "name": "들기름막국수",
+     "price": 10000
+    },
+    {
+     "name": "실비골뱅이막국수",
+     "price": 12000
+    },
+    {
+     "name": "치킨보울",
+     "price": 13000
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "8031797",
+   "name": "응봉근린공원",
+   "category": "여행 > 공원 > 도시근린공원",
+   "road_address": null,
+   "address": "서울 중구 신당동 843-2",
+   "latitude": 37.55782848991259,
+   "longitude": 127.01677622074007,
+   "telephone": null,
+   "source_address": null,
+   "thumbnail_file": "media/De6qQFhu48o/cover.jpg",
+   "opening_hours": null,
+   "menus": null
   }
  ],
  "reels": [
@@ -81414,6 +82431,100 @@
    "rds_media_id": 18813,
    "group": "B_spring",
    "round": "2026-11-30-2"
+  },
+  {
+   "shortcode": "Df4oae3Gdk9",
+   "canonical_url": "https://www.instagram.com/p/Df4oae3Gdk9/",
+   "author_username": "tetsuro_ramen",
+   "description": ".\n鉢ノ葦葉さん♪\n.\n今日は、らー麺を煮干しで🙋‍♂️\n追加でわんたん（2個）をトッピング♪\n.\n鉢ノ葦葉さんのためだけにでも\n東海地区まで遠征に来る価値のあるお店~٩( ᐛ )و\n.\nいつも安定して\nそんな美味しいらー麺をいただくことが出来るんだけど\n今日のらー麺はいままでの鉢ノ葦葉さん至上\nNo.1に好みな仕上がりだった︎⤴︎︎⤴︎\n。\n自家製麺のしなやかさ、香り・旨味\nスープをクチに含んだ際の心地良い余韻の長さ\nわんたんの餡やそれぞれのチャーシューの美味しさ\n.\nもうすべてが\nいままでの味わいの何段階も上を行く感じで\n朝からめちゃくちゃ幸せ︎⤴︎︎⤴︎\n.\n鉢ノ葦葉さん\n三重県四日市市にある\nめちゃくちゃ美味しいらー麺を\nいただくことの出来る大人気のお店だYO~😜🤟✨\n.\n#鉢ノ葦葉\n#らー麺\n#らー麺煮干し\n#わんたん\n#2026年417杯目",
+   "thumbnail_file": "media/Df4oae3Gdk9/slide_00.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJu2Rb2oyOA2ARex9EQw0KCEM"
+   ],
+   "taken_at": 1795009111,
+   "media_type": 8,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 18826,
+   "group": "B_spring",
+   "round": "2026-12-01"
+  },
+  {
+   "shortcode": "Ddsfem1Cbqm",
+   "canonical_url": "https://www.instagram.com/p/Ddsfem1Cbqm/",
+   "author_username": "readyitmag",
+   "description": "l 나랑 가면 좋아할거야, 해방촌 데이트 스팟 7 l \n\n선선한 날씨에는 해방촌처럼\n분위기 좋은 곳에서 데이트하기 좋잖아요 👀\n\n저장해두고 데이트할 때 참고하기 좋은\n해방촌 데이트 스팟 7곳 가져왔습니다 :)\n\n썸이나 연인이랑 한 번씩 방문해서\n좋은 추억 만들어가세요 !\n\n🔻@readyitmag 팔로우하시고 최신 트렌드 소식 받아보세요🍀",
+   "thumbnail_file": "media/Ddsfem1Cbqm/slide_00.jpg",
+   "kakao_place_ids": [
+    "1968574408",
+    "1364425160",
+    "1198490198",
+    "469724609",
+    "2087065941",
+    "573302645",
+    "1429121422"
+   ],
+   "taken_at": 1790306806,
+   "media_type": 8,
+   "app_failure_reason": "PROCESSING_FAILED",
+   "unresolved_places": [],
+   "rds_media_id": 18831,
+   "group": "B_spring",
+   "round": "2026-12-01"
+  },
+  {
+   "shortcode": "De6qQFhu48o",
+   "canonical_url": "https://www.instagram.com/reel/De6qQFhu48o/",
+   "author_username": "friendlyhoon",
+   "description": "지금 여기에 있다고 상상해 보세요 🥹\n\n인왕산 안산 북악산 남산이 한 눈에 \n펼쳐지고 그 위에 노을지니 그림이 \n따로 없네요.. 남산타워도 \n이렇게 가까이서 볼 수 있더라구요. \n\n요즘 노을이 너무 예뻐서 울어버리니\n인구건조증이 치유되는 거 같아요🤣",
+   "thumbnail_file": "media/De6qQFhu48o/cover.jpg",
+   "kakao_place_ids": [
+    "8031797"
+   ],
+   "taken_at": 1792930191,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_EXTRACTED",
+   "unresolved_places": [],
+   "rds_media_id": 18832,
+   "group": "B_spring",
+   "round": "2026-12-01"
+  },
+  {
+   "shortcode": "DgXTeGNyFS3",
+   "canonical_url": "https://www.instagram.com/reel/DgXTeGNyFS3/",
+   "author_username": "adramen__",
+   "description": "〓每天吃點好吃的〓⁣⠀\n今天來分享大阪排隊名店，雞soba 座銀😍\n❤️喜好度：★★★★★\n⁣⠀\n▷ 雞soba（鹽味雞白湯）⠀¥1,000\n▷ 期間限定 牛骨白湯soba⠀¥1,200\n⁣⠀\n▸▸ 日本拉麵百名店，排隊排到很合理🍜\n我們到的時候前面已經有六個人在排，用券售機點餐\n招牌是每碗都會放的炸牛蒡，炸到很像洋芋片，脆脆的超涮嘴！\n兩碗湯頭都有做泡系，連麵條都不一樣，粗度跟捲度各有搭配\n\n鹽味雞白湯配的是細軟麵，還附一塊雞胸肉\n湯頭很濃郁，帶一點點奶香，喝到最後也不會覺得油膩\n\n限定的牛骨白湯是寬扁麵，肉味超濃，像是拿牛肉本身熬出來的高湯\n裡面還加了粉紅胡椒、類似花椒的辛香料，有種往上揚的香氣\n\n第一次發現牛肉這麼搭粉紅胡椒，完全打中我們的好球帶，限定期間真的一定要點！\n⁣",
+   "thumbnail_file": "media/DgXTeGNyFS3/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJGyMr0hvnAGAROuhYj3J4vGY"
+   ],
+   "taken_at": 1796038377,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 18846,
+   "group": "B_spring",
+   "round": "2026-12-01"
+  },
+  {
+   "shortcode": "DgFPUUugsvY",
+   "canonical_url": "https://www.instagram.com/reel/DgFPUUugsvY/",
+   "author_username": "uchinosakaba",
+   "description": "地中海料理が楽しめるおしゃれビストロ\n\nおすすめは断然カウンター席。\n目の前で食材が焼き上がっていくライブ感と、\n香りまで楽しめる特等席✨\n今の季節はテラス席もぴったり🍷\n\n飲める濃厚アヒージョは残ったオイルで\n〆オムレツ、、これが最高に美味しい！\n\nじっくり炭焼きされたメインも必食〜😍\n魚介を使ったパスタも種類豊富で最後まで大満足すぎた🧡\n\n《 POLPO INX 》📍心斎橋\n\n🚃アクセス\n・「心斎橋」駅 徒歩5分\n\n🏡住所\n・大阪市中央区南船場4-10-15 マルカビル 1F\n\n🕒営業時間\n・18:00~0:00",
+   "thumbnail_file": "media/DgFPUUugsvY/cover.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJK2DTSgDnAGARjn9LXJTGIlY"
+   ],
+   "taken_at": 1795432206,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 18848,
+   "group": "B_spring",
+   "round": "2026-12-01"
   }
  ]
 }

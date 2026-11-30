@@ -1,0 +1,86 @@
+[
+ {
+  "code": "Df4oae3Gdk9",
+  "media_id": 18826,
+  "round": "2026-12-01",
+  "decision": "attach",
+  "reason": "일본 미에현 욧카이치시 라멘 가게 鉢ノ葦葉 한 곳을 소개한 글이다. 해외 장소라 구글 지도에서 찾아 Google 장소로 붙인다(2026-11-19 해외 장소 기준).",
+  "places": [
+   {
+    "order": 0,
+    "name_in_post": "鉢ノ葦葉",
+    "google_place_id": "ChIJu2Rb2oyOA2ARex9EQw0KCEM",
+    "name": "鉢ノ葦葉",
+    "local_name": "鉢ノ葦葉",
+    "country_code": "JP",
+    "address": "1-12 Shirokitacho, Yokkaichi, Mie 510-0823 일본",
+    "latitude": 34.9653262,
+    "longitude": 136.6119055,
+    "category": "음식점",
+    "existing_place_id": null,
+    "address_place": false,
+    "source": "구글 지도 장소 화면(2026-12-01 seed-data 확인)",
+    "note": "구글 지도 표시 이름은 Hachinoashiha, 부제가 鉢ノ葦葉이고 분류는 일본라면 전문식당이다.",
+    "google_name": "鉢ノ葦葉",
+    "evidence": "캡션 「鉢ノ葦葉さん♪」, 「今日は、らー麺を煮干しで」, 「追加でわんたん（2個）をトッピング♪」, 「鉢ノ葦葉さん 三重県四日市市にある めちゃくちゃ美味しいらー麺を いただくことの出来る大人気のお店」, 해시태그 「#鉢ノ葦葉」. 위치 태그 「鉢ノ葦葉」(pk 4188454, 34.9653, 136.6118). 캡션과 사진에 주소는 없어서 address_raw 는 비우고 hint 에 캡션의 미에현 욧카이치시를 적음 slide_00.jpg: 사진 글자 「鉢ノ葦葉 らー麺」, slide_12.jpg: 주차장 표시 「P はちのあしは」, slide_13.jpg / 「鉢ノ葦葉 三重県四日市市」 검색이 욧카이치시 시로키타초의 라멘집 한 곳으로 바로 열렸고, 좌표(34.96533, 136.61191)가 게시물 위치 태그 「鉢ノ葦葉」(34.9653, 136.6118)와 같다."
+   }
+  ],
+  "skipped": []
+ },
+ {
+  "code": "DgXTeGNyFS3",
+  "media_id": 18846,
+  "round": "2026-12-01",
+  "decision": "attach",
+  "reason": "오사카 라멘 가게 鶏soba 座銀 한 곳을 소개한 글이다. 오사카의 세 지점(본점, にぼし店, Suminoe) 가운데 영상 상패의 「にぼし店」 글자와, 구글 지도 스트리트 뷰의 국화 무늬 간판과 옆 가게 「BOSSE ISM foundation」 간판이 영상 프레임과 같은 にぼし店으로 붙인다.",
+  "places": [
+   {
+    "order": 0,
+    "name_in_post": "雞soba 座銀",
+    "google_place_id": "ChIJGyMr0hvnAGAROuhYj3J4vGY",
+    "name": "鶏soba座銀 にぼし店",
+    "local_name": "鶏soba座銀 にぼし店",
+    "country_code": "JP",
+    "address": "3 Chome-9-6 Minamisenba, Chuo Ward, Osaka, 542-0081 일본",
+    "latitude": 34.6776623,
+    "longitude": 135.5011218,
+    "category": "음식점",
+    "existing_place_id": null,
+    "address_place": false,
+    "source": "구글 지도 장소 화면(2026-12-01 seed-data 확인)",
+    "note": "구글 지도 한국어 이름은 토리소바 자긴 니보시점이다. 오사카 후보는 본점(江戸堀 1-19-2), にぼし店(南船場 3-9-6), Zagin Suminoe(緑木 1-1-12) 세 곳이었다.",
+    "google_name": "鶏soba座銀 にぼし店",
+    "evidence": "캡션 「今天來分享大阪排隊名店，雞soba 座銀」, 「▷ 雞soba（鹽味雞白湯）¥1,000」, 「▷ 期間限定 牛骨白湯soba ¥1,200」, 「日本拉麵百名店」, 「用券售機點餐」. 위치 태그와 계정 태그 없음. 가게 표기는 券売機와 상패가 「鶏soba 座銀」이라 search_name 은 일본 글자 鶏로 적음 cover.jpg: 화면 글자 「雞soba 座銀 大阪必吃百名店」. f03.jpg: 가게 앞 줄과 券売機, 화면 글자 「雞soba 座銀 日本拉麵百名店」, 위쪽 유리 간판 무늬 글자 「鶏soba 座銀 に…」(뒤가 잘림, w_01/crop / にぼし店 스트리트 뷰(2024년 5월)에 영상 f03.jpg 와 같은 국화 무늬 「座銀 にぼし店」 간판, 바로 옆 「*BOSSE ISM foundation」 간판(영상의 「BOS… M founda…」), 검은 기둥과 줄 세우기 기둥이 보이고, f04.jpg 상패도 「鶏soba 座銀 にぼし店」이라 같은 매장이 분명하다."
+   }
+  ],
+  "skipped": []
+ },
+ {
+  "code": "DgFPUUugsvY",
+  "media_id": 18848,
+  "round": "2026-12-01",
+  "decision": "attach",
+  "reason": "오사카 신사이바시 지중해 비스트로 POLPO INX 한 곳을 소개한 글이다. 캡션 주소(南船場4-10-15)와 같은 구글 지도 장소로 붙인다.",
+  "places": [
+   {
+    "order": 0,
+    "name_in_post": "POLPO INX",
+    "google_place_id": "ChIJK2DTSgDnAGARjn9LXJTGIlY",
+    "name": "POLPO INX",
+    "local_name": "POLPO INX",
+    "country_code": "JP",
+    "address": "4 Chome-10-15 Minamisenba, Chuo Ward, Osaka, 542-0081 일본",
+    "latitude": 34.6768414,
+    "longitude": 135.4981917,
+    "category": "음식점",
+    "existing_place_id": null,
+    "address_place": false,
+    "source": "구글 지도 장소 화면(2026-12-01 seed-data 확인)",
+    "note": "분류는 이탈리아 음식점이고, 화면의 영업 시작 시각(오후 6:00)이 캡션의 18:00 와 같다.",
+    "google_name": "POLPO INX",
+    "evidence": "캡션 「地中海料理が楽しめるおしゃれビストロ」, 「《 POLPO INX 》📍心斎橋」, 「「心斎橋」駅 徒歩5分」, 「🏡住所 ・大阪市中央区南船場4-10-15 マルカビル 1F」, 「🕒営業時間 ・18:00~0:00」. 위치 태그와 계정 태그 없음. 영업시간은 요일과 정기 휴무가 없어 opening_hours 는 null, 원문 시각을 opening_hours_text 에 남김 cover.jpg ~ f09.jpg: 화면 자막 「大阪 味も雰囲気も大優勝…」, 「連日予約で満席の…」, 「ボリューム満点前菜盛りから…」, 「濃厚なアヒージョが酒アテだし…」,  / 「POLPO INX 大阪市中央区南船場4-10-15」 검색이 같은 이름의 한 곳으로 바로 열렸고, 주소 미나미센바 4-10-15 가 캡션 주소와 같다."
+   }
+  ],
+  "skipped": []
+ }
+]

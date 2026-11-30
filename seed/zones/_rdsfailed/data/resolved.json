@@ -78881,5 +78881,749 @@
     }
    ]
   }
+ ],
+ "Df4oae3Gdk9": [
+  {
+   "order": 0,
+   "name_as_written": "鉢ノ葦葉",
+   "search_name": "鉢ノ葦葉",
+   "address_raw": null,
+   "hint": "일본 미에현 욧카이치시",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "욧카이치시"
+   ],
+   "region_soft": [
+    "일본",
+    "미에현"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "Ddsfem1Cbqm": [
+  {
+   "order": 0,
+   "name_as_written": "토터스",
+   "search_name": "토터스",
+   "address_raw": "서울 용산구 신흥로 81 1층",
+   "hint": "서울 용산구 해방촌",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5453101194292,
+     "lng": 126.986062777827
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "용산구"
+   ],
+   "region_soft": [
+    "신흥로",
+    "해방촌"
+   ],
+   "picked": {
+    "kakao_place_id": "1968574408",
+    "name": "토터스",
+    "category": "음식점 > 카페",
+    "road_address": "서울 용산구 신흥로 81",
+    "address": "서울 용산구 용산동2가 18-3",
+    "latitude": 37.54532300567259,
+    "longitude": 126.98607929650342,
+    "telephone": "070-5220-2346",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 2
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1968574408",
+     "name": "토터스",
+     "category": "음식점 > 카페",
+     "road_address": "서울 용산구 신흥로 81",
+     "address": "서울 용산구 용산동2가 18-3",
+     "latitude": 37.54532300567259,
+     "longitude": 126.98607929650342,
+     "telephone": "070-5220-2346",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 2
+     }
+    },
+    {
+     "kakao_place_id": "342671738",
+     "name": "그레이토터스",
+     "category": "서비스,산업 > 인터넷,IT",
+     "road_address": "서울 서초구 강남대로 479",
+     "address": "서울 서초구 반포동 748-2",
+     "latitude": 37.5051718853279,
+     "longitude": 127.023707481493,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5562
+     }
+    },
+    {
+     "kakao_place_id": "1941997229",
+     "name": "더토터스763",
+     "category": "가정,생활 > 상가,아케이드",
+     "road_address": "서울 마포구 성산로6길 29",
+     "address": "서울 마포구 성산동 76-3",
+     "latitude": 37.5635398732548,
+     "longitude": 126.910843712461,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 6934
+     }
+    },
+    {
+     "kakao_place_id": "293470024",
+     "name": "토터스임베디드",
+     "category": "서비스,산업 > 인터넷,IT > 소프트웨어",
+     "road_address": "경기 안양시 동안구 안양판교로 20",
+     "address": "경기 안양시 동안구 관양동 1505-29",
+     "latitude": 37.4002438172451,
+     "longitude": 126.978058105077,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 16146
+     }
+    },
+    {
+     "kakao_place_id": "55250878",
+     "name": "토터스",
+     "category": "교통,수송 > 오토바이",
+     "road_address": "세종특별자치시 연서면 와룡로 304",
+     "address": "세종특별자치시 연서면 신대리 256-3",
+     "latitude": 36.5822401217101,
+     "longitude": 127.251397965178,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 109646
+     }
+    },
+    {
+     "kakao_place_id": "1922594934",
+     "name": "토터스",
+     "category": "서비스,산업 > 전문대행",
+     "road_address": "전남광주통합특별시 광산구 비아중앙로 45",
+     "address": "전남광주통합특별시 광산구 비아동 77-1",
+     "latitude": 35.2229014937864,
+     "longitude": 126.82494172733,
+     "telephone": "070-4151-3111",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 258642
+     }
+    }
+   ]
+  },
+  {
+   "order": 1,
+   "name_as_written": "카페 타자기",
+   "search_name": "카페 타자기",
+   "address_raw": "서울 용산구 신흥로 97-5 내제 2층호",
+   "hint": "서울 용산구 해방촌",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5452279832902,
+     "lng": 126.984882442988
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "용산구"
+   ],
+   "region_soft": [
+    "신흥로",
+    "내제",
+    "해방촌"
+   ],
+   "picked": {
+    "kakao_place_id": "1364425160",
+    "name": "타자기",
+    "category": "음식점 > 카페",
+    "road_address": "서울 용산구 신흥로 97-5",
+    "address": "서울 용산구 용산동2가 1-508",
+    "latitude": 37.5452318575497,
+    "longitude": 126.984882102732,
+    "telephone": "010-4445-8918",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1364425160",
+     "name": "타자기",
+     "category": "음식점 > 카페",
+     "road_address": "서울 용산구 신흥로 97-5",
+     "address": "서울 용산구 용산동2가 1-508",
+     "latitude": 37.5452318575497,
+     "longitude": 126.984882102732,
+     "telephone": "010-4445-8918",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_as_written": "어글라스오브",
+   "search_name": "어글라스오브",
+   "address_raw": "서울 용산구 신흥로11길 63 1층 101호",
+   "hint": "서울 용산구 해방촌",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5451990522495,
+     "lng": 126.985530051283
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "용산구"
+   ],
+   "region_soft": [
+    "해방촌"
+   ],
+   "picked": {
+    "kakao_place_id": "1198490198",
+    "name": "어글라스오브",
+    "category": "음식점 > 술집 > 와인바",
+    "road_address": "서울 용산구 신흥로11길 63",
+    "address": "서울 용산구 용산동2가 19-1",
+    "latitude": 37.545183287590255,
+    "longitude": 126.98555313852923,
+    "telephone": "010-2645-0244",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 3
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1198490198",
+     "name": "어글라스오브",
+     "category": "음식점 > 술집 > 와인바",
+     "road_address": "서울 용산구 신흥로11길 63",
+     "address": "서울 용산구 용산동2가 19-1",
+     "latitude": 37.545183287590255,
+     "longitude": 126.98555313852923,
+     "telephone": "010-2645-0244",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 3
+     }
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "쉘터 해방촌",
+   "search_name": "쉘터 해방촌",
+   "address_raw": "서울 용산구 신흥로11길 49-12 3층",
+   "hint": "서울 용산구 해방촌",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5446527736156,
+     "lng": 126.985507299147
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "용산구"
+   ],
+   "region_soft": [
+    "해방촌"
+   ],
+   "picked": {
+    "kakao_place_id": "469724609",
+    "name": "쉘터 해방촌",
+    "category": "음식점 > 카페",
+    "road_address": "서울 용산구 신흥로11길 49-12",
+    "address": "서울 용산구 용산동2가 19-11",
+    "latitude": 37.5446516920896,
+    "longitude": 126.985504583588,
+    "telephone": "0503-7151-8980",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "469724609",
+     "name": "쉘터 해방촌",
+     "category": "음식점 > 카페",
+     "road_address": "서울 용산구 신흥로11길 49-12",
+     "address": "서울 용산구 용산동2가 19-11",
+     "latitude": 37.5446516920896,
+     "longitude": 126.985504583588,
+     "telephone": "0503-7151-8980",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "name_as_written": "H5NG",
+   "search_name": "H5NG",
+   "address_raw": "서울 용산구 신흥로 95-17",
+   "hint": "서울 용산구 해방촌",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5451291552055,
+     "lng": 126.984972762836
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "용산구"
+   ],
+   "region_soft": [
+    "신흥로",
+    "해방촌"
+   ],
+   "picked": {
+    "kakao_place_id": "2087065941",
+    "name": "홍",
+    "category": "음식점 > 퓨전요리 > 퓨전중식",
+    "road_address": "서울 용산구 신흥로 95-17",
+    "address": "서울 용산구 용산동2가 1-488",
+    "latitude": 37.54511563689481,
+    "longitude": 126.98494662611176,
+    "telephone": "02-3789-4165",
+    "via": "api",
+    "name_match": false,
+    "dist_m": {
+     "caption_address": 3
+    }
+   },
+   "method": "address_exact_other_name",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "2087065941",
+     "name": "홍",
+     "category": "음식점 > 퓨전요리 > 퓨전중식",
+     "road_address": "서울 용산구 신흥로 95-17",
+     "address": "서울 용산구 용산동2가 1-488",
+     "latitude": 37.54511563689481,
+     "longitude": 126.98494662611176,
+     "telephone": "02-3789-4165",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 3
+     }
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "name_as_written": "데니스모아",
+   "search_name": "데니스모아",
+   "address_raw": "서울 용산구 소월로20길 72 1층",
+   "hint": "서울 용산구 해방촌",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.543662753794,
+     "lng": 126.984093951773
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "용산구"
+   ],
+   "region_soft": [
+    "해방촌"
+   ],
+   "picked": {
+    "kakao_place_id": "573302645",
+    "name": "데니스모아",
+    "category": "음식점 > 양식",
+    "road_address": "서울 용산구 소월로20길 72",
+    "address": "서울 용산구 용산동2가 5-1128",
+    "latitude": 37.5436631141633,
+    "longitude": 126.984093725385,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "573302645",
+     "name": "데니스모아",
+     "category": "음식점 > 양식",
+     "road_address": "서울 용산구 소월로20길 72",
+     "address": "서울 용산구 용산동2가 5-1128",
+     "latitude": 37.5436631141633,
+     "longitude": 126.984093725385,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "619376710",
+     "name": "데니스모아 본점",
+     "category": "음식점 > 양식 > 피자",
+     "road_address": "전북특별자치도 군산시 대야면 대야관통로 74",
+     "address": "전북특별자치도 군산시 대야면 지경리 699-36",
+     "latitude": 35.94461524459259,
+     "longitude": 126.81360847179415,
+     "telephone": "063-451-6060",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 178454
+     }
+    }
+   ]
+  },
+  {
+   "order": 6,
+   "name_as_written": "해방촌닭",
+   "search_name": "해방촌닭",
+   "address_raw": "서울 용산구 신흥로 97-5 신흥시장 1층",
+   "hint": "서울 용산구 해방촌",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5452279832902,
+     "lng": 126.984882442988
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "용산구"
+   ],
+   "region_soft": [
+    "신흥로",
+    "해방촌"
+   ],
+   "picked": {
+    "kakao_place_id": "1429121422",
+    "name": "해방촌닭",
+    "category": "음식점 > 치킨",
+    "road_address": "서울 용산구 신흥로 97-5",
+    "address": "서울 용산구 용산동2가 1-508",
+    "latitude": 37.54521744806464,
+    "longitude": 126.9849330266929,
+    "telephone": "02-6396-2020",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 5
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1429121422",
+     "name": "해방촌닭",
+     "category": "음식점 > 치킨",
+     "road_address": "서울 용산구 신흥로 97-5",
+     "address": "서울 용산구 용산동2가 1-508",
+     "latitude": 37.54521744806464,
+     "longitude": 126.9849330266929,
+     "telephone": "02-6396-2020",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5
+     }
+    },
+    {
+     "kakao_place_id": "1767337656",
+     "name": "해방촌닭 신세계 강남점",
+     "category": "음식점 > 치킨",
+     "road_address": "서울 서초구 신반포로 176",
+     "address": "서울 서초구 반포동 19-3",
+     "latitude": 37.5050534605847,
+     "longitude": 127.004037571599,
+     "telephone": "010-8289-9244",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4776
+     }
+    },
+    {
+     "kakao_place_id": "1048316663",
+     "name": "해방촌닭 신세계청담점",
+     "category": "음식점 > 치킨",
+     "road_address": "서울 강남구 도산대로 442",
+     "address": "서울 강남구 청담동 4-1",
+     "latitude": 37.5233113425954,
+     "longitude": 127.044118670294,
+     "telephone": "010-8289-9244",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5764
+     }
+    }
+   ]
+  }
+ ],
+ "De6qQFhu48o": [
+  {
+   "order": 0,
+   "name_as_written": "응봉근린공원",
+   "search_name": "응봉근린공원",
+   "address_raw": null,
+   "hint": "서울 중구 신당동",
+   "phone": null,
+   "from": "video",
+   "confidence": "medium",
+   "anchors": [],
+   "region_strong": [
+    "서울",
+    "중구"
+   ],
+   "region_soft": [
+    "신당동"
+   ],
+   "picked": {
+    "kakao_place_id": "8031797",
+    "name": "응봉근린공원",
+    "category": "여행 > 공원 > 도시근린공원",
+    "road_address": null,
+    "address": "서울 중구 신당동 843-2",
+    "latitude": 37.55782848991259,
+    "longitude": 127.01677622074007,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1295232323",
+     "name": "응봉근린공원",
+     "category": "여행 > 공원 > 도시근린공원",
+     "road_address": null,
+     "address": "서울 성동구 금호동2가 산 9-3",
+     "latitude": 37.55268379308383,
+     "longitude": 127.0167773308609,
+     "telephone": "02-2286-6094",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "20562888",
+     "name": "응봉근린공원 주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": "서울 성동구 금호산15길 15",
+     "address": "서울 성동구 금호동2가 산 9-1",
+     "latitude": 37.5532577134815,
+     "longitude": 127.016884971061,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "8031797",
+     "name": "응봉근린공원",
+     "category": "여행 > 공원 > 도시근린공원",
+     "road_address": null,
+     "address": "서울 중구 신당동 843-2",
+     "latitude": 37.55782848991259,
+     "longitude": 127.01677622074007,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "907662207",
+     "name": "동호운수(응봉근린공원) 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "서울 성동구 금호산15길 17-1",
+     "address": "서울 성동구 금호동2가 산 9-1",
+     "latitude": 37.55327383389884,
+     "longitude": 127.01755380981625,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1682346187",
+     "name": "동호운수(응봉근린공원) 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "서울 성동구 금호산15길 17-1",
+     "address": "서울 성동구 금호동2가 산 9-1",
+     "latitude": 37.5532738338988,
+     "longitude": 127.017553809816,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "8044673",
+     "name": "응봉개나리어린이공원",
+     "category": "여행 > 공원 > 도시근린공원",
+     "road_address": null,
+     "address": "서울 성동구 응봉동 270",
+     "latitude": 37.5484901072773,
+     "longitude": 127.031993397512,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "8043078",
+     "name": "응봉산인공암벽공원",
+     "category": "여행 > 공원 > 도시근린공원",
+     "road_address": "서울 성동구 독서당로60길 13-1",
+     "address": "서울 성동구 응봉동 269-4",
+     "latitude": 37.5484075602503,
+     "longitude": 127.030694254318,
+     "telephone": "02-2286-6061",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "8535357",
+     "name": "응봉새말어린이공원",
+     "category": "여행 > 공원 > 도시근린공원",
+     "road_address": null,
+     "address": "서울 성동구 응봉동 228-23",
+     "latitude": 37.5517506172766,
+     "longitude": 127.035837968452,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "DgXTeGNyFS3": [
+  {
+   "order": 0,
+   "name_as_written": "雞soba 座銀",
+   "search_name": "鶏soba 座銀",
+   "address_raw": null,
+   "hint": "일본 오사카",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "오사카"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DgFPUUugsvY": [
+  {
+   "order": 0,
+   "name_as_written": "POLPO INX",
+   "search_name": "POLPO INX",
+   "address_raw": "大阪市中央区南船場4-10-15 マルカビル 1F",
+   "hint": "일본 오사카 신사이바시",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "신사이바시"
+   ],
+   "region_soft": [
+    "일본",
+    "오사카"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
  ]
 }
