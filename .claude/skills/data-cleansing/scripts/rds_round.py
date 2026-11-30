@@ -194,11 +194,16 @@ def cmd_failed(args):
         raise SystemExit("새 기준 시각을 모릅니다(--checked-until 이나 1단계 summary.json).")
     old = json.load(open(review / "failed_posts_checked.json", encoding="utf-8"))
     found = len(rows) - len(ex)
-    note = (f"{args.round} 배치 작업({args.operator})의 후보 값({summary.get('snapshotUtc', '')[:16]} UTC 읽기 조회). 조회 때 운영의 마지막 공유 시각이다. "
-            f"이 회차의 새 실패 게시물 {len(rows)}개 가운데 {found}개에 장소를 붙이고 {len(ex)}개({', '.join(str(m) for m, _, _ in add)})를 rds_failed.tsv 에 더해 {total}개다. "
-            + (f"같은 조회의 운영 실패 게시물은 {summary['failedMedia']}개, 실패 공유는 {summary['failedShares']}건이었다. " if summary.get("failedMedia") is not None else "")
-            + f"이전 값은 {old['checked_until']}이다.")
-    (review / "failed_posts_checked.json").write_text(json.dumps({"checked_until": new_cp, "note": note}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    kept = sorted((int(by_code[e["shortcode"]][3]) for e in ex if e["shortcode"] in have), reverse=True)   # 이미 목록에 있던 게시물(다시 공유됨)
+    if old["checked_until"] == new_cp:   # 같은 회차를 다시 돌리면 note 의 더한 목록과 이전 값을 지키려고 기준 시각 파일은 그대로 둔다(2026-11-30-2)
+        print("기준 시각이 이미 옮겨져 있어 failed_posts_checked.json 은 그대로 두고 FAILED_POSTS.md 만 다시 만듭니다.")
+    else:
+        note = (f"{args.round} 배치 작업({args.operator})의 후보 값({summary.get('snapshotUtc', '')[:16]} UTC 읽기 조회). 조회 때 운영의 마지막 공유 시각이다. "
+                f"이 회차의 실패 게시물 {len(rows)}개 가운데 {found}개에 장소를 붙이고, {len(add)}개({', '.join(str(m) for m, _, _ in add)})를 rds_failed.tsv 에 더해 {total}개다. "
+                + (f"{', '.join(map(str, kept))} 은 이미 목록에 있던 게시물을 다시 본 것이라 그대로 두었다. " if kept else "")
+                + (f"같은 조회의 운영 실패 게시물은 {summary['failedMedia']}개, 실패 공유는 {summary['failedShares']}건이었다. " if summary.get("failedMedia") is not None else "")
+                + f"이전 값은 {old['checked_until']} 이다.")
+        (review / "failed_posts_checked.json").write_text(json.dumps({"checked_until": new_cp, "note": note}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     res = subprocess.run(["python3", "scripts/failed_posts.py"], cwd=SEED, capture_output=True, text=True)
     print(res.stdout.strip()[-600:] or res.stderr.strip()[-600:])
     print(f"rds_failed.tsv 에 {len(add)}개를 더해 {total}개, 기준 시각 {old['checked_until']} -> {new_cp}")
