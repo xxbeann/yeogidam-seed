@@ -1,0 +1,1423 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-02T11:08:58+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 54개에 앱이 붙인 장소 연결 149건 감사(2026-12-02 01:20:42 UTC 조회, media_places.id 42596~42786 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "길 안내 기준으로 적은 건물에 앱이 붙인 연결은, 소개한 가게가 지도에 없어 빼면 게시물이 실패가 될 때 정콩 결정으로 그대로 두었다(42753 에이블짐 신촌점, 2026-12-02).",
+  "게시물이 적은 옛 이름의 가게가 같은 자리에서 이름만 바꿔 영업하고 블로그 글이 두 이름을 함께 적으면, 지금 이름의 카카오 장소로 붙인다(동명동 한남동 나른한 오후를 시어링동명으로, 2026-12-02 정콩 결정).",
+  "오래된 동네 목록 글(2022년)에 앱의 국내 보조 검색이 붙인 Google 장소가 카카오와 네이버에 없고 블로그에 폐업이나 「예전에」라는 글이 있으면 문 닫은 가게로 뺀다(42667 란도리, 42671 시바카레, 42672 파스토푸드).",
+  "카카오에 없는 가게가 다른 가게 안에서 영업하고 네이버가 같은 주소를 「족발먹은보쌈IN겸상」처럼 함께 적으면, 그 자리의 카카오 가게(겸상)로 바꾼다(42763).",
+  "해외 틀린 연결과 빠진 칸은 Opus 가 가게 이름과 주소를 적고 브라우저 서브에이전트 하나가 구글 지도에서 장소 ID 를 찾았다. 영상 자막의 가게 이름이 구글 지도 한국어 이름과 같으면 그 매장으로 붙인다(다이소 우메다점, 2026-11-25 기준).",
+  "같은 동네 안에서 옮긴 가게는 지난 기준대로 맞음으로 둔다(42737, 42783 타코야키 쥬하치방 도톤보리점)."
+ ],
+ "items": [
+  {
+   "link_id": 42646,
+   "wrong_place_id": 22702,
+   "shortcode": "DgWTNqFH4Wm",
+   "media_id": 18855,
+   "wrong_place_name": "炭料理 ひより",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJO5FUrHeNGGARSqox7zuVgRU",
+    "name": "hiyori",
+    "local_name": "Hiyori",
+    "category": "카페",
+    "address": "일본 〒150-0045 Tokyo, Shibuya, Shinsencho, 2−9 シャルム神泉 B1",
+    "latitude": 35.657692,
+    "longitude": 139.6936371,
+    "telephone": "+81 3-6416-9858",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 커피숍/커피 전문점이다(카드는 스탠딩 바와 와인 셀러로 소개)."
+   },
+   "already_linked": null,
+   "reason": "옳은 가게: hiyori(日和, 渋谷区神泉町2-9 B1F). 붙은 炭料理 ひより 는 교토 나카교구 가게라 칸의 신센 이탈리아 와인 스탠딩 바와 다른 가게다. 웹 검색으로 hiyori(日和)가 AURELIO 대본 요스케 씨가 2018년 신센에 연 가게이고 뒤에 hiyori LIQUOR STORE 로 다시 열었다는 소개를 확인했다. 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "ChIJf9Bq47UJAWARQi-dDBeunVU",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 42648,
+   "wrong_place_id": 22704,
+   "shortcode": "DgWTNqFH4Wm",
+   "media_id": 18855,
+   "wrong_place_name": "NEO TOKYO",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJdW_JqtSNGGARCsP-DngUz3Q",
+    "name": "neo",
+    "local_name": "neo",
+    "category": "음식점",
+    "address": "Urban Coat Shibuya, 15-6 Maruyamacho, Shibuya, Tokyo 150-0044 일본",
+    "latitude": 35.6574537,
+    "longitude": 139.6944133,
+    "telephone": "+81 90-6015-5960",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 와인 바다."
+   },
+   "already_linked": null,
+   "reason": "옳은 가게: neo(渋谷区円山町15-6, 신센역 근처 스탠딩 이탈리안 와인바). 붙은 NEO TOKYO 는 다이토구 센조쿠 주소라 칸의 신센 가게와 다른 가게다. 웹 검색(食べログ)으로 neo 가 円山町15-6 의 스탠딩 와인바인 것을 확인했다. 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "ChIJ_bSXawCPGGAR6idWRHXSCpg",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 42664,
+   "wrong_place_id": 22709,
+   "shortcode": "DgZPDx9EyC6",
+   "media_id": 18860,
+   "wrong_place_name": "후지요시_야키토리(닭꼬치)",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJNXVUf5WRQTUR1IdYNarDF0w",
+    "name": "요시요시테이",
+    "local_name": "Yoshiyoshitei",
+    "category": "음식점",
+    "address": "일본 〒812-0011 Fukuoka, Hakata Ward, Hakata Ekimae, 3 Chome−14−10 1F",
+    "latitude": 33.5876436,
+    "longitude": 130.4139784,
+    "telephone": "+81 92-409-4653",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 핫팟 레스토랑, 웹사이트는 hotpepper.jp 다."
+   },
+   "already_linked": null,
+   "reason": "옳은 가게: 博多もつ鍋 芳々亭(よしよしてい), 福岡市博多区博多駅前3-14-10 1F(캐널시티에서 걸어서 3분). 붙은 후지요시 야키토리는 니시나카스 9-6 의 닭꼬치 가게라 이름과 업종이 칸과 다르다. 웹 검색(ホットペッパー)으로 芳々亭 이 모츠나베와 호르몬 야키니쿠를 함께 내는 캐널시티 근처 가게인 것을 확인했다. 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "ChIJMX_qYJGRQTURUQ7P1GzzKRs",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 42667,
+   "wrong_place_id": 22711,
+   "shortcode": "CagPi_ThCtW",
+   "media_id": 18861,
+   "wrong_place_name": "란도리",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "문을 닫음. 붙은 Google 란도리(동명동 177-14)는 캡션 주소 동명로 45-1 과 같은 가게지만, 카카오 검색 API, 카카오맵 웹, 네이버 지역 검색에 없고 그 주소에는 지금 이로도리 동명점과 천지라멘만 있다. 2024-09 블로그가 「최애 텐동은 동명동 란도리였는데 사라져버림」이라고 적었다. 카카오에 같은 가게가 없어 kakao_alt 는 null 이다.",
+   "external_place_id": "ChIJyVOS5neNcTURwmxHzRiSCnI",
+   "country_code": "KR"
+  },
+  {
+   "link_id": 42671,
+   "wrong_place_id": 22712,
+   "shortcode": "CagPi_ThCtW",
+   "media_id": 18861,
+   "wrong_place_name": "시바카레",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "문을 닫음. 붙은 Google 장소 주소 제봉로110번길 17(장동 71-1)은 2020년 블로그가 적은 시바카레의 옛 자리이고, 2022년에 장동로 11 2층으로 확장 이전했다. 카카오 검색 API, 카카오맵 웹, 네이버 지역 검색 어디에도 시바카레가 없고, 장동로 11 에는 참새와방앗간(2026 개점)과 팔라(지하 1층), 제봉로110번길 17 에는 샤브렐라와 혼술바제주보름만 있다. 마지막 영업 후기는 2025-05 이고 2026-09 블로그가 「예전에 동명동 시바카레에 가면 먹던 메뉴」라고 적었다.",
+   "external_place_id": "ChIJh5ULcZCMcTURe77rDTn1LWg",
+   "country_code": "KR"
+  },
+  {
+   "link_id": 42672,
+   "wrong_place_id": 22713,
+   "shortcode": "CagPi_ThCtW",
+   "media_id": 18861,
+   "wrong_place_name": "파스토푸드",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "문을 닫음. 붙은 Google 파스토푸드(동명동 84-1)는 캡션 주소와 같은 가게지만, 카카오 검색 API, 카카오맵 웹, 네이버 지역 검색에 없고, 2021-04 블로그 「*폐업*」, 2025-12 블로그 「파스토푸드 여기 대창덮밥 맛있었는데 폐업이네요」가 있다. 카카오에 같은 가게가 없어 kakao_alt 는 null 이다.",
+   "external_place_id": "ChIJmQeVYI2NcTURmiok7K5yDjQ",
+   "country_code": "KR"
+  },
+  {
+   "link_id": 42724,
+   "wrong_place_id": 22748,
+   "shortcode": "DgPJW0_E8wj",
+   "media_id": 18888,
+   "wrong_place_name": "야키토리 무메이 노 네임",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJVUqzMADnAGARhAh_XqZZS1A",
+    "name": "스미야키 사카바 노네 (Sumiyaki None)",
+    "local_name": "Sumiyaki None (炭焼酒場のね)",
+    "category": "음식점",
+    "address": "稲田ビル, 1F東号, 2 Chome-8-22 Nipponbashi, Chuo Ward, Osaka, 542-0073 일본",
+    "latitude": 34.6645797,
+    "longitude": 135.5062491,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 일본 음식점이고 전화번호는 없다."
+   },
+   "already_linked": null,
+   "reason": "칸의 가게는 구로몬시장 근처 닛폰바시 2-8-22 의 炭焼酒場のね(스미야키 사카바 노네)인데, 붙은 Google 장소는 이름이 다른 야키토리 무메이 노 네임(Higashishinsaibashi 2-7-12 ホワイトビル 4階)이다. 네이버 블로그 세 곳(2026-11-20, 11-27, 12-01)이 구로몬시장 옆 포장마차 이자카야 스미야키 노네를 닛폰바시 2-8-22 로 적었다. 옳은 가게: 炭焼酒場のね, 大阪市中央区日本橋2-8-22 稲田ビル 1F東号(본 세션이 구글 지도에서 찾음). 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "ChIJJ5HI37_nAGARiGL8tajaftk",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 42763,
+   "wrong_place_id": 22782,
+   "shortcode": "DgaBsdsSE8E",
+   "media_id": 18906,
+   "wrong_place_name": "족발먹은보쌈",
+   "map_provider": "GOOGLE",
+   "correct": {
+    "kakao_place_id": "2034366267",
+    "name": "겸상",
+    "address": "서울 강남구 신사동 662-6",
+    "road_address": "서울 강남구 언주로172길 55",
+    "latitude": 37.5269975410712,
+    "longitude": 127.038391919846,
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "03:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "03:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "03:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "03:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "05:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "05:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "03:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "묵은지 닭볶음탕",
+      "price": 35000
+     },
+     {
+      "name": "묵은지짜글이",
+      "price": 25000
+     },
+     {
+      "name": "매운마늘국물닭발",
+      "price": 25000
+     },
+     {
+      "name": "김치우동나베",
+      "price": 23000
+     },
+     {
+      "name": "조개탕",
+      "price": 25000
+     },
+     {
+      "name": "오뎅탕",
+      "price": 23000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2034366267",
+     "menus": "https://place.map.kakao.com/2034366267"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "영상과 캡션의 가게는 압구정로데오 언주로172길 55 2층인데, 붙은 Google 장소는 광진구 동일로24길 85 102호라 다른 지점이다. 카카오 검색 API 와 카카오맵 웹에 「족발먹은보쌈」은 없고, 네이버 지역 검색이 같은 주소 2층의 가게를 「족발먹은보쌈IN겸상」으로 적으며 네이버 블로그 여러 편이 압구정 겸상의 족발, 보쌈 무한리필 뷔페로 소개한다. 카카오의 같은 주소 2층 장소 겸상(2034366267, 영업 상태 Y)으로 바꾼다. 영업시간과 메뉴는 카카오맵 값(저녁 술집 시간과 안주)이다.",
+   "external_place_id": "ChIJ7QJe_yylfDURyy6lIapkRAg",
+   "country_code": "KR"
+  },
+  {
+   "link_id": 42764,
+   "wrong_place_id": 22783,
+   "shortcode": "Df4B6VVTkq1",
+   "media_id": 18908,
+   "wrong_place_name": "넘버샷",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJmaJsrQiRQTURn5bivtBuRSc",
+    "name": "NUMBER SHOT 天神店",
+    "local_name": "텐진 넘버샷 (天神 NUMBER SHOT)",
+    "category": "음식점",
+    "address": "일본 〒810-0001 Fukuoka, Chuo Ward, Tenjin, 1 Chome−10−20 ビジネスセンタ B2 10区画",
+    "latitude": 33.5914802,
+    "longitude": 130.4007568,
+    "telephone": "+81 50-1809-9762",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 이자카야이고, 위치는 B2층 텐진 이나치카다."
+   },
+   "already_linked": null,
+   "reason": "영상의 가게는 NUMBER SHOT 이지만 매장이 지하 푸드코트 안에 있어서, 붙은 다이묘 1-12-36 ニューアイランド大名マンション 102(맨션 1층 단독 매장)와 다른 지점이다. 옳은 가게: NUMBER SHOT 텐진점(ナンバーショット 天神店, 福岡市中央区天神1-10-20 天神ビジネスセンター B2F). 웹(Retty, 타운워크, 데이터맥스)에서 텐진점이 12개 가게로 이뤄진 지하 푸드코트 「天神イナチカ」에 있고 같은 곳에 「二〇加屋長介 天神ビジネスセンター店」도 있음을 확인했다. 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "ChIJW7oL9oaRQTURR5wQzAYENBc",
+   "country_code": "JP"
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DgWTNqFH4Wm",
+   "media_id": 18855,
+   "order": 3,
+   "name_in_post": "EIFFEL",
+   "place": null,
+   "seen": "캡션 「EIFFEL에선 1층에 서서 한잔하거나」, slide_03.jpg 04 카드 「EIFFEL, 이케지리오하시, 세타가야구 이케지리 2-31-17, 2025년 파티시에와 소믈리에가 개점」",
+   "reason": "캡션과 카드가 소개한 와인바인데 연결이 없다. 웹 검색으로는 가게 페이지를 찾지 못했고 카드 주소로 적었다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJ7Wh1XAD1GGARBPBVI5OaJL0",
+    "name": "EIFFEL",
+    "local_name": "EIFFEL",
+    "category": "음식점",
+    "address": "2 Chome-31-17 Ikejiri, Setagaya City, Tokyo 154-0001 일본",
+    "latitude": 35.6497116,
+    "longitude": 139.6831861,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 와인 바이고 전화번호는 없다."
+   },
+   "found_shop": {
+    "name": "EIFFEL",
+    "local_name": "EIFFEL",
+    "address": "東京都世田谷区池尻2-31-17 (게시물 카드 기준)",
+    "note": "3번 칸(카드 04), 이케지리오하시의 삼각형 건물 1층 스탠딩, 2층 테이블. 2025년 개점."
+   }
+  },
+  {
+   "shortcode": "DgZPDx9EyC6",
+   "media_id": 18860,
+   "order": 2,
+   "name_in_post": "야키니쿠 가쿠라",
+   "place": null,
+   "seen": "캡션 2번 「야키니쿠 가쿠라, 1인 6000엔 야키니쿠 코스 정식」, slide_04.jpg 카드 「야키니쿠 가쿠라, 캐널시티 근처에서 아이들과 함께 가기 좋은 야키니쿠, 1인 6000엔」",
+   "reason": "캡션과 카드가 소개한 가게인데 연결이 없다. 웹 검색으로 캐널시티에서 걸어서 1분인 焼肉かくら 祇園店(돌솥비빔밥, 평균 6,000엔)을 찾았다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJObeqommRQTURD1YnOo-oI5M",
+    "name": "야키니쿠 가쿠라 기온점",
+    "local_name": "야키니쿠 카쿠라 기온마치점 (焼肉かくら 祇園町店)",
+    "category": "음식점",
+    "address": "일본 〒812-0038 Fukuoka, Hakata Ward, Gionmachi, 9−3 2F",
+    "latitude": 33.589935,
+    "longitude": 130.412488,
+    "telephone": "+81 92-261-2766",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 야키니쿠 전문식당이다. 祇園町11-14 매장은 구글 지도에 나오지 않는다."
+   },
+   "found_shop": {
+    "name": "야키니쿠 가쿠라 기온점",
+    "local_name": "焼肉かくら 祇園店",
+    "address": "福岡県福岡市博多区祇園町9-3 (savorjapan), 예전 ホットペッパー 표기 祇園町11-14 2F",
+    "note": "2번 칸. 카드의 「캐널시티 근처」가 가르는 단서이고 祇園店 은 櫛田神社前駅 1분, キャナルシティ博多 徒歩1分으로 소개됨. 두 주소 가운데 구글 지도에서 지금 영업 중인 매장을 고른다."
+   }
+  },
+  {
+   "shortcode": "DgZPDx9EyC6",
+   "media_id": 18860,
+   "order": 5,
+   "name_in_post": "키와미야 모츠나베",
+   "place": null,
+   "seen": "캡션 5번 「키와미야 모츠나베, 미소 모츠나베 / 키와미야 함바그」, slide_13.jpg 카드 「키와미야 함바그에서 운영하는 모츠나베 집」",
+   "reason": "소개한 가게지만 もつ鍋 極味や 는 赤坂店(中央区赤坂1-6-22)과 西新店(早良区西新4-9-3) 등 여러 매장이 있고 캡션, 카드, 사진에 매장을 가를 단서가 없어 found_shop 을 null 로 둔다."
+  },
+  {
+   "shortcode": "CagPi_ThCtW",
+   "media_id": 18861,
+   "order": 4,
+   "name_in_post": "한남동나른한오루(카드 「한남동 나른한 오후」)",
+   "place": {
+    "kakao_place_id": "503041592",
+    "name": "시어링동명",
+    "address": "전남광주통합특별시 동구 지산동 679-1",
+    "road_address": "전남광주통합특별시 동구 동명로67번길 14-1",
+    "latitude": 35.1522714600016,
+    "longitude": 126.927268530445,
+    "category": "음식점 > 한식 > 육류,고기",
+    "telephone": "010-7476-8722",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "이베리코황제살한판(400g)",
+      "price": 63000
+     },
+     {
+      "name": "이베리코꽃목살한판(400g)",
+      "price": 59000
+     },
+     {
+      "name": "이베리코꼬막비밤밥",
+      "price": 17000
+     },
+     {
+      "name": "이베리코양송이크림파스타",
+      "price": 19000
+     },
+     {
+      "name": "이베리코된장찌개",
+      "price": 10000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/503041592",
+     "menus": "https://place.map.kakao.com/503041592"
+    }
+   },
+   "seen": "캡션 「동명동 한남동나른한오루(광주 동구 동명로 67번길 16-10)」, slide_04.jpg 카드 「#동명동_한남동 나른한 오후, 위치: 광주 동구 동명로67번길 16-10」",
+   "reason": "캡션과 카드가 소개한 가게인데 연결이 없다. 한남동 나른한 오후는 카카오와 네이버에 그 이름으로 없고, 같은 자리의 시어링동명(503041592, 지산동 679-1, 영업 중)으로 이름을 바꿨다. 2020년 티맵 목록이 한남동나른한오후를 지산동 679-1 로 적었고, 2026-09 블로그가 시어링동명을 「구 '나른한오후' 자리」, 2026-10 블로그가 「나른한 오후로 시작되어 지금의 시어링이 되기까지」로 적었으며, 카카오맵 메뉴 「이베리코꼬막비밤밥」이 옛 메뉴(이베리코 불고기 꼬막비빔밥)와 이어진다. 같은 가게가 카카오에 새 이름으로 있는 경우라 11-22 덕수궁 「사랑」과 같이 지금 이름의 장소로 붙인다. 같은 길 38 의 산수동 나른한오후는 도시락 가게라 다른 가게다. 같은 자리에서 이름을 바꾼 같은 가게로 보고 시어링동명으로 붙이기로 정콩님이 정했다(정콩 결정)."
+  },
+  {
+   "shortcode": "DgY4mxRE6LL",
+   "media_id": 18864,
+   "order": 3,
+   "name_in_post": "도초지",
+   "place": null,
+   "seen": "slide_02.jpg 「09:30 도초지, 35분」",
+   "reason": "토요일 일정의 한 칸으로 소개한 절이다. 캡션에는 없지만 사진 카드에 나온 장소도 붙이는 2026-11-11 기준을 따른다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJa2avE8GRQTURwD8yDpUT99g",
+    "name": "東長寺 (Tochoji)",
+    "local_name": "동장사(토쵸지) (東長寺)",
+    "category": "관광명소",
+    "address": "2-4 Gokushomachi, Hakata Ward, Fukuoka, 812-0037 일본",
+    "latitude": 33.5949498,
+    "longitude": 130.4143877,
+    "telephone": "+81 92-291-4459",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 불교사찰이다. 같은 절 안의 후쿠오카 대불, 육각당, 寺標 는 따로 장소가 있으나 절 전체 장소를 골랐다."
+   },
+   "found_shop": {
+    "name": "東長寺 (Tochoji)",
+    "local_name": "東長寺",
+    "address": "福岡市博多区御供所町 (지하철 기온역 근처, 번지는 웹에서 확인하지 못함)",
+    "note": "slide_02.jpg 「09:30 도초지, 35분」과 오층탑 사진. 후쿠오카시 博多区 안내가 御供所 지역의 東長寺로 적는다."
+   }
+  },
+  {
+   "shortcode": "DgY4mxRE6LL",
+   "media_id": 18864,
+   "order": 4,
+   "name_in_post": "하카타 마치야",
+   "place": null,
+   "seen": "slide_02.jpg 「10:15 하카타 마치야, 35분」",
+   "reason": "토요일 일정의 한 칸으로 소개한 관람 시설이다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJ3_jEGcCRQTURSlrd5mjn-I0",
+    "name": "「博多町家」ふるさと館 (Hakata Machiya Furusato-kan)",
+    "local_name": "하카타 향토관 (「博多町家」ふるさと館)",
+    "category": "관광명소",
+    "address": "6-10 Reisenmachi, Hakata Ward, Fukuoka, 812-0039 일본",
+    "latitude": 33.5937281,
+    "longitude": 130.411474,
+    "telephone": "+81 92-281-7761",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 박물관이다."
+   },
+   "found_shop": {
+    "name": "「博多町家」ふるさと館 (Hakata Machiya Furusato-kan)",
+    "local_name": "「博多町家」ふるさと館",
+    "address": "福岡県福岡市博多区冷泉町6-10",
+    "note": "slide_02.jpg 「10:15 하카타 마치야, 35분, 도보 5~10분」과 옛 상가 건물 사진. 하카타 마치야로 35분 머무는 관람 시설은 이곳이고, 주소는 crossroadfukuoka 와 후쿠오카시 자료가 같다."
+   }
+  },
+  {
+   "shortcode": "DgY4mxRE6LL",
+   "media_id": 18864,
+   "order": 6,
+   "name_in_post": "갓포 요시다 덴야마치점(도미 차즈케)",
+   "place": null,
+   "seen": "slide_02.jpg 12:00 칸, slide_04.jpg 예약 체크 칸",
+   "reason": "캡션이 이름 없이 말한 「점심엔 도미 차즈케」 가게로, 사진 카드가 가게 이름과 전화를 적었다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJC1UFAZKRQTURjVNGYl7yFps",
+    "name": "割烹よし田 博多店屋町店",
+    "local_name": "캇포 요시다 (割烹よし田 博多店屋町店)",
+    "category": "음식점",
+    "address": "1-16 Tenyamachi, Hakata Ward, Fukuoka, 812-0025 일본",
+    "latitude": 33.5963707,
+    "longitude": 130.410327,
+    "telephone": "+81 92-409-0703",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 가이세키 레스토랑이다."
+   },
+   "found_shop": {
+    "name": "割烹よし田 博多店屋町店",
+    "local_name": "割烹よし田 博多店屋町店",
+    "address": "福岡県福岡市博多区店屋町1-16",
+    "note": "slide_02.jpg 「12:00 도미 차즈케 ¥1,760, 갓포 요시다 덴야마치점」, slide_04.jpg 「갓포 요시다 12:00, 092-409-0703, 일요일 휴무」. 웹(rurubu, 食べログ)의 博多店屋町店 전화 092-409-0703 과 일요일 휴무가 같다."
+   }
+  },
+  {
+   "shortcode": "DgY4mxRE6LL",
+   "media_id": 18864,
+   "order": 7,
+   "name_in_post": "야나기바시 연합시장",
+   "place": null,
+   "seen": "slide_02.jpg 「14:30 야나기바시 연합시장, 45분」",
+   "reason": "토요일 일정의 한 칸으로 소개한 시장이다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJcRcfs5mRQTUR5D_YhnCAeBQ",
+    "name": "柳橋連合市場 (Yanagibashi Rengo Market)",
+    "local_name": "야나기바시 시장 (柳橋連合市場)",
+    "category": "관광명소",
+    "address": "1 Chome-5 Haruyoshi, Chuo Ward, Fukuoka, 810-0003 일본",
+    "latitude": 33.5829564,
+    "longitude": 130.4084525,
+    "telephone": "+81 92-761-5717",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "확인만 칸이다. 구글 지도 분류는 수산 시장이고, 운영 Google 장소 20241 과 같은 장소 ID 다."
+   },
+   "found_shop": {
+    "name": "柳橋連合市場 (Yanagibashi Rengo Market)",
+    "local_name": "柳橋連合市場",
+    "address": "福岡県福岡市中央区春吉1-6-1",
+    "note": "slide_02.jpg 「14:30 야나기바시 연합시장, 45분」. 운영에 이미 있는 Google 장소 20241 「야나기바시 시장」(1 Chome-5 Haruyoshi, 같은 회차 Df9SZaKlFDX 의 link 42690)이 같은 시장이다."
+   }
+  },
+  {
+   "shortcode": "DgY4mxRE6LL",
+   "media_id": 18864,
+   "order": 8,
+   "name_in_post": "하카타 모츠나베 호라쿠(모츠나베와 고마사바)",
+   "place": null,
+   "seen": "slide_02.jpg 18:00 칸, slide_04.jpg 예약 체크 칸",
+   "reason": "캡션이 이름 없이 말한 「저녁엔 모츠나베와 고마사바」 가게로, 사진 카드가 가게 이름과 전화를 적었다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJN60fSiGRQTURgRCJ-4ewkGI",
+    "name": "博多もつ鍋 朋樂 (Houraku)",
+    "local_name": "호우라쿠 (イカ活き造りと博多もつ鍋 朋樂【個室完備】)",
+    "category": "음식점",
+    "address": "일본 〒812-0012 Fukuoka, Hakata Ward, Hakataekichuogai, 6−2 ２F",
+    "latitude": 33.5888811,
+    "longitude": 130.4215859,
+    "telephone": "+81 92-473-9139",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 일식 내장 냄비 요리 전문점이고, 위치는 博多中央街ビル 이다."
+   },
+   "found_shop": {
+    "name": "博多もつ鍋 朋樂 (Houraku)",
+    "local_name": "朋樂",
+    "address": "福岡県福岡市博多区博多駅中央街6-2 2F",
+    "note": "slide_02.jpg 「18:00 모츠나베와 고마사바, 하카타 모츠나베 호라쿠」, slide_04.jpg 「호라쿠 18:00, 092-473-9139」. crossroadfukuoka 의 朋樂 전화 092-473-9139 가 같다."
+   }
+  },
+  {
+   "shortcode": "DgY4mxRE6LL",
+   "media_id": 18864,
+   "order": 10,
+   "name_in_post": "요시즈카 우나기야(장어덮밥)",
+   "place": null,
+   "seen": "slide_03.jpg 11:30 칸, slide_04.jpg 예약 체크 칸",
+   "reason": "캡션이 이름 없이 말한 「장어덮밥 한 그릇으로 마무리」 가게로, 사진 카드가 가게 이름과 전화를 적었다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJEdRrGJWRQTUR1EMJZc6h5v0",
+    "name": "博多名代 吉塚うなぎ屋",
+    "local_name": "요시즈카 우나기야 (博多名代 吉塚うなぎ屋)",
+    "category": "음식점",
+    "address": "2 Chome-8-27 Nakasu, Hakata Ward, Fukuoka, 810-0801 일본",
+    "latitude": 33.5926068,
+    "longitude": 130.4089564,
+    "telephone": "+81 92-271-0700",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "확인만 칸이다. 구글 지도 분류는 민물장어 요리 전문식당이다."
+   },
+   "found_shop": {
+    "name": "博多名代 吉塚うなぎ屋",
+    "local_name": "吉塚うなぎ屋",
+    "address": "福岡県福岡市博多区中洲2-8-27",
+    "note": "slide_03.jpg 「11:30 장어덮밥 ¥2,260~, 요시즈카 우나기야」, slide_04.jpg 「요시즈카 우나기야 092-271-0700」. ぐるなび의 吉塚うなぎ屋 전화 092-271-0700 이 같고, 주소는 ぐるなび 이용자 글의 표기라 구글 지도에서 함께 봐 주세요."
+   }
+  },
+  {
+   "shortcode": "DgY4mxRE6LL",
+   "media_id": 18864,
+   "order": 11,
+   "name_in_post": "하카타역 데이토스",
+   "place": null,
+   "seen": "slide_03.jpg 「14:15 하카타역 데이토스 먹거리 구경」",
+   "reason": "일요일 일정의 한 칸으로 소개한 역 상가다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJrcfwHV2RQTURArL7mwzvhUE",
+    "name": "博多デイトス (Hakata Deitos)",
+    "local_name": "하카타 데이토스 아넥스 (博多デイトス・アネックス)",
+    "category": "쇼핑",
+    "address": "1-1 Hakataekichuogai, Hakata Ward, Fukuoka, 812-0012 일본",
+    "latitude": 33.5908737,
+    "longitude": 130.4216432,
+    "telephone": "+81 92-451-2561",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 쇼핑몰이고 이름에 アネックス 가 붙어 있으나, 博多駅中央街1-1 의 데이토스 쇼핑몰 장소는 이것 하나이며 장소 디렉터리에 데이토스 1층과 2층 식음료 56곳이 들어 있다. 2023년 소유자 글의 한때 휴업 안내는 지난 일이고 지금 휴업 표시는 없다."
+   },
+   "found_shop": {
+    "name": "博多デイトス (Hakata Deitos)",
+    "local_name": "博多デイトス",
+    "address": "福岡県福岡市博多区博多駅中央街1-1",
+    "note": "slide_03.jpg 「14:15 하카타역 데이토스 먹거리 구경, 55분」. 주소는 데이토스 입점 가게 안내(crossroadfukuoka)의 건물 주소다."
+   }
+  },
+  {
+   "shortcode": "DgY4mxRE6LL",
+   "media_id": 18864,
+   "order": 12,
+   "name_in_post": "이나바 우동",
+   "place": null,
+   "seen": "slide_03.jpg 「15:30 우엉튀김 우동 또는 닭껍질 꼬치, 이나바 우동 / 토리카와 다이진 KITTE점」",
+   "reason": "우엉튀김 우동 가게로 소개했지만 지점이 없다. 因幡うどん은 후쿠오카에 여러 매장이 있고 하카타역 둘레에만 博多デイトス店과 博多一番街店이 있어 매장을 특정할 단서가 없다. 「KITTE점」은 뒤의 토리카와 다이진에 붙은 말로 본다."
+  },
+  {
+   "shortcode": "DgY4mxRE6LL",
+   "media_id": 18864,
+   "order": 13,
+   "name_in_post": "토리카와 다이진 KITTE점",
+   "place": null,
+   "seen": "slide_03.jpg 15:30 칸",
+   "reason": "일요일 일정에서 닭껍질 꼬치 가게로 소개했고 지점(KITTE점)이 적혀 있다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJ3X7HbriRQTURXFhNccAtPU4",
+    "name": "博多とりかわ大臣 KITTE博多店",
+    "local_name": "토리카와다이진 KITTE하카타 (博多とりかわ大臣 KITTE 博多串房)",
+    "category": "음식점",
+    "address": "일본 〒812-0012 Fukuoka, Hakata Ward, Hakataekichuogai, 9−1 KITTE博多 B1F",
+    "latitude": 33.5887983,
+    "longitude": 130.4193195,
+    "telephone": "+81 92-260-6360",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 꼬치구이 전문식당이고, 층은 KITTE博多 B1F 다."
+   },
+   "found_shop": {
+    "name": "博多とりかわ大臣 KITTE博多店",
+    "local_name": "とりかわ大臣 KITTE博多店",
+    "address": "福岡県福岡市博多区博多駅中央街9-1 KITTE博多 B1F",
+    "note": "slide_03.jpg 「15:30 닭껍질 꼬치, 토리카와 다이진 KITTE점」. KITTE博多 지하에 博多とりかわ大臣이 있다는 글(brunch)과 건물 주소(KITTE博多 9-1)로 적었고, 층은 구글 지도에서 함께 봐 주세요."
+   }
+  },
+  {
+   "shortcode": "DgO4fqElbVn",
+   "media_id": 18870,
+   "order": 2,
+   "name_in_post": "마누커피",
+   "place": null,
+   "seen": "캡션 2번 「마누커피, 빈티지한 실내가 사진에 담기는 곳」, slide_04.jpg 카드 「마누커피, 1 Chome-1-3 Daimyo, Chuo Ward, Fukuoka」와 컵 글자 「Feel Think Coffee」",
+   "reason": "캡션과 카드가 소개한 카페인데 연결이 없다. 웹 검색(食べログ)으로 manu coffee 大名店 이 大名1-1-3 石井ビル1F 인 것을 확인했다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJXzP-SoSRQTURjz7KafrNNBo",
+    "name": "마누커피 다이묘점",
+    "local_name": "마누커피 (マヌコーヒー 大名店)",
+    "category": "카페",
+    "address": "일본 〒810-0041 Fukuoka, Chuo Ward, Daimyo, 1 Chome−1−3 1F",
+    "latitude": 33.5865236,
+    "longitude": 130.3970395,
+    "telephone": "+81 92-732-0737",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": null
+   },
+   "found_shop": {
+    "name": "마누커피 다이묘점",
+    "local_name": "manu coffee 大名店",
+    "address": "福岡県福岡市中央区大名1-1-3 石井ビル1F",
+    "note": "2번 칸(카드). 카드 주소와 食べログ 40027221 주소가 같다."
+   }
+  },
+  {
+   "shortcode": "DgPJW0_E8wj",
+   "media_id": 18888,
+   "order": 5,
+   "name_in_post": "신센 니시마야(사진 카드 표기 신센 니시야마)",
+   "place": null,
+   "seen": "캡션 「5️⃣ 신센 니시마야 ▪️ 추천 메뉴 : 마파두부 / 볶음밥」, slide_13.jpg 카드 「신센 니시야마」, slide_12~15.jpg 춘권, 마파두부, 볶음밥, 칠리새우",
+   "reason": "게시물이 오사카 맛집 5곳의 다섯째 칸으로 소개한 가게다. 캡션의 「니시마야」는 사진 카드 「니시야마」의 오타로 보고, 가게 설명과 메뉴가 맞는 志仙 にしやま 를 네이버 블로그(공식 검색 API)에서 찾았다. 해외 장소라 본 세션이 구글 지도에서 찾는다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJj_a5NADnAGARd1xx0s4OWgM",
+    "name": "시센 니시야마 (Shisen Nishiyama)",
+    "local_name": "시센 니시야마 (志仙 にしやま)",
+    "category": "음식점",
+    "address": "일본 〒541-0043 Osaka, Chuo Ward, Koraibashi, 2 Chome−3−12 高麗橋ビル 1F",
+    "latitude": 34.6896,
+    "longitude": 135.505538,
+    "telephone": "+81 6-4963-3979",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 북경 요리 전문 식당이고, 리뷰 요약에 마파두부, 선술집, 와인이 나온다."
+   },
+   "found_shop": {
+    "name": "시센 니시야마 (Shisen Nishiyama)",
+    "local_name": "志仙 にしやま",
+    "address": "〒541-0043 大阪府大阪市中央区高麗橋2-3-12 高麗橋ビル 1F (네이버 블로그 2026-11-06 표기). 다른 블로그(2026-11-21)는 중앙구 빙고마치(備後町) 오사카 타이거 빌딩 1층으로 적어 두 주소가 갈린다. 두 곳 모두 기타하마 근처다.",
+    "note": "캡션 5번 칸과 slide_13.jpg 카드 「신센 니시야마, 오사카에서 유명한 중식 셰프 제자가 운영하는 술집, 마파두부」. 네이버 블로그가 기타하마의 중식 타치노미 시센 니시야마(志仙 にしやま)를 마파두부, 칠리새우, 볶음밥으로 소개했고, 사진 카드의 마파두부, 칠리새우, 볶음밥, 춘권과 같다. 구글 지도에서 志仙 にしやま 로 찾아 주소를 골라 주세요."
+   }
+  },
+  {
+   "shortcode": "DgaB9V5BgVd",
+   "media_id": 18902,
+   "order": 1,
+   "name_in_post": "신촌 야장(노고산동 1-39 포장마차)",
+   "place": null,
+   "seen": "캡션 「📍노고산동 1-39 (에이블짐 신촌점 찍고 가시면 바로 앞에 있어요)」, 영상 천막 포장마차 외관과 에이블짐 간판",
+   "reason": "게시물이 소개한 가게지만 이름이 없는 천막 포장마차라 카카오 검색 API, 카카오맵 웹, 네이버 지역 검색 어디에도 없다(네이버 블로그도 「지도에 없는」 포차로 적음). 연결 42753 을 어떻게 할지는 그 줄의 질문으로 여쭌다."
+  },
+  {
+   "shortcode": "DfRsSEhzAyn",
+   "media_id": 18905,
+   "order": 3,
+   "name_in_post": "산리오 신사이바시점",
+   "place": null,
+   "seen": "캡션 ③ 「13:00 | 산리오 신사이바시점 🎀 (면세 불가)」, f08 자막 「📍산리오 신사이바시점 *면세 불가, 신사이바시 13:00」",
+   "reason": "캡션과 영상이 소개한 매장인데 연결이 없다. 웹 검색으로 2026-07-31 心斎橋筋商店街 에 연 「Sanrio 心斎橋店」(心斎橋筋2-3-25)을 찾았고, 대마루 쪽 サンリオギャラリー 大丸心斎橋店 은 문을 닫았다는 글이 있어 지금 매장으로 적었다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJDeW8CQDnAGARLYNaxNmjY2Q",
+    "name": "Sanrio 신사이바시점",
+    "local_name": "Sanrio Gift Gate (Sanrio 心斎橋店)",
+    "category": "쇼핑",
+    "address": "2 Chome-3-25 Shinsaibashisuji, Chuo Ward, Osaka, 542-0085 일본",
+    "latitude": 34.6702249,
+    "longitude": 135.5012841,
+    "telephone": "+81 6-6121-6110",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 선물 가게다. 같은 검색에 나온 옛 산리오 갤러리 신사이바시(心斎橋筋1-5-21)는 폐업함이라 고르지 않았다."
+   },
+   "found_shop": {
+    "name": "Sanrio 신사이바시점",
+    "local_name": "Sanrio 心斎橋店",
+    "address": "大阪府大阪市中央区心斎橋筋2-3-25",
+    "note": "3번 칸. 게시일 2026-11-03 은 2026-07-31 개점 뒤다. 구글 지도에서 心斎橋筋2-3-25 의 Sanrio 매장을 찾는다."
+   }
+  },
+  {
+   "shortcode": "DfRsSEhzAyn",
+   "media_id": 18905,
+   "order": 5,
+   "name_in_post": "다이소 우메다점",
+   "place": null,
+   "seen": "영상 23~25초 f12 와 촘촘한 프레임(w_01/dfrs) 자막 「📍다이소 우메다점 *매장이 넓어 쾌적해요!, 우메다 16:00, 근처 다이소가서 득템하고」, 이어서 「바로 옆 가차샵에서」(C-pla 우메다 차야마치점)",
+   "reason": "캡션에는 없지만 영상이 📍 자막으로 소개한 들를 곳이라 2026-11-11 기준(캡션과 다른 사진 카드의 장소도 붙임)대로 더했다. 우메다에는 다이소가 여럿(ダイソー 大阪梅田店, LINKS UMEDA店, 梅田DTタワー店, ホワイティうめだ店)이라 매장은 영상의 「C-pla 우메다 차야마치점 바로 옆」 단서로 고른다. 웹 검색으로는 어느 매장이 C-pla 옆인지 확인하지 못했다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJ6xgviPXnAGAR-v4yDSJP058",
+    "name": "다이소 우메다점",
+    "local_name": "ダイソー 大阪梅田店",
+    "category": "쇼핑",
+    "address": "일본 〒530-0013 Osaka, Kita Ward, Chayamachi, 1−27 ABC-MART Umeda Building, Ｂ１・Ｂ２階",
+    "latitude": 34.70475,
+    "longitude": 135.4997105,
+    "telephone": "+81 82-420-0100",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "영상 자막 「다이소 우메다점」이 구글 지도 한국어 이름과 같은 매장이다."
+   },
+   "found_shop": {
+    "name": "다이소 우메다점",
+    "local_name": "DAISO (梅田)",
+    "address": "미확인. 영상 단서: C-pla 梅田茶屋町店(大阪市北区茶屋町2-19) 바로 옆",
+    "note": "5번 칸(영상만). 구글 지도에서 C-pla 茶屋町2-19 와 붙어 있는 다이소가 있으면 그 매장으로, 없으면 붙이지 않는다(가장 가까운 매장으로 고르지 않는다)."
+   }
+  },
+  {
+   "shortcode": "DfRsSEhzAyn",
+   "media_id": 18905,
+   "order": 10,
+   "name_in_post": "돈키호테 미도스지점",
+   "place": null,
+   "seen": "영상 41~44초 자막 「우메다역>난바역 전철로 약 16분, 다시 난바로 돌아가서」, 이어서 매장 간판 「ドン.キホーテ 2F」와 자막 「📍돈키호테 미도스지점 *면세관련 내용은 최근 피드 참고!」",
+   "reason": "캡션 ⑧ 은 우메다 본점(42762, 그대로 둠)이지만 영상은 난바로 돌아가 미도스지점을 들른다. 캡션과 다른 영상 카드의 장소도 붙이는 2026-11-11 기준대로 더했다. 웹 검색으로 ドン・キホーテ 道頓堀御堂筋店 주소 西心斎橋2-5-9 를 확인했다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJD9qKlRPnAGAR6z9AXNXHpgA",
+    "name": "돈키호테 도톤보리 미도스지점",
+    "local_name": "돈키호테 도톤보리미도스지점 (ドン・キホーテ 道頓堀御堂筋店)",
+    "category": "쇼핑",
+    "address": "2 Chome-5-9 Nishishinsaibashi, Chuo Ward, Osaka, 542-0086 일본",
+    "latitude": 34.669254,
+    "longitude": 135.499904,
+    "telephone": "+81 570-063-911",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 할인점이고, 위치는 SPOTAKAビル 1층이다."
+   },
+   "found_shop": {
+    "name": "돈키호테 도톤보리 미도스지점",
+    "local_name": "ドン・キホーテ 道頓堀御堂筋店",
+    "address": "大阪府大阪市中央区西心斎橋2-5-9",
+    "note": "10번 칸(영상만, 캡션 ⑧ 과 같은 마무리 칸). 영상의 시간 배지는 「우메다 19:30」으로 남아 있지만 자막이 난바로 돌아간다고 적었다."
+   }
+  },
+  {
+   "shortcode": "DgGkBF2S2Jh",
+   "media_id": 18912,
+   "order": 2,
+   "name_in_post": "카무쿠라 도톤보리점",
+   "place": null,
+   "seen": "캡션 「2️⃣ 카무쿠라 도톤보리점 (난바권, 난바역 도보 5분)」, cover.jpg 와 f01~f04.jpg 카드 ②",
+   "reason": "게시물이 오사카 라멘 6곳의 둘째 칸으로 소개한 가게인데 연결이 없다. 지점 이름이 도톤보리점으로 적혀 있어 매장을 특정했다. 해외 장소라 본 세션이 구글 지도에서 찾는다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJ5Z1H6hTnAGARPgWM8w032I8",
+    "name": "카무쿠라 도톤보리점 (Kamukura Dotonbori)",
+    "local_name": "카무쿠라 도톤보리점 (どうとんぼり神座 道頓堀本店)",
+    "category": "음식점",
+    "address": "1 Chome-7-25 Dotonbori, Chuo Ward, Osaka, 542-0071 일본",
+    "latitude": 34.6686495,
+    "longitude": 135.5029649,
+    "telephone": "+81 6-6211-3790",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+    "note": "구글 지도 분류는 일본라면 전문식당이고, 구글 지도 현지 이름은 道頓堀本店 이다."
+   },
+   "found_shop": {
+    "name": "카무쿠라 도톤보리점 (Kamukura Dotonbori)",
+    "local_name": "どうとんぼり神座 道頓堀店",
+    "address": "大阪府大阪市中央区道頓堀1-7-25",
+    "note": "캡션과 영상 카드 ② 「카무쿠라 도톤보리점 (난바권, 지하철 난바역 도보 약 5분), 오이시이 라멘」. 구루나비 매장 정보(r.gnavi.co.jp/ke7t000)의 주소다. 도톤보리 근처에 센니치마에점, 난바점도 있으나 카드가 도톤보리점이라 道頓堀店 을 적었다."
+   }
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "CagPi_ThCtW",
+   "media_id": 18861,
+   "list_total": 8,
+   "list": [
+    {
+     "position": 1,
+     "name": "동명동 란도리",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "wrong, 문을 닫음(빼는 연결) 연결을 빼는 칸"
+    },
+    {
+     "position": 2,
+     "name": "동명동 삼평식당",
+     "link_id": 42668,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "동명동 목하식당",
+     "link_id": 42669,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "동명동 한남동나른한오루(한남동 나른한 오후)",
+     "link_id": null,
+     "note": "이름을 바꾼 같은 가게 시어링동명",
+     "add_kakao_id": "503041592"
+    },
+    {
+     "position": 5,
+     "name": "동명동 솔밭솥밥",
+     "link_id": 42670,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "동명동 시바카레",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "wrong, 문을 닫음(빼는 연결) 연결을 빼는 칸"
+    },
+    {
+     "position": 7,
+     "name": "동명동 파스토푸드",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "wrong, 문을 닫음(빼는 연결) 연결을 빼는 칸"
+    },
+    {
+     "position": 8,
+     "name": "동명동 후토루",
+     "link_id": 42673,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DfRsSEhzAyn",
+   "media_id": 18905,
+   "list_total": 10,
+   "list": [
+    {
+     "position": 1,
+     "name": "타코야키 쥬하치방 도톤보리점",
+     "link_id": 42756,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "포켓몬센터 오사카 DX",
+     "link_id": 42757,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "산리오 신사이바시점",
+     "link_id": null,
+     "note": "해외 빠진 칸, adds found_shop(Sanrio 心斎橋店)",
+     "add_google_id": "ChIJDeW8CQDnAGARLYNaxNmjY2Q"
+    },
+    {
+     "position": 4,
+     "name": "이치란 라멘 우메다 한큐히가시도리점",
+     "link_id": 42758,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "다이소 우메다점",
+     "link_id": null,
+     "note": "영상에만 나온 칸, adds found_shop(매장 미확인, C-pla 옆 단서)",
+     "add_google_id": "ChIJ6xgviPXnAGAR-v4yDSJP058"
+    },
+    {
+     "position": 6,
+     "name": "C-pla 우메다 차야마치점",
+     "link_id": 42759,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "pognam",
+     "link_id": 42760,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "야키니쿠 코지마 하나레 오사카우메다점",
+     "link_id": 42761,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "돈키호테 우메다 본점",
+     "link_id": 42762,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "돈키호테 미도스지점",
+     "link_id": null,
+     "note": "영상에만 나온 칸(캡션 ⑧ 과 다른 매장), adds found_shop(道頓堀御堂筋店)",
+     "add_google_id": "ChIJD9qKlRPnAGAR6z9AXNXHpgA"
+    }
+   ]
+  },
+  {
+   "shortcode": "DgGkBF2S2Jh",
+   "media_id": 18912,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "이치란 도톤보리점 별관",
+     "link_id": 42766,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "카무쿠라 도톤보리점",
+     "link_id": null,
+     "note": "연결 없음. adds order 2 의 found_shop(どうとんぼり神座 道頓堀店)을 본 세션이 구글 지도에서 찾는다.",
+     "add_google_id": "ChIJ5Z1H6hTnAGARPgWM8w032I8"
+    },
+    {
+     "position": 3,
+     "name": "하나마루켄 난바 호젠지점",
+     "link_id": 42767,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "인류미나면류 본점",
+     "link_id": 42768,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "모에요 멘스케",
+     "link_id": 42769,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "멘야 죠로쿠 난바점",
+     "link_id": 42770,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgO4fqElbVn",
+   "media_id": 18870,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "REC COFFEE Yakuin Station Shop",
+     "link_id": 42695,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "마누커피",
+     "link_id": null,
+     "note": "해외 빠진 칸, adds found_shop(manu coffee 大名店)",
+     "add_google_id": "ChIJXzP-SoSRQTURjz7KafrNNBo"
+    },
+    {
+     "position": 3,
+     "name": "카페 델 솔",
+     "link_id": 42696,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "노 커피",
+     "link_id": 42697,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "PRINCE of the FRUIT",
+     "link_id": 42698,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "카본 커피",
+     "link_id": 42699,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgPJW0_E8wj",
+   "media_id": 18888,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "스미야키 노네",
+     "link_id": 42724,
+     "add_kakao_id": null,
+     "note": "연결 42724 는 다른 가게(야키토리 무메이 노 네임)라 wrong 이고, 옳은 가게 炭焼酒場のね 는 그 줄의 overseas_place 에 적었다(adds 에는 겹치지 않게 넣지 않음)."
+    },
+    {
+     "position": 2,
+     "name": "야키니쿠 하나미치",
+     "link_id": 42725,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "야키니쿠 클럽 우메다",
+     "link_id": 42726,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "타치노미 아아아아",
+     "link_id": 42727,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "신센 니시야마",
+     "link_id": null,
+     "note": "연결 없음. adds order 5 의 found_shop(志仙 にしやま)을 본 세션이 구글 지도에서 찾는다.",
+     "add_google_id": "ChIJj_a5NADnAGARd1xx0s4OWgM"
+    }
+   ]
+  },
+  {
+   "shortcode": "DgWTNqFH4Wm",
+   "media_id": 18855,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "TICO4",
+     "link_id": 42644,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "passe temps",
+     "link_id": 42645,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "EIFFEL",
+     "link_id": null,
+     "note": "해외 빠진 칸, adds found_shop(池尻2-31-17)",
+     "add_google_id": "ChIJ7Wh1XAD1GGARBPBVI5OaJL0"
+    },
+    {
+     "position": 4,
+     "name": "hiyori",
+     "link_id": 42646,
+     "add_kakao_id": null,
+     "note": "wrong, 옳은 가게 日和(神泉町2-9 B1F)로 바꿀 연결"
+    },
+    {
+     "position": 5,
+     "name": "Hone",
+     "link_id": 42647,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "neo",
+     "link_id": 42648,
+     "add_kakao_id": null,
+     "note": "wrong, 옳은 가게 neo(円山町15-6)로 바꿀 연결"
+    }
+   ]
+  },
+  {
+   "shortcode": "DgY4mxRE6LL",
+   "media_id": 18864,
+   "list_total": 13,
+   "list": [
+    {
+     "position": 1,
+     "name": "미쓰이 가든 호텔 후쿠오카 기온",
+     "link_id": 42682,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "나카스 포장마차 거리",
+     "link_id": 42679,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "도초지",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 을 적음",
+     "add_google_id": "ChIJa2avE8GRQTURwD8yDpUT99g"
+    },
+    {
+     "position": 4,
+     "name": "하카타 마치야",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 을 적음",
+     "add_google_id": "ChIJ3_jEGcCRQTURSlrd5mjn-I0"
+    },
+    {
+     "position": 5,
+     "name": "가와바타 상점가(젠자이 간식)",
+     "link_id": 42680,
+     "add_kakao_id": null,
+     "note": "젠자이 가게 이름은 사진에 없어 상점가만 둔다"
+    },
+    {
+     "position": 6,
+     "name": "갓포 요시다 덴야마치점",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 을 적음",
+     "add_google_id": "ChIJC1UFAZKRQTURjVNGYl7yFps"
+    },
+    {
+     "position": 7,
+     "name": "야나기바시 연합시장",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 을 적음(운영 Google 장소 20241 과 같은 시장)",
+     "add_google_id": "ChIJcRcfs5mRQTUR5D_YhnCAeBQ"
+    },
+    {
+     "position": 8,
+     "name": "하카타 모츠나베 호라쿠",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 을 적음",
+     "add_google_id": "ChIJN60fSiGRQTURgRCJ-4ewkGI"
+    },
+    {
+     "position": 9,
+     "name": "오호리공원",
+     "link_id": 42681,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "요시즈카 우나기야",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 을 적음",
+     "add_google_id": "ChIJEdRrGJWRQTUR1EMJZc6h5v0"
+    },
+    {
+     "position": 11,
+     "name": "하카타역 데이토스",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 을 적음",
+     "add_google_id": "ChIJrcfwHV2RQTURArL7mwzvhUE"
+    },
+    {
+     "position": 12,
+     "name": "이나바 우동",
+     "link_id": null,
+     "note": "해외 빠진 칸, 매장을 특정할 단서가 없어 붙이지 않음",
+     "add_kakao_id": null
+    },
+    {
+     "position": 13,
+     "name": "토리카와 다이진 KITTE점",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 을 적음",
+     "add_google_id": "ChIJ3X7HbriRQTURXFhNccAtPU4"
+    }
+   ]
+  },
+  {
+   "shortcode": "DgZPDx9EyC6",
+   "media_id": 18860,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "요시요시테이",
+     "link_id": 42664,
+     "add_kakao_id": null,
+     "note": "wrong, 옳은 가게 博多もつ鍋 芳々亭(博多駅前3-14-10 1F)로 바꿀 연결"
+    },
+    {
+     "position": 2,
+     "name": "야키니쿠 가쿠라",
+     "link_id": null,
+     "note": "해외 빠진 칸, adds found_shop(焼肉かくら 祇園店)",
+     "add_google_id": "ChIJObeqommRQTURD1YnOo-oI5M"
+    },
+    {
+     "position": 3,
+     "name": "미즈타키 히로",
+     "link_id": 42665,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "설화 유키하나",
+     "link_id": 42666,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "키와미야 모츠나베",
+     "link_id": null,
+     "note": "체인(もつ鍋 極味や 赤坂店, 西新店 등)이라 매장 단서 없음, found_shop null",
+     "add_kakao_id": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgaB9V5BgVd",
+   "media_id": 18902,
+   "list_total": 1,
+   "list": null
+  }
+ ],
+ "overseas_only": []
+}

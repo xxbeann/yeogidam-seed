@@ -2189,6 +2189,36 @@
    "note": "분류는 이탈리아 음식점이고, 화면의 영업 시작 시각(오후 6:00)이 캡션의 18:00 와 같다.",
    "address_place": false,
    "thumbnail_file": "media/DgFPUUugsvY/cover.jpg"
+  },
+  {
+   "google_place_id": "ChIJufbwFgCRQTURXRhlfi6y8DE",
+   "name": "츠케멘 신야 (つけ麺 しんや)",
+   "local_name": "츠케멘 신야 (つけ麺 しんや)",
+   "country_code": "JP",
+   "address": "일본 〒812-0018 Fukuoka, Hakata Ward, Sumiyoshi, 1 Chome−6−8 OAK VILLA BUREAU SUMIYOSHI riva ２F 202",
+   "latitude": 33.5912796,
+   "longitude": 130.4101588,
+   "category": "음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+   "note": "확인만 칸이다. 구글 지도 분류는 일본라면 전문식당이고 전화번호는 없다.",
+   "address_place": false,
+   "thumbnail_file": "media/DgaD4olmB2H/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJbzXrMg2TQTURsMh3ujh5ovs",
+   "name": "ウオマス食堂",
+   "local_name": "ウオマス食堂",
+   "country_code": "JP",
+   "address": "1 5 Chome-1-11 Nishijin, Sawara Ward, Fukuoka, 814-0002 일본",
+   "latitude": 33.5823957,
+   "longitude": 130.3575098,
+   "category": "음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-12-02 seed-data 확인)",
+   "note": "구글 지도 분류는 일본라면 전문식당이고 전화번호는 없다. 같은 자리의 ふぁんびり〜(팜비리, 西新5-1-11-1, 居酒屋)는 따로 장소 ChIJF2QF0GyTQTURYBaZQ1ZZ7zU 로 있다.",
+   "address_place": false,
+   "thumbnail_file": "media/DgUxl-WmOsP/slide_00.jpg"
   }
  ],
  "seed_user_id": null,
@@ -79058,6 +79088,222 @@
    "thumbnail_file": "media/De6qQFhu48o/cover.jpg",
    "opening_hours": null,
    "menus": null
+  },
+  {
+   "kakao_place_id": "731374988",
+   "name": "만화카페 벌툰 파리지앵 인천삼산점",
+   "category": "문화,예술 > 도서 > 서점",
+   "road_address": "인천 부평구 체육관로 20",
+   "address": "인천 부평구 삼산동 462-4",
+   "latitude": 37.50834173326643,
+   "longitude": 126.7339567201592,
+   "telephone": null,
+   "source_address": "인천 부평구 체육관로 20, 302,303호",
+   "thumbnail_file": "media/DgY21KRjQ0R/slide_00.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": null
+  },
+  {
+   "kakao_place_id": "1890021061",
+   "name": "엄마네 돼지갈비",
+   "category": "음식점 > 한식 > 육류,고기 > 갈비",
+   "road_address": "경기 파주시 동산2길 37",
+   "address": "경기 파주시 금촌동 940-10",
+   "latitude": 37.7584496379651,
+   "longitude": 126.771027705884,
+   "telephone": "031-949-1225",
+   "source_address": "경기 파주시 금촌동 940-10",
+   "thumbnail_file": "media/DgaFaBySH1F/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "15:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "15:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "15:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "15:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "15:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "돼지고기",
+     "price": null
+    },
+    {
+     "name": "차돌박이",
+     "price": null
+    },
+    {
+     "name": "비빔냉면",
+     "price": null
+    },
+    {
+     "name": "차돌된장찌개",
+     "price": null
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1205577648",
+   "name": "황금성",
+   "category": "가정,생활 > 미용",
+   "road_address": "인천 남동구 인하로489번길 16",
+   "address": "인천 남동구 구월동 1467",
+   "latitude": 37.44425985625412,
+   "longitude": 126.70133540187516,
+   "telephone": "032-442-2224",
+   "source_address": "인천광역시 남동구 인하로489번길 16 세동네오스빌딩 7층",
+   "thumbnail_file": "media/DfLoc_aJuaG/cover.jpg",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "시그니처 황금성 A코스 (70분)",
+     "price": 80000
+    },
+    {
+     "name": "시그니처 황금성 B코스 (90분)",
+     "price": 100000
+    },
+    {
+     "name": "시그니처 황금성 C코스 (120분)",
+     "price": 120000
+    },
+    {
+     "name": "건식 관리 (40분)",
+     "price": 40000
+    },
+    {
+     "name": "건식 관리 (60분)",
+     "price": 60000
+    },
+    {
+     "name": "아로마 관리 (40분)",
+     "price": 50000
+    },
+    {
+     "name": "아로마 관리 (60분)",
+     "price": 70000
+    }
+   ]
   }
  ],
  "reels": [
@@ -82525,6 +82771,93 @@
    "rds_media_id": 18848,
    "group": "B_spring",
    "round": "2026-12-01"
+  },
+  {
+   "shortcode": "DgY21KRjQ0R",
+   "canonical_url": "https://www.instagram.com/p/DgY21KRjQ0R/",
+   "author_username": "all.about.incheon",
+   "description": "요즘 SNS에서 핫하다는\n인천삼산점 #벌툰\n\n마치 영화세트장에 온 듯 유럽감성, 동화감성 뿜뿜하는 + 댕꿀잼 만화카페💛\n벌툰 파리지앵 인천삼산점이 12월 3일 오픈한댕!!\n\n사계절 내내 실내데이트로도 딱이구 넷플릭스, 닌텐도, 보드게임, 만화책 보면서\n다양하고 맛있는 식사 & 디저트까지 한 번에 즐길 수 있음!!\n인천삼산점은 닌텐도2도 도입했다고!\n\n심지어 OPEN 이벤트로?!!?!\n리뷰 이벤트 참여 시 서비스 제공💛💛\n\n밥 먹고 카페만 가는 데이트가 지겹다면!?\n식사와 카페를 한 번에 해결하면서\n넷플릭스, 보드게임, 닌텐도, 만화책 등 다양한 콘텐츠를 즐길 수 있는!\n벌툰 파리지앵 인천삼산점으로 GO GO\n\n🚩인천 부평구 체육관로 20, 302,303호\n📅평일/주말 10-22시\n\n#만화카페벌툰 #실내데이트 #굴포천카페 #굴포천만화카페 #데이트추천 #만화카페 #삼산데이트 #굴포천가볼만한곳 #벌툰인천삼산점",
+   "thumbnail_file": "media/DgY21KRjQ0R/slide_00.jpg",
+   "kakao_place_ids": [
+    "731374988"
+   ],
+   "taken_at": 1796090412,
+   "media_type": 8,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 18859,
+   "group": "B_spring",
+   "round": "2026-12-02"
+  },
+  {
+   "shortcode": "DgaFaBySH1F",
+   "canonical_url": "https://www.instagram.com/reel/DgaFaBySH1F/",
+   "author_username": "goyang.eat",
+   "description": "저장)죽기전에 파주에서 가봐야 하는 맛집(4/10)\n파주금촌주공에서 5분거리에는\n해장국만 먹으러 간 적 있는 맛집이 있는데\n여기 양념게장이랑 묵은지로 만든 볶음김치가\n무한인데 양념게장 살도 꽉 차 있고\n갈비세트나 볏짚삼겹살도 자주 먹는 곳으로\n저녁시간에 가면 금방 만석 되니깐\n얼른 가시는 걸 추천드려요!\n\n영상 속 메뉴\n언양해장국 12,000원\n갈비세트 32,900원\n볏짚삼겹살 18,500원\n\n엄마네 돼지갈비 쫀득삼겹살\n경기 파주시 금촌동 940-10\n\n#파주맛집 #파주맛집추천 #파주해장국 #금촌맛집 #파주가볼만한곳",
+   "thumbnail_file": "media/DgaFaBySH1F/cover.jpg",
+   "kakao_place_ids": [
+    "1890021061"
+   ],
+   "taken_at": 1796131677,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 18892,
+   "group": "B_spring",
+   "round": "2026-12-02"
+  },
+  {
+   "shortcode": "DfLoc_aJuaG",
+   "canonical_url": "https://www.instagram.com/reel/DfLoc_aJuaG/",
+   "author_username": "sanghoon.eat",
+   "description": "인천 구월동 이색데이트 귀 파주는 베트남 이발소\n\n우선, 결론부터 말씀드리면\n살면서 받아 본 마사지 중에\n가장 시원한 마사지였습니다\n\n태국 여행가서 1일 1마사지에\n행복한 여행하고 왔는데\n한 2주 지나니 몸이 찌뿌둥해서\n\n구월동에 있는 베트남 이발소 다녀왔습니다\n여기 너무 좋아요👍👍강추 합니다\n\n베트남은 한 번도 안 가봤는데\n전에 티비 보면서 \n귀청소가 진짜 궁금했거든요\n\n그냥 보기엔 잘 안 보이는데 \n속에 어마어마한 귓밥(?)이 나오는 거 보고\n진짜 시원하겠다 싶었는데\n\n구월동에서 해보고 왔습니다\n\n1시간 30분을 꽉꽉 채워서 90분 동안\n족욕부터 두피마사지, \n건식마사지에 아로마오일마사지\n스톤마사지에 귀청소까지\n\nB코스 10만원 짜리 받았는데\n\n아로마랑 스톤이 좋았습니다👍\n\n꽉 채운 1시간 30분이었고\n가격은 10만원👍👍\n\n가성비로는 건식마사지만 40분에\n4만원짜리고 있고 코스가 다양합니다\n\n인테리어부터 집기들 전부 다 새거\n고급진 호텔 느낌으로 인테리어 되어있고\n\n바닥에 누워서 받는 게 아니라\n베드에 누워서 받아서 더 깨끗하고 좋았고\n\n기대했던만큼 귀청소 너무 만족했습니다\n\n그리고 관자놀이부터 두피마사지...\n진심 최고...👍\n\n보통 남자들끼리 오나 했는데\n대부분 손님들이 요즘은 커플로\n데이트 삼아 오거나\n\n혼자 힐링하러 온다고 하네요\n\n아주 좋았습니다👍\n인형뽑기 좀 참고 술값이랑\n택시비나 대리비 아껴서\n시원하게 마사지 ㄱㄱ해보셔요\n\n만족하실겁니다\n\n*상호 - #황금성베트남마사지 인천구월점\n*위치 - 인천광역시 남동구 인하로489번길 16 세동네오스빌딩 7층\n\n#인천마사지 #구월동마사지 #구월동데이트장소 #베트남마사지",
+   "thumbnail_file": "media/DfLoc_aJuaG/cover.jpg",
+   "kakao_place_ids": [
+    "1205577648"
+   ],
+   "taken_at": 1793499516,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 18901,
+   "group": "B_spring",
+   "round": "2026-12-02"
+  },
+  {
+   "shortcode": "DgaD4olmB2H",
+   "canonical_url": "https://www.instagram.com/p/DgaD4olmB2H/",
+   "author_username": "noodle_man_96",
+   "description": "No.1595 【つけ麺 しんや】\n \n📍福岡県福岡市博多区住吉1-6-8\n🚉最寄駅　櫛田神社前駅　※徒歩約2分\n🅿️駐車場なし　\n⏰ 8時〜13時20分　18時～19時50分\n　※火水は昼営業のみ\n💤定休日　なし\n💰支払い方法　現金のみ\n \n✅カレーつけ麺（12月ヒットメドレー限定）※アリアリ　¥1,000\n✅おかわり麺（半）　¥0\n\n12月の限定は『ヒットメドレー』\nその一発目は、未食だった『カレーつけ麺』\n\n店内に漂うガンダーラな香り\nいつもの動物系がベースとなったスープに、主役である『カレー』のコクとスパイスが絶妙な刺激としてプラスオン\nまた、『魚粉』『生姜』の旨味と風味も余韻としてふわっと広がる\n\nツルモチな麺がそのスープにしっかり絡み、ひと啜りごとに口内は幸せ\n\n途中から大好きな『自家製辣油』をつけ汁に投入\n熱々＆辛辛で汗がジワ〜っと\nこれがたまらんとです\n\n当然の『おかわり麺』は今回も半分\nなぜならば、絶品の『スープ割り』分の胃袋を残しておきたいから\n\nいやぁ〜カレーつけ麺も最高に美味かったです！！\n完売前に食べれて良かった〜\n明日の早い時間には売り切れてしまうみたいなので、気になる方はお早めに\nご馳走様でした\n\n#つけ麺しんや\n#カレーつけ麺\n#ヒットメドレー\n#福岡ラーメン\n#ほぼ毎日ラーメン健康生活",
+   "thumbnail_file": "media/DgaD4olmB2H/slide_00.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJufbwFgCRQTURXRhlfi6y8DE"
+   ],
+   "taken_at": 1796130810,
+   "media_type": 8,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 18909,
+   "group": "B_spring",
+   "round": "2026-12-02"
+  },
+  {
+   "shortcode": "DgUxl-WmOsP",
+   "canonical_url": "https://www.instagram.com/p/DgUxl-WmOsP/",
+   "author_username": "noodle_man_96",
+   "description": "No.1594 【ウオマス食堂】\n \n📍福岡県福岡市早良区西新5-1-11-1\n ※『ふぁんびり〜』間借り営業\n🚉最寄駅　西新駅　※徒歩約3分\n🅿️駐車場なし\n⏰7時〜9時半　11時〜15時\n💤定休日　不定休\n💰支払い方法　現金のみ\n\n✅11月の響宴煮干ソバ【セメント煮干】　¥1,300\n✅ガーリックバターと浅利の和え玉　¥450\n✅イワシージョ和え玉（ハーフ）　¥450\n\n11月の営業最終日に滑り込み訪問\n『片口鰯』を軸に11種類の煮干を贅沢に使用した一杯『響宴煮干ソバ』を注文\n\nウオマス食堂さんの看板商品ともいえる『セメント煮干』\n『エスプレッソ』ほどの濃度はないが、塩味と旨味はガツンと効いており、朝にはこれぐらいの濃度がちょうど良い\n\n『東京製麺』さん製の低加水麺は、パッツンとした歯切れと、シコシコとした食感が特徴的で、九州とはまた違った低加水麺を楽しめる\n\nここに来たら食べずにはいられない『和え玉』\nしかも一つに絞れないため2種類注文\nそれぞれ違った味わいの食べ比べや、余ったスープに潜らせて食べられるのも和え玉の醍醐味\n\n九州で『丿貫（NIBOSHIMANIA）系』の一杯がいただけるお店は少ないため、非常に貴重な存在\n同じエリアなので、共に『西新』を盛り上げていけたらと思っています\nご馳走様でした\n\n#ウオマス食堂\n#11月の響宴煮干ソバ\n#和え玉\n#福岡ラーメン\n#ほぼ毎日ラーメン健康生活",
+   "thumbnail_file": "media/DgUxl-WmOsP/slide_00.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJbzXrMg2TQTURsMh3ujh5ovs"
+   ],
+   "taken_at": 1795953448,
+   "media_type": 8,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 18910,
+   "group": "B_spring",
+   "round": "2026-12-02"
   }
  ]
 }

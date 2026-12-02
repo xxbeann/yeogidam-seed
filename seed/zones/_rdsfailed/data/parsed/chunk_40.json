@@ -1,0 +1,486 @@
+[
+ {
+  "code": "DgY21KRjQ0R",
+  "handle": "all.about.incheon",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "벌툰 파리지앵 인천삼산점",
+    "search_name": "벌툰 파리지앵 인천삼산점",
+    "address_raw": "인천 부평구 체육관로 20, 302,303호",
+    "hint": "인천 부평구 삼산",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "seen": [
+     "캡션 「요즘 SNS에서 핫하다는 인천삼산점 #벌툰」, 「벌툰 파리지앵 인천삼산점이 12월 3일 오픈한댕!!」, 「🚩인천 부평구 체육관로 20, 302,303호」, 「📅평일/주말 10-22시」, 해시태그 「#벌툰인천삼산점」, 「#굴포천만화카페」, 「#삼산데이트」. 위치 태그와 계정 태그는 없음. 「평일/주말 10-22시」는 평일(월~금)과 주말(토, 일)을 합친 말이라 일곱 요일 모두 10:00~22:00 으로 적음. 전화번호는 캡션과 사진에 없음",
+     "slide_00.jpg: 「유료광고포함」, 로고 「만화카페 벌툰」, 「12월 3일 오픈」, 「댕꿀잼 만화카페 벌툰 인천삼산점 생김!!」",
+     "slide_01.jpg: 떡볶이, 덮밥, 감자튀김 같은 음식 차림과 컵의 「벌툰」 로고. slide_02.jpg: 만화책 책등의 「벌툰」 스티커. slide_03.jpg: 빔 화면의 「벌툰」 로고와 넷플릭스 화면",
+     "slide_04.jpg: 「PARISIAN」, 「Champs-Elysées」, 「허니박스」, 안쪽 간판 「BEOLTOON CARTOO…」(벽에 가려 뒤가 잘림, w_01/crop/DgY21KRjQ0R_s04_sign.png 확대). slide_06.jpg, slide_07.jpg: 「허니박스 04」, 「Champs-Elysées」, 「WIFI ZONE」",
+     "slide_05.jpg: 카운터 「COUNTER」, 「커플 보드게임」, 「도서 반납대」, 「CCTV 설치안내」와 위쪽 메뉴 화면 두 장. 확대(w_01/crop/DgY21KRjQ0R_s05_menu.png, w_01/crop/DgY21KRjQ0R_s04_tv.png)해도 「NEW MENU」, 「SNACK & FRIED」, 「POPCORN」, 「MEAL」, 「TTEOKBOKKI」, 「NOODLE」, 「RAMEN」, 「CHICKEN」, 「TOPPING」, 「ADD」, 「BEVERAGE」, 「DESSERT」 같은 칸 제목만 읽히고 메뉴 이름과 값은 글자가 뭉개져 읽을 수 없어서 menus 는 null 로 둠"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "slide_00.jpg",
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg",
+   "slide_07.jpg"
+  ]
+ },
+ {
+  "code": "DgaFaBySH1F",
+  "handle": "goyang.eat",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "엄마네 돼지갈비 쫀득삼겹살",
+    "search_name": "엄마네 돼지갈비 쫀득삼겹살",
+    "address_raw": "경기 파주시 금촌동 940-10",
+    "hint": "파주 금촌",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "언양해장국",
+      "price": 12000
+     },
+     {
+      "name": "갈비세트",
+      "price": 32900
+     },
+     {
+      "name": "볏짚삼겹살",
+      "price": 18500
+     },
+     {
+      "name": "맥주",
+      "price": 5000
+     },
+     {
+      "name": "칭따오",
+      "price": 6000
+     },
+     {
+      "name": "복분자",
+      "price": 14000
+     }
+    ],
+    "seen": [
+     "캡션 「저장)죽기전에 파주에서 가봐야 하는 맛집(4/10)」, 「파주금촌주공에서 5분거리에는」, 「영상 속 메뉴」 칸 「언양해장국 12,000원」, 「갈비세트 32,900원」, 「볏짚삼겹살 18,500원」, 끝 줄 「엄마네 돼지갈비 쫀득삼겹살」, 「경기 파주시 금촌동 940-10」. 위치 태그 「금촌」(pk 663844644)은 동네 이름이라 hint 로 씀. 영업시간과 전화번호는 캡션과 영상에 없음",
+     "cover.jpg ~ f02.jpg: 제목 자막 「죽기전에 파주에서 가야하는 맛집(4/10)」, 아래 자막 「양념게장 무한,묵은지 볶음김치 무한인곳」, 밤길 운전 장면",
+     "w_01/hires/DgaFaBySH1F/h001.jpg(영상 약 2초, 2초 간격 f 프레임 사이라 ffmpeg 로 따로 뽑음): 가게 간판 「엄마네」(작은 로고 글씨)와 「돼지갈비」(큰 글씨), 창 포스터 「언양 해장국 개시 포장가능」, 자막 「네 번째,」, 「(금촌주공에서 5분 거리)」. 간판에서 「쫀득삼겹살」은 보이지 않음",
+     "w_01/hires/DgaFaBySH1F/h006.jpg, h007.jpg(w_01/crop/DgaFaBySH1F_price.png 확대): 입구 벽 가격표 「맥 주 5,000원」, 「칭따오 6,000원」, 「복분자 14,000원」을 캡션 세 메뉴 뒤에 이어 적음. 가격표 왼쪽 칸은 이름이 화면 밖으로 잘리고 값(5,000원, 6,000원, 6,000원, 2,000원)만 보여 적지 않음. 같은 벽의 와이파이 비밀번호 종이는 전화번호로 쓰지 않음",
+     "f03.jpg 와 w_01/hires/DgaFaBySH1F/h013.jpg, h014.jpg, h019.jpg ~ h021.jpg, w_01/dense/DgaFaBySH1F/d016.jpg: 테이블 주문 화면 「메뉴톡」, 탭 「세트메뉴」, 「고기」, 「해장국」, 「무한리필게장」 「게장 원하시면 주문해주세요」(0원), 「묵은지 볶음김치」 「5분정도 소요됩니다~」. 양념게장과 볶음김치는 무한 리필 반찬이라 메뉴로 적지 않음",
+     "f04.jpg ~ f12.jpg: 양념게장, 볶음김치, 흑돼지 삼겹살, 고기 굽기, 가게 안, 언양해장국, 쌈 장면과 자막 「무한에」, 「흑돼지를」, 「언양」 등이고 가게 이름은 더 나오지 않음(w_01/dense/DgaFaBySH1F/ 1초 간격 24장으로 영상 끝까지 확인)"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg"
+  ]
+ },
+ {
+  "code": "DfLoc_aJuaG",
+  "handle": "sanghoon.eat",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "황금성베트남마사지 인천구월점",
+    "search_name": "황금성베트남마사지 인천구월점",
+    "address_raw": "인천광역시 남동구 인하로489번길 16 세동네오스빌딩 7층",
+    "hint": "인천 남동구 구월동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "시그니처 황금성 A코스 (70분)",
+      "price": 80000
+     },
+     {
+      "name": "시그니처 황금성 B코스 (90분)",
+      "price": 100000
+     },
+     {
+      "name": "시그니처 황금성 C코스 (120분)",
+      "price": 120000
+     },
+     {
+      "name": "건식 관리 (40분)",
+      "price": 40000
+     },
+     {
+      "name": "건식 관리 (60분)",
+      "price": 60000
+     },
+     {
+      "name": "아로마 관리 (40분)",
+      "price": 50000
+     },
+     {
+      "name": "아로마 관리 (60분)",
+      "price": 70000
+     }
+    ],
+    "seen": [
+     "캡션 「인천 구월동 이색데이트 귀 파주는 베트남 이발소」, 「*상호」 칸 「#황금성베트남마사지 인천구월점」(해시태그 표시만 뺌), 「*위치」 칸 「인천광역시 남동구 인하로489번길 16 세동네오스빌딩 7층」, 「B코스 10만원 짜리 받았는데」, 「건식마사지만 40분에 4만원짜리고 있고 코스가 다양합니다」. 위치 태그 「구월동」(pk 352916651811802)은 동네 이름이라 hint 로 씀. 영업시간과 전화번호는 캡션과 영상에 없음",
+     "cover.jpg, f01.jpg ~ f03.jpg: 자막 「인천 구월동 이색 데이트 장소」, 「전신 마사지, 귀 파주는 베트남 이발소」",
+     "w_01/hires/DfLoc_aJuaG/m003.jpg(w_01/crop/DfLoc_m003_dir.png 확대): 엘리베이터 층 안내판 「7F 황금성 베트남…」이 캡션의 「7층」과 맞음. 다른 층의 「TOP SECR…」, 「KEYWE…」 등은 다른 가게라 뽑지 않음",
+     "f12.jpg ~ f14.jpg 와 w_01/hires/DfLoc_aJuaG/m004.jpg ~ m014.jpg: 가격판 제목 「황금성 베트남 테라피」, 「시그니처 황금성 코스」 칸 「시그니처 황금성 A코스 (70분) 80,000원」(족욕 (발 관리) + 전신 관리 (건식/아로마) + 귀 청소), 「시그니처 황금성 B코스 (90분) 100,000원」(BEST 표시), 「시그니처 황금성 C코스 (120분) 120,000원」, 「베트남 건식 관리」 칸 「건식 관리 (40분) 40,000원」, 「건식 관리 (60분) 60,000원」, 「베트남 아로마 관리」 칸 「아로마 관리 (40분) 50,000원」, 「아로마 관리 (60분) 70,000원」, 아래 작은 글씨 「표시된 금액은 현금가 기준이며, 카드 결제 시 10% VAT 별도」. 자막 「이건 일반 베트남 건식 40분 4만원」, 「90분. 10만원 족욕에 두피마사지, 귀청소까지」가 캡션 값과 같음. 아로마 관리 (40분) 값은 자막에 가려 w_01/crop/DfLoc_m013_right.png, DfLoc_m014_right.png 확대 두 장에서 같은 값으로 읽음. 메뉴는 가격판 칸 순서대로 적음",
+     "f29.jpg 와 w_01/hires/DfLoc_aJuaG/r003.jpg ~ r006.jpg: 안내 데스크 벽 간판 작은 글씨 「베트남 이발소」, 큰 글씨 「황금성 베트남 테…」, 영문 「GOLD CASTLE V…」(사람에 가려 뒤가 잘림)",
+     "그 밖의 프레임(f04.jpg ~ f11.jpg, f15.jpg ~ f28.jpg, f30.jpg ~ f36.jpg, w_01/dense/DfLoc_aJuaG/ 1초 간격 72장)은 족욕, 두피 마사지, 건식, 아로마오일, 스톤 마사지, 귀 청소 장면과 자막뿐이고 다른 가게 이름은 없음. 바깥 장면의 「HALA…」, 「U+」 간판은 거리의 다른 가게라 뽑지 않음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg",
+   "f19.jpg",
+   "f20.jpg",
+   "f21.jpg",
+   "f22.jpg",
+   "f23.jpg",
+   "f24.jpg",
+   "f25.jpg",
+   "f26.jpg",
+   "f27.jpg",
+   "f28.jpg",
+   "f29.jpg",
+   "f30.jpg",
+   "f31.jpg",
+   "f32.jpg",
+   "f33.jpg",
+   "f34.jpg",
+   "f35.jpg",
+   "f36.jpg"
+  ]
+ },
+ {
+  "code": "DgaD4olmB2H",
+  "handle": "noodle_man_96",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "つけ麺 しんや",
+    "search_name": "つけ麺 しんや",
+    "address_raw": "福岡県福岡市博多区住吉1-6-8",
+    "hint": "일본 후쿠오카",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "13:20"
+       },
+       {
+        "opensAt": "18:00",
+        "closesAt": "19:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "13:20"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "13:20"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "13:20"
+       },
+       {
+        "opensAt": "18:00",
+        "closesAt": "19:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "13:20"
+       },
+       {
+        "opensAt": "18:00",
+        "closesAt": "19:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "13:20"
+       },
+       {
+        "opensAt": "18:00",
+        "closesAt": "19:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "13:20"
+       },
+       {
+        "opensAt": "18:00",
+        "closesAt": "19:50"
+       }
+      ]
+     }
+    ],
+    "opening_hours_text": "8時〜13時20分　18時～19時50分　※火水は昼営業のみ　定休日 なし",
+    "menus": [
+     {
+      "name": "つけ麺",
+      "price": null
+     },
+     {
+      "name": "月替わりつけ麺",
+      "price": null
+     }
+    ],
+    "seen": [
+     "캡션 「No.1595 【つけ麺 しんや】」, 「📍福岡県福岡市博多区住吉1-6-8」, 「🚉最寄駅　櫛田神社前駅　※徒歩約2分」, 「⏰ 8時〜13時20分　18時～19時50分」, 「※火水は昼営業のみ」, 「💤定休日　なし」, 「💰支払い方法　現金のみ」, 해시태그 「#つけ麺しんや」, 계정 태그 tsukemen.shinya. 위치 태그 「住吉」(pk 650565299, 33.5799, 130.4084)는 주소 칸이 빈 동네 이름이라 따로 후보로 넣지 않음. 전화번호는 캡션과 사진에 없음",
+     "slide_15.jpg: 건물 층 안내판 「つけ麺」, 「つけ麺 しんや」, 「営業時間 8：00〜13：20 18：00〜19：50」, 「火・水曜日は夜の部お休み」, 호수 「202」. 위 칸 「402」와 옆 칸(「…AR」, 「@ZUOZUO_HAKATA」, 「11:00…」)은 같은 건물의 다른 가게라 뽑지 않음",
+     "slide_01.jpg: 출입구 벽 「つけ麺 しんや」, 「cash only」, 「No admission for children under 10.」, 【お願い】 안내문(⑤ 「麺のおかわり一杯まで無料」), 문 글자 「8：00〜13：20」, 「18：00〜19：50」, 「火・水曜日は夜の部お休み」, 손글씨 「12/31、1/1、1/2、1/3 営業します。(昼の部のみ)」, 「※麺なくなり次第、連休に入ります。」(연말연시 일정이라 opening_hours 에 적지 않음)",
+     "opening_hours: 캡션과 간판이 같아 월, 목, 금, 토, 일은 08:00~13:20 과 18:00~19:50 두 구간, 화, 수는 「火水は昼営業のみ」에 따라 08:00~13:20 한 구간으로 적고, 「定休日 なし」라 일곱 요일을 모두 적음. 원문은 opening_hours_text 에 남김",
+     "slide_13.jpg, slide_14.jpg: 창에 붙은 종이 「つけ麺 1000円」, 「月替わり つけ麺 1000円」, 「おかわり麺 1回無料 同・半・少」, 손글씨 「セットリスト カレー → さんま → スタミナ改 → いりごまとネギ → 煮干し」, 「10月 ネギとしょうが 11月 煮干し 12月 ヒットメドレー 終わり次第 黒マー油」",
+     "menus: 「つけ麺」과 「月替わりつけ麺」을 상시 메뉴로 보고 값이 엔(각 1000円)이라 price 는 null 로 둠. 캡션 ✅ 「カレーつけ麺（12月ヒットメドレー限定）※アリアリ　¥1,000」과 창의 セットリスト, 달마다 바뀌는 맛 종이는 12월 한정이라 넣지 않았고, 「おかわり麺（半）　¥0」과 「おかわり麺 1回無料」는 무료로 더 주는 면이라 넣지 않음",
+     "slide_00.jpg, slide_02.jpg ~ slide_12.jpg 와 slide_03_f01.jpg ~ slide_03_f03.jpg, slide_06_f01.jpg ~ slide_06_f03.jpg, slide_11_f01.jpg, slide_11_f02.jpg: 츠케멘 면, 국물, 스프와리 클로즈업과 탁자 조미료 통이고 가게 이름 글자는 없음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "slide_00.jpg",
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_03_f01.jpg",
+   "slide_03_f02.jpg",
+   "slide_03_f03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg",
+   "slide_06_f01.jpg",
+   "slide_06_f02.jpg",
+   "slide_06_f03.jpg",
+   "slide_07.jpg",
+   "slide_08.jpg",
+   "slide_09.jpg",
+   "slide_10.jpg",
+   "slide_11.jpg",
+   "slide_11_f01.jpg",
+   "slide_11_f02.jpg",
+   "slide_12.jpg",
+   "slide_13.jpg",
+   "slide_14.jpg",
+   "slide_15.jpg"
+  ]
+ },
+ {
+  "code": "DgUxl-WmOsP",
+  "handle": "noodle_man_96",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "ウオマス食堂",
+    "search_name": "ウオマス食堂",
+    "address_raw": "福岡県福岡市早良区西新5-1-11-1",
+    "hint": "일본 후쿠오카",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "opening_hours_text": "7時〜9時半　11時〜15時　定休日 不定休",
+    "menus": null,
+    "seen": [
+     "캡션 「No.1594 【ウオマス食堂】」, 「📍福岡県福岡市早良区西新5-1-11-1」, 「※『ふぁんびり〜』間借り営業」, 「🚉最寄駅　西新駅　※徒歩約3分」, 「⏰7時〜9時半　11時〜15時」, 「💤定休日　不定休」, 「💰支払い方法　現金のみ」, 해시태그 「#ウオマス食堂」, 계정 태그 uomasuniboshi. 위치 태그 「ふぁんびり」(pk 634395145602389, 33.5823, 130.3575)는 자리를 빌려 주는 가게 이름이라 같은 자리로 보고 따로 후보로 넣지 않음. 요일과 정기 휴무 없이 시간만 있어 opening_hours 는 null 이고 원문은 opening_hours_text 에 남김. 전화번호는 캡션과 사진에 없음",
+     "slide_01.jpg: 가게 앞 큰 간판 「ふぁんびり〜」, 기둥 안내판 「ウオマス食堂」, 「煮干」, 「謹製」, 「煮干ラーメン専門店」, 행사 안내판 「ウオマス食堂」, 「NIBOSHI FEAST」, 「煮干の饗宴」, 「11.27 FRI」, 「11.29 SUN」, 세로 나무판 「やっ鳥ます」. 왼쪽 옆 가게 간판 「YOKAUO」와 ふぁんびり〜 입간판(저크 치킨 소개)은 다른 가게나 자리 주인 가게 안내라 뽑지 않음",
+     "slide_09.jpg: 메뉴판 「【11月29日の献立】」, 「【麺】」, 「〜煮干の饗宴〜」, 「うたげいりこ 【津軽系煮干】 ¥1,100」, 「11月の饗宴煮干ソバ 【セメント煮干】 ¥1,300」, 「11月の狂宴ニボプレッソ【超濃厚煮干】 ¥1,550」(「こちらは数量限定となります。」), 「濃厚牡蠣ソバ 〜広島産牡蠣×11種類の煮干〜 ¥1,400」, 「【和え玉】」 칸 「黒酢の和え玉」, 「ガーリックバターと浅利の和え玉」, 「イワシージョ 〜鰯×ちりめんアヒージョ〜」와 값 「¥300」, 「¥450」, 「¥500」, 「【トッピング】 肉増し(3枚) ¥350」, 「※ラーメン、和え玉の麺ハーフ」(50엔 뺌), 「連食大歓迎」, 구석 「NIBOSHI FEAST 煮干の饗宴」",
+     "menus: 메뉴판이 「11月29日の献立」로 날짜가 박힌 행사(NIBOSHI FEAST, 11.27 FRI 부터 11.29 SUN 까지) 차림표이고 캡션도 「11月の営業最終日に滑り込み訪問」이라 상시 메뉴로 볼 수 없어 null 로 둠. 캡션 ✅ 「11月の響宴煮干ソバ【セメント煮干】　¥1,300」은 11월 한정이고, 「ガーリックバターと浅利の和え玉　¥450」, 「イワシージョ和え玉（ハーフ）　¥450」은 같은 행사 차림표의 和え玉(라멘 국물에 곁들여 먹는 추가 면)라 넣지 않음. 값이 모두 엔이라 넣더라도 price 는 null 임",
+     "slide_00.jpg, slide_02.jpg ~ slide_08.jpg 와 slide_04_f01.jpg ~ slide_04_f04.jpg: 니보시 소바, 차슈, 면, 和え玉 두 그릇 클로즈업이고 가게 이름 글자는 없음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "slide_00.jpg",
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_04_f01.jpg",
+   "slide_04_f02.jpg",
+   "slide_04_f03.jpg",
+   "slide_04_f04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg",
+   "slide_07.jpg",
+   "slide_08.jpg",
+   "slide_09.jpg"
+  ]
+ },
+ {
+  "code": "DgZ0-Poj8P_",
+  "handle": "quickrecipe.kr",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "일본 8개 지역 대표 음식 32가지 소개이고 가게 이름이 없어서 뽑지 않음(캡션 「일본 가면 뭐부터 먹지? 고민될 때 꺼내 보는 지역별 먹킷리스트 🍜」, 「오키나와 소바부터 오사카 타코야키까지, 8개 지역 대표음식 32가지를 지역별로 모았어요.」. slide_00.jpg 표지 「일본 여행 전 저장 필수」, 「일본 8개 지역 대표음식 32가지 안 먹고 오면 후회해요」, slide_01.jpg ~ slide_08.jpg 는 「일본 지역별 대표음식 1/8」부터 「8/8」까지 오키나와, 고베, 후쿠오카, 삿포로, 도쿄, 나고야, 교토, 오사카마다 음식 네 가지(라후테, 소바메시, 모츠나베, 유바리 멜론, 에도마에 스시, 테바사키, 야쓰하시, 쿠시카츠 등)의 이름과 짧은 설명만 있고, slide_09.jpg 는 「32가지 중 몇 개 먹어봤나요?」 지역별 체크리스트임. 가게 이름, 주소, 지점은 어느 장에도 없고, 표지 배경의 「思い出横丁」 간판과 slide_08.jpg 배경의 「づぼらや」 간판은 배경 사진이라 소개한 가게가 아님. 위치 태그와 계정 태그는 없음)",
+  "media_read": [
+   "slide_00.jpg",
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg",
+   "slide_07.jpg",
+   "slide_08.jpg",
+   "slide_09.jpg"
+  ]
+ }
+]

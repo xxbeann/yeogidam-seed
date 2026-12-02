@@ -79625,5 +79625,280 @@
    "auto": false,
    "candidates": []
   }
+ ],
+ "DgY21KRjQ0R": [
+  {
+   "order": 0,
+   "name_as_written": "벌툰 파리지앵 인천삼산점",
+   "search_name": "벌툰 파리지앵 인천삼산점",
+   "address_raw": "인천 부평구 체육관로 20, 302,303호",
+   "hint": "인천 부평구 삼산",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5083417274006,
+     "lng": 126.733954118838
+    }
+   ],
+   "region_strong": [
+    "인천",
+    "부평구"
+   ],
+   "region_soft": [
+    "체육관로",
+    "삼산"
+   ],
+   "picked": {
+    "kakao_place_id": "731374988",
+    "name": "만화카페 벌툰 파리지앵 인천삼산점",
+    "category": "문화,예술 > 도서 > 서점",
+    "road_address": "인천 부평구 체육관로 20",
+    "address": "삼산동 462-4",
+    "latitude": 37.50834173326643,
+    "longitude": 126.7339567201592,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "731374988",
+     "name": "만화카페 벌툰 파리지앵 인천삼산점",
+     "category": "문화,예술 > 도서 > 서점",
+     "road_address": "인천 부평구 체육관로 20",
+     "address": "삼산동 462-4",
+     "latitude": 37.50834173326643,
+     "longitude": 126.7339567201592,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1113046049",
+     "name": "벌툰 파리지앵 부천역점",
+     "category": "가정,생활 > 여가시설 > 만화방 > 만화카페 > 벌툰",
+     "road_address": "경기 부천시 원미구 부일로 463",
+     "address": "경기 부천시 원미구 심곡동 176-10",
+     "latitude": 37.4863090888705,
+     "longitude": 126.781675243827,
+     "telephone": "032-655-3020",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 4871
+     }
+    },
+    {
+     "kakao_place_id": "375326737",
+     "name": "벌툰 파리지앵 월미도점",
+     "category": "가정,생활 > 여가시설 > 만화방 > 만화카페 > 벌툰",
+     "road_address": "인천 제물포구 월미로226번길 10",
+     "address": "인천 제물포구 북성동1가 98-428",
+     "latitude": 37.4762422760403,
+     "longitude": 126.598603300025,
+     "telephone": "032-777-2238",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 12463
+     }
+    },
+    {
+     "kakao_place_id": "970750699",
+     "name": "벌툰 파리지앵 영등포역점",
+     "category": "가정,생활 > 여가시설 > 만화방 > 만화카페 > 벌툰",
+     "road_address": "서울 영등포구 영중로4길 9",
+     "address": "서울 영등포구 영등포동3가 20",
+     "latitude": 37.517464503600806,
+     "longitude": 126.90726866807613,
+     "telephone": "070-7778-0447",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 15320
+     }
+    },
+    {
+     "kakao_place_id": "182737403",
+     "name": "벌툰 파리지앵 이수역점",
+     "category": "가정,생활 > 여가시설 > 만화방 > 만화카페 > 벌툰",
+     "road_address": "서울 동작구 동작대로27가길 6",
+     "address": "서울 동작구 사당동 139-1",
+     "latitude": 37.4873021630301,
+     "longitude": 126.980958931718,
+     "telephone": "02-3478-7177",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 21916
+     }
+    },
+    {
+     "kakao_place_id": "173009195",
+     "name": "벌툰 파리지앵 강남본점",
+     "category": "가정,생활 > 여가시설 > 만화방 > 만화카페 > 벌툰",
+     "road_address": "서울 서초구 강남대로65길 7",
+     "address": "서울 서초구 서초동 1307-18",
+     "latitude": 37.50026197173603,
+     "longitude": 127.02531519997575,
+     "telephone": "02-533-4976",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 25717
+     }
+    },
+    {
+     "kakao_place_id": "1242914812",
+     "name": "벌툰 파리지앵 선릉점",
+     "category": "가정,생활 > 여가시설 > 만화방 > 만화카페 > 벌툰",
+     "road_address": "서울 강남구 테헤란로64길 24",
+     "address": "서울 강남구 대치동 897-28",
+     "latitude": 37.5033214013296,
+     "longitude": 127.051458055275,
+     "telephone": "02-6953-2832",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 28013
+     }
+    },
+    {
+     "kakao_place_id": "269745548",
+     "name": "벌툰 파리지앵 수유역점",
+     "category": "가정,생활 > 여가시설 > 만화방 > 만화카페 > 벌툰",
+     "road_address": "서울 강북구 한천로139길 42",
+     "address": "서울 강북구 수유동 192-61",
+     "latitude": 37.63888287602615,
+     "longitude": 127.02508230940673,
+     "telephone": "02-903-0373",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 29479
+     }
+    }
+   ]
+  }
+ ],
+ "DgaFaBySH1F": [
+  {
+   "order": 0,
+   "name_as_written": "엄마네 돼지갈비 쫀득삼겹살",
+   "search_name": "엄마네 돼지갈비 쫀득삼겹살",
+   "address_raw": "경기 파주시 금촌동 940-10",
+   "hint": "파주 금촌",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.7584381920333,
+     "lng": 126.771025811975
+    }
+   ],
+   "region_strong": [
+    "경기",
+    "파주시"
+   ],
+   "region_soft": [
+    "금촌동",
+    "파주",
+    "금촌"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DfLoc_aJuaG": [
+  {
+   "order": 0,
+   "name_as_written": "황금성베트남마사지 인천구월점",
+   "search_name": "황금성베트남마사지 인천구월점",
+   "address_raw": "인천광역시 남동구 인하로489번길 16 세동네오스빌딩 7층",
+   "hint": "인천 남동구 구월동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.4442604878045,
+     "lng": 126.701335738382
+    }
+   ],
+   "region_strong": [
+    "인천",
+    "남동구"
+   ],
+   "region_soft": [
+    "세동네오스빌딩",
+    "구월동"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DgaD4olmB2H": [
+  {
+   "order": 0,
+   "name_as_written": "つけ麺 しんや",
+   "search_name": "つけ麺 しんや",
+   "address_raw": "福岡県福岡市博多区住吉1-6-8",
+   "hint": "일본 후쿠오카",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "후쿠오카"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DgUxl-WmOsP": [
+  {
+   "order": 0,
+   "name_as_written": "ウオマス食堂",
+   "search_name": "ウオマス食堂",
+   "address_raw": "福岡県福岡市早良区西新5-1-11-1",
+   "hint": "일본 후쿠오카",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "후쿠오카"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
  ]
 }

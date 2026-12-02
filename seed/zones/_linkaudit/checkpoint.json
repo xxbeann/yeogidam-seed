@@ -1,33 +1,33 @@
 {
- "snapshotUtc": "2026-11-30 22:08:08.217090",
- "lastShareUtc": "2026-11-30 21:37:35.126530",
- "maxMediaPlacesId": 42595,
+ "snapshotUtc": "2026-12-02 01:20:42.346032",
+ "lastShareUtc": "2026-12-02 01:16:57.966042",
+ "maxMediaPlacesId": 42786,
  "placesByProvider": {
-  "KAKAO": 15317,
-  "GOOGLE": 858
+  "KAKAO": 15346,
+  "GOOGLE": 933
  },
- "lastExtractedMediaUtc": "2026-11-30 21:37:35.115293",
- "extractedSucceededMedia": 2102,
- "previousMaxMediaPlacesId": 42279,
+ "lastExtractedMediaUtc": "2026-12-02 01:16:57.957794",
+ "extractedSucceededMedia": 2156,
+ "previousMaxMediaPlacesId": 42595,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "정콩 2026-12-01(배치 작업)",
+ "auditedBy": "정콩 2026-12-02(배치 작업)",
  "counts": {
-  "links": 57,
-  "same": 53,
-  "wrong": 4,
-  "same_by_code": 18,
-  "same_by_sonnet": 19,
-  "same_by_opus": 15,
+  "links": 149,
+  "same": 140,
+  "wrong": 9,
+  "same_by_code": 25,
+  "same_by_sonnet": 4,
+  "same_by_opus": 110,
   "wrong_with_correct": 1,
   "wrong_already_linked": 0,
-  "wrong_google_correct": 0,
+  "wrong_google_correct": 5,
   "prev_audit_items": 0,
   "wrong_no_correct": 3,
-  "wrong_google": 0,
+  "wrong_google": 9,
   "overseas_only": 0,
-  "adds": 4,
-  "adds_found": 3,
-  "adds_not_found": 1
+  "adds": 20,
+  "adds_found": 17,
+  "adds_not_found": 3
  },
  "history": [
   {
@@ -668,6 +668,38 @@
     "adds": 62,
     "adds_found": 58,
     "adds_not_found": 4
+   }
+  },
+  {
+   "snapshotUtc": "2026-11-30 22:08:08.217090",
+   "lastShareUtc": "2026-11-30 21:37:35.126530",
+   "maxMediaPlacesId": 42595,
+   "placesByProvider": {
+    "KAKAO": 15317,
+    "GOOGLE": 858
+   },
+   "lastExtractedMediaUtc": "2026-11-30 21:37:35.115293",
+   "extractedSucceededMedia": 2102,
+   "previousMaxMediaPlacesId": 42279,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "정콩 2026-12-01(배치 작업)",
+   "counts": {
+    "links": 57,
+    "same": 53,
+    "wrong": 4,
+    "same_by_code": 18,
+    "same_by_sonnet": 19,
+    "same_by_opus": 15,
+    "wrong_with_correct": 1,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 3,
+    "wrong_google": 0,
+    "overseas_only": 0,
+    "adds": 4,
+    "adds_found": 3,
+    "adds_not_found": 1
    }
   }
  ]
