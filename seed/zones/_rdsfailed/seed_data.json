@@ -2219,6 +2219,21 @@
    "note": "구글 지도 분류는 일본라면 전문식당이고 전화번호는 없다. 같은 자리의 ふぁんびり〜(팜비리, 西新5-1-11-1, 居酒屋)는 따로 장소 ChIJF2QF0GyTQTURYBaZQ1ZZ7zU 로 있다.",
    "address_place": false,
    "thumbnail_file": "media/DgUxl-WmOsP/slide_00.jpg"
+  },
+  {
+   "google_place_id": "ChIJpWROgsKRQTURCnr6K4HS8wc",
+   "name": "らぁ麺 辰山",
+   "local_name": "らぁ麺 辰山",
+   "country_code": "JP",
+   "address": "일본 〒810-0012 Fukuoka, Chuo Ward, Shirogane, 2 Chome−15−17 K2-A",
+   "latitude": 33.576788,
+   "longitude": 130.4067905,
+   "category": "음식점",
+   "existing_place_id": null,
+   "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+   "note": "구글 지도 한국어 이름은 「타츠야마 라멘」, 분류는 일본라면 전문식당이고 전화번호는 없다.",
+   "address_place": false,
+   "thumbnail_file": "media/DgIAyHomBAl/slide_00.jpg"
   }
  ],
  "seed_user_id": null,
@@ -82858,6 +82873,24 @@
    "rds_media_id": 18910,
    "group": "B_spring",
    "round": "2026-12-02"
+  },
+  {
+   "shortcode": "DgIAyHomBAl",
+   "canonical_url": "https://www.instagram.com/p/DgIAyHomBAl/",
+   "author_username": "noodle_man_96",
+   "description": "No.1589 【らぁ麺 辰山】\n \n📍福岡県福岡市中央区白金2-15-17\n🚉最寄駅　西鉄平尾駅　※徒歩約8分\n🅿️駐車場なし　\n⏰ 11時〜15時\n     ※水・金は夜も営業　18時～20時\n💤定休日　日・月曜日\n \n✅濃厚煮干しらぁ麺（限定）　¥1,200\n✅炙り豚バラ（1枚）　¥200\n✅白ご飯　¥250\n \n人気店へぷらっと定期訪問\n何も考えずに『煮干しらぁ麺』の食券を購入したところ、店主さんから『あれ、濃厚じゃなくていいんですか？』とお声掛けいただいたので、ありがたく『濃厚煮干しらぁ麺』に変更\nそして、こちらもオススメいただいた『豚バラ肉』もトッピング\n\n良いセメント色\nしかし見た目とは裏腹に、エグ味や苦味がほとんど無く、『煮干し』の旨味のみが口内にガツンと広がる\n煮干し初心者の方にもオススメしたい美味スープ\n\n最大の武器である『自家製麺』も相変わらずの美味しさ\n絹のように滑らかな啜り心地で、程良くコシを残した茹で加減もバッチリ\n\n香り高い『豚肩ロース肉』に、ホロトロな『炙り豚バラ肉』\n両肉それぞれ違った味わいや食感を楽しめるのも嬉しい\n\n行く度に進化を見せてくれる辰山さん\nこれからの更なる飛躍も楽しみです\nご馳走様でした\n\n#らぁ麺辰山\n#濃厚煮干しらぁ麺\n#福岡ラーメン\n#ほぼ毎日ラーメン健康生活",
+   "thumbnail_file": "media/DgIAyHomBAl/slide_00.jpg",
+   "kakao_place_ids": [],
+   "google_place_ids": [
+    "ChIJpWROgsKRQTURCnr6K4HS8wc"
+   ],
+   "taken_at": 1795525204,
+   "media_type": 8,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 18936,
+   "group": "B_spring",
+   "round": "2026-12-03"
   }
  ]
 }

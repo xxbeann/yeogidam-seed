@@ -1,0 +1,2813 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-03T10:56:19+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 33개에 앱이 붙인 장소 연결 96건 감사(2026-12-03 01:22:11 UTC 조회, media_places.id 42787~42950 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "목록 글에서 「바로 근처」, 「같이 묶어서」처럼 위치만 말한 곳에 붙은 연결은, 사진과 영상에 나오지 않으면 게시물이 소개한 장소가 아니라 뺀다(42892 하이타이드 스토어, 지나가며 말한 곳 기준).",
+  "영상 자막이 체인 브랜드만 말하고 매장 간판이나 이름이 없으면 지점 단서가 없는 칸으로 보고 붙이지 않는다(텐진 쇼핑 글의 유니클로, GU, 세리아).",
+  "앱이 이름 없이 주소만 있는 Google 장소를 붙였으면 같은 주소와 전화의 가게 장소로 바꾼다(42915 FRISCO 를 フリスコ バーガー 로).",
+  "같은 회차나 지난 회차에 찾은 Google 장소 ID 는 구글 지도에서 같은 가게인지 확인만 하고 다시 쓴다(요시요시테이, 야키니쿠 가쿠라, 키쿠가와 中洲春吉店).",
+  "카카오에 같은 주소, 같은 이름으로 두 기록이 있으면 정보 갱신일이 늦은 쪽을 고른다(서온티하우스 1410086434)."
+ ],
+ "items": [
+  {
+   "link_id": 42888,
+   "wrong_place_id": 22709,
+   "shortcode": "Dgb_pJ7mHtK",
+   "media_id": 18921,
+   "wrong_place_name": "후지요시_야키토리(닭꼬치)",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJNXVUf5WRQTUR1IdYNarDF0w",
+    "name": "요시요시테이",
+    "local_name": "Yoshiyoshitei",
+    "category": "음식점",
+    "address": "일본 〒812-0011 Fukuoka, Hakata Ward, Hakata Ekimae, 3 Chome−14−10 1F",
+    "latitude": 33.5876436,
+    "longitude": 130.4139784,
+    "telephone": "+81 92-409-4653",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 이름 아래 현지 표기는 「博多もつ鍋 芳々亭（よしよしてい）」이고 분류는 핫팟 레스토랑이다. 건물 표시 「위치: 펭귄주방 고키친」은 구글 지도에 그렇게 떠 있다."
+   },
+   "already_linked": null,
+   "reason": "붙은 후지요시 야키토리(니시나카스 9-6)는 닭꼬치 가게라 이름과 업종이 칸과 다르다. 칸의 가게는 같은 계정 글을 12-02 감사(DgZPDx9EyC6, link 42664)에서 정한 博多もつ鍋 芳々亭(博多駅前3-14-10)이고, 모츠나베와 야키니쿠를 함께 내는 카드 설명도 같다. 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "ChIJMX_qYJGRQTURUQ7P1GzzKRs",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 42892,
+   "wrong_place_id": 22847,
+   "shortcode": "Dft1j5Zk9iX",
+   "media_id": 18924,
+   "wrong_place_name": "하이타이드 스토어 후쿠오카",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "이 게시물이 소개한 곳은 위치 칸에 적은 시로가네사보 하나이고, 하이타이드 스토어는 예전 게시물에서 소개한 가게를 근처라고 지나가며 말한 것이다. 사진 10장이 모두 시로가네사보 안팎이라, 소개하지 않은 장소로 보고 연결을 뺀다(시로가네사보 연결이 남아 게시물은 성공 그대로).",
+   "external_place_id": "ChIJQYQs1C-SQTURi7V51gR1R_4",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 42902,
+   "wrong_place_id": 22854,
+   "shortcode": "DbuKIPKB2gT",
+   "media_id": 18929,
+   "wrong_place_name": "스이토야 텐진점",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJZb_FnNSRQTURZCe8DOfCcPE",
+    "name": "텐진 다이세이카이",
+    "local_name": "活魚、炉端、人と。天神 大晴海",
+    "category": "음식점",
+    "address": "1 Chome-13-13 Tenjin, Chuo Ward, Fukuoka, 810-0001 일본",
+    "latitude": 33.5922232,
+    "longitude": 130.4000033,
+    "telephone": "+81 92-781-3360",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 분류는 이자카야이고 건물 표시는 1층 幾永ビル 이다. 소유자 글에 11월 10일 리뉴얼 오픈이라고 적혀 이름이 「大衆酒場 今日も大漁 魚が旨い」에서 바뀌었다."
+   },
+   "already_linked": null,
+   "reason": "2번 칸은 幾永ビル 1층의 해산물 이자카야 大晴海(다이세이카이, 天神1-13-13)이고, 붙은 스이토야 텐진점은 같은 건물 2층의 다른 가게다. 대중주점 大晴海 는 그루나비와 크로스로드 후쿠오카에 같은 주소 1층으로 올라 있어 이름이 바뀐 같은 가게가 아니다. 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "ChIJTTJBD46RQTURquQxXNxhMWg",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 42910,
+   "wrong_place_id": 22861,
+   "shortcode": "DbLJ3d1hA9h",
+   "media_id": 18930,
+   "wrong_place_name": "아맘 다코탄",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJ4Zav1yH1GGARe9GD2fVW5iQ",
+    "name": "타이잔셩장텐",
+    "local_name": "大山生煎店",
+    "category": "음식점",
+    "address": "일본 〒152-0035 Tokyo, Meguro City, 目黒区Jiyugaoka, 1 Chome−4−6 ヒューマンハーバー 3F",
+    "latitude": 35.6083488,
+    "longitude": 139.6708585,
+    "telephone": "+81 3-5731-0977",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 한국어 이름은 「타이잔셩장텐」, 현지 표기는 「大山生煎店」이고 분류는 딤섬 전문 레스토랑이다. 구글 지도 주소는 3층(ヒューマンハーバー 3F)이라 칸 주소의 1F 와 층만 다르다."
+   },
+   "already_linked": null,
+   "reason": "붙은 아맘 다코탄은 후쿠오카 롯폰마츠의 가게라 도쿄 목록 칸과 도시와 이름이 다르다. 「타이잔셩장텐」은 타베로그의 大山生煎店(Taizan Sheng Jian Ten, 目黒区自由が丘1-4-6 1F)이고, 셩젠바오 전문점이며 1번 칸 By The Way 와 같은 지유가오카다. 캡션의 구글 지도 짧은 링크는 열지 않았다. 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "ChIJw4DxQUuTQTURco8-qs7rMxM",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 42915,
+   "wrong_place_id": 22866,
+   "shortcode": "DeT9IYOhcM6",
+   "media_id": 18935,
+   "wrong_place_name": "Maizuru, 1-chōme−9−１１ 102",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJVVHh6IiRQTURI5XxthE1wBY",
+    "name": "프리스코(FRISCO)",
+    "local_name": "フリスコ バーガー",
+    "category": "음식점",
+    "address": "일본 〒810-0073 Fukuoka, Chuo Ward, Maizuru, 1 Chome−9−11 第二ハリウッドビル 102",
+    "latitude": 33.5918162,
+    "longitude": 130.3940924,
+    "telephone": "+81 92-714-1610",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 한국어 이름은 「프리스코 버거」이고 분류는 햄버거 전문점, 웹사이트는 frisco-burger.com 이다."
+   },
+   "already_linked": null,
+   "reason": "붙은 Google 장소는 캡션과 같은 주소(舞鶴1-9-11 第二ハリウッドビル 102)지만 가게 이름 없이 주소만 있는 장소다. 본 세션 지시대로 가게 이름이 있는 FRISCO 장소로 바꾸도록 적는다. 구글 지도에 FRISCO 가게 장소가 없으면 지금 연결(같은 주소)을 그대로 두면 된다. 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "EmVKYXBhbiwg44CSODEwLTAwNzMgRnVrdW9rYSwgQ2h1byBXYXJkLCBNYWl6dXJ1LCAxLWNoxY1tZeKIkjniiJLvvJHvvJEg56ys5LqM44OP44Oq44Km44OD44OJ44OT44OrIDEwMiIfGh0KFgoUChIJJ5Xj6IiRQTURqB-FLOEEqLMSAzEwMg",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 42931,
+   "wrong_place_id": 22875,
+   "shortcode": "Dgb3Lp3CWG-",
+   "media_id": 18940,
+   "wrong_place_name": "로지우라 카레 사무라이 히라기시소 본점",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJ32IXZwUrC18RyTdC2Y7mAKM",
+    "name": "오후카레 도몽",
+    "local_name": "欧風カリードモン",
+    "category": "음식점",
+    "address": "3 Chome-1-28 Hiragishi 3 Jo, Toyohira Ward, Sapporo, Hokkaido 062-0933 일본",
+    "latitude": 43.0396938,
+    "longitude": 141.3701402,
+    "telephone": "+81 11-813-1755",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 분류는 일본식 카레 전문식당이다."
+   },
+   "already_linked": null,
+   "reason": "3번 칸은 平岸3条3丁目1-28 의 欧風カリードモン 이고, 붙은 로지우라 카레 사무라이 히라기시소 본점(平岸3条3丁目2-3)은 같은 동네의 다른 가게다. 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "ChIJWRje-TQqC18Rr8rbEh-TQe8",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 42933,
+   "wrong_place_id": 22877,
+   "shortcode": "Dgb3Lp3CWG-",
+   "media_id": 18940,
+   "wrong_place_name": "maruyama◯maru",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJjYTVQgApC18RSwYRDIkl4Vg",
+    "name": "마루야마 마파반점",
+    "local_name": "円山麻婆飯店",
+    "category": "음식점",
+    "address": "일본 〒060-0042 Hokkaido, Sapporo, Chuo Ward, Odorinishi, 17 Chome−1 46CASAFORTE1F",
+    "latitude": 43.0571136,
+    "longitude": 141.3308198,
+    "telephone": "+81 11-676-9607",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 분류는 중국 음식 테이크아웃 전문점이고 매장 내 식사도 표시된다."
+   },
+   "already_linked": null,
+   "reason": "5번 칸은 大通西17丁目1 46CASAFORTE 1층의 円山麻婆飯店 이고, 붙은 maruyama◯maru(南1条西17丁目 白樺ビル 4층)는 다른 가게다. 구글 지도에서 옳은 가게를 찾았다(본 세션).",
+   "external_place_id": "ChIJobh5ZLopC18Rhzx8fx9OITk",
+   "country_code": "JP"
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DgW9jd5k5Iz",
+   "media_id": 18916,
+   "order": 11,
+   "name_in_post": "모리앤스테이",
+   "place": {
+    "kakao_place_id": "878548179",
+    "name": "모리엔스테이",
+    "address": "전남광주통합특별시 동구 불로동 27-1",
+    "road_address": "전남광주통합특별시 동구 중앙로160번길 16-17",
+    "latitude": 35.1467050551809,
+    "longitude": 126.914109143916,
+    "category": "여행 > 숙박",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/878548179",
+     "menus": null
+    }
+   },
+   "seen": "slide_11.jpg 의 「모리엔스테이, 광주 동구 불로동 27-1」 카드(캡션은 모리앤스테이)",
+   "reason": "캡션 11번 칸과 카드가 소개한 자쿠지 숙소다. 카카오의 모리엔스테이(878548179)가 카드 지번 불로동 27-1(중앙로160번길 16-17)과 같고 영업 중이다. 영업시간은 카카오맵 값이고 메뉴는 없다."
+  },
+  {
+   "shortcode": "Dgb3JjeE153",
+   "media_id": 18917,
+   "order": 7,
+   "name_in_post": "DORFHAUS",
+   "place": {
+    "kakao_place_id": "679700234",
+    "name": "도프하우스",
+    "address": "경기 고양시 일산동구 정발산동 1272-13",
+    "road_address": "경기 고양시 일산동구 경의로 459-84",
+    "latitude": 37.6706878709413,
+    "longitude": 126.785435507965,
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "레몬 레어치즈 케이크",
+      "price": null
+     },
+     {
+      "name": "라임 레어치즈 케이크",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/679700234",
+     "menus": "Dgb3JjeE153"
+    }
+   },
+   "seen": "slide_13.jpg 카드 「7 DORFHAUS | 정발산동」, 레몬 레어치즈 케이크와 라임 레어치즈 케이크 사진",
+   "reason": "사진 카드 7번으로 소개한 카페다. 카카오 검색 API 의 도프하우스(경의로 459-84, 정발산동 1272-13, 디저트카페)가 같은 동네이고, 네이버 지역 검색이 같은 주소를 「DORFHAUS ... 1층 도프하우스」로 적는다. 카카오맵 영업 상태 Y, 영업시간은 카카오맵 이번 주 일정(목요일 휴무)이고 메뉴는 카카오맵에 없어 카드 사진의 케이크 이름만 가격 없이 적었다."
+  },
+  {
+   "shortcode": "Dgb3JjeE153",
+   "media_id": 18917,
+   "order": 9,
+   "name_in_post": "서온티하우스",
+   "place": {
+    "kakao_place_id": "1410086434",
+    "name": "서온티하우스",
+    "address": "경기 고양시 일산동구 정발산동 1340-6",
+    "road_address": "경기 고양시 일산동구 율천로7번길 18",
+    "latitude": 37.667255528422295,
+    "longitude": 126.78367384278997,
+    "category": "음식점 > 카페",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "slide_16.jpg 카드 「9 서온티하우스 | 정발산동, 사장님의 따뜻한 마음이 느껴지는 신상 찻집」",
+   "reason": "사진 카드 9번으로 소개한 찻집이다. 검색 API 에는 없고 카카오맵 웹에 같은 주소(율천로7번길 18, 정발산동 1340-6)의 서온티하우스(1410086434)와 「서온티하우스 Seoon Teahouse」(1462865573)가 함께 있다. 둘 다 영업 상태 Y 이고 리뷰, 영업시간, 메뉴가 없어 가를 근거가 없으므로 카드 표기와 이름이 똑같고 정보 갱신일이 늦은(2026-11-02) 1410086434 를 골랐다. 네이버 지역 검색도 같은 주소의 서온티하우스 한 곳을 낸다. 좌표와 주소는 카카오맵 웹 상세 값이고, 영업시간과 메뉴는 카카오맵과 게시물 어디에도 없다."
+  },
+  {
+   "shortcode": "DgcMCVGnBmZ",
+   "media_id": 18919,
+   "order": 4,
+   "name_in_post": "웨스트우동",
+   "place": null,
+   "seen": "캡션 4번 「웨스트우동, 800엔 명란 우동」, slide_06.jpg 카드 「웨스트우동 📍2 Chome-3-10 Tenjin, Chuo Ward, Fukuoka, 800엔 명란 가마타마 우동」",
+   "reason": "캡션과 카드가 소개한 칸인데 연결이 없다. 체인이지만 카드 주소가 매장을 가른다. 웹 검색(타베로그 40024290)에서 ウエスト うどん 天神店 이 中央区天神2丁目3-10 이다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJ2Yn8p4WRQTUR0KVOvh4PBtc",
+    "name": "웨스트 우동 텐진점",
+    "local_name": "うどんウエスト 天神店",
+    "category": "음식점",
+    "address": "2 Chome-3-10 Tenjin, Chuo Ward, Fukuoka, 810-0001 일본",
+    "latitude": 33.5868242,
+    "longitude": 130.3983466,
+    "telephone": "+81 92-737-2011",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 한국어 이름은 「웨스트우동」, 분류는 우동 전문점이다."
+   },
+   "found_shop": {
+    "name": "웨스트 우동 텐진점",
+    "local_name": "ウエスト うどん 天神店",
+    "address": "福岡県福岡市中央区天神2-3-10",
+    "note": "4번 칸. 카드 주소 2 Chome-3-10 Tenjin 과 타베로그 주소가 같다(전화 092-737-2011)."
+   }
+  },
+  {
+   "shortcode": "Dgb_pJ7mHtK",
+   "media_id": 18921,
+   "order": 2,
+   "name_in_post": "키와미야 모츠나베",
+   "place": null,
+   "seen": "캡션 2번 「키와미야 모츠나베, 미소 모츠나베 / 키와미야 함바그」, slide_04.jpg 카드 「키와미야 함바그에서 운영하는 모츠나베집이라 사이드로 함바그도 줄서지 않고 먹을수가 있다」",
+   "reason": "소개한 가게지만 もつ鍋 極味や 는 赤坂店, 西新店 등 여러 매장이 있고 캡션, 카드, 사진에 매장을 가를 단서가 없다. 12-02 감사의 같은 계정 글(DgZPDx9EyC6) 판단과 같다."
+  },
+  {
+   "shortcode": "Dgb_pJ7mHtK",
+   "media_id": 18921,
+   "order": 5,
+   "name_in_post": "야키니쿠 가쿠라",
+   "place": null,
+   "seen": "캡션 5번 「야키니쿠 가쿠라, 1인 6,000엔 야키니쿠 코스 정식」, slide_13.jpg 카드 「야키니쿠 가쿠라, 후쿠오카 캐널시티에 가족들과 여행중이라면」",
+   "reason": "캡션과 카드가 소개한 칸인데 연결이 없다. 카드의 「캐널시티」가 매장을 가르는 단서이고, 12-02 감사에서 같은 계정 글의 같은 칸을 캐널시티에서 걸어서 1분인 焼肉かくら 祇園店으로 정했다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJObeqommRQTURD1YnOo-oI5M",
+    "name": "야키니쿠 가쿠라 기온점",
+    "local_name": "焼肉かくら 祇園町店",
+    "category": "음식점",
+    "address": "일본 〒812-0038 Fukuoka, Hakata Ward, Gionmachi, 9−3 2F",
+    "latitude": 33.589935,
+    "longitude": 130.412488,
+    "telephone": "+81 92-261-2766",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "확인만 칸이다. 구글 지도 한국어 이름은 「야키니쿠 카쿠라 기온마치점」, 분류는 야키니쿠 전문식당이다."
+   },
+   "found_shop": {
+    "name": "야키니쿠 가쿠라 기온점",
+    "local_name": "焼肉かくら 祇園町店",
+    "address": "福岡県福岡市博多区祇園町9-3 2F",
+    "note": "5번 칸. 12-02 감사 때 구글 지도에서 찾은 장소 ID 는 ChIJObeqommRQTURD1YnOo-oI5M(焼肉かくら 祇園町店, Gionmachi 9-3 2F)다."
+   }
+  },
+  {
+   "shortcode": "DgcbE4dTA4W",
+   "media_id": 18927,
+   "order": 3,
+   "name_in_post": "러쉬 (LUSH)",
+   "place": null,
+   "seen": "f06.jpg 의 「3. 러쉬」 매장(텐진 지하상가 통로의 매장)",
+   "reason": "캡션 3번 칸이고 캡션이 「여기까지 텐진 지하상가에서 쇼핑하고」라고 적어 텐진 지하상가 매장으로 특정했다. 해외 장소라 구글 지도에서 찾는다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJ7R09tY-RQTURw4FDZPxBiWE",
+    "name": "러쉬 (LUSH)",
+    "local_name": "LUSH 天神地下街店",
+    "category": "쇼핑",
+    "address": "일본 〒220 Fukuoka, Chuo Ward, Tenjin, 2 天神地下街 West 4th Block, JP 810-0001",
+    "latitude": 33.59051,
+    "longitude": 130.39929,
+    "telephone": "+81 92-717-3220",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 한국어 이름은 「LUSH 텐진 지하상가점」, 분류는 화장품 판매점이고 건물 표시는 B1층 텐진 지하상가다."
+   },
+   "found_shop": {
+    "name": "러쉬 (LUSH)",
+    "local_name": "LUSH 天神地下街店",
+    "address": "福岡県福岡市中央区天神2丁目 天神地下街",
+    "note": "캡션 3번 칸, f06.jpg 의 「3. 러쉬」 매장(텐진 지하상가 통로의 매장). 캡션이 1~7번을 텐진 지하상가 매장이라고 적었고 영상의 천장 조명도 지하상가 통로다. 매장 번호는 확인하지 못했다."
+   }
+  },
+  {
+   "shortcode": "DgcbE4dTA4W",
+   "media_id": 18927,
+   "order": 4,
+   "name_in_post": "트러플 베이커리",
+   "place": null,
+   "seen": "f07.jpg 의 「4. 트러플 베이커리」 소금빵",
+   "reason": "캡션 4번 칸이고 캡션이 「여기까지 텐진 지하상가에서 쇼핑하고」라고 적어 텐진 지하상가 매장으로 특정했다. 해외 장소라 구글 지도에서 찾는다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJhdYMNACRQTURjeleSTk9_vI",
+    "name": "트러플 베이커리",
+    "local_name": "TruffleBAKERY（トリュフベーカリー）天神地下街店",
+    "category": "카페",
+    "address": "일본 〒810-0001 Fukuoka, Chuo Ward, Tenjin, 2 Chome−12−地下3 2番街300号",
+    "latitude": 33.5914932,
+    "longitude": 130.398839,
+    "telephone": "+81 92-406-4882",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 한국어 이름은 「트러플 베이커리 텐진지하가점」, 분류는 卸売パン屋(빵집)이고 건물 표시는 B1층 텐진 지하상가다."
+   },
+   "found_shop": {
+    "name": "트러플 베이커리",
+    "local_name": "TruffleBAKERY(トリュフベーカリー) 天神地下街の店舗",
+    "address": "福岡県福岡市中央区天神2丁目 天神地下街",
+    "note": "캡션 4번 칸, f07.jpg 의 「4. 트러플 베이커리」 소금빵. 캡션이 1~7번을 텐진 지하상가 매장이라고 적었고 영상의 천장 조명도 지하상가 통로다. 매장 번호는 확인하지 못했다."
+   }
+  },
+  {
+   "shortcode": "DgcbE4dTA4W",
+   "media_id": 18927,
+   "order": 5,
+   "name_in_post": "산리오",
+   "place": null,
+   "seen": "f08.jpg 의 「5. 산리오」 매장과 Sanrio 간판",
+   "reason": "캡션 5번 칸이고 캡션이 「여기까지 텐진 지하상가에서 쇼핑하고」라고 적어 텐진 지하상가 매장으로 특정했다. 해외 장소라 구글 지도에서 찾는다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJK3l2W46RQTURY42xwgOedFQ",
+    "name": "산리오",
+    "local_name": "Sanrio 天神地下街店",
+    "category": "쇼핑",
+    "address": "일본 〒810-0001 Fukuoka, Chuo Ward, Tenjin, 2 Chome 天神地下街 地下3 号東2番街304号",
+    "latitude": 33.5914372,
+    "longitude": 130.3986175,
+    "telephone": "+81 92-726-3091",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 이름은 「Sanrio Tenjin Chikagai」, 분류는 상점이고 건물 표시는 B1층 텐진 지하상가다. 방문자 업데이트에 2025년 9월 11일 오픈이라고 적혀 있다."
+   },
+   "found_shop": {
+    "name": "산리오",
+    "local_name": "サンリオ ショップ(天神地下街の店舗)",
+    "address": "福岡県福岡市中央区天神2丁目 天神地下街",
+    "note": "캡션 5번 칸, f08.jpg 의 「5. 산리오」 매장과 Sanrio 간판. 캡션이 1~7번을 텐진 지하상가 매장이라고 적었고 영상의 천장 조명도 지하상가 통로다. 매장 번호는 확인하지 못했다."
+   }
+  },
+  {
+   "shortcode": "DgcbE4dTA4W",
+   "media_id": 18927,
+   "order": 6,
+   "name_in_post": "salut!",
+   "place": null,
+   "seen": "f09.jpg, f10.jpg 의 「6. Salut」 매장",
+   "reason": "캡션 6번 칸이고 캡션이 「여기까지 텐진 지하상가에서 쇼핑하고」라고 적어 텐진 지하상가 매장으로 특정했다. 해외 장소라 구글 지도에서 찾는다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJSY2SZ46RQTURs5BbRT60qzc",
+    "name": "salut!",
+    "local_name": "サリュ（salut!）福岡天神地下街店",
+    "category": "쇼핑",
+    "address": "일본 〒810-0001 Fukuoka, Chuo Ward, Tenjin, 2 Chome−12, 地下3号天神地下街320号",
+    "latitude": 33.5919529,
+    "longitude": 130.3986752,
+    "telephone": "+81 92-732-3107",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 이름은 「salut!」, 분류는 생활용품점이고 건물 표시는 B1층 텐진 지하상가다."
+   },
+   "found_shop": {
+    "name": "salut!",
+    "local_name": "salut! 天神地下街店",
+    "address": "福岡県福岡市中央区天神2丁目 天神地下街",
+    "note": "캡션 6번 칸, f09.jpg, f10.jpg 의 「6. Salut」 매장. 캡션이 1~7번을 텐진 지하상가 매장이라고 적었고 영상의 천장 조명도 지하상가 통로다. 매장 번호는 확인하지 못했다."
+   }
+  },
+  {
+   "shortcode": "DgcbE4dTA4W",
+   "media_id": 18927,
+   "order": 7,
+   "name_in_post": "네추럴키친",
+   "place": null,
+   "seen": "f11.jpg, f12.jpg 의 「7. 네츄럴키친」 매장과 NATURAL KITCHEN 간판",
+   "reason": "캡션 7번 칸이고 캡션이 「여기까지 텐진 지하상가에서 쇼핑하고」라고 적어 텐진 지하상가 매장으로 특정했다. 해외 장소라 구글 지도에서 찾는다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJl58vRI6RQTUR7-0PBLj55oM",
+    "name": "네추럴키친",
+    "local_name": "ナチュラルキッチン アンド 福岡天神地下街店",
+    "category": "쇼핑",
+    "address": "天神地下街 West 1st Block, 2 Chome-12-地下3 Tenjin, Chuo Ward, Fukuoka, 810-0001 일본",
+    "latitude": 33.5924407,
+    "longitude": 130.3984535,
+    "telephone": "+81 92-712-4005",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 한국어 이름은 「내추럴 키친 텐진지하가점」, 분류는 ギフトショップ(선물 가게)이고 건물 표시는 B1층 텐진 지하상가다. 장소 화면에 「영업이 종료된 장소일 수도 있습니다」 알림이 붙어 있으나 폐업함 표시는 없고 영업시간은 「영업 중, 오후 8:00에 영업 종료」로 뜬다."
+   },
+   "found_shop": {
+    "name": "네추럴키친",
+    "local_name": "NATURAL KITCHEN &(ナチュラルキッチン アンド) 天神地下街店",
+    "address": "福岡県福岡市中央区天神2丁目 天神地下街",
+    "note": "캡션 7번 칸, f11.jpg, f12.jpg 의 「7. 네츄럴키친」 매장과 NATURAL KITCHEN 간판. 캡션이 1~7번을 텐진 지하상가 매장이라고 적었고 영상의 천장 조명도 지하상가 통로다. 매장 번호는 확인하지 못했다."
+   }
+  },
+  {
+   "shortcode": "DgcbE4dTA4W",
+   "media_id": 18927,
+   "order": 8,
+   "name_in_post": "유니클로",
+   "place": null,
+   "seen": "f13.jpg 「지하상가에서 유니클로 + GU + 세리아」와 캡션 ✔️ 목록",
+   "reason": "캡션 ✔️ 목록과 f13.jpg 자막의 매장이다. 텐진 지하상가와 이어진 유니클로로 미나텐진 매장을 적었다. 영상 자막은 지하상가에서 산 체인 브랜드만 말하고 매장 이름이나 간판이 없어, 지점 단서가 없는 체인 칸으로 보고 붙이지 않는다(본 세션, 세리아 칸과 같음)."
+  },
+  {
+   "shortcode": "DgcbE4dTA4W",
+   "media_id": 18927,
+   "order": 9,
+   "name_in_post": "GU",
+   "place": null,
+   "seen": "f13.jpg 「지하상가에서 유니클로 + GU + 세리아」와 캡션 ✔️ 목록",
+   "reason": "캡션 ✔️ 목록과 f13.jpg 자막의 매장이다. 유니클로와 같은 미나텐진 매장을 적었다. 영상 자막은 지하상가에서 산 체인 브랜드만 말하고 매장 이름이나 간판이 없어, 지점 단서가 없는 체인 칸으로 보고 붙이지 않는다(본 세션, 세리아 칸과 같음)."
+  },
+  {
+   "shortcode": "DgcbE4dTA4W",
+   "media_id": 18927,
+   "order": 10,
+   "name_in_post": "세리아",
+   "place": null,
+   "seen": "f13.jpg 「지하상가에서 유니클로 + GU + 세리아」와 캡션 ✔️ 목록",
+   "reason": "캡션 ✔️ 목록과 f13.jpg 자막에 있지만, 텐진의 어느 세리아 매장인지 가를 건물이나 매장 이름이 영상과 캡션에 없고 웹 검색으로도 지하상가와 이어진 매장을 특정하지 못해 found_shop 을 비운다."
+  },
+  {
+   "shortcode": "DgcKY11EpvO",
+   "media_id": 18938,
+   "order": 9,
+   "name_in_post": "바이디스튜디오",
+   "place": {
+    "kakao_place_id": "103998375",
+    "name": "바이디스튜디오",
+    "address": "경기 고양시 일산동구 정발산동 1278-4",
+    "road_address": "경기 고양시 일산동구 일산로372번길 35",
+    "latitude": 37.66909483180576,
+    "longitude": 126.7838951951105,
+    "category": "가정,생활 > 꽃집,꽃배달",
+    "telephone": "010-3239-0907",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/103998375",
+     "menus": null
+    }
+   },
+   "seen": "slide_17.jpg 밤패스 포스터의 참여 매장 「바이디스튜디오」, 캡션 「함께하는 밤리단길 16개 매장」 @ 16개",
+   "reason": "캡션과 포스터가 함께 소개한 밤리단길 참여 매장 16곳 가운데 사진 카드가 없어 붙지 않은 칸이다. 카카오 103998375 가 이름이 같은 일산동구 매장이고 영업 중이다(꽃집(FLOWER STUDIO), 정발산동 일산로372번길 35)."
+  },
+  {
+   "shortcode": "DgcKY11EpvO",
+   "media_id": 18938,
+   "order": 10,
+   "name_in_post": "라이프프레이",
+   "place": {
+    "kakao_place_id": "2073585533",
+    "name": "라이프프레이",
+    "address": "경기 고양시 일산동구 정발산동 1281-5",
+    "road_address": "경기 고양시 일산동구 산두로 151",
+    "latitude": 37.67103032561858,
+    "longitude": 126.78449259633716,
+    "category": "가정,생활 > 패션 > 의류판매",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "slide_17.jpg 밤패스 포스터의 참여 매장 「라이프프레이」, 캡션 「함께하는 밤리단길 16개 매장」 @ 16개",
+   "reason": "캡션과 포스터가 함께 소개한 밤리단길 참여 매장 16곳 가운데 사진 카드가 없어 붙지 않은 칸이다. 카카오 2073585533 가 이름이 같은 일산동구 매장이고 영업 중이다(빈티지숍(VINTAGE SHOP), 밤리단길 산두로 151. 일산에는 장항동 웨스턴돔 매장(1788305112)도 있지만 밤리단길 16개 매장 행사라 정발산동 밤리단길 매장을 골랐다. 검색 API 에 없어 카카오맵 웹 상세 값을 썼고 영업시간과 메뉴는 없다)."
+  },
+  {
+   "shortcode": "DgcKY11EpvO",
+   "media_id": 18938,
+   "order": 11,
+   "name_in_post": "베르니케",
+   "place": {
+    "kakao_place_id": "1966810260",
+    "name": "베르니케 밤리단길점",
+    "address": "경기 고양시 일산동구 정발산동 1273-9",
+    "road_address": "경기 고양시 일산동구 산두로 138",
+    "latitude": 37.6700103325202,
+    "longitude": 126.78543405826,
+    "category": "가정,생활 > 문구,사무용품 > 디자인문구",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1966810260",
+     "menus": null
+    }
+   },
+   "seen": "slide_17.jpg 밤패스 포스터의 참여 매장 「베르니케」, 캡션 「함께하는 밤리단길 16개 매장」 @ 16개",
+   "reason": "캡션과 포스터가 함께 소개한 밤리단길 참여 매장 16곳 가운데 사진 카드가 없어 붙지 않은 칸이다. 카카오 1966810260 가 이름이 같은 일산동구 매장이고 영업 중이다(선물 가게(GIFT SHOP), 베르니케 밤리단길점)."
+  },
+  {
+   "shortcode": "DgcKY11EpvO",
+   "media_id": 18938,
+   "order": 12,
+   "name_in_post": "미미주점",
+   "place": {
+    "kakao_place_id": "1657751439",
+    "name": "미미주점",
+    "address": "경기 고양시 일산동구 정발산동 713-11",
+    "road_address": "경기 고양시 일산동구 대산로11번길 81",
+    "latitude": 37.6665885218177,
+    "longitude": 126.772042388325,
+    "category": "음식점 > 술집 > 호프,요리주점",
+    "telephone": "031-932-6022",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "게딱지 명란 파스타",
+      "price": 14000
+     },
+     {
+      "name": "와인절인 소갈비살 구이",
+      "price": 27000
+     },
+     {
+      "name": "미미 감바스",
+      "price": 17000
+     },
+     {
+      "name": "미미 소고기 모듬 전골",
+      "price": 26000
+     },
+     {
+      "name": "마늘삼겹살 구이&두부김치",
+      "price": 20000
+     },
+     {
+      "name": "항정살 소금구이&파절이",
+      "price": 20000
+     },
+     {
+      "name": "겉바속촉 통삼겹 데리야끼",
+      "price": 20000
+     },
+     {
+      "name": "철판 고추장 쭈삼&키조개 관자 구이",
+      "price": 28000
+     },
+     {
+      "name": "관자 빠다야끼",
+      "price": 17000
+     },
+     {
+      "name": "먹태 직화구이",
+      "price": 16000
+     },
+     {
+      "name": "통삼겹 묵은지 김치찜",
+      "price": 25000
+     },
+     {
+      "name": "쉬림프 크림 스튜",
+      "price": 19000
+     },
+     {
+      "name": "로제 토마토 크림 스튜",
+      "price": 19000
+     },
+     {
+      "name": "카프레제 샐러드",
+      "price": 14000
+     },
+     {
+      "name": "미미치즈김치 리조또",
+      "price": 10000
+     },
+     {
+      "name": "치즈 퐁당 새우",
+      "price": 10000
+     },
+     {
+      "name": "해물라면",
+      "price": 8000
+     },
+     {
+      "name": "샐러리&명란마요",
+      "price": 8000
+     },
+     {
+      "name": "뚝배기 소고기 두부탕",
+      "price": 10000
+     },
+     {
+      "name": "생연어회 (일일 한정)",
+      "price": 28000
+     },
+     {
+      "name": "광어회 묵은지와 간장새우 (2인)",
+      "price": 28000
+     },
+     {
+      "name": "광어회 묵은지와 간장새우 (3~4인)",
+      "price": 43000
+     },
+     {
+      "name": "광어,연어회와 간장새우 (2인)",
+      "price": 29000
+     },
+     {
+      "name": "광어,연어회와 간장새우 (3~4인)",
+      "price": 45000
+     },
+     {
+      "name": "항정살 소금구이&파절임",
+      "price": 20000
+     },
+     {
+      "name": "미나리 불삼겹 김치범벅",
+      "price": 18000
+     },
+     {
+      "name": "가리비 백합 연포탕",
+      "price": 29000
+     },
+     {
+      "name": "철판 고추장 쭈삼 (feat. 키조개 관자 구이)",
+      "price": 28000
+     },
+     {
+      "name": "통삼겹 데리야끼",
+      "price": 20000
+     },
+     {
+      "name": "제철 가리비 통 찜",
+      "price": 13000
+     },
+     {
+      "name": "치즈김치 리조또",
+      "price": 10000
+     },
+     {
+      "name": "치즈 토마토 샐러드",
+      "price": 13000
+     },
+     {
+      "name": "통감자 치즈 명란구이",
+      "price": 8000
+     },
+     {
+      "name": "미미 가지볶음",
+      "price": 8000
+     },
+     {
+      "name": "샐러리와 명란마요",
+      "price": 8000
+     },
+     {
+      "name": "허니 치즈 아이스크림",
+      "price": 6000
+     },
+     {
+      "name": "빵추가 (스튜,감바스)",
+      "price": 2000
+     },
+     {
+      "name": "즉석밥",
+      "price": 2000
+     },
+     {
+      "name": "서울의 밤 25%",
+      "price": 15000
+     },
+     {
+      "name": "빙탄복",
+      "price": 12000
+     },
+     {
+      "name": "니모메",
+      "price": 15000
+     },
+     {
+      "name": "고백",
+      "price": 14000
+     },
+     {
+      "name": "요새로제",
+      "price": 26000
+     },
+     {
+      "name": "황금보리 17%",
+      "price": 17000
+     },
+     {
+      "name": "장수 오미자주",
+      "price": 12000
+     },
+     {
+      "name": "술샘",
+      "price": 19000
+     },
+     {
+      "name": "화요 25%",
+      "price": 25000
+     },
+     {
+      "name": "연남연가",
+      "price": 10000
+     },
+     {
+      "name": "메론 하이볼",
+      "price": 8000
+     },
+     {
+      "name": "자몽 하이볼",
+      "price": 8000
+     },
+     {
+      "name": "레몬 하이볼",
+      "price": 8000
+     },
+     {
+      "name": "망고 하이볼",
+      "price": 8000
+     },
+     {
+      "name": "블루베리 하이볼",
+      "price": 8000
+     },
+     {
+      "name": "오리지날 하이볼",
+      "price": 7000
+     },
+     {
+      "name": "한라산 21도",
+      "price": 6000
+     },
+     {
+      "name": "별빛청하",
+      "price": 6000
+     },
+     {
+      "name": "처음처럼",
+      "price": 5000
+     },
+     {
+      "name": "진로",
+      "price": 5000
+     },
+     {
+      "name": "참이슬",
+      "price": 5000
+     },
+     {
+      "name": "새로",
+      "price": 5000
+     },
+     {
+      "name": "레몬 슬라이스",
+      "price": 2000
+     },
+     {
+      "name": "토닉워터",
+      "price": 3000
+     },
+     {
+      "name": "카스",
+      "price": 5000
+     },
+     {
+      "name": "테라",
+      "price": 5000
+     },
+     {
+      "name": "테라 생맥주",
+      "price": 5000
+     },
+     {
+      "name": "콜라",
+      "price": 2000
+     },
+     {
+      "name": "사이다",
+      "price": 2000
+     },
+     {
+      "name": "환타",
+      "price": 2000
+     },
+     {
+      "name": "카르멘 톨텐 메를로",
+      "price": 26000
+     },
+     {
+      "name": "베어풋, 피노누아",
+      "price": 34000
+     },
+     {
+      "name": "페냐솔 화이트 브뤼",
+      "price": 26000
+     },
+     {
+      "name": "산라헬레나 까르베네 쇼비뇽",
+      "price": 24000
+     },
+     {
+      "name": "비냐 에이포 쇼비뇽 블랑",
+      "price": 22000
+     },
+     {
+      "name": "빌라 욜란다 모스카토 로제",
+      "price": 38000
+     },
+     {
+      "name": "호랑이 생막걸리",
+      "price": 7000
+     },
+     {
+      "name": "호땅 막걸리",
+      "price": 7000
+     },
+     {
+      "name": "김포선호 막걸리",
+      "price": 7000
+     },
+     {
+      "name": "담은 1932 (구름 막걸리)",
+      "price": 22000
+     },
+     {
+      "name": "붉은 원숭이",
+      "price": 19000
+     },
+     {
+      "name": "글렌피딕 12년 (glass)",
+      "price": 10000
+     },
+     {
+      "name": "글렌피딕 12년 (bottle)",
+      "price": 200000
+     },
+     {
+      "name": "글렌피딕 15년 (glass)",
+      "price": 13000
+     },
+     {
+      "name": "글렌피딕 15년 (bottle)",
+      "price": 250000
+     },
+     {
+      "name": "멕켈란 12년 (glass)",
+      "price": 12000
+     },
+     {
+      "name": "멕켈란 12년 (bottle)",
+      "price": 230000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1657751439",
+     "menus": "https://place.map.kakao.com/1657751439"
+    }
+   },
+   "seen": "slide_17.jpg 밤패스 포스터의 참여 매장 「미미주점」, 캡션 「함께하는 밤리단길 16개 매장」 @ 16개",
+   "reason": "캡션과 포스터가 함께 소개한 밤리단길 참여 매장 16곳 가운데 사진 카드가 없어 붙지 않은 칸이다. 카카오 1657751439 가 이름이 같은 일산동구 매장이고 영업 중이다(다이닝바, 정발산동 대산로11번길 81)."
+  },
+  {
+   "shortcode": "DgcKY11EpvO",
+   "media_id": 18938,
+   "order": 13,
+   "name_in_post": "선넘은파스타",
+   "place": {
+    "kakao_place_id": "896358579",
+    "name": "선넘은파스타",
+    "address": "경기 고양시 일산동구 정발산동 1285-15",
+    "road_address": "경기 고양시 일산동구 일산로380번길 63-11",
+    "latitude": 37.67122401943745,
+    "longitude": 126.78399103474867,
+    "category": "음식점 > 양식 > 이탈리안",
+    "telephone": "031-921-0815",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "관자 로제 파스타",
+      "price": 16900
+     },
+     {
+      "name": "부추 오일 파스타",
+      "price": 14900
+     },
+     {
+      "name": "참나물 샐러드 피자",
+      "price": 17900
+     },
+     {
+      "name": "새우 오일 파스타",
+      "price": 14900
+     },
+     {
+      "name": "고수 파스타",
+      "price": 14900
+     },
+     {
+      "name": "토마토 해장 파스타",
+      "price": 17900
+     },
+     {
+      "name": "새우 바질 크림 파스타",
+      "price": 16900
+     },
+     {
+      "name": "베이컨 까르보나라",
+      "price": 14900
+     },
+     {
+      "name": "우삼겹 토마토 파스타",
+      "price": 14900
+     },
+     {
+      "name": "토마토 치즈 피자 (마르게리타)",
+      "price": 15900
+     },
+     {
+      "name": "오꼬노미 크림 피자",
+      "price": 17900
+     },
+     {
+      "name": "머쉬룸트러플리조또",
+      "price": 15900
+     },
+     {
+      "name": "토마토리조또",
+      "price": 15900
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/896358579",
+     "menus": "https://place.map.kakao.com/896358579"
+    }
+   },
+   "seen": "slide_17.jpg 밤패스 포스터의 참여 매장 「선넘은파스타」, 캡션 「함께하는 밤리단길 16개 매장」 @ 16개",
+   "reason": "캡션과 포스터가 함께 소개한 밤리단길 참여 매장 16곳 가운데 사진 카드가 없어 붙지 않은 칸이다. 카카오 896358579 가 이름이 같은 일산동구 매장이고 영업 중이다(파스타, 정발산동 일산로380번길 63-11)."
+  },
+  {
+   "shortcode": "DgcKY11EpvO",
+   "media_id": 18938,
+   "order": 14,
+   "name_in_post": "카페 랭리",
+   "place": {
+    "kakao_place_id": "1883845285",
+    "name": "카페 랭리 밤리단길점",
+    "address": "경기 고양시 일산동구 정발산동 1297-4",
+    "road_address": "경기 고양시 일산동구 일산로380번길 5-13",
+    "latitude": 37.6696231027192,
+    "longitude": 126.781610868649,
+    "category": "음식점 > 카페 > 테마카페 > 디저트카페",
+    "telephone": "0502-5553-3172",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "에스프레소 크렘 브륄레",
+      "price": 7900
+     },
+     {
+      "name": "런던포그",
+      "price": 5500
+     },
+     {
+      "name": "레몬 소르베 에이드",
+      "price": 6500
+     },
+     {
+      "name": "망고 말차 라떼",
+      "price": 6500
+     },
+     {
+      "name": "라즈베리 에스프레소 토닉",
+      "price": 7500
+     },
+     {
+      "name": "핸드드립",
+      "price": 6500
+     },
+     {
+      "name": "배치브루드립",
+      "price": 4500
+     },
+     {
+      "name": "에스프레소",
+      "price": 4500
+     },
+     {
+      "name": "아메리카노",
+      "price": 4500
+     },
+     {
+      "name": "아인슈페너",
+      "price": 6500
+     },
+     {
+      "name": "플랫화이트",
+      "price": 5000
+     },
+     {
+      "name": "카푸치노",
+      "price": 5000
+     },
+     {
+      "name": "바닐라빈라떼",
+      "price": 5500
+     },
+     {
+      "name": "연유라떼",
+      "price": 5500
+     },
+     {
+      "name": "캐러멜라떼",
+      "price": 5500
+     },
+     {
+      "name": "카페모카",
+      "price": 5500
+     },
+     {
+      "name": "초코크림라떼",
+      "price": 6500
+     },
+     {
+      "name": "초콜릿라떼",
+      "price": 5000
+     },
+     {
+      "name": "말차라떼",
+      "price": 5500
+     },
+     {
+      "name": "호지차라떼",
+      "price": 5500
+     },
+     {
+      "name": "키즈밀크",
+      "price": 3500
+     },
+     {
+      "name": "유자말차스파클링",
+      "price": 5500
+     },
+     {
+      "name": "수제레몬티",
+      "price": 4000
+     },
+     {
+      "name": "시트러스 캐모마일",
+      "price": 4000
+     },
+     {
+      "name": "빌베리 루이보스",
+      "price": 4000
+     },
+     {
+      "name": "스트로베리 민트",
+      "price": 4000
+     },
+     {
+      "name": "바닐라 얼그레이",
+      "price": 4000
+     },
+     {
+      "name": "딸기라떼",
+      "price": 6000
+     },
+     {
+      "name": "스트로베리말차라떼",
+      "price": 6500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1883845285",
+     "menus": "https://place.map.kakao.com/1883845285"
+    }
+   },
+   "seen": "slide_17.jpg 밤패스 포스터의 참여 매장 「카페 랭리」, 캡션 「함께하는 밤리단길 16개 매장」 @ 16개",
+   "reason": "캡션과 포스터가 함께 소개한 밤리단길 참여 매장 16곳 가운데 사진 카드가 없어 붙지 않은 칸이다. 카카오 1883845285 가 이름이 같은 일산동구 매장이고 영업 중이다(카페, 카페 랭리 밤리단길점)."
+  },
+  {
+   "shortcode": "DgcKY11EpvO",
+   "media_id": 18938,
+   "order": 15,
+   "name_in_post": "미아마미아",
+   "place": {
+    "kakao_place_id": "57761584",
+    "name": "미아마미아",
+    "address": "경기 고양시 일산동구 정발산동 1284-2",
+    "road_address": "경기 고양시 일산동구 일산로380번길 63-24",
+    "latitude": 37.67152939436555,
+    "longitude": 126.78346874322307,
+    "category": "음식점 > 카페",
+    "telephone": "070-8648-0367",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "바스크 치즈 브륄레",
+      "price": 7500
+     },
+     {
+      "name": "아메리카노",
+      "price": 5500
+     },
+     {
+      "name": "라떼",
+      "price": 6000
+     },
+     {
+      "name": "플랫화이트",
+      "price": 5800
+     },
+     {
+      "name": "바닐라라떼",
+      "price": 6500
+     },
+     {
+      "name": "제주말차라떼",
+      "price": 6500
+     },
+     {
+      "name": "딸기연유라떼",
+      "price": 6500
+     },
+     {
+      "name": "얼린포도",
+      "price": 5000
+     },
+     {
+      "name": "감자튀김",
+      "price": 7000
+     },
+     {
+      "name": "미아슈페너",
+      "price": 7000
+     },
+     {
+      "name": "초콜릿라떼",
+      "price": 6500
+     },
+     {
+      "name": "사과 에이드",
+      "price": 6500
+     },
+     {
+      "name": "자두 에이드",
+      "price": 6500
+     },
+     {
+      "name": "허니 레몬티",
+      "price": 6500
+     },
+     {
+      "name": "블랜딩 티",
+      "price": 6000
+     },
+     {
+      "name": "코코넛 말차 클라우드",
+      "price": 7500
+     },
+     {
+      "name": "리얼수박주스",
+      "price": 8000
+     },
+     {
+      "name": "아사이 볼",
+      "price": 11500
+     },
+     {
+      "name": "벨기에 초콜릿 브라우니",
+      "price": 8000
+     },
+     {
+      "name": "어글리 딸기잼 스콘",
+      "price": 5500
+     },
+     {
+      "name": "오레츄",
+      "price": 2500
+     },
+     {
+      "name": "바나나츄",
+      "price": 2500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/57761584",
+     "menus": "https://place.map.kakao.com/57761584"
+    }
+   },
+   "seen": "slide_17.jpg 밤패스 포스터의 참여 매장 「미아마미아」, 캡션 「함께하는 밤리단길 16개 매장」 @ 16개",
+   "reason": "캡션과 포스터가 함께 소개한 밤리단길 참여 매장 16곳 가운데 사진 카드가 없어 붙지 않은 칸이다. 카카오 57761584 가 이름이 같은 일산동구 매장이고 영업 중이다(카페, 정발산동 일산로380번길 63-24)."
+  },
+  {
+   "shortcode": "DgcKY11EpvO",
+   "media_id": 18938,
+   "order": 16,
+   "name_in_post": "사꼬",
+   "place": {
+    "kakao_place_id": "1847621732",
+    "name": "사꼬",
+    "address": "경기 고양시 일산동구 정발산동 1126",
+    "road_address": "경기 고양시 일산동구 산두로261번길 2",
+    "latitude": 37.6755601174668,
+    "longitude": 126.77657069374422,
+    "category": "음식점 > 술집 > 일본식주점",
+    "telephone": "010-2574-1045",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "광어+연어 사시미",
+      "price": 28000
+     },
+     {
+      "name": "사꼬뎅 세트 (사사미+꼬치모둠+오뎅탕)",
+      "price": 39900
+     },
+     {
+      "name": "사꼬 세트 (사사미+꼬치모둠)",
+      "price": 34900
+     },
+     {
+      "name": "사뎅 세트 (사사미+오뎅탕)",
+      "price": 29900
+     },
+     {
+      "name": "꼬뎅 세트 (꼬치모둠+오뎅탕)",
+      "price": 23900
+     },
+     {
+      "name": "제철 모둠회",
+      "price": null
+     },
+     {
+      "name": "제철 숙성 사시미",
+      "price": 38000
+     },
+     {
+      "name": "숙성 광어 사시미",
+      "price": 28000
+     },
+     {
+      "name": "생연어 사시미",
+      "price": 28000
+     },
+     {
+      "name": "닭꼬치 (1p)",
+      "price": 3000
+     },
+     {
+      "name": "닭껍질 꼬치 (1p)",
+      "price": 3000
+     },
+     {
+      "name": "생염통 꼬치 (1p)",
+      "price": 3000
+     },
+     {
+      "name": "돼지 꼬치 (1p)",
+      "price": 3000
+     },
+     {
+      "name": "방울토마토 꼬치 (1p)",
+      "price": 3000
+     },
+     {
+      "name": "꼬치 5종 세트",
+      "price": 14900
+     },
+     {
+      "name": "얼큰해장라면",
+      "price": 6000
+     },
+     {
+      "name": "유부어묵우동",
+      "price": 8000
+     },
+     {
+      "name": "뚝배기 오뎅탕",
+      "price": 9900
+     },
+     {
+      "name": "뚝배기 짬뽕탕",
+      "price": 17000
+     },
+     {
+      "name": "광어초밥 (1p)",
+      "price": 2500
+     },
+     {
+      "name": "연어초밥 (1p)",
+      "price": 3000
+     },
+     {
+      "name": "광어초밥 (10p)",
+      "price": 19900
+     },
+     {
+      "name": "연어초밥 (10p)",
+      "price": 21900
+     },
+     {
+      "name": "광어(5p)+연어(5p)",
+      "price": 20900
+     },
+     {
+      "name": "파인애플 샤베트",
+      "price": 9900
+     },
+     {
+      "name": "뚝배기 떡볶이",
+      "price": 12000
+     },
+     {
+      "name": "오꼬노미야끼",
+      "price": 17000
+     },
+     {
+      "name": "마른황태구이",
+      "price": 17000
+     },
+     {
+      "name": "가라아게+감자튀김",
+      "price": 19900
+     },
+     {
+      "name": "토닉워터 (진로)",
+      "price": 3000
+     },
+     {
+      "name": "논알콜 하이볼 (얼그레이,모히또)",
+      "price": 6000
+     },
+     {
+      "name": "처음처럼",
+      "price": 5000
+     },
+     {
+      "name": "참이슬",
+      "price": 5000
+     },
+     {
+      "name": "진로",
+      "price": 5000
+     },
+     {
+      "name": "새로",
+      "price": 5000
+     },
+     {
+      "name": "청하",
+      "price": 6000
+     },
+     {
+      "name": "한라산",
+      "price": 6000
+     },
+     {
+      "name": "카스",
+      "price": 5000
+     },
+     {
+      "name": "테라",
+      "price": 5000
+     },
+     {
+      "name": "크러시",
+      "price": 5000
+     },
+     {
+      "name": "켈리 생맥주 (425ml)",
+      "price": 5000
+     },
+     {
+      "name": "아사히 생맥주 (420ml)",
+      "price": 8000
+     },
+     {
+      "name": "산토리 하이볼",
+      "price": 8000
+     },
+     {
+      "name": "짐빔 하이볼",
+      "price": 8000
+     },
+     {
+      "name": "피치트리 하이볼",
+      "price": 8000
+     },
+     {
+      "name": "봄베이진 하이볼",
+      "price": 8000
+     },
+     {
+      "name": "스코티쉬파이퍼 하이볼",
+      "price": 8000
+     },
+     {
+      "name": "얼그레이 하이볼",
+      "price": 8000
+     },
+     {
+      "name": "일품진로",
+      "price": 30000
+     },
+     {
+      "name": "화요 25도",
+      "price": 30000
+     },
+     {
+      "name": "사케 도쿠리 (180ml)",
+      "price": 12000
+     },
+     {
+      "name": "미치다이 준마이팩 (900ml)",
+      "price": 30000
+     },
+     {
+      "name": "간바레오또상 (900ml)",
+      "price": 35000
+     },
+     {
+      "name": "하나기자쿠라 준마이긴죠 (720ml)",
+      "price": 40000
+     },
+     {
+      "name": "월계관 준마이긴죠 (720ml)",
+      "price": 70000
+     },
+     {
+      "name": "비와코노쿠지라 (720ml)",
+      "price": 80000
+     },
+     {
+      "name": "사이카 쥰마이긴죠 (720ml)",
+      "price": 90000
+     },
+     {
+      "name": "키라쿠쵸 쥰마이긴죠 퍼스트 (720ml)",
+      "price": 100000
+     },
+     {
+      "name": "혼술 사꼬 세트",
+      "price": 19900
+     },
+     {
+      "name": "혼술 사뎅 세트",
+      "price": 18900
+     },
+     {
+      "name": "혼술 꼬뎅 세트",
+      "price": 17900
+     },
+     {
+      "name": "제철 방어 사시미",
+      "price": 30000
+     },
+     {
+      "name": "제철 참돔 사시미",
+      "price": 40000
+     },
+     {
+      "name": "닭연골꼬치 (1P)",
+      "price": 3000
+     },
+     {
+      "name": "꼬치 6종 세트",
+      "price": 16900
+     },
+     {
+      "name": "야끼우동(볶음우동)",
+      "price": 13000
+     },
+     {
+      "name": "명란크림우동",
+      "price": 14900
+     },
+     {
+      "name": "한우모츠나베(소유)",
+      "price": 28000
+     },
+     {
+      "name": "소고기 스키야키(소유)",
+      "price": 28000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1847621732",
+     "menus": "https://place.map.kakao.com/1847621732"
+    }
+   },
+   "seen": "slide_17.jpg 밤패스 포스터의 참여 매장 「사꼬」, 캡션 「함께하는 밤리단길 16개 매장」 @ 16개",
+   "reason": "캡션과 포스터가 함께 소개한 밤리단길 참여 매장 16곳 가운데 사진 카드가 없어 붙지 않은 칸이다. 카카오 1847621732 가 이름이 같은 일산동구 매장이고 영업 중이다(이자카야, 정발산동 산두로261번길 2)."
+  },
+  {
+   "shortcode": "DgFA7ZWGPpg",
+   "media_id": 18939,
+   "order": 2,
+   "name_in_post": "우나기 욘다이메 키쿠가와",
+   "place": null,
+   "seen": "캡션 2번 「우나기 욘다이메 키쿠가와, 나카스강이 보이는 명란이 올라간 장어집」, slide_04.jpg 카드 「우나기 욘다이메, 나카스강을 보면서 식사가 가능한 곳」, slide_06.jpg 노렌 「うなぎ四代目菊川」",
+   "reason": "캡션과 카드가 소개한 칸인데 연결이 없다. 웹 검색(gltjp, 타베로그 40060401)에서 うなぎ四代目菊川 의 후쿠오카 매장은 那珂川 가 보이는 큰 창으로 소개되는 中洲春吉店이고, 카드의 「나카스강을 보면서」와 맞는다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJw2DR91WRQTUR-yTE5yhDFqU",
+    "name": "우나기 욘다이메 키쿠가와 나카스하루요시점",
+    "local_name": "うなぎ四代目菊川 中洲春吉店",
+    "category": "음식점",
+    "address": "일본 〒810-0003 Fukuoka, Chuo Ward, Haruyoshi, 3 Chome−3−9 平助筆復古堂ビル １Ｆ",
+    "latitude": 33.5901602,
+    "longitude": 130.4074173,
+    "telephone": "+81 92-406-5560",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "운영에 이미 있는 Google 장소 「우나기 욘다이메 키쿠가와 하루요시점」과 같은 장소 ID 다. 구글 지도 한국어 이름은 「우나기 욘다이메 키쿠가와 하루요시점」, 현지 표기는 「うなぎ四代目菊川 中洲春吉店」, 분류는 민물장어 요리 전문식당이다."
+   },
+   "found_shop": {
+    "name": "우나기 욘다이메 키쿠가와 나카스하루요시점",
+    "local_name": "うなぎ四代目菊川 中洲春吉店",
+    "address": "福岡県福岡市中央区春吉3-3-9 平助筆復古堂ビル1F",
+    "note": "2번 칸. 전화 092-406-5560. 「나카스강이 보이는」 단서로 이 매장을 골랐다."
+   }
+  },
+  {
+   "shortcode": "Df6vIagEvsw",
+   "media_id": 18955,
+   "order": 2,
+   "name_in_post": "쿠라무",
+   "place": null,
+   "seen": "캡션 2번 「쿠라무」, slide_02.jpg 카드 「No 2. 쿠라무, 조개 육수 베이스, 마늘 라멘 옵션, 심야 라멘 맛집」",
+   "reason": "캡션과 카드가 소개한 칸인데 연결이 없다. 조개 육수 라멘 貝出汁中華そば くらむ 는 二子玉川, 相模大野(가나가와), 歌舞伎町 매장이 있고, 카드의 「심야 라멘」 단서와 맞는 곳은 17시부터 다음 날 7시까지 여는 가부키초점이다. 표지(麺堂にしき 新宿歌舞伎町)와 1번, 3번 칸도 가부키초 심야 라멘이다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJx1pPawCNGGARCml8yvz7E5A",
+    "name": "쿠라무 가부키초점",
+    "local_name": "貝出汁中華そば くらむ 歌舞伎町",
+    "category": "음식점",
+    "address": "일본 〒160-0021 Tokyo, Shinjuku City, Kabukicho, 1 Chome−15−8 丸雄ビル 地下1階",
+    "latitude": 35.694235,
+    "longitude": 139.7020167,
+    "telephone": "+81 3-6233-9633",
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 이름은 「Kaidashi Chukasoba Kuramu Kabukicho」, 분류는 일본라면 전문식당이다. 소유자 글의 10월 23~26일 임시 휴업은 지난 일이고 지금은 영업 중으로 뜬다."
+   },
+   "found_shop": {
+    "name": "쿠라무 가부키초점",
+    "local_name": "貝出汁中華そば くらむ 歌舞伎町",
+    "address": "東京都新宿区歌舞伎町(신주쿠역 걸어서 3분, 번지 확인 못함)",
+    "note": "2번 칸. 가게 X 계정 clam_kabuki 와 인스타 kuramukabuki 가 가부키초 매장이다. 다른 두 매장은 심야 영업 단서가 없어 고르지 않았다."
+   }
+  },
+  {
+   "shortcode": "Df6vIagEvsw",
+   "media_id": 18955,
+   "order": 4,
+   "name_in_post": "야마모토야",
+   "place": null,
+   "seen": "캡션 4번 「야마모토야」, slide_04.jpg 카드 「No 4. 야마모토야, 현지인 웨이팅 맛집! 타베로그 3.59점의 진한 요코하마 이에케 라멘, 마늘 추가 필수」",
+   "reason": "캡션과 카드가 소개한 칸인데 연결이 없다. 웹 검색(retty, さんたつ)에서 신주쿠의 요코하마 이에케 라멘 横浜らーめん 山本家(新宿西口 요도바시카메라 근처 골목, 11~24시)가 나오고, 다른 지점은 찾지 못했다. 타베로그 3.59점은 확인하지 못했다. 구글 지도에서 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJrdG8V-eNGGARTtMxXPNGqmo",
+    "name": "요코하마 라멘 야마모토야",
+    "local_name": "横浜らーめん 山本家",
+    "category": "음식점",
+    "address": "일본 〒160-0023 Tokyo, Shinjuku City, Nishishinjuku, 1 Chome−15−13 西新宿島田ビル",
+    "latitude": 35.6893024,
+    "longitude": 139.6973589,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "구글 지도 장소 화면(2026-12-03 seed-data 확인)",
+    "note": "구글 지도 이름은 「Yamamotoya」, 분류는 일본라면 전문식당이고 건물 표시는 1층 西新宿島田ビル 이다. 구글 지도에 전화번호가 없다."
+   },
+   "found_shop": {
+    "name": "요코하마 라멘 야마모토야",
+    "local_name": "横浜らーめん 山本家",
+    "address": "東京都新宿区西新宿(新宿駅 西口 걸어서 2분, 번지 확인 못함)",
+    "note": "4번 칸. 武蔵家 계열 이에케 라멘, 카운터 14석. 구글 지도에서 같은 이름의 다른 매장이 나오면 신주쿠 서쪽 출구 매장을 고른다."
+   }
+  },
+  {
+   "shortcode": "Df6vIagEvsw",
+   "media_id": 18955,
+   "order": 5,
+   "name_in_post": "토리소바 카구라야",
+   "place": null,
+   "seen": "캡션 5번 「토리소바 카구라야」, slide_05.jpg 카드 「No 5. 토리소바 카구라야, 새벽까지 영업하여 해장하고 싶을 때 추천」, 그릇 글씨 「鶏そば かぐら屋」",
+   "reason": "소개한 가게지만 鶏そば かぐら屋 는 水道橋本店, 西新宿店, 上野御徒町店이 있고, 카드의 「새벽까지 영업」과 맞는 매장을 찾지 못했다(西新宿店과 上野御徒町店은 23시까지, 水道橋本店 시간은 확인 못함). 매장을 가를 단서가 없어 found_shop 을 null 로 둔다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "Df6vIagEvsw",
+   "media_id": 18955,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "멘야 히로",
+     "link_id": 42949,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "쿠라무",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 貝出汁中華そば くらむ 歌舞伎町",
+     "add_google_id": "ChIJx1pPawCNGGARCml8yvz7E5A"
+    },
+    {
+     "position": 3,
+     "name": "멘도우 니시키",
+     "link_id": 42950,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "야마모토야",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 横浜らーめん 山本家(新宿西口)",
+     "add_google_id": "ChIJrdG8V-eNGGARTtMxXPNGqmo"
+    },
+    {
+     "position": 5,
+     "name": "토리소바 카구라야",
+     "link_id": null,
+     "note": "해외 빠진 칸, 매장 단서 없어 found_shop null",
+     "add_kakao_id": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgFA7ZWGPpg",
+   "media_id": 18939,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "우나기 토코로 린",
+     "link_id": 42925,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "우나기 욘다이메 키쿠가와",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop うなぎ四代目菊川 中洲春吉店",
+     "add_google_id": "ChIJw2DR91WRQTUR-yTE5yhDFqU"
+    },
+    {
+     "position": 3,
+     "name": "우나기노에이토",
+     "link_id": 42926,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "산다이메겐나이",
+     "link_id": 42927,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "우나기진",
+     "link_id": 42928,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgW9jd5k5Iz",
+   "media_id": 18916,
+   "list_total": 15,
+   "list": [
+    {
+     "position": 1,
+     "name": "스테이사계",
+     "link_id": 42855,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "태평고택",
+     "link_id": 42856,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "풀빌라 청아연",
+     "link_id": 42857,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "순천, 한가로이",
+     "link_id": 42858,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "식목일스테이",
+     "link_id": 42859,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "모모코지",
+     "link_id": 42860,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "스테이해아래",
+     "link_id": 42861,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "에이치에비뉴",
+     "link_id": 42862,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "온유호텔",
+     "link_id": 42863,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "화양",
+     "link_id": 42864,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "모리앤스테이",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "878548179"
+    },
+    {
+     "position": 12,
+     "name": "제월스테이",
+     "link_id": 42865,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "청담재 by 아늑 상무",
+     "link_id": 42866,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "스테이여유담",
+     "link_id": 42867,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "그랑메종바오밥",
+     "link_id": 42868,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "Dgb3JjeE153",
+   "media_id": 18917,
+   "list_total": 10,
+   "list": [
+    {
+     "position": 1,
+     "name": "시와공",
+     "link_id": 42870,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "에이미베이크샵 일산",
+     "link_id": 42871,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "낱말커피",
+     "link_id": 42872,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "라이프 카레앤커피",
+     "link_id": 42873,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "베란다",
+     "link_id": 42874,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "에반스",
+     "link_id": 42875,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "DORFHAUS",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "679700234"
+    },
+    {
+     "position": 8,
+     "name": "모리네",
+     "link_id": 42876,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "서온티하우스",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1410086434"
+    },
+    {
+     "position": 10,
+     "name": "메이드인집시",
+     "link_id": 42877,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "Dgb_pJ7mHtK",
+   "media_id": 18921,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "설화 유키하나",
+     "link_id": 42887,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "키와미야 모츠나베",
+     "link_id": null,
+     "note": "해외 빠진 칸, 매장 단서 없어 found_shop null",
+     "add_kakao_id": null
+    },
+    {
+     "position": 3,
+     "name": "요시요시테이",
+     "link_id": 42888,
+     "add_kakao_id": null,
+     "note": "wrong, 博多もつ鍋 芳々亭 로 바꿈(overseas_place)"
+    },
+    {
+     "position": 4,
+     "name": "미즈타키 히로",
+     "link_id": 42889,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "야키니쿠 가쿠라",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop 焼肉かくら 祇園町店",
+     "add_google_id": "ChIJObeqommRQTURD1YnOo-oI5M"
+    }
+   ]
+  },
+  {
+   "shortcode": "DgcKY11EpvO",
+   "media_id": 18938,
+   "list_total": 16,
+   "list": [
+    {
+     "position": 1,
+     "name": "월트코너샵",
+     "link_id": 42917,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "리틀푸딩숍",
+     "link_id": 42918,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "에반스",
+     "link_id": 42919,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "키츠키",
+     "link_id": 42920,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "디잔",
+     "link_id": 42921,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "봄냥봄냥",
+     "link_id": 42922,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "위즈피자",
+     "link_id": 42923,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "정발가옥",
+     "link_id": 42924,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "바이디스튜디오",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "103998375"
+    },
+    {
+     "position": 10,
+     "name": "라이프프레이",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "2073585533"
+    },
+    {
+     "position": 11,
+     "name": "베르니케",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1966810260"
+    },
+    {
+     "position": 12,
+     "name": "미미주점",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1657751439"
+    },
+    {
+     "position": 13,
+     "name": "선넘은파스타",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "896358579"
+    },
+    {
+     "position": 14,
+     "name": "카페 랭리",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1883845285"
+    },
+    {
+     "position": 15,
+     "name": "미아마미아",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "57761584"
+    },
+    {
+     "position": 16,
+     "name": "사꼬",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1847621732"
+    }
+   ]
+  },
+  {
+   "shortcode": "DgcMCVGnBmZ",
+   "media_id": 18919,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "에비스야 우동 하카타스미요시텐",
+     "link_id": 42878,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "나가하마 넘버원 기온점",
+     "link_id": 42879,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "우나리 라멘 나카스점",
+     "link_id": 42880,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "웨스트우동",
+     "link_id": null,
+     "note": "해외 빠진 칸, found_shop ウエスト うどん 天神店(天神2-3-10)",
+     "add_google_id": "ChIJ2Yn8p4WRQTUR0KVOvh4PBtc"
+    },
+    {
+     "position": 5,
+     "name": "멘코보 나카",
+     "link_id": 42881,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgcbE4dTA4W",
+   "media_id": 18927,
+   "list_total": 10,
+   "list": [
+    {
+     "position": 1,
+     "name": "이모야 킨지로",
+     "link_id": 42894,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "칼디 (KALDI)",
+     "link_id": 42895,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "러쉬 (LUSH)",
+     "link_id": null,
+     "note": "해외 칸, adds 의 found_shop 으로 구글 지도에서 찾음",
+     "add_google_id": "ChIJ7R09tY-RQTURw4FDZPxBiWE"
+    },
+    {
+     "position": 4,
+     "name": "트러플 베이커리",
+     "link_id": null,
+     "note": "해외 칸, adds 의 found_shop 으로 구글 지도에서 찾음",
+     "add_google_id": "ChIJhdYMNACRQTURjeleSTk9_vI"
+    },
+    {
+     "position": 5,
+     "name": "산리오",
+     "link_id": null,
+     "note": "해외 칸, adds 의 found_shop 으로 구글 지도에서 찾음",
+     "add_google_id": "ChIJK3l2W46RQTURY42xwgOedFQ"
+    },
+    {
+     "position": 6,
+     "name": "salut!",
+     "link_id": null,
+     "note": "해외 칸, adds 의 found_shop 으로 구글 지도에서 찾음",
+     "add_google_id": "ChIJSY2SZ46RQTURs5BbRT60qzc"
+    },
+    {
+     "position": 7,
+     "name": "네추럴키친",
+     "link_id": null,
+     "note": "해외 칸, adds 의 found_shop 으로 구글 지도에서 찾음",
+     "add_google_id": "ChIJl58vRI6RQTUR7-0PBLj55oM"
+    },
+    {
+     "position": 8,
+     "name": "유니클로",
+     "link_id": null,
+     "note": "해외 칸, adds 의 found_shop 으로 구글 지도에서 찾음",
+     "add_kakao_id": null
+    },
+    {
+     "position": 9,
+     "name": "GU",
+     "link_id": null,
+     "note": "해외 칸, adds 의 found_shop 으로 구글 지도에서 찾음",
+     "add_kakao_id": null
+    },
+    {
+     "position": 10,
+     "name": "세리아",
+     "link_id": null,
+     "note": "해외 칸, 매장을 특정하지 못함(found_shop null)",
+     "add_kakao_id": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}
