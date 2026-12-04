@@ -79922,5 +79922,362 @@
    "auto": false,
    "candidates": []
   }
+ ],
+ "DgfHBlhEtyX": [
+  {
+   "order": 0,
+   "name_as_written": "REI Yoyogi Uehara",
+   "search_name": "REI 代々木上原",
+   "address_raw": null,
+   "hint": "일본 도쿄 요요기우에하라",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "도쿄",
+    "요요기우에하라"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 1,
+   "name_as_written": "AURELIO",
+   "search_name": "AURELIO",
+   "address_raw": null,
+   "hint": "일본 도쿄 시부야 신센(神泉)",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "도쿄",
+    "시부야",
+    "신센"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 2,
+   "name_as_written": "neo",
+   "search_name": "neo",
+   "address_raw": null,
+   "hint": "일본 도쿄 시부야 신센(神泉)",
+   "phone": null,
+   "from": "image",
+   "confidence": "medium",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "도쿄",
+    "시부야",
+    "신센"
+   ],
+   "picked": null,
+   "method": "one_outside_region",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "211452528",
+     "name": "PGA NEO",
+     "category": "교육,학문 > 학원",
+     "road_address": "서울 양천구 목동서로 383 8층",
+     "address": "신정동 323-6",
+     "latitude": 37.515919537410355,
+     "longitude": 126.86150369462457,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "863082393",
+     "name": "이아이디 네오시티 지점주유소",
+     "category": "교통,수송 > 자동차 > 주유,가스 > 주유소 > S-OIL",
+     "road_address": "서울 영등포구 영등포로 399",
+     "address": "서울 영등포구 신길동 70-1",
+     "latitude": 37.51358958062403,
+     "longitude": 126.92269715454081,
+     "telephone": "070-7722-3124",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "404587483",
+     "name": "코스맥스네오",
+     "category": "서비스,산업 > 제조업",
+     "road_address": "인천 부평구 평천로73번길 14",
+     "address": "인천 부평구 청천동 384-4",
+     "latitude": 37.521348357743335,
+     "longitude": 126.70072975357232,
+     "telephone": "032-540-9700",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "74622736",
+     "name": "네오테크",
+     "category": "교통,수송 > 자동차 > 자동차부품",
+     "road_address": "경북 김천시 어모면 산업단지9로 31",
+     "address": "경북 김천시 어모면 다남리 1442",
+     "latitude": 36.17505766624912,
+     "longitude": 128.13758331643888,
+     "telephone": "054-434-9847",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "671881893",
+     "name": "네오테크",
+     "category": "서비스,산업 > 제조업 > 산업용품 > 반도체",
+     "road_address": "경기 용인시 처인구 모현읍 독점로113번길 15-29",
+     "address": "경기 용인시 처인구 모현읍 갈담리 565",
+     "latitude": 37.32539155851443,
+     "longitude": 127.2393327296565,
+     "telephone": "031-336-7191",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "13057814",
+     "name": "네오의원",
+     "category": "의료,건강 > 병원 > 피부과",
+     "road_address": "서울 금천구 시흥대로 403",
+     "address": "서울 금천구 독산동 289-9",
+     "latitude": 37.4697922702317,
+     "longitude": 126.897496148096,
+     "telephone": "02-861-0610",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1671835265",
+     "name": "힐스테이트모종네오루체아파트",
+     "category": "부동산 > 주거시설 > 아파트",
+     "road_address": "충남 아산시 못마루로 139",
+     "address": "충남 아산시 모종동 736",
+     "latitude": 36.78405330069969,
+     "longitude": 127.02375346659126,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "7931113",
+     "name": "새롬성원네오파트아파트",
+     "category": "부동산 > 주거시설 > 아파트",
+     "road_address": "경남 양산시 북정서길 16",
+     "address": "경남 양산시 북정동 884-2",
+     "latitude": 35.35998983483859,
+     "longitude": 129.04324258147983,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {}
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_as_written": "Ahirustore",
+   "search_name": "Ahirustore",
+   "address_raw": null,
+   "hint": "일본 도쿄",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "도쿄"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 4,
+   "name_as_written": "Gout de Jaune",
+   "search_name": "Goût de Jaune",
+   "address_raw": null,
+   "hint": "일본 도쿄",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "도쿄"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DgElH0gE7CJ": [
+  {
+   "order": 0,
+   "name_as_written": "道後温泉",
+   "search_name": "道後温泉",
+   "address_raw": null,
+   "hint": "일본 에히메 마쓰야마(松山)",
+   "phone": null,
+   "from": "image",
+   "confidence": "medium",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "에히메",
+    "마쓰야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  },
+  {
+   "order": 1,
+   "name_as_written": "고라쿠엔",
+   "search_name": "後楽園",
+   "address_raw": null,
+   "hint": "일본 오카야마(岡山)",
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일본",
+    "오카야마"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DgfFKgKShcG": [
+  {
+   "order": 0,
+   "name_as_written": "베지나랑 거창본점",
+   "search_name": "베지나랑 거창본점",
+   "address_raw": "경남 거창군 남하면 대야리 1467-20",
+   "hint": "거창",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.6373079225686,
+     "lng": 127.964086636752
+    },
+    {
+     "kind": "location_tag",
+     "lat": 35.705492016251,
+     "lng": 127.9880155658
+    }
+   ],
+   "region_strong": [
+    "경남",
+    "거창군"
+   ],
+   "region_soft": [
+    "남하면",
+    "대야리",
+    "거창"
+   ],
+   "picked": {
+    "kakao_place_id": "1722132805",
+    "name": "베지나랑키친",
+    "category": "음식점 > 한식",
+    "road_address": "경남 거창군 남하면 대야길 69-17",
+    "address": "경남 거창군 남하면 대야리 1467-20",
+    "latitude": 35.6372723020657,
+    "longitude": 127.964032995662,
+    "telephone": "070-7093-5555",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 6,
+     "location_tag": 7889
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1722132805",
+     "name": "베지나랑키친",
+     "category": "음식점 > 한식",
+     "road_address": "경남 거창군 남하면 대야길 69-17",
+     "address": "경남 거창군 남하면 대야리 1467-20",
+     "latitude": 35.6372723020657,
+     "longitude": 127.964032995662,
+     "telephone": "070-7093-5555",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 6,
+      "location_tag": 7889
+     }
+    },
+    {
+     "kakao_place_id": "26235666",
+     "name": "베지나랑 부산광안리점",
+     "category": "음식점 > 한식",
+     "road_address": "부산 수영구 광안해변로370번길 9-32",
+     "address": "부산 수영구 민락동 110-54",
+     "latitude": 35.1567492303242,
+     "longitude": 129.13426775743,
+     "telephone": "070-4177-5555",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 118766,
+      "location_tag": 120451
+     }
+    },
+    {
+     "kakao_place_id": "1328966057",
+     "name": "베지나랑 신촌점",
+     "category": "음식점 > 한식",
+     "road_address": "서울 서대문구 신촌역로 22-5",
+     "address": "서울 서대문구 대현동 60-11",
+     "latitude": 37.55890164240495,
+     "longitude": 126.94303722145926,
+     "telephone": "010-2112-3558",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 232297,
+      "location_tag": 226198
+     }
+    }
+   ]
+  }
  ]
 }
