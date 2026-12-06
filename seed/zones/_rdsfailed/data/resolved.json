@@ -80279,5 +80279,506 @@
     }
    ]
   }
+ ],
+ "Dge31hAhfJ0": [
+  {
+   "order": 0,
+   "name_as_written": "백승황토불가마사우나",
+   "search_name": "백승황토불가마사우나",
+   "address_raw": null,
+   "hint": "일산",
+   "phone": null,
+   "from": "video",
+   "confidence": "low",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "일산"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DgjGpIdTAIR": [
+  {
+   "order": 0,
+   "name_as_written": "우기식당 바다점 영등포점",
+   "search_name": "우기식당 바다점 영등포점",
+   "address_raw": "서울 영등포구 영중로4길 17-1 1, 2층",
+   "hint": "영등포",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5175893014394,
+     "lng": 126.908434967097
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "영등포구"
+   ],
+   "region_soft": [
+    "영등포"
+   ],
+   "picked": null,
+   "method": "far",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1519844904",
+     "name": "우기식당 바다점",
+     "category": "음식점 > 한식 > 해물,생선",
+     "road_address": "서울 용산구 한강대로54길 14",
+     "address": "서울 용산구 한강로2가 28-1",
+     "latitude": 37.5325678306015,
+     "longitude": 126.972339831836,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5877
+     }
+    },
+    {
+     "kakao_place_id": "958159132",
+     "name": "우기식당 바다점",
+     "category": "음식점 > 한식 > 해물,생선 > 회",
+     "road_address": "서울 강남구 강남대로 520",
+     "address": "서울 강남구 논현동 164",
+     "latitude": 37.50873007435869,
+     "longitude": 127.02310124478362,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 10162
+     }
+    },
+    {
+     "kakao_place_id": "914170456",
+     "name": "우기식당 바다점 왕십리점",
+     "category": "음식점 > 일식 > 일식집",
+     "road_address": "서울 성동구 마조로5길 4-11",
+     "address": "서울 성동구 행당동 3-19",
+     "latitude": 37.560493246254076,
+     "longitude": 127.04062971118796,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 12594
+     }
+    }
+   ]
+  }
+ ],
+ "DgFOY1ERpQs": [
+  {
+   "order": 0,
+   "name_as_written": "코토리베이커리&로스터리",
+   "search_name": "코토리베이커리&로스터리",
+   "address_raw": "충북 청주시 청원구 안덕벌로 19 1층 101호",
+   "hint": "청주",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 36.657601240681,
+     "lng": 127.490758162655
+    }
+   ],
+   "region_strong": [
+    "충북",
+    "청주시",
+    "청원구"
+   ],
+   "region_soft": [
+    "안덕벌로",
+    "청주"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DgkF7iQS5wF": [
+  {
+   "order": 0,
+   "name_as_written": "스타벅스 더남산서울타워점",
+   "search_name": "스타벅스 더남산서울타워점",
+   "address_raw": "N서울타워 4~5층",
+   "hint": "남산",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "남산"
+   ],
+   "picked": {
+    "kakao_place_id": "1442953318",
+    "name": "스타벅스 더남산서울타워점",
+    "category": "음식점 > 카페 > 커피전문점",
+    "road_address": "서울 용산구 남산공원길 105",
+    "address": "용산동2가 산 1-3",
+    "latitude": 37.55114999087357,
+    "longitude": 126.98815369303695,
+    "telephone": "1522-3232",
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "web:region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "76206032",
+     "name": "스타벅스 더북한산점",
+     "category": "음식점 > 카페 > 커피전문점 > 스타벅스",
+     "road_address": "서울 은평구 대서문길 24-11",
+     "address": "서울 은평구 진관동 277-11",
+     "latitude": 37.6554573891378,
+     "longitude": 126.947556601185,
+     "telephone": "1522-3232",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "375024953",
+     "name": "스타벅스 장충라운지R점",
+     "category": "음식점 > 카페 > 커피전문점 > 스타벅스",
+     "road_address": "서울 중구 장충단로4길 25",
+     "address": "서울 중구 장충동1가 48-16",
+     "latitude": 37.561098264309,
+     "longitude": 127.007443973952,
+     "telephone": "1522-3232",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "24994872",
+     "name": "스타벅스 경주대릉원점",
+     "category": "음식점 > 카페 > 커피전문점 > 스타벅스",
+     "road_address": "경북 경주시 첨성로 125",
+     "address": "경북 경주시 황남동 140-2",
+     "latitude": 35.8340500195735,
+     "longitude": 129.214987136254,
+     "telephone": "1522-3232",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "609996995",
+     "name": "스타벅스 경동1960점",
+     "category": "음식점 > 카페 > 커피전문점 > 스타벅스",
+     "road_address": "서울 동대문구 고산자로36길 3",
+     "address": "서울 동대문구 제기동 1019",
+     "latitude": 37.579612121447056,
+     "longitude": 127.03868043435175,
+     "telephone": "1522-3232",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "397693663",
+     "name": "스타벅스 강릉강문해변점",
+     "category": "음식점 > 카페 > 커피전문점 > 스타벅스",
+     "road_address": "강원특별자치도 강릉시 창해로350번길 3",
+     "address": "강원특별자치도 강릉시 강문동 182-2",
+     "latitude": 37.7947119397031,
+     "longitude": 128.91855490234,
+     "telephone": "1522-3232",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "26102947",
+     "name": "스타벅스 제주용담DT점",
+     "category": "음식점 > 카페 > 커피전문점 > 스타벅스",
+     "road_address": "제주특별자치도 제주시 서해안로 380",
+     "address": "제주특별자치도 제주시 용담삼동 2572-4",
+     "latitude": 33.5124867330564,
+     "longitude": 126.484480056159,
+     "telephone": "1522-3232",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "7961649",
+     "name": "스타벅스 광화문점",
+     "category": "음식점 > 카페 > 커피전문점 > 스타벅스",
+     "road_address": "서울 종로구 세종대로 167",
+     "address": "서울 종로구 세종로 185-2",
+     "latitude": 37.57122962143047,
+     "longitude": 126.97629649901215,
+     "telephone": "1522-3232",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "17884787",
+     "name": "스타벅스 제주중문점",
+     "category": "음식점 > 카페 > 커피전문점 > 스타벅스",
+     "road_address": "제주특별자치도 서귀포시 중문관광로110번길 32",
+     "address": "제주특별자치도 서귀포시 색달동 2864-2",
+     "latitude": 33.251236988375084,
+     "longitude": 126.41268258774258,
+     "telephone": "1522-3232",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "DgkQoFmN598": [
+  {
+   "order": 0,
+   "name_as_written": "엔틱카페 GreenBreeze",
+   "search_name": "그린브리즈",
+   "address_raw": "경북 경산시 하양읍 대곡로 390-7",
+   "hint": "경산",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.9225291146655,
+     "lng": 128.778004642128
+    }
+   ],
+   "region_strong": [
+    "경북",
+    "경산시"
+   ],
+   "region_soft": [
+    "하양읍",
+    "대곡로",
+    "경산"
+   ],
+   "picked": {
+    "kakao_place_id": "168319262",
+    "name": "그린브리즈",
+    "category": "음식점 > 한식",
+    "road_address": "경북 경산시 하양읍 대곡로 390-7",
+    "address": "하양읍 대곡리 209-1",
+    "latitude": 35.922528000914276,
+    "longitude": 128.77800683288805,
+    "telephone": "053-852-5253",
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "168319262",
+     "name": "그린브리즈",
+     "category": "음식점 > 한식",
+     "road_address": "경북 경산시 하양읍 대곡로 390-7",
+     "address": "하양읍 대곡리 209-1",
+     "latitude": 35.922528000914276,
+     "longitude": 128.77800683288805,
+     "telephone": "053-852-5253",
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "506288473",
+     "name": "그린브리즈",
+     "category": "음식점 > 카페",
+     "road_address": "경북 포항시 북구 흥해읍 해안로1732번길 38-8",
+     "address": "경북 포항시 북구 흥해읍 오도리 277",
+     "latitude": 36.1551396131395,
+     "longitude": 129.397868186811,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 61444
+     }
+    },
+    {
+     "kakao_place_id": "1905459725",
+     "name": "그린브리즈",
+     "category": "가정,생활 > 꽃집,꽃배달",
+     "road_address": "강원특별자치도 원주시 능라동길 75",
+     "address": "강원특별자치도 원주시 무실동 1852-2",
+     "latitude": 37.332814751522754,
+     "longitude": 127.92981464750201,
+     "telephone": "033-733-0643",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 174125
+     }
+    },
+    {
+     "kakao_place_id": "795696481",
+     "name": "그린브리즈",
+     "category": "음식점 > 카페",
+     "road_address": "충남 아산시 신정로 444-1",
+     "address": "충남 아산시 기산동 102-3",
+     "latitude": 36.7600706662065,
+     "longitude": 126.974759931977,
+     "telephone": "041-548-6838",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 186434
+     }
+    },
+    {
+     "kakao_place_id": "2066227826",
+     "name": "카페브리즈",
+     "category": "음식점 > 카페",
+     "road_address": "경북 영천시 화북면 천문로 2178",
+     "address": "경북 영천시 화북면 자천리 1409",
+     "latitude": 36.10546629263883,
+     "longitude": 128.9165671385461,
+     "telephone": "010-7140-8937",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 23856
+     }
+    },
+    {
+     "kakao_place_id": "1076203039",
+     "name": "이지에디",
+     "category": "음식점 > 간식 > 제과,베이커리",
+     "road_address": "부산 해운대구 달맞이길 23",
+     "address": "부산 해운대구 중동 1843",
+     "latitude": 35.16220552727771,
+     "longitude": 129.1678089871935,
+     "telephone": "010-9609-9628",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 91605
+     }
+    },
+    {
+     "kakao_place_id": "2060963879",
+     "name": "043coffee",
+     "category": "음식점 > 카페",
+     "road_address": "충북 음성군 대소읍 대성로 43-6",
+     "address": "충북 음성군 대소읍 태생리 389-4",
+     "latitude": 36.9746373502743,
+     "longitude": 127.488056538373,
+     "telephone": "043-883-3310",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 164309
+     }
+    },
+    {
+     "kakao_place_id": "906872061",
+     "name": "조앤도슨 광화문점",
+     "category": "음식점 > 카페",
+     "road_address": "서울 종로구 종로 33",
+     "address": "서울 종로구 청진동 70",
+     "latitude": 37.5711043949641,
+     "longitude": 126.981390405688,
+     "telephone": null,
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 243357
+     }
+    }
+   ]
+  }
+ ],
+ "DgkO1AEx6Vc": [
+  {
+   "order": 0,
+   "name_as_written": "제일막포차",
+   "search_name": "제일막포차",
+   "address_raw": "인천 부평구 시장로 82 가동 1층",
+   "hint": "부평",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.4971125353778,
+     "lng": 126.729554245705
+    }
+   ],
+   "region_strong": [
+    "인천",
+    "부평구"
+   ],
+   "region_soft": [
+    "시장로",
+    "가동",
+    "부평"
+   ],
+   "picked": {
+    "kakao_place_id": "1586273977",
+    "name": "제일막 포차",
+    "category": "음식점 > 한식 > 해물,생선",
+    "road_address": "인천 부평구 시장로 82",
+    "address": "부평동 146-16",
+    "latitude": 37.49711244606198,
+    "longitude": 126.72955458528035,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1586273977",
+     "name": "제일막 포차",
+     "category": "음식점 > 한식 > 해물,생선",
+     "road_address": "인천 부평구 시장로 82",
+     "address": "부평동 146-16",
+     "latitude": 37.49711244606198,
+     "longitude": 126.72955458528035,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
  ]
 }
