@@ -1,6 +1,6 @@
 {
  "version": 1,
- "createdAt": "2026-12-07T02:42:03+09:00",
+ "createdAt": "2026-12-07T02:43:50+09:00",
  "scope": "운영 EXTRACTED 성공 게시물 135개에 앱이 붙인 장소 연결 505건 감사(2026-12-06 14:58:22 UTC 조회, media_places.id 43251~43905 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
  "rules": [
   "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
@@ -264,7 +264,7 @@
    "correct": null,
    "correct_google": {
     "google_place_id": "ChIJSTy-RNatRjURgl1CI-VDlVU",
-    "name": "Yunotubo Street",
+    "name": "유노츠보 거리",
     "local_name": "湯の坪街道",
     "category": null,
     "address": "Yunotubo St, Yufuinchō Kawakami, Yufu, Oita 879-5102",
@@ -3186,7 +3186,7 @@
    "reason": "7번 칸으로 영상이 소개했다. 칸은 리탕 현(마을과 리탕사) 자체를 가리킨다.",
    "google": {
     "google_place_id": "ChIJVXsH6X7CHTcRPZf64j4dirw",
-    "name": "리탕 현",
+    "name": "리탕",
     "local_name": "理塘县",
     "category": null,
     "address": "쓰촨 성 간쯔 현 리탕 현",
@@ -3213,7 +3213,7 @@
    "reason": "9번 칸. 영상에는 번호 자막이 빠졌지만 캡션 9번과 같은 일몰 장면이 나온다.",
    "google": {
     "google_place_id": "ChIJXZxTYeK44zYRsxpaJnIHbyg",
-    "name": "Yuzi West",
+    "name": "위즈시 전망대",
     "local_name": "鱼子西",
     "category": null,
     "address": "Yuzi West, Kangding, Garzê Tibetan Autonomous Prefecture, Sichuan, 626002",
@@ -4902,7 +4902,7 @@
    "reason": "하코다테 풀코스 카드가 소개한 장소다(장소 유형은 가리지 않음). 해외 칸이라 place 는 비우고 found_shop 에 적었다.",
    "google": {
     "google_place_id": "ChIJ2-EVIarznl8RkTNbGrsElY8",
-    "name": "Hachiman Zaka Slope",
+    "name": "하치만자카",
     "local_name": "八幡坂",
     "category": null,
     "address": "Hachiman Zaka Slope, Hakodate, Hokkaido",
