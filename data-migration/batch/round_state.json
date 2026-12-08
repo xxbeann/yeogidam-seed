@@ -1,17 +1,13 @@
 {
  "note": "배치 작업 회차 사이에 넘기는 기준값이다. 실패 게시물 기준 시각(checked_until)은 seed zones/_review/failed_posts_checked.json, 연결 감사 기준(maxMediaPlacesId)은 seed zones/_linkaudit/checkpoint.json 이 원본이라 여기에는 두지 않는다. 회차를 넣고 넣은 뒤 확인이 맞으면 batch/make_records.py 가 이 파일을 고친다.",
- "lastRound": "2026-12-06",
- "lastReadUtc": "2026-12-06 14:58:22.011717",
- "nextPlaceFrom": 23473,
+ "lastRound": "2026-12-08",
+ "lastReadUtc": "2026-12-08 06:45:53.984255",
+ "nextPlaceFrom": 23669,
  "nextReportFrom": 35,
- "lastBatchId": 81,
- "lastAuditNo": 27,
- "lastPlaceInfoNo": 27,
- "failedMedia": 139,
- "failedShares": 208,
- "inProgress": {
-  "round": "2026-12-08",
-  "by": "정콩",
-  "startedAt": "2026-12-08T15:44+09:00"
- }
+ "lastBatchId": 83,
+ "lastAuditNo": 28,
+ "lastPlaceInfoNo": 28,
+ "failedMedia": 145,
+ "failedShares": 214,
+ "inProgress": null
 }
