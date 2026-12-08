@@ -80480,6 +80480,338 @@
      "price": null
     }
    ]
+  },
+  {
+   "kakao_place_id": "1646489483",
+   "name": "마요네즈 샤로수길점",
+   "category": "음식점 > 술집 > 일본식주점",
+   "road_address": "서울 관악구 관악로14길 71",
+   "address": "서울 관악구 봉천동 1612-40",
+   "latitude": 37.4784432991158,
+   "longitude": 126.956554407868,
+   "telephone": null,
+   "source_address": "서울 관악구 관악로14길 71",
+   "thumbnail_file": "media/DgpPcyjsR5r/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "02:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "닭껍질",
+     "price": 2200
+    },
+    {
+     "name": "닭발",
+     "price": 2800
+    },
+    {
+     "name": "돼지껍데기",
+     "price": 2500
+    },
+    {
+     "name": "염통",
+     "price": 2200
+    },
+    {
+     "name": "닭날개",
+     "price": 2500
+    },
+    {
+     "name": "닭다리살",
+     "price": 2800
+    },
+    {
+     "name": "닭다리살대과",
+     "price": 2800
+    },
+    {
+     "name": "갈매기살",
+     "price": 2900
+    },
+    {
+     "name": "삼겹치즈떡말이",
+     "price": 2800
+    },
+    {
+     "name": "삼겹새우말이",
+     "price": 3000
+    },
+    {
+     "name": "닭목살",
+     "price": 2800
+    },
+    {
+     "name": "곱도리탕",
+     "price": 23000
+    },
+    {
+     "name": "곱대창전골",
+     "price": 23000
+    },
+    {
+     "name": "쌀국수전골",
+     "price": 20000
+    },
+    {
+     "name": "마요즉볶이",
+     "price": 18000
+    },
+    {
+     "name": "김치카츠나베",
+     "price": 20000
+    },
+    {
+     "name": "밀푀유나베",
+     "price": 20000
+    },
+    {
+     "name": "어묵탕",
+     "price": 20000
+    },
+    {
+     "name": "치즈닭갈비",
+     "price": 17000
+    },
+    {
+     "name": "숯불닭갈비",
+     "price": 17000
+    },
+    {
+     "name": "매콤튤립닭발",
+     "price": 17000
+    },
+    {
+     "name": "우삼겹숙주볶음 (매운/간장)",
+     "price": 17000
+    },
+    {
+     "name": "순살치킨 (크리스피/매운/간장)",
+     "price": 17000
+    },
+    {
+     "name": "매콤튤립닭발튀김",
+     "price": 16000
+    },
+    {
+     "name": "튤립가라아게",
+     "price": 16000
+    },
+    {
+     "name": "명란크림파스타",
+     "price": 15000
+    },
+    {
+     "name": "경양식돈까스",
+     "price": 15000
+    },
+    {
+     "name": "나폴리탄파스타",
+     "price": 15000
+    },
+    {
+     "name": "오코노미야끼",
+     "price": 15000
+    },
+    {
+     "name": "닭껍질교자",
+     "price": 15000
+    },
+    {
+     "name": "매운크림파스타",
+     "price": 16000
+    },
+    {
+     "name": "소고기볶음우통",
+     "price": 16000
+    },
+    {
+     "name": "토핑닭볶이",
+     "price": 16000
+    },
+    {
+     "name": "야끼소바 (매운/간장)",
+     "price": 15000
+    },
+    {
+     "name": "명란계란말이",
+     "price": 15000
+    },
+    {
+     "name": "마요라멘 (매운맛 1/2/3단계)",
+     "price": 10000
+    },
+    {
+     "name": "김치우동",
+     "price": 9000
+    },
+    {
+     "name": "우동",
+     "price": 7000
+    },
+    {
+     "name": "쌀국수",
+     "price": 8000
+    },
+    {
+     "name": "대창덮밥",
+     "price": 9000
+    },
+    {
+     "name": "규동 (매운/간장/김치)",
+     "price": 9000
+    },
+    {
+     "name": "마제우동",
+     "price": 8000
+    },
+    {
+     "name": "명란마요덮밥",
+     "price": 8000
+    },
+    {
+     "name": "오무라이스",
+     "price": 7000
+    },
+    {
+     "name": "김치볶음밥",
+     "price": 7000
+    }
+   ]
+  },
+  {
+   "kakao_place_id": "1932437570",
+   "name": "플로팅웨일 가평 풀빌라스파리조트",
+   "category": "여행 > 숙박 > 펜션",
+   "road_address": "경기 가평군 상면 돌아우길 56",
+   "address": "경기 가평군 상면 상동리 73-19",
+   "latitude": 37.7880656457752,
+   "longitude": 127.320697979248,
+   "telephone": null,
+   "source_address": null,
+   "thumbnail_file": "media/DgNR20KSDFO/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "21:00"
+      }
+     ]
+    }
+   ],
+   "menus": null
   }
  ],
  "reels": [
@@ -84201,6 +84533,57 @@
    "rds_media_id": 19143,
    "group": "B_spring",
    "round": "2026-12-06"
+  },
+  {
+   "shortcode": "DgpPcyjsR5r",
+   "canonical_url": "https://www.instagram.com/reel/DgpPcyjsR5r/",
+   "author_username": "taste.trip_",
+   "description": "딱 100일만 만날 수 있는 제철 해산물 포차?!\n\n산지 직송 겨울 해산물을 2월 28일까지만\n선보이는 샤로수길 백일포차에 다녀왔는데\n살이 꽉 찬 굴찜이 비린 맛 없이 깔끔하더라고요\n\n당일 들어오는 구룡포 과메기를\n알배추에 쌈 싸 먹으면 고소한 별미가 따로 없고\n\n스페셜 세트로 나오는 보쌈도\n김치와 곁들여 먹기 딱 좋았어요\n\n다양한 사이드 메뉴까지 준비되어 있어\n소주 한 잔 곁들이기 좋고\n12월 11일 금요일까지 오픈 기념\n굴찜 반값 이벤트도 진행 중이에요\n\n2월 말까지 딱 백일 동안만 열리는\n겨울 한정 포차니까\n꼭 한 번 방문해 보세요\n\n⭕️ 백일포차 (구, 마요네즈 샤로수길점)\n📍 서울 관악구 관악로14길 71\n\n#백일포차 #샤로수길맛집 #서울대입구맛집 #샤로수길굴찜 #샤로수길과메기",
+   "thumbnail_file": "media/DgpPcyjsR5r/cover.jpg",
+   "kakao_place_ids": [
+    "1646489483"
+   ],
+   "taken_at": 1796640190,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 19201,
+   "group": "B_spring",
+   "round": "2026-12-08"
+  },
+  {
+   "shortcode": "DgNR20KSDFO",
+   "canonical_url": "https://www.instagram.com/reel/DgNR20KSDFO/",
+   "author_username": "chamsae.pick",
+   "description": "서울 50분 거리 일본 온천 숙소 ♨️\n\n멀리 가지 않고도 조용히 쉬고 싶은 날이 있잖아요.\n서울에서 차로 딱 50분 거리에 일본 온천 마을 감성이 있어요.\n\n✔️ 일본 온천 마을 감성 🏮\n서울에서 차로 50분만 달리면 일본 온천 마을 온 기분이에요. 넓은 공간에 독립 주방이 있어 함께 쉬기 여유로워요. 바비큐도 가능해서 저녁 시간 보내기 편해요.\n\n✔️ 객실 수영장과 사우나 🌊 \n객실 안에 수영장과 사우나가 있어 조용히 쉬기 좋아요. 남들 시선 신경 쓰지 않고 물놀이하며 몸을 풀어요. 추가 요금을 내면 석채 노천탕까지 즐길 수 있어요.\n\n✔️ 가족 편한 부대시설 🧸\n무료 키즈존이 있어서 아이와 함께 찾기 좋아요. 전용 주차장이 있어 차 대고 짐 옮기기 수월해요. 10만 원대 가격으로 이용할 수 있어 부담이 덜해요.\n\n 🙌 평일,주말 등 날짜, 객실 타입 마다 금액이 다를 수 있습니다\n\n여유롭게 쉬고 싶은 날\n언제든 찾아보실 수 있게 저장해 두세요!\n\n📌 숙소 정보는 프로필 번호 [007] 확인해 주세요. \n#일본온천 #노천탕 #사우나 #가족여행 #바비큐",
+   "thumbnail_file": "media/DgNR20KSDFO/cover.jpg",
+   "kakao_place_ids": [
+    "1932437570"
+   ],
+   "taken_at": 1795701989,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_EXTRACTED",
+   "unresolved_places": [],
+   "rds_media_id": 19210,
+   "group": "B_spring",
+   "round": "2026-12-08"
+  },
+  {
+   "shortcode": "DgobeJhuefg",
+   "canonical_url": "https://www.instagram.com/reel/DgobeJhuefg/",
+   "author_username": "narye_zzang",
+   "description": "SNS에서 알이랑 곤이 \n왕창 들어간 알짬뽕으로 인기였던 짬뽕집\n가정역 루원시티에도 생겼어요!\n\n부드러운 알, 곤이 원 없이 먹을 수 있는데\n문제는 해장하러 갔다가 소주 땡김 ㅋ ㅋ\n\n거기에 여자들 취향 저격 꾸덕 크림짬뽕\n완전 맛도리 \n\n투움바소스 베이스에 매콤, 크리미한데\n밥까지 나와서 리조또도 만들어 먹을 수 있음\n\n뻔한 중식 말고 핫한 퓨전 중식 \n드시러 가 보세요!\n\n✅달토끼짬뽕 루원시티점\n주소 - 인천 서해구 가정로 451 1동 144호, 145호",
+   "thumbnail_file": "media/DgobeJhuefg/cover.jpg",
+   "kakao_place_ids": [
+    "1106604163"
+   ],
+   "taken_at": 1796612989,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 19217,
+   "group": "B_spring",
+   "round": "2026-12-08"
   }
  ]
 }

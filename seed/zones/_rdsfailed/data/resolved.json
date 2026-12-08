@@ -80780,5 +80780,267 @@
     }
    ]
   }
+ ],
+ "DgpPcyjsR5r": [
+  {
+   "order": 0,
+   "name_as_written": "백일포차 (구, 마요네즈 샤로수길점)",
+   "search_name": "백일포차",
+   "address_raw": "서울 관악구 관악로14길 71",
+   "hint": "샤로수길 서울대입구역, 옛 이름 마요네즈 샤로수길점, 2월 28일까지 100일 운영",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.4784470841365,
+     "lng": 126.956556553762
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "관악구"
+   ],
+   "region_soft": [
+    "샤로수길",
+    "이름",
+    "마요네즈",
+    "샤로수길점",
+    "운영"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DgNR20KSDFO": [
+  {
+   "order": 0,
+   "name_as_written": "FLOATING WHALE",
+   "search_name": "플로팅웨일",
+   "address_raw": null,
+   "hint": "캡션은 프로필 링크 번호로 이름을 숨김, 간판 영문 FLOATING WHALE",
+   "phone": null,
+   "from": "video",
+   "confidence": "medium",
+   "anchors": [],
+   "region_strong": [],
+   "region_soft": [
+    "캡션은",
+    "프로필",
+    "링크",
+    "번호로",
+    "이름을",
+    "숨김",
+    "간판",
+    "영문"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1564596104",
+     "name": "플로팅웨일 설악도적폭포스테이",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "강원특별자치도 인제군 북면 미시령옛길 140",
+     "address": "강원특별자치도 인제군 북면 용대리 1-2",
+     "latitude": 38.2166145272268,
+     "longitude": 128.420869426612,
+     "telephone": "033-462-3356",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1932437570",
+     "name": "플로팅웨일 가평 풀빌라스파리조트",
+     "category": "여행 > 숙박 > 펜션",
+     "road_address": "경기 가평군 상면 돌아우길 56",
+     "address": "경기 가평군 상면 상동리 73-19",
+     "latitude": 37.7880656457752,
+     "longitude": 127.320697979248,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "DgobeJhuefg": [
+  {
+   "order": 0,
+   "name_as_written": "달토끼짬뽕 루원시티점",
+   "search_name": "달토끼짬뽕 루원시티점",
+   "address_raw": "인천 서해구 가정로 451 1동 144호, 145호",
+   "hint": "가정역 루원시티, 서구(2026-07 서해구와 검단구로 나뉘기 전 이름)",
+   "phone": "070-7680-3626",
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5255263184118,
+     "lng": 126.672977093178
+    }
+   ],
+   "region_strong": [
+    "인천",
+    "서해구",
+    "서구"
+   ],
+   "region_soft": [
+    "가정로",
+    "루원시티",
+    "서해구와",
+    "검단구로",
+    "나뉘기",
+    "이름"
+   ],
+   "picked": {
+    "kakao_place_id": "1106604163",
+    "name": "달토끼짬뽕 루원시티점",
+    "category": "음식점 > 중식 > 중국요리",
+    "road_address": "인천 서해구 가정로 451",
+    "address": "가정동 699-5",
+    "latitude": 37.52552749408778,
+    "longitude": 126.67297867183142,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1106604163",
+     "name": "달토끼짬뽕 루원시티점",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "인천 서해구 가정로 451",
+     "address": "가정동 699-5",
+     "latitude": 37.52552749408778,
+     "longitude": 126.67297867183142,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "1398232191",
+     "name": "달토끼짬뽕 서울신월점",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "서울 양천구 곰달래로14길 17",
+     "address": "서울 양천구 신월동 235-8",
+     "latitude": 37.5286846617596,
+     "longitude": 126.838582015756,
+     "telephone": "02-2699-3420",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 14608
+     }
+    },
+    {
+     "kakao_place_id": "1979637700",
+     "name": "달토끼짬뽕 인천송도점",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "인천 연수구 테크노파크로111번길 5",
+     "address": "인천 연수구 송도동 8-12",
+     "latitude": 37.385817723200354,
+     "longitude": 126.64449326125914,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 15737
+     }
+    },
+    {
+     "kakao_place_id": "1968626354",
+     "name": "달토끼짬뽕 건국대점",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "서울 광진구 뚝섬로55길 10",
+     "address": "서울 광진구 자양동 661",
+     "latitude": 37.5319511580954,
+     "longitude": 127.082555547756,
+     "telephone": "02-458-1102",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 36125
+     }
+    },
+    {
+     "kakao_place_id": "1266289748",
+     "name": "달토끼짬뽕 엘지로점",
+     "category": "음식점 > 중식",
+     "road_address": "경기 평택시 진위면 엘지로 110",
+     "address": "경기 평택시 진위면 갈곶리 139",
+     "latitude": 37.125478318239,
+     "longitude": 127.077465645666,
+     "telephone": "010-5857-3786",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 57078
+     }
+    },
+    {
+     "kakao_place_id": "1274254951",
+     "name": "달토끼짬뽕 송탄점",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "경기 평택시 서정로 260-1",
+     "address": "경기 평택시 서정동 850-2",
+     "latitude": 37.065468077181464,
+     "longitude": 127.06222613233055,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 61664
+     }
+    },
+    {
+     "kakao_place_id": "857908715",
+     "name": "달토끼짬뽕 평택고덕점",
+     "category": "음식점 > 중식",
+     "road_address": "경기 평택시 고덕여염6길 17",
+     "address": "경기 평택시 고덕동 2199-10",
+     "latitude": 37.03910724821256,
+     "longitude": 127.04623672955883,
+     "telephone": "010-5787-0846",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 63372
+     }
+    },
+    {
+     "kakao_place_id": "357938212",
+     "name": "달토끼짬뽕 만세로점",
+     "category": "음식점 > 중식 > 중국요리",
+     "road_address": "경기 안성시 원곡면 만세로 1413",
+     "address": "경기 안성시 원곡면 외가천리 362",
+     "latitude": 37.0367838510741,
+     "longitude": 127.129533054915,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 67713
+     }
+    }
+   ]
+  }
  ]
 }

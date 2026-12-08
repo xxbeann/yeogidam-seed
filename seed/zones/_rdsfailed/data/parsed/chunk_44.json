@@ -1,0 +1,254 @@
+[
+ {
+  "code": "DgFIe6UMIMN",
+  "handle": "nipscene",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "나고야 여섯 번 여행 소감 영상 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음(캡션은 가게 이름을 적지 않고 「필요하신 분들은 댓글에 ‘나고야’ 남겨주세요! DM으로 보내드릴게요!」로 구글맵 두 개를 DM 으로만 주며, 위치 태그와 계정 태그가 없음. cover.jpg 와 f01~f05 는 나고야 야경 위에 「나고야6번 다녀오고 깨달은 것」 아홉 줄(「킷사텐 모닝」, 「사카에」, 「나고야역」, 「후시미」 같은 동네와 여행 팁)과 「필요하신 분은 댓글에 '나고야' 남겨주세요!」만 있어 장소 소개 영상이 아니고 가게 이름도 보이지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg"
+  ]
+ },
+ {
+  "code": "DgpPcyjsR5r",
+  "handle": "taste.trip_",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "백일포차 (구, 마요네즈 샤로수길점)",
+    "search_name": "백일포차",
+    "address_raw": "서울 관악구 관악로14길 71",
+    "hint": "샤로수길 서울대입구역, 옛 이름 마요네즈 샤로수길점, 2월 28일까지 100일 운영",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "굴찜",
+      "price": null
+     },
+     {
+      "name": "과메기",
+      "price": null
+     },
+     {
+      "name": "스페셜 세트",
+      "price": null
+     },
+     {
+      "name": "굴새우탕면",
+      "price": null
+     }
+    ],
+    "seen": [
+     "f03.jpg: 가게 앞 입간판과 유리창 「백일포차」, 「굴찜」, 「과메기」, 「굴 새우탕면」, 건물 벽 「TODAY DRINK MAYO」(옛 이름 마요네즈와 같은 자리), 문 옆 안내문 「12월부터 점심영업합니다!」(w_parse/crop/DgpPcyjsR5r_f03_notice.png, 시각 없음), 입간판 메뉴판은 작아 읽지 못함(w_parse/crop/DgpPcyjsR5r_f03_stand.png)",
+     "f14.jpg: 벽 현수막 「신선 산지직송」 아래 「굴찜」, 「과메기」, 「굴새우탕면」, 「하이볼」, 「단체가능」, 「제철한정」이 있고 가격은 없음",
+     "w_parse/DgpPcyjsR5r/x50.png ~ x52.png(영상 2fps): 문 스티커 「백일포차」, 자막 「서울대입구역 백일포차로」. 스티커 아래 영업시간 글자는 「PM :00」, 「AM 0:00」만 보이고 숫자가 가려 적지 않음",
+     "cover.jpg ~ f13.jpg: 자막 「딱 100일만 운영하는 서울대입구역 제철 해산물」, 「스페셜 세트로」, 「사이드 메뉴 구성도」, 「여러 가지 메뉴들을」. 메뉴판 가격이 화면에 없어 메뉴는 캡션의 굴찜, 과메기, 스페셜 세트와 간판의 굴새우탕면을 가격 null 로 적고, 캡션의 굴찜 반값 이벤트는 가격으로 쓰지 않음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "w_parse/DgpPcyjsR5r/tile01.jpg ~ tile05.jpg(x01~x57, 영상 2fps)",
+   "w_parse/crop/DgpPcyjsR5r_f03_notice.png",
+   "w_parse/crop/DgpPcyjsR5r_f03_stand.png",
+   "w_parse/DgpPcyjsR5r/x52.png"
+  ]
+ },
+ {
+  "code": "DegxZ4ZtMW_",
+  "handle": "lovely_twinyoons",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "온천과 찜질방 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음(캡션은 이름을 적지 않고 「🚩정보 및 저렴한 티켓 링크 받기」, 「1️⃣이 영상의 오른쪽 하단 부분 종이비행기 표시클릭 2️⃣@lovely_twinyoons  전송해주세요 (댓글오류에요)」로 DM 을 보내야 알려 주며, 위치 태그와 계정 태그가 없음. cover.jpg 와 f01~f09 자막은 「온천계의 에르메스 3만원의 행복」, 「가장 럭셔리한 온천인데」, 「무려 2,000m에서」, 「국민보양온천!!」, 「야외 노천탕까지!」, 「가족과 함께」이고 문 글자 「SPA」, 「OUT」 말고 간판이나 이름이 보이지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg"
+  ]
+ },
+ {
+  "code": "DgV_mtUTqc_",
+  "handle": "jia.travel_",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "1인 9만 원 바비큐 포함 숙소 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음(캡션은 숙소 이름을 적지 않고 「아무 댓글이나 남겨주시면 숙소 정보 보내드릴게요」라고 적었으며, 위치 태그와 계정 태그가 없음. cover.jpg 와 f01~f11 자막은 「1인 9만 원에」, 「들어 있는 숙소예요」, 「2시간 동안 무제한이라」, 「편백 찜질방에서」, 「아침엔 뜨끈한 국에」, 「가도 되는 숙소예요」이고 숙소 이름은 화면에 나오지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg"
+  ]
+ },
+ {
+  "code": "DgNR20KSDFO",
+  "handle": "chamsae.pick",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "FLOATING WHALE",
+    "search_name": "플로팅웨일",
+    "address_raw": null,
+    "hint": "캡션은 프로필 링크 번호로 이름을 숨김, 간판 영문 FLOATING WHALE",
+    "order": 0,
+    "from": "video",
+    "confidence": "medium",
+    "opening_hours": null,
+    "menus": null,
+    "seen": [
+     "f02.jpg(w_parse/crop/DgNR20KSDFO_f02_sign.png 확대): 입구 문 오른쪽 기둥 간판에 고래 그림과 영문 「FLOATING WHALE」, 문 위 노렌 네 폭에 같은 고래 그림, 자막 「일본 온천마을 같은」. 영상 2fps 프레임 w_parse/dgn/x05.png, x06.png(약 2~3초, w_parse/crop/DgNR20KSDFO_x06_sign.png 확대)에서도 같은 글자",
+     "cover.jpg: 「서울에서 차로 50분 10만원대 온천숙소」. 모든 프레임 오른쪽 위에 「광고」, 아래에 「@참새픽」 표시가 있음",
+     "f01.jpg, f03.jpg ~ f11.jpg(w_parse/dgn/x01~x42 도 봄): 자막 「딱 50분만 가면」, 「10만 원대에」, 「6인까지 한 방을」, 「공간도 굉장히 넓어서」, 「게다가 객실 안에」, 「개인 수영장과」, 「사우나가 있어」, 「따뜻한 노천탕에」, 「힐링하기 딱 좋은」, 「숙소니까」, 「꼭 저장해두세요」. 노천탕 울타리 이용 안내판(w_parse/crop/DgNR20KSDFO_x28_board.png)은 흐려 읽지 못했고, 건물 바깥 모습(f10.jpg)에는 간판이 없으며 주소와 전화번호는 보이지 않음",
+     "글자는 또렷하지만 캡션이 이름을 「📌 숙소 정보는 프로필 번호 [007] 확인해 주세요.」로 숨겨 숙소 이름인지 게시물 글로는 확인할 수 없어 confidence 를 medium 으로 둠. search_name 은 간판 영문을 한글로 옮긴 것"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "w_parse/dgn/tile01.jpg ~ tile04.jpg(x01~x42, 영상 2fps)",
+   "w_parse/dgn/x28.png",
+   "w_parse/crop/DgNR20KSDFO_f02_sign.png",
+   "w_parse/crop/DgNR20KSDFO_x06_sign.png",
+   "w_parse/crop/DgNR20KSDFO_x05_noren.png",
+   "w_parse/crop/DgNR20KSDFO_x28_board.png",
+   "w_parse/crop/DgNR20KSDFO_x28_plate.png",
+   "w_parse/crop/DgNR20KSDFO_f11_scroll.png"
+  ]
+ },
+ {
+  "code": "DgobeJhuefg",
+  "handle": "narye_zzang",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "달토끼짬뽕 루원시티점",
+    "search_name": "달토끼짬뽕 루원시티점",
+    "address_raw": "인천 서해구 가정로 451 1동 144호, 145호",
+    "hint": "가정역 루원시티, 서구(2026-07 서해구와 검단구로 나뉘기 전 이름)",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "phone": "070-7680-3626",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "알짬뽕",
+      "price": null
+     },
+     {
+      "name": "달투빠",
+      "price": null
+     }
+    ],
+    "seen": [
+     "f04.jpg(w_parse/crop/DgobeJhuefg_f04_phone.png 확대): 간판 「달토끼 짬뽕」, 「DALTOKKI JJAMPPONG」, 「Chinese Restaurant」, 간판 아래 「루원시티점 070-7680-3626」, 입간판 「보글보글 달토끼가 투움바에 빠진 날 달투빠」",
+     "f01.jpg: 지하철 표지 「6 가정 (루원시티)」, 자막 「인천 가정역」, w_parse/DgobeJhuefg/x03.png, x04.png: 자막 「도보 2분 거리에」",
+     "f02.jpg: 매장 벽 「달토끼 짬뽕」, 자막 「알이랑 곤이」. cover.jpg, f03.jpg, f05.jpg ~ f13.jpg: 자막 「알, 곤이 폭탄 짬뽕」, 「알짬뽕으로」, 「꾸덕 크림짬뽕이」, 「투움바 소스 베이스에」, 「밥까지 나와서」, 「뻔한 중식 말고」, 「드시러 가 보세요」",
+     "w_parse/crop/DgobeJhuefg_x47_poster.png: 입간판 아래 「면으로 한 번, 리조또로 한 번!」, 「마지막 볶음밥까지가 달투빠!」. 메뉴판 가격과 영업시간은 화면에 없어 메뉴는 캡션의 알짬뽕과 입간판의 달투빠(캡션의 꾸덕 크림짬뽕, 투움바소스 베이스)를 가격 null 로 적음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "w_parse/DgobeJhuefg/tile01.jpg ~ tile05.jpg(x01~x51, 영상 2fps)",
+   "w_parse/crop/DgobeJhuefg_f04_phone.png",
+   "w_parse/crop/DgobeJhuefg_x47_poster.png"
+  ]
+ },
+ {
+  "code": "DeSk31WTCip",
+  "handle": "dubu_home.tem",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "다이소 욕실 정리 상품 소개이고 찾아갈 장소가 없어서 뽑지 않음(캡션 「여러분 다이소 가면 이건 무조건 사세요ㅠㅠ」, 「📩 정보는 댓글에 \"나도\" 남겨주세요!」, 「📌 팔로우해주셔야 DM 누락 없이 정상 발송됩니다.」, 위치 태그와 계정 태그 없음. cover.jpg 와 f01~f09 는 자막 「다이소가면 무조건 사세요」, 「툭 올려놓으면 설치가 끝나고」, 「청소가 진짜 쉬워진 거 있죠?」, 「\"나도\" 남겨주세요」와 세면대 선반을 쓰는 장면, 오른쪽 위 「[광고]」 표시뿐이고 매장 이름이나 주소가 없음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg"
+  ]
+ }
+]
