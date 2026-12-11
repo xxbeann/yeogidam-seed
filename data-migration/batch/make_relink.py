@@ -21,6 +21,7 @@ import gzip
 import hashlib
 import json
 import os
+import re
 import subprocess
 
 from make_batch import COLLATION, LOCAL_MYSQL, ROOT, SECTION, info_json, quote, text_or_none
@@ -194,9 +195,9 @@ def main():
     items = data if isinstance(data, list) else pick(data, "items", "pairs", "links", "relinks")
     fetched = json.load(open(args.google, encoding="utf-8"))["places"] if args.google else {}
     rows = [relink_row(item, fetched) for item in items]
-    if not rows:
-        raise SystemExit("바꿀 짝이 없습니다.")
     add_items = [] if isinstance(data, list) else (data.get("adds") or [])
+    if not rows and not add_items:
+        raise SystemExit("바꿀 짝도 붙일 칸도 없습니다.")
     adds = [row for row in (add_row(item, fetched) for item in add_items) if row is not None]
     for index in ((0, 1), (0, 2)):
         keys = [tuple(row[i] for i in index) for row in adds]
@@ -215,10 +216,17 @@ def main():
                "category, land_lot_address, road_address, latitude, longitude, telephone, opening_hours, menus)\nVALUES\n"
                + values(adds) + ";") if adds else ""
     list_sql = ("INSERT INTO rl_order (shortcode, position, link_id, add_key)\nVALUES\n" + values(orders) + ";") if orders else ""
+    head_part = fill(part["head"])
+    if rows:
+        head_part = head_part.replace("{{RELINK_ROWS}}", values(rows))
+    else:
+        # 빠진 칸만 붙이는 회차(2026-12-11): 바꿀 짝이 없으면 rl_input INSERT를 통째로 빼고 rl_input, rl_target은 빈 표로 둔다.
+        head_part, n = re.subn(r"INSERT INTO rl_input \([^;]*?\{\{RELINK_ROWS\}\};\n?", "", head_part, flags=re.S)
+        if n != 1:
+            raise SystemExit("rl_input INSERT 문을 찾지 못했습니다.")
     head = (f"SET NAMES utf8mb4 COLLATE {COLLATION};\n"
             f"SET @fix = {quote(args.fix)};\n"
-            + fill(part["head"]).replace("{{RELINK_ROWS}}", values(rows)).replace("{{ADD_ROWS}}", add_sql)
-            .replace("{{LIST_ROWS}}", list_sql))
+            + head_part.replace("{{ADD_ROWS}}", add_sql).replace("{{LIST_ROWS}}", list_sql))
     sql = head + fill(part["begin"]) + fill(part["apply"]) + fill(part["tail"])
     found = sum(1 for r in rows if r[2] is not None)
     google = sum(1 for r in rows if r[2] == "GOOGLE")
