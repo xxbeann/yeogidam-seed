@@ -1,0 +1,251 @@
+[
+ {
+  "code": "Dgwkr6FxShe",
+  "handle": "mat_flix_",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "#뼈다구집정해장 아산신정호점",
+    "search_name": "뼈다구집정해장 아산신정호점",
+    "address_raw": "충남 아산시 순천향로 790 2동 1층",
+    "hint": "아산 신정호",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "phone": "041-549-2929",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "16:30",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "뼈해장국",
+      "price": null
+     },
+     {
+      "name": "뼈구이",
+      "price": null
+     },
+     {
+      "name": "뼈해장국 포장",
+      "price": 15000
+     }
+    ],
+    "seen": [
+     "캡션 영업시간은 「⏰ 평일 08:00 ~ 20:00 (B.T 14:30 ~ 16:30)」, 「📆 매일 영업」이다. 「평일」을 월요일부터 금요일로 풀어 브레이크타임으로 구간을 둘로 나눴고, 「매일 영업」이라도 토요일과 일요일 시각은 게시물에 없어 주말은 적지 않음",
+     "f18.jpg, w_parse/Dgwkr6FxShe/x069~x072(영상 2fps): 가게 앞 간판 「뼈다구집정해장」, 「가맹문의 1555-1980」, 간판 오른쪽 아래 작은 글씨 「아산신정호점 041-549-2929」(w_parse/crop/Dgwkr6FxShe_x069_signsmall.png, Dgwkr6FxShe_x071_signsmall.png 확대, 캡션 지점명과 같아 phone 에 적음), 문 스티커 「어서오세요. 뼈다구집 정해장입니다.」(w_parse/crop/Dgwkr6FxShe_x069_doors.png)",
+     "f18.jpg 와 x069, x071 문 포스터 「TAKE OUT 뼈해장국 포장판매 15,000원」(w_parse/crop/Dgwkr6FxShe_f18_door.png, Dgwkr6FxShe_x069_poster.png, Dgwkr6FxShe_x071_poster.png). 가격 아래 빨간 작은 글씨는 흐려 읽지 못해 이름에 붙이지 않음. 매장 안 메뉴판은 화면에 없어 매장 뼈해장국 가격은 null",
+     "cover.jpg, f01~f17, x001~x068 자막: 「아산」, 「신정호에」, 「서울에서 무려 46년을」, 「전통 해장국집이」, 「상륙했거든?」, 「10시간 이상 푹 고아낸」, 「큼지막한 뼈에」, 「시래기까지 듬뿍 들어갔는데」, 「칼칼한 국물이」, 「더 인상 깊었던 건」, 「이 뼈구이여」, 「매콤한 양념이」, 「묵은지까지」, 「남은 양념에 꾸덕한 크림 파스타를 비벼주거든」, 「싹 비우게 되던디」. 메뉴는 캡션의 해장국(간판과 포스터 이름 뼈해장국)과 뼈구이를 가격 null 로 적고, 크림파스타는 캡션이 「뼈구이는 남은 양념에 꾸덕한 크림파스타까지 같이 먹을 수 있는데」라고만 해 따로 파는 메뉴인지 알 수 없어 적지 않음. x042(f11.jpg) 손글씨 「농사지은 유기농 야채 입니다. 맛있게 드세요!」와 묵은지는 반찬 코너라 메뉴로 적지 않음",
+     "위치 태그 「신정호」는 가게 근처 호수 이름이라 장소로 따로 넣지 않음(작업자가 장소 하나로 정함)"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg",
+   "w_parse/Dgwkr6FxShe/t01.jpg ~ t08.jpg(x001~x072, 영상 2fps)",
+   "w_parse/crop/Dgwkr6FxShe_f18_door.png",
+   "w_parse/crop/Dgwkr6FxShe_f18_signsmall.png",
+   "w_parse/crop/Dgwkr6FxShe_x069_signsmall.png",
+   "w_parse/crop/Dgwkr6FxShe_x071_signsmall.png",
+   "w_parse/crop/Dgwkr6FxShe_x069_doors.png",
+   "w_parse/crop/Dgwkr6FxShe_x069_poster.png",
+   "w_parse/crop/Dgwkr6FxShe_x071_poster.png"
+  ]
+ },
+ {
+  "code": "Dguc5_Rp5sg",
+  "handle": "yoonporo_trip",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "일본 면세 환급 방법 안내이고 소개한 장소가 없어서 뽑지 않음(캡션은 「일본 세금 환급법 정리🇯🇵」, 「1️⃣구매 매장에서 택스프리 결제하면 큐알코드 영수증 줌.」, 「2️⃣j-tax refund라는 사이트로 연결될텐데」, 「4️⃣visit japan 웹 사이트에서 면세구입•환급수속 등록」, 「✔️키오스크에 여권만 스캔하거나」로 등록 순서만 알려 주고 가게나 공항은 나오지 않으며, 위치 태그와 계정 태그가 없음. cover.jpg 와 f01~f04 는 TAX REFUND 키오스크 화면 「Tax-free procedures for departure」와 키오스크 줄을 배경으로 「일본 면세 오래걸린다길래 잔뜩 쫄아서 갔는데 ㄹㅇ 1초컷;」과 캡션과 같은 네 단계 글만 띄우고, 찾아가라고 소개한 매장이나 간판은 보이지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg"
+  ]
+ },
+ {
+  "code": "Dgwn6ndmM1w",
+  "handle": "_iamcrew",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "일본 면세 환급 방법 안내이고 소개한 장소가 없어서 뽑지 않음(캡션은 「✅ 전직 승무원 에디터가 직접 해본 면세환급 3단계」, 「① 가게에서 실물 여권 보여주기」, 「② 영수증 QR로 환급받을 카드 등록하기」, 「③ 일본 공항에서 짐 부치기 전에 여권 찍기」로 환급 순서를 알려 주고, 「그런데 간사이공항에서 여권을 한 번 대니까」는 글쓴이 경험을 지나가며 말한 것이며, 위치 태그 「Japan」은 나라 이름이고 계정 태그가 없음. slide_00~slide_03, slide_05~slide_08 은 「일본여행 전 저장! 면세환급 이걸로 종결」, 「세금은 먼저 내고 나중에 돌려받아요」, 「여권 보여주고 “택스프리”라고 말해요」, 「영수증 QR 열고 받을 카드를 등록해요」, 「앱 다 깔 필요 없어요 갈 곳만 미리 준비!」, 「짐 부치기 전에 여권부터 찍어요」, 「공항에서 확인했는지 먼저 떠올려보세요」, 「여권 한 번 대니까 저는 1초 컷!」 안내 카드이고 그림은 「공항 면세 키오스크 연출 이미지」처럼 연출 사진임. slide_04 「내가 갈 가게는 어디서 등록해요?」는 유니클로와 GU, 유나이티드 애로우즈와 아카짱혼포, 라옥스 긴자 본점, 몽벨 일부와 무인양품, 로프트, ABC마트(아리아케 가든점), 야마다덴키 면세점이 어느 환급사를 쓰는지 짝지은 표이고, slide_05 의 오니츠카타이거, 폴로, 프라다, 셀린느도 「가는 지점에서 면세 여부와 환급 QR을 물어보세요」라는 안내라 찾아가라고 권한 가게가 아님. slide_08 의 카드 환급 문자 속 가게 이름도 문자 예시이고, slide_09 는 「매일 쓰는 봉투는 고그린」 봉투 공식몰 광고임)",
+  "media_read": [
+   "slide_00.jpg",
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg",
+   "slide_07.jpg",
+   "slide_08.jpg",
+   "slide_09.jpg"
+  ]
+ },
+ {
+  "code": "DgwpcehTKRP",
+  "handle": "siniya_s2",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "#미소집 평택소사벌점",
+    "search_name": "미소집 평택소사벌점",
+    "address_raw": "경기 평택시 비전5로 22 203호",
+    "hint": "평택 소사벌",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "소뼈탕",
+      "price": 12000
+     },
+     {
+      "name": "소갈비찜",
+      "price": null
+     },
+     {
+      "name": "소꼬리 사리",
+      "price": null
+     },
+     {
+      "name": "돼지편육",
+      "price": null
+     },
+     {
+      "name": "보리새우 미나리전",
+      "price": null
+     },
+     {
+      "name": "볶음밥",
+      "price": null
+     }
+    ],
+    "seen": [
+     "f01.jpg, w_parse/DgwpcehTKRP/x001~x002(영상 2fps): 건물 2층 「2F 야르 노래 타운」 옆 간판 「미소집」(w_parse/crop/DgwpcehTKRP_f01_sign.png 확대), 자막 「와 평택」, x003~x004 자막 「소사벌에서」",
+     "f04.jpg, x013~x015: 자막 「소뼈탕 단돈 12000원ㄷㄷ」. 캡션은 「미나리 소뼈탕」이라고 부르지만 가격이 붙은 자막 이름대로 「소뼈탕」 12000 으로 적음",
+     "x016~x017 「갈비찜까지」, x024~x026 「소갈비찜은」, x027 「몽둥이만한 갈비대에」, x034~x035(f09.jpg) 「소꼬리 사리 추가도 가능해서」, x045~x046 「특히 소뼈탕은」, x053~x054 편육 접시에 「미소집」 로고(w_parse/crop/DgwpcehTKRP_x054_plate.png)와 자막 「막걸리랑 찰떡인」, x055(f14.jpg) 미나리전과 「사이드도 다양해서」, x062~x063(f16.jpg) 「볶음밥 배불러도 필수임」",
+     "x020~x023(f06.jpg) 「와 심지어 막걸리는」, 「조건 없이 무제한!!」은 막걸리 무제한이라 메뉴로 적지 않음. 메뉴판, 영업시간, 전화번호는 화면에 없어 opening_hours 는 null 이고, 소뼈탕 말고는 캡션의 소갈비찜, 소꼬리 사리, 돼지편육, 보리새우 미나리전과 자막의 볶음밥을 가격 null 로 적음",
+     "위치 태그 「소사벌」은 동네 이름이라 장소로 따로 넣지 않음(작업자가 장소 하나로 정함)"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "w_parse/DgwpcehTKRP/t01.jpg ~ t07.jpg(x001~x063, 영상 2fps)",
+   "w_parse/crop/DgwpcehTKRP_f01_sign.png",
+   "w_parse/crop/DgwpcehTKRP_x054_plate.png"
+  ]
+ }
+]
