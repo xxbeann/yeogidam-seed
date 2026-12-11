@@ -1,0 +1,151 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-11T20:49:22+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 21개에 앱이 붙인 장소 연결 38건 감사(2026-12-11 11:38:25 UTC 조회, media_places.id 45116~45218 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "여행 동선 글의 표지와 소제목에만 나오고 동선 칸이 아닌 볼거리(오사카 글의 글리코 간판, 에비스바시 칸의 풍경이고 2027년 봄까지 공사로 꺼짐)는 따로 칸으로 붙이지 않는다(2026-12-11-2 본 세션 판단, decisions.md 딸린 시설 기준).",
+  "행사 이름에만 나오고 게시물이 장소로 소개하지 않은 랜드마크(서울 야경 글의 롯데월드타워, 소개 칸은 삼성해맞이공원 하나)는 뺀다."
+ ],
+ "items": [
+  {
+   "link_id": 45200,
+   "wrong_place_id": 23995,
+   "shortcode": "DgwzBNih2IR",
+   "media_id": 19295,
+   "wrong_place_name": "롯데월드타워",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "게시물이 소개한 장소는 카운트다운을 멀리서 보는 삼성해맞이공원(link 45199) 하나다. 롯데월드타워는 행사 이름과 공원에서 보이는 풍경으로만 나오고, 캡션은 오히려 타워와 몰 단지 출입이 통제되니 다른 조망 명소에서 보라고 권하므로 소개한 장소가 아니다. 위치 태그에서 잘못 붙은 연결로 보고 뺀다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DgxLHnySQJx",
+   "media_id": 19284,
+   "order": 2,
+   "name_in_post": "포요포요",
+   "place": {
+    "kakao_place_id": "1823798205",
+    "name": "포요포요",
+    "address": "경남 창원시 성산구 상남동 4-2",
+    "road_address": "경남 창원시 성산구 마디미로3번길 6",
+    "latitude": 35.223420943790366,
+    "longitude": 128.68586150529526,
+    "category": "가정,생활 > 유아 > 장난감,완구",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:30",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1823798205",
+     "menus": null
+    }
+   },
+   "seen": "캡션 두 번째 칸 「포요포요 -상남동 신상 소품샵」, 영상 f04~f06 상단 라벨 「포요포요」와 「신상소품샵」 자막(소품 진열대)",
+   "reason": "캡션과 영상 모두 두 번째 장소로 소개했다. 카카오 검색 API 에는 없고 카카오맵 웹에서 창원 상남동 포요포요(영업 중 status Y) 한 곳만 나와 캡션의 상남동 단서와 맞으며, 네이버 공식 검색도 같은 주소 203호의 인테리어소품 가게다. 좌표와 주소는 카카오맵 웹 상세 값이다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DgxLHnySQJx",
+   "media_id": 19284,
+   "list_total": 4,
+   "list": [
+    {
+     "position": 1,
+     "name": "호노보노",
+     "link_id": 45182,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "포요포요",
+     "link_id": null,
+     "add_kakao_id": "1823798205",
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "부타옥",
+     "link_id": 45183,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "교보문고",
+     "link_id": 45184,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}

@@ -1,0 +1,835 @@
+[
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 0,
+  "decision": "replace",
+  "kakao_place_id": "2075797197",
+  "name": "칠돈가 새별오름점",
+  "reason": "카드 고기 줄에 지점명 새별오름점이 적혀 있고 카카오 후보 중 같은 이름 지점은 애월읍 유수암리 칠돈가 새별오름점 하나라 그 지점을 골랐다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 1,
+  "decision": "keep",
+  "kakao_place_id": "897231573",
+  "name": "제주갈매기",
+  "reason": "카드 고기 줄의 제주갈매기와 이름이 같은 후보가 제주에 애월읍 하귀1리 고기집 하나뿐이고 서쪽 지도에 맞는다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 2,
+  "decision": "keep",
+  "kakao_place_id": "19345346",
+  "name": "오늘은좋은날",
+  "reason": "card_0 확대에서 오늘은좋은날로 읽히고 다음 줄 제주육림과는 카카오에 따로 있는 가게라 두 이름으로 본다. 외도일동 갈비집이 제주 안에 하나뿐이고 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 3,
+  "decision": "replace",
+  "kakao_place_id": "659459810",
+  "name": "제주육림 외도점",
+  "reason": "card_0 확대에서 제주육림으로 읽히고 오늘은좋은날과 다른 가게다. 제주 안 후보는 삼도일동 서사라점과 외도이동 외도점이고 서쪽 지점은 외도점 하나라 그 지점을 골랐다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 4,
+  "decision": "keep",
+  "kakao_place_id": "21507687",
+  "name": "흑돼지가노는집",
+  "reason": "카드의 애월흑돼지가노는집은 카카오 이름 흑돼지가노는집에 지역어 애월이 붙은 것이고 후보가 애월읍 하귀1리 고기집 하나다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 5,
+  "decision": "keep",
+  "kakao_place_id": "1463226269",
+  "name": "엄지흑돼지",
+  "reason": "이름이 같은 후보가 애월읍 신엄리 엄지흑돼지 하나이고 서쪽 지도에 맞는다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 6,
+  "decision": "replace",
+  "kakao_place_id": "1580336980",
+  "name": "정직한돈",
+  "reason": "카드에 애월본점이 적혀 있다. 애월읍 고내리 정직한돈이 네이버의 제주 정직한돈 애월본점과 같은 주소이고 협재와 중문 지점은 다른 지점이라 고내리 가게를 골랐다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 7,
+  "decision": "keep",
+  "kakao_place_id": "10309237",
+  "name": "도치돌가든",
+  "reason": "이름이 같은 후보가 애월읍 어음리 도치돌가든 하나이고 고기집이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 8,
+  "decision": "keep",
+  "kakao_place_id": "962806402",
+  "name": "한림냉삼",
+  "reason": "이름이 같은 후보가 한림읍 한림리 한림냉삼 하나이고 삼겹살집이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 9,
+  "decision": "keep",
+  "kakao_place_id": "739691734",
+  "name": "핏제리아 제폴리",
+  "reason": "이름이 같은 후보가 외도일동 핏제리아 제폴리 하나이고 피자집이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 10,
+  "decision": "keep",
+  "kakao_place_id": "1257497648",
+  "name": "패티스터",
+  "reason": "이름이 같은 후보가 외도일동 패티스터 하나이고 햄버거집이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 11,
+  "decision": "keep",
+  "kakao_place_id": "1759583124",
+  "name": "마쿠파스타",
+  "reason": "이름이 같은 후보가 애월읍 하귀2리 마쿠파스타 하나이고 이탈리안이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 12,
+  "decision": "none",
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "not_on_kakao",
+  "reason": "카드에 피제리아덤보로 또렷이 적혀 있다. 네이버에는 애월읍 소길리 피제리아덤보가 있으나 카카오 검색 API와 카카오맵 웹에서 이름과 주소로 찾아도 나오지 않는다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 13,
+  "decision": "keep",
+  "kakao_place_id": "2068810791",
+  "name": "오즈피자",
+  "reason": "이름이 같은 후보가 애월읍 애월리 오즈피자 하나이고 양식이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 14,
+  "decision": "keep",
+  "kakao_place_id": "77968990",
+  "name": "아니따파스타",
+  "reason": "이름이 같은 후보가 한림읍 금악리 아니따파스타 하나이고 이탈리안이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 15,
+  "decision": "keep",
+  "kakao_place_id": "1826927755",
+  "name": "페쪼",
+  "reason": "이름이 같은 후보가 한경면 금등리 페쪼 하나이고 피자집이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 16,
+  "decision": "keep",
+  "kakao_place_id": "2128760639",
+  "name": "청수미방",
+  "reason": "이름이 같은 후보가 한경면 청수리 청수미방 하나이고 이탈리안이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 17,
+  "decision": "keep",
+  "kakao_place_id": "935071464",
+  "name": "구스스테이크",
+  "reason": "이름이 같은 후보가 애월읍 하가리 구스스테이크 하나이고 양식이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 18,
+  "decision": "keep",
+  "kakao_place_id": "173923400",
+  "name": "타이거돈까스",
+  "reason": "이름이 같은 후보가 외도일동 타이거돈까스 하나이고 돈까스집이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 19,
+  "decision": "replace",
+  "kakao_place_id": "834291046",
+  "name": "수제돈까스집 외도점",
+  "reason": "카드 이름 「수제돈까스집」과 이름이 겹치는 제주 가게는 외도일동의 수제돈까스집 외도점 하나뿐이고 서쪽 지도와 맞아 붙인다(본 세션 판단, 카카오 검색 API 와 네이버에서 같은 주소 하나)."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 20,
+  "decision": "keep",
+  "kakao_place_id": "1393067866",
+  "name": "후카후카",
+  "reason": "이름이 같은 후보가 애월읍 유수암리 후카후카 하나이고 일식집이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 21,
+  "decision": "keep",
+  "kakao_place_id": "1800158381",
+  "name": "제주다옴돈까스",
+  "reason": "z1 확대에서 다옴돈까스로 읽히고 카카오 제주 후보 제주다옴돈까스(애월읍 고성리)와 글자가 맞는다. 다른 다옴 가게는 제주 밖이고 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 22,
+  "decision": "replace",
+  "kakao_place_id": "13332138",
+  "name": "아루요",
+  "reason": "카드의 아루요와 이름이 똑같은 후보는 애월읍 유수암리 일식집 아루요 하나이고 모리노아루요는 다른 이름이라 아루요를 골랐다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 23,
+  "decision": "replace",
+  "kakao_place_id": "832517568",
+  "name": "다올돈가스",
+  "reason": "카드의 다올돈까스와 까스, 가스 표기만 다른 애월읍 장전리 다올돈가스가 제주 안 유일한 후보다. 분류는 양식이나 돈가스집이고 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 24,
+  "decision": "replace",
+  "kakao_place_id": "17925517",
+  "name": "오크라",
+  "reason": "제주 안 오크라 후보 중 음식점은 한림읍 귀덕리 돈까스집 오크라 하나이고 나머지는 숙소와 가게라 그 가게를 골랐다. 일식 줄에 맞고 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 25,
+  "decision": "keep",
+  "kakao_place_id": "292550130",
+  "name": "심바카레",
+  "reason": "이름이 같은 후보가 애월읍 애월리 심바카레 하나이고 일식 계열이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 26,
+  "decision": "keep",
+  "kakao_place_id": "351448809",
+  "name": "화랑스시",
+  "reason": "이름이 같은 후보가 애월읍 유수암리 화랑스시 하나이고 초밥집이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 27,
+  "decision": "keep",
+  "kakao_place_id": "2027916954",
+  "name": "스시마타네",
+  "reason": "이름이 같은 후보가 애월읍 유수암리 스시마타네 하나이고 초밥집이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 28,
+  "decision": "keep",
+  "kakao_place_id": "644563278",
+  "name": "제주이와이",
+  "reason": "이름이 같은 후보가 애월읍 하귀2리 제주이와이 하나이고 일식집이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 29,
+  "decision": "replace",
+  "kakao_place_id": "1776431082",
+  "name": "시키",
+  "reason": "제주 안 시키 후보 중 음식점은 애월읍 하귀1리 초밥집 시키 하나이고 나머지는 소품샵이라 그 가게를 골랐다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 30,
+  "decision": "keep",
+  "kakao_place_id": "622204449",
+  "name": "제주미르",
+  "reason": "이름이 같은 후보가 애월읍 하귀2리 제주미르 하나이고 일본식주점으로 일식 줄에 맞는다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 31,
+  "decision": "keep",
+  "kakao_place_id": "1324008096",
+  "name": "우미노식탁",
+  "reason": "이름이 같은 후보가 애월읍 금성리 우미노식탁 하나이고 일본식주점으로 일식 줄에 맞는다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 32,
+  "decision": "keep",
+  "kakao_place_id": "1350547007",
+  "name": "언니식탁",
+  "reason": "이름이 같은 후보가 애월읍 광령리 언니식탁 하나이고 한식집이다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 33,
+  "decision": "replace",
+  "kakao_place_id": "24780480",
+  "name": "이춘옥원조고등어쌈밥 제주애월본점",
+  "reason": "제주 안 지점은 애월읍 하귀1리 제주애월본점과 구좌읍 월정점이고 서쪽 지점은 애월본점 하나라 그 지점을 골랐다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 34,
+  "decision": "replace",
+  "kakao_place_id": "1926412902",
+  "name": "일품순두부 외도점",
+  "reason": "카드에 외도점이 적혀 있다. 카카오 일품순두부 외도점(외도일동 조공포길 49)이 네이버 장가네일품순두부 외도점과 같은 주소라 그 지점을 골랐다. 상세 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 35,
+  "decision": "keep",
+  "kakao_place_id": "169364698",
+  "name": "소은이네뼈감자탕",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「소은이네뼈감자탕」를 읽었다. 카카오 후보는 외도 우정로6길의 소은이네뼈감자탕 하나이고 영업 중이며 감자탕집이라 서쪽 지도와 분류에 맞는다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 36,
+  "decision": "keep",
+  "kakao_place_id": "78293782",
+  "name": "야미부대찌개 하귀점",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「하귀야미부대찌개」를 읽었다. 카카오 후보는 애월읍 하귀의 야미부대찌개 하귀점 하나이고 카드의 하귀와 지점이 맞으며 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 37,
+  "decision": "keep",
+  "kakao_place_id": "1285618127",
+  "name": "약선명가",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「약선명가」를 읽었다. 제주 안 후보는 애월읍 하귀 하광로의 약선명가 하나이고 영업 중인 한식 고기집이라 고른다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 38,
+  "decision": "keep",
+  "kakao_place_id": "26417963",
+  "name": "구이사이식당",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「구이사이」를 읽었다. 제주 안 후보는 애월읍 신엄리의 구이사이식당 하나이고 이름이 겹치며 영업 중인 고기집이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 39,
+  "decision": "keep",
+  "kakao_place_id": "1924567281",
+  "name": "애월반주",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「애월반주」를 읽었다. 제주 안 후보는 애월읍 신엄리의 애월반주 하나이고 영업 중인 한식집이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 40,
+  "decision": "keep",
+  "kakao_place_id": "1124833265",
+  "name": "김선문",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「김선문」를 읽었다. 제주 안 후보는 애월읍 유수암리의 김선문 하나이고 영업 중인 한식집이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 41,
+  "decision": "keep",
+  "kakao_place_id": "1395660152",
+  "name": "아빠가밀면손칼국수",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「아빠가밀면」를 읽었다. 제주 안 후보는 애월읍 장전리의 아빠가밀면손칼국수 하나이고 이름이 겹치며 영업 중인 국수집이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 42,
+  "decision": "replace",
+  "kakao_place_id": "1150787005",
+  "name": "더애월 본점",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「더애월 본점」를 읽었다. 카드에 본점이 적혀 있어 애월읍 하가리의 더애월 본점을 고른다. 저지점과 노형점은 지점명이 달라 고르지 않는다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 43,
+  "decision": "none",
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "not_on_kakao",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「비오밥식당」를 읽었다. 카드 확대 이미지에서 「비오밥식당」으로 또렷이 읽히는데 카카오맵 웹과 네이버에서 이 이름은 나오지 않는다. 애월읍 수산리에 바오밥식당이 있으나 한 글자가 달라 고르지 않는다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 44,
+  "decision": "none",
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "ambiguous_branch",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「부산아지매집」를 읽었다. 제주 안 후보는 애월읍 애월리의 부산아지매집과 노형동의 부산아지매집 노형점이고, 둘 다 영업 중이며 서쪽 지도 범위 안이라 카드에 지점 단서가 없어 고르지 않는다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 45,
+  "decision": "keep",
+  "kakao_place_id": "1924812819",
+  "name": "녹색식당",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「녹색식당」를 읽었다. 제주 안 이름이 같은 후보는 애월읍 상가리의 녹색식당 하나이고 영업 중인 한식집이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 46,
+  "decision": "keep",
+  "kakao_place_id": "977992229",
+  "name": "우굼",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「우굼」를 읽었다. 제주 안 후보는 애월읍 유수암리의 우굼 하나이고 영업 중인 한식집이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 47,
+  "decision": "none",
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "ambiguous_branch",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「꿈낭」를 읽었다. 애월읍 유수암리에 꿈낭밥집과 꿈낭뷔페(네이버에서는 꿈낭)가 따로 있고 둘 다 영업 중인 한식집이라 카드의 「꿈낭」이 어느 쪽인지 가릴 수 없다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 48,
+  "decision": "none",
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "ambiguous_branch",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「바람수제비」를 읽었다. 제주 안 후보는 한림읍의 바람수제비 본점과 대정읍의 바람수제비 모슬포점이고, 둘 다 서쪽이며 영업 중이라 카드에 지점 단서가 없어 고르지 않는다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 49,
+  "decision": "keep",
+  "kakao_place_id": "1548688513",
+  "name": "제주산책 한림쥐치전문점",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「한림쥐치전문점」를 읽었다. 제주 안 후보는 한림읍 한림로의 제주산책 한림쥐치전문점 하나이고 이름이 겹치며 영업 중인 횟집이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 50,
+  "decision": "replace",
+  "kakao_place_id": "1941051283",
+  "name": "주라기가마솥순대국앤창도름국밥",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「주라기순대국밥」를 읽었다. 카카오맵 웹과 네이버 지역 검색 모두 애월읍 광령리 하광로의 주라기가마솥순대국앤창도름국밥 하나만 나오고, 주라기와 순대국과 국밥이 겹쳐 같은 가게로 보고 고른다. 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 51,
+  "decision": "none",
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "ambiguous_branch",
+  "reason": "카드 「제주 서쪽 맛집지도」 한식 줄에서 「대춘해장국」를 읽었다. 대춘해장국은 제주에 지점이 여럿이고 서쪽 범위 안에도 노형점과 이호점(내도동)이 있어 카드에 지점 단서가 없어 고르지 않는다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 52,
+  "decision": "keep",
+  "kakao_place_id": "733926750",
+  "name": "라이진",
+  "reason": "카드 「제주 서쪽 맛집지도」 중식 줄에서 「라이진」를 읽었다. 제주 안 후보는 애월읍 광령리의 라이진 하나이고 영업 중인 중국집이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 53,
+  "decision": "keep",
+  "kakao_place_id": "102055554",
+  "name": "짬뽕플러스",
+  "reason": "카드 「제주 서쪽 맛집지도」 중식 줄에서 「짬뽕플러스」를 읽었다. 제주 안 후보는 애월읍 하귀의 짬뽕플러스 하나이고 영업 중인 중국집이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 54,
+  "decision": "keep",
+  "kakao_place_id": "10974544",
+  "name": "홍림관",
+  "reason": "카드 「제주 서쪽 맛집지도」 중식 줄에서 「홍림관」를 읽었다. 제주 안 후보는 애월읍 하귀의 홍림관 하나이고 영업 중인 중국집이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 55,
+  "decision": "keep",
+  "kakao_place_id": "25134090",
+  "name": "왕서방",
+  "reason": "카드 「제주 서쪽 맛집지도」 중식 줄에서 「왕서방」를 읽었다. 제주 안 후보는 애월읍 신엄리의 왕서방 하나이고 영업 중인 중국집이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 56,
+  "decision": "replace",
+  "kakao_place_id": "1969460269",
+  "name": "예원",
+  "reason": "카드 「제주 서쪽 맛집지도」 중식 줄에서 「예원」를 읽었다. 카드의 중식 줄 칸이고, 카카오맵 웹에서 외도일동 우정로11길의 중국집 예원이 나와 서쪽 지도와 분류에 맞는다. 스크립트 후보였던 구좌읍 예원은 동쪽 한식집이라 고르지 않는다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 57,
+  "decision": "none",
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "ambiguous_branch",
+  "reason": "카드 「제주 서쪽 맛집지도」 중식 줄에서 「명빈」를 읽었다. 카드의 「명빈」과 이름이 겹치는 제주 후보는 외도일동의 명빈중화요리와 연동의 명빈중화요리 연동점, 서귀포의 명빈중화요리이고, 서쪽 범위 안에 외도와 연동 두 곳이 있어 고르지 않는다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 58,
+  "decision": "keep",
+  "kakao_place_id": "8893249",
+  "name": "도원춘",
+  "reason": "카드 「제주 서쪽 맛집지도」 중식 줄에서 「도원춘」를 읽었다. 제주 안 후보는 한림읍 한림리의 도원춘 하나이고 영업 중인 중국집이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 59,
+  "decision": "keep",
+  "kakao_place_id": "20678192",
+  "name": "양자강",
+  "reason": "카드 「제주 서쪽 맛집지도」 중식 줄에서 「양자강」를 읽었다. 제주 안 후보는 한림읍 협재리의 양자강 하나이고 영업 중인 중국집이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 60,
+  "decision": "keep",
+  "kakao_place_id": "1000002678",
+  "name": "로쿤커피",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄에서 「로쿤커피」를 읽었다. 제주 안 후보는 애월읍 신엄리의 로쿤커피 하나이고 영업 중인 카페다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 61,
+  "decision": "replace",
+  "kakao_place_id": "1417537098",
+  "name": "마일스",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄에서 「마일스」를 읽었다. 제주 안 후보는 애월읍 고내리의 카페 마일스와 탑동의 와인바 마일스 탑동점이고, 카페 줄 칸이며 서쪽은 애월 카페 하나라 고른다. 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 62,
+  "decision": "keep",
+  "kakao_place_id": "276957303",
+  "name": "브리프 애월",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄에서 「브리프애월」를 읽었다. 제주 안 후보는 애월읍 고성리의 브리프 애월 하나이고 영업 중인 카페다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 63,
+  "decision": "keep",
+  "kakao_place_id": "27469103",
+  "name": "마마롱",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄에서 「마마롱」를 읽었다. 제주 안 후보는 애월읍 광령리의 마마롱 하나이고 영업 중인 디저트카페다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 64,
+  "decision": "keep",
+  "kakao_place_id": "437994854",
+  "name": "쿠키키",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄에서 「쿠키키」를 읽었다. 제주 안 후보는 애월읍 하귀의 쿠키키 하나이고 영업 중인 카페다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 65,
+  "decision": "keep",
+  "kakao_place_id": "2040536932",
+  "name": "커피냅로스터스 제주",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄에서 「커피냅로스터스」를 읽었다. 제주 안 후보는 애월읍 하귀의 커피냅로스터스 제주 하나이고 영업 중인 카페다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 66,
+  "decision": "replace",
+  "kakao_place_id": "1567459236",
+  "name": "오롬마르",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄에서 「오롬마르」를 읽었다. 제주 안 후보는 애월읍 장전리의 카페 오롬마르와 그 주차장이고, 카페인 오롬마르를 고른다. 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 67,
+  "decision": "keep",
+  "kakao_place_id": "1260000769",
+  "name": "푼티노스튜디오",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄에서 「푼티노스튜디오」를 읽었다. 제주 안 후보는 애월읍 상가리의 푼티노스튜디오 하나이고 영업 중인 카페다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 68,
+  "decision": "keep",
+  "kakao_place_id": "634174711",
+  "name": "당당",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄에서 「당당」를 읽었다. 제주 안 후보는 애월읍 신엄리의 당당 하나이고 영업 중인 카페다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 69,
+  "decision": "keep",
+  "kakao_place_id": "400727195",
+  "name": "홀츠 애월",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄에서 「홀츠」를 읽었다. 카드 확대 이미지에서 「홀츠」 두 글자가 또렷하고, 제주 안 후보는 애월읍 유수암리의 홀츠 애월 베이커리 하나이며 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 70,
+  "decision": "keep",
+  "kakao_place_id": "1083144287",
+  "name": "더 커미서리",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄의 「더커미서리」(card_2.png). 카카오 제주 후보가 애월 유수암리 카페 하나뿐이고 영업 중이라 그대로 둔다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 71,
+  "decision": "keep",
+  "kakao_place_id": "1594806917",
+  "name": "블랙이쉬레드",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄의 「블랙이쉬레드」(card_2.png). 확대 이미지에서 「블랙이쉬레드」로 다시 읽었고, 카카오 제주 후보가 애월 유수암리 카페 블랙이쉬레드 하나뿐이며 글자가 같다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 72,
+  "decision": "keep",
+  "kakao_place_id": "543982646",
+  "name": "마이크로하비타트",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄의 「마이크로하비타트」(card_2.png). 카카오 제주 후보가 한림 대림리 카페 하나뿐이고 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 73,
+  "decision": "keep",
+  "kakao_place_id": "870387147",
+  "name": "산세라",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄의 「산세라」(card_2.png). 카카오 제주 후보가 한경 저지리 전통찻집 하나뿐이고 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 74,
+  "decision": "keep",
+  "kakao_place_id": "447780688",
+  "name": "맘피",
+  "reason": "카드 「제주 서쪽 맛집지도」 카페 줄의 「맘피」(card_2.png). 카카오 제주 후보가 애월 장전리 베이커리 하나뿐이고 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 75,
+  "decision": "replace",
+  "kakao_place_id": "9798351",
+  "name": "불로된참숯바베큐",
+  "reason": "카드 「제주 서쪽 맛집지도」 치킨 줄의 「불로된치킨」(card_2, card_3.png). 확대 이미지에서 「불로된치킨」으로 다시 읽었다. 카카오에는 그 이름이 없지만 네이버 지역 검색의 「불로된치킨」이 카카오 불로된참숯바베큐(치킨, 외도 조공포길 48)와 주소가 같고 블로그도 외도 불로된치킨이라 같은 가게로 본다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 76,
+  "decision": "replace",
+  "kakao_place_id": "803804704",
+  "name": "표선제주닭집 외도점",
+  "reason": "카드 「제주 서쪽 맛집지도」 치킨 줄의 「표선제주닭집 외도점」(card_2, card_3.png). 카드에 외도점이 적혀 있어 제주 여러 지점 가운데 외도 조공포길 53 지점만 고른다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 77,
+  "decision": "replace",
+  "kakao_place_id": "1913914338",
+  "name": "본치킨",
+  "reason": "지점 단서가 없는 체인이지만 카카오맵 웹에서 제주의 본치킨은 외도 한 곳뿐이라 서쪽 지도와 맞아 붙인다(본 세션 판단, 틈새라면 협재점과 같은 기준)."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 78,
+  "decision": "keep",
+  "kakao_place_id": "1394937518",
+  "name": "마시레치킨",
+  "reason": "카드 「제주 서쪽 맛집지도」 치킨 줄의 「마시레치킨」(card_2, card_3.png). 카카오 제주 후보가 애월 하귀 치킨집 하나뿐이고 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 79,
+  "decision": "keep",
+  "kakao_place_id": "8532495",
+  "name": "이서방양념치킨 구엄점",
+  "reason": "카드 「제주 서쪽 맛집지도」 치킨 줄의 「이서방양념치킨」(card_2, card_3.png). 전국에 지점이 많지만 제주 안에는 애월 구엄점 하나뿐이고 서쪽이다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 80,
+  "decision": "keep",
+  "kakao_place_id": "1223225850",
+  "name": "진대감치킨",
+  "reason": "카드 「제주 서쪽 맛집지도」 치킨 줄의 「진대감치킨」(card_2, card_3.png). 카카오 제주 후보가 애월 광령리 치킨집 하나뿐이고 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 81,
+  "decision": "keep",
+  "kakao_place_id": "592797097",
+  "name": "광령치킨",
+  "reason": "카드 「제주 서쪽 맛집지도」 치킨 줄의 「광령치킨」(card_2, card_3.png). 카카오 제주 후보 가운데 이름이 맞는 곳은 애월 광령리 광령치킨 하나뿐이다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 82,
+  "decision": "none",
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "ambiguous_branch",
+  "reason": "카드 「제주 서쪽 맛집지도」 치킨 줄의 「수일통닭」(card_2, card_3.png). 제주에 수일통닭 한림점과 남녕점(노형동)이 있고 둘 다 서쪽이라 카드만으로 지점을 고를 수 없다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 83,
+  "decision": "keep",
+  "kakao_place_id": "1800495396",
+  "name": "오늘도치킨과맥주가좋다",
+  "reason": "카드 「제주 서쪽 맛집지도」 치킨 줄의 「오늘도치킨과맥주가좋다」(card_2, card_3.png). 카카오맵 웹에서 한림읍 한림리 치킨집 하나만 나오고 이름이 같다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 84,
+  "decision": "keep",
+  "kakao_place_id": "8525491",
+  "name": "지바코치킨",
+  "reason": "카드 「제주 서쪽 맛집지도」 치킨 줄의 「지바코치킨」(card_2, card_3.png). 카카오 제주 후보가 도평동(외도 옆) 치킨집 하나뿐이고 이름이 같다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 85,
+  "decision": "keep",
+  "kakao_place_id": "1340041308",
+  "name": "카메리",
+  "reason": "카드 「제주 서쪽 맛집지도」 술집 줄의 「카메리 애월」(card_3.png). 카드의 「카메리 애월」과 맞는 카카오 제주 후보는 애월 하귀 일본식주점 카메리 하나뿐이다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 86,
+  "decision": "keep",
+  "kakao_place_id": "293812210",
+  "name": "스나쿠타카바다",
+  "reason": "카드 「제주 서쪽 맛집지도」 술집 줄의 「스나쿠타카바다」(card_3.png). 카카오 제주 후보가 애월 하귀 일본식주점 하나뿐이고 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 87,
+  "decision": "keep",
+  "kakao_place_id": "1878149886",
+  "name": "화답",
+  "reason": "카드 「제주 서쪽 맛집지도」 술집 줄의 「화답」(card_3.png). 제주 안에서 이름이 맞는 곳은 한림 귀덕리 칵테일바 화답 하나뿐이다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 88,
+  "decision": "replace",
+  "kakao_place_id": "1000640070",
+  "name": "하타나카",
+  "reason": "카드 「제주 서쪽 맛집지도」 술집 줄의 「하타나카」(card_3.png). 제주에 하타나카, 하타나카 아라점, 하타나카연동 신시가지점이 있는데 지점명 없는 이름이 그대로 맞는 곳은 애월 하귀 본점 하나뿐이고, 카드의 술집 줄이 애월 가게 위주라 이곳을 고른다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 89,
+  "decision": "keep",
+  "kakao_place_id": "1159556693",
+  "name": "구엄살롱",
+  "reason": "카드 「제주 서쪽 맛집지도」 술집 줄의 「구엄살롱」(card_3.png). 카카오 제주 후보가 애월 구엄리 요리주점 하나뿐이고 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 90,
+  "decision": "replace",
+  "kakao_place_id": "26463066",
+  "name": "마틸다",
+  "reason": "카드 「제주 서쪽 맛집지도」 술집 줄의 「마틸다」(card_3.png). 전국에 같은 이름이 여럿이지만 제주 안에는 애월 고내리 칵테일바 마틸다 하나뿐이다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 91,
+  "decision": "replace",
+  "kakao_place_id": "1511178374",
+  "name": "이치니치",
+  "reason": "카드 「제주 서쪽 맛집지도」 술집 줄의 「이치니치」(card_3.png). 제주 지점 넷 가운데 서쪽은 애월 애월리 이치니치 하나뿐이고(탑동, 함덕, 서귀포는 서쪽 밖) 이름도 지점명 없이 같다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 92,
+  "decision": "keep",
+  "kakao_place_id": "211738745",
+  "name": "갤러리애월 뮤직혼술바",
+  "reason": "카드 「제주 서쪽 맛집지도」 술집 줄의 「갤러리애월」(card_3.png). 제주 안에서 이름이 겹치는 술집은 애월리 갤러리애월 뮤직혼술바 하나뿐이다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 93,
+  "decision": "keep",
+  "kakao_place_id": "1671680538",
+  "name": "하치다찌방",
+  "reason": "카드 「제주 서쪽 맛집지도」 술집 줄의 「하치다찌방」(card_3.png). 카카오 제주 후보가 애월리 일본식주점 하나뿐이고 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 94,
+  "decision": "none",
+  "kakao_place_id": null,
+  "name": null,
+  "none_reason": "ambiguous_branch",
+  "reason": "카드 「제주 서쪽 맛집지도」 술집 줄의 「빨간집」(card_3.png). 일반 낱말 이름이고 제주에 본점, 제원점, 연동점, 월랑점, 한림점 등 서쪽 지점이 여럿이라 고를 수 없다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 95,
+  "decision": "keep",
+  "kakao_place_id": "1560589024",
+  "name": "햇살머믄꼬마김밥",
+  "reason": "카드 「제주 서쪽 맛집지도」 분식 줄의 「햇살머믄꼬마김밥」(card_3.png). 제주 안에는 외도 우정로13길 지점 하나뿐이고 서쪽이다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 96,
+  "decision": "keep",
+  "kakao_place_id": "1998501667",
+  "name": "진미김밥",
+  "reason": "카드 「제주 서쪽 맛집지도」 분식 줄의 「진미김밥」(card_3.png). 제주 안에서 이름이 맞는 곳은 애월 하귀 진미김밥 하나뿐이다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 97,
+  "decision": "keep",
+  "kakao_place_id": "1646458950",
+  "name": "바리바리분식",
+  "reason": "카드 「제주 서쪽 맛집지도」 분식 줄의 「바리바리분식」(card_3.png). 카카오 제주 후보가 애월 유수암리 분식집 하나뿐이고 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 98,
+  "decision": "replace",
+  "kakao_place_id": "1961073636",
+  "name": "큰아들떡볶이 외도점",
+  "reason": "카드 「제주 서쪽 맛집지도」 분식 줄의 「큰아들떡볶이 외도점」(card_3.png). 카드에 외도점이 적혀 있어 제주 네 지점 가운데 외도 우정로7길 지점만 고른다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 99,
+  "decision": "keep",
+  "kakao_place_id": "524519795",
+  "name": "좋은만두김밥",
+  "reason": "카드 「제주 서쪽 맛집지도」 분식 줄의 「좋은만두김밥」(card_3.png). 카카오 제주 후보가 애월 신엄리 분식집 하나뿐이고 이름이 같다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 100,
+  "decision": "keep",
+  "kakao_place_id": "234163935",
+  "name": "틈새라면 협재점",
+  "reason": "카드 「제주 서쪽 맛집지도」 분식 줄의 「틈새라면」(card_3.png). 체인이지만 제주 안의 지점은 한림 협재점 하나뿐이고 서쪽이라 고른다. 카카오맵 상세는 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 101,
+  "decision": "keep",
+  "kakao_place_id": "1925073704",
+  "name": "놀랄만두하군",
+  "reason": "카드 「제주 서쪽 맛집지도」 분식 줄의 「놀랄만두하군」(card_3.png). 카카오 제주 후보가 한림리 분식집 하나뿐이고 영업 중이다."
+ },
+ {
+  "code": "DgzF2pDCsnQ",
+  "order": 102,
+  "decision": "keep",
+  "kakao_place_id": "900857621",
+  "name": "도르르김밥",
+  "reason": "카드 「제주 서쪽 맛집지도」 분식 줄의 「도르르김밥」(card_3.png). 카카오 제주 후보가 한림 귀덕리 분식집 하나뿐이고 영업 중이다."
+ }
+]
