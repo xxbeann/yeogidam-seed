@@ -1,0 +1,77 @@
+[
+ {
+  "code": "Dg2ScdThfIr",
+  "order": 0,
+  "opening_hours": [
+   {
+    "dayOfWeek": "MONDAY",
+    "periods": [
+     {
+      "opensAt": "11:00",
+      "closesAt": "17:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "TUESDAY",
+    "periods": []
+   },
+   {
+    "dayOfWeek": "WEDNESDAY",
+    "periods": [
+     {
+      "opensAt": "11:00",
+      "closesAt": "17:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "THURSDAY",
+    "periods": [
+     {
+      "opensAt": "11:00",
+      "closesAt": "17:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "FRIDAY",
+    "periods": [
+     {
+      "opensAt": "11:00",
+      "closesAt": "17:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "SATURDAY",
+    "periods": [
+     {
+      "opensAt": "11:00",
+      "closesAt": "19:00"
+     }
+    ]
+   },
+   {
+    "dayOfWeek": "SUNDAY",
+    "periods": [
+     {
+      "opensAt": "13:00",
+      "closesAt": "19:00"
+     }
+    ]
+   }
+  ],
+  "menus": [
+   {
+    "name": "대추차",
+    "price": 6500
+   },
+   {
+    "name": "호두 말렌카",
+    "price": 6500
+   }
+  ],
+  "reason": "카카오맵 상세(https://place.map.kakao.com/1700332024)에 영업시간이 없어 게시물 캡션 값을 적었다. 카카오맵에 글자로 등록된 메뉴가 없어 게시물 캡션의 메뉴 두 개를 적었다."
+ }
+]

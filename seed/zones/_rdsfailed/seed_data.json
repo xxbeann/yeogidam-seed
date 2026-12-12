@@ -92217,6 +92217,88 @@
     }
    ],
    "menus": null
+  },
+  {
+   "kakao_place_id": "1700332024",
+   "name": "숲갈피",
+   "category": "음식점",
+   "road_address": "경북 청도군 청도읍 새마을1길 201-9",
+   "address": "경북 청도군 청도읍 신도리 385-1",
+   "latitude": 35.600562678472,
+   "longitude": 128.7483458893574,
+   "telephone": null,
+   "source_address": "경북 청도군 청도읍 새마을1길 201-9 한옥",
+   "thumbnail_file": "media/Dg2ScdThfIr/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "13:00",
+       "closesAt": "19:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "대추차",
+     "price": 6500
+    },
+    {
+     "name": "호두 말렌카",
+     "price": 6500
+    }
+   ]
   }
  ],
  "reels": [
@@ -96221,6 +96303,23 @@
    "rds_media_id": 19348,
    "group": "B_spring",
    "round": "2026-12-12"
+  },
+  {
+   "shortcode": "Dg2ScdThfIr",
+   "canonical_url": "https://www.instagram.com/reel/Dg2ScdThfIr/",
+   "author_username": "dae_casso",
+   "description": "(공유,저장👉🏻) 83세 대목수 어르신이 지은 한옥, \n사장님의 손길이 닿은 청도 신상 카페 #숲갈피\n\n경북 청도 산자락에 작은 숲을 만들고 싶다는 \n마음으로 나무를 심고, \n한옥은 83세 대목수 어르신이 지으시고 \n나머지 공간과 디테일은 사장님이 직접 \n하나하나 손수 채우셨다고 해요.\n\n장인의 손길로 세워진 굵직한 대들보와 서까래,\n아기자기한 소품과 코타츠 자리까지 더해져 아늑한 분위기\n\n‘책갈피를 꽂듯, 좋았던 하루를 꽂아두고 싶은 공간‘이라는 \n이름처럼 통창 너머 산세를 바라보며 \n따뜻한 차와 케이크 한 조각으로 조용한 쉼을 남겨보세요☕️🫖\n\n▫️대추차 6,500\n▫️호두 말렌카 6,500\n\n📍경북 청도군 청도읍 새마을1길 201-9 한옥\n-청도 새마을테마파크에서 산길로 1km \n⏰정기휴무 (매주 화요일)\n평일 11:00 - 17:00\n토 11:00 - 19:00\n일 13:00 - 19:00\n🅿️주차장⭕️\n✔️내돈내먹\n\n@soopgalpi \n\n#대구근교 #대구근교카페 #청도신상카페 #청도카페",
+   "thumbnail_file": "media/Dg2ScdThfIr/cover.jpg",
+   "kakao_place_ids": [
+    "1700332024"
+   ],
+   "taken_at": 1797078001,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 19390,
+   "group": "B_spring",
+   "round": "2026-12-13"
   }
  ]
 }

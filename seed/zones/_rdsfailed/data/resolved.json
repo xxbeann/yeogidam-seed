@@ -89947,5 +89947,69 @@
    "auto": false,
    "candidates": []
   }
+ ],
+ "Dg2ScdThfIr": [
+  {
+   "order": 0,
+   "name_as_written": "#숲갈피",
+   "search_name": "숲갈피",
+   "address_raw": "경북 청도군 청도읍 새마을1길 201-9 한옥",
+   "hint": "청도",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.6005633943313,
+     "lng": 128.748346235939
+    }
+   ],
+   "region_strong": [
+    "경북",
+    "청도군"
+   ],
+   "region_soft": [
+    "청도읍",
+    "한옥",
+    "청도"
+   ],
+   "picked": {
+    "kakao_place_id": "1700332024",
+    "name": "숲갈피",
+    "category": "음식점",
+    "road_address": "경북 청도군 청도읍 새마을1길 201-9",
+    "address": "청도읍 신도리 385-1",
+    "latitude": 35.600562678472,
+    "longitude": 128.7483458893574,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1700332024",
+     "name": "숲갈피",
+     "category": "음식점",
+     "road_address": "경북 청도군 청도읍 새마을1길 201-9",
+     "address": "청도읍 신도리 385-1",
+     "latitude": 35.600562678472,
+     "longitude": 128.7483458893574,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
  ]
 }

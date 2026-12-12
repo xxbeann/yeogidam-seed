@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-13T01:28:44+09:00",
+ "counts": {"links": 13, "same": 13, "same_by_code": 8, "same_by_sonnet": 5, "same_by_opus": 0, "wrong_with_correct": 0, "wrong_already_linked": 0, "wrong_google_correct": 0, "prev_audit_items": 0, "wrong_no_correct": 0, "wrong_google": 0, "overseas_only": 0, "adds": 2, "adds_found": 2, "adds_not_found": 0},
+ "items": [
+  {"link_id": 45516, "media_id": 19384, "shortcode": "DgrQDr5o0Hl", "place_id": 19628, "place_name": "어머니대성집", "stage": "코드", "verdict": "same", "seen": null, "reason": "장소 이름과 주소의 동네나 길 이름이 캡션에 함께 있음"},
+  {"link_id": 45517, "media_id": 19385, "shortcode": "Dgv9fpHNu_V", "place_id": 24252, "place_name": "후라토식당 대구동성로점", "stage": "코드", "verdict": "same", "seen": null, "reason": "장소 이름과 주소의 동네나 길 이름이 캡션에 함께 있음"},
+  {"link_id": 45518, "media_id": 19386, "shortcode": "Dg1q0y0hXk8", "place_id": 24253, "place_name": "독락당", "stage": "코드", "verdict": "same", "seen": null, "reason": "장소 이름과 주소의 동네나 길 이름이 캡션에 함께 있음"},
+  {"link_id": 45519, "media_id": 19386, "shortcode": "Dg1q0y0hXk8", "place_id": 24254, "place_name": "경주 흥덕왕릉", "stage": "Sonnet(캡션)", "verdict": "same", "seen": null, "reason": "본문에 「흥덕왕릉 소나무길」이 있다"},
+  {"link_id": 45520, "media_id": 19386, "shortcode": "Dg1q0y0hXk8", "place_id": 24255, "place_name": "진평왕릉", "stage": "코드", "verdict": "same", "seen": null, "reason": "장소 이름과 주소의 동네나 길 이름이 캡션에 함께 있음"},
+  {"link_id": 45521, "media_id": 19386, "shortcode": "Dg1q0y0hXk8", "place_id": 24256, "place_name": "경주 주상절리 파도소리길", "stage": "Sonnet(캡션)", "verdict": "same", "seen": null, "reason": "본문에 「주상절리 파도소리길」이 있다"},
+  {"link_id": 45522, "media_id": 19386, "shortcode": "Dg1q0y0hXk8", "place_id": 24257, "place_name": "경주 감은사지동서삼층석탑", "stage": "Sonnet(캡션)", "verdict": "same", "seen": null, "reason": "본문에 「감은사지 쌍탑」이 있다"},
+  {"link_id": 45523, "media_id": 19386, "shortcode": "Dg1q0y0hXk8", "place_id": 24258, "place_name": "이견대", "stage": "코드", "verdict": "same", "seen": null, "reason": "장소 이름과 주소의 동네나 길 이름이 캡션에 함께 있음"},
+  {"link_id": 45524, "media_id": 19386, "shortcode": "Dg1q0y0hXk8", "place_id": 24259, "place_name": "골굴사", "stage": "코드", "verdict": "same", "seen": null, "reason": "장소 이름과 주소의 동네나 길 이름이 캡션에 함께 있음"},
+  {"link_id": 45525, "media_id": 19387, "shortcode": "DccLQQNp9sw", "place_id": 21307, "place_name": "소풍온천스파", "stage": "Sonnet(캡션)", "verdict": "same", "seen": null, "reason": "「부천 소풍 스파」와 「송내대로 239」가 장소 주소와 같다"},
+  {"link_id": 45526, "media_id": 19388, "shortcode": "DgFbf7wojZO", "place_id": 24260, "place_name": "나고집", "stage": "코드", "verdict": "same", "seen": null, "reason": "장소 이름과 주소의 동네나 길 이름이 캡션에 함께 있음"},
+  {"link_id": 45527, "media_id": 19389, "shortcode": "DgwuAl_heKc", "place_id": 24261, "place_name": "하늘물빛정원", "stage": "코드", "verdict": "same", "seen": null, "reason": "장소 이름과 주소의 동네나 길 이름이 캡션에 함께 있음"},
+  {"link_id": 45528, "media_id": 19391, "shortcode": "DgzojQ2TS5w", "place_id": 24262, "place_name": "포도호텔", "stage": "Sonnet(캡션)", "verdict": "same", "seen": null, "reason": "본문에 「포도호텔은 꼭 가보셨으면 좋겠습니다」가 있다"}
+ ]
+}

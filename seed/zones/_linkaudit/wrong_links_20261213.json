@@ -1,0 +1,136 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-13T01:28:44+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 7개에 앱이 붙인 장소 연결 13건 감사(2026-12-12 16:17:18 UTC 조회, media_places.id 45482~45528 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다."
+ ],
+ "items": [],
+ "adds": [
+  {
+   "shortcode": "Dg1q0y0hXk8",
+   "media_id": 19386,
+   "order": 3,
+   "name_in_post": "서악동 고분길(영상 큰 사진 이름표 「서악동 고분군」)",
+   "place": {
+    "kakao_place_id": "8368689",
+    "name": "경주서악동고분군",
+    "address": "경북 경주시 서악동 843",
+    "road_address": "경북 경주시 대경로 4859",
+    "latitude": 35.825599062774,
+    "longitude": 129.184826182978,
+    "category": "여행 > 관광,명소 > 문화유적 > 릉,묘,총",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "영상 f21(0:41 무렵) 첫째 날 3번 카드 「한적한 서악동 고분길, 오후에는 대릉원보다 한적한」과 큰 사진 이름표 「서악동 고분군」, 자막 「한적한 서악동 고분길」. 캡션 본문에는 없고 해시태그 #서악동고분군 에만 있다.",
+   "reason": "영상이 첫째 날 번호 3번 칸으로 소개한 곳이라(1 독락당, 2 흥덕왕릉, 3 서악동 고분길, 4 진평왕릉) 2026-11-11 「캡션과 다른 사진 카드에 나온 장소도 붙인다」 기준으로 더한다. 카카오 검색 API 「서악동 고분군」 첫 후보 경주서악동고분군(8368689, 서악동 843, 대경로 4859)이 이름이 같은 하나뿐이고 카카오맵 상세 영업 상태 Y 이며, 영업시간과 메뉴는 카카오맵과 게시물 모두 없다."
+  },
+  {
+   "shortcode": "Dg1q0y0hXk8",
+   "media_id": 19386,
+   "order": 5,
+   "name_in_post": "지경리 해식동굴",
+   "place": {
+    "kakao_place_id": "787836080",
+    "name": "지경리해변",
+    "address": "경북 경주시 양남면 수렴리",
+    "road_address": null,
+    "latitude": 35.6529806858923,
+    "longitude": 129.450445889827,
+    "category": "여행 > 관광,명소 > 해수욕장,해변",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "캡션 「둘째 날은 바다. 지경리 해식동굴에서 동굴이 액자가 되고 해가 그 안에 뜬다.」, 표지 카드 「지경리 해식동굴」, 영상 f24 「2일 양남 지경리 해식동굴」(사진 경주시청), f25 「방파제에서 400미터」, f26 큰 사진 이름표 「지경리 해변」",
+   "reason": "둘째 날 첫 칸으로 소개한 곳이다. 카카오 검색 API(「지경리 해식동굴」, 「양남 해식동굴」, 「해식동굴」), 카카오맵 웹, 네이버 지역 검색 모두 동굴 이름 장소가 없고, 네이버 블로그는 양남면 지경리의 지경횟집과 지경마을 앞 바닷가라고 적는다. 카카오 지경리해변(787836080, 양남면 수렴리, 영업 상태 Y)은 지경횟집(수렴리 524)과 지경방파제(수렴리 558-3)에서 약 150m 안이고 영상도 같은 칸 사진을 「지경리 해변」이라 적어서, 이름 장소가 카카오에 없으면 그 장소를 품은 곳을 붙인 19차 장봉도 벚꽃길 기준대로 지경리해변을 붙인다. 영업시간과 메뉴는 없다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "Dg1q0y0hXk8",
+   "media_id": 19386,
+   "list_total": 9,
+   "list": [
+    {
+     "position": 1,
+     "name": "독락당(옥산서원 지나 독락당)",
+     "link_id": 45518,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "흥덕왕릉 소나무길",
+     "link_id": 45519,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "서악동 고분길(서악동 고분군)",
+     "link_id": null,
+     "add_kakao_id": "8368689",
+     "note": "빠진 칸, 영상 3번 카드에만 있음"
+    },
+    {
+     "position": 4,
+     "name": "진평왕릉 들판",
+     "link_id": 45520,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "지경리 해식동굴",
+     "link_id": null,
+     "add_kakao_id": "787836080",
+     "note": "빠진 칸, 카카오에 동굴이 없어 지경리해변으로 붙임"
+    },
+    {
+     "position": 6,
+     "name": "주상절리 파도소리길",
+     "link_id": 45521,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "감은사지 쌍탑",
+     "link_id": 45522,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "이견대",
+     "link_id": 45523,
+     "add_kakao_id": null,
+     "note": "영상 6번 카드 「문무대왕릉은 이견대에서」, 문무대왕릉은 이견대에서 내려다보는 풍경이라 따로 칸을 두지 않음"
+    },
+    {
+     "position": 9,
+     "name": "골굴사",
+     "link_id": 45524,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}
