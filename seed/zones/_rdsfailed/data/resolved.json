@@ -89742,5 +89742,210 @@
     }
    ]
   }
+ ],
+ "DgyvlfkyuNt": [
+  {
+   "order": 0,
+   "name_as_written": "손오공수타돌짜장",
+   "search_name": "손오공수타돌짜장",
+   "address_raw": "경기 양주시 백석읍 권율로 1311",
+   "hint": "양주",
+   "phone": "031-836-7878",
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.8038788581904,
+     "lng": 126.970425542044
+    }
+   ],
+   "region_strong": [
+    "경기",
+    "양주시"
+   ],
+   "region_soft": [
+    "백석읍",
+    "권율로",
+    "양주"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "Dgv7t04CCXs": [
+  {
+   "order": 0,
+   "name_as_written": "파평옥 김해외동점",
+   "search_name": "파평옥 김해외동점",
+   "address_raw": "경남 김해시 내외동 먹자골목 입구",
+   "hint": "김해 내외동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "경남",
+    "김해시"
+   ],
+   "region_soft": [
+    "내외동",
+    "먹자골목",
+    "김해"
+   ],
+   "picked": {
+    "kakao_place_id": "1002712451",
+    "name": "파평옥 김해외동점",
+    "category": "음식점 > 한식",
+    "road_address": "경남 김해시 내외중앙로 28",
+    "address": "외동 1257-4",
+    "latitude": 35.2323038979917,
+    "longitude": 128.8665730346645,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {}
+   },
+   "method": "web:region_unique",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1734705501",
+     "name": "파평옥 본점",
+     "category": "음식점 > 한식",
+     "road_address": "경남 거제시 아주1로 31",
+     "address": "경남 거제시 아주동 1693-21",
+     "latitude": 34.8663397105536,
+     "longitude": 128.689160372575,
+     "telephone": "055-681-3657",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "420510575",
+     "name": "파평옥상남본점",
+     "category": "음식점 > 한식",
+     "road_address": "경남 창원시 성산구 마디미로22번길 6",
+     "address": "경남 창원시 성산구 상남동 14-6",
+     "latitude": 35.2228591975505,
+     "longitude": 128.68413440497,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "639310560",
+     "name": "파평옥 명지국제신도시직영점",
+     "category": "음식점 > 한식 > 해장국",
+     "road_address": "부산 강서구 명지국제6로232번길 16-2",
+     "address": "부산 강서구 명지동 3457-13",
+     "latitude": 35.09582345634032,
+     "longitude": 128.92417866348097,
+     "telephone": "051-201-1110",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "2146046721",
+     "name": "파평옥 거제아주점",
+     "category": "음식점 > 한식",
+     "road_address": "경남 거제시 아주1로 31",
+     "address": "경남 거제시 아주동 1693-21",
+     "latitude": 34.866346690743065,
+     "longitude": 128.6891769177015,
+     "telephone": "055-681-3657",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "508367335",
+     "name": "파평옥 세종점",
+     "category": "음식점 > 한식",
+     "road_address": "세종특별자치시 나성북로 30",
+     "address": "세종특별자치시 나성동 809",
+     "latitude": 36.48885375595389,
+     "longitude": 127.25988228301256,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "217323125",
+     "name": "파평옥 마산교방점",
+     "category": "음식점 > 한식",
+     "road_address": "경남 창원시 마산합포구 천하장사로 2-1",
+     "address": "경남 창원시 마산합포구 교방동 183-2",
+     "latitude": 35.2104725675922,
+     "longitude": 128.563844904962,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1807241402",
+     "name": "파평옥 전주효자점 전용주차장",
+     "category": "교통,수송 > 교통시설 > 주차장",
+     "road_address": null,
+     "address": "전북특별자치도 전주시 완산구 효자동2가 1236-3",
+     "latitude": 35.8171578449539,
+     "longitude": 127.104314006367,
+     "telephone": "063-223-8879",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1002712451",
+     "name": "파평옥 김해외동점",
+     "category": "음식점 > 한식",
+     "road_address": "경남 김해시 내외중앙로 28",
+     "address": "외동 1257-4",
+     "latitude": 35.2323038979917,
+     "longitude": 128.8665730346645,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
+ ],
+ "Df6RMdWgr9R": [
+  {
+   "order": 0,
+   "name_as_written": "안씨토스트",
+   "search_name": "안씨토스트",
+   "address_raw": "인천 서구 가좌2동 30-48 (가좌시장 끝)",
+   "hint": "가좌시장",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.4935847166009,
+     "lng": 126.684188591834
+    }
+   ],
+   "region_strong": [
+    "인천",
+    "서구"
+   ],
+   "region_soft": [],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
  ]
 }

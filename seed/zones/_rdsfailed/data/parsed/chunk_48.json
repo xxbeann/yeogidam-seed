@@ -1,0 +1,318 @@
+[
+ {
+  "code": "DgyvlfkyuNt",
+  "handle": "phy6553",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "손오공수타돌짜장",
+    "search_name": "손오공수타돌짜장",
+    "address_raw": "경기 양주시 백석읍 권율로 1311",
+    "hint": "양주",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "phone": "031-836-7878",
+    "opening_hours": null,
+    "opening_hours_text": "11:00 - 21:00 ( L.O 20:30 )",
+    "menus": [
+     {
+      "name": "삼선짬뽕",
+      "price": null
+     },
+     {
+      "name": "짜장면",
+      "price": null
+     },
+     {
+      "name": "탕수육",
+      "price": null
+     },
+     {
+      "name": "칠리새우",
+      "price": null
+     },
+     {
+      "name": "쟁반짜장",
+      "price": null
+     },
+     {
+      "name": "콩국수",
+      "price": null
+     }
+    ],
+    "seen": [
+     "캡션 「❤️ 손오공수타돌짜장」, 「🚩 경기 양주시 백석읍 권율로 1311」, 「⏰️ 11:00 - 21:00 ( L.O 20:30 )」, 「📞 031-836-7878」, 본문에 「삼선짬뽕」, 「짜장면」, 「탕수육」, 「칠리새우」. 위치 태그 없음, 계정 태그 ui.don.yang_kn_bros, where2go_uyd, where2go_all 은 홍보 계정이라 후보로 넣지 않음",
+     "opening_hours: 캡션 시간에 요일과 정기 휴무가 없어 null 로 두고 원문을 opening_hours_text 에 남김. 영상에 영업시간 안내는 보이지 않음",
+     "f03.jpg, w_parse/DgyvlfkyuNt/x010~x012.jpg(영상 2fps): 주차장 쪽 빨간 간판 「…수타 손 짜장」, 「우리동네 중화요리 맛집!!」, 「836-7878」(왼쪽 글자는 화면 밖). 전화번호가 캡션과 같음. 옆 간판 「고리고 동태탕 김치찌개」는 이웃 가게라 뽑지 않음",
+     "f02.jpg, w_parse/DgyvlfkyuNt/x005~x009.jpg: 자막 「네 삼선 짬뽕이요」, 「그 짬뽕이죠?」, 「방송에 나왔던」",
+     "f10.jpg: 자막 「이것도 지금 1인분인데 (쟁반 짜장 1인)」, f11.jpg: 「이 완두콩 진짜 감동」이라 캡션의 「짜장면에 완두콩도」와 같은 접시로 보이나 자막 이름 「쟁반 짜장」을 따로 적음",
+     "f13.jpg: 자막 「칠리 냄새가 (칠리 새우)」",
+     "f08.jpg: 출입문 옆 벽 포스터 「콩국수」와 가격 글자(「11000원」으로 보이나 흐리고 포스터 왼쪽이 화면 밖으로 잘림)라 가격은 null 로 둠(w_parse/DgyvlfkyuNt/f08_sign.png, f08_price.png 확대)",
+     "cover.jpg, w_parse/DgyvlfkyuNt/x001.jpg: 주방 앞 메뉴판이 보이나 글자가 작고 자막에 가려 읽을 수 없음(w_parse/DgyvlfkyuNt/cover_menu.png 확대). f17.jpg 벽에 방송 출연 포스터 두 장"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "w_parse/tiles/DgyvlfkyuNt_01.jpg ~ DgyvlfkyuNt_03.jpg",
+   "w_parse/DgyvlfkyuNt/x001.jpg, x005~x020.jpg(영상 2fps, w_parse/tiles/DgyvlfkyuNt_x_01.jpg, DgyvlfkyuNt_y_01.jpg)",
+   "w_parse/DgyvlfkyuNt/f03_sign.png, x012_sign.png, cover_menu.png, f08_sign.png, f08_price.png(확대)"
+  ]
+ },
+ {
+  "code": "Dgv7t04CCXs",
+  "handle": "iam_matzibi",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "파평옥 김해외동점",
+    "search_name": "파평옥 김해외동점",
+    "address_raw": "경남 김해시 내외동 먹자골목 입구",
+    "hint": "김해 내외동",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "통막창피순대",
+      "price": null
+     },
+     {
+      "name": "해장국",
+      "price": null
+     },
+     {
+      "name": "소고기 수육 삼합",
+      "price": null
+     },
+     {
+      "name": "땡초부추전",
+      "price": null
+     },
+     {
+      "name": "소곱창전골",
+      "price": null
+     },
+     {
+      "name": "어린이 해장국",
+      "price": null
+     },
+     {
+      "name": "달빛 유자 막걸리",
+      "price": null
+     }
+    ],
+    "seen": [
+     "캡션 「📍 파평옥 김해외동점」, 「경남 김해시 내외동 먹자골목 입구 (건물 내 무료 주차)」, 해시태그 「#파평옥김해외동점」, 「#내외동먹자골목」. 지번과 도로명 주소, 전화번호, 영업시간이 없고 위치 태그와 계정 태그가 없음. address_raw 는 주차 안내 괄호를 뺀 캡션 글 그대로",
+     "menus: 캡션 본문 순서대로 「통막창피순대」, 「진~한 사골 해장국」, 「겉바속쫀 막창피순대」(통막창피순대와 같아 한 번만 적음), 「야들야들 소고기 수육 삼합」, 「바삭한 땡초부추전」, 「얼큰한 소곱창전골」, 「어린이 해장국 & 유아의자 완비」, 「매주 수요일 달빛 유자 막걸리 반값 이벤트」에서 가게 메뉴 이름만 가격 없이 적음. 「공짜로 챙겨주시는 시원한 매실차」는 서비스라 적지 않음",
+     "f09.jpg: 가게 간판 「파평옥」, 「Korea Restaurant」, 오른쪽 아래 「김해 외동점 | 가맹문의 1533.9987」(가맹 문의 번호라 phone 에 넣지 않음), 자막 「여긴 꼭 가보세요!」(w_parse/Dgv7t04CCXs/f09_sign.png 확대)",
+     "cover.jpg, f01~f08.jpg: 해장국, 피순대, 부추전, 전골 화면에 자막 「국물도 엄청 진하고,」, 「국밥집이 있는데」, 「나오는 야구빠따(?),」, 「선지도」, 「당면도 별미 인데다」, 「바삭바삭 부추전에,」, 「뜨끈한 전골도 맛있고.」만 있고 메뉴판, 가격, 영업시간, 간판 주소는 보이지 않음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "w_parse/tiles/Dgv7t04CCXs_01.jpg, Dgv7t04CCXs_02.jpg",
+   "w_parse/Dgv7t04CCXs/f09_sign.png(확대)"
+  ]
+ },
+ {
+  "code": "Df6RMdWgr9R",
+  "handle": "muscle_diner",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "안씨토스트",
+    "search_name": "안씨토스트",
+    "address_raw": "인천 서구 가좌2동 30-48 (가좌시장 끝)",
+    "hint": "가좌시장",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "옛날 토스트",
+      "price": 3000
+     }
+    ],
+    "seen": [
+     "캡션 「📍 상호명 : 안씨토스트」, 「📌 위치 : 인천 서구 가좌2동 30-48 (가좌시장 끝)」, 「🍳 상품명 : 옛날 토스트」, 「💰 가격 : 3,000원」, 해시태그 「#안씨토스트」, 「#가좌시장」. 영업시간과 전화번호가 없고 위치 태그와 계정 태그가 없음",
+     "cover.jpg, f01~f07.jpg, f39~f45.jpg: 철판 뒤에 걸린 천 현수막에 붓글씨 「안씨」로 보이는 윗줄과 「토스트」(오른쪽은 화면 밖으로 잘림, w_parse/Df6RMdWgr9R/f01_banner.png 확대)",
+     "f04.jpg, f05.jpg: 자막 「토스트 하나에」, 「하나에 3000원」. f09.jpg, f10.jpg: 「장사하셨어요」, 「4년」. f40.jpg, f41.jpg: 「그냥 옛날 토스트」, 「케첩 머스타드 설탕」",
+     "w_parse/Df6RMdWgr9R/x194~x198.jpg(영상 2fps 끝부분): 시장 벽돌 길 쪽으로 열린 점포 앞면이고 노점 수레가 아님. 점포 위 큰 간판은 「구이&꾸이」, 「참숯불구이.바베큐전문점」, 「가좌본점」과 010 으로 시작하는 전화번호(흐림), 그 아래 「숯불생선구이 개시」 조명 간판과 「옛날 토스트 3,000원」 조명 간판, 「안씨 토스트」 현수막, KBS 「6시 내고향」 출연 액자 「구이꾸이」, 앞 진열대 「(석모도) 순무김치」. 철판 왼쪽에 생선 굽는 석쇠가 보여(x191~x193) 숯불생선구이 가게 앞면을 함께 쓰는 토스트 자리로 보임. 큰 간판의 상호와 전화번호는 옆 가게 것이라 이 장소 이름과 phone 에 넣지 않음(w_parse/Df6RMdWgr9R/store_198.png 확대). 오른쪽 이웃 간판 「빅사이즈 블링블링」도 다른 가게",
+     "영업시간 안내판은 어느 프레임에도 보이지 않음"
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg",
+   "f19.jpg",
+   "f20.jpg",
+   "f21.jpg",
+   "f22.jpg",
+   "f23.jpg",
+   "f24.jpg",
+   "f25.jpg",
+   "f26.jpg",
+   "f27.jpg",
+   "f28.jpg",
+   "f29.jpg",
+   "f30.jpg",
+   "f31.jpg",
+   "f32.jpg",
+   "f33.jpg",
+   "f34.jpg",
+   "f35.jpg",
+   "f36.jpg",
+   "f37.jpg",
+   "f38.jpg",
+   "f39.jpg",
+   "f40.jpg",
+   "f41.jpg",
+   "f42.jpg",
+   "f43.jpg",
+   "f44.jpg",
+   "f45.jpg",
+   "w_parse/tiles/Df6RMdWgr9R_01.jpg ~ Df6RMdWgr9R_06.jpg",
+   "w_parse/Df6RMdWgr9R/x167~x198.jpg(영상 2fps 끝부분, w_parse/tiles/Df6RMdWgr9R_x_01.jpg ~ Df6RMdWgr9R_x_04.jpg)",
+   "w_parse/Df6RMdWgr9R/f01_banner.png, f40_banner.png, f41_banner.png, f45_poster.png, store_198.png, store_198_phone.png(확대)"
+  ]
+ },
+ {
+  "code": "DSWyW2QkTTw",
+  "handle": "yevanspiano",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "캐롤 찬양 기도송 연주 소개이고 소개한 장소가 없어서 뽑지 않음(캡션은 「[캐롤 찬양 기도송 3곡 모음]」, 「성탄절 예배때 사용하기 좋은 짧은 기도송 모음입니다!」, 「(악보 공유 마감입니다)」뿐이고 장소 이름과 주소, 위치 태그, 계정 태그가 없음. cover.jpg 와 f01~f35 는 흰 디지털 피아노를 치는 손 위에 악보와 자막 「캐롤 찬양 짧은 기도송」, 「1. 참 반가운 성도여」, 「2. 천사들의 노래가」, 「3. 그 맑고 환한 밤중에」를 띄운 화면뿐이고 가게나 장소 이름은 보이지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg",
+   "f19.jpg",
+   "f20.jpg",
+   "f21.jpg",
+   "f22.jpg",
+   "f23.jpg",
+   "f24.jpg",
+   "f25.jpg",
+   "f26.jpg",
+   "f27.jpg",
+   "f28.jpg",
+   "f29.jpg",
+   "f30.jpg",
+   "f31.jpg",
+   "f32.jpg",
+   "f33.jpg",
+   "f34.jpg",
+   "f35.jpg",
+   "w_parse/tiles/DSWyW2QkTTw_01.jpg ~ DSWyW2QkTTw_05.jpg"
+  ]
+ },
+ {
+  "code": "DgRBP5zSbvP",
+  "handle": "wooah.chaeny",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "빅사이즈 패션 온라인 쇼핑몰 소개이고 찾아갈 매장이 아니라서 뽑지 않음(캡션은 「성공확률 높은 통통녀 쇼핑몰 추천」, 「제가 성공했던 쇼핑몰들만 박박 모아 정리했습니다」와 해시태그 「#쇼핑몰추천 #플러스사이즈 #통통녀 #빅사이즈 #체형커버」뿐이고 매장 주소, 위치 태그, 계정 태그가 없음. cover.jpg 는 표지 「성공 확률 높은 통통녀 쇼핑몰추천」이고, f01~f03 은 「1. 디스댓」부터 「15. 육육걸즈」까지 쇼핑몰 15곳의 이름과 사이즈 설명(「11. 델린 : 에이블리에만 있음. 88까지」 등), 「저장, 공유해두고 쇼핑 때 참고하기!!」만 띄우고 오프라인 매장 주소나 찾아가라는 화면은 없음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "w_parse/tiles/DgRBP5zSbvP_01.jpg"
+  ]
+ },
+ {
+  "code": "DgxGbjRJDXJ",
+  "handle": "jeongknuwoo.exe",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "러닝머신 인터벌 운동 루틴 안내이고 소개한 장소가 없어서 뽑지 않음(캡션은 「[러닝머신 인터벌 루틴]」, 「📌 경사도 14로 고정」, 속도별 시간과 「헬스장 유산소 끝판왕입니다.」뿐이고 헬스장 이름과 주소, 위치 태그, 계정 태그가 없음. cover.jpg 와 f01~f04 는 헬스장 러닝머신 위를 걷는 화면에 자막 「체지방이랑 이혼하고 싶을 때 하는 러닝머신 인터벌」, 「경사 14로 고정 20분」, 「20키로는 이걸로 감량했으니 믿고 따라해보쇼」만 띄우고 헬스장 간판이나 이름은 보이지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "w_parse/tiles/DgxGbjRJDXJ_01.jpg"
+  ]
+ }
+]

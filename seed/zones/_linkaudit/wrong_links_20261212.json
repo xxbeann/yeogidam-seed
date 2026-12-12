@@ -1,0 +1,1766 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-12T18:59:11+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 64개에 앱이 붙인 장소 연결 129건 감사(2026-12-12 09:25:34 UTC 조회, media_places.id 45219~45481 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "상설 시장 안 가게가 카카오와 구글 지도에 없으면, 잘못 붙은 연결도 2026-11-23 서문시장 기준대로 캡션이 가리키는 시장으로 바꾸고 가게 메뉴는 적지 않는다(2026-12-12 속초 모카번을 속초관광수산시장으로).",
+  "카카오에 따로 없는 사우나가 글램핑장이나 피트니스 안에 있으면 딸린 시설은 본 장소로 붙인다는 2026-11-09 기준대로 본 장소에 붙인다(2026-12-12 오션핀란드, 광교사우나).",
+  "구글 지도에서 임시 휴업이고 같은 길의 다른 이름 장소와 같은 가게인지 가를 수 없는 칸은 붙이지 않는다(2026-12-12 청수당 김포)."
+ ],
+ "items": [
+  {
+   "link_id": 45368,
+   "wrong_place_id": 24144,
+   "shortcode": "DgzhmrxTy-Y",
+   "media_id": 19322,
+   "wrong_place_name": "장원보쌈",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "322240684",
+    "name": "장원보쌈",
+    "address": "서울 강동구 둔촌동 59-3",
+    "road_address": "서울 강동구 명일로13길 15",
+    "latitude": 37.533887802150296,
+    "longitude": 127.14411075593739,
+    "category": "음식점 > 한식 > 육류,고기 > 족발,보쌈",
+    "telephone": "02-484-5758",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "보쌈정식",
+      "price": 13000
+     },
+     {
+      "name": "굴보쌈 (대)",
+      "price": 65000
+     },
+     {
+      "name": "보쌈 (대)",
+      "price": 55000
+     },
+     {
+      "name": "보쌈 (중)",
+      "price": 51000
+     },
+     {
+      "name": "보쌈 (소)",
+      "price": 49000
+     },
+     {
+      "name": "굴보쌈 (중)",
+      "price": 58000
+     },
+     {
+      "name": "굴보쌈 (소)",
+      "price": 52000
+     },
+     {
+      "name": "모듬보쌈 (보쌈+족발+골뱅이) (대)",
+      "price": 70000
+     },
+     {
+      "name": "모듬보쌈 (보쌈+족발+골뱅이) (중)",
+      "price": 66000
+     },
+     {
+      "name": "모듬보쌈 (보쌈+족발+골뱅이) (소)",
+      "price": 62000
+     },
+     {
+      "name": "왕족발 (대)",
+      "price": 49000
+     },
+     {
+      "name": "삼합모듬 (보쌈+홍어+족발) (대)",
+      "price": 80000
+     },
+     {
+      "name": "삼합모듬 (보쌈+홍어+족발) (중)",
+      "price": 75000
+     },
+     {
+      "name": "보뱅이 (보쌈+골뱅이) (대)",
+      "price": 65000
+     },
+     {
+      "name": "보뱅이 (보쌈+골뱅이) (중)",
+      "price": 63000
+     },
+     {
+      "name": "보뱅이 (보쌈+골뱅이) (소)",
+      "price": 58000
+     },
+     {
+      "name": "1인 족발",
+      "price": 27000
+     },
+     {
+      "name": "전복삼계탕",
+      "price": 20000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/322240684",
+     "menus": "https://place.map.kakao.com/322240684"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "게시물은 서울 강동구 둔촌동 가게인데 붙은 장소는 울산 중구 남외동의 같은 이름 가게다. 카카오 검색 API 의 장원보쌈(322240684)이 캡션 도로명과 같고 전화 02-484-5758 이 영상 간판의 484 국번과 맞으며 영업 중이다."
+  },
+  {
+   "link_id": 45371,
+   "wrong_place_id": 24145,
+   "shortcode": "DgyzH2cSmfI",
+   "media_id": 19325,
+   "wrong_place_name": "든든해장국밥 선유도역점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "113792603",
+    "name": "든든해장국밥 잠실직영점",
+    "address": "서울 송파구 잠실동 294-3",
+    "road_address": "서울 송파구 백제고분로 122",
+    "latitude": 37.50626055174282,
+    "longitude": 127.08039080827098,
+    "category": "음식점 > 한식 > 해장국",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "21:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "든든돼지국밥 (하얀)",
+      "price": 10900
+     },
+     {
+      "name": "든든돼지국밥 (얼큰)",
+      "price": 11900
+     },
+     {
+      "name": "든든순대국밥 (하얀)",
+      "price": 11900
+     },
+     {
+      "name": "든든순대국밥 (얼큰)",
+      "price": 12900
+     },
+     {
+      "name": "든든순대만국밥 (하얀)",
+      "price": 10900
+     },
+     {
+      "name": "든든순대만국밥 (얼큰)",
+      "price": 11900
+     },
+     {
+      "name": "고인돌 갈비탕",
+      "price": 18900
+     },
+     {
+      "name": "추억의 고구마치즈 돈까스",
+      "price": 12900
+     },
+     {
+      "name": "불 막국수 + 온수육 세트",
+      "price": 16900
+     },
+     {
+      "name": "비빔막국수 + 온수육 세트",
+      "price": 17900
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/113792603",
+     "menus": "https://place.map.kakao.com/113792603"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션과 영상 자막이 모두 잠실 매장을 가리키는데, 붙은 곳은 영등포구 양평동의 선유도역점이다. 영상에는 간판이 없지만, 카카오맵 웹과 네이버 지역 검색에서 잠실에 있는 든든해장국밥은 잠실직영점(백제고분로 122, 잠실동 294-3) 한 곳뿐이고 카카오맵 영업 중(Y)이라 그 매장으로 바꾼다. 카카오 검색 API 에는 없고 카카오맵 웹에만 있어 좌표와 주소는 카카오맵 웹 상세 값이다."
+  },
+  {
+   "link_id": 45373,
+   "wrong_place_id": 24146,
+   "shortcode": "DgztNDaRLZS",
+   "media_id": 19327,
+   "wrong_place_name": "화홍칼국수",
+   "map_provider": "GOOGLE",
+   "correct": {
+    "kakao_place_id": "572638144",
+    "name": "화홍칼국수 공릉",
+    "address": "서울 노원구 공릉동 350-24",
+    "road_address": "서울 노원구 공릉로41길 32",
+    "latitude": 37.62486213776011,
+    "longitude": 127.07785858309425,
+    "category": "음식점 > 한식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/572638144",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "붙은 Google 장소는 수원 영통로 94 의 화홍칼국수라 캡션의 노원구 공릉점과 다른 지점이다. 카카오 검색 API 에는 없고 카카오맵 웹에서 「화홍칼국수 공릉」(572638144, 공릉로41길 32, 영업 중)을 찾았다. 좌표와 주소는 카카오맵 웹 상세 값이고, 메뉴는 카카오맵에 없으며 캡션에도 가격 메뉴가 없어 비웠다.",
+   "external_place_id": "ChIJ5Uqf5PZFezURnTdqes1i2mU",
+   "country_code": "KR"
+  },
+  {
+   "link_id": 45386,
+   "wrong_place_id": 24156,
+   "shortcode": "Dckqxq0DPa8",
+   "media_id": 19336,
+   "wrong_place_name": "효소미",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1267231382",
+    "name": "효소in",
+    "address": "경기 안산시 단원구 대부북동 517-2",
+    "road_address": "경기 안산시 단원구 상동로 97",
+    "latitude": 37.24103246968433,
+    "longitude": 126.58556579169243,
+    "category": "가정,생활",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1267231382",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "사진 카드 5번은 대부도 상동로 97 의 효소인인데 붙은 장소는 고잔동 안산천서로 23 의 효소미라 다른 가게다. 카카오 검색 API 에는 없고 카카오맵 웹에서 같은 도로명의 「효소in」(1267231382, 영업 중)을 찾았으며, 네이버 블로그도 「대부도 효소in 효소찜질」, 「여성전용 효소찜질방 효소인」으로 같은 가게를 적었다. 좌표와 주소는 카카오맵 웹 상세 값이다."
+  },
+  {
+   "link_id": 45394,
+   "wrong_place_id": 24164,
+   "shortcode": "DckxpvjjFgH",
+   "media_id": 19337,
+   "wrong_place_name": "명품해독찜질",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "2005978663",
+    "name": "더블에스휘트니스 광교점",
+    "address": "경기 수원시 영통구 원천동 589",
+    "road_address": "경기 수원시 영통구 광교호수공원로 277",
+    "latitude": 37.28371975282954,
+    "longitude": 127.05542408490196,
+    "category": "스포츠,레저 > 스포츠시설 > 헬스클럽",
+    "telephone": "031-213-0045",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "06:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "06:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "06:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "06:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "06:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2005978663",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "5번 칸은 수원 광교호수공원로 277 의 광교사우나인데 붙은 곳은 용인 기흥구 영덕동의 다른 찜질방 명품해독찜질이다. 카카오에는 광교사우나라는 이름이 없고, 네이버 지역 검색이 광교사우나를 같은 건물 B2층으로 적으며, 더블에스휘트니스 광교점의 공식 블로그(doubleskk, 2026-10-22, 12-05)가 「더블에스휘트니스 광교점 (광교사우나) 문의 031-213-0045」로 적어서, 같은 건물 지하 1~2층의 더블에스휘트니스 광교점(전화 같음, 영업 중)이 광교사우나를 운영하는 본 장소다. 딸린 시설은 본 장소로 붙이는 2026-11-09 기준대로 더블에스휘트니스 광교점으로 바꾼다."
+  },
+  {
+   "link_id": 45405,
+   "wrong_place_id": 24173,
+   "shortcode": "CwPiOyZPrLq",
+   "media_id": 19340,
+   "wrong_place_name": "위례파크24시사우나",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸의 사우나 파크는 안양 평촌역 앞 훼미리타운(관평로170번길 43, 관양동 1607) 9층 찜질방인데, 붙은 위례파크24시사우나는 성남 수정구 창곡동의 다른 찜질방이다. 카카오 검색 API, 카카오맵 웹, 네이버 지역 검색에 같은 주소의 찜질방이 없고 「훼미리타운 주차장사우나관리단」, 「G car zone 평촌역 사우나파크」, 네이버 「사우나파크 주차장」만 남았으며 네이버 블로그 후기도 2023-07 이 마지막이라, 옳은 가게를 카카오에서 찾을 수 없어 빼는 연결로 둔다."
+  },
+  {
+   "link_id": 45425,
+   "wrong_place_id": 24178,
+   "shortcode": "Dd_PCRJug1n",
+   "media_id": 19346,
+   "wrong_place_name": "건영스타밸리",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "8079875",
+    "name": "건영스파밸리",
+    "address": "서울 노원구 중계동 506-1",
+    "road_address": "서울 노원구 섬밭로 258",
+    "latitude": 37.6385936940397,
+    "longitude": 127.065079148996,
+    "category": "가정,생활 > 목욕탕,사우나 > 찜질방",
+    "telephone": "02-971-7000",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/8079875",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "붙은 건영스타밸리는 동대문구 제기동의 빌라라서 다른 곳이다. 노원구에서 삼겹살을 구워 먹는 24시 찜질방은 카카오의 건영스파밸리(노원구 섬밭로 258 건영백화점 7층, 영업 중)이고, 네이버 블로그 여럿이 같은 곳을 「삼겹살 구워 먹을 수 있는 찜질방 건영스파밸리」로 적어서 캡션의 「건영스타밸리」는 한 글자 오타다."
+  },
+  {
+   "link_id": 45448,
+   "wrong_place_id": 24198,
+   "shortcode": "DezACkoTXRd",
+   "media_id": 19366,
+   "wrong_place_name": "파리바게뜨 속초중앙로점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "12797187",
+    "name": "속초관광수산시장",
+    "address": "강원특별자치도 속초시 중앙동 471-4",
+    "road_address": "강원특별자치도 속초시 중앙로147번길 16",
+    "latitude": 38.20454270304814,
+    "longitude": 128.59024801755737,
+    "category": "가정,생활 > 시장",
+    "telephone": "033-635-8433",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/12797187",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "붙은 파리바게뜨 속초중앙로점은 다른 가게다. 영상 간판과 캡션의 모카번은 카카오 검색 API, 카카오맵 웹(모카번, 속초 모카번, 25년 모카번, MOCHABUN, 중앙시장로6길 18 주소 검색, 중앙시장 400m 안 빵집 검색) 어디에도 없고, 네이버 지역 검색에만 「모카번, 강원특별자치도 속초시 중앙시장로6길 18, 카페,디저트>베이커리」로 있으며 2026-11 블로그 글이 있어 영업 중이다. 카카오에 같은 가게가 없어 correct 를 비웠다. 모카번은 카카오 검색 API, 카카오맵 웹, 구글 지도(Places API)에 없고 네이버 지역 검색에만 있다. 캡션이 「속초 중앙시장 내」라고 적은 상설 시장 안 가게라, 2026-11-23 서문시장 수야찌짐 기준대로 카카오 속초관광수산시장(옛 속초 중앙시장, 영업 상태 Y)으로 바꾼다. 영업시간은 시장의 카카오맵 이번 주 일정이고 모카번 메뉴는 시장 메뉴가 아니라 적지 않는다(본 세션)."
+  },
+  {
+   "link_id": 45455,
+   "wrong_place_id": 24204,
+   "shortcode": "Dgl3urGylcH",
+   "media_id": 19371,
+   "wrong_place_name": "쉐라톤 옌타이 골든 비치 리조트",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "쉐라톤 옌타이 골든 비치 리조트는 캡션과 영상 어디에도 이름이 없다. 캡션이 적은 숙소는 풀만과 힐튼뿐이고 지나가며 말한 숙소라 넣지 않는 기준이며, 영상의 창밖 바다 장면으로는 어느 호텔인지 가를 수 없다. 게시물이 소개하지 않은 장소라 뺀다.",
+   "external_place_id": "ChIJx0M7ke1ekDUR2kgJCB4DaSM",
+   "country_code": "CN"
+  },
+  {
+   "link_id": 45458,
+   "wrong_place_id": 24207,
+   "shortcode": "Dgl3urGylcH",
+   "media_id": 19371,
+   "wrong_place_name": "1920咖啡",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸은 옌타이 芝罘区의 虹口1920 역사문화거리인데 붙은 장소는 상하이 훙커우구 多伦路의 1920咖啡라 다른 도시 다른 장소다. 옳은 장소는 overseas_place 에 적었다. Places API 로 「虹口1920历史文化街区」, 「烟台 虹口1920 街区」를 찾았지만 거리 장소가 없고, 같은 주소 大马路111号 는 다른 업소 Yantai Hongkou Hotel 로만 나와 2026-11-19 기준대로 붙이지 않고 상하이 1920咖啡 연결만 뺀다(본 세션).",
+   "external_place_id": "ChIJXSd9kqRxsjURbyfVBtkdo3c",
+   "country_code": "CN"
+  },
+  {
+   "link_id": 45461,
+   "wrong_place_id": 24210,
+   "shortcode": "Dgl3urGylcH",
+   "media_id": 19371,
+   "wrong_place_name": "Yantaishan Scenic Area （West Gate）",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "옌타이산 경구(서문)는 캡션 목록에 없고 영상에도 이름이나 표지가 나오지 않는다. 캡션 칸 어디와도 짝이 없어 게시물이 소개하지 않은 장소로 보고 뺀다.",
+   "external_place_id": "ChIJv9xxBIdkkDURiB8tFbprcjw",
+   "country_code": "CN"
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DgpmBbXKlog",
+   "media_id": 19321,
+   "order": 2,
+   "name_in_post": "정자역 도희정",
+   "place": {
+    "kakao_place_id": "1602852068",
+    "name": "도희정",
+    "address": "경기 성남시 분당구 정자동 165-1",
+    "road_address": "경기 성남시 분당구 정자일로 146",
+    "latitude": 37.36301080510455,
+    "longitude": 127.10653512537506,
+    "category": "음식점 > 한식",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "캡션 「② 정자역 도희정, 가리비찜급 칼국수, 11:00~22:00, 준비시간 15:00~17:00」, f04.jpg 자막 「두 번째, 가리비찜급 칼국수;;; ② 정자역 도희정」",
+   "reason": "분당 맛집 3곳의 2번 칸이다. 카카오 검색 API 에는 없고 카카오맵 웹에 「도희정」(1602852068, 분당구 정자일로 146, 정자동 165-1, 영업 중 Y) 한 곳이 있으며, 네이버 지역 검색도 같은 주소의 「도희정」(한식>칼국수,만두, 정자일로 146 A동 132호)이라 정자역 칼국수집과 맞는다. 좌표와 주소는 카카오맵 웹 상세 값이다. 카카오맵에 영업시간과 메뉴가 없고, 캡션의 「11:00~22:00, 준비시간 15:00~17:00」은 요일이 없어 영업시간을 null 로 두었다."
+  },
+  {
+   "shortcode": "DgpmBbXKlog",
+   "media_id": 19321,
+   "order": 3,
+   "name_in_post": "이경진 우렁제육쌈정식",
+   "place": {
+    "kakao_place_id": "9947696",
+    "name": "이경진우렁쌈밥정식",
+    "address": "경기 성남시 분당구 정자동 159-5",
+    "road_address": "경기 성남시 분당구 정자일로 158",
+    "latitude": 37.364312105148194,
+    "longitude": 127.10629313213289,
+    "category": "음식점 > 한식 > 쌈밥",
+    "telephone": "031-715-8088",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "우렁제육쌈정식",
+      "price": 19000
+     },
+     {
+      "name": "우렁이무침",
+      "price": 25000
+     },
+     {
+      "name": "제육철판불고기",
+      "price": 28000
+     },
+     {
+      "name": "왕소라무침",
+      "price": 35000
+     },
+     {
+      "name": "복껍질무침",
+      "price": 35000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/9947696",
+     "menus": "https://place.map.kakao.com/9947696"
+    }
+   },
+   "seen": "캡션 「③ 이경진 우렁제육쌈정식, 우렁 제육 쌈 정식 19,000원」, f06.jpg 자막 「③ 이경진 우렁제육쌈정식」, f09.jpg 간판 「이경진 웰빙토속음식 전문점 우렁제육쌈정식」",
+   "reason": "분당 맛집 3곳의 3번 칸이다. 카카오에서 「이경진」 우렁 쌈밥집은 이경진우렁쌈밥정식(9947696, 분당구 정자일로 158 백궁프라자2 2층, 정자동) 한 곳뿐이고, 네이버 지역 검색 이름도 「이경진우렁쌈밥정식정자점」으로 같은 주소다. 카카오맵 메뉴의 「우렁제육쌈정식 19,000원」이 캡션 가격과 같고 영업 중(Y)이다."
+  },
+  {
+   "shortcode": "DgzhIdlBFkz",
+   "media_id": 19328,
+   "order": 1,
+   "name_in_post": "인왕산",
+   "place": {
+    "kakao_place_id": "10740679",
+    "name": "인왕산",
+    "address": "서울 종로구 옥인동 산 3-39",
+    "road_address": null,
+    "latitude": 37.58489976333122,
+    "longitude": 126.95784443609999,
+    "category": "여행 > 관광,명소 > 산",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "f15~f17.jpg 자막 「가장 먼저 소개할 곳은」, 「도심 한복판에서」, 「인왕산입니다」, f20.jpg 「2.27km」, f32.jpg 인왕산 정상 표지석",
+   "reason": "인스타 영상이 첫 번째 코스로 소개한 산이다. 카카오 검색 API 의 「인왕산」(10740679, 여행 > 관광,명소 > 산, 종로구 옥인동 산 3-39)을 붙인다. 산이라 카카오맵에 영업시간과 메뉴가 없다."
+  },
+  {
+   "shortcode": "DgzhIdlBFkz",
+   "media_id": 19328,
+   "order": 2,
+   "name_in_post": "인천 계양산",
+   "place": {
+    "kakao_place_id": "25175741",
+    "name": "계양산",
+    "address": "인천 계양구 목상동 산 57-1",
+    "road_address": null,
+    "latitude": 37.553160771034754,
+    "longitude": 126.7145586551151,
+    "category": "여행 > 관광,명소 > 산",
+    "telephone": "032-450-5654",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "f34~f35.jpg 자막 「평일에 퇴근하고」, 「인천 계양산입니다」, f36.jpg 「계산역에서 내려」, 원본 약 71초 「계양산성박물관을」, f38.jpg 「정상까지 1.82km」",
+   "reason": "인스타 영상이 두 번째 코스로 소개한 산이다. 카카오 검색 API 의 「계양산」(25175741, 여행 > 관광,명소 > 산, 인천 계양구 목상동 산 57-1)을 붙인다. 산이라 카카오맵에 영업시간과 메뉴가 없다."
+  },
+  {
+   "shortcode": "Dckqxq0DPa8",
+   "media_id": 19336,
+   "order": 1,
+   "name_in_post": "#대부도찜질방 / #오션핀란드",
+   "place": {
+    "kakao_place_id": "2056849499",
+    "name": "골드오션글램핑",
+    "address": "경기 안산시 단원구 대부북동 1597-1",
+    "road_address": "경기 안산시 단원구 대부해안로 271",
+    "latitude": 37.2519077143603,
+    "longitude": 126.56366507463,
+    "category": "여행 > 숙박 > 야영,캠핑장 > 글램핑장",
+    "telephone": "010-8114-2520",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "slide_01.jpg 「#대부도찜질방, 경기 안산시 단원구 대부해안로 271, 오션뷰+불멍까지 가능 핀란드 감성 찜질방」, slide_09.jpg 「#오션핀란드, 경기 안산시 단원구 대부해안로 271」",
+   "reason": "사진 카드 1번과 9번은 주소와 소개 문구가 같은 한 곳(오션핀란드 핀란드식 사우나)이다. 카카오 검색 API 와 카카오맵 웹에 오션핀란드가 없고, 같은 도로명 대부해안로 271 에는 골드오션글램핑(2056849499, 영업 중)만 있다. 네이버 지역 검색은 오션핀란드를 같은 주소의 장소대여로 적었고 블로그 제목 「골드오션글램핑장 / 오션핀란드 첫 핀란드사우나」가 글램핑장 안 사우나임을 보여 준다. 카카오에 따로 없는 딸린 시설은 본 장소로 붙이는 기준(2026-11-09, 11-11 서울시립사진미술관)대로 골드오션글램핑을 붙인다. 카카오맵에 영업시간과 메뉴가 없고 카드에도 없다."
+  },
+  {
+   "shortcode": "DdWa0_SoehX",
+   "media_id": 19338,
+   "order": 5,
+   "name_in_post": "부뚜막 짜글이&박포갈비",
+   "place": {
+    "kakao_place_id": "2135153958",
+    "name": "부뚜막짜글이 본점",
+    "address": "경기 파주시 서패동 245",
+    "road_address": "경기 파주시 돌곶이길 163",
+    "latitude": 37.71214764935157,
+    "longitude": 126.69316621075919,
+    "category": "음식점 > 한식 > 찌개,전골",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "부뚜막짜글이(1인)",
+      "price": 14000
+     },
+     {
+      "name": "모두부(한모)",
+      "price": 8000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2135153958",
+     "menus": "https://place.map.kakao.com/2135153958"
+    }
+   },
+   "seen": "캡션 「📍부뚜막 짜글이&박포갈비 1인 14,000원에 밥/계란후라이/라면사리까지」, f17.jpg 「부뚜막 짜글이 19:00, 사우나 하고 출출해져서 근처 짜글이집에 왔는데」, f18~f22.jpg 매장과 짜글이",
+   "reason": "코스의 넷째 칸이고 장소 이름을 캡션에 직접 적어 DM 글이 아니다. 카카오 검색 API 의 부뚜막짜글이 본점(2135153958, 파주 돌곶이길 163 1층, 서패동)이 파주의 유일한 매장이고, 카카오맵 메뉴 「부뚜막짜글이(1인) 14,000원」이 캡션 가격과 같으며 영업 중(Y)이다. 네이버 지역 검색은 같은 주소를 「부뚜막 짜글이&박포갈비」 한 곳으로 적는다."
+  },
+  {
+   "shortcode": "DdWa0_SoehX",
+   "media_id": 19338,
+   "order": 6,
+   "name_in_post": "부뚜막 짜글이&박포갈비",
+   "place": {
+    "kakao_place_id": "1908163367",
+    "name": "박포갈비",
+    "address": "경기 파주시 서패동 245",
+    "road_address": "경기 파주시 돌곶이길 163",
+    "latitude": 37.7121476493516,
+    "longitude": 126.693166210759,
+    "category": "음식점 > 한식 > 육류,고기 > 갈비",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "포생갈비",
+      "price": null
+     },
+     {
+      "name": "돼지고기추가",
+      "price": null
+     },
+     {
+      "name": "후식물냉면",
+      "price": null
+     },
+     {
+      "name": "후식비빔냉면",
+      "price": null
+     },
+     {
+      "name": "꽃게무침",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1908163367",
+     "menus": "https://place.map.kakao.com/1908163367"
+    }
+   },
+   "seen": "캡션 「📍부뚜막 짜글이&박포갈비」",
+   "reason": "같은 칸 이름에 함께 적힌 박포갈비는 카카오에 같은 건물 2층의 따로 된 장소(1908163367, 돌곶이길 163 2층, 영업 중 Y, 메뉴 포생갈비 등)로 있어서, 한 칸이 두 가게를 가리키면 모두 붙이는 기준(양동시장 양대산맥)대로 6번 칸으로 더했다. 글과 영상의 설명은 1층 짜글이만 다루므로, 붙이지 않기로 하면 운정호수공원을 6번 칸으로 당기면 된다."
+  },
+  {
+   "shortcode": "Dgl1siyBu3M",
+   "media_id": 19350,
+   "order": 1,
+   "name_in_post": "부소담악",
+   "place": {
+    "kakao_place_id": "1677448602",
+    "name": "부소담악",
+    "address": "충북 옥천군 군북면 추소리 759",
+    "road_address": null,
+    "latitude": 36.350867220179765,
+    "longitude": 127.56521036772048,
+    "category": "여행 > 관광,명소 > 바위",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "캡션 「충북 옥천 부소담악은 …」, #부소담악, f06.jpg 「부소담악, 충북 옥천」 표시와 자막 「충북 옥천의 부소담악」",
+   "reason": "게시물 전체가 부소담악 바위 능선을 소개한다. 카카오의 부소담악(1677448602, 관광명소 바위, 추소리 759)이 이름과 동네가 같고, 같은 이름의 주차장, 둘레길, 장승공원, 전망데크길은 딸린 시설이라 고르지 않았다."
+  },
+  {
+   "shortcode": "Dgl3urGylcH",
+   "media_id": 19371,
+   "order": 3,
+   "name_in_post": "소청리",
+   "place": null,
+   "seen": "캡션 「✔️ 조양가거리 & 소청리: 고풍스러운 붉은 벽돌과 트렌디한 상점이 어우러진 낮, 밤 산책 스팟」, 영상의 홍등 늘어선 밤 옛 거리와 기와 지붕 거리 항공 장면",
+   "reason": "캡션 명소 2번 칸이 조양가거리와 함께 소개한 옛 거리다. 「소청리」는 朝阳街와 붙은 芝罘区 역사 거리 所城里(소성리)의 표기로 보이며, 영상의 홍등 거리와 기와 지붕 옛 거리가 맞는다. Places API 에서 所城里 역사문화거리를 「Qishansuo」(奇山所, scenic_spot, 영업 중)로 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJFYfZPIJjkDUR78rekb9vjgI",
+    "name": "소청리",
+    "local_name": "所城里(奇山所城)",
+    "category": "관광명소",
+    "address": "Shan Dong Sheng, Yan Tai Shi, Zhi Fu Qu, 257, 东南方向130米 邮政编码: 264008",
+    "latitude": 37.53779,
+    "longitude": 121.39827000000001,
+    "telephone": null,
+    "country_code": "CN",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(앱의 후보 찾기와 같은 API, 2026-12-12 seed-data 확인)",
+    "note": "구글 지도 이름 Qishansuo(奇山所), scenic_spot, 芝罘区. 所城里는 명대 奇山守御千户所 옛 성 마을이다."
+   },
+   "found_shop": {
+    "name": "소청리",
+    "local_name": "所城里",
+    "address": "中国 山东省 烟台市 芝罘区 所城里 역사문화거리(번지는 게시물과 웹에서 확인 못 함)",
+    "note": "캡션 2번 칸 「조양가거리 & 소청리」. 캡션 표기 소청리는 所城里(Suochengli)로 봤다. 가게가 아닌 거리라 name 은 한국어로 둔다."
+   }
+  },
+  {
+   "shortcode": "Dgl3urGylcH",
+   "media_id": 19371,
+   "order": 9,
+   "name_in_post": "산해기",
+   "place": null,
+   "seen": "캡션 「✔️ 진취덕 & 산해기: 겉바속촉 베이징덕부터 딤섬, 새우꿔바로우까지 미식 정점」, 영상 음식 장면 8fps(간판 없음)",
+   "reason": "캡션 맛집 6번 칸에 진취덕과 함께 적힌 가게인데, 현지 표기와 주소가 게시물에 없고 영상에도 간판이 없다. 웹에서 「山海记 烟台」, 「옌타이 산해기 딤섬」으로 찾았지만 가게를 특정하지 못했다."
+  },
+  {
+   "shortcode": "Dgl3urGylcH",
+   "media_id": 19371,
+   "order": 10,
+   "name_in_post": "연태대학교 야시장",
+   "place": null,
+   "seen": "캡션 「✔️ 연태대학교 야시장: 꿔바로우, 불닭냉면, 맥주 배 터지게 먹어도 만 원대」, 영상의 야시장 음식(종이 그릇, 맥주)과 철판 오징어 굽는 장면",
+   "reason": "캡션 맛집 7번 칸이다. 烟台大学 주변 야시장으로 이름은 분명하지만, 웹 검색(烟台大学夜市, 烟大夜市)으로 정확한 주소를 찾지 못했다. 烟台大学 본교는 莱山区 清泉路30号다. Places API 에서 「烟大夜市」로 찾으면 烟台大学 앞 烟大路의 「烟大小吃一条街」(먹자거리, 영업 중)가 첫 결과라 이 장소로 붙인다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJhWK3BjR9kDURGcuZrJ_co7c",
+    "name": "연태대학교 야시장",
+    "local_name": "烟大小吃一条街",
+    "category": "관광명소",
+    "address": "Yan Da Lu, Lai Shan Qu, Yan Tai Shi, Shan Dong Sheng, 264032",
+    "latitude": 37.4745071,
+    "longitude": 121.4509298,
+    "telephone": null,
+    "country_code": "CN",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(앱의 후보 찾기와 같은 API, 2026-12-12 seed-data 확인)",
+    "note": "구글 지도 이름 烟大小吃一条街, Yan Da Lu, 莱山区. 「烟大夜市」 검색의 첫 결과다."
+   },
+   "found_shop": {
+    "name": "연태대학교 야시장",
+    "local_name": "烟台大学夜市(烟大夜市)",
+    "address": "中国 山东省 烟台市 莱山区 烟台大学 주변(정확한 주소는 웹에서 확인 못 함)",
+    "note": "캡션 7번 칸. 구글 지도에서 烟台大学夜市나 烟大夜市로 찾고, 야시장 장소가 없으면 붙이지 않는다."
+   }
+  },
+  {
+   "shortcode": "Dgl3urGylcH",
+   "media_id": 19371,
+   "order": 11,
+   "name_in_post": "헤이티",
+   "place": null,
+   "seen": "캡션 「✔️ 카페 투어: 헤이티(치즈폼 포도), 모어커피, 루이싱커피(코코넛, 버터커피)」",
+   "reason": "헤이티는 체인 喜茶(HEYTEA)이고 게시물과 영상에 매장을 가를 단서가 없어 찾지 않는다."
+  },
+  {
+   "shortcode": "Dgl3urGylcH",
+   "media_id": 19371,
+   "order": 12,
+   "name_in_post": "모어커피",
+   "place": null,
+   "seen": "캡션 「✔️ 카페 투어: … 모어커피 …」, 영상의 「More coffee」 글자 벽과 「coffee」 원형 탁자 매장 장면",
+   "reason": "영상에 More coffee 매장 안이 나오지만 매장 주소나 동네 단서가 없다. 웹에서 찾은 옌타이 매장은 莫非咖啡(More coffee) 上海滩售楼处店(莱山区 金滩南路338-107号)이고, 지점 이름을 붙인 매장이라 다른 매장이 있을 수 있어 영상 매장과 같은지 가르지 못했다. 체인 매장 기준대로 붙이지 않는다."
+  },
+  {
+   "shortcode": "Dgl3urGylcH",
+   "media_id": 19371,
+   "order": 13,
+   "name_in_post": "루이싱커피",
+   "place": null,
+   "seen": "캡션 「✔️ 카페 투어: … 루이싱커피(코코넛, 버터커피)」",
+   "reason": "루이싱커피는 체인 瑞幸咖啡(Luckin Coffee)이고 매장을 가를 단서가 없어 찾지 않는다."
+  },
+  {
+   "shortcode": "DgwuAMwEQBM",
+   "media_id": 19374,
+   "order": 5,
+   "name_in_post": "청수당 김포",
+   "place": null,
+   "seen": "캡션 「📍 청수당 김포 ✅ 경기 김포시 김포한강10로133번길 75 ⏱️ 확인 필요」, slide_09~10.jpg 연못과 대나무 실내",
+   "reason": "카페 8곳의 5번 칸이다. 네이버 지역 검색에는 「청수당 김포」(카페,디저트, 김포한강10로133번길 75 리브타워 1층)가 있지만, 카카오 검색 API(「청수당 김포」, 「청수당」, 주소 반경 150m 「청수당」, 「카페」)와 카카오맵 웹(「청수당 김포」, 「청수당김포」, 「청수당 구래」)에 같은 가게가 없어 붙이지 않는다. 같은 주소 건물 리브타워에는 카카오에 다른 업체만 있다. 구글 지도의 「청수당 김포」(김포한강10로133번길 75, coffee_shop)는 임시 휴업 표시이고, 같은 길의 「청수당 구래」(영업 중)는 번지가 없어 같은 가게인지 가를 수 없어 붙이지 않는다(본 세션)."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "Dckqxq0DPa8",
+   "media_id": 19336,
+   "list_total": 8,
+   "list": [
+    {
+     "position": 1,
+     "name": "#대부도찜질방(오션핀란드)",
+     "link_id": null,
+     "note": "slide_01, 카카오에 오션핀란드가 없어 같은 주소의 골드오션글램핑",
+     "add_kakao_id": "2056849499"
+    },
+    {
+     "position": 2,
+     "name": "#양지사우나",
+     "link_id": 45384,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "#샘골사우나",
+     "link_id": 45385,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "#대부찜질소풍",
+     "link_id": 45383,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "#효소인",
+     "link_id": 45386,
+     "add_kakao_id": null,
+     "note": "효소미에서 효소in(1267231382)으로 바꿈"
+    },
+    {
+     "position": 6,
+     "name": "#부곡불가마사우나",
+     "link_id": 45387,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "#고려스파랜드",
+     "link_id": 45388,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "#테르엔",
+     "link_id": 45389,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DdWa0_SoehX",
+   "media_id": 19338,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "러스틱베이크하우스",
+     "link_id": 45399,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "지혜의 숲",
+     "link_id": 45400,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "지혜의 숲 안 카페 파스쿠찌",
+     "link_id": 45401,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "부뚜막 짜글이",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "2135153958"
+    },
+    {
+     "position": 6,
+     "name": "박포갈비",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1908163367"
+    },
+    {
+     "position": 7,
+     "name": "운정호수공원",
+     "link_id": 45402,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "Dgl1siyBu3M",
+   "media_id": 19350,
+   "list_total": 2,
+   "list": [
+    {
+     "position": 1,
+     "name": "부소담악",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1677448602"
+    },
+    {
+     "position": 2,
+     "name": "추소정",
+     "link_id": 45429,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "Dgl3urGylcH",
+   "media_id": 19371,
+   "list_total": 8,
+   "list": [
+    {
+     "position": 1,
+     "name": "문성성보",
+     "link_id": 45453,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "조양가거리",
+     "link_id": 45454,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "소청리",
+     "link_id": null,
+     "note": "해외, adds found_shop 所城里",
+     "add_google_id": "ChIJFYfZPIJjkDUR78rekb9vjgI"
+    },
+    {
+     "position": 4,
+     "name": "어인부두",
+     "link_id": 45456,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "금사탄해변",
+     "link_id": 45457,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "이씨거가탕",
+     "link_id": 45459,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "진취덕",
+     "link_id": 45460,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "연태대학교 야시장",
+     "link_id": null,
+     "note": "해외, adds found_shop 烟台大学夜市",
+     "add_google_id": "ChIJhWK3BjR9kDURGcuZrJ_co7c"
+    }
+   ]
+  },
+  {
+   "shortcode": "DgpmBbXKlog",
+   "media_id": 19321,
+   "list_total": 3,
+   "list": [
+    {
+     "position": 1,
+     "name": "정자역 행복치킨",
+     "link_id": 45367,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "정자역 도희정",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1602852068"
+    },
+    {
+     "position": 3,
+     "name": "이경진 우렁제육쌈정식",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "9947696"
+    }
+   ]
+  },
+  {
+   "shortcode": "DgwuAMwEQBM",
+   "media_id": 19374,
+   "list_total": 7,
+   "list": [
+    {
+     "position": 1,
+     "name": "이스 로스터스",
+     "link_id": 45463,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "스티머스 커피하우스",
+     "link_id": 45464,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "흥. 피어나다",
+     "link_id": 45465,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "릭더스푼",
+     "link_id": 45466,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "투바비앙",
+     "link_id": 45467,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "미아무",
+     "link_id": 45468,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "마이서랍",
+     "link_id": 45469,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgzhIdlBFkz",
+   "media_id": 19328,
+   "list_total": 4,
+   "list": [
+    {
+     "position": 1,
+     "name": "인왕산",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "10740679"
+    },
+    {
+     "position": 2,
+     "name": "인천 계양산",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "25175741"
+    },
+    {
+     "position": 3,
+     "name": "관악산(서울대 연구소에서 연주대 최단 코스)",
+     "link_id": 45375,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "북한산 비봉능선",
+     "link_id": 45374,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}
