@@ -90011,5 +90011,97 @@
     }
    ]
   }
+ ],
+ "DeyfcSWux2v": [
+  {
+   "order": 0,
+   "name_as_written": "들밭",
+   "search_name": "들밭",
+   "address_raw": "대구 중구 국채보상로125길 6",
+   "hint": "대구 중구 교동",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.8707977490984,
+     "lng": 128.59891228466
+    }
+   ],
+   "region_strong": [
+    "대구",
+    "중구"
+   ],
+   "region_soft": [
+    "교동"
+   ],
+   "picked": {
+    "kakao_place_id": "833031959",
+    "name": "들밭",
+    "category": "음식점 > 한식",
+    "road_address": "대구 중구 국채보상로125길 6",
+    "address": "공평동 9",
+    "latitude": 35.8707988508419,
+    "longitude": 128.59891075679312,
+    "telephone": null,
+    "status": "Y",
+    "via": "web",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "web:address",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "833031959",
+     "name": "들밭",
+     "category": "음식점 > 한식",
+     "road_address": "대구 중구 국채보상로125길 6",
+     "address": "공평동 9",
+     "latitude": 35.8707988508419,
+     "longitude": 128.59891075679312,
+     "telephone": null,
+     "status": "Y",
+     "via": "web",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    },
+    {
+     "kakao_place_id": "25222867",
+     "name": "들밭챙이골",
+     "category": "여행 > 관광,명소 > 계곡",
+     "road_address": null,
+     "address": "충남 아산시 송악면 강당리",
+     "latitude": 36.7119813193718,
+     "longitude": 127.025447058869,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 169218
+     }
+    },
+    {
+     "kakao_place_id": "25222863",
+     "name": "들밭",
+     "category": "여행 > 관광,명소 > 계곡",
+     "road_address": null,
+     "address": "전남광주통합특별시 진도군 의신면 송정리",
+     "latitude": 34.4105479166907,
+     "longitude": 126.272921189734,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 266625
+     }
+    }
+   ]
+  }
  ]
 }

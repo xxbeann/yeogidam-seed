@@ -1,0 +1,2820 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-15T14:08:29+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 47개에 앱이 붙인 장소 연결 151건 감사(2026-12-15 04:39:53 UTC 조회, media_places.id 45529~45695 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "글쓴이가 캡션에 「폐점」이라고 고쳐 적은 칸이라도 카카오맵이 영업 중이고 최근 방문 후기가 있으면 붙인다(2026-12-15 정콩, 제주 김밥 글 새우리).",
+  "카카오와 네이버에 캡션 이름이 없어도, 같은 주소 같은 층의 유일한 가게이고 영업시간과 메뉴가 캡션과 맞으면 붙인다(2026-12-15 포디움라운지를 이레브로, 2026-12-02 시어링동명 기준)."
+ ],
+ "items": [
+  {
+   "link_id": 45638,
+   "wrong_place_id": 24322,
+   "shortcode": "Dg4obuVk36w",
+   "media_id": 19418,
+   "wrong_place_name": "교토 역",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJO2yoOVIJAWARvyDSkBllaGI",
+    "name": "To.",
+    "local_name": "To.(トゥ)",
+    "category": "음식점 > 카페",
+    "address": "〒604-0834 Kyoto, Nakagyo Ward, Takadachō, ５００ ポポラーレ御池",
+    "latitude": 35.011759,
+    "longitude": 135.7617922,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(앱의 후보 찾기와 같은 API, 2026-12-15 seed-data 확인)",
+    "note": "中京区高田町500 ポポラーレ御池 1F, 캡션 19번 칸 「To. 烏丸御池」와 사진의 브리오슈가 같다."
+   },
+   "already_linked": null,
+   "reason": "교토역은 캡션과 사진 어디에도 없다. 연결 순서가 18번 칸 heath 와 20번 칸 喫茶若山 사이라 19번 칸 「To.」 자리에 앱이 교토역을 잘못 붙인 것이다. 칸의 가게는 가라스마오이케역에서 걸어서 3분 거리의 이탈리안 To.(トゥ)이고, 게시물이 태그한 계정 @to.ainomachi 와 가게 소개 글(GO KYOTO)의 인스타 계정이 같으며 브리오슈 크로스티니가 대표 메뉴라 사진과 맞는다. Places API 에서 「To.」(高田町500 ポポラーレ御池, 영업 중)를 찾아 바꾼다(본 세션).",
+   "external_place_id": "ChIJ7wKLka4IAWARCByidG5EGrY",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 45667,
+   "wrong_place_id": 24346,
+   "shortcode": "DfCEcUNE0Ni",
+   "media_id": 19427,
+   "wrong_place_name": "栋梁",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "붙은 栋梁은 같은 편집숍의 富民路184号(징안구) 매장이고, 게시물의 매장은 창닝구 武夷路168号 174동이다. 상하이시 영문 사이트와 SmartShanghai 가 게시물과 같은 주소를 적어서 이쪽으로 바꾼다. Places API 로 「MAISON DONGLIANG」, 「翡悦里」, 「武夷路168号」를 찾았지만 매장도 주소 장소도 없어 붙이지 않고, 다른 매장인 富民路점 연결만 뺀다(본 세션).",
+   "external_place_id": "ChIJh7siUgdwsjURy-yJ-o1ZIEg",
+   "country_code": "CN"
+  },
+  {
+   "link_id": 45668,
+   "wrong_place_id": 24347,
+   "shortcode": "DfCEcUNE0Ni",
+   "media_id": 19427,
+   "wrong_place_name": "Ops Cafe",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "게시물이 소개한 네 곳에 없는 카페라 뺀다. 太原路 칸의 가게는 236号의 CAPTAIN GEORGE 이고 slide_17.jpg 간판도 「CAPTAIN GEORGE, Taiyuan Rd. No. 236」이라 177弄의 Ops Cafe 와 다르다(CAPTAIN GEORGE 는 adds 4번).",
+   "external_place_id": "ChIJVWc1I7B6sjURo4t1VPNd6Po",
+   "country_code": "CN"
+  },
+  {
+   "link_id": 45680,
+   "wrong_place_id": 24354,
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "wrong_place_name": "김밥가게",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸 이름은 표선해비치김밥인데 붙은 곳은 이름이 겹치지 않는 김밥가게(표선중앙로59번길 1)다. 앱이 「표선해비치김밥」으로 찾은 카카오 검색의 첫 결과가 붙은 것으로 보인다. 카카오 검색 API, 카카오맵 웹, 네이버 지역과 블로그 검색에 표선해비치김밥이라는 가게가 없고 글쓴이도 수정할 칸으로 적어서 옳은 가게 없이 뺀다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DeHB80yIhux",
+   "media_id": 19395,
+   "order": 2,
+   "name_in_post": "B1 포디움라운지/카페",
+   "place": {
+    "kakao_place_id": "505419822",
+    "name": "이레브",
+    "address": "부산 수영구 광안동 199-7",
+    "road_address": "부산 수영구 광남로 96",
+    "latitude": 35.1504644801973,
+    "longitude": 129.115012485881,
+    "category": "음식점 > 카페 > 테마카페 > 갤러리카페",
+    "telephone": "010-4415-5117",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "콜롬비아 버번 워시드 - 워터멜론 넥타",
+      "price": 7500
+     },
+     {
+      "name": "쏠티 초코 쿠키",
+      "price": 4700
+     },
+     {
+      "name": "칠리 치킨 랩",
+      "price": 8500
+     },
+     {
+      "name": "이레브 시그니처 블렌드",
+      "price": 6000
+     },
+     {
+      "name": "블루 오아시스",
+      "price": 7500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/505419822",
+     "menus": "https://place.map.kakao.com/505419822"
+    }
+   },
+   "seen": "캡션 「☕ B1 포디움라운지/카페 10:00~22:00 (연중무휴)」, f10.jpg 입간판 「PODIUM DIVE, B1 CAFE, B2 ART GALLERY, B3 BOOK STORE」(글자가 있는 층 안내만 있고 카페 상호는 화면에 없음)",
+   "reason": "카카오 검색 API, 카카오맵 웹, 네이버 지역 검색에 「포디움라운지」라는 장소는 없고, 같은 주소 지하 1층 카페는 이레브(B101호) 한 곳뿐이다. 이레브의 영업시간이 캡션의 B1 카페 시간(매일 10:00~22:00)과 같고, 네이버 블로그 글들이 포디움다이브 층별 안내의 B1 카페를 이레브로 적으며, 「카페 다이브 라운지」에서 마셨다는 음료 블루오아시스와 감귤주스가 이레브 메뉴라서 라운지 카페와 이레브는 같은 가게다."
+  },
+  {
+   "shortcode": "De6MMuDAS-9",
+   "media_id": 19406,
+   "order": 5,
+   "name_in_post": "송파파크하비오 워터킹덤 워터파크&찜질스파",
+   "place": {
+    "kakao_place_id": "265508310",
+    "name": "워터킹덤 스파찜질방",
+    "address": "서울 송파구 문정동 618",
+    "road_address": "서울 송파구 송파대로 111",
+    "latitude": 37.480199138428,
+    "longitude": 127.124771609627,
+    "category": "가정,생활 > 목욕탕,사우나 > 찜질방",
+    "telephone": "1600-0666",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/265508310",
+     "menus": null
+    }
+   },
+   "seen": "slide_05.jpg 「송파파크하비오 워터킹덤 워터파크&찜질스파, 서울 송파구 송파대로 111 202동 지하1층」",
+   "reason": "찜질방 11곳 목록의 다섯째 칸이다. 카카오에는 같은 건물에 워터킹덤 스파찜질방(265508310, 찜질방)과 워터킹덤(2141690292, 워터파크, 운영 21312)이 따로 있는데, 칸이 「초대형 프리미엄 찜질방」으로 소개해 찜질방 장소를 골랐다. 둘 다 영업 중이다. 영업시간은 카카오맵 값(07:00~22:00)이라 게시물의 24시간 설명과 다르다."
+  },
+  {
+   "shortcode": "De6MMuDAS-9",
+   "media_id": 19406,
+   "order": 8,
+   "name_in_post": "클럽케이서울 선릉찜질방사우나",
+   "place": {
+    "kakao_place_id": "1442062283",
+    "name": "클럽케이서울 찜질방사우나",
+    "address": "서울 강남구 삼성동 140-3",
+    "road_address": "서울 강남구 선릉로 524",
+    "latitude": 37.50665641994153,
+    "longitude": 127.04838403384983,
+    "category": "가정,생활 > 목욕탕,사우나 > 찜질방",
+    "telephone": "02-563-1145",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1442062283",
+     "menus": null
+    }
+   },
+   "seen": "slide_08.jpg 「클럽케이서울 선릉찜질방사우나, 서울 강남구 선릉로 524 117호」",
+   "reason": "찜질방 11곳 목록의 여덟째 칸이다. 같은 주소의 카카오 장소 가운데 칸 이름과 같은 클럽케이서울 찜질방사우나(1442062283, 찜질방, 영업 중)를 골랐다. 2026-11-29 감사에서 그대로 둔 운영 21273 은 같은 주소의 클럽케이서울(27536422, 문화시설 분류) 기록이다."
+  },
+  {
+   "shortcode": "Dg4obuVk36w",
+   "media_id": 19418,
+   "order": 7,
+   "name_in_post": "jete",
+   "place": null,
+   "seen": "캡션 「7 jete, 吉田／Yoshida」, slide_06.jpg 「jete Yoshida, Kyoto」와 유리창의 jeté 글자",
+   "reason": "추천 카페 20곳의 7번 칸인데 연결이 없다. 사진의 타일 바닥과 거친 벽, 파스타가 이발소를 고쳐 점심에 파스타를 내는 jeté 소개와 맞고 동네(吉田)도 같다. Places API 에서 같은 번지의 jete 를 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJ3wukKgAJAWAR_gZnszRJq2A",
+    "name": "jete",
+    "local_name": "jeté(ジュテ)",
+    "category": "음식점 > 카페",
+    "address": "20-3 Yoshidashimoōjichō, Sakyo Ward, Kyoto, 606-8314",
+    "latitude": 35.021178,
+    "longitude": 135.7824216,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(앱의 후보 찾기와 같은 API, 2026-12-15 seed-data 확인)",
+    "note": "左京区吉田下大路町20-3, coffee_shop, 캡션 7번 칸 「jete 吉田」와 같다."
+   },
+   "found_shop": {
+    "name": "jete",
+    "local_name": "jeté(ジュテ)",
+    "address": "〒606-8314 京都府京都市左京区吉田下大路町20-3",
+    "note": "캡션 7번 칸. 타베로그(주소 左京区吉田下大路20-3, 전화 075-746-5092)와 Taste of Kansai(인스타 @__jete, 이발소를 고친 카페)에서 확인했고 영업 중이다. 요시다에 같은 이름의 다른 가게는 나오지 않았다."
+   }
+  },
+  {
+   "shortcode": "Dg6Gno4zpYr",
+   "media_id": 19421,
+   "order": 2,
+   "name_in_post": "谷や",
+   "place": null,
+   "seen": "f03~f05.jpg 자막 「2.谷や, 10대부터 우동 하나만 파온 남자」와 캡션 2번",
+   "reason": "목록의 둘째 칸으로 소개한 우동집인데 붙지 않았다. 영상의 면 치는 작업대와 붓카케 우동이 人形町 谷や의 소개(유리벽 안 면 작업대, 직접 친 사누키 우동)와 맞는다. Places API 에서 「타니야」(日本橋人形町2-15-17, 영업 중)를 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJP0ncf0-JGGARuVGs16pMwdo",
+    "name": "타니야",
+    "local_name": "谷や",
+    "category": "음식점 > 일식 > 우동",
+    "address": "2-chōme-15-17 Nihonbashiningyōchō, Chuo City, Tokyo 103-0013",
+    "latitude": 35.6846278,
+    "longitude": 139.7857071,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(앱의 후보 찾기와 같은 API, 2026-12-15 seed-data 확인)",
+    "note": "日本橋人形町2-15-17, 같은 계열 谷や和(日本橋浜町)와 다른 가게다."
+   },
+   "found_shop": {
+    "name": "타니야",
+    "local_name": "谷や",
+    "address": "東京都中央区日本橋人形町2-15-17 1F",
+    "query": "谷や 日本橋人形町 2-15-17 うどん",
+    "note": "전화 03-5695-3060, 水天宮前駅 근처의 사누키 우동집이다. Time Out 과 三菱地所 동네 소개가 같은 주소를 적었다. 같은 계열의 谷や和(日本橋浜町 3-2-7)는 다른 가게이므로 고르지 않는다."
+   }
+  },
+  {
+   "shortcode": "DgjAzFuTJ5n",
+   "media_id": 19423,
+   "order": 4,
+   "name_in_post": "つじ半 アークヒルズ店",
+   "place": null,
+   "seen": "캡션 4번, f08.jpg, f09.jpg 자막 「4.つじ半 アークヒルズ店, 9가지 생선의 카이센동」, 요리사 옷의 「つじ半」 글자",
+   "reason": "목록의 넷째 칸으로 소개한 가게인데 붙지 않았다. 체인이지만 캡션과 영상이 아크힐스점이라고 지점을 적었다. 해외라 본 세션이 구글 지도에서 찾는다. Places API 에서 「츠지한 아크 힐즈점」(赤坂1-12-32 アーク森ビル, 영업 중)을 찾았다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJfwFsJoWLGGARdaPg0Xki1CQ",
+    "name": "츠지한 아크 힐즈점",
+    "local_name": "つじ半 赤坂アークヒルズ店",
+    "category": "음식점 > 일식",
+    "address": "〒107-0052 Tokyo, Minato City, Akasaka, 1-chōme−12−３２ Ark Mori Building, 3階",
+    "latitude": 35.667361199999995,
+    "longitude": 139.7400189,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(앱의 후보 찾기와 같은 API, 2026-12-15 seed-data 확인)",
+    "note": "赤坂1-12-32 アーク森ビル 3F. 東京ミッドタウン店은 다른 지점이다."
+   },
+   "found_shop": {
+    "name": "츠지한 아크힐스점",
+    "local_name": "日本橋海鮮丼 つじ半 赤坂アークヒルズ店",
+    "address": "〒107-0052 東京都港区赤坂1-12-32 アーク森ビル 3F",
+    "note": "4번 칸. 주소는 mapstr 의 「つじ半 赤坂アークヒルズ店」과 방문 블로그(アーク森ビル 3F)에서 확인했다. 가까운 東京ミッドタウン店(赤坂9-7-1 ガレリア B1F)은 다른 지점이라 고르지 않는다.",
+    "query": "つじ半 アークヒルズ店 赤坂1-12-32 アーク森ビル"
+   }
+  },
+  {
+   "shortcode": "DfCEcUNE0Ni",
+   "media_id": 19427,
+   "order": 2,
+   "name_in_post": "LEMAIRE WUKANG",
+   "place": null,
+   "seen": "캡션 「02. LEMAIRE WUKANG, 上海市徐汇区武康路40弄2号」, slide_06.jpg 「LEMAIRE WUKANG SHANGHAI, Building 2, 40 Wukang Road, Xuhui」",
+   "reason": "네 곳 가운데 둘째로 소개한 르메르 매장인데 붙지 않았다. 2026년 1월에 연 매장으로 윈상왕 기사와 게시물의 주소가 같다. Places API 에 매장이 없고 같은 주소의 주소 장소가 있어 2026-11-19 기준대로 주소 장소에 가게 이름을 붙인다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJj_1hLlJlsjURLxQTtupDj1U",
+    "name": "LEMAIRE WUKANG",
+    "local_name": "LEMAIRE WUKANG",
+    "category": "가정,생활 > 패션",
+    "address": "Shang Hai Shi, Xu Hui Qu, Wu Kang Lu, 40-1号~5 邮政编码: 200031",
+    "latitude": 31.21242,
+    "longitude": 121.44027999999999,
+    "telephone": null,
+    "country_code": "CN",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(앱의 후보 찾기와 같은 API, 2026-12-15 seed-data 확인)",
+    "note": "구글 지도에 매장이 없어 주소 장소 武康路40弄1~5号(지도 표기 40-1号~5)에 가게 이름을 붙였다."
+   },
+   "found_shop": {
+    "name": "르메르 우캉 플래그십",
+    "local_name": "LEMAIRE WUKANG",
+    "address": "上海市徐汇区武康路40弄2号",
+    "note": "2번 칸. 윈상왕 기사 「武康路40弄2号」, 르메르 공식 화면(Lemaire Wukang Flagship, 쉬후이구 1930년대 주택)으로 확인했다.",
+    "query": "LEMAIRE 上海市徐汇区武康路40弄2号"
+   }
+  },
+  {
+   "shortcode": "DfCEcUNE0Ni",
+   "media_id": 19427,
+   "order": 3,
+   "name_in_post": "THE APPLE PICKER",
+   "place": null,
+   "seen": "캡션 「03. THE APPLE PICKER, 上海市徐汇区衡山路534号1楼103室」, slide_12.jpg 「Room 103, 1F, 534 Hengshan Road」",
+   "reason": "셋째로 소개한 티와 디저트 가게인데 붙지 않았다. 펑파이 기사가 같은 이름을 衡山路534号 1층 103호로 적어 주소가 같다. Places API 에 매장이 없고 같은 번지 衡山路534号의 주소 장소가 있어 2026-11-19 기준대로 주소 장소에 가게 이름을 붙인다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJM6pd80plsjURuBCWlMYEBAo",
+    "name": "THE APPLE PICKER",
+    "local_name": "The Apple Picker",
+    "category": "음식점 > 카페",
+    "address": "534 Heng Shan Lu, Xu Hui Qu, Shang Hai Shi, 200031",
+    "latitude": 31.200729999999997,
+    "longitude": 121.44314,
+    "telephone": null,
+    "country_code": "CN",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(앱의 후보 찾기와 같은 API, 2026-12-15 seed-data 확인)",
+    "note": "구글 지도에 매장이 없어 주소 장소 衡山路534号에 가게 이름을 붙였다."
+   },
+   "found_shop": {
+    "name": "THE APPLE PICKER",
+    "local_name": "The Apple Picker",
+    "address": "上海市徐汇区衡山路534号1楼103室",
+    "note": "3번 칸. 펑파이 기사(상하이 케이크 가게 소개) 「衡山路534号一楼商铺103」으로 확인했다.",
+    "query": "The Apple Picker 上海市徐汇区衡山路534号"
+   }
+  },
+  {
+   "shortcode": "DfCEcUNE0Ni",
+   "media_id": 19427,
+   "order": 4,
+   "name_in_post": "CAPTAIN GEORGE",
+   "place": null,
+   "seen": "캡션 「04. CAPTAIN GEORGE, 上海市徐汇区太原路236号」, slide_16.jpg, slide_17.jpg 간판 「CAPTAIN GEORGE, Taiyuan Rd. No. 236」, slide_18.jpg 「Flavor Museum」",
+   "reason": "넷째로 소개한 커피 가게인데 붙지 않았다(같은 길의 Ops Cafe 가 대신 붙어 있었다). SmartShanghai 주소와 간판 번지가 같다. Places API 에 매장이 없고 같은 번지 太原路236号의 주소 장소가 있어 2026-11-19 기준대로 주소 장소에 가게 이름을 붙인다(본 세션).",
+   "google": {
+    "google_place_id": "ChIJ6WFhZ7B6sjURnlYdG7dsw7Y",
+    "name": "Captain George Flavor Museum",
+    "local_name": "CAPTAIN GEORGE",
+    "category": "음식점 > 카페",
+    "address": "236 Tai Yuan Lu, Xu Hui Qu, Shang Hai Shi, 200031",
+    "latitude": 31.20403,
+    "longitude": 121.45556,
+    "telephone": null,
+    "country_code": "CN",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(앱의 후보 찾기와 같은 API, 2026-12-15 seed-data 확인)",
+    "note": "구글 지도에 매장이 없어 주소 장소 太原路236号에 가게 이름을 붙였다."
+   },
+   "found_shop": {
+    "name": "Captain George Flavor Museum",
+    "local_name": "CAPTAIN GEORGE",
+    "address": "上海市徐汇区太原路236号",
+    "note": "4번 칸. SmartShanghai 「太原路236号, 近建国西路, Xuhui」, 간판 「Taiyuan Rd. No. 236」으로 확인했다.",
+    "query": "Captain George Flavor Museum 上海市徐汇区太原路236号"
+   }
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 1,
+   "name_in_post": "오는정김밥",
+   "place": {
+    "kakao_place_id": "8453998",
+    "name": "오는정김밥",
+    "address": "제주특별자치도 서귀포시 서귀동 254-6",
+    "road_address": "제주특별자치도 서귀포시 동문동로 2",
+    "latitude": 33.2495955703083,
+    "longitude": 126.567621058572,
+    "category": "음식점 > 분식",
+    "telephone": "064-762-8927",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "13:00"
+       },
+       {
+        "opensAt": "14:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "13:00"
+       },
+       {
+        "opensAt": "14:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "13:00"
+       },
+       {
+        "opensAt": "14:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "13:00"
+       },
+       {
+        "opensAt": "14:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "13:00"
+       },
+       {
+        "opensAt": "14:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "13:00"
+       },
+       {
+        "opensAt": "14:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "원조오는정김밥(1줄)",
+      "price": 4500
+     },
+     {
+      "name": "치즈김밥(1줄)",
+      "price": 5500
+     },
+     {
+      "name": "떡갈비김밥(1줄)",
+      "price": 6000
+     },
+     {
+      "name": "깻잎김밥(1줄)",
+      "price": 6000
+     },
+     {
+      "name": "참치김밥(1줄)",
+      "price": 6000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/8453998",
+     "menus": "https://place.map.kakao.com/8453998"
+    }
+   },
+   "seen": "0.jpg 의 1번 칸 「오는정김밥, 서귀포시 서귀동」",
+   "reason": "김밥 맛집 20곳 그림의 한 칸인데 붙지 않았다. 이름이 같고 주소가 서귀동이다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 2,
+   "name_in_post": "제주김만복",
+   "place": {
+    "kakao_place_id": "1046180098",
+    "name": "제주김만복김밥&고기국수",
+    "address": "제주특별자치도 제주시 오라삼동 2250-1",
+    "road_address": "제주특별자치도 제주시 오라로 41",
+    "latitude": 33.4970353986304,
+    "longitude": 126.508921919644,
+    "category": "음식점 > 분식",
+    "telephone": "064-759-8582",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "07:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "07:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "07:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "07:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "07:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "07:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "07:30",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "만복이네 김밥",
+      "price": 8900
+     },
+     {
+      "name": "진미오징어무침",
+      "price": 1700
+     },
+     {
+      "name": "36시간 고기국수",
+      "price": 8500
+     },
+     {
+      "name": "36시간 고기국밥",
+      "price": 8900
+     },
+     {
+      "name": "제주무떡볶이",
+      "price": 7500
+     },
+     {
+      "name": "레이어드 김밥",
+      "price": 7900
+     },
+     {
+      "name": "오리구이 마라면",
+      "price": 9500
+     },
+     {
+      "name": "랍스터 비스큐라면",
+      "price": 19800
+     },
+     {
+      "name": "잠봉뵈르 김밥",
+      "price": 9800
+     },
+     {
+      "name": "한입만복이네김밥+진미오징어무침",
+      "price": 8900
+     },
+     {
+      "name": "왕전복주먹밥",
+      "price": 9800
+     },
+     {
+      "name": "햄김치라면",
+      "price": 8500
+     },
+     {
+      "name": "아삭바삭쫄깃비빔면",
+      "price": 10500
+     },
+     {
+      "name": "흑돼지 돈까스",
+      "price": 11000
+     },
+     {
+      "name": "나물비빔밥",
+      "price": 7500
+     },
+     {
+      "name": "초당옥수수 아이스크림",
+      "price": 3900
+     },
+     {
+      "name": "삼다수생수",
+      "price": 1000
+     },
+     {
+      "name": "코카콜라 제로",
+      "price": 2500
+     },
+     {
+      "name": "스프라이트",
+      "price": 2500
+     },
+     {
+      "name": "피로회복 100% 당근쥬스",
+      "price": 6900
+     },
+     {
+      "name": "아메리카노(HOT)",
+      "price": 3900
+     },
+     {
+      "name": "아메리카노(ICE)",
+      "price": 3900
+     },
+     {
+      "name": "뽀로로음료수(딸기맛)",
+      "price": 2500
+     },
+     {
+      "name": "아사히",
+      "price": 6900
+     },
+     {
+      "name": "테라제로",
+      "price": 5500
+     },
+     {
+      "name": "카스",
+      "price": 5000
+     },
+     {
+      "name": "한라산 오리지널 / 순한소주",
+      "price": 5000
+     },
+     {
+      "name": "참이슬 후레쉬",
+      "price": 5000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1046180098",
+     "menus": "https://place.map.kakao.com/1046180098"
+    }
+   },
+   "seen": "0.jpg 의 2번 칸 「제주김만복, 제주시 오라동」",
+   "reason": "김밥 맛집 20곳 그림의 한 칸인데 붙지 않았다. 오라동의 김만복은 오라로 41 의 제주김만복김밥&고기국수(본점) 하나다. 서귀포점은 강정동이라 고르지 않았다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 3,
+   "name_in_post": "다정이네김밥",
+   "place": {
+    "kakao_place_id": "21473782",
+    "name": "다정이네 올레시장본점",
+    "address": "제주특별자치도 서귀포시 서귀동 255-7",
+    "road_address": "제주특별자치도 서귀포시 동문로 59-1",
+    "latitude": 33.24938988768495,
+    "longitude": 126.56681190288538,
+    "category": "음식점 > 한식",
+    "telephone": "070-8900-8070",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "다정이네김밥",
+      "price": 4500
+     },
+     {
+      "name": "멸치고추김밥",
+      "price": 5500
+     },
+     {
+      "name": "흑오겹김밥",
+      "price": 7500
+     },
+     {
+      "name": "멸치김밥",
+      "price": 5500
+     },
+     {
+      "name": "참치김밥",
+      "price": 5500
+     },
+     {
+      "name": "치즈김밥",
+      "price": 5000
+     },
+     {
+      "name": "불고기김밥",
+      "price": 6500
+     },
+     {
+      "name": "제육김밥",
+      "price": 6000
+     },
+     {
+      "name": "흑돈까스김밥",
+      "price": 6000
+     },
+     {
+      "name": "꼬마김밥",
+      "price": 3000
+     },
+     {
+      "name": "진미채김밥",
+      "price": 6500
+     },
+     {
+      "name": "새우튀김김밥",
+      "price": 6000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/21473782",
+     "menus": "https://place.map.kakao.com/21473782"
+    }
+   },
+   "seen": "0.jpg 의 3번 칸 「다정이네김밥, 서귀포시 서귀동」",
+   "reason": "김밥 맛집 20곳 그림의 한 칸인데 붙지 않았다. 지점 셋 가운데 서귀동에 있는 곳은 올레시장본점뿐이다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 4,
+   "name_in_post": "다가미김밥",
+   "place": {
+    "kakao_place_id": "11417273",
+    "name": "다가미",
+    "address": "제주특별자치도 제주시 도남동 68-2",
+    "road_address": "제주특별자치도 제주시 도남로 111",
+    "latitude": 33.4904258418632,
+    "longitude": 126.52866137178849,
+    "category": "음식점 > 분식",
+    "telephone": "064-758-5810",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "06:30",
+        "closesAt": "14:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "06:30",
+        "closesAt": "14:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "06:30",
+        "closesAt": "14:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "06:30",
+        "closesAt": "14:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "06:30",
+        "closesAt": "14:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "06:30",
+        "closesAt": "14:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "참치로얄 김밥",
+      "price": 5500
+     },
+     {
+      "name": "매운멸치쌈",
+      "price": 5500
+     },
+     {
+      "name": "버섯조림쌈",
+      "price": 5500
+     },
+     {
+      "name": "소고기롤",
+      "price": 6500
+     },
+     {
+      "name": "화우쌈",
+      "price": 6500
+     },
+     {
+      "name": "다가미김밥",
+      "price": 3500
+     },
+     {
+      "name": "수제식혜",
+      "price": 3000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/11417273",
+     "menus": "https://place.map.kakao.com/11417273"
+    }
+   },
+   "seen": "0.jpg 의 4번 칸 「다가미김밥, 제주시 도남동」",
+   "reason": "김밥 맛집 20곳 그림의 한 칸인데 붙지 않았다. 지점 여럿 가운데 도남동에 있는 곳은 도남로 111 의 다가미뿐이고, 메뉴에 다가미김밥과 화우쌈이 있다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 5,
+   "name_in_post": "제주시 새우리",
+   "place": {
+    "kakao_place_id": "2146989435",
+    "name": "제주시새우리 제주점",
+    "address": "제주특별자치도 제주시 삼도이동 1053-22",
+    "road_address": "제주특별자치도 제주시 무근성7길 24",
+    "latitude": 33.514612201433756,
+    "longitude": 126.52073761952214,
+    "category": "음식점 > 분식",
+    "telephone": "064-900-2527",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "19:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "딱새우김밥",
+      "price": 7500
+     },
+     {
+      "name": "새우리해물라면",
+      "price": 8500
+     },
+     {
+      "name": "간장새우컵밥",
+      "price": 8500
+     },
+     {
+      "name": "새우리모둠튀김",
+      "price": 6500
+     },
+     {
+      "name": "딱새우꼬막무침",
+      "price": 5000
+     },
+     {
+      "name": "한라봉에이드",
+      "price": 4500
+     },
+     {
+      "name": "백향과에이드",
+      "price": 4500
+     },
+     {
+      "name": "스프라이트",
+      "price": 2000
+     },
+     {
+      "name": "코카콜라",
+      "price": 2000
+     },
+     {
+      "name": "삼다수",
+      "price": 1000
+     },
+     {
+      "name": "더치커피",
+      "price": 4000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2146989435",
+     "menus": "https://place.map.kakao.com/2146989435"
+    }
+   },
+   "seen": "0.jpg 의 5번 칸 「제주시 새우리, 제주시 삼도이동」, 캡션 「수정 - 새우리 폐점」",
+   "reason": "이름과 동이 같은 가게는 제주시새우리 제주점(무근성7길 24)이다. 글쓴이는 캡션에서 폐점이라고 고쳤지만 카카오 상태가 영업 중이고 2026년 11월과 12월에 올라온 방문 후기가 여럿 있어 문을 닫았다는 말이 사실과 다르다. 글쓴이가 목록에서 뺀 칸을 붙일지는 기준에 달려 있어 묻는다. 글쓴이가 캡션에 「새우리 폐점」이라고 고쳐 적었지만 카카오맵이 영업 중이고 2026년 11월과 12월 방문 후기가 있어, 정콩이 2026-12-15 에 붙이기로 정했다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 6,
+   "name_in_post": "남춘식당",
+   "place": {
+    "kakao_place_id": "8244466",
+    "name": "남춘식당",
+    "address": "제주특별자치도 제주시 이도이동 379-3",
+    "road_address": "제주특별자치도 제주시 청귤로 12",
+    "latitude": 33.4996554402381,
+    "longitude": 126.53751109101127,
+    "category": "음식점 > 한식 > 국수",
+    "telephone": "064-702-2588",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "16:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "16:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "16:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "16:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "16:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "16:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "고기국수",
+      "price": 10000
+     },
+     {
+      "name": "콩국수(계절음식)",
+      "price": 11000
+     },
+     {
+      "name": "멸치국수",
+      "price": 8000
+     },
+     {
+      "name": "멸고국수",
+      "price": 10000
+     },
+     {
+      "name": "비빔국수",
+      "price": 8000
+     },
+     {
+      "name": "수제비(2인이상)(계절음식)",
+      "price": 9000
+     },
+     {
+      "name": "김밥",
+      "price": 4500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/8244466",
+     "menus": "https://place.map.kakao.com/8244466"
+    }
+   },
+   "seen": "0.jpg 의 6번 칸 「남춘식당, 제주시 이도이동」",
+   "reason": "김밥 맛집 20곳 그림의 한 칸인데 붙지 않았다. 이름과 동이 같고, 칸이 말한 고기국수와 김밥이 메뉴에 있다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 7,
+   "name_in_post": "참맛나김밥",
+   "place": {
+    "kakao_place_id": "1750206688",
+    "name": "참맛나김밥",
+    "address": "제주특별자치도 제주시 노형동 3813-5",
+    "road_address": "제주특별자치도 제주시 한라대학로 31",
+    "latitude": 33.478667523383365,
+    "longitude": 126.47511369532002,
+    "category": "음식점 > 분식",
+    "telephone": "064-748-2654",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "17:10"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "17:10"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "17:10"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "17:10"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "17:10"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "17:10"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "멸추김밥",
+      "price": 5500
+     },
+     {
+      "name": "열무국수",
+      "price": 10000
+     },
+     {
+      "name": "햄김밥",
+      "price": 4500
+     },
+     {
+      "name": "참치김밥",
+      "price": 5500
+     },
+     {
+      "name": "고기김밥",
+      "price": 5500
+     },
+     {
+      "name": "치즈김밥",
+      "price": 5500
+     },
+     {
+      "name": "김치김밥",
+      "price": 5500
+     },
+     {
+      "name": "멸치김밥",
+      "price": 5500
+     },
+     {
+      "name": "칼국수",
+      "price": 9500
+     },
+     {
+      "name": "수제비",
+      "price": 9500
+     },
+     {
+      "name": "비빔국수",
+      "price": 9500
+     },
+     {
+      "name": "쫄면",
+      "price": 9500
+     },
+     {
+      "name": "어묵국수",
+      "price": 9500
+     },
+     {
+      "name": "라면",
+      "price": 5500
+     },
+     {
+      "name": "비빔밥",
+      "price": 9500
+     },
+     {
+      "name": "만두국",
+      "price": 9500
+     },
+     {
+      "name": "떡볶이",
+      "price": 7500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1750206688",
+     "menus": "https://place.map.kakao.com/1750206688"
+    }
+   },
+   "seen": "0.jpg 의 7번 칸 「참맛나김밥, 제주시 노형동」",
+   "reason": "김밥 맛집 20곳 그림의 한 칸인데 붙지 않았다. 노형동 매장이고 칸이 말한 멸추김밥과 열무국수가 메뉴 맨 앞에 있다. 서귀포 동홍동의 같은 이름 매장은 고르지 않았다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 8,
+   "name_in_post": "해녀김밥",
+   "place": {
+    "kakao_place_id": "1412534993",
+    "name": "해녀김밥 본점",
+    "address": "제주특별자치도 제주시 조천읍 함덕리 산 14-13",
+    "road_address": "제주특별자치도 제주시 조천읍 함덕로 40",
+    "latitude": 33.542395826780364,
+    "longitude": 126.67113320255898,
+    "category": "음식점 > 한식",
+    "telephone": "064-782-3005",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "15:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "15:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "15:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "15:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "15:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "15:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "해녀김밥",
+      "price": 9000
+     },
+     {
+      "name": "딱새우김밥",
+      "price": 9500
+     },
+     {
+      "name": "해녀해물라면",
+      "price": 12000
+     },
+     {
+      "name": "전복김밥",
+      "price": 9000
+     },
+     {
+      "name": "매오김밥",
+      "price": 9500
+     },
+     {
+      "name": "오징어튀김",
+      "price": 10000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1412534993",
+     "menus": "https://place.map.kakao.com/1412534993"
+    }
+   },
+   "seen": "0.jpg 의 8번 칸 「해녀김밥, 제주시 조천읍 함덕」",
+   "reason": "김밥 맛집 20곳 그림의 한 칸인데 붙지 않았다. 함덕의 해녀김밥 본점이고 해녀김밥, 전복김밥이 메뉴에 있다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 9,
+   "name_in_post": "가시어멍김밥",
+   "place": {
+    "kakao_place_id": "806415701",
+    "name": "가시어멍김밥 제주본점",
+    "address": "제주특별자치도 제주시 노형동 1054-5",
+    "road_address": "제주특별자치도 제주시 월랑로 36",
+    "latitude": 33.48886357772886,
+    "longitude": 126.47638106410363,
+    "category": "음식점 > 분식",
+    "telephone": "064-747-6316",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "가시어멍김밥",
+      "price": 4500
+     },
+     {
+      "name": "국산묵은지참치김밥",
+      "price": 5500
+     },
+     {
+      "name": "매콤제육김밥",
+      "price": 5900
+     },
+     {
+      "name": "땡초김밥",
+      "price": 4700
+     },
+     {
+      "name": "매운어묵김밥",
+      "price": 4900
+     },
+     {
+      "name": "더블치즈김밥",
+      "price": 4900
+     },
+     {
+      "name": "적채돈가스김밥",
+      "price": 5000
+     },
+     {
+      "name": "적채참치마요김밥",
+      "price": 5000
+     },
+     {
+      "name": "적채새우깡김밥",
+      "price": 5500
+     },
+     {
+      "name": "땡초멸치김밥",
+      "price": 5400
+     },
+     {
+      "name": "가시어멍톳김밥",
+      "price": 5500
+     },
+     {
+      "name": "A+한우고기김밥",
+      "price": 7000
+     },
+     {
+      "name": "가시어멍충무김밥",
+      "price": 8000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/806415701",
+     "menus": "https://place.map.kakao.com/806415701"
+    }
+   },
+   "seen": "0.jpg 의 9번 칸 「가시어멍김밥, 제주시 노형동」",
+   "reason": "김밥 맛집 20곳 그림의 한 칸인데 붙지 않았다. 지점 여럿 가운데 노형동에 있는 곳은 제주본점이고 톳김밥이 메뉴에 있다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 10,
+   "name_in_post": "분식후경",
+   "place": {
+    "kakao_place_id": "271461565",
+    "name": "분식후경",
+    "address": "제주특별자치도 서귀포시 성산읍 온평리 1110-4",
+    "road_address": "제주특별자치도 서귀포시 성산읍 온평포구로62번길 22-1",
+    "latitude": 33.40046478934569,
+    "longitude": 126.9028687561492,
+    "category": "음식점 > 분식",
+    "telephone": "064-782-2888",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "19:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "미나리김밥",
+      "price": 5500
+     },
+     {
+      "name": "식후경떡볶이",
+      "price": 7000
+     },
+     {
+      "name": "부추김밥",
+      "price": 5000
+     },
+     {
+      "name": "우라면(우삼겹)",
+      "price": 8000
+     },
+     {
+      "name": "새우부추전",
+      "price": 12000
+     },
+     {
+      "name": "새우미나리전",
+      "price": 14000
+     },
+     {
+      "name": "버터장조림비빔밥",
+      "price": 7500
+     },
+     {
+      "name": "식후경라면",
+      "price": 6500
+     },
+     {
+      "name": "밥없는미나리키토",
+      "price": 7000
+     },
+     {
+      "name": "밥없는키토부추",
+      "price": 6500
+     },
+     {
+      "name": "비조리떡볶이",
+      "price": 6500
+     },
+     {
+      "name": "유채김밥",
+      "price": 5000
+     },
+     {
+      "name": "밥없는유채키토",
+      "price": 6500
+     },
+     {
+      "name": "올리브미나리김밥",
+      "price": 5700
+     },
+     {
+      "name": "올리브부추김밥",
+      "price": 5200
+     },
+     {
+      "name": "올리브유채김밥",
+      "price": 5200
+     },
+     {
+      "name": "밥없는올리브미나리키토김밥",
+      "price": 7200
+     },
+     {
+      "name": "밥없는올리브부추키토김밥",
+      "price": 6700
+     },
+     {
+      "name": "밥없는올리브유채키토김밥",
+      "price": 6700
+     },
+     {
+      "name": "작은새우부추전",
+      "price": 7000
+     },
+     {
+      "name": "작은새우미나리전",
+      "price": 8000
+     },
+     {
+      "name": "작은한치부추전",
+      "price": 9000
+     },
+     {
+      "name": "작은한치미나리전",
+      "price": 10000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/271461565",
+     "menus": "https://place.map.kakao.com/271461565"
+    }
+   },
+   "seen": "0.jpg 의 10번 칸 「분식후경, 서귀포시 성산읍」",
+   "reason": "김밥 맛집 20곳 그림의 한 칸인데 붙지 않았다. 이름과 읍이 같고 칸이 말한 유채김밥이 메뉴에 있다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 11,
+   "name_in_post": "김녕오라이",
+   "place": {
+    "kakao_place_id": "764321118",
+    "name": "김녕오라이 구좌",
+    "address": "제주특별자치도 제주시 구좌읍 김녕리 1223-20",
+    "road_address": "제주특별자치도 제주시 구좌읍 김녕로21길 21",
+    "latitude": 33.557758067192836,
+    "longitude": 126.75519835631692,
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "telephone": "064-747-8174",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "돔베사시미 (소)",
+      "price": 38000
+     },
+     {
+      "name": "딱새우라면",
+      "price": 12000
+     },
+     {
+      "name": "제주딱새우회",
+      "price": 45000
+     },
+     {
+      "name": "전복회 (3ps)",
+      "price": 15000
+     },
+     {
+      "name": "뿔소라회",
+      "price": 24000
+     },
+     {
+      "name": "참도미 매운탕 (비조리)",
+      "price": 14000
+     },
+     {
+      "name": "프리미엄 삼배체굴",
+      "price": 30000
+     },
+     {
+      "name": "자연산 돌멍게",
+      "price": 35000
+     },
+     {
+      "name": "꽃멍게",
+      "price": 25000
+     },
+     {
+      "name": "해산물 모듬",
+      "price": 38000
+     },
+     {
+      "name": "돌문어",
+      "price": 20000
+     },
+     {
+      "name": "숯불 가마살구이 (한판)",
+      "price": 47000
+     },
+     {
+      "name": "숯불 가마살구이 (반판)",
+      "price": 24000
+     },
+     {
+      "name": "숯불 고등어구이 (한마리)",
+      "price": 20000
+     },
+     {
+      "name": "숯불 뿔소라구이",
+      "price": 34000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/764321118",
+     "menus": "https://place.map.kakao.com/764321118"
+    }
+   },
+   "seen": "0.jpg 의 11번 칸 「김녕오라이, 제주시 구좌읍 김녕」",
+   "reason": "김밥 맛집 20곳 그림의 한 칸인데 붙지 않았다. 이름과 마을이 같은 가게는 김녕로21길 21 의 김녕오라이 구좌 하나다. 칸은 당근김밥을 판다고 적었지만 카카오와 블로그에서는 숙성회 포장 가게이고 김밥 메뉴가 없어서, 그림의 메뉴 설명이 틀린 것으로 보인다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 12,
+   "name_in_post": "세화해녀김밥",
+   "place": null,
+   "seen": "0.jpg 의 12번 칸 「세화해녀김밥, 제주시 구좌읍 세화」",
+   "reason": "제주시 구좌읍 세화의 세화해녀김밥을 카카오 검색 API, 카카오맵 웹, 네이버 지역과 블로그 검색(세화해녀김밥, 세화 김밥, 구좌 해녀김밥)에서 찾지 못했다. 세화의 김밥집은 봉그랑김밥, 정은김밥처럼 이름이 다르다. 이름이 겹치는 가게가 없어 붙이지 않는다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 13,
+   "name_in_post": "우도우영김밥",
+   "place": null,
+   "seen": "0.jpg 의 13번 칸 「우도우영김밥, 제주시 우도면」",
+   "reason": "제주시 우도면의 우도우영김밥을 카카오 검색 API, 카카오맵 웹, 네이버 지역과 블로그 검색(우도우영김밥, 우도 우영 김밥, 우도 김밥)에서 찾지 못했다. 우도에는 제주삼춘네 전복김밥 우도점만 나온다. 이름이 겹치는 가게가 없어 붙이지 않는다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 14,
+   "name_in_post": "제주미담김밥",
+   "place": null,
+   "seen": "0.jpg 의 14번 칸 「제주미담김밥, 제주시 연동」",
+   "reason": "제주시 연동의 제주미담김밥을 카카오 검색 API, 카카오맵 웹, 네이버 지역과 블로그 검색(제주미담김밥, 연동 미담김밥)에서 찾지 못했다. 이름이 겹치는 가게가 없어 붙이지 않는다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 15,
+   "name_in_post": "한라김밥",
+   "place": null,
+   "seen": "0.jpg 의 15번 칸 「한라김밥, 서귀포시 중문」",
+   "reason": "서귀포시 중문의 한라김밥을 카카오 검색 API, 카카오맵 웹, 네이버 지역과 블로그 검색(중문 한라김밥, 제주 한라김밥)에서 찾지 못했다. 같은 이름은 경기 군포에만 있다. 이름이 겹치는 가게가 없어 붙이지 않는다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 16,
+   "name_in_post": "담이네김밥",
+   "place": null,
+   "seen": "0.jpg 의 16번 칸 「담이네김밥, 제주시 애월읍」",
+   "reason": "제주시 애월읍의 담이네김밥을 카카오 검색 API, 카카오맵 웹, 네이버 지역과 블로그 검색(담이네김밥, 애월 김밥)에서 찾지 못했다. 이름이 겹치는 가게가 없어 붙이지 않는다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 17,
+   "name_in_post": "몽상드애월",
+   "place": null,
+   "seen": "0.jpg 의 17번 칸 「몽상드애월, 제주시 애월읍」, 캡션 「수정 - 몽산드애월 폐점」",
+   "reason": "문을 닫았다. 글쓴이가 폐점이라고 고쳤고, 카카오에는 같은 건물(애월북서길 56-1)에 스탠드오일 매장만 있으며 블로그도 폐업으로 적는다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 18,
+   "name_in_post": "서귀다원김밥",
+   "place": null,
+   "seen": "0.jpg 의 18번 칸 「서귀다원김밥, 서귀포시 동홍동」",
+   "reason": "서귀포시 동홍동의 서귀다원김밥을 카카오 검색 API, 카카오맵 웹, 네이버 지역과 블로그 검색(서귀다원김밥, 동홍동 김밥)에서 찾지 못했다. 이름이 겹치는 가게가 없어 붙이지 않는다."
+  },
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "order": 19,
+   "name_in_post": "제주본가김밥",
+   "place": null,
+   "seen": "0.jpg 의 19번 칸 「제주본가김밥, 제주시 일도동」",
+   "reason": "제주시 일도동의 제주본가김밥을 카카오 검색 API, 카카오맵 웹, 네이버 지역과 블로그 검색(제주본가김밥, 일도동 김밥)에서 찾지 못했다. 이름이 겹치는 가게가 없어 붙이지 않는다."
+  },
+  {
+   "shortcode": "DgtJcYAS-q-",
+   "media_id": 19439,
+   "order": 2,
+   "name_in_post": "오빠네해물라면 한림점",
+   "place": {
+    "kakao_place_id": "1965962422",
+    "name": "협재해물라면오빠네",
+    "address": "제주특별자치도 제주시 한림읍 옹포리 588-2",
+    "road_address": "제주특별자치도 제주시 한림읍 한림로 475",
+    "latitude": 33.402150949657845,
+    "longitude": 126.25104274587913,
+    "category": "음식점 > 한식",
+    "telephone": "064-796-2776",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "문어해물라면",
+      "price": 15000
+     },
+     {
+      "name": "전복치즈밥",
+      "price": 15000
+     },
+     {
+      "name": "고기라면",
+      "price": 15000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1965962422",
+     "menus": "https://place.map.kakao.com/1965962422"
+    }
+   },
+   "seen": "캡션 「02 오빠네해물라면 한림점, 제주시 한림읍 한림로 475 바다방면 1층」, f06.jpg 자막 「02.오빠네해물라면 한림점, 오션뷰 1열 해물라면맛집」, f07.jpg, f08.jpg",
+   "reason": "둘째 칸으로 소개한 가게인데 붙지 않았다. 카카오의 협재해물라면오빠네가 같은 주소(한림로 475 바닷가방면 1층)이고 문어해물라면을 판다. 중문, 산방산, 송악산 매장과는 주소가 다르다. 캡션은 09:00~19:00 에 목요일 휴무라고 적었지만 카카오맵 값(매일 08:00~19:00)을 먼저 썼다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DdsBfguToov",
+   "media_id": 19436,
+   "list_total": 11,
+   "list": [
+    {
+     "position": 1,
+     "name": "오는정김밥",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "8453998"
+    },
+    {
+     "position": 2,
+     "name": "제주김만복",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1046180098"
+    },
+    {
+     "position": 3,
+     "name": "다정이네김밥",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "21473782"
+    },
+    {
+     "position": 4,
+     "name": "다가미김밥",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "11417273"
+    },
+    {
+     "position": 5,
+     "name": "제주시 새우리",
+     "link_id": null,
+     "note": "캡션은 폐점이라고 적었지만 영업 중이라 사용자에게 묻는 칸",
+     "add_kakao_id": "2146989435"
+    },
+    {
+     "position": 6,
+     "name": "남춘식당",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "8244466"
+    },
+    {
+     "position": 7,
+     "name": "참맛나김밥",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1750206688"
+    },
+    {
+     "position": 8,
+     "name": "해녀김밥",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1412534993"
+    },
+    {
+     "position": 9,
+     "name": "가시어멍김밥",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "806415701"
+    },
+    {
+     "position": 10,
+     "name": "분식후경",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "271461565"
+    },
+    {
+     "position": 11,
+     "name": "김녕오라이",
+     "link_id": null,
+     "note": "이름과 마을은 같고 그림의 김밥 설명은 실제 메뉴와 다름",
+     "add_kakao_id": "764321118"
+    }
+   ]
+  },
+  {
+   "shortcode": "De6MMuDAS-9",
+   "media_id": 19406,
+   "list_total": 11,
+   "list": [
+    {
+     "position": 1,
+     "name": "라성보석사우나",
+     "link_id": 45591,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "건영스파밸리",
+     "link_id": 45592,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "씨랄라워터파크&찜질방",
+     "link_id": 45593,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "숲속한방랜드",
+     "link_id": 45594,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "송파파크하비오 워터킹덤 워터파크&찜질스파",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "265508310"
+    },
+    {
+     "position": 6,
+     "name": "베뉴지아쿠아24",
+     "link_id": 45595,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "스파렉스 동묘",
+     "link_id": 45596,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "클럽케이서울 선릉찜질방사우나",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1442062283"
+    },
+    {
+     "position": 9,
+     "name": "강변스파랜드",
+     "link_id": 45597,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "골드로즈사우나",
+     "link_id": 45598,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "스파렉스 굿모닝시티",
+     "link_id": 45599,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DeHB80yIhux",
+   "media_id": 19395,
+   "list_total": 3,
+   "list": [
+    {
+     "position": 1,
+     "name": "포디움다이브(B2 포디움다이브엠 갤러리)",
+     "link_id": 45547,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "B1 포디움라운지/카페",
+     "link_id": null,
+     "note": "카카오 상호는 이레브",
+     "add_kakao_id": "505419822"
+    },
+    {
+     "position": 3,
+     "name": "B3 아크앤북",
+     "link_id": 45548,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DfCEcUNE0Ni",
+   "media_id": 19427,
+   "list_total": 3,
+   "list": [
+    {
+     "position": 2,
+     "name": "LEMAIRE WUKANG",
+     "link_id": null,
+     "note": "해외 빠진 칸, adds found_shop(武康路40弄2号)",
+     "add_google_id": "ChIJj_1hLlJlsjURLxQTtupDj1U"
+    },
+    {
+     "position": 3,
+     "name": "THE APPLE PICKER",
+     "link_id": null,
+     "note": "해외 빠진 칸, adds found_shop(衡山路534号)",
+     "add_google_id": "ChIJM6pd80plsjURuBCWlMYEBAo"
+    },
+    {
+     "position": 4,
+     "name": "CAPTAIN GEORGE",
+     "link_id": null,
+     "note": "해외 빠진 칸, adds found_shop(太原路236号). 45668 Ops Cafe 는 뺌",
+     "add_google_id": "ChIJ6WFhZ7B6sjURnlYdG7dsw7Y"
+    }
+   ]
+  },
+  {
+   "shortcode": "Dg4obuVk36w",
+   "media_id": 19418,
+   "list_total": 20,
+   "list": [
+    {
+     "position": 1,
+     "name": "HiTOHi",
+     "link_id": 45621,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "ARCHI",
+     "link_id": 45622,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "DUPREE",
+     "link_id": 45623,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "Farmoon",
+     "link_id": 45624,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "sibasi（しばし）",
+     "link_id": 45625,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "Oni Tofu（鬼とうふ）",
+     "link_id": 45626,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "jete",
+     "link_id": null,
+     "note": "빠진 칸, 해외라 adds 의 google 로 붙임",
+     "add_google_id": "ChIJ3wukKgAJAWAR_gZnszRJq2A"
+    },
+    {
+     "position": 8,
+     "name": "CONTO",
+     "link_id": 45627,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "koan",
+     "link_id": 45628,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "WIFE&HUSBAND",
+     "link_id": 45629,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "Nijo Koya（二条小屋）",
+     "link_id": 45630,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "Hitsuji Donuts（ひつじ）",
+     "link_id": 45631,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "Hotori（ほとり）",
+     "link_id": 45632,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "LOB COFFEE HOUSE",
+     "link_id": 45633,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "MATCHAMON",
+     "link_id": 45634,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "FACTORY KAFE Kosen（KAFE工船）",
+     "link_id": 45635,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "Aburi Mochi Kazariya（あぶり餅 本家 根元 かざりや）",
+     "link_id": 45636,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "heath",
+     "link_id": 45637,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "To.",
+     "link_id": 45638,
+     "add_kakao_id": null,
+     "note": "지금 연결은 교토역(wrong), 같은 연결을 correct_google 의 To. 로 바꿈"
+    },
+    {
+     "position": 20,
+     "name": "Kissa Wakayama（喫茶若山）",
+     "link_id": 45639,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "Dg6Gno4zpYr",
+   "media_id": 19421,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "ラーメン松井",
+     "link_id": 45646,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "谷や",
+     "link_id": null,
+     "note": "adds 의 found_shop(人形町 谷や, Google 장소로 붙일 칸)",
+     "add_google_id": "ChIJP0ncf0-JGGARuVGs16pMwdo"
+    },
+    {
+     "position": 3,
+     "name": "奥倫道",
+     "link_id": 45647,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "伊之瀬",
+     "link_id": 45648,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "浅草真九郎/浅草手打ち塾",
+     "link_id": 45649,
+     "add_kakao_id": null,
+     "note": "영상 자막 번호는 6번이다"
+    }
+   ]
+  },
+  {
+   "shortcode": "DgjAzFuTJ5n",
+   "media_id": 19423,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "きつねや",
+     "link_id": 45654,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "キッチン南海",
+     "link_id": 45655,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "築地 山長",
+     "link_id": 45656,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "つじ半 アークヒルズ店",
+     "link_id": null,
+     "note": "해외 빠진 칸, adds found_shop(赤坂1-12-32 アーク森ビル 3F)",
+     "add_google_id": "ChIJfwFsJoWLGGARdaPg0Xki1CQ"
+    },
+    {
+     "position": 5,
+     "name": "黒うどん山長 原宿店",
+     "link_id": 45657,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "オムの細道",
+     "link_id": 45658,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgtJcYAS-q-",
+   "media_id": 19439,
+   "list_total": 7,
+   "list": [
+    {
+     "position": 1,
+     "name": "꼬떼웨스트",
+     "link_id": 45689,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "오빠네해물라면 한림점",
+     "link_id": null,
+     "note": "빠진 칸",
+     "add_kakao_id": "1965962422"
+    },
+    {
+     "position": 3,
+     "name": "TTR",
+     "link_id": 45690,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "아망딘테이블",
+     "link_id": 45691,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "예평",
+     "link_id": 45692,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "크래커스 한경점",
+     "link_id": 45693,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "제주돗",
+     "link_id": 45694,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}

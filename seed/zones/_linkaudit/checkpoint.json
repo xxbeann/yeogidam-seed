@@ -1,32 +1,33 @@
 {
- "snapshotUtc": "2026-12-12 16:17:18.067032",
- "lastShareUtc": "2026-12-12 15:39:39.650910",
- "maxMediaPlacesId": 45528,
+ "snapshotUtc": "2026-12-15 04:39:53.208732",
+ "lastShareUtc": "2026-12-14 22:24:13.958627",
+ "maxMediaPlacesId": 45695,
  "placesByProvider": {
-  "KAKAO": 16085,
-  "GOOGLE": 1563
+  "KAKAO": 16144,
+  "GOOGLE": 1605
  },
- "lastExtractedMediaUtc": "2026-12-12 15:39:39.649162",
- "extractedSucceededMedia": 2565,
- "previousMaxMediaPlacesId": 45481,
+ "lastExtractedMediaUtc": "2026-12-14 22:24:13.943674",
+ "extractedSucceededMedia": 2612,
+ "previousMaxMediaPlacesId": 45528,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "정콩 2026-12-13(배치 작업)",
+ "auditedBy": "정콩 2026-12-15(배치 작업)",
  "counts": {
-  "links": 13,
-  "same": 13,
-  "same_by_code": 8,
-  "same_by_sonnet": 5,
-  "same_by_opus": 0,
+  "links": 151,
+  "same": 147,
+  "wrong": 4,
+  "same_by_code": 62,
+  "same_by_sonnet": 28,
+  "same_by_opus": 57,
   "wrong_with_correct": 0,
   "wrong_already_linked": 0,
-  "wrong_google_correct": 0,
+  "wrong_google_correct": 1,
   "prev_audit_items": 0,
-  "wrong_no_correct": 0,
-  "wrong_google": 0,
+  "wrong_no_correct": 3,
+  "wrong_google": 3,
   "overseas_only": 0,
-  "adds": 2,
-  "adds_found": 2,
-  "adds_not_found": 0
+  "adds": 29,
+  "adds_found": 21,
+  "adds_not_found": 8
  },
  "history": [
   {
@@ -987,6 +988,37 @@
     "adds": 15,
     "adds_found": 10,
     "adds_not_found": 5
+   }
+  },
+  {
+   "snapshotUtc": "2026-12-12 16:17:18.067032",
+   "lastShareUtc": "2026-12-12 15:39:39.650910",
+   "maxMediaPlacesId": 45528,
+   "placesByProvider": {
+    "KAKAO": 16085,
+    "GOOGLE": 1563
+   },
+   "lastExtractedMediaUtc": "2026-12-12 15:39:39.649162",
+   "extractedSucceededMedia": 2565,
+   "previousMaxMediaPlacesId": 45481,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "정콩 2026-12-13(배치 작업)",
+   "counts": {
+    "links": 13,
+    "same": 13,
+    "same_by_code": 8,
+    "same_by_sonnet": 5,
+    "same_by_opus": 0,
+    "wrong_with_correct": 0,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 0,
+    "wrong_google": 0,
+    "overseas_only": 0,
+    "adds": 2,
+    "adds_found": 2,
+    "adds_not_found": 0
    }
   }
  ]
