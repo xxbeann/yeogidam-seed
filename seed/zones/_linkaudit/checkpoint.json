@@ -1,33 +1,33 @@
 {
- "snapshotUtc": "2026-12-15 04:39:53.208732",
- "lastShareUtc": "2026-12-14 22:24:13.958627",
- "maxMediaPlacesId": 45695,
+ "snapshotUtc": "2026-12-17 14:36:00.600401",
+ "lastShareUtc": "2026-12-17 12:55:18.158905",
+ "maxMediaPlacesId": 45897,
  "placesByProvider": {
-  "KAKAO": 16144,
-  "GOOGLE": 1605
+  "KAKAO": 16200,
+  "GOOGLE": 1616
  },
- "lastExtractedMediaUtc": "2026-12-14 22:24:13.943674",
- "extractedSucceededMedia": 2612,
- "previousMaxMediaPlacesId": 45528,
+ "lastExtractedMediaUtc": "2026-12-17 12:55:18.152892",
+ "extractedSucceededMedia": 2644,
+ "previousMaxMediaPlacesId": 45695,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "정콩 2026-12-15(배치 작업)",
+ "auditedBy": "정콩 2026-12-17(배치 작업)",
  "counts": {
-  "links": 151,
-  "same": 147,
-  "wrong": 4,
-  "same_by_code": 62,
-  "same_by_sonnet": 28,
-  "same_by_opus": 57,
-  "wrong_with_correct": 0,
+  "links": 74,
+  "same": 67,
+  "wrong": 7,
+  "same_by_code": 30,
+  "same_by_sonnet": 31,
+  "same_by_opus": 6,
+  "wrong_with_correct": 6,
   "wrong_already_linked": 0,
-  "wrong_google_correct": 1,
+  "wrong_google_correct": 0,
   "prev_audit_items": 0,
-  "wrong_no_correct": 3,
-  "wrong_google": 3,
+  "wrong_no_correct": 1,
+  "wrong_google": 1,
   "overseas_only": 0,
-  "adds": 29,
-  "adds_found": 21,
-  "adds_not_found": 8
+  "adds": 2,
+  "adds_found": 2,
+  "adds_not_found": 0
  },
  "history": [
   {
@@ -1019,6 +1019,38 @@
     "adds": 2,
     "adds_found": 2,
     "adds_not_found": 0
+   }
+  },
+  {
+   "snapshotUtc": "2026-12-15 04:39:53.208732",
+   "lastShareUtc": "2026-12-14 22:24:13.958627",
+   "maxMediaPlacesId": 45695,
+   "placesByProvider": {
+    "KAKAO": 16144,
+    "GOOGLE": 1605
+   },
+   "lastExtractedMediaUtc": "2026-12-14 22:24:13.943674",
+   "extractedSucceededMedia": 2612,
+   "previousMaxMediaPlacesId": 45528,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "정콩 2026-12-15(배치 작업)",
+   "counts": {
+    "links": 151,
+    "same": 147,
+    "wrong": 4,
+    "same_by_code": 62,
+    "same_by_sonnet": 28,
+    "same_by_opus": 57,
+    "wrong_with_correct": 0,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 1,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 3,
+    "wrong_google": 3,
+    "overseas_only": 0,
+    "adds": 29,
+    "adds_found": 21,
+    "adds_not_found": 8
    }
   }
  ]
