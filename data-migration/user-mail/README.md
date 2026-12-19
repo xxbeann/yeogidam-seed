@@ -6,7 +6,7 @@
 
 ## 만들기
 
-data-migration/에서 운영 RDS를 읽기만 한다. 운영 앱 서버 ssh가 열리는 캠퍼스나 VPN 회선이어야 하고, 서버에 접속 파일 `~/yeogidam-migration/my.cnf`가 있어야 한다.
+data-migration/에서 운영 RDS를 읽기만 한다. 운영 앱 서버에 ssh가 되어야 하고(2026-12-19 서버 이전 뒤에는 어디서나 된다), 서버에 접속 파일 `~/yeogidam-migration/my.cnf`가 있어야 한다.
 
 ```bash
 python3 user-mail/make_mail.py --batch 11 --list                       # 회원과 게시물만 본다

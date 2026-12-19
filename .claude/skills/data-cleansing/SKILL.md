@@ -1,6 +1,6 @@
 ---
 name: data-cleansing
-description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회차 돈다. 운영 RDS 를 Session Manager 로 읽어 새 제보, 새 실패 게시물, 성공 게시물 검사(연결 감사) 대상, 영업시간과 메뉴가 빈 장소를 뽑고, seed 단계에서 장소를 찾아 seed 파일에 적은 뒤, 넣기 묶음을 만들어 작업자 확인 뒤 운영에 넣고 노션과 README 기록을 맞춘다. 「배치 작업 해줘」, 「데이터 클렌징 돌려줘」, 「다음 회차 해줘」, 「실패 게시물 채워줘」에 쓴다.
+description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회차 돈다. 운영 RDS 를 ssh 나 Session Manager 로 읽어 새 제보, 새 실패 게시물, 성공 게시물 검사(연결 감사) 대상, 영업시간과 메뉴가 빈 장소를 뽑고, seed 단계에서 장소를 찾아 seed 파일에 적은 뒤, 넣기 묶음을 만들어 작업자 확인 뒤 운영에 넣고 노션과 README 기록을 맞춘다. 「배치 작업 해줘」, 「데이터 클렌징 돌려줘」, 「다음 회차 해줘」, 「실패 게시물 채워줘」에 쓴다.
 ---
 
 # 데이터 클렌징 배치 작업
@@ -49,6 +49,7 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 
 자세한 순서와 문제 풀이는 `references/phase1-read.md` 에 있다.
 
+0. `data-migration/local.env` 에 ssh 값이 있으면 붙여 넣기 대신 ssh 로 읽는다(`phase1-read.md` 「ssh 로 읽기」). 아래 1번과 2번은 ssh 를 쓸 수 없을 때의 순서다.
 1. `cd data-migration && python3 batch/make_read.py --round <회차> --copy` 로 읽기 묶음을 만들고 붙여 넣을 명령을 클립보드에 넣는다. 기준값(실패 기준 시각, 연결 감사 id, 장소 id, 제보 id)은 seed 와 `round_state.json` 에서 읽는다.
 2. 작업자가 Session Manager(ec2-user, `~/yeogidam-migration`)에 붙여 넣으면 서버가 결과를 조각으로 찍는다. 작업자가 조각 한 줄을 복사했다고 하면 `python3 batch/decode_read.py --round <회차> --part <번호> --sha16 <화면의 16자>` 로 클립보드에서 받는다. 조각이 여럿이면 `bash ~/yeogidam-migration/<읽기 폴더>/show.sh <번호>` 로 다음 조각을 찍게 하고, 넷 이상이면 `show.sh 1 3` 처럼 세 개씩 이어 찍어 `--through 3` 으로 받는다. 작업자가 허락하면 Claude 가 크롬으로 Session Manager 를 열어 읽기 명령만 직접 칠 수 있다(`phase1-read.md` 3번).
 3. 다 받으면 `python3 batch/decode_read.py --round <회차> --unpack`, 이어서 `python3 batch/build_exports.py --round <회차>` 를 돌린다. 세 목록(`work/failed_<꼬리표>/`, `work/link_audit_<꼬리표>/`, `work/place_details_<꼬리표>/`)과 `work/read/<읽기 폴더>/summary.json` 이 생긴다.
@@ -90,7 +91,7 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 1. `python3 batch/make_records.py --round <회차> --after work/read/<읽기 폴더>/after.txt --write-state` 로 확인을 맞추고 `records.md`(노션에 옮길 글)를 만들며 `round_state.json` 의 다음 기준값을 고치고 회차 잠금을 푼다. 맞지 않으면 멈추고 작업자에게 알린다.
 2. 노션 「Data Cleansing」 5절과 6절, 「SQL 런북」 2절을 `records.md` 대로 고친다. 작업자가 직접 고치는 순서는 `RUNBOOK.md` 5장에 있고, 작업자가 Claude 에게 맡기면 `references/phase5-records.md` 의 브라우저 방법을 따른다.
 3. seed 기록(세 README 의 운영 반영 절, `STATUS.md`, `TODO.md`, 새 장소 목록)과 `data-migration/README.md` 회차 기록을 쓰고 커밋해 push 한다.
-4. 넣은 뒤 확인이 맞으면 서버 정리 명령(`work/ssm/<묶음>/cleanup.txt`)을 작업자에게 준다. 명령 앞부분이 새 장소 번호를 읽어 seed `new_places_<날짜>.tsv` 에 쓸 수 있게 한다. `my.cnf` 는 지우지 않는다.
+4. 넣은 뒤 확인이 맞으면 서버 정리 명령(`work/ssm/<묶음>/cleanup.txt`)을 작업자에게 준다. 명령 앞부분이 새 장소 번호를 읽어 seed `new_places_<날짜>.tsv` 에 쓸 수 있게 한다. `my.cnf` 와 `mkcnf.sh` 는 지우지 않는다.
 5. 정콩께 보낼 요약(찾은 것, 넣은 것, 다음 기준값, 남은 것)을 작업자에게 준다.
 
 ## 참고 문서

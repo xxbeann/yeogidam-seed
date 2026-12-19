@@ -14,8 +14,8 @@
 
 ## 실행
 
-1. 운영 앱 서버 ssh는 캠퍼스나 VPN 회선에서만 열리므로, 지금 어느 회선인지 정콩에게 먼저 확인한다.
-2. 접속 파일이 없으면 정콩에게 만드는 법을 안내한다. 서버에 들어가 `umask 077` 뒤 `read -rs -p 'RDS 비밀번호: ' P`로 비밀번호(노션 Infra 「AWS 인스턴스 접속」)를 받고, `printf '[client]\nhost=%s\nport=3306\nuser=yeogidam_admin\npassword=%s\n' '<RDS 주소>' "$P" > ~/yeogidam-migration/my.cnf`로 쓴 뒤 `unset P`를 한다. 한 줄씩 입력해야 `read`가 다음 줄을 비밀번호로 먹지 않는다.
+1. 운영 앱 서버 ssh는 2026-12-19 서버 이전 뒤 어디서나 열린다. 안 열리면 정콩에게 알린다.
+2. 접속 파일이 없으면 정콩에게 만드는 법을 안내한다. 서버에서 ec2-user로 `bash ~/yeogidam-migration/mkcnf.sh <RDS 주소>`(원본은 `batch/mkcnf.sh`)를 돌리고 관리자 계정과 비밀번호(노션 Infra 「AWS 인스턴스 접속」)를 직접 입력하면, 접속이 될 때만 `my.cnf`를 쓴다.
 3. data-migration/에서 운영 행을 받는다.
 
    ```bash

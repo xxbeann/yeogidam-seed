@@ -24,7 +24,15 @@ open work/ssm/batch_20261123/steps.html
 5. Claude 가 맞다고 하고 작업자가 넣기로 정하면: 표지가 있으면 `bash upload.sh && bash run.sh dump`, 없으면 `bash run.sh dump`.
 6. `bash run.sh apply && bash after.sh` → 출력을 Claude 에게 보낸다.
 
-작업자가 허락하면 Claude 가 크롬(Claude in Chrome)으로 Session Manager 를 열어 2~4번(덩어리 붙여 넣기, 풀기, check 와 impact)을 칠 수 있고, 5번과 6번(upload, dump, apply)은 작업자가 직접 돌린다. 덩어리는 세 개씩(36,000자 이하) 클립보드로 붙여 넣고, 붙여 넣는 글 끝에 `wc -c < batch_<날짜>.b64` 를 찍는 줄을 함께 넣어 누적 크기와 맞춘다. 여섯 개(72,000자)를 한 번에 넣으면 다 들어가기 전에 다음 명령이 섞이거나 터미널이 멈춘다(2026-11-29, 11-29-2). 작업자와 클립보드를 같이 쓰므로, 덩어리는 `cat > pin.txt <<'ZZEND'` 로 먼저 받고 `echo '<sha256>  pin.txt' | sha256sum -c && bash pin.txt; rm -f pin.txt` 로 sha 가 맞을 때만 돌린다(2026-11-29-2 에 클립보드가 바뀌어 다른 글이 명령으로 한 번 실행됨). 표지가 많으면 묶음이 커지므로(WebP 22장에 덩어리 96개) 넣기 전에 작업자에게 시간을 알린다. 확인에서 멈춰 고치기 하나만 다시 만들었으면 묶음 전체 대신 바뀐 파일(그 `batch-*.sql`, `PREFLIGHT`, `SHA256SUMS`)만 tar.xz 로 올려 묶음 폴더에 풀고 `bash run.sh unpack` 뒤 check 를 다시 돌린다.
+ssh 값이 있으면 2~4번은 붙여 넣기 대신 Claude 가 ssh 로 한다(2026-12-19). 묶음 tgz 를 그대로 보내므로 덩어리를 나누지 않는다.
+
+```
+cd data-migration; W=work/ssm/batch_20261219; SHA=$(shasum -a 256 $W/batch_20261219.tgz | cut -c1-64)
+python3 batch/remote.py --out $W/unpack.out "set -e; cd ~/yeogidam-migration; umask 077; cat > batch_20261219.tgz; echo '$SHA  batch_20261219.tgz' | sha256sum -c; tar xzf batch_20261219.tgz; cd batch_20261219; bash run.sh unpack" < $W/batch_20261219.tgz
+python3 batch/remote.py --out $W/check.out "cd ~/yeogidam-migration/batch_20261219 && bash run.sh check && bash impact.sh" < /dev/null
+```
+
+ssh 를 쓸 수 없고 작업자가 허락하면 Claude 가 크롬(Claude in Chrome)으로 Session Manager 를 열어 2~4번(덩어리 붙여 넣기, 풀기, check 와 impact)을 칠 수 있고, 5번과 6번(upload, dump, apply)은 작업자가 직접 돌린다. 덩어리는 세 개씩(36,000자 이하) 클립보드로 붙여 넣고, 붙여 넣는 글 끝에 `wc -c < batch_<날짜>.b64` 를 찍는 줄을 함께 넣어 누적 크기와 맞춘다. 여섯 개(72,000자)를 한 번에 넣으면 다 들어가기 전에 다음 명령이 섞이거나 터미널이 멈춘다(2026-11-29, 11-29-2). 작업자와 클립보드를 같이 쓰므로, 덩어리는 `cat > pin.txt <<'ZZEND'` 로 먼저 받고 `echo '<sha256>  pin.txt' | sha256sum -c && bash pin.txt; rm -f pin.txt` 로 sha 가 맞을 때만 돌린다(2026-11-29-2 에 클립보드가 바뀌어 다른 글이 명령으로 한 번 실행됨). 표지가 많으면 묶음이 커지므로(WebP 22장에 덩어리 96개) 넣기 전에 작업자에게 시간을 알린다. 확인에서 멈춰 고치기 하나만 다시 만들었으면 묶음 전체 대신 바뀐 파일(그 `batch-*.sql`, `PREFLIGHT`, `SHA256SUMS`)만 tar.xz 로 올려 묶음 폴더에 풀고 `bash run.sh unpack` 뒤 check 를 다시 돌린다.
 
 ## 확인 출력 맞추기(4번)
 

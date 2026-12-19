@@ -22,7 +22,8 @@ Claude Code가 저장소의 `data-cleansing` 스킬로 대부분의 도구를 �
    - `seed/.env.local`: `KAKAO_REST_API_KEY`, `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`
    - `data-migration/local.env`: `GOOGLE_PLACES_API_KEY`
 4. **접근 권한 확인**:
-   - AWS 콘솔에서 운영 앱 서버 EC2에 Session Manager로 접속할 수 있는지 확인합니다.
+   - AWS 콘솔에 **팀 계정(계정 이름 `yeogidam`)**으로 로그인해 운영 앱 서버 EC2(`yeogidam-prod`)에 Session Manager로 접속할 수 있는지 확인합니다. 2026-12-19에 서버와 RDS를 팀 계정으로 옮겼으므로, 우테코 계정의 옛 서버에는 접속하지 않습니다.
+   - 운영 서버 ssh 키가 있으면 `data-migration/local.env`에 `YEOGIDAM_SSH_TARGET`, `YEOGIDAM_SSH_KEY`를 적습니다. Claude가 ssh로 운영 DB를 조회하므로 2장의 2~5번 붙여 넣기를 하지 않아도 됩니다.
    - 노션 **"Data Cleansing"**과 **"SQL 런북"** 페이지 편집 권한이 있는지 확인합니다.
 5. **인스타그램 로그인**: 비공개·로그인 제한으로 일반 웹에서 열리지 않는 게시물을 조회하려면 Chrome에 인스타그램 계정이 로그인되어 있어야 합니다(조회 용도로만 사용).
 6. **환경 점검**: 저장소 루트 디렉터리에서 Claude Code를 열고 `"데이터 클렌징 준비됐는지 봐 줘"`라고 요청하면, Claude가 `references/setup.md` 기준으로 사전 준비 상태를 점검합니다.
@@ -33,7 +34,7 @@ Claude Code가 저장소의 `data-cleansing` 스킬로 대부분의 도구를 �
 
 1. 저장소 루트에서 Claude Code를 열고 `"배치 작업 해줘"`라고 입력합니다. Claude가 `git pull` 후 현재 진행 중인 다른 회차가 없는지 확인하고, 새 회차 잠금을 걸어 push합니다.
 2. Claude가 운영 조회 명령어를 클립보드에 복사했다고 안내하면 AWS Session Manager를 엽니다.
-   - 경로: `AWS 콘솔 → EC2 → 인스턴스 → 운영 앱 서버 선택 → 연결 → Session Manager 탭 → 연결`
+   - 경로: `AWS 콘솔 → EC2 → 인스턴스 → yeogidam-prod 선택 → 연결 → Session Manager 탭 → 연결`
    - 터미널이 열리면 `sudo su - ec2-user`를 입력해 계정을 전환합니다.
 3. 클립보드의 명령어를 붙여 넣고(`Cmd+V`) `Enter`를 누릅니다. 잠시 후 화면이 초기화되며 아래와 같은 형식으로 결과가 출력됩니다.
 
@@ -112,7 +113,7 @@ Claude가 노션에 반영할 기록 초안(`records.md`)을 만들어 보여 �
 ## 6. 서버 정리 및 결과 공유
 
 1. **서버 정리**: Claude가 전달한 정리 명령어를 Session Manager 창에 붙여 넣어 실행합니다. DB 덤프 파일 2개, 조회 폴더, 반영 번들 파일을 삭제하고 남은 파일 목록을 출력합니다.
-   - **`my.cnf` 파일만 남아 있어야 하며, `my.cnf`는 절대 삭제하지 마세요.**
+   - **`my.cnf`와 `mkcnf.sh`만 남아 있어야 하며, 두 파일은 절대 삭제하지 마세요.**
 2. **완료 공유**: Claude가 작성해 준 결과 요약(재추출 내역, 운영 반영 결과, 다음 회차 기준값)을 정콩님께 공유합니다.
 
 ---
@@ -122,7 +123,8 @@ Claude가 노션에 반영할 기록 초안(`records.md`)을 만들어 보여 �
 | 증상 | 대응 방법 |
 |---|---|
 | 붙여 넣기 후 `sha256sum: ... FAILED` 발생 | 붙여 넣기 도중 문자열이 잘렸습니다. Claude에 알리고 안내받은 정리 명령어 실행 후 처음부터 다시 붙여 넣습니다. |
-| `Access denied` 또는 `my.cnf`를 찾을 수 없음 | 현재 셸이 `ec2-user`가 아닙니다. `sudo su - ec2-user`와 `cd ~/yeogidam-migration`을 다시 실행합니다. |
+| `Access denied` 또는 `my.cnf`를 찾을 수 없음 | 현재 셸이 `ec2-user`가 아닙니다. `sudo su - ec2-user`와 `cd ~/yeogidam-migration`을 다시 실행합니다. `my.cnf`가 정말 없으면 `bash ~/yeogidam-migration/mkcnf.sh <RDS 주소>`를 실행해 **관리자 계정**과 비밀번호를 직접 입력합니다. RDS 주소와 비밀번호는 팀 노션 Infra 페이지에 있습니다. |
+| `SELECT command denied ... yeogidam_migration` 발생 | `my.cnf`가 앱용 계정으로 만들어져 있습니다. `mkcnf.sh`를 다시 실행해 관리자 계정을 입력합니다. |
 | Session Manager 연결이 끊김 | Session Manager를 다시 열고 `sudo su - ec2-user`부터 진행합니다. 이미 전송한 파일은 서버에 남아 있습니다. |
 | 확인(`check`) 단계에서 `stop` 또는 `ERROR 1242` 발생 | **운영에 반영하지 않습니다.** 출력을 Claude에 전달하면 원인을 파악해 새 번들을 만들어 줍니다. 운영 DB에는 아무것도 쓰이지 않은 상태입니다. |
 | 반영(`apply`) 도중 멈춤 | 출력을 그대로 Claude에 전달합니다. 멈춘 단계는 롤백되어 반영되지 않았고, 그 이전 단계들은 이미 반영된 상태입니다. **덤프는 지우지 마세요.** |

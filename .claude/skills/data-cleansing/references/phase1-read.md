@@ -1,6 +1,6 @@
 # 1단계: 운영 읽기
 
-운영 RDS 를 읽기 전용 트랜잭션으로만 읽어 이번 회차의 네 목록을 뽑는다. 캠퍼스 밖에서는 운영 DB 에 직접 붙을 수 없어서, 읽기 SQL 과 스크립트를 base64 로 감싼 명령 하나를 작업자가 Session Manager 에 붙여 넣고, 서버가 결과를 줄여 화면에 찍은 조각을 작업자가 복사해 돌려준다.
+운영 RDS 를 읽기 전용 트랜잭션으로만 읽어 이번 회차의 네 목록을 뽑는다. 운영 DB 는 운영 앱 서버에서만 붙을 수 있어서, 읽기 SQL 과 스크립트를 base64 로 감싼 명령 하나를 서버에서 돌린다. ssh 값이 있으면 Claude 가 ssh 로 돌리고(아래 「ssh 로 읽기」), 없으면 작업자가 Session Manager 에 붙여 넣은 뒤 화면에 찍힌 조각을 복사해 돌려준다(「순서」).
 
 ## 기준값
 
@@ -12,6 +12,20 @@
 | 제보 id | `round_state.json` 의 `nextReportFrom` | 이 번호 뒤 제보가 새 제보다 |
 
 지난 회차가 넣은 뒤 기록까지 마쳤다면 네 값이 이미 다음 회차 값이다. 넣기를 하지 못하고 끝난 회차가 있으면 `make_read.py` 에 `--checked-until` 같은 옵션으로 바로잡는다.
+
+## ssh 로 읽기
+
+2026-12-19 서버 이전 뒤에는 22번 포트가 어디서나 열려 있다. `data-migration/local.env` 에 `YEOGIDAM_SSH_TARGET` 과 `YEOGIDAM_SSH_KEY` 가 있으면 붙여 넣기 없이 읽는다. 연결이 안 되면 아래 「순서」로 한다.
+
+```
+cd data-migration
+python3 batch/make_read.py --round 2026-12-19
+{ echo 'cd ~/yeogidam-migration && umask 077'; cat work/read/ex1219/paste.txt; } | python3 batch/remote.py --out work/read/ex1219/run_out.txt 'bash -s'
+grep -a -o '== part-00 .*' work/read/ex1219/run_out.txt        # 조각 수와 16자를 본다
+python3 batch/decode_read.py --round 2026-12-19 --part 0 --sha16 <16자> --file work/read/ex1219/run_out.txt
+```
+
+조각이 더 있으면 `python3 batch/remote.py --out work/read/ex1219/part1.txt 'bash ~/yeogidam-migration/ex1219/show.sh 1'` 로 하나씩 받아 같은 방법으로 푼다. 그다음은 「순서」 4번(`--unpack`, `build_exports.py`)부터 같다.
 
 ## 순서
 
@@ -68,6 +82,7 @@
 |---|---|
 | 붙여 넣은 뒤 `sha256sum: WARNING ... FAILED` | 붙여 넣기가 잘렸다. 작업자에게 `rm -rf ~/yeogidam-migration/ex1123*` 뒤 다시 붙여 넣게 한다 |
 | `ERROR 2026`, `Access denied` | `my.cnf` 가 없거나 ec2-user 가 아니다. `sudo su - ec2-user` 와 `cd ~/yeogidam-migration` 을 다시 하게 한다. `my.cnf` 가 없으면 `setup.md` 의 `mkcnf.sh` 로 작업자가 만든다 |
+| `SELECT command denied` 가 `yeogidam_migration` 표에서 남 | `my.cnf` 가 앱 계정이다. 작업자가 `mkcnf.sh` 로 관리자 계정을 다시 넣는다(2026-12-19) |
 | `pack=gzip` 로 찍힘 | 서버에 xz 가 없다. `decode_read.py` 가 gzip 도 푼다 |
 | 조각 sha 가 계속 다름 | 브라우저 터미널이 긴 줄을 접어 복사했다. 줄을 세 번 눌러 한 줄 전체를 고르게 하거나, 터미널 창을 넓힌다 |
 | `export.err` 에 오류 | 운영 스키마가 바뀌었을 수 있다. 멈추고 오류 첫 줄을 작업자에게 보인다 |

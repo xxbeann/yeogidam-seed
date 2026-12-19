@@ -15,7 +15,7 @@ YEOGIDAM_SSH_KEY=~/.ssh/<키 파일>
 EOF
 ```
 
-22번 포트는 캠퍼스와 VPN에서만 열린다. 밖에서는 AWS 콘솔 Session Manager로 같은 서버에 들어가 `batch/make_batch.py`가 찍는 명령을 붙여 넣고, 고치기 여러 개를 한 번에 넣을 때는 `batch/make_ssm_bundle.py`가 만든 묶음(`work/ssm/<이름>/steps.html`)을 쓴다.
+2026-12-19 서버 이전 뒤에는 22번 포트가 어디서나 열려 있다. 명령 하나를 돌리고 출력을 파일로 남길 때는 `batch/remote.py`를 쓴다. ssh가 안 되면 AWS 콘솔(팀 계정 `yeogidam`) Session Manager로 같은 서버에 들어가 `batch/make_batch.py`가 찍는 명령을 붙여 넣고, 고치기 여러 개를 한 번에 넣을 때는 `batch/make_ssm_bundle.py`가 만든 묶음(`work/ssm/<이름>/steps.html`)을 쓴다.
 
 ## 배치 작업 한 회차(데이터 클렌징, 2026-11-22부터)
 
@@ -31,7 +31,7 @@ EOF
 
 ## 썸네일 이미지 단계
 
-필요한 것은 macOS(`sips`), `cwebp`(`brew install webp`), Python 3(표준 라이브러리만), supabase CLI 로그인(목록 만들기), 운영 앱 서버 접속 설정(아래 「운영 앱 서버 접속」)과 캠퍼스나 VPN 회선(올리기)이다. 썸네일은 WebP로 만들어 올린다(2026-10-15 결정). 두 스크립트 모두 `--format jpeg`를 주면 10월 10일의 JPEG 규칙으로 돌아간다.
+필요한 것은 macOS(`sips`), `cwebp`(`brew install webp`), Python 3(표준 라이브러리만), supabase CLI 로그인(목록 만들기), 운영 앱 서버 접속 설정(아래 「운영 앱 서버 접속」)이다. 썸네일은 WebP로 만들어 올린다(2026-10-15 결정). 두 스크립트 모두 `--format jpeg`를 주면 10월 10일의 JPEG 규칙으로 돌아간다.
 
 ```bash
 cd woowa-prototype/data-migration
