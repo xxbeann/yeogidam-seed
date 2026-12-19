@@ -8,7 +8,7 @@
   --format webp|jpeg 로 다룰 파일을 고른다. 기본은 webp(.webp, image/webp)이고 jpeg는 .jpg를 image/jpeg로 다룬다.
   WebP와 JPEG는 키의 확장자가 달라서 WebP를 올려도 JPEG를 덮지 않는다.
 
-랩톱에는 AWS 자격이 없어서, 운영 앱 서버의 인스턴스 역할(ec2-project)로 올린다.
+랩톱에는 AWS 자격이 없어서, 운영 앱 서버의 인스턴스 역할(yeogidam-ec2)로 올린다.
 1. 서버에서 S3의 두 폴더(instagram-thumbnails/, place-thumbnails/) 키 목록을 읽는다.
 2. work/thumbs/yeogidam/ 아래에서 --format의 확장자를 가진 파일 중 S3에 이미 있는 키와
    이미 올린 키(work/upload/uploaded_keys.txt)를 뺀다. 운영 Spring이 같은 키로 저장한 이미지를 덮지 않기 위해서다.
@@ -26,7 +26,8 @@ import urllib.request
 ROOT = os.path.dirname(os.path.abspath(__file__))
 THUMBS = os.path.join(ROOT, "work", "thumbs")
 UPLOAD = os.path.join(ROOT, "work", "upload")
-BUCKET = "techcourse-project-2026"
+# 2026-12-19 서버 이전 뒤 새 계정 버킷이다(옛 버킷은 techcourse-project-2026). make_cover_fix.py가 이 줄을 글자로 읽으니 줄 끝에 주석을 붙이지 않는다.
+BUCKET = "yeogidam-thumbnails"
 REGION = "ap-northeast-2"
 PREFIXES = ("yeogidam/prod/instagram-thumbnails/", "yeogidam/prod/place-thumbnails/")   # 운영 프로필 경로(PR #329)
 PUBLIC_BASE_URL = f"https://{BUCKET}.s3.{REGION}.amazonaws.com"
