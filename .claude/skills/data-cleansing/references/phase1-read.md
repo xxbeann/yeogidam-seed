@@ -67,7 +67,7 @@
 | 증상 | 할 일 |
 |---|---|
 | 붙여 넣은 뒤 `sha256sum: WARNING ... FAILED` | 붙여 넣기가 잘렸다. 작업자에게 `rm -rf ~/yeogidam-migration/ex1123*` 뒤 다시 붙여 넣게 한다 |
-| `ERROR 2026`, `Access denied` | `my.cnf` 가 없거나 ec2-user 가 아니다. `sudo su - ec2-user` 와 `cd ~/yeogidam-migration` 을 다시 하게 한다 |
+| `ERROR 2026`, `Access denied` | `my.cnf` 가 없거나 ec2-user 가 아니다. `sudo su - ec2-user` 와 `cd ~/yeogidam-migration` 을 다시 하게 한다. `my.cnf` 가 없으면 `setup.md` 의 `mkcnf.sh` 로 작업자가 만든다 |
 | `pack=gzip` 로 찍힘 | 서버에 xz 가 없다. `decode_read.py` 가 gzip 도 푼다 |
 | 조각 sha 가 계속 다름 | 브라우저 터미널이 긴 줄을 접어 복사했다. 줄을 세 번 눌러 한 줄 전체를 고르게 하거나, 터미널 창을 넓힌다 |
 | `export.err` 에 오류 | 운영 스키마가 바뀌었을 수 있다. 멈추고 오류 첫 줄을 작업자에게 보인다 |
