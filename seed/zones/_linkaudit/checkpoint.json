@@ -1,33 +1,33 @@
 {
- "snapshotUtc": "2026-12-17 14:36:00.600401",
- "lastShareUtc": "2026-12-17 12:55:18.158905",
- "maxMediaPlacesId": 45897,
+ "snapshotUtc": "2026-12-19 04:19:04.631126",
+ "lastShareUtc": "2026-12-19 01:36:05.470580",
+ "maxMediaPlacesId": 46065,
  "placesByProvider": {
-  "KAKAO": 16200,
-  "GOOGLE": 1616
+  "KAKAO": 16309,
+  "GOOGLE": 1620
  },
- "lastExtractedMediaUtc": "2026-12-17 12:55:18.152892",
- "extractedSucceededMedia": 2644,
- "previousMaxMediaPlacesId": 45695,
+ "lastExtractedMediaUtc": "2026-12-19 01:36:05.467539",
+ "extractedSucceededMedia": 2686,
+ "previousMaxMediaPlacesId": 45897,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "정콩 2026-12-17(배치 작업)",
+ "auditedBy": "정콩 2026-12-19(배치 작업)",
  "counts": {
-  "links": 74,
-  "same": 67,
-  "wrong": 7,
-  "same_by_code": 30,
-  "same_by_sonnet": 31,
-  "same_by_opus": 6,
-  "wrong_with_correct": 6,
+  "links": 137,
+  "same": 133,
+  "wrong": 4,
+  "same_by_code": 94,
+  "same_by_sonnet": 15,
+  "same_by_opus": 24,
+  "wrong_with_correct": 4,
   "wrong_already_linked": 0,
   "wrong_google_correct": 0,
   "prev_audit_items": 0,
-  "wrong_no_correct": 1,
+  "wrong_no_correct": 0,
   "wrong_google": 1,
   "overseas_only": 0,
-  "adds": 2,
-  "adds_found": 2,
-  "adds_not_found": 0
+  "adds": 14,
+  "adds_found": 13,
+  "adds_not_found": 1
  },
  "history": [
   {
@@ -1051,6 +1051,38 @@
     "adds": 29,
     "adds_found": 21,
     "adds_not_found": 8
+   }
+  },
+  {
+   "snapshotUtc": "2026-12-17 14:36:00.600401",
+   "lastShareUtc": "2026-12-17 12:55:18.158905",
+   "maxMediaPlacesId": 45897,
+   "placesByProvider": {
+    "KAKAO": 16200,
+    "GOOGLE": 1616
+   },
+   "lastExtractedMediaUtc": "2026-12-17 12:55:18.152892",
+   "extractedSucceededMedia": 2644,
+   "previousMaxMediaPlacesId": 45695,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "정콩 2026-12-17(배치 작업)",
+   "counts": {
+    "links": 74,
+    "same": 67,
+    "wrong": 7,
+    "same_by_code": 30,
+    "same_by_sonnet": 31,
+    "same_by_opus": 6,
+    "wrong_with_correct": 6,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 1,
+    "wrong_google": 1,
+    "overseas_only": 0,
+    "adds": 2,
+    "adds_found": 2,
+    "adds_not_found": 0
    }
   }
  ]

@@ -1,0 +1,1681 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-19T13:42:03+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 42개에 앱이 붙인 장소 연결 137건 감사(2026-12-19 04:19:04 UTC 조회, media_places.id 45898~46065 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "캡션 목록에 없어도 영상에서 들러 자막이나 현판으로 이름을 또렷하게 소개한 곳은 붙인다(군산 글의 동국사와 호남관세박물관). 간판 없이 지나간 골목은 붙이지 않는다.",
+  "이름표로 추천한 말이 온천 마을처럼 넓은 지역 이름이고 카카오에 대표 장소가 없으면 안의 시설을 골라 붙이지 않는다(충주 수안보).",
+  "글쓴이가 오후 휴업 때문에 못 간 가게도 주소와 가격까지 적어 소개했고 영업 중이면 붙인다(군산 아서원)."
+ ],
+ "items": [
+  {
+   "link_id": 46011,
+   "wrong_place_id": 24516,
+   "shortcode": "DhCaes4os4R",
+   "media_id": 19501,
+   "wrong_place_name": "도아하우스",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1915044641",
+    "name": "도야하우스",
+    "address": "강원특별자치도 동해시 발한동 18-9",
+    "road_address": "강원특별자치도 동해시 발한로 223-1",
+    "latitude": 37.54933776582179,
+    "longitude": 129.108474803354,
+    "category": "문화,예술 > 문화시설",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1915044641",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "붙은 장소는 부산 장전동의 빌라다. 묵호 발한동에 차를 내는 티룸 도야하우스(1915044641)가 있고, 여러 블로그가 이곳을 「도아하우스」로도 적으며 화면의 차 세트와도 맞는다. 카카오와 네이버에 묵호의 다른 도아하우스는 없다."
+  },
+  {
+   "link_id": 46037,
+   "wrong_place_id": 24540,
+   "shortcode": "DhEpbZpSO-2",
+   "media_id": 19511,
+   "wrong_place_name": "화성관광열차안내소 연무대매표소",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "10286439",
+    "name": "동장대",
+    "address": "경기 수원시 팔달구 매향동 3-32",
+    "road_address": "경기 수원시 팔달구 창룡대로103번길 20",
+    "latitude": 37.2883933761436,
+    "longitude": 127.022964921822,
+    "category": "여행 > 관광,명소 > 문화유적",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "붙은 장소는 연무대 옆 화성어차 매표소다. 연무대는 수원화성 동장대의 다른 이름이고 카카오에는 「동장대」(창룡대로103번길 20)로 올라 있어, 딸린 시설 대신 본 장소로 바꾼다."
+  },
+  {
+   "link_id": 46046,
+   "wrong_place_id": 24547,
+   "shortcode": "DgcNXeYzbZq",
+   "media_id": 19516,
+   "wrong_place_name": "명동조개구이칼국수",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "240230592",
+    "name": "조개랑칼국수",
+    "address": "경기 시흥시 정왕동 2036-16",
+    "road_address": "경기 시흥시 오이도로 231-1",
+    "latitude": 37.34119074641614,
+    "longitude": 126.68749327223689,
+    "category": "음식점 > 한식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "해물모듬칼국수",
+      "price": 15000
+     },
+     {
+      "name": "가리비백합칼국수",
+      "price": null
+     },
+     {
+      "name": "해물라면",
+      "price": null
+     },
+     {
+      "name": "회덮밥",
+      "price": null
+     },
+     {
+      "name": "쭈꾸미새우파전",
+      "price": null
+     },
+     {
+      "name": "매콤바삭고추튀김",
+      "price": null
+     },
+     {
+      "name": "바삭바삭새우튀김",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/240230592",
+     "menus": "DgcNXeYzbZq"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "붙은 명동조개구이칼국수(오이도로135번길 40)는 이름과 주소가 모두 다른 가게다. 카카오 검색 API 에는 없고 카카오맵 웹에 같은 이름과 같은 주소의 조개랑칼국수(240230592, 정왕동 2036-16, 영업 중 Y)가 한 곳 있으며, 네이버 지역 검색도 오이도로 231-1 1층으로 적는다. 좌표는 카카오맵 웹 상세 값이고, 카카오맵에 메뉴가 없어 캡션의 해물모듬칼국수 1인 15,000원과 영상 입간판의 식사메뉴 이름(가격은 안 적힘)을 썼다."
+  },
+  {
+   "link_id": 46060,
+   "wrong_place_id": 23412,
+   "shortcode": "DhDhT8CgaqX",
+   "media_id": 19529,
+   "wrong_place_name": "부들 파이터",
+   "map_provider": "GOOGLE",
+   "correct": {
+    "kakao_place_id": "1558920991",
+    "name": "부들파이터 창원용호점",
+    "address": "경남 창원시 성산구 용호동 73-20",
+    "road_address": "경남 창원시 성산구 용지로169번길 11-19",
+    "latitude": 35.22972357877779,
+    "longitude": 128.68084283934337,
+    "category": "음식점 > 아시아음식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "그린샐러드",
+      "price": 4500
+     },
+     {
+      "name": "그릴드비프샐러드",
+      "price": 15000
+     },
+     {
+      "name": "그릴드포크샐러드",
+      "price": 11000
+     },
+     {
+      "name": "그릴드치킨스테이크샐러드",
+      "price": 10000
+     },
+     {
+      "name": "그릴드치킨스큐어샐러드",
+      "price": 9500
+     },
+     {
+      "name": "그릴드폭립샐러드",
+      "price": 12000
+     },
+     {
+      "name": "그릴드피쉬샐러드",
+      "price": 10000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1558920991",
+     "menus": "https://place.map.kakao.com/1558920991"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "붙은 Google 장소 「부들 파이터」의 주소 서전로46번길 86 은 첫째 칸 전포본점이고, 전포본점은 46058 로 이미 붙어 있다. 셋째 칸의 옳은 가게는 카카오 검색 API 에는 없고 카카오맵 웹에 같은 이름과 같은 주소의 부들파이터 창원용호점(1558920991, 용호동 73-20, 영업 중 Y)이 있으며, 네이버 지역 검색 주소도 같다. 좌표는 카카오맵 웹 상세 값이다.",
+   "external_place_id": "ChIJE2_8DaPraDURE_6Kw_37QJ8",
+   "country_code": "KR"
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DgpDvA5B-En",
+   "media_id": 19495,
+   "order": 4,
+   "name_in_post": "아서원",
+   "place": {
+    "kakao_place_id": "9260040",
+    "name": "아서원",
+    "address": "전북특별자치도 군산시 경암동 657-7",
+    "road_address": "전북특별자치도 군산시 경암5길 63",
+    "latitude": 35.9782996180804,
+    "longitude": 126.732050052779,
+    "category": "음식점 > 중식 > 중국요리",
+    "telephone": "063-445-7417",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "14:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "14:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "14:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "14:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "14:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "14:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "짬뽕",
+      "price": 5000
+     },
+     {
+      "name": "간짜장",
+      "price": 5000
+     },
+     {
+      "name": "볶음밥",
+      "price": 5000
+     },
+     {
+      "name": "짜장면",
+      "price": 4500
+     },
+     {
+      "name": "짬뽕밥",
+      "price": 5000
+     },
+     {
+      "name": "울면 (2인이상",
+      "price": 5000
+     },
+     {
+      "name": "잡채밥",
+      "price": 6500
+     },
+     {
+      "name": "우동",
+      "price": 5000
+     },
+     {
+      "name": "송이밥 (2인이상)",
+      "price": 6500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/9260040",
+     "menus": "https://place.map.kakao.com/9260040"
+    }
+   },
+   "seen": "캡션 넷째 칸 「아서원 (문을 닫아서 아쉽게 못 갔어요), 전북 군산시 경암5길 63, ₩4,500, 짜장면, 혼밥 가능」, 원본 영상 1:54~2:00 의 가게 문 「아서원, 445-7417」",
+   "reason": "주소와 가격까지 적어 소개한 칸이다. 폐업이 아니라 글쓴이가 오후에 가서 못 먹은 것이다. 문에 「영업시간 안내 10:30~2:00, 오후 영업은 쉽니다, 정기휴무 매주 목요일」이 붙어 있고 자막도 「오늘 오후 영업은 쉬는구나」다. 카카오의 아서원(9260040)은 주소와 전화 끝자리 7417 이 같고 영업 중(Y, 2026-12-15 갱신)이며, 영업시간도 문에 붙은 안내와 같다. 2026년 3월 블로그 후기와 11월 군산 중국집 글에도 나온다."
+  },
+  {
+   "shortcode": "DgpDvA5B-En",
+   "media_id": 19495,
+   "order": 5,
+   "name_in_post": "동국사",
+   "place": {
+    "kakao_place_id": "8273888",
+    "name": "동국사",
+    "address": "전북특별자치도 군산시 금광동 135-1",
+    "road_address": "전북특별자치도 군산시 동국사길 16",
+    "latitude": 35.98276630107591,
+    "longitude": 126.70742960285295,
+    "category": "문화,예술 > 종교 > 불교 > 절,사찰",
+    "telephone": "063-462-5366",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "원본 영상 0:47~0:57(받은 프레임 f24.jpg~f28.jpg), 문기둥 현판 「동국사」와 자막 「동국사」, 이어서 대웅전과 법당 안",
+   "reason": "캡션이 「근대 문화유산 투어까지」라고 적은 코스에서 실제로 들러 10초쯤 보여 준 절이고, 이름이 자막과 현판에 또렷하다. 캡션 맛집 목록에는 없지만 캡션 밖 사진 카드의 장소도 붙인다는 2026-11-11 기준으로 더한다. 카카오 검색 API 에 동국사(8273888) 본 장소가 있고, 관광안내소, 입구, 불상 기록은 딸린 시설이라 고르지 않았다. 카카오맵에 영업시간과 메뉴가 없다."
+  },
+  {
+   "shortcode": "DgpDvA5B-En",
+   "media_id": 19495,
+   "order": 6,
+   "name_in_post": "호남관세박물관(옛 군산세관)",
+   "place": {
+    "kakao_place_id": "1854181370",
+    "name": "관세박물관",
+    "address": "전북특별자치도 군산시 장미동 49-38",
+    "road_address": "전북특별자치도 군산시 해망로 244-7",
+    "latitude": 35.9910524761952,
+    "longitude": 126.711251551127,
+    "category": "문화,예술 > 문화시설 > 박물관",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "17:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "17:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1854181370",
+     "menus": null
+    }
+   },
+   "seen": "원본 영상 1:07~1:11(받은 프레임 f34.jpg~f36.jpg), 붉은 벽돌 건물과 자막 「여기가 호남관세박물관?」, 「그 옛 군산 세관 건물이에요」",
+   "reason": "동국사와 같은 근대 문화유산 코스로 건물 앞까지 가서 이름과 내력을 자막으로 소개했다. 카카오 검색 API 에서 「호남관세박물관」으로 나오는 곳은 관세박물관(1854181370, 해망로 244-7) 한 곳이고, 네이버의 호남관세박물관 주소와 같다. 같은 건물의 옛군산세관(8236329, 유적지)도 카카오에 따로 있지만 자막이 부른 이름과 겹치는 박물관을 골랐다."
+  },
+  {
+   "shortcode": "DhCaes4os4R",
+   "media_id": 19501,
+   "order": 2,
+   "name_in_post": "북경탕수육",
+   "place": {
+    "kakao_place_id": "20296394",
+    "name": "북경탕수육 공주점",
+    "address": "충남 공주시 중동 70-1",
+    "road_address": "충남 공주시 중동1길 5-18",
+    "latitude": 36.4551029604197,
+    "longitude": 127.124940295317,
+    "category": "음식점 > 중식 > 중국요리",
+    "telephone": "041-857-9991",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "김치 치즈 탕수육 (싱글)",
+      "price": 16000
+     },
+     {
+      "name": "치즈 탕수육 (싱글)",
+      "price": 15000
+     },
+     {
+      "name": "치즈 탕수육 (미니)",
+      "price": 18000
+     },
+     {
+      "name": "치즈 탕수육 (소)",
+      "price": 22000
+     },
+     {
+      "name": "치즈 탕수육 (중)",
+      "price": 25000
+     },
+     {
+      "name": "치즈 탕수육 (대)",
+      "price": 29000
+     },
+     {
+      "name": "치즈 탕수육 (특대)",
+      "price": 33000
+     },
+     {
+      "name": "김치 치즈 탕수육 (미니)",
+      "price": 19000
+     },
+     {
+      "name": "김치 치즈 탕수육 (소)",
+      "price": 23000
+     },
+     {
+      "name": "김치 치즈 탕수육 (중)",
+      "price": 26000
+     },
+     {
+      "name": "김치 치즈 탕수육 (대)",
+      "price": 30000
+     },
+     {
+      "name": "김치 치즈 탕수육 (특대)",
+      "price": 34000
+     },
+     {
+      "name": "고구마 치즈 탕수육 (싱글)",
+      "price": 16000
+     },
+     {
+      "name": "고구마 치즈 탕수육 (미니)",
+      "price": 19000
+     },
+     {
+      "name": "고구마 치즈 탕수육 (소)",
+      "price": 23000
+     },
+     {
+      "name": "고구마 치즈 탕수육 (중)",
+      "price": 26000
+     },
+     {
+      "name": "고구마 치즈 탕수육 (대)",
+      "price": 30000
+     },
+     {
+      "name": "고구마 치즈 탕수육 (특대)",
+      "price": 34000
+     },
+     {
+      "name": "고구마 김치 치즈 탕수육 (싱글)",
+      "price": 17000
+     },
+     {
+      "name": "고구마 김치 치즈 탕수육 (미니)",
+      "price": 20000
+     },
+     {
+      "name": "고구마 김치 치즈 탕수육 (소)",
+      "price": 24000
+     },
+     {
+      "name": "고구마 김치 치즈 탕수육 (중)",
+      "price": 27000
+     },
+     {
+      "name": "고구마 김치 치즈 탕수육 (대)",
+      "price": 31000
+     },
+     {
+      "name": "고구마 김치 치즈 탕수육 (특대)",
+      "price": 35000
+     },
+     {
+      "name": "양념 탕수육 (소)",
+      "price": 19000
+     },
+     {
+      "name": "양념 탕수육 (중)",
+      "price": 22000
+     },
+     {
+      "name": "양념 탕수육 (대)",
+      "price": 25000
+     },
+     {
+      "name": "양념 탕수육 (특대)",
+      "price": 28000
+     },
+     {
+      "name": "김치 양념 탕수육 (소)",
+      "price": 20000
+     },
+     {
+      "name": "김치 양념 탕수육 (중)",
+      "price": 23000
+     },
+     {
+      "name": "김치 양념 탕수육 (대)",
+      "price": 26000
+     },
+     {
+      "name": "김치 양념 탕수육 (특대)",
+      "price": 29000
+     },
+     {
+      "name": "고구마 김치 양념 탕수육 (소)",
+      "price": 21000
+     },
+     {
+      "name": "고구마 김치 양념 탕수육 (중)",
+      "price": 24000
+     },
+     {
+      "name": "고구마 김치 양념 탕수육 (대)",
+      "price": 27000
+     },
+     {
+      "name": "고구마 김치 양념 탕수육 (특대)",
+      "price": 30000
+     }
+    ],
+    "evidence": {
+     "opening_hours": null,
+     "menus": "https://place.map.kakao.com/20296394"
+    }
+   },
+   "seen": "영상 13초쯤 이름표 「5위 충남 공주: 부자떡집, 북경탕수육, 국립공주박물관 추천」",
+   "reason": "이름표로 추천한 가게이고 공주에는 북경탕수육 공주점(중동1길 5-18) 하나다. 카카오맵의 이번 주 일정은 12월에만 월화수목을 쉬는 임시 단축영업(블로그 2026-11-30, 12-18)이라 영업시간은 비우고 메뉴만 적었다."
+  },
+  {
+   "shortcode": "DhCaes4os4R",
+   "media_id": 19501,
+   "order": 3,
+   "name_in_post": "국립공주박물관",
+   "place": {
+    "kakao_place_id": "9666851",
+    "name": "국립공주박물관",
+    "address": "충남 공주시 웅진동 360",
+    "road_address": "충남 공주시 관광단지길 34",
+    "latitude": 36.4655008430605,
+    "longitude": 127.111970382242,
+    "category": "문화,예술 > 문화시설 > 박물관",
+    "telephone": "041-850-6300",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/9666851",
+     "menus": null
+    }
+   },
+   "seen": "영상 13초쯤 이름표 「5위 충남 공주: 부자떡집, 북경탕수육, 국립공주박물관 추천」",
+   "reason": "이름표로 추천한 장소이고 카카오의 국립공주박물관 본관과 같다."
+  },
+  {
+   "shortcode": "DhCaes4os4R",
+   "media_id": 19501,
+   "order": 4,
+   "name_in_post": "석종사",
+   "place": {
+    "kakao_place_id": "9108220",
+    "name": "석종사",
+    "address": "충북 충주시 직동 149",
+    "road_address": "충북 충주시 직동길 271-56",
+    "latitude": 36.9485333100984,
+    "longitude": 127.969364177494,
+    "category": "문화,예술 > 종교 > 불교 > 절,사찰",
+    "telephone": "043-854-4505",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "영상 22초쯤 이름표 「4위 충북 충주: 석종사, 수안보, 대성야채만두 추천」과 일주문, 대웅전 화면(20초)",
+   "reason": "이름표로 추천한 절이고 카카오 충주 직동 석종사와 같다."
+  },
+  {
+   "shortcode": "DhCaes4os4R",
+   "media_id": 19501,
+   "order": 5,
+   "name_in_post": "수안보",
+   "place": null,
+   "seen": "영상 22초쯤 이름표 「4위 충북 충주: 석종사, 수안보, 대성야채만두 추천」과 건물 간판 「왕의 온천 수안보」, 온천탕 화면",
+   "reason": "수안보는 온천 마을 전체의 이름이라 카카오에 대표 장소가 없고, 수안보온천랜드와 상록호텔 온천사우나처럼 온천 시설이 여럿인데 어느 탕인지 적지 않았다. 간판 「왕의 온천 수안보」가 걸린 건물은 블로그로 보면 옛 수안보하이스파(온천역사홍보관) 건물인 듯한데, 하이스파는 2022년에 문을 닫았고 카카오에도 없다. 추측으로 고르지 않는다."
+  },
+  {
+   "shortcode": "DhCaes4os4R",
+   "media_id": 19501,
+   "order": 9,
+   "name_in_post": "춘포역",
+   "place": {
+    "kakao_place_id": "8548894",
+    "name": "춘포역 (폐역)",
+    "address": "전북특별자치도 익산시 춘포면 덕실리 481-3",
+    "road_address": "전북특별자치도 익산시 춘포면 춘포1길 17-1",
+    "latitude": 35.90379376469476,
+    "longitude": 127.00481760494489,
+    "category": "교통,수송 > 기차,철도 > 기차역 > 폐역",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "영상 33초쯤 이름표 「3위 전북 익산: 부광양념족발구이, 미륵사지, 춘포역 추천」과 역 간판 「춘포」 화면(29초)",
+   "reason": "이름표로 추천한 옛 역이고 카카오에는 「춘포역 (폐역)」으로 올라 있다. 기차만 서지 않을 뿐 둘러보는 장소라 폐업으로 보지 않는다."
+  },
+  {
+   "shortcode": "DhCaes4os4R",
+   "media_id": 19501,
+   "order": 10,
+   "name_in_post": "바람의언덕",
+   "place": {
+    "kakao_place_id": "177566694",
+    "name": "바람의언덕",
+    "address": "강원특별자치도 동해시 묵호진동 2-297",
+    "road_address": null,
+    "latitude": 37.55260835619096,
+    "longitude": 129.11800361518857,
+    "category": "여행 > 관광,명소 > 전망대",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "영상 44초쯤 이름표 「2위 강원 묵호: 바람의언덕, 미유키말차, 도아하우스 추천」과 언덕에서 내려다본 묵호항 화면(37초)",
+   "reason": "이름표로 추천한 전망 언덕이다. 같은 이름의 펜션과 와인바(바람의언덕 동해타파스)가 있지만 자막이 「해안 전망대부터 언덕 마을」이라 전망대(묵호진동 2-297)를 골랐다."
+  },
+  {
+   "shortcode": "DhCaes4os4R",
+   "media_id": 19501,
+   "order": 11,
+   "name_in_post": "미유키말차",
+   "place": {
+    "kakao_place_id": "1574489598",
+    "name": "미유키 말차",
+    "address": "강원특별자치도 동해시 묵호진동 2-442",
+    "road_address": "강원특별자치도 동해시 일출로 185-1",
+    "latitude": 37.5588346555259,
+    "longitude": 129.12017716871,
+    "category": "음식점 > 카페",
+    "telephone": "070-8824-1952",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "미유키 라떼(HOT ICE)",
+      "price": 6500
+     },
+     {
+      "name": "미유키 슈크림라떼(ICE)",
+      "price": 7000
+     },
+     {
+      "name": "미유키 약쑥라떼(HOT ICE)",
+      "price": 6500
+     },
+     {
+      "name": "미유키 아이스크림(ICE)",
+      "price": 7000
+     },
+     {
+      "name": "미유키 빙수(ICE)",
+      "price": 16000
+     },
+     {
+      "name": "미유키 퓨레워터(HOT ICE)",
+      "price": 5000
+     },
+     {
+      "name": "미유키 딸기라떼(ICE)",
+      "price": 7000
+     },
+     {
+      "name": "미유키 아인슈패너(ICE)",
+      "price": 7000
+     },
+     {
+      "name": "미유키 파르페(ICE)",
+      "price": 14000
+     },
+     {
+      "name": "미유키 자바칩쉐이크(ICE)",
+      "price": 7000
+     },
+     {
+      "name": "아메리카노(HOT ICE)",
+      "price": 5000
+     },
+     {
+      "name": "카페라떼(HOT ICE)",
+      "price": 5500
+     },
+     {
+      "name": "바닐라빈라떼(HOT ICE)",
+      "price": 6000
+     },
+     {
+      "name": "얼그레이 밀크티(HOT ICE)",
+      "price": 5000
+     },
+     {
+      "name": "살구 밀크티(HOT ICE)",
+      "price": 5000
+     },
+     {
+      "name": "미유키 팬케이크",
+      "price": 12000
+     },
+     {
+      "name": "미유키 케이크",
+      "price": 9000
+     },
+     {
+      "name": "미유키 당고",
+      "price": 6000
+     },
+     {
+      "name": "미유키 티라미슈",
+      "price": 9000
+     },
+     {
+      "name": "옥수수 스퀘어",
+      "price": 8000
+     },
+     {
+      "name": "말렌카 호두케이크",
+      "price": 8000
+     },
+     {
+      "name": "가라아게",
+      "price": 8000
+     },
+     {
+      "name": "후렌치후라이",
+      "price": 6000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1574489598",
+     "menus": "https://place.map.kakao.com/1574489598"
+    }
+   },
+   "seen": "영상 44초쯤 이름표 「2위 강원 묵호: 바람의언덕, 미유키말차, 도아하우스 추천」",
+   "reason": "이름표로 추천한 카페이고 묵호진동의 미유키 말차(일출로 185-1)와 같다. 발한동의 「작은미유키말차」는 이름이 달라 고르지 않았다."
+  },
+  {
+   "shortcode": "DhCaes4os4R",
+   "media_id": 19501,
+   "order": 13,
+   "name_in_post": "문경새재",
+   "place": {
+    "kakao_place_id": "11373883",
+    "name": "문경새재도립공원",
+    "address": "경북 문경시 문경읍 상초리 288-1",
+    "road_address": "경북 문경시 문경읍 새재로 932",
+    "latitude": 36.7619075850083,
+    "longitude": 128.07668565475,
+    "category": "여행 > 관광,명소 > 도립공원",
+    "telephone": "0507-1321-0709",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/11373883",
+     "menus": null
+    }
+   },
+   "seen": "영상 55초쯤 이름표 「1위 경북 문경: 문경새재, 로얄제과점, 미성돈까스 추천」과 옛길 화면(51초)",
+   "reason": "이름표로 추천한 장소이고 카카오의 문경새재도립공원과 같다."
+  },
+  {
+   "shortcode": "DhCaes4os4R",
+   "media_id": 19501,
+   "order": 14,
+   "name_in_post": "로얄제과점",
+   "place": {
+    "kakao_place_id": "21273400",
+    "name": "로얄제과점",
+    "address": "경북 문경시 산북면 대상리 64-2",
+    "road_address": "경북 문경시 산북면 금천로 573",
+    "latitude": 36.6552968373055,
+    "longitude": 128.25851505,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": "054-553-7278",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "영상 55초쯤 이름표 「1위 경북 문경: 문경새재, 로얄제과점, 미성돈까스 추천」",
+   "reason": "이름표로 추천한 가게이고 문경 산북면 로얄제과점 하나뿐이다. 영상에 간판이 나온 뉴욕제과와는 다른 가게다."
+  },
+  {
+   "shortcode": "DhCaes4os4R",
+   "media_id": 19501,
+   "order": 15,
+   "name_in_post": "미성돈까스",
+   "place": {
+    "kakao_place_id": "15869691",
+    "name": "미성레스토랑",
+    "address": "경북 문경시 점촌동 247-1",
+    "road_address": "경북 문경시 점촌5길 6",
+    "latitude": 36.5965273605616,
+    "longitude": 128.199579638634,
+    "category": "음식점 > 양식",
+    "telephone": "054-555-3259",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "망고돈가스",
+      "price": 14500
+     },
+     {
+      "name": "망치",
+      "price": 14000
+     },
+     {
+      "name": "돈가스",
+      "price": 11000
+     },
+     {
+      "name": "돈고돈가스",
+      "price": 11500
+     },
+     {
+      "name": "생선가스",
+      "price": 10000
+     },
+     {
+      "name": "미성특별정식",
+      "price": 16000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/15869691",
+     "menus": "https://place.map.kakao.com/15869691"
+    }
+   },
+   "seen": "영상 55초쯤 이름표 「1위 경북 문경: 문경새재, 로얄제과점, 미성돈까스 추천」",
+   "reason": "카카오와 네이버 모두 「미성돈까스 문경」으로 찾으면 점촌동 247-1 의 미성레스토랑 하나만 나오고, 간판에 「수제 돈까스 전문점 미성」이라 적힌 돈가스 가게다."
+  },
+  {
+   "shortcode": "DhEpbZpSO-2",
+   "media_id": 19511,
+   "order": 4,
+   "name_in_post": "셀렉트샵 탭",
+   "place": {
+    "kakao_place_id": "667365083",
+    "name": "탭",
+    "address": "경기 수원시 팔달구 신풍동 52",
+    "road_address": "경기 수원시 팔달구 화서문로42번길 1",
+    "latitude": 37.28516739740071,
+    "longitude": 127.01274270968591,
+    "category": "가정,생활 > 패션 > 패션잡화점",
+    "telephone": "070-4064-4507",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/667365083",
+     "menus": null
+    }
+   },
+   "seen": "캡션 「행리단길 소품샵 (셀렉트샵 탭, 시레나, 샵 피스타치오)」과 영상 57초쯤 자막 「1위 〈셀렉트샵 탭〉」, 간판 「GIFT SELECT SHOP / TAB」",
+   "reason": "캡션과 영상이 소개한 소품샵이다. 행궁동의 탭은 두 곳인데 간판 「GIFT SELECT SHOP / TAB」과 반지, 열쇠고리 진열은 네이버의 「기프트 셀렉샵 탭 1호점」(화서문로42번길 1)과 같고, 2호점(신풍로 38)은 구제 옷 가게라 1호점인 카카오 「탭」을 골랐다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DgpDvA5B-En",
+   "media_id": 19495,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "평화족발",
+     "link_id": 46001,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "일신옥 군산",
+     "link_id": 46002,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "이성당",
+     "link_id": 46003,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "아서원",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "9260040"
+    },
+    {
+     "position": 5,
+     "name": "동국사",
+     "link_id": null,
+     "note": "캡션 목록에 없고 영상에만 나온 칸",
+     "add_kakao_id": "8273888"
+    },
+    {
+     "position": 6,
+     "name": "호남관세박물관(옛 군산세관)",
+     "link_id": null,
+     "note": "캡션 목록에 없고 영상에만 나온 칸",
+     "add_kakao_id": "1854181370"
+    }
+   ]
+  },
+  {
+   "shortcode": "DhCaes4os4R",
+   "media_id": 19501,
+   "list_total": 16,
+   "list": [
+    {
+     "position": 1,
+     "name": "부자떡집",
+     "link_id": 46007,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "북경탕수육",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "20296394"
+    },
+    {
+     "position": 3,
+     "name": "국립공주박물관",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "9666851"
+    },
+    {
+     "position": 4,
+     "name": "석종사",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "9108220"
+    },
+    {
+     "position": 6,
+     "name": "대성야채만두",
+     "link_id": 46008,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "부광양념족발구이",
+     "link_id": 46009,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "미륵사지",
+     "link_id": 46010,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "춘포역",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "8548894"
+    },
+    {
+     "position": 10,
+     "name": "바람의언덕",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "177566694"
+    },
+    {
+     "position": 11,
+     "name": "미유키말차",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "1574489598"
+    },
+    {
+     "position": 12,
+     "name": "도아하우스",
+     "link_id": 46011,
+     "add_kakao_id": null,
+     "note": "부산 빌라에서 동해 도야하우스(1915044641)로 바꿈"
+    },
+    {
+     "position": 13,
+     "name": "문경새재",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "11373883"
+    },
+    {
+     "position": 14,
+     "name": "로얄제과점",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "21273400"
+    },
+    {
+     "position": 15,
+     "name": "미성돈까스",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "15869691"
+    },
+    {
+     "position": 16,
+     "name": "산북손짜장",
+     "link_id": 46012,
+     "add_kakao_id": null,
+     "note": "이름표가 아니라 간판으로 나옴"
+    },
+    {
+     "position": 17,
+     "name": "뉴욕제과",
+     "link_id": 46013,
+     "add_kakao_id": null,
+     "note": "이름표가 아니라 간판으로 나옴"
+    }
+   ]
+  },
+  {
+   "shortcode": "DhEpbZpSO-2",
+   "media_id": 19511,
+   "list_total": 8,
+   "list": [
+    {
+     "position": 1,
+     "name": "낙원메밀",
+     "link_id": 46035,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "시인과 농부",
+     "link_id": 46036,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "수원화성 연무대",
+     "link_id": 46037,
+     "add_kakao_id": null,
+     "note": "매표소에서 동장대(10286439)로 바꿈"
+    },
+    {
+     "position": 4,
+     "name": "셀렉트샵 탭",
+     "link_id": null,
+     "note": null,
+     "add_kakao_id": "667365083"
+    },
+    {
+     "position": 5,
+     "name": "시레나",
+     "link_id": 46038,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "샵 피스타치오",
+     "link_id": 46039,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "대길 소금구이",
+     "link_id": 46040,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "방화수류정",
+     "link_id": 46041,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}
