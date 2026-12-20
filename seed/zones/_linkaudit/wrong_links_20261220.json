@@ -1,0 +1,303 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-20T13:43:33+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 48개에 앱이 붙인 장소 연결 53건 감사(2026-12-20 04:26:19 UTC 조회, media_places.id 46066~46405 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "드라이브 코스 칸에 길 이름만 겹치는 가게가 붙었으면 코스를 대표하는 카카오 장소(드라이브코스나 호수)로 바꾸고, 도착점으로만 적은 주차장의 시설은 따로 붙이지 않는다(가평 청평호반로 칸을 청평호로).",
+  "정해진 자리가 없는 노점 카트를 소개한 글은 게시물이 함께 소개한 상설 시장이 붙어 있으면 맞음으로 둔다(경동시장 떡볶이카트)."
+ ],
+ "items": [
+  {
+   "link_id": 46385,
+   "wrong_place_id": 24859,
+   "shortcode": "DhFYfdfhjKh",
+   "media_id": 19572,
+   "wrong_place_name": "고렴산수변공원 주차장",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "주차 안내에만 나온 주차장이라 소개한 장소가 아니다(2026-11-25 불암산 공영주차장 기준). 소개한 칸은 출렁다리 하나이고 이미 붙어 있어(46384) 주차장 연결만 뺀다."
+  },
+  {
+   "link_id": 46386,
+   "wrong_place_id": 24860,
+   "shortcode": "DhFJCDAvMxy",
+   "media_id": 19574,
+   "wrong_place_name": "은혜세꼬시",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "19376180",
+    "name": "경기도은혜횟집",
+    "address": "강원특별자치도 속초시 중앙동 471-4",
+    "road_address": "강원특별자치도 속초시 중앙로147번길 16",
+    "latitude": 38.20434594265768,
+    "longitude": 128.59014327513026,
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "모둠회",
+      "price": null
+     },
+     {
+      "name": "오징어순대",
+      "price": null
+     },
+     {
+      "name": "세꼬시",
+      "price": null
+     },
+     {
+      "name": "해산물",
+      "price": null
+     },
+     {
+      "name": "활우럭",
+      "price": null
+     },
+     {
+      "name": "회덮밥",
+      "price": null
+     },
+     {
+      "name": "매운탕",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/19376180",
+     "menus": "https://place.map.kakao.com/19376180"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "붙은 은혜세꼬시는 경기 안양 가게다. 카카오 검색 API 에는 없지만 카카오맵 웹에 속초관광수산시장 지하 1층 100호, 105호, 127호의 경기도은혜횟집(19376180, 영업 중)이 있고, 영상의 105호 표지와 네이버 주소 105호, 메뉴의 오징어순대가 맞는다."
+  },
+  {
+   "link_id": 46388,
+   "wrong_place_id": 24862,
+   "shortcode": "DhHV00TBHKc",
+   "media_id": 19576,
+   "wrong_place_name": "가평빠지 리버포인트수상레저",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "8594378",
+    "name": "청평호",
+    "address": "경기 가평군 설악면 회곡리 산 116",
+    "road_address": null,
+    "latitude": 37.711677430073834,
+    "longitude": 127.44737167999536,
+    "category": "여행 > 관광,명소 > 호수",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "00:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/8594378",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "붙은 곳은 호반로 474 의 수상레저 업체로 길 이름만 겹친다. 카카오에 이 구간의 드라이브코스 기록은 없고(환상의드라이브코스 25977471 은 쁘띠프랑스를 지난 복장리, 청평호반길&북한강변길 718873949 는 춘천 남산면이라 구간 밖), 카드가 「청평호 물빛길」로 적은 호수인 청평호(8594378)가 있어 청평호로 바꾼다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DhHV00TBHKc",
+   "media_id": 19576,
+   "order": 4,
+   "name_in_post": "임진각 평화누리",
+   "place": {
+    "kakao_place_id": "27179264",
+    "name": "임진각 평화누리공원",
+    "address": "경기 파주시 문산읍 마정리 1175-1",
+    "road_address": "경기 파주시 문산읍 임진각로 148-40",
+    "latitude": 37.89227562736691,
+    "longitude": 126.74392019339928,
+    "category": "여행 > 관광,명소 > 유원지",
+    "telephone": "031-956-8300",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "캡션 03 「경기 파주 마장호수, 임진각 평화누리」, f07.jpg 의 「마장호수 출렁다리에서 평화누리 노을까지」, f10.jpg 의 「출렁다리 호수 + 평화누리 노을」",
+   "reason": "3번 칸 제목이 마장호수와 평화누리 두 곳을 함께 적고 노을을 보는 목적지로 소개해서, 한 칸이 두 곳을 가리키면 모두 붙이는 기준(2026-11-11)대로 마장호수 뒤에 더한다. 카카오 검색 API 의 「임진각 평화누리」 가운데 공원 자체 기록이다. 카카오맵에 영업시간과 메뉴가 없어 null 이다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DhHV00TBHKc",
+   "media_id": 19576,
+   "list_total": 4,
+   "list": [
+    {
+     "position": 1,
+     "name": "가평 청평호반로",
+     "link_id": 46388,
+     "add_kakao_id": null,
+     "note": "청평호(8594378)로 바꾼다. 쁘띠프랑스(7920064)는 주차장이 코스의 도착점으로만 적혀 더하지 않았다."
+    },
+    {
+     "position": 2,
+     "name": "양평 북한강로 강변길",
+     "link_id": 46389,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "파주 마장호수",
+     "link_id": 46390,
+     "add_kakao_id": null,
+     "note": "게시물의 3번 칸"
+    },
+    {
+     "position": 4,
+     "name": "임진각 평화누리",
+     "link_id": null,
+     "note": "게시물의 3번 칸에 마장호수와 함께 적힌 두 번째 장소",
+     "add_kakao_id": "27179264"
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}

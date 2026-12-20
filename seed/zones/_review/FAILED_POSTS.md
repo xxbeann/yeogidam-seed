@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (161개)
+# 운영 RDS 에 실패로 남은 게시물 (164개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -9,7 +9,7 @@
 | 분류 | 게시물 |
 |---|---|
 | 장소가 없는 글(뉴스, 정보, 일상) | 57 |
-| 장소 이름을 적지 않음 | 46 |
+| 장소 이름을 적지 않음 | 49 |
 | 상품 소개 | 19 |
 | 카카오에 없음 | 11 |
 | 폐업 | 11 |
@@ -25,7 +25,10 @@
 
 | media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |
 |---|---|---|---|---|---|
-| 19527 | [Dg6dkIog4MZ](https://www.instagram.com/p/Dg6dkIog4MZ/) | PLACE_NOT_EXTRACTED | 상품 소개 | 육회와 육사시미 택배 상품 소개이고 찾아갈 장소가 없는 글이라서 뽑지 않음(캡션 「🛒 네이버 스마트스토어 '오늘 고른 소'」, 영상은 포장과 손질 장면뿐) | _rdsfailed 12-19 |
+| 19573 | [DhB5P-rRIGK](https://www.instagram.com/p/DhB5P-rRIGK/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 독채 풀빌라 소개이고 숙소 이름을 적지 않음(캡션 「🌿숙소 정보는 아무댓글 남겨주세요🥰」로 댓글 뒤 DM 으로만 알려 줌, 영상에도 이름이 없음)이라서 뽑지 않음 | _rdsfailed 12-20 |
+| 19557 | [DhF9m7aSxmH](https://www.instagram.com/p/DhF9m7aSxmH/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 데이트 공간 영상이고 장소 이름을 적지 않음(캡션 「낭만수집 많이 해놨으니 다퍼가세요🤍」, 화면 글자 「실패 없는 공간 지도예요」뿐이고 이름표나 간판이 없음)이라서 뽑지 않음 | _rdsfailed 12-20 |
+| 19552 | [DhC-767RbBa](https://www.instagram.com/p/DhC-767RbBa/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 노천온천 소개이고 온천 이름을 적지 않음(캡션 「📩 온천위치와 이용정보가 궁금하시면」, 「아무 댓글이나 남겨주세요.」로 댓글 뒤 DM 으로만 알려 줌, 영상에도 이름이나 간판이 없음)이라서 뽑지 않음 | _rdsfailed 12-20 |
+| 19527 | [Dg6dkIog4MZ](https://www.instagram.com/p/Dg6dkIog4MZ/) | PLACE_NOT_EXTRACTED | 상품 소개 | 육회와 육사시미 택배 상품 소개이고 찾아갈 장소가 없는 글이라서 뽑지 않음(캡션 「🛒 네이버 스마트스토어 '오늘 고른 소'」, 영상은 포장과 손질 장면뿐) | _rdsfailed 12-20 |
 | 19525 | [DgMPBjQvAvd](https://www.instagram.com/p/DgMPBjQvAvd/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 5천원 밥집 먹방 소개이고 가게 이름을 적지 않음(캡션 「🍚풀영상은 유튜브 리얼소꿉유리에서 만나요~」, 영상 프레임 45장에도 가게 이름이나 간판이 없음)이라서 뽑지 않음 | _rdsfailed 12-19 |
 | 19521 | [DhE8DgZyueE](https://www.instagram.com/p/DhE8DgZyueE/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 잠실 석촌역 이자카야 소개이고 가게 이름을 적지 않음(캡션 「📍가게 이름 및 위치는 고정 댓글 봐주세요~」, 영상 프레임 20장에도 가게 이름이나 간판이 없음)이라서 뽑지 않음 | _rdsfailed 12-19 |
 | 19446 | [Dg7gW-RxU-a](https://www.instagram.com/p/Dg7gW-RxU-a/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 바디빌딩 스쿼트 훈련 영상이고 소개한 장소가 없어서 뽑지 않음(캡션은 「챕터1」, 「중량 두려움 깡다구키우기」이고, 표지와 프레임 25장에는 헬스장 안에서 무릎 보호대를 차고 스쿼트를 하는 장면만 나오며 간판, 이름, 자막이 없음) | _rdsfailed 12-17 |
@@ -189,7 +192,7 @@
 
 ## 새로 생긴 실패만 보기
 
-2026-12-19 01:36:05.470580 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
+2026-12-20 03:15:02.599532 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
 줄이 나오면 먼저 위 표에 있는 게시물인지 본다. 이미 본 실패 게시물을 다른 회원이 다시 공유한 경우에도 나오기 때문이다. 새 게시물을 보고 나면 `zones/_review/failed_posts_checked.json` 의 checked_until 을 결과에서 가장 늦은 공유 시각으로 바꾸고 문서를 다시 만든다.
 
 ```sql
@@ -199,7 +202,7 @@ FROM media m
 JOIN shared_media sm ON sm.media_id = m.id
 WHERE m.extraction_status = 'FAILED'
 GROUP BY m.id
-HAVING MAX(sm.created_at) > '2026-12-19 01:36:05.470580'
+HAVING MAX(sm.created_at) > '2026-12-20 03:15:02.599532'
 ORDER BY last_shared_at DESC;
 ```
 

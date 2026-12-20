@@ -1,33 +1,33 @@
 {
- "snapshotUtc": "2026-12-19 04:19:04.631126",
- "lastShareUtc": "2026-12-19 01:36:05.470580",
- "maxMediaPlacesId": 46065,
+ "snapshotUtc": "2026-12-20 04:26:19.099332",
+ "lastShareUtc": "2026-12-20 03:15:02.599532",
+ "maxMediaPlacesId": 46405,
  "placesByProvider": {
-  "KAKAO": 16309,
-  "GOOGLE": 1620
+  "KAKAO": 16520,
+  "GOOGLE": 1625
  },
- "lastExtractedMediaUtc": "2026-12-19 01:36:05.467539",
- "extractedSucceededMedia": 2686,
- "previousMaxMediaPlacesId": 45897,
+ "lastExtractedMediaUtc": "2026-12-20 03:15:02.597776",
+ "extractedSucceededMedia": 2734,
+ "previousMaxMediaPlacesId": 46065,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "정콩 2026-12-19(배치 작업)",
+ "auditedBy": "정콩 2026-12-20(배치 작업)",
  "counts": {
-  "links": 137,
-  "same": 133,
-  "wrong": 4,
-  "same_by_code": 94,
-  "same_by_sonnet": 15,
-  "same_by_opus": 24,
-  "wrong_with_correct": 4,
+  "links": 53,
+  "same": 50,
+  "wrong": 3,
+  "same_by_code": 29,
+  "same_by_sonnet": 12,
+  "same_by_opus": 9,
+  "wrong_with_correct": 2,
   "wrong_already_linked": 0,
   "wrong_google_correct": 0,
   "prev_audit_items": 0,
-  "wrong_no_correct": 0,
-  "wrong_google": 1,
+  "wrong_no_correct": 1,
+  "wrong_google": 0,
   "overseas_only": 0,
-  "adds": 14,
-  "adds_found": 13,
-  "adds_not_found": 1
+  "adds": 1,
+  "adds_found": 1,
+  "adds_not_found": 0
  },
  "history": [
   {
@@ -1083,6 +1083,38 @@
     "adds": 2,
     "adds_found": 2,
     "adds_not_found": 0
+   }
+  },
+  {
+   "snapshotUtc": "2026-12-19 04:19:04.631126",
+   "lastShareUtc": "2026-12-19 01:36:05.470580",
+   "maxMediaPlacesId": 46065,
+   "placesByProvider": {
+    "KAKAO": 16309,
+    "GOOGLE": 1620
+   },
+   "lastExtractedMediaUtc": "2026-12-19 01:36:05.467539",
+   "extractedSucceededMedia": 2686,
+   "previousMaxMediaPlacesId": 45897,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "정콩 2026-12-19(배치 작업)",
+   "counts": {
+    "links": 137,
+    "same": 133,
+    "wrong": 4,
+    "same_by_code": 94,
+    "same_by_sonnet": 15,
+    "same_by_opus": 24,
+    "wrong_with_correct": 4,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 0,
+    "wrong_google": 1,
+    "overseas_only": 0,
+    "adds": 14,
+    "adds_found": 13,
+    "adds_not_found": 1
    }
   }
  ]
