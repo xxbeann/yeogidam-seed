@@ -2198,3 +2198,7 @@ data-migration 이 seed 3f6b02f 의 12-20 회차를 batch 99 로 넣었다(덤�
 | DhMJG-ckz2n | 19605 | PLACE_NOT_EXTRACTED | 실패 | 일상을 그린 네 칸 만화이고 그림 2장과 캡션에 장소 이름이 없음 |
 
 - FAILED_POSTS 는 165개이고 새 기준 시각은 2026-12-21 15:31:38.314373 UTC 다.
+
+### 운영 반영 (12-22 회차)
+
+붙일 장소가 없어 이 회차의 batch 는 없다. 같은 날 relink_linkaudit_20261222 와 batch 101 을 넣은 뒤 운영 실패 게시물은 165개, 실패 공유는 236건이다. FAILED_POSTS 165개와 같고, 새 기준 시각 뒤 실패와 batch 10 경우는 0 이었다.
