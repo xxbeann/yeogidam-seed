@@ -2202,3 +2202,9 @@ data-migration 이 seed 3f6b02f 의 12-20 회차를 batch 99 로 넣었다(덤�
 ### 운영 반영 (12-22 회차)
 
 붙일 장소가 없어 이 회차의 batch 는 없다. 같은 날 relink_linkaudit_20261222 와 batch 101 을 넣은 뒤 운영 실패 게시물은 165개, 실패 공유는 236건이다. FAILED_POSTS 165개와 같고, 새 기준 시각 뒤 실패와 batch 10 경우는 0 이었다.
+
+## 2026-12-23 회차
+
+러키가 맡은 12-23 배치 작업이다. 2026-12-23 05:00 UTC 에 운영을 읽었고, 기준 시각(2026-12-21 15:31:38.314373 UTC) 뒤에 새로 실패한 게시물과 새 제보가 없었다. 넣을 batch 는 없다.
+
+- FAILED_POSTS 는 165개 그대로이고 새 기준 시각은 2026-12-22 13:48:14.628733 UTC 다. 새 실패가 없으면 `rds_round.py failed` 가 멈추므로 `failed_posts_checked.json` 을 직접 고치고 `scripts/failed_posts.py` 를 돌렸다.

@@ -1,0 +1,1083 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-23T14:16:30+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 15개에 앱이 붙인 장소 연결 60건 감사(2026-12-23 05:00:49 UTC 조회, media_places.id 46690~46812 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "애매한 연결과 칸은 추측해 바꾸거나 붙이지 않고 러키에게 묻는다(2026-12-23 예약 실행 기준). 46759 대박횟집은 ambiguous_links 에, 도쿄 오봉뷰탕 칸은 place 와 google 이 null 인 adds 에 적었다."
+ ],
+ "items": [
+  {
+   "link_id": 46764,
+   "wrong_place_id": 25185,
+   "shortcode": "DhNbZ0WGQFG",
+   "media_id": 19620,
+   "wrong_place_name": "뚱보집 신논현점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "7850373",
+    "name": "뚱보집",
+    "address": "부산 중구 중앙동1가 21-3",
+    "road_address": "부산 중구 중앙대로29번길 2-11",
+    "latitude": 35.10067389373103,
+    "longitude": 129.03608081474547,
+    "category": "음식점 > 한식",
+    "telephone": "051-246-7466",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "21:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "21:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "21:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "21:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "보쌈(대)",
+      "price": 23000
+     },
+     {
+      "name": "쭈꾸미구이",
+      "price": 18000
+     },
+     {
+      "name": "록빈(새우빈대떡) (2p)",
+      "price": 10000
+     },
+     {
+      "name": "두부정식",
+      "price": 4000
+     },
+     {
+      "name": "콩나물밥",
+      "price": 4000
+     },
+     {
+      "name": "땡초쭈꾸미",
+      "price": 18000
+     },
+     {
+      "name": "장어구이빈",
+      "price": 18000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/7850373",
+     "menus": "https://place.map.kakao.com/7850373"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "붙은 곳은 서울 신논현점이다. 카카오의 부산 중앙동 뚱보집이 카드 주소와 같고, 네이버는 같은 주소를 뚱보식당으로 적었으며, 보쌈, 록빈, 콩나물밥 메뉴도 맞는다."
+  },
+  {
+   "link_id": 46771,
+   "wrong_place_id": 25189,
+   "shortcode": "DhNbZ0WGQFG",
+   "media_id": 19620,
+   "wrong_place_name": "달려라부산 러닝페스티벌",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1455608727",
+    "name": "북항친수공원",
+    "address": "부산 동구 초량동 1259",
+    "road_address": "부산 동구 이순신대로 164",
+    "latitude": 35.11440393675133,
+    "longitude": 129.04641909344494,
+    "category": "여행 > 공원",
+    "telephone": "051-519-3500",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "05:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "05:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "05:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "05:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "05:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "05:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "05:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1455608727",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "카드가 소개한 곳은 공원인데 같은 주소에서 열린 러닝 행사가 붙었다. 카카오의 북항친수공원(이순신대로 164)으로 바꾼다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DhNbZ0WGQFG",
+   "media_id": 19620,
+   "order": 3,
+   "name_in_post": "주촌뒷고기",
+   "place": {
+    "kakao_place_id": "728325684",
+    "name": "주촌뒷고기",
+    "address": "부산 중구 부평동1가 29-61",
+    "road_address": "부산 중구 중구로29번길 10-1",
+    "latitude": 35.100512193770626,
+    "longitude": 129.02728802787965,
+    "category": "음식점 > 한식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "03:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "03:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "03:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "03:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "03:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "03:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "03:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "뒷통구이(120g)",
+      "price": 10000
+     },
+     {
+      "name": "오겹살(120g)",
+      "price": 10000
+     },
+     {
+      "name": "꽃냉삼겹살(120g)",
+      "price": 10000
+     },
+     {
+      "name": "뒷고기(120g)",
+      "price": 9000
+     },
+     {
+      "name": "항정살(120g)",
+      "price": 9000
+     },
+     {
+      "name": "껍데기(120g)",
+      "price": 7000
+     },
+     {
+      "name": "두루치기",
+      "price": 20000
+     },
+     {
+      "name": "오징어숙회",
+      "price": 10000
+     },
+     {
+      "name": "계란말이",
+      "price": 10000
+     },
+     {
+      "name": "꼬지오뎅탕",
+      "price": 10000
+     },
+     {
+      "name": "김치찌개",
+      "price": 10000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/728325684",
+     "menus": "https://place.map.kakao.com/728325684"
+    }
+   },
+   "seen": "slide_03.jpg 의 「3. 주촌뒷고기」, 야장과 노포 삼겹살 설명",
+   "reason": "번호를 붙여 소개한 칸이다. 부산의 주촌뒷고기는 구포동과 부평동1가 두 곳인데 글이 남포동/중앙동 편이라 중구 부평동 매장이다. 네이버 블로그도 남포동 야장 고깃집으로 적었다. 카카오맵 웹에만 있어 좌표는 웹 상세 값이다."
+  },
+  {
+   "shortcode": "DhM6fSnn3Bo",
+   "media_id": 19627,
+   "order": 3,
+   "name_in_post": "Au Bon Vieux Temps",
+   "place": null,
+   "seen": "해당 사진: 3번(slide_03.jpg)",
+   "reason": "도쿄에 오야마다이 본점과 니혼바시 다카시마야점이 있고 사진에 지점 글자가 없다. 이번에는 붙이지 않고 러키에게 묻는다.",
+   "google": null,
+   "found_shop": {
+    "name": "오봉뷰탕 오야마다이 본점",
+    "local_name": "オーボンヴュータン 尾山台店",
+    "address": "東京都世田谷区等々力2-1-3",
+    "note": "3번(slide_03.jpg) マルジョレーヌ 530엔. 매장은 오야마다이 본점과 니혼바시 다카시마야점이 있다. 사진에 지점 글자는 없지만, 케이크를 올린 베이지와 회색 타일 벤치가 11번 지유가오카 파리 세베이유 사진의 벤치와 같은 무늬라 가까운 오야마다이 본점으로 봤다."
+   }
+  },
+  {
+   "shortcode": "DhM6fSnn3Bo",
+   "media_id": 19627,
+   "order": 4,
+   "name_in_post": "La Vie Douce",
+   "place": null,
+   "seen": "해당 사진: 4번(slide_04.jpg)",
+   "reason": "캡션과 사진에서 번호를 붙여 소개한 도쿄 가게다. 해외라 카카오 장소는 없고 웹 검색으로 가게와 주소를 확인했다.",
+   "google": {
+    "google_place_id": "ChIJN4q6Xu6MGGARJCNZk09pkpg",
+    "name": "라 비 두스 신주쿠점",
+    "local_name": "パティスリー ラ・ヴィ・ドゥース (LA VIE DOUCE)",
+    "category": "음식점 > 간식",
+    "address": "〒160-0005 Tokyo, Shinjuku City, Aizumichō, ２３−１４ 1F",
+    "latitude": 35.6916595,
+    "longitude": 139.7195241,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(2026-12-23 본 세션 확인)",
+    "note": "東京都新宿区愛住町23-14 ベルックス新宿ビル1F 와 같은 주소다."
+   },
+   "found_shop": {
+    "name": "라 비 두스",
+    "local_name": "パティスリー ラ・ヴィ・ドゥース (LA VIE DOUCE)",
+    "address": "東京都新宿区愛住町23-14 ベルックス新宿ビル1F",
+    "note": "4번(slide_04.jpg) La Vie Bacchus 885엔. 웹 검색에서 도쿄 매장은 이곳만 나온다."
+   }
+  },
+  {
+   "shortcode": "DhM6fSnn3Bo",
+   "media_id": 19627,
+   "order": 5,
+   "name_in_post": "UN GRAIN",
+   "place": null,
+   "seen": "해당 사진: 5번(slide_05.jpg)",
+   "reason": "캡션과 사진에서 번호를 붙여 소개한 도쿄 가게다. 해외라 카카오 장소는 없고 웹 검색으로 가게와 주소를 확인했다.",
+   "google": {
+    "google_place_id": "ChIJVVX5m2aLGGARdMqGzYFGs9k",
+    "name": "안 그란",
+    "local_name": "UN GRAIN (アン グラン)",
+    "category": "음식점 > 간식",
+    "address": "〒107-0062 Tokyo, Minato City, Minamiaoyama, 6-chōme−8−１７ プルミエビル 1F",
+    "latitude": 35.6599808,
+    "longitude": 139.7163294,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(2026-12-23 본 세션 확인)",
+    "note": "東京都港区南青山6-8-17 プルミエビル1F 와 같은 주소다."
+   },
+   "found_shop": {
+    "name": "앙 그랑",
+    "local_name": "UN GRAIN (アン グラン)",
+    "address": "東京都港区南青山6-8-17 プルミエビル1F",
+    "note": "5번(slide_05.jpg) Silence. 상설 매장은 미나미아오야마 한 곳이고 GINZA SIX 는 2026년 7월 팝업이었다."
+   }
+  },
+  {
+   "shortcode": "DhM6fSnn3Bo",
+   "media_id": 19627,
+   "order": 6,
+   "name_in_post": "MORI YOSHIDA",
+   "place": null,
+   "seen": "해당 사진: 7번과 13번(slide_07.jpg, slide_13.jpg)",
+   "reason": "캡션과 사진에서 번호를 붙여 소개한 도쿄 가게다. 해외라 카카오 장소는 없고 웹 검색으로 가게와 주소를 확인했다.",
+   "google": {
+    "google_place_id": "ChIJxVJiXQDzGGARqjotfwhuZd4",
+    "name": "MORI YOSHIDA 東京店",
+    "local_name": "MORI YOSHIDA 東京店",
+    "category": "음식점 > 간식",
+    "address": "〒165-0026 Tokyo, Nakano City, Arai, 2-chōme−30−７ ＮＳＰビル",
+    "latitude": 35.7101866,
+    "longitude": 139.6632337,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(2026-12-23 본 세션 확인)",
+    "note": "東京都中野区新井2-30-7 NSPビル 와 같은 주소다."
+   },
+   "found_shop": {
+    "name": "모리 요시다 도쿄점",
+    "local_name": "MORI YOSHIDA 東京店",
+    "address": "東京都中野区新井2-30-7 NSPビル",
+    "note": "7번과 13번(slide_07.jpg, slide_13.jpg), 캡션 2위. 시부야 스크램블 스퀘어점은 문을 닫았고(食べログ 閉店 표시) 지금 도쿄 매장은 2024년 11월에 연 나카노점이다. 개점 기사에 フラン ヴァニーユ 가 대표 메뉴로 나온다. 구글 지도에서 시부야점을 고르지 않는다."
+   }
+  },
+  {
+   "shortcode": "DhM6fSnn3Bo",
+   "media_id": 19627,
+   "order": 7,
+   "name_in_post": "A WORKS",
+   "place": null,
+   "seen": "해당 사진: 8번(slide_08.jpg)",
+   "reason": "캡션과 사진에서 번호를 붙여 소개한 도쿄 가게다. 해외라 카카오 장소는 없고 웹 검색으로 가게와 주소를 확인했다.",
+   "google": {
+    "google_place_id": "ChIJj8RVec70GGARctv9gJkVUr8",
+    "name": "A WORKS",
+    "local_name": "A WORKS (エーワークス)",
+    "category": "음식점 > 카페",
+    "address": "〒152-0001 Tokyo, Meguro City, Chūōchō, 2-chōme−23−２０ 2階",
+    "latitude": 35.630624499999996,
+    "longitude": 139.69033670000002,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(2026-12-23 본 세션 확인)",
+    "note": "東京都目黒区中央町2-23-20 2F 와 같은 주소다."
+   },
+   "found_shop": {
+    "name": "에이웍스",
+    "local_name": "A WORKS (エーワークス)",
+    "address": "東京都目黒区中央町2-23-20 2F",
+    "note": "8번(slide_08.jpg) Plain Cheesecake 880엔. 가쿠게이다이가쿠의 치즈케이크 가게다. 옛 주소 鷹番3-3-7 은 옮기기 전 매장이라 고르지 않는다."
+   }
+  },
+  {
+   "shortcode": "DhM6fSnn3Bo",
+   "media_id": 19627,
+   "order": 8,
+   "name_in_post": "Avranches Guesnay",
+   "place": null,
+   "seen": "해당 사진: 9번(slide_09.jpg)",
+   "reason": "캡션과 사진에서 번호를 붙여 소개한 도쿄 가게다. 해외라 카카오 장소는 없고 웹 검색으로 가게와 주소를 확인했다.",
+   "google": {
+    "google_place_id": "ChIJUfE16zeMGGARXuxe-ZdzK-U",
+    "name": "아브랑슈 게네",
+    "local_name": "アヴランシュ・ゲネー (AVRANCHES GUESNAY)",
+    "category": "음식점 > 간식",
+    "address": "〒113-0033 Tokyo, Bunkyo City, Hongō, 4-chōme−17−６ １Ｆ",
+    "latitude": 35.7094441,
+    "longitude": 139.7535777,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(2026-12-23 본 세션 확인)",
+    "note": "東京都文京区本郷4-17-6 1F 와 같은 주소다."
+   },
+   "found_shop": {
+    "name": "아브랑슈 게네",
+    "local_name": "アヴランシュ・ゲネー (AVRANCHES GUESNAY)",
+    "address": "東京都文京区本郷4-17-6 1F",
+    "note": "9번(slide_09.jpg) Renard 970엔. 웹 검색에서 매장은 이곳만 나오고 2026년 4월 영업시간 공지가 있다."
+   }
+  },
+  {
+   "shortcode": "DhM6fSnn3Bo",
+   "media_id": 19627,
+   "order": 9,
+   "name_in_post": "A Tes Souhaits",
+   "place": null,
+   "seen": "해당 사진: 10번과 15번(slide_10.jpg, slide_15.jpg)",
+   "reason": "캡션과 사진에서 번호를 붙여 소개한 도쿄 가게다. 해외라 카카오 장소는 없고 웹 검색으로 가게와 주소를 확인했다.",
+   "google": {
+    "google_place_id": "ChIJw96J8WruGGAR500E7F50Om8",
+    "name": "A Tes Souhaits",
+    "local_name": "アテスウェイ (a tes souhaits!)",
+    "category": "음식점 > 간식",
+    "address": "〒180-0002 Tokyo, Musashino, Kichijōji Higashichō, 3-chōme−8−８ カーサ吉祥寺２ カサ吉祥寺2",
+    "latitude": 35.7090348,
+    "longitude": 139.59072279999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(2026-12-23 본 세션 확인)",
+    "note": "東京都武蔵野市吉祥寺東町3-8-8 カサ吉祥寺2 와 같은 주소다."
+   },
+   "found_shop": {
+    "name": "아 테 수에",
+    "local_name": "アテスウェイ (a tes souhaits!)",
+    "address": "東京都武蔵野市吉祥寺東町3-8-8 カサ吉祥寺2",
+    "note": "10번과 15번(slide_10.jpg, slide_15.jpg) 몽블랑 1,080엔, 망고 푸딩."
+   }
+  },
+  {
+   "shortcode": "DhM6fSnn3Bo",
+   "media_id": 19627,
+   "order": 10,
+   "name_in_post": "Doce Espiga",
+   "place": null,
+   "seen": "해당 사진: 12번(slide_12.jpg)",
+   "reason": "캡션과 사진에서 번호를 붙여 소개한 도쿄 가게다. 해외라 카카오 장소는 없고 웹 검색으로 가게와 주소를 확인했다.",
+   "google": {
+    "google_place_id": "ChIJuVk_oBqMGGARYlDpY7-RPqA",
+    "name": "Doce Espiga",
+    "local_name": "ドース イスピーガ (DOCE ESPIGA)",
+    "category": "음식점 > 간식",
+    "address": "3-chōme-2-5 Kanda Ogawamachi, Chiyoda City, Tokyo 101-0052",
+    "latitude": 35.6949147,
+    "longitude": 139.76276339999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(2026-12-23 본 세션 확인)",
+    "note": "東京都千代田区神田小川町3-2-5 サツキ会館1F 와 같은 주소다."
+   },
+   "found_shop": {
+    "name": "도스 이스피가",
+    "local_name": "ドース イスピーガ (DOCE ESPIGA)",
+    "address": "東京都千代田区神田小川町3-2-5 サツキ会館1F",
+    "note": "12번(slide_12.jpg) Pastel de Nata 380엔. 포르투갈 과자 가게다."
+   }
+  },
+  {
+   "shortcode": "DhM6fSnn3Bo",
+   "media_id": 19627,
+   "order": 11,
+   "name_in_post": "L'historique",
+   "place": null,
+   "seen": "해당 사진: 14번(slide_14.jpg)",
+   "reason": "캡션과 사진에서 번호를 붙여 소개한 도쿄 가게다. 해외라 카카오 장소는 없고 웹 검색으로 가게와 주소를 확인했다.",
+   "google": {
+    "google_place_id": "ChIJmVZcXQCLGGARFQXmrzcMVJQ",
+    "name": "LʼHISTORIQUE 代官山本店",
+    "local_name": "L'HISTORIQUE (リストリック)",
+    "category": "음식점 > 간식",
+    "address": "〒150-0033 Tokyo, Shibuya, Sarugakuchō, 28−１０ B1F",
+    "latitude": 35.64777,
+    "longitude": 139.7017275,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(2026-12-23 본 세션 확인)",
+    "note": "東京都渋谷区猿楽町28-10 B1F 와 같은 주소다."
+   },
+   "found_shop": {
+    "name": "리스토리크 다이칸야마 본점",
+    "local_name": "L'HISTORIQUE (リストリック)",
+    "address": "東京都渋谷区猿楽町28-10 B1F",
+    "note": "14번(slide_14.jpg) 슈아라크렘 550엔. 2026-09-23 개점 기사에 같은 메뉴와 가격이 나온다."
+   }
+  },
+  {
+   "shortcode": "DhM6fSnn3Bo",
+   "media_id": 19627,
+   "order": 12,
+   "name_in_post": "Mont st. Clair",
+   "place": null,
+   "seen": "해당 사진: 16번(slide_16.jpg)",
+   "reason": "캡션과 사진에서 번호를 붙여 소개한 도쿄 가게다. 해외라 카카오 장소는 없고 웹 검색으로 가게와 주소를 확인했다.",
+   "google": {
+    "google_place_id": "ChIJkR90QuH0GGARg9l9OGe-vjU",
+    "name": "몽 상 클레르",
+    "local_name": "モンサンクレール (Mont St. Clair)",
+    "category": "음식점 > 간식",
+    "address": "2-chōme-22-4 Jiyūgaoka, Meguro City, Tokyo 152-0035",
+    "latitude": 35.612720599999996,
+    "longitude": 139.666475,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(2026-12-23 본 세션 확인)",
+    "note": "東京都目黒区自由が丘2-22-4 와 같은 주소다."
+   },
+   "found_shop": {
+    "name": "몽상클레르",
+    "local_name": "モンサンクレール (Mont St. Clair)",
+    "address": "東京都目黒区自由が丘2-22-4",
+    "note": "16번(slide_16.jpg) Parfum Rose 920엔."
+   }
+  },
+  {
+   "shortcode": "DhPPCYImNyX",
+   "media_id": 19629,
+   "order": 12,
+   "name_in_post": "강릉한식도시락출장뷔페",
+   "place": {
+    "kakao_place_id": "791060551",
+    "name": "강릉한식",
+    "address": "강원특별자치도 강릉시 입암동 69-3",
+    "road_address": "강원특별자치도 강릉시 강변로534번길 30",
+    "latitude": 37.7642312031959,
+    "longitude": 128.920492633751,
+    "category": "음식점 > 도시락",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "slide_17.jpg 의 「강릉한식도시락출장뷔페, 강변로534번길 30」",
+   "reason": "주소를 붙여 소개한 칸이다. 네이버는 같은 주소를 강릉한식도시락출장뷔페로, 카카오는 강릉한식으로 적었다. 영업시간은 「점심 시간 때」뿐이라 비웠다."
+  },
+  {
+   "shortcode": "DgU5GJAGAFg",
+   "media_id": 19632,
+   "order": 4,
+   "name_in_post": "코스탈리카",
+   "place": {
+    "kakao_place_id": "1809738715",
+    "name": "코스탈리카",
+    "address": "강원특별자치도 강릉시 초당동 96-7",
+    "road_address": "강원특별자치도 강릉시 초당원길54번길 20",
+    "latitude": 37.785666288324386,
+    "longitude": 128.91664103551915,
+    "category": "문화,예술 > 미술,공예",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "slide_08.jpg 의 「코스탈리카, 초당원길54번길 20 1층 B호」와 COASTALICA 간판",
+   "reason": "핀을 붙여 소개한 도자기 작업실이다. 카카오맵 웹에 같은 이름과 주소로 있고 영업 중이다. 좌표는 웹 상세 값이다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DgU5GJAGAFg",
+   "media_id": 19632,
+   "list_total": 9,
+   "list": [
+    {
+     "position": 1,
+     "name": "토바키",
+     "link_id": 46803,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "ATC",
+     "link_id": 46804,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "주룩주룩 양조장",
+     "link_id": 46805,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "코스탈리카",
+     "link_id": null,
+     "add_kakao_id": "1809738715",
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "개초수산",
+     "link_id": 46806,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "강문해변",
+     "link_id": 46807,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "강릉길감자",
+     "link_id": 46808,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "육반장 본점",
+     "link_id": 46809,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "온정당",
+     "link_id": 46810,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhM6fSnn3Bo",
+   "media_id": 19627,
+   "list_total": 12,
+   "list": [
+    {
+     "position": 1,
+     "name": "OKASHIYA UCCHI",
+     "link_id": 46787,
+     "add_kakao_id": null,
+     "note": "사진 1번"
+    },
+    {
+     "position": 2,
+     "name": "Paris s'eveille",
+     "link_id": 46786,
+     "add_kakao_id": null,
+     "note": "사진 2, 6, 11번"
+    },
+    {
+     "position": 3,
+     "name": "Au Bon Vieux Temps",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "지점을 가를 수 없어 이번에는 붙이지 않음(러키에게 물음)"
+    },
+    {
+     "position": 4,
+     "name": "La Vie Douce",
+     "link_id": null,
+     "note": "빠진 칸, 해외라 adds 의 google 로 붙임",
+     "add_google_id": "ChIJN4q6Xu6MGGARJCNZk09pkpg"
+    },
+    {
+     "position": 5,
+     "name": "UN GRAIN",
+     "link_id": null,
+     "note": "빠진 칸, 해외라 adds 의 google 로 붙임",
+     "add_google_id": "ChIJVVX5m2aLGGARdMqGzYFGs9k"
+    },
+    {
+     "position": 6,
+     "name": "MORI YOSHIDA",
+     "link_id": null,
+     "note": "빠진 칸, 해외라 adds 의 google 로 붙임",
+     "add_google_id": "ChIJxVJiXQDzGGARqjotfwhuZd4"
+    },
+    {
+     "position": 7,
+     "name": "A WORKS",
+     "link_id": null,
+     "note": "빠진 칸, 해외라 adds 의 google 로 붙임",
+     "add_google_id": "ChIJj8RVec70GGARctv9gJkVUr8"
+    },
+    {
+     "position": 8,
+     "name": "Avranches Guesnay",
+     "link_id": null,
+     "note": "빠진 칸, 해외라 adds 의 google 로 붙임",
+     "add_google_id": "ChIJUfE16zeMGGARXuxe-ZdzK-U"
+    },
+    {
+     "position": 9,
+     "name": "A Tes Souhaits",
+     "link_id": null,
+     "note": "빠진 칸, 해외라 adds 의 google 로 붙임",
+     "add_google_id": "ChIJw96J8WruGGAR500E7F50Om8"
+    },
+    {
+     "position": 10,
+     "name": "Doce Espiga",
+     "link_id": null,
+     "note": "빠진 칸, 해외라 adds 의 google 로 붙임",
+     "add_google_id": "ChIJuVk_oBqMGGARYlDpY7-RPqA"
+    },
+    {
+     "position": 11,
+     "name": "L'historique",
+     "link_id": null,
+     "note": "빠진 칸, 해외라 adds 의 google 로 붙임",
+     "add_google_id": "ChIJmVZcXQCLGGARFQXmrzcMVJQ"
+    },
+    {
+     "position": 12,
+     "name": "Mont st. Clair",
+     "link_id": null,
+     "note": "빠진 칸, 해외라 adds 의 google 로 붙임",
+     "add_google_id": "ChIJkR90QuH0GGARg9l9OGe-vjU"
+    }
+   ]
+  },
+  {
+   "shortcode": "DhNbZ0WGQFG",
+   "media_id": 19620,
+   "list_total": 19,
+   "list": [
+    {
+     "position": 1,
+     "name": "미트큐트",
+     "link_id": 46754,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "부산양곱창",
+     "link_id": 46755,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "주촌뒷고기",
+     "link_id": null,
+     "add_kakao_id": "728325684",
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "와키와키커피",
+     "link_id": 46756,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "마카오박",
+     "link_id": 46757,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "비프광장, 남포동 포장마차",
+     "link_id": 46758,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "대박횟집",
+     "link_id": 46759,
+     "add_kakao_id": null,
+     "note": "부산의 어느 지점인지 사용자에게 물음"
+    },
+    {
+     "position": 8,
+     "name": "삼촌호떡",
+     "link_id": 46760,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "이가네떡볶이",
+     "link_id": 46761,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "이재모피자",
+     "link_id": 46762,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "바우노바",
+     "link_id": 46763,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "뚱보식당(뚱보집)",
+     "link_id": 46764,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "신초량족발",
+     "link_id": 46765,
+     "add_kakao_id": null,
+     "note": "13번 초량시장 맛집들"
+    },
+    {
+     "position": 14,
+     "name": "임채환참치정육점",
+     "link_id": 46766,
+     "add_kakao_id": null,
+     "note": "13번 초량시장 맛집들"
+    },
+    {
+     "position": 15,
+     "name": "호연만두",
+     "link_id": 46767,
+     "add_kakao_id": null,
+     "note": "13번 초량시장 맛집들"
+    },
+    {
+     "position": 16,
+     "name": "초량봄동떡집",
+     "link_id": 46768,
+     "add_kakao_id": null,
+     "note": "13번 초량시장 맛집들"
+    },
+    {
+     "position": 17,
+     "name": "러브앤커뮤니케이션",
+     "link_id": 46769,
+     "add_kakao_id": null,
+     "note": "14번"
+    },
+    {
+     "position": 18,
+     "name": "보수동책방골목",
+     "link_id": 46770,
+     "add_kakao_id": null,
+     "note": "15번 추가로 좋았던 공간"
+    },
+    {
+     "position": 19,
+     "name": "부산항북항 친수공원",
+     "link_id": 46771,
+     "add_kakao_id": null,
+     "note": "15번 추가로 좋았던 공간"
+    }
+   ]
+  },
+  {
+   "shortcode": "DhPPCYImNyX",
+   "media_id": 19629,
+   "list_total": 13,
+   "list": [
+    {
+     "position": 1,
+     "name": "만나식육식당",
+     "link_id": 46789,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "피쉬컬쳐",
+     "link_id": 46790,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "백암순대국",
+     "link_id": 46791,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "차이루",
+     "link_id": 46792,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "코다리마을",
+     "link_id": 46793,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "청솔반점",
+     "link_id": 46794,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "우렁생선쌈밥",
+     "link_id": 46795,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "낮의 공원",
+     "link_id": 46796,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "또,이집",
+     "link_id": 46797,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "연자네보리밥",
+     "link_id": 46798,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "카키",
+     "link_id": 46799,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "강릉한식도시락출장뷔페",
+     "link_id": null,
+     "add_kakao_id": "791060551",
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "홍가홍",
+     "link_id": 46800,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}
