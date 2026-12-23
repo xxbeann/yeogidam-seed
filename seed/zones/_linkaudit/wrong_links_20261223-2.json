@@ -5,7 +5,7 @@
  "rules": [
   "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
   "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
-  "link_id 는 39차 넣기가 칸을 다시 넣은 뒤의 번호다(감사 때는 46759)."
+  "link_id 는 39차 넣기가 칸을 다시 넣은 뒤의 번호다(대박횟집은 감사 때 46759)."
  ],
  "items": [
   {
@@ -237,7 +237,129 @@
    "reason": "부산 남포, 중앙 글의 7번 칸에 수원 영통 가게가 붙었다. 부산 중구 부평동에 두 곳이 있어 물었고, 러키가 2026-12-23 에 남포점(본점)으로 정했다."
   }
  ],
- "adds": [],
- "lists": [],
+ "adds": [
+  {
+   "shortcode": "DhM6fSnn3Bo",
+   "media_id": 19627,
+   "order": 3,
+   "name_in_post": "Au Bon Vieux Temps",
+   "place": null,
+   "seen": "해당 사진: 3번(slide_03.jpg)",
+   "reason": "도쿄 매장이 두 곳이고 사진에 지점 글자가 없어 물었고, 러키가 2026-12-23 에 오야마다이 본점으로 정했다.",
+   "google": {
+    "google_place_id": "ChIJ5xCVw__0GGARZePW6LaDbLU",
+    "name": "Au Bon Vieux Temps",
+    "local_name": "オーボンヴュータン 尾山台店",
+    "category": "음식점 > 간식",
+    "address": "2-chōme-1-3 Todoroki, Setagaya City, Tokyo 158-0082",
+    "latitude": 35.6040657,
+    "longitude": 139.6517588,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": "영업 중",
+    "source": "Places API 텍스트 검색(2026-12-23), 러키가 구글 지도 화면으로 확인",
+    "note": "東京都世田谷区等々力2-1-3"
+   },
+   "found_shop": {
+    "name": "오봉뷰탕 오야마다이 본점",
+    "local_name": "オーボンヴュータン 尾山台店",
+    "address": "東京都世田谷区等々力2-1-3",
+    "note": "3번(slide_03.jpg) マルジョレーヌ 530엔. 매장은 오야마다이 본점과 니혼바시 다카시마야점이 있다. 사진에 지점 글자는 없지만, 케이크를 올린 베이지와 회색 타일 벤치가 11번 지유가오카 파리 세베이유 사진의 벤치와 같은 무늬라 가까운 오야마다이 본점으로 봤다."
+   }
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DhM6fSnn3Bo",
+   "media_id": 19627,
+   "list_total": 12,
+   "list": [
+    {
+     "position": 1,
+     "name": "OKASHIYA UCCHI",
+     "link_id": 46832,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "Paris s'eveille",
+     "link_id": 46833,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "Au Bon Vieux Temps",
+     "link_id": null,
+     "note": "러키가 오야마다이 본점으로 정함(2026-12-23)",
+     "add_google_id": "ChIJ5xCVw__0GGARZePW6LaDbLU"
+    },
+    {
+     "position": 4,
+     "name": "La Vie Douce",
+     "link_id": 46834,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "UN GRAIN",
+     "link_id": 46835,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "MORI YOSHIDA",
+     "link_id": 46836,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "A WORKS",
+     "link_id": 46837,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "Avranches Guesnay",
+     "link_id": 46838,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "A Tes Souhaits",
+     "link_id": 46839,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "Doce Espiga",
+     "link_id": 46840,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "L'historique",
+     "link_id": 46841,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "Mont st. Clair",
+     "link_id": 46842,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
  "overseas_only": []
 }
