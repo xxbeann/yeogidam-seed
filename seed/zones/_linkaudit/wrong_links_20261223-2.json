@@ -1,0 +1,243 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-23T14:37:19+09:00",
+ "scope": "연결 감사 39차에서 지점이 애매해 남겨 둔 연결 가운데 러키가 2026-12-23 에 답한 것(회차 2026-12-23-2). 새 감사 대상은 보지 않았고 감사 기준은 46812 그대로다.",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "link_id 는 39차 넣기가 칸을 다시 넣은 뒤의 번호다(감사 때는 46759)."
+ ],
+ "items": [
+  {
+   "link_id": 46819,
+   "wrong_place_id": 25183,
+   "shortcode": "DhNbZ0WGQFG",
+   "media_id": 19620,
+   "wrong_place_name": "대박횟집",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1356727008",
+    "name": "대박횟집 남포점",
+    "address": "부산 중구 부평동2가 35-6",
+    "road_address": "부산 중구 보수대로24번길 7-1",
+    "latitude": 35.0990689265569,
+    "longitude": 129.025861895038,
+    "category": "음식점 > 한식 > 해물,생선 > 회",
+    "telephone": "051-988-0679",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "01:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "연어모듬회(특대)",
+      "price": 83000
+     },
+     {
+      "name": "활어모듬회(소)",
+      "price": 39000
+     },
+     {
+      "name": "연어모듬회(소)",
+      "price": 39000
+     },
+     {
+      "name": "연어모듬회(중)",
+      "price": 49000
+     },
+     {
+      "name": "연어모듬회(대)",
+      "price": 64000
+     },
+     {
+      "name": "활어모듬회(중)",
+      "price": 49000
+     },
+     {
+      "name": "활어모듬회(대)",
+      "price": 64000
+     },
+     {
+      "name": "활어모듬회(특대)",
+      "price": 83000
+     },
+     {
+      "name": "연어회(소)",
+      "price": 39000
+     },
+     {
+      "name": "연어회(중)",
+      "price": 49000
+     },
+     {
+      "name": "연어회(대)",
+      "price": 64000
+     },
+     {
+      "name": "연어회(특대)",
+      "price": 83000
+     },
+     {
+      "name": "참치+연어+활어(소)",
+      "price": 49000
+     },
+     {
+      "name": "참치+연어+활어(중)",
+      "price": 59000
+     },
+     {
+      "name": "참치+연어+활어(대)",
+      "price": 74000
+     },
+     {
+      "name": "참치+연어+활어(특대)",
+      "price": 93000
+     },
+     {
+      "name": "새우튀김",
+      "price": 15000
+     },
+     {
+      "name": "한치튀김",
+      "price": 15000
+     },
+     {
+      "name": "모듬튀김",
+      "price": 25000
+     },
+     {
+      "name": "연어대가리구이",
+      "price": 5000
+     },
+     {
+      "name": "매운탕(소)",
+      "price": 3000
+     },
+     {
+      "name": "매운탕(중)",
+      "price": 5000
+     },
+     {
+      "name": "대방어(소)",
+      "price": 60000
+     },
+     {
+      "name": "대방어(중)",
+      "price": 80000
+     },
+     {
+      "name": "대방어(대)",
+      "price": 100000
+     },
+     {
+      "name": "대방어(특대)",
+      "price": 120000
+     },
+     {
+      "name": "대방어 + 활어(소)",
+      "price": 58000
+     },
+     {
+      "name": "대방어 + 활어(중)",
+      "price": 78000
+     },
+     {
+      "name": "대방어 + 활어(대)",
+      "price": 98000
+     },
+     {
+      "name": "대방어 + 활어(특대)",
+      "price": 118000
+     },
+     {
+      "name": "대방어 + 연어(소)",
+      "price": 58000
+     },
+     {
+      "name": "대방어 + 연어(중)",
+      "price": 78000
+     },
+     {
+      "name": "대방어 + 연어(대)",
+      "price": 98000
+     },
+     {
+      "name": "대방어 + 연어(특대)",
+      "price": 118000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1356727008",
+     "menus": "https://place.map.kakao.com/1356727008"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "부산 남포, 중앙 글의 7번 칸에 수원 영통 가게가 붙었다. 부산 중구 부평동에 두 곳이 있어 물었고, 러키가 2026-12-23 에 남포점(본점)으로 정했다."
+  }
+ ],
+ "adds": [],
+ "lists": [],
+ "overseas_only": []
+}
