@@ -1,0 +1,360 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-24T09:11:53+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 15개에 앱이 붙인 장소 연결 38건 감사(2026-12-24 00:08:00 UTC 조회, media_places.id 46813~46928 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다."
+ ],
+ "items": [],
+ "adds": [
+  {
+   "shortcode": "DhRoiGDT67n",
+   "media_id": 19645,
+   "order": 5,
+   "name_in_post": "모탱이한우",
+   "place": {
+    "kakao_place_id": "459426746",
+    "name": "모탱이한우",
+    "address": "충북 청주시 서원구 산남동 661",
+    "road_address": "충북 청주시 서원구 산남로 76",
+    "latitude": 36.61132945307693,
+    "longitude": 127.46568097588366,
+    "category": "음식점 > 한식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "특상안심 (150g)",
+      "price": 46000
+     },
+     {
+      "name": "한우 갈비살 (110g)",
+      "price": 24000
+     },
+     {
+      "name": "한우 숙성 등심 (140g)",
+      "price": 36000
+     },
+     {
+      "name": "안동식 마늘 양념구이 (110g)",
+      "price": 24000
+     },
+     {
+      "name": "살치살 (1인분)",
+      "price": 46000
+     },
+     {
+      "name": "한우 안창살(110g)",
+      "price": 36000
+     },
+     {
+      "name": "얼큰 라면",
+      "price": 5000
+     },
+     {
+      "name": "집된장찌개",
+      "price": 4000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/459426746",
+     "menus": "https://place.map.kakao.com/459426746"
+    }
+   },
+   "seen": "캡션 5번째 칸과 영상 자막 「모탱이 한우」",
+   "reason": "캡션 주소 산남로 76 인템프라자 109호가 카카오맵 웹의 모탱이한우(산남로 76), 네이버 공식 검색의 모탱이한우(인템프라자 109호)와 같음"
+  },
+  {
+   "shortcode": "DhRoiGDT67n",
+   "media_id": 19645,
+   "order": 15,
+   "name_in_post": "돼지만 정육식당",
+   "place": {
+    "kakao_place_id": "16136423",
+    "name": "돼지만정육점식당",
+    "address": "충북 청주시 상당구 용암동 2396",
+    "road_address": "충북 청주시 상당구 용암북로84번길 4",
+    "latitude": 36.6186770684992,
+    "longitude": 127.507654564035,
+    "category": "음식점 > 한식 > 육류,고기",
+    "telephone": "043-294-3993",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "02:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "삼겹살(180g)",
+      "price": 14000
+     },
+     {
+      "name": "항정살(180g)",
+      "price": 18000
+     },
+     {
+      "name": "목살(180g)",
+      "price": 14000
+     },
+     {
+      "name": "가브리살(180g)",
+      "price": 16000
+     },
+     {
+      "name": "얼큰라면",
+      "price": 4000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/16136423",
+     "menus": "https://place.map.kakao.com/16136423"
+    }
+   },
+   "seen": "캡션 15번째 칸 「용암북로84번길 4」",
+   "reason": "캡션 주소에 있는 고깃집이 카카오에 돼지만정육점식당(영업 중)으로 등록되어 있고 이름과 주소가 맞음"
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DhRoiGDT67n",
+   "media_id": 19645,
+   "list_total": 15,
+   "list": [
+    {
+     "position": 1,
+     "name": "명품제주도 돼지연탄구이",
+     "link_id": 46911,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "속리산 산채순대",
+     "link_id": 46912,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "명성생고기 축산물",
+     "link_id": 46913,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "마신네",
+     "link_id": 46914,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "모탱이한우",
+     "link_id": null,
+     "add_kakao_id": "459426746",
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "선화식당",
+     "link_id": 46915,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "두루찌개삼대",
+     "link_id": 46916,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "상당산성 화정식당",
+     "link_id": 46917,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "황할머니 갈비집",
+     "link_id": 46918,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "음메골",
+     "link_id": 46919,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "고깃집아저씨",
+     "link_id": 46920,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "송탄 우정집 부대찌개",
+     "link_id": 46921,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "원흥닭발",
+     "link_id": 46922,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "북문로 오징어보쌈 쭈꾸미볶음",
+     "link_id": 46923,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "돼지만 정육식당",
+     "link_id": null,
+     "add_kakao_id": "16136423",
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}

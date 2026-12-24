@@ -1,34 +1,32 @@
 {
- "snapshotUtc": "2026-12-23 05:00:49.836580",
- "lastShareUtc": "2026-12-22 13:48:14.628733",
- "maxMediaPlacesId": 46812,
+ "snapshotUtc": "2026-12-24 00:08:00.890937",
+ "lastShareUtc": "2026-12-23 22:48:59.787073",
+ "maxMediaPlacesId": 46928,
  "placesByProvider": {
-  "KAKAO": 16775,
-  "GOOGLE": 1635
+  "KAKAO": 16805,
+  "GOOGLE": 1647
  },
- "lastExtractedMediaUtc": "2026-12-22 13:48:14.626974",
- "extractedSucceededMedia": 2772,
- "previousMaxMediaPlacesId": 46689,
+ "lastExtractedMediaUtc": "2026-12-23 22:48:59.781792",
+ "extractedSucceededMedia": 2787,
+ "previousMaxMediaPlacesId": 46812,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "러키 2026-12-23(배치 작업)",
+ "auditedBy": "러키 2026-12-24(배치 작업)",
  "counts": {
-  "links": 60,
-  "branch_unclear": 1,
-  "same": 57,
-  "wrong": 2,
-  "same_by_code": 5,
+  "links": 38,
+  "same": 38,
+  "same_by_code": 22,
   "same_by_sonnet": 8,
-  "same_by_opus": 44,
-  "wrong_with_correct": 2,
+  "same_by_opus": 8,
+  "wrong_with_correct": 0,
   "wrong_already_linked": 0,
   "wrong_google_correct": 0,
   "prev_audit_items": 0,
   "wrong_no_correct": 0,
   "wrong_google": 0,
   "overseas_only": 0,
-  "adds": 13,
-  "adds_found": 12,
-  "adds_not_found": 1
+  "adds": 2,
+  "adds_found": 2,
+  "adds_not_found": 0
  },
  "history": [
   {
@@ -1180,6 +1178,39 @@
     "adds": 31,
     "adds_found": 31,
     "adds_not_found": 0
+   }
+  },
+  {
+   "snapshotUtc": "2026-12-23 05:00:49.836580",
+   "lastShareUtc": "2026-12-22 13:48:14.628733",
+   "maxMediaPlacesId": 46812,
+   "placesByProvider": {
+    "KAKAO": 16775,
+    "GOOGLE": 1635
+   },
+   "lastExtractedMediaUtc": "2026-12-22 13:48:14.626974",
+   "extractedSucceededMedia": 2772,
+   "previousMaxMediaPlacesId": 46689,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "러키 2026-12-23(배치 작업)",
+   "counts": {
+    "links": 60,
+    "branch_unclear": 1,
+    "same": 57,
+    "wrong": 2,
+    "same_by_code": 5,
+    "same_by_sonnet": 8,
+    "same_by_opus": 44,
+    "wrong_with_correct": 2,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 0,
+    "wrong_google": 0,
+    "overseas_only": 0,
+    "adds": 13,
+    "adds_found": 12,
+    "adds_not_found": 1
    }
   }
  ]
