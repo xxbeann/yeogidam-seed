@@ -1,0 +1,75 @@
+{
+ "code": "Dg4L52hkfSN",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "당스",
+   "search_name": "당스",
+   "address_raw": "서울 용산구 한강대로7길 23-5",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "잠시",
+   "search_name": "잠시",
+   "address_raw": "서울 용산구 청파로 330-32",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "타바타",
+   "search_name": "타바타",
+   "address_raw": "서울 용산구 원효로89길 23",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "해이 커피 앤 바",
+   "search_name": "해이 커피 앤 바",
+   "address_raw": "서울 용산구 한강대로15길 36",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "포드네",
+   "search_name": "포드네",
+   "address_raw": "서울 용산구 녹사평대로40나길 37",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "바게티 Bagetti",
+   "search_name": "바게티",
+   "address_raw": "서울 용산구 한강대로40길 55",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

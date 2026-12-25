@@ -1,0 +1,75 @@
+{
+ "code": "Dg64p_mk6Vq",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "온택",
+   "search_name": "온택",
+   "address_raw": "서울 용산구 후암로 30-1",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "식당 오츠",
+   "search_name": "식당 오츠",
+   "address_raw": "서울 성동구 왕십리로10길 21",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "명란식당",
+   "search_name": "명란식당",
+   "address_raw": "서울 종로구 자하문로5길 22",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "오얏키친",
+   "search_name": "오얏키친",
+   "address_raw": "서울 마포구 월드컵로13길 19-23",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "코이토",
+   "search_name": "코이토",
+   "address_raw": "서울 마포구 서강로9길 24",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "플로어 망원",
+   "search_name": "플로어 망원",
+   "address_raw": "서울 마포구 월드컵로 165-4",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

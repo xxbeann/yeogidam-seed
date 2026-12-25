@@ -1,0 +1,75 @@
+{
+ "code": "Dgb3GSxAhOK",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "칸트힐",
+   "search_name": "칸트힐",
+   "address_raw": "중구 장충단로8길 45 1층",
+   "hint": "동대문",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "abc소스앤델리",
+   "search_name": "abc소스앤델리",
+   "address_raw": "종로구 율곡로23가길 19 1층",
+   "hint": "동대문",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "코페드팔레츠",
+   "search_name": "코페드팔레츠",
+   "address_raw": "중구 청구로 136-1 1층",
+   "hint": "동대문",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "이스트만",
+   "search_name": "이스트만",
+   "address_raw": "종로구 종로 284 2층",
+   "hint": "동대문",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "무명스키야끼",
+   "search_name": "무명스키야끼",
+   "address_raw": "동대문구 한빛로 52 1층",
+   "hint": "동대문",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "다케슬라이스",
+   "search_name": "다케슬라이스",
+   "address_raw": "중구 청구로 140 1층",
+   "hint": "동대문",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

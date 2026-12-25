@@ -1,0 +1,75 @@
+{
+ "code": "DgHlUdUjBYZ",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "파스닙스",
+   "search_name": "파스닙스",
+   "address_raw": "서울 종로구 계동길 84-3",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "서울심청",
+   "search_name": "서울심청",
+   "address_raw": "서울 종로구 계동길 54",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "엔알세라믹스",
+   "search_name": "엔알세라믹스",
+   "address_raw": "서울 종로구 계동길 99",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "도라보울",
+   "search_name": "도라보울",
+   "address_raw": "서울 종로구 북촌로5길 54",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "콜린스 북촌",
+   "search_name": "콜린스 북촌",
+   "address_raw": "서울 종로구 북촌로5길 26",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "토오베",
+   "search_name": "토오베",
+   "address_raw": "서울 종로구 인사동길 62-4",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

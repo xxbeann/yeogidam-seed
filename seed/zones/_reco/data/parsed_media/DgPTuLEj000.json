@@ -1,0 +1,75 @@
+{
+ "code": "DgPTuLEj000",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "신성다방",
+   "search_name": "신성다방",
+   "address_raw": "서울 영등포구 경인로78길 3-14",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페 잠시",
+   "search_name": "카페 잠시",
+   "address_raw": "서울 용산구 청파로 330-32",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "멜티도나",
+   "search_name": "멜티도나",
+   "address_raw": "서울 송파구 백제고분로9길 41-1",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "만월다방 한강점",
+   "search_name": "만월다방 한강점",
+   "address_raw": "서울 마포구 토정로 130",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페브릭",
+   "search_name": "카페브릭",
+   "address_raw": "서울 중랑구 신내역로1길 127-11",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "모모후",
+   "search_name": "모모후",
+   "address_raw": "부산 금정구 금정로52번길 46",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

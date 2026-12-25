@@ -1,0 +1,46 @@
+{
+ "code": "Dg6yciTAAkm",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": null,
+ "places": [
+  {
+   "name_as_written": "중흥마트",
+   "search_name": "중흥마트",
+   "address_raw": "전남광주 북구 문산로 30",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "아름복권",
+   "search_name": "아름복권",
+   "address_raw": "전남광주 광산구 임방울대로 154-24",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "광주극장",
+   "search_name": "광주극장",
+   "address_raw": null,
+   "hint": "광주 동구",
+   "phone": null,
+   "order": 2,
+   "from": "caption",
+   "confidence": "medium"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg"
+ ],
+ "unread": []
+}

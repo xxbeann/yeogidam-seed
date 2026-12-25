@@ -1,0 +1,76 @@
+{
+ "code": "DgO7fF3k_jS",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "커리지널",
+   "search_name": "커리지널",
+   "address_raw": null,
+   "hint": "서울 합정역",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "치커리",
+   "search_name": "치커리",
+   "address_raw": null,
+   "hint": "서울 석촌역",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "우콘카레",
+   "search_name": "우콘카레",
+   "address_raw": null,
+   "hint": "서울 성수역",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "커리하우스 라사",
+   "search_name": "커리하우스 라사",
+   "address_raw": null,
+   "hint": "서울 합정역",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카렝",
+   "search_name": "카렝",
+   "address_raw": null,
+   "hint": "서울 신당역",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "팔레트커리",
+   "search_name": "팔레트커리",
+   "address_raw": null,
+   "hint": "서울 뚝섬역",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg"
+ ],
+ "unread": []
+}

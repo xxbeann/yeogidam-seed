@@ -1,0 +1,86 @@
+{
+ "code": "Dg7dV2IEwie",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 7,
+ "places": [
+  {
+   "name_as_written": "서울라이트 광화문",
+   "search_name": "광화문광장",
+   "address_raw": "광화문광장 일대",
+   "hint": "서울 광화문",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "서울빛초롱축제",
+   "search_name": "청계천",
+   "address_raw": "청계천 일대(청계광장~삼일교)",
+   "hint": "서울 청계천",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "남한산성 서문전망대",
+   "search_name": "남한산성 서문전망대",
+   "address_raw": "경기 광주시 남한산성면 산성리 산16",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "인왕산 무무대전망대",
+   "search_name": "인왕산 무무대전망대",
+   "address_raw": "서울 종로구 옥인동 산3-1",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "채그로",
+   "search_name": "채그로",
+   "address_raw": "서울 마포구 마포대로4다길 31 8층",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "백빈건널목",
+   "search_name": "백빈건널목",
+   "address_raw": "서울 용산구 한강대로7길 23-15",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "신세계백화점 미디어아트",
+   "search_name": "신세계백화점",
+   "address_raw": "서울 중구 소공로 63",
+   "hint": null,
+   "phone": null,
+   "order": 6,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg"
+ ],
+ "unread": []
+}

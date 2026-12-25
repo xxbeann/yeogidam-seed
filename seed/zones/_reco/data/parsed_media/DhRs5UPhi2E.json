@@ -1,0 +1,36 @@
+{
+ "code": "DhRs5UPhi2E",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 2,
+ "places": [
+  {
+   "name_as_written": "아마스빈 수원경희대점",
+   "search_name": "아마스빈 수원경희대점",
+   "address_raw": "경기 수원시 영통구 영통동",
+   "hint": "경기 수원시 영통구 영통동",
+   "phone": "031-203-0235",
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "아마스빈 수원장안구청점",
+   "search_name": "아마스빈 수원장안구청점",
+   "address_raw": "경기 수원시 장안구 조원동",
+   "hint": "경기 수원시 장안구 조원동",
+   "phone": "031-252-2918",
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg"
+ ],
+ "unread": []
+}

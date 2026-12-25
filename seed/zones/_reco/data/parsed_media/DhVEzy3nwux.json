@@ -1,0 +1,75 @@
+{
+ "code": "DhVEzy3nwux",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "페블스",
+   "search_name": "페블스",
+   "address_raw": "영등포구 도림로 463 1층",
+   "hint": "서울 문래동",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "냅독",
+   "search_name": "냅독",
+   "address_raw": "영등포구 도림로139가길 4-1 1층",
+   "hint": "서울 문래동",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "칼리프하우스",
+   "search_name": "칼리프하우스",
+   "address_raw": "영등포구 도림로139길 2-2",
+   "hint": "서울 문래동",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "마리니에르",
+   "search_name": "마리니에르",
+   "address_raw": "영등포구 도림로141가길 8-3 1층",
+   "hint": "서울 문래동",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "알롱지서울",
+   "search_name": "알롱지서울",
+   "address_raw": "영등포구 도림로 485-1 3층",
+   "hint": "서울 문래동",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "아이스버그 라운지",
+   "search_name": "아이스버그 라운지",
+   "address_raw": "영등포구 도림로143길 14 1층",
+   "hint": "서울 문래동",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

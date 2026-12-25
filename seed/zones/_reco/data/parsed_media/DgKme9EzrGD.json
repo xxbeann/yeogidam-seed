@@ -1,0 +1,37 @@
+{
+ "code": "DgKme9EzrGD",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": null,
+ "places": [
+  {
+   "name_as_written": "노랑섬김밥",
+   "search_name": "노랑섬김밥",
+   "address_raw": "인천 강화군 강화읍 청하동길9번길 1",
+   "hint": "인천 강화군 강화읍",
+   "phone": null,
+   "order": 0,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "강화 고구마닭강정",
+   "search_name": "강화 고구마닭강정",
+   "address_raw": null,
+   "hint": "인천 강화군 강화읍 (노랑섬김밥에서 1분 거리)",
+   "phone": null,
+   "order": 1,
+   "from": "video",
+   "confidence": "low"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": [
+  "닭강정 가게 현수막 「강화○ 고구마닭강정」의 셋째 글자가 가려짐"
+ ]
+}

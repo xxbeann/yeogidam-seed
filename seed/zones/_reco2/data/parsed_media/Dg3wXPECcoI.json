@@ -1,0 +1,35 @@
+{
+ "code": "Dg3wXPECcoI",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 2,
+ "places": [
+  {
+   "name_as_written": "팔공산",
+   "search_name": "팔공산",
+   "address_raw": null,
+   "hint": "대구",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "서문시장",
+   "search_name": "서문시장",
+   "address_raw": null,
+   "hint": "대구",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

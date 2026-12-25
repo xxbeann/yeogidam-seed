@@ -1,0 +1,59 @@
+{
+ "code": "DhDBcZxR8s2",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 5,
+ "places": [
+  {
+   "name_as_written": "문신미술관",
+   "search_name": "문신미술관",
+   "address_raw": null,
+   "hint": "창원시",
+   "phone": null,
+   "order": 0,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "귀산 요트",
+   "search_name": "귀산 요트",
+   "address_raw": null,
+   "hint": "창원시 귀산",
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "마금산온천 족욕체험장",
+   "search_name": "마금산온천 족욕체험장",
+   "address_raw": null,
+   "hint": "창원시",
+   "phone": null,
+   "order": 2,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "용호동 가로수길",
+   "search_name": "용호동 가로수길",
+   "address_raw": null,
+   "hint": "창원시 용호동",
+   "phone": null,
+   "order": 3,
+   "from": "caption",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg",
+  "sheet_03.jpg"
+ ],
+ "unread": [
+  "아구 불고기 맛집의 창문 글씨가 흐려 이름을 읽지 못함"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "code": "DgY-dONk36E",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "노원돈부리",
+   "search_name": "노원돈부리",
+   "address_raw": "서울 노원구 동일로 1343 동일프라자빌딩",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "신화쭈꾸미",
+   "search_name": "신화쭈꾸미",
+   "address_raw": "서울 노원구 동일로 1361 201동",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "노원고로케",
+   "search_name": "노원고로케",
+   "address_raw": "서울 노원구 동일로 1354 108호",
+   "hint": null,
+   "phone": "935-7482",
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "금화반점",
+   "search_name": "금화반점",
+   "address_raw": "서울 노원구 동일로 1352",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "밀알생돈까스",
+   "search_name": "밀알생돈까스",
+   "address_raw": "서울 노원구 동일로 1356 상가동 213호",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "슈엔차이",
+   "search_name": "슈엔차이",
+   "address_raw": "서울 노원구 동일로 1335 대원빌딩 2층",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

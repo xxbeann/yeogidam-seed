@@ -1,0 +1,76 @@
+{
+ "code": "Dg8lwWtDtk0",
+ "relevant": true,
+ "need_media": false,
+ "overseas": true,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "도쿄역 일번가",
+   "search_name": "도쿄역 일번가",
+   "address_raw": "1 Chome-9-1 Marunouchi, Chiyoda City, Tokyo",
+   "hint": "일본 도쿄",
+   "phone": null,
+   "order": 0,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "도쿄 캐릭터스트리트",
+   "search_name": "도쿄 캐릭터스트리트",
+   "address_raw": "1 Chome-9-1 Marunouchi, Chiyoda City, Tokyo",
+   "hint": "일본 도쿄",
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "야에치카",
+   "search_name": "야에치카",
+   "address_raw": "2 Chome-1-1 Yaesu, Chuo City, Tokyo",
+   "hint": "일본 도쿄",
+   "phone": null,
+   "order": 2,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "신주쿠 서브나드",
+   "search_name": "신주쿠 서브나드",
+   "address_raw": "1 Chome-22 Kabukicho, Shinjuku City, Tokyo",
+   "hint": "일본 도쿄",
+   "phone": null,
+   "order": 3,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "무사시코야마 상점가 팜",
+   "search_name": "무사시코야마 상점가 팜",
+   "address_raw": "3 Chome-23-5 Koyama, Shinagawa City, Tokyo",
+   "hint": "일본 도쿄",
+   "phone": null,
+   "order": 4,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "기치조지상점가",
+   "search_name": "기치조지상점가",
+   "address_raw": "1 Chome-15-1 Kichijoji Honcho, Musashino, Tokyo",
+   "hint": "일본 도쿄",
+   "phone": null,
+   "order": 5,
+   "from": "caption",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg"
+ ],
+ "unread": []
+}

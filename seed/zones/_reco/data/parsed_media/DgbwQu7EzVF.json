@@ -1,0 +1,75 @@
+{
+ "code": "DgbwQu7EzVF",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "신이도가",
+   "search_name": "신이도가",
+   "address_raw": "서울 마포구 잔다리로 20-12 1층",
+   "hint": "홍대",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "옥류헌릴렉스",
+   "search_name": "옥류헌릴렉스",
+   "address_raw": "서울 강북구 삼양로181길 142",
+   "hint": "우이",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페진선",
+   "search_name": "카페진선",
+   "address_raw": "서울 종로구 삼청로 59",
+   "hint": "안국",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "마사비스 카페",
+   "search_name": "마사비스 연남점",
+   "address_raw": "서울 마포구 성미산로 150 1층",
+   "hint": "연남",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "그래픽 바이 대신",
+   "search_name": "그래픽 바이 대신",
+   "address_raw": "서울 송파구 위례순환로 387 대신위례센터 1관 지하1층",
+   "hint": "위례",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페 산아래",
+   "search_name": "카페 산아래",
+   "address_raw": "서울 강북구 삼양로181길 56 102호",
+   "hint": "우이",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

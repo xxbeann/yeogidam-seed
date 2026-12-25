@@ -1,0 +1,75 @@
+{
+ "code": "DgRjt7iElez",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "서음",
+   "search_name": "서음",
+   "address_raw": null,
+   "hint": "서울 홍대입구역",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "코이토",
+   "search_name": "코이토",
+   "address_raw": null,
+   "hint": "서울 신촌역",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "키그",
+   "search_name": "키그",
+   "address_raw": null,
+   "hint": "서울 연희동",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "결",
+   "search_name": "결",
+   "address_raw": null,
+   "hint": "서울 망원역",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "저스트키딩",
+   "search_name": "저스트키딩",
+   "address_raw": null,
+   "hint": "서울 망원역",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "버터와 나이프",
+   "search_name": "버터와 나이프",
+   "address_raw": null,
+   "hint": "서울 홍제역",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

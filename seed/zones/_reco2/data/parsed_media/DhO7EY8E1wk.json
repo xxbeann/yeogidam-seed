@@ -1,0 +1,77 @@
+{
+ "code": "DhO7EY8E1wk",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 40,
+ "places": [
+  {
+   "name_as_written": "선녀와 나물꾼",
+   "search_name": "선녀와 나물꾼",
+   "address_raw": null,
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "caption",
+   "confidence": "low"
+  },
+  {
+   "name_as_written": "목란",
+   "search_name": "목란",
+   "address_raw": null,
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "홍보각",
+   "search_name": "홍보각",
+   "address_raw": null,
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "에빗",
+   "search_name": "에빗",
+   "address_raw": null,
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "스와니예",
+   "search_name": "스와니예",
+   "address_raw": null,
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "삼원가든",
+   "search_name": "삼원가든",
+   "address_raw": null,
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "caption",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg"
+ ],
+ "unread": [
+  "선녀와 나물꾼은 캡션 단계에서 넘어온 값이나 흑수저 팀 별명이라 실제 식당 이름이 아닐 수 있음",
+  "화면에는 식당 이름이 없고 나머지 식당은 캡션에도 없음"
+ ]
+}

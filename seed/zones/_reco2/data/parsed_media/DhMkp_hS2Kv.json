@@ -1,0 +1,46 @@
+{
+ "code": "DhMkp_hS2Kv",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": null,
+ "places": [
+  {
+   "name_as_written": "챔필",
+   "search_name": "광주-기아챔피언스필드",
+   "address_raw": null,
+   "hint": "광주",
+   "phone": null,
+   "order": 0,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "국립광주과학관",
+   "search_name": "국립광주과학관",
+   "address_raw": null,
+   "hint": "광주",
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "광주문학관",
+   "search_name": "광주문학관",
+   "address_raw": null,
+   "hint": "광주",
+   "phone": null,
+   "order": 2,
+   "from": "caption",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg"
+ ],
+ "unread": []
+}

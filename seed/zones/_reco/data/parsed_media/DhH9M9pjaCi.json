@@ -1,0 +1,75 @@
+{
+ "code": "DhH9M9pjaCi",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "오비코히",
+   "search_name": "오비코히",
+   "address_raw": "서북구 성환읍 성환1로 263",
+   "hint": "천안",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "세이지하트",
+   "search_name": "세이지하트",
+   "address_raw": "서북구 불당29길 11-6",
+   "hint": "천안",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "실마리",
+   "search_name": "실마리",
+   "address_raw": "동남구 천중3길 7",
+   "hint": "천안",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "고요히",
+   "search_name": "고요히",
+   "address_raw": "서북구 불당16길 34-8",
+   "hint": "천안",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "웨더커피하우스",
+   "search_name": "웨더커피하우스",
+   "address_raw": "동남구 먹거리5길 8-1",
+   "hint": "천안",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "프럼브릿지 신부점",
+   "search_name": "프럼브릿지 신부점",
+   "address_raw": "동남구 먹거리3길 16",
+   "hint": "천안",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

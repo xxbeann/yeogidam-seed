@@ -1,0 +1,37 @@
+{
+ "code": "DhRwaC4CnsM",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": null,
+ "places": [
+  {
+   "name_as_written": "옛 전남도청",
+   "search_name": "옛 전남도청",
+   "address_raw": null,
+   "hint": "광주 동구",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "대인예술야시장",
+   "search_name": "대인예술야시장",
+   "address_raw": null,
+   "hint": "광주",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "medium"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg",
+  "sheet_03.jpg"
+ ],
+ "unread": []
+}

@@ -1,0 +1,75 @@
+{
+ "code": "DguNQmUjGtu",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "비지터",
+   "search_name": "비지터",
+   "address_raw": "종로구 옥인길 32-3 1층",
+   "hint": "서울 종로구 서촌",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "시노라",
+   "search_name": "시노라",
+   "address_raw": "종로구 자하문로 116",
+   "hint": "서울 종로구 서촌",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "토오베",
+   "search_name": "토오베",
+   "address_raw": "종로구 인사동길 62-4 3층",
+   "hint": "서울 종로구",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "레스피레베이커리카페 서촌",
+   "search_name": "레스피레베이커리카페 서촌",
+   "address_raw": "종로구 효자로13길 40-7",
+   "hint": "서울 종로구 서촌",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "엔들리스 써머",
+   "search_name": "엔들리스 써머",
+   "address_raw": "종로구 필운대로1길 31 1층",
+   "hint": "서울 종로구 서촌",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "참제철",
+   "search_name": "참제철",
+   "address_raw": "종로구 사직로 133-10 4층",
+   "hint": "서울 종로구 서촌",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

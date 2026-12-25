@@ -1,0 +1,45 @@
+{
+ "code": "DgUOWc2EkaL",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 3,
+ "places": [
+  {
+   "name_as_written": "에스더쉬퍼 서울",
+   "search_name": "에스더쉬퍼 서울",
+   "address_raw": null,
+   "hint": "서울",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "서울공예박물관",
+   "search_name": "서울공예박물관",
+   "address_raw": null,
+   "hint": "서울",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "대림미술관",
+   "search_name": "대림미술관",
+   "address_raw": null,
+   "hint": "서울",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

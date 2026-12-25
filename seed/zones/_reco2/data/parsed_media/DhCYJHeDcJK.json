@@ -1,0 +1,67 @@
+{
+ "code": "DhCYJHeDcJK",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 5,
+ "places": [
+  {
+   "name_as_written": "솔리튜드 서촌",
+   "search_name": "솔리튜드 서촌",
+   "address_raw": "서울 종로구 필운대로 11, 지하 1층",
+   "hint": "서울 종로구 서촌",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "레드망치 서촌점",
+   "search_name": "레드망치 서촌점",
+   "address_raw": null,
+   "hint": "서울 종로구 서촌",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "OFR 서울",
+   "search_name": "OFR 서울",
+   "address_raw": "서울 종로구 자하문로10길 9-4",
+   "hint": "서울 종로구 서촌",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "스코프 서촌 2호점",
+   "search_name": "스코프 서촌 2호점",
+   "address_raw": "서울 종로구 통인동 69, 서촌 2호점",
+   "hint": "서울 종로구 서촌",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "파틱",
+   "search_name": "파틱",
+   "address_raw": "서울 종로구 옥인3길 16, 1층",
+   "hint": "서울 종로구 서촌",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": [
+  "레드망치 서촌점 카드의 주소가 「충남 공주시 제민2길 3-2」로 적혀 있어 서촌점과 맞지 않으므로 주소를 비우고 힌트만 적음"
+ ]
+}

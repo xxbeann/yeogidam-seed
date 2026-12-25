@@ -1,0 +1,65 @@
+{
+ "code": "DgZYrChB95q",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 5,
+ "places": [
+  {
+   "name_as_written": "쌍룡동굴",
+   "search_name": "쌍룡동굴",
+   "address_raw": "제주 제주시 한림읍 협재리 2600",
+   "hint": "제주",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "구실잣밤나무 숲터널",
+   "search_name": "구실잣밤나무 숲터널",
+   "address_raw": "제주 제주시 구좌읍 덕천리 1544",
+   "hint": "제주",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "제주돌문화공원 설문대할망전시관",
+   "search_name": "제주돌문화공원 설문대할망전시관",
+   "address_raw": "제주 제주시 조천읍 남조로 2023",
+   "hint": "제주",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "물고랑소",
+   "search_name": "물고랑소",
+   "address_raw": "제주 서귀포시 남원읍 하례리 1897",
+   "hint": "제주",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "천미천",
+   "search_name": "천미천",
+   "address_raw": "제주 제주시 구좌읍 송당리 2808",
+   "hint": "제주",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

@@ -1,0 +1,75 @@
+{
+ "code": "DgYv-DLCJ9a",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "네모네",
+   "search_name": "네모네",
+   "address_raw": "서울 성동구 왕십리로6길 21 1층",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "바실렛",
+   "search_name": "바실렛",
+   "address_raw": "경기 김포시 김포한강9로75번길 142 1층",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "지로스터",
+   "search_name": "지로스터",
+   "address_raw": "충남 천안시 동남구 충절로 26",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "우든버러 우산점",
+   "search_name": "우든버러 우산점",
+   "address_raw": "전남광주 광산구 무진대로 279 상가동 1층",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "메르시네코",
+   "search_name": "메르시네코",
+   "address_raw": "서울 마포구 희우정로 47 1층",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "소설집",
+   "search_name": "소설집",
+   "address_raw": "강원 강릉시 진재골길 162-2 2층",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

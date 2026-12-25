@@ -1,0 +1,35 @@
+{
+ "code": "DhEmGwSGyxm",
+ "relevant": true,
+ "need_media": false,
+ "overseas": true,
+ "expected": 2,
+ "places": [
+  {
+   "name_as_written": "멜버른",
+   "search_name": "멜버른",
+   "address_raw": null,
+   "hint": "호주 멜버른",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "그레이트 오션 로드",
+   "search_name": "그레이트 오션 로드",
+   "address_raw": null,
+   "hint": "호주 멜버른 근교",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

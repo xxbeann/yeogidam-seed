@@ -1,0 +1,75 @@
+{
+ "code": "DgKKIkPApfX",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "구우",
+   "search_name": "구우",
+   "address_raw": "광진구 긴고랑로8길 60 2층",
+   "hint": "서울 광진구",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "온기집",
+   "search_name": "온기집",
+   "address_raw": "광진구 능동로31길 16 1층",
+   "hint": "서울 광진구",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "연필",
+   "search_name": "연필",
+   "address_raw": "광진구 면목로 12 1층 102호",
+   "hint": "서울 광진구",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "하스",
+   "search_name": "하스",
+   "address_raw": "광진구 능동로43길 38 1층",
+   "hint": "서울 광진구",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "제비둥지",
+   "search_name": "제비둥지",
+   "address_raw": "광진구 능동로32길 31 1층",
+   "hint": "서울 광진구",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "로컬타코야끼 군자",
+   "search_name": "로컬타코야끼 군자",
+   "address_raw": "광진구 군자로 166 1층",
+   "hint": "서울 광진구",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

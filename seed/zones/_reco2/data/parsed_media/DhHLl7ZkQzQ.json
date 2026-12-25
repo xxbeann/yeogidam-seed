@@ -1,0 +1,35 @@
+{
+ "code": "DhHLl7ZkQzQ",
+ "relevant": true,
+ "need_media": false,
+ "overseas": true,
+ "expected": null,
+ "places": [
+  {
+   "name_as_written": "후지산",
+   "search_name": "후지산",
+   "address_raw": null,
+   "hint": "일본",
+   "phone": null,
+   "order": 0,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "가와구치코역",
+   "search_name": "가와구치코역",
+   "address_raw": null,
+   "hint": "일본 가와구치코",
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "medium"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

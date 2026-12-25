@@ -1,0 +1,57 @@
+{
+ "code": "Dg1uCYxiOUo",
+ "relevant": true,
+ "need_media": false,
+ "overseas": true,
+ "expected": 4,
+ "places": [
+  {
+   "name_as_written": "그래피컬 일루미네이션 플러스",
+   "search_name": "그래피컬 일루미네이션 플러스",
+   "address_raw": null,
+   "hint": "일본 교토",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "니덱 교토 타워 크리스마스",
+   "search_name": "니덱 교토 타워",
+   "address_raw": null,
+   "hint": "일본 교토",
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "홀리데이 위드 유 2026",
+   "search_name": "홀리데이 위드 유",
+   "address_raw": null,
+   "hint": "일본 교토",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "아그네스 일루미네이션 2026",
+   "search_name": "아그네스 일루미네이션",
+   "address_raw": null,
+   "hint": "일본 교토",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "medium"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": [
+  "그래피컬 일루미네이션 플러스(대계단 125칸), 홀리데이 위드 유(4층 중정), 아그네스 일루미네이션(11/20~12/25, 학생들이 만든 조명)은 행사 이름만 있고 열리는 시설 이름이 화면에 없음"
+ ]
+}

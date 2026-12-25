@@ -1,0 +1,55 @@
+{
+ "code": "Dg_dmhIkfcY",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 4,
+ "places": [
+  {
+   "name_as_written": "인스파이어 엔터테인먼트 리조트 오로라",
+   "search_name": "인스파이어 엔터테인먼트 리조트",
+   "address_raw": null,
+   "hint": "인천 영종도",
+   "phone": null,
+   "order": 0,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "솔드아웃 용현점",
+   "search_name": "솔드아웃 용현점",
+   "address_raw": "미추홀구 독배로 390-1 1층",
+   "hint": "인천 미추홀구",
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "노다지복권방",
+   "search_name": "노다지복권방",
+   "address_raw": "미추홀구 한나루로 400 125호",
+   "hint": "인천 미추홀구",
+   "phone": null,
+   "order": 2,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "송도문화마루",
+   "search_name": "송도문화마루",
+   "address_raw": "랜드마크로94번길 21 송도오션파크베르디움 106동 옆",
+   "hint": "인천 송도",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

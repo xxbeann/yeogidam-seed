@@ -1,0 +1,45 @@
+{
+ "code": "Dg1PnXliABY",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 3,
+ "places": [
+  {
+   "name_as_written": "한남 북엇국",
+   "search_name": "한남북엇국",
+   "address_raw": "서울 용산구 독서당로 65-7",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "한남동 부대찌개",
+   "search_name": "한남부대찌개",
+   "address_raw": "서울 용산구 독서당로 65-11",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "향기고을",
+   "search_name": "향기고을",
+   "address_raw": "서울 용산구 한남대로18길 18",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

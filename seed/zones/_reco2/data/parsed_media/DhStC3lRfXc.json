@@ -1,0 +1,53 @@
+{
+ "code": "DhStC3lRfXc",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 3,
+ "places": [
+  {
+   "name_as_written": "요땡",
+   "search_name": "요땡",
+   "address_raw": null,
+   "hint": "독산",
+   "phone": "070-4038-6733",
+   "order": 0,
+   "from": "video",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "초심",
+   "search_name": "초심",
+   "address_raw": null,
+   "hint": "대전",
+   "phone": null,
+   "order": 1,
+   "from": "video",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "차이나는 중식당",
+   "search_name": "차이나는 중식당",
+   "address_raw": null,
+   "hint": "인천",
+   "phone": "032-861-8883",
+   "order": 2,
+   "from": "video",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg",
+  "sheet_03.jpg",
+  "sheet_04.jpg",
+  "sheet_05.jpg",
+  "sheet_06.jpg",
+  "sheet_07.jpg",
+  "sheet_08.jpg",
+  "sheet_09.jpg"
+ ],
+ "unread": []
+}

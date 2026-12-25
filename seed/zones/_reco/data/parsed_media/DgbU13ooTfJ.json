@@ -1,0 +1,49 @@
+{
+ "code": "DgbU13ooTfJ",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 5,
+ "places": [
+  {
+   "name_as_written": "뿡어당",
+   "search_name": "뿡어당",
+   "address_raw": null,
+   "hint": "성북구 성신여대",
+   "phone": null,
+   "order": 0,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "레드고구마붕어빵",
+   "search_name": "레드고구마붕어빵",
+   "address_raw": null,
+   "hint": "용산구 숙대입구",
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "오카니 보석 공방",
+   "search_name": "오카니 보석 공방",
+   "address_raw": "마포구 홍익로3길 20",
+   "hint": "마포구",
+   "phone": null,
+   "order": 2,
+   "from": "caption",
+   "confidence": "medium"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg"
+ ],
+ "unread": [
+  "김치, 초코 붕어빵(서안약국 옆, 효창공원)은 가게 이름이 없음",
+  "완두앙금 붕어빵(망원역 2번 출구)은 가게 이름이 없음"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "code": "Dg1nCPalNK0",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "목란",
+   "search_name": "목란",
+   "address_raw": "서울 서대문구 연희로15길 21",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "스와니예",
+   "search_name": "스와니예",
+   "address_raw": "서울 강남구 강남대로 652",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "가겐",
+   "search_name": "가겐",
+   "address_raw": "서울 강남구 압구정로80길 19-1",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "노뜨르",
+   "search_name": "노뜨르",
+   "address_raw": "서울 강남구 선릉로155길 13",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "트리드",
+   "search_name": "트리드",
+   "address_raw": "서울 강남구 선릉로162길 16",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "도량",
+   "search_name": "도량",
+   "address_raw": "서울 종로구 자하문로6길 6",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

@@ -1,0 +1,66 @@
+{
+ "code": "Dg5lZHkglKz",
+ "relevant": true,
+ "need_media": false,
+ "overseas": true,
+ "expected": 5,
+ "places": [
+  {
+   "name_as_written": "롯카테이 삿포로 본점",
+   "search_name": "롯카테이 삿포로 본점",
+   "address_raw": "6 Chome-3-3 Kita 4 Jonishi, Chuo Ward, Sapporo, Hokkaido",
+   "hint": "일본 삿포로",
+   "phone": null,
+   "order": 0,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "키타카로 삿포로본점",
+   "search_name": "키타카로 삿포로본점",
+   "address_raw": "5 Chome-1-2 Kita 1 Jonishi, Chuo Ward, Sapporo, Hokkaido",
+   "hint": "일본 삿포로",
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "파르페테리아 팔",
+   "search_name": "파르페테리아 팔",
+   "address_raw": "2 Chome-10-1 Minami 4 Jonishi, Chuo Ward, Sapporo, Hokkaido",
+   "hint": "일본 삿포로",
+   "phone": null,
+   "order": 2,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "파르페 커피 술 사토",
+   "search_name": "파르페 커피 술 사토",
+   "address_raw": "2 Chome-1-2 Minami 1 Jonishi, Chuo Ward, Sapporo, Hokkaido",
+   "hint": "일본 삿포로",
+   "phone": null,
+   "order": 3,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "And sweets! Sweets! buffet! Alice Sapporo Le Troyes store",
+   "search_name": "And sweets! Sweets! buffet! Alice Sapporo Le Troyes store",
+   "address_raw": "1 Chome-11 Odorinishi, Chuo Ward, Sapporo, Hokkaido",
+   "hint": "일본 삿포로",
+   "phone": null,
+   "order": 4,
+   "from": "caption",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg"
+ ],
+ "unread": []
+}

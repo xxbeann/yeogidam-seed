@@ -1,0 +1,75 @@
+{
+ "code": "DgovEF7jMHD",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "아르포",
+   "search_name": "아르포",
+   "address_raw": "경기 성남시 분당구 운중로146번길 15",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "티카",
+   "search_name": "티카",
+   "address_raw": "경기 성남시 분당구 동판교로52번길 21-17",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "버킷바이츠 판교",
+   "search_name": "버킷바이츠 판교",
+   "address_raw": "경기 성남시 분당구 동판교로52번길 15",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "호텔더일마",
+   "search_name": "호텔더일마",
+   "address_raw": "경기 성남시 분당구 산운로208번길 25",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "그램",
+   "search_name": "그램",
+   "address_raw": "경기 성남시 분당구 동판교로52번길 25-16",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페 악토버",
+   "search_name": "카페 악토버",
+   "address_raw": "경기 성남시 분당구 동판교로52번길 9",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

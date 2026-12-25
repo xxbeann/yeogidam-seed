@@ -1,0 +1,75 @@
+{
+ "code": "DhCYJ-YDl8f",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "사이커피 수성못",
+   "search_name": "사이커피 수성못",
+   "address_raw": "대구 수성구 무학로 123",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "르배 본점",
+   "search_name": "르배 본점",
+   "address_raw": "대구 수성구 화랑로8길 11-11",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카마멜라",
+   "search_name": "카마멜라",
+   "address_raw": "대구 중구 달구벌대로447길 34-11",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "따끈따끈베이커리",
+   "search_name": "따끈따끈베이커리",
+   "address_raw": "대구 중구 중앙대로 395",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "인더매스 삼덕",
+   "search_name": "인더매스 삼덕",
+   "address_raw": "대구 중구 공평로8길 29",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "애월빵공장",
+   "search_name": "애월빵공장",
+   "address_raw": "대구 북구 칠성남로 130",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

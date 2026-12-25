@@ -1,0 +1,75 @@
+{
+ "code": "DgJ1huJiH6F",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "푸어링아웃",
+   "search_name": "푸어링아웃",
+   "address_raw": "서대문구 연희로11나길 7-7",
+   "hint": "서울 서대문구",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "umoae",
+   "search_name": "umoae",
+   "address_raw": "용산구 한강대로84길 21-17 1층",
+   "hint": "서울 용산구",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "코유커피",
+   "search_name": "코유커피",
+   "address_raw": "양천구 목동로9길 26 1층",
+   "hint": "서울 양천구",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "미디움스",
+   "search_name": "미디움스",
+   "address_raw": "용산구 녹사평대로 234 2층",
+   "hint": "서울 용산구",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "구스커피앤바",
+   "search_name": "구스커피앤바",
+   "address_raw": "마포구 월드컵로17길 56 1층",
+   "hint": "서울 마포구",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "피롤츠 커피하우스",
+   "search_name": "피롤츠 커피하우스",
+   "address_raw": "용산구 한강대로 56-1 2층",
+   "hint": "서울 용산구",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

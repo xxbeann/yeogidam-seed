@@ -1,0 +1,75 @@
+{
+ "code": "DghAq1-jEWR",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "푸투라 서울",
+   "search_name": "푸투라 서울",
+   "address_raw": "서울 종로구 북촌로 61",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "박서보미술관",
+   "search_name": "박서보미술관",
+   "address_raw": "서울 서대문구 연희로24길 9-54",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "호암미술관",
+   "search_name": "호암미술관",
+   "address_raw": "경기 용인시 처인구 포곡읍 에버랜드로562번길 38",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "이함캠퍼스",
+   "search_name": "이함캠퍼스",
+   "address_raw": "경기 양평군 강하면 강남로 370-18",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "구하우스 미술관",
+   "search_name": "구하우스 미술관",
+   "address_raw": "경기 양평군 서종면 무내미길 49-12",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "소다미술관",
+   "search_name": "소다미술관",
+   "address_raw": "경기 화성시 효행로707번길 30",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

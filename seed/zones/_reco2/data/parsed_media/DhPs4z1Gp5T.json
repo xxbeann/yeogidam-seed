@@ -1,0 +1,37 @@
+{
+ "code": "DhPs4z1Gp5T",
+ "relevant": true,
+ "need_media": false,
+ "overseas": true,
+ "expected": null,
+ "places": [
+  {
+   "name_as_written": "Beach Club Guam (비치클럽 괌)",
+   "search_name": "비치클럽 괌",
+   "address_raw": null,
+   "hint": "괌",
+   "phone": null,
+   "order": 0,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "Hoshino Resorts RISONARE Guam (호시노 리조트 리조나레 괌)",
+   "search_name": "호시노 리조트 리조나레 괌",
+   "address_raw": null,
+   "hint": "괌",
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg",
+  "sheet_03.jpg"
+ ],
+ "unread": []
+}

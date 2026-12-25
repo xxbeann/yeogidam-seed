@@ -1,0 +1,75 @@
+{
+ "code": "DhCifdoFDxM",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "월하고택",
+   "search_name": "월하고택",
+   "address_raw": "경기 남양주시 수동면 입석리 514-9",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "우오현",
+   "search_name": "우오현",
+   "address_raw": "강원 평창군 봉평면 원길리 572-7",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "취호가",
+   "search_name": "취호가",
+   "address_raw": "강원 평창군 진부면 호명리 180-1",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "순천, 한가로이",
+   "search_name": "한가로이",
+   "address_raw": "전남광주 순천시 옥천동 226-19",
+   "hint": "전남 순천",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "대정연가",
+   "search_name": "대정연가",
+   "address_raw": "경북 봉화군 춘양면 서벽리 210",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "메종 드 루엘",
+   "search_name": "메종 드 루엘",
+   "address_raw": "제주 서귀포시 안덕면 대평로 11",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

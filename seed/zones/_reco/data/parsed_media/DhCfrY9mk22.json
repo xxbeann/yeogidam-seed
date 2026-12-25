@@ -1,0 +1,77 @@
+{
+ "code": "DhCfrY9mk22",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "사카",
+   "search_name": "사카",
+   "address_raw": "충남 천안시 서북구 봉정로 164 2층",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "스튜디오 테이스트",
+   "search_name": "스튜디오 테이스트",
+   "address_raw": "서울 중구 남대문로5길 9 8층 801호",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "수풀",
+   "search_name": "수풀",
+   "address_raw": "제주 제주시 한림읍 한수풀로 36 2층",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "이예하",
+   "search_name": "이예하",
+   "address_raw": "서울 종로구 자하문로12길 11-12 2층",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "캐비넷앤코 바이 투티에",
+   "search_name": "캐비넷앤코 바이 투티에",
+   "address_raw": "서울 종로구 자하문로12길 10-13",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "사물의 시간",
+   "search_name": "사물의 시간",
+   "address_raw": "경남 거제시 거제대로 3730 영진상가 204호",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg",
+  "sheet_03.jpg"
+ ],
+ "unread": []
+}

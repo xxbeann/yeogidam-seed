@@ -1,0 +1,70 @@
+{
+ "code": "Dg5J4NglGfJ",
+ "relevant": true,
+ "need_media": false,
+ "overseas": true,
+ "expected": 5,
+ "places": [
+  {
+   "name_as_written": "볼파크 크리스마스 요코하마 간나이 2026",
+   "search_name": "요코하마 스타디움",
+   "address_raw": null,
+   "hint": "일본 요코하마 간나이",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "아니베르셀 일루미네이션",
+   "search_name": "아니베르셀",
+   "address_raw": null,
+   "hint": "일본 요코하마",
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "요코하마 미나토미라이 윈터 홀리데이 2026",
+   "search_name": "요코하마 미나토미라이 윈터 홀리데이",
+   "address_raw": null,
+   "hint": "일본 요코하마 미나토미라이",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "2027 춘절 등화",
+   "search_name": "요코하마 중화거리",
+   "address_raw": null,
+   "hint": "일본 요코하마",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "퍼시피코 요코하마 라이트스케이프",
+   "search_name": "퍼시피코 요코하마",
+   "address_raw": null,
+   "hint": "일본 요코하마",
+   "phone": null,
+   "order": 4,
+   "from": "caption",
+   "confidence": "medium"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg"
+ ],
+ "unread": [
+  "볼파크 크리스마스(11/20~12/25)는 오늘 끝나는 행사이고, 찾을 이름은 사진 간판 YOKOHAMA STADIUM 에서 읽음",
+  "춘절 등화의 찾을 이름은 카드 설명의 「중화거리」에서 읽음",
+  "윈터 홀리데이는 열리는 건물 이름이 화면에 없음"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "code": "DgWtfcFiWd8",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "카페 티소트",
+   "search_name": "카페 티소트",
+   "address_raw": "서울 강서구 강서로12길 15",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "어질 인",
+   "search_name": "어질 인",
+   "address_raw": "서울 성동구 마조로9길 18",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "클럼지베이커리",
+   "search_name": "클럼지베이커리",
+   "address_raw": "서울 용산구 한강대로54길 31",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "위베이브베이크샵",
+   "search_name": "위베이브베이크샵",
+   "address_raw": "서울 관악구 남부순환로233길 16",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "레이어투레이어",
+   "search_name": "레이어투레이어",
+   "address_raw": "경기 수원시 팔달구 정조로 850",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "로위하우스",
+   "search_name": "로위하우스",
+   "address_raw": "서울 마포구 독막로15길 7",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

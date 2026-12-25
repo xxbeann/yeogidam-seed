@@ -1,0 +1,77 @@
+{
+ "code": "DhSQYeVh8Pl",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": null,
+ "places": [
+  {
+   "name_as_written": "신성다방",
+   "search_name": "신성다방",
+   "address_raw": "서울 영등포구 경인로78길 3-14 2층 202호",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "멜티도나",
+   "search_name": "멜티도나",
+   "address_raw": "서울 송파구 백제고분로9길 41-1 2층",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "구르다방",
+   "search_name": "구르다방",
+   "address_raw": "서울 송파구 백제고분로9길 41-1 2층",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "매일휴일",
+   "search_name": "매일휴일",
+   "address_raw": "서울 은평구 역말로9길 39-1 1층 매일휴일",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "만월다방 한강점",
+   "search_name": "만월다방 한강점",
+   "address_raw": "서울 마포구 토정로 130 5층",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페브릭",
+   "search_name": "카페브릭",
+   "address_raw": "서울 중랑구 신내역로1길 127-11",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": [
+  "멜티도나와 구르다방 카드의 주소가 같음(화면 표기 그대로 적음, 한쪽이 잘못 적힌 것일 수 있음)"
+ ]
+}

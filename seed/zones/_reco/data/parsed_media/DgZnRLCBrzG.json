@@ -1,0 +1,37 @@
+{
+ "code": "DgZnRLCBrzG",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": null,
+ "places": [
+  {
+   "name_as_written": "서장대",
+   "search_name": "서장대",
+   "address_raw": null,
+   "hint": "수원시",
+   "phone": null,
+   "order": 0,
+   "from": "caption",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "정지영로스터즈",
+   "search_name": "정지영로스터즈",
+   "address_raw": null,
+   "hint": "수원 행궁동",
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "medium"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg",
+  "sheet_03.jpg"
+ ],
+ "unread": []
+}

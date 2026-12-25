@@ -1,0 +1,45 @@
+{
+ "code": "DhSC0z_BeTV",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": null,
+ "places": [
+  {
+   "name_as_written": "olly BURGER",
+   "search_name": "올리버거",
+   "address_raw": null,
+   "hint": "서울 송파구",
+   "phone": null,
+   "order": 0,
+   "from": "video",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "오베베 베이커리",
+   "search_name": "오베베 베이커리",
+   "address_raw": null,
+   "hint": "서울 송파구",
+   "phone": null,
+   "order": 1,
+   "from": "video",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "시스스시",
+   "search_name": "시스스시",
+   "address_raw": null,
+   "hint": "서울 송파구",
+   "phone": null,
+   "order": 2,
+   "from": "video",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

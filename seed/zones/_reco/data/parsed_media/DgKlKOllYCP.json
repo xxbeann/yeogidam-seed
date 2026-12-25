@@ -1,0 +1,46 @@
+{
+ "code": "DgKlKOllYCP",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": null,
+ "places": [
+  {
+   "name_as_written": "bistro053",
+   "search_name": "bistro053",
+   "address_raw": "대구 달서구 당산로38길 13 1층",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "order": 0
+  },
+  {
+   "name_as_written": "그래비티 벽화거리",
+   "search_name": "그래비티 벽화거리",
+   "address_raw": "대구 달서구 야외음악당로39길 24",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "order": 1
+  },
+  {
+   "name_as_written": "도롱도롱",
+   "search_name": "도롱도롱",
+   "address_raw": "대구 달서구 야외음악당로39길 62 1층 21호",
+   "hint": null,
+   "phone": null,
+   "from": "image",
+   "confidence": "high",
+   "order": 2
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg"
+ ],
+ "unread": []
+}

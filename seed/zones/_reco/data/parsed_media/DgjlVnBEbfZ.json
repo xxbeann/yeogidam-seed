@@ -1,0 +1,75 @@
+{
+ "code": "DgjlVnBEbfZ",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": null,
+ "places": [
+  {
+   "name_as_written": "공공장소",
+   "search_name": "공공장소",
+   "address_raw": null,
+   "hint": "서울 이대역",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "미도",
+   "search_name": "미도",
+   "address_raw": null,
+   "hint": "서울 망원역",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "테라로사 여의도한강공원점",
+   "search_name": "테라로사 여의도한강공원점",
+   "address_raw": null,
+   "hint": "서울 여의나루역",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페 앙코라",
+   "search_name": "카페 앙코라",
+   "address_raw": null,
+   "hint": "서울 합정역",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페 푸르르",
+   "search_name": "카페 푸르르",
+   "address_raw": null,
+   "hint": "서울 합정역",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "화색",
+   "search_name": "화색",
+   "address_raw": null,
+   "hint": "서울 상수역",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

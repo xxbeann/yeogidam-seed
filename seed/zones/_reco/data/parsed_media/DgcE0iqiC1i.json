@@ -1,0 +1,75 @@
+{
+ "code": "DgcE0iqiC1i",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "익스프레스노원바이미라쥬",
+   "search_name": "익스프레스노원바이미라쥬",
+   "address_raw": "노원구 화랑로 608",
+   "hint": "서울",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "어니언 명동",
+   "search_name": "어니언 명동",
+   "address_raw": "중구 명동10길 35-18",
+   "hint": "서울",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "동남방앗간 한남",
+   "search_name": "동남방앗간 한남",
+   "address_raw": "용산구 유엔빌리지길 20",
+   "hint": "서울",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "잠시",
+   "search_name": "잠시",
+   "address_raw": "용산구 청파로 330-32 1층",
+   "hint": "서울",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "하일로",
+   "search_name": "하일로",
+   "address_raw": "강남구 선릉로153길 32 3층",
+   "hint": "서울",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "꼰떼",
+   "search_name": "꼰떼",
+   "address_raw": "종로구 창의문로5길 6-1 1층",
+   "hint": "서울",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

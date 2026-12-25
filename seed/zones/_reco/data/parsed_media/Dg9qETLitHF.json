@@ -1,0 +1,75 @@
+{
+ "code": "Dg9qETLitHF",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "메리트리",
+   "search_name": "메리트리",
+   "address_raw": "서울 마포구 성미산로29안길 17 2층",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "17도씨",
+   "search_name": "17도씨",
+   "address_raw": "서울 마포구 양화로19길 22-16",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "쇼코엘",
+   "search_name": "쇼코엘",
+   "address_raw": "서울 중구 세종대로 136",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "하스초콜릿아뜰리에",
+   "search_name": "하스초콜릿아뜰리에",
+   "address_raw": "서울 강남구 선릉로120길 14",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "미라보 쇼콜라",
+   "search_name": "미라보 쇼콜라",
+   "address_raw": "서울 종로구 자하문로5길 6",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카펫",
+   "search_name": "카펫",
+   "address_raw": "서울 마포구 동교로9길 72",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

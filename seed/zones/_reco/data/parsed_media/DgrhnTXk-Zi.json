@@ -1,0 +1,75 @@
+{
+ "code": "DgrhnTXk-Zi",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "므므",
+   "search_name": "므므",
+   "address_raw": "전포동 215",
+   "hint": "부산",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "힙피",
+   "search_name": "힙피",
+   "address_raw": "전포동 354-17",
+   "hint": "부산",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "어거스타",
+   "search_name": "어거스타",
+   "address_raw": "광안동 103-3",
+   "hint": "부산",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "이내무목",
+   "search_name": "이내무목",
+   "address_raw": "구서동 246-26",
+   "hint": "부산",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "줄무늬토마토",
+   "search_name": "줄무늬토마토",
+   "address_raw": "전포동 193-18",
+   "hint": "부산",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "컵오브조이",
+   "search_name": "컵오브조이",
+   "address_raw": "전포동 235-3",
+   "hint": "부산",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

@@ -1,0 +1,76 @@
+{
+ "code": "DghcO72xAnK",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "러시아케익",
+   "search_name": "러시아케익",
+   "address_raw": "서울 중구 을지로42길 7",
+   "hint": "동대문",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "order": 0
+  },
+  {
+   "name_as_written": "파티세리후르츠",
+   "search_name": "파티세리후르츠",
+   "address_raw": "서울 강남구 선릉로155길 13-1 1층",
+   "hint": "압구정",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "order": 1
+  },
+  {
+   "name_as_written": "메르시네코",
+   "search_name": "메르시네코",
+   "address_raw": "서울 마포구 희우정로 47 1층",
+   "hint": "망원",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "order": 2
+  },
+  {
+   "name_as_written": "하츠베이커리",
+   "search_name": "하츠베이커리",
+   "address_raw": "서울 성동구 연무장길 37-14 1~3층",
+   "hint": "성수",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "order": 3
+  },
+  {
+   "name_as_written": "온뒤",
+   "search_name": "온뒤",
+   "address_raw": "서울 마포구 연남로3길 13 1층 102호",
+   "hint": "연남",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "order": 4
+  },
+  {
+   "name_as_written": "이인",
+   "search_name": "이인",
+   "address_raw": null,
+   "hint": "서울 관악구 서울대입구",
+   "phone": null,
+   "from": "video",
+   "confidence": "high",
+   "order": 5
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg"
+ ],
+ "unread": []
+}

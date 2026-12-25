@@ -1,0 +1,36 @@
+{
+ "code": "DguPZtwI0XM",
+ "relevant": true,
+ "need_media": false,
+ "overseas": true,
+ "expected": null,
+ "places": [
+  {
+   "name_as_written": "에메랄드 밸리",
+   "search_name": "에메랄드 밸리",
+   "address_raw": null,
+   "hint": "미국 괌",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "롯데 호텔 괌",
+   "search_name": "롯데 호텔 괌",
+   "address_raw": null,
+   "hint": "미국 괌",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg"
+ ],
+ "unread": []
+}

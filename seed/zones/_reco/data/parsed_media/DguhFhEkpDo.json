@@ -1,0 +1,65 @@
+{
+ "code": "DguhFhEkpDo",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 5,
+ "places": [
+  {
+   "name_as_written": "더그랜드롯데 서울 페닌슐라 라운지",
+   "search_name": "페닌슐라 라운지",
+   "address_raw": null,
+   "hint": "서울 더그랜드롯데 서울",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "그랜드하얏트 서울",
+   "search_name": "그랜드 하얏트 서울",
+   "address_raw": null,
+   "hint": "서울",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "프라다 뷰티",
+   "search_name": "프라다 뷰티 롯데백화점 본점",
+   "address_raw": null,
+   "hint": "서울 롯데백화점 본점 B1",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "까르띠에 메종 청담",
+   "search_name": "까르띠에 메종 청담",
+   "address_raw": null,
+   "hint": "서울 청담",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "어반소피스티케이션 안국",
+   "search_name": "어반소피스티케이션 안국",
+   "address_raw": null,
+   "hint": "서울 안국",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

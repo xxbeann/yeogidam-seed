@@ -1,0 +1,66 @@
+{
+ "code": "DhCbX1QkxTl",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 5,
+ "places": [
+  {
+   "name_as_written": "라멘 새노야",
+   "search_name": "라멘 새노야",
+   "address_raw": null,
+   "hint": "서울 왕십리역",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "로스트비프 산볼",
+   "search_name": "로스트비프 산볼",
+   "address_raw": null,
+   "hint": "서울 망원역",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "보데가캣",
+   "search_name": "보데가캣",
+   "address_raw": null,
+   "hint": "서울 충무로역",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "충푸",
+   "search_name": "충푸",
+   "address_raw": "충무로4가 149-22",
+   "hint": "서울 충무로역",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "아찌",
+   "search_name": "아찌",
+   "address_raw": null,
+   "hint": "서울 공릉역",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg"
+ ],
+ "unread": []
+}

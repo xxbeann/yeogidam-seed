@@ -1,0 +1,75 @@
+{
+ "code": "Dg7FOnFATBu",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "1인 1잔",
+   "search_name": "1인 1잔",
+   "address_raw": "서울 은평구 연서로 534",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "1인 1상",
+   "search_name": "1인 1상",
+   "address_raw": "서울 은평구 연서로 534",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "진관사",
+   "search_name": "진관사",
+   "address_raw": "서울 은평구 진관길 73",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "피카힐",
+   "search_name": "피카힐",
+   "address_raw": "서울 은평구 연서로48길 33",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "구름집",
+   "search_name": "구름집",
+   "address_raw": "서울 은평구 연서로48길 33-1",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "새시로",
+   "search_name": "새시로",
+   "address_raw": "서울 은평구 서오릉로7길 14",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

@@ -1,0 +1,75 @@
+{
+ "code": "DgZSTYZCCVY",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "아트나인",
+   "search_name": "아트나인",
+   "address_raw": "서울 동작구 동작대로 89",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "무비랜드",
+   "search_name": "무비랜드",
+   "address_raw": "서울 성동구 연무장길 5-5",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "라이카시네마",
+   "search_name": "라이카시네마",
+   "address_raw": "서울 서대문구 연희로8길 18",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "씨네큐브",
+   "search_name": "씨네큐브",
+   "address_raw": "서울 종로구 새문안로 68",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "인디스페이스",
+   "search_name": "인디스페이스",
+   "address_raw": "서울 마포구 양화로 176",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "에무시네마",
+   "search_name": "에무시네마",
+   "address_raw": "서울 종로구 경희궁1가길 7",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

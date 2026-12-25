@@ -1,0 +1,75 @@
+{
+ "code": "Dg3-F0-GTDE",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "스티머스 커피하우스",
+   "search_name": "스티머스 커피하우스",
+   "address_raw": "경기 과천시 뒷골2로 65",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페론디",
+   "search_name": "카페론디",
+   "address_raw": "경기 과천시 뒷골로 75",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "배시시홈",
+   "search_name": "배시시홈",
+   "address_raw": "경기 과천시 과천대로7마길 19",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "마이알레",
+   "search_name": "마이알레",
+   "address_raw": "경기 과천시 삼부골3로 17",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페 밍밍",
+   "search_name": "카페 밍밍",
+   "address_raw": "경기 과천시 용마로 12",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "브렉키 과천",
+   "search_name": "브렉키 과천",
+   "address_raw": "경기 과천시 안골길 48",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

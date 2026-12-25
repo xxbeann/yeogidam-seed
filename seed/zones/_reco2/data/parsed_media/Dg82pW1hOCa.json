@@ -1,0 +1,87 @@
+{
+ "code": "Dg82pW1hOCa",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "숲 속 웰니스 체험시설",
+   "search_name": "숲속웰니스체험시설",
+   "address_raw": "전남광주 영암군 영암읍 영암로 1482-47",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "영암곤충박물관",
+   "search_name": "영암곤충박물관",
+   "address_raw": "전남광주 영암군 영암읍 회문리 26-4",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "무화가",
+   "search_name": "무화가",
+   "address_raw": "전남광주 영암군 영암읍 남풍리 61-4",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "예담은",
+   "search_name": "예담은",
+   "address_raw": "전남광주 영암군 군서면 도갑리 756-1",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "꽃따리농장",
+   "search_name": "꽃따리농장",
+   "address_raw": null,
+   "hint": "전남 영암군",
+   "phone": null,
+   "order": 4,
+   "from": "video",
+   "confidence": "high",
+   "note": "캡션에는 없고 영상 제목 자막에만 나옴"
+  },
+  {
+   "name_as_written": "언제나봄날",
+   "search_name": "언제나봄날",
+   "address_raw": "전남광주 영암군 영암읍 동무리 155-3",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "caption",
+   "confidence": "high",
+   "note": "영상 표기는 「언제나,봄날」"
+  },
+  {
+   "name_as_written": "새실",
+   "search_name": "새실",
+   "address_raw": "전남광주 영암군 영암읍 용흥리 258-1",
+   "hint": null,
+   "phone": null,
+   "order": 6,
+   "from": "caption",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

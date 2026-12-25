@@ -1,0 +1,44 @@
+{
+ "code": "DhWefyDOkJO",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 3,
+ "places": [
+  {
+   "name_as_written": "춘천 지촌리",
+   "search_name": "춘천 지촌리",
+   "address_raw": null,
+   "hint": "강원 춘천",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "홍천 모곡 밤벌유원지 인근 배바위",
+   "search_name": "모곡 밤벌유원지 배바위",
+   "address_raw": null,
+   "hint": "강원 홍천",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "안동 대사리",
+   "search_name": "안동 대사리",
+   "address_raw": null,
+   "hint": "경북 안동",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg"
+ ],
+ "unread": []
+}

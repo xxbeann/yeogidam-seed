@@ -1,0 +1,85 @@
+{
+ "code": "Dg7OC60H6Cq",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": null,
+ "places": [
+  {
+   "name_as_written": "남원예촌지구",
+   "search_name": "남원예촌",
+   "address_raw": null,
+   "hint": "남원",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "임실치즈테마파크",
+   "search_name": "임실치즈테마파크",
+   "address_raw": null,
+   "hint": "임실",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "변산해수욕장",
+   "search_name": "변산해수욕장",
+   "address_raw": null,
+   "hint": "부안",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "해뜰마루",
+   "search_name": "해뜰마루",
+   "address_raw": null,
+   "hint": "부안 부안읍",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "계중마을회관",
+   "search_name": "계중마을회관",
+   "address_raw": null,
+   "hint": "부안 계화면",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "백산성지",
+   "search_name": "백산성지",
+   "address_raw": null,
+   "hint": "부안 백산면",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "medium"
+  },
+  {
+   "name_as_written": "노송광장",
+   "search_name": "노송광장",
+   "address_raw": "전북특별자치도 전주시 완산구 노송광장로 10",
+   "hint": "전주",
+   "phone": null,
+   "order": 6,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

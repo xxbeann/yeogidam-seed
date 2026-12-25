@@ -1,0 +1,75 @@
+{
+ "code": "DhFYc4CE_z4",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "우즈웨일",
+   "search_name": "우즈웨일",
+   "address_raw": "서울 종로구 종로 88",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "BAR420",
+   "search_name": "BAR420",
+   "address_raw": "서울 종로구 종로16길 31-6",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "동남방앗간 한남점",
+   "search_name": "동남방앗간 한남점",
+   "address_raw": "서울 용산구 유엔빌리지길 20",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "빛과소금 연남점",
+   "search_name": "빛과소금 연남점",
+   "address_raw": "서울 마포구 동교로41길 32",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "아마도",
+   "search_name": "아마도",
+   "address_raw": "서울 서대문구 연희로 89",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "위하우스",
+   "search_name": "위하우스",
+   "address_raw": "서울 성동구 왕십리로4길 24-19",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

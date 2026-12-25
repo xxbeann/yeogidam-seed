@@ -1,0 +1,75 @@
+{
+ "code": "DhNG07CiM3n",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "오드쓰북",
+   "search_name": "오드쓰북",
+   "address_raw": "서울 중구 퇴계로83길 5",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "어바웃더챕터",
+   "search_name": "어바웃더챕터",
+   "address_raw": "서울 성동구 서울숲4길 20-1",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "챈스온썸원",
+   "search_name": "챈스온썸원",
+   "address_raw": "경기 수원시 장안구 팔달로 257",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "수원 지관서가",
+   "search_name": "수원 지관서가",
+   "address_raw": "경기 수원시 팔달구 월드컵로381번길 2",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "북카페 반월",
+   "search_name": "북카페 반월",
+   "address_raw": "부산 남구 용소로14번길 15",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페꼼마 합정점",
+   "search_name": "카페꼼마 합정점",
+   "address_raw": "서울 마포구 포은로 49",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

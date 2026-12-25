@@ -1,0 +1,75 @@
+{
+ "code": "DhPW_QDDXts",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "썸머러너",
+   "search_name": "썸머러너",
+   "address_raw": "서울 강동구 천호대로 989",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "솔리",
+   "search_name": "솔리",
+   "address_raw": "서울 강동구 천호대로155길 21",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "리버릿지",
+   "search_name": "리버릿지",
+   "address_raw": "서울 강동구 구천면로 150",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "로우앵글클럽",
+   "search_name": "로우앵글클럽",
+   "address_raw": "서울 강동구 천중로 32",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "만게츠 천호점",
+   "search_name": "만게츠 천호점",
+   "address_raw": "서울 강동구 천호대로155길 24",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "천호문구완구거리",
+   "search_name": "천호문구완구거리",
+   "address_raw": "서울 강동구 천호동 456-16",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

@@ -1,0 +1,75 @@
+{
+ "code": "DhUZwzNGlT_",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "온클라우드나인",
+   "search_name": "온클라우드나인",
+   "address_raw": "경기 화성시 동탄구 동탄공원로3길 10-14",
+   "hint": "경기 화성시 동탄",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페그루비",
+   "search_name": "카페그루비",
+   "address_raw": "경기도 화성시 동탄반석로172",
+   "hint": "경기 화성시 동탄",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "백금당",
+   "search_name": "백금당",
+   "address_raw": "경기 화성시 동탄구 동탄순환대로3길 28-23",
+   "hint": "경기 화성시 동탄",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "커피너드",
+   "search_name": "커피너드",
+   "address_raw": "경기 화성시 동탄구 동탄기흥로257번나길 40-7",
+   "hint": "경기 화성시 동탄",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "고매커피",
+   "search_name": "고매커피",
+   "address_raw": "경기 용인시 기흥구 원고매로2번길 85-2",
+   "hint": "경기 용인시 기흥구",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "미루꾸커피 동탄점",
+   "search_name": "미루꾸커피 동탄점",
+   "address_raw": "경기 화성시 동탄구 동탄치동천로4길 6-10",
+   "hint": "경기 화성시 동탄",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

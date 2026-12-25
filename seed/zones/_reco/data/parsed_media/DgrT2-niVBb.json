@@ -1,0 +1,75 @@
+{
+ "code": "DgrT2-niVBb",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "오차르",
+   "search_name": "오차르",
+   "address_raw": "인천 서해구 청라에메랄드로149번길 12",
+   "hint": "인천 청라",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "로이스바이앤티진",
+   "search_name": "로이스바이앤티진",
+   "address_raw": "인천 서해구 청라커낼로319번길 11-1",
+   "hint": "인천 청라",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "프룻대디 카페 앤 펍",
+   "search_name": "프룻대디 카페 앤 펍",
+   "address_raw": "인천 서해구 보석로 18",
+   "hint": "인천 청라",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "어롱사이드",
+   "search_name": "어롱사이드",
+   "address_raw": "인천 서해구 크리스탈로74번길 7-27",
+   "hint": "인천 청라",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "하로로",
+   "search_name": "하로로",
+   "address_raw": "인천 서해구 청라커낼로260번길 7-11",
+   "hint": "인천 청라",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "모다치",
+   "search_name": "모다치",
+   "address_raw": "인천 서해구 청라커낼로260번길 7-15",
+   "hint": "인천 청라",
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

@@ -81,3 +81,6 @@ seed/zones/_reco*/data/dropped*.txt
 seed/zones/_reco*/data/screen/old/
 seed/zones/_reco*/data/google/dom_in_*
 seed/zones/_reco*/data/appcheck/recheck_[0-9].md
+
+# 2차 시드의 사진 판독 결과는 에이전트가 읽은 것이라 스크립트로 다시 만들 수 없어 커밋한다
+!seed/zones/_reco*/data/parsed_media/

@@ -1,0 +1,45 @@
+{
+ "code": "DhRfK0Xkg7C",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 3,
+ "places": [
+  {
+   "name_as_written": "인천문화예술회관",
+   "search_name": "인천문화예술회관",
+   "address_raw": null,
+   "hint": "인천",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "강화천문과학관",
+   "search_name": "강화천문과학관",
+   "address_raw": null,
+   "hint": "인천 강화",
+   "phone": null,
+   "order": 1,
+   "from": "caption",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "대박천하마트",
+   "search_name": "대박천하마트",
+   "address_raw": "부평구 굴포로 48",
+   "hint": "인천 부평구",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

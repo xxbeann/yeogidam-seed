@@ -1,0 +1,85 @@
+{
+ "code": "DhU1Q-WAa7Y",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 7,
+ "places": [
+  {
+   "name_as_written": "사케바 코드",
+   "search_name": "사케바 코드",
+   "address_raw": "서울 성동구 성덕정길 112-1",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "사케마스터 태오",
+   "search_name": "사케마스터 태오",
+   "address_raw": "서울 강남구 언주로147길 18",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "유잔",
+   "search_name": "유잔",
+   "address_raw": "서울 용산구 한강대로 162-2",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "유희",
+   "search_name": "유희",
+   "address_raw": "서울 강남구 삼성로147길 8",
+   "hint": "가로수길",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "탄바",
+   "search_name": "탄바",
+   "address_raw": "서울 마포구 도화길 6-3",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "사케모리",
+   "search_name": "사케모리",
+   "address_raw": "서울 서초구 서초대로 347",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "더핸드",
+   "search_name": "더핸드",
+   "address_raw": "서울 영등포구 당산로16길 3-1",
+   "hint": null,
+   "phone": null,
+   "order": 6,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

@@ -1,0 +1,75 @@
+{
+ "code": "Dgj6Fm0inWT",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 6,
+ "places": [
+  {
+   "name_as_written": "Uig (우이그)",
+   "search_name": "우이그",
+   "address_raw": "서울 마포구 망원로3길 7",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페 왈라",
+   "search_name": "카페 왈라",
+   "address_raw": "서울 중구 퇴계로36길 27",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "하우스 키루",
+   "search_name": "하우스 키루",
+   "address_raw": "서울 마포구 성미산로 174",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "카페미우",
+   "search_name": "카페미우",
+   "address_raw": "서울 용산구 새창로14길 7",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "HOMIE COFFEE (호미커피)",
+   "search_name": "호미커피",
+   "address_raw": "서울 중구 청파로 463-25",
+   "hint": null,
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "치즈매",
+   "search_name": "치즈매",
+   "address_raw": "서울 마포구 양화로6길 57-13",
+   "hint": null,
+   "phone": null,
+   "order": 5,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

@@ -1,0 +1,55 @@
+{
+ "code": "DguQMcFo8xM",
+ "relevant": true,
+ "need_media": false,
+ "overseas": false,
+ "expected": 4,
+ "places": [
+  {
+   "name_as_written": "운현궁 양관",
+   "search_name": "운현궁 양관",
+   "address_raw": "서울 종로구 삼일대로 460",
+   "hint": null,
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "한국기독교장로회총회 선교교육원",
+   "search_name": "한국기독교장로회총회 선교교육원",
+   "address_raw": "서울 서대문구 경기대로 55",
+   "hint": null,
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "약현성당",
+   "search_name": "약현성당",
+   "address_raw": "서울 중구 청파로 447-1",
+   "hint": null,
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "월곡산",
+   "search_name": "월곡산",
+   "address_raw": "서울 성북구 상월곡동 산 1-1",
+   "hint": null,
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}

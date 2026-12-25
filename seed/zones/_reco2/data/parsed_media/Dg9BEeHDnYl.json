@@ -1,0 +1,65 @@
+{
+ "code": "Dg9BEeHDnYl",
+ "relevant": true,
+ "need_media": false,
+ "overseas": true,
+ "expected": 5,
+ "places": [
+  {
+   "name_as_written": "KOMEHYO",
+   "search_name": "KOMEHYO",
+   "address_raw": "2 Chome-7-18 Ginza, Chuo City, Tokyo",
+   "hint": "일본 도쿄 긴자",
+   "phone": null,
+   "order": 0,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "BRAND OFF",
+   "search_name": "BRAND OFF",
+   "address_raw": "5 Chome-5-9 Ginza, Chuo City, Tokyo",
+   "hint": "일본 도쿄 긴자",
+   "phone": null,
+   "order": 1,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "GALLERY RARE Ginza Main Store",
+   "search_name": "GALLERY RARE Ginza Main Store",
+   "address_raw": "5 Chome-5-9 Ginza, Chuo City, Tokyo",
+   "hint": "일본 도쿄 긴자",
+   "phone": null,
+   "order": 2,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "OKURA 긴자 본점",
+   "search_name": "OKURA 긴자 본점",
+   "address_raw": "2 Chome-4-19 Ginza, Chuo City, Tokyo",
+   "hint": "일본 도쿄 긴자",
+   "phone": null,
+   "order": 3,
+   "from": "image",
+   "confidence": "high"
+  },
+  {
+   "name_as_written": "Daikokuya Ginza",
+   "search_name": "Daikokuya Ginza",
+   "address_raw": "5-chōme-4-15 Ginza, Chuo City, Tokyo",
+   "hint": "일본 도쿄 긴자",
+   "phone": null,
+   "order": 4,
+   "from": "image",
+   "confidence": "high"
+  }
+ ],
+ "skip_reason": null,
+ "media_read": [
+  "sheet_00.jpg",
+  "sheet_01.jpg"
+ ],
+ "unread": []
+}
