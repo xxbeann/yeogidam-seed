@@ -1,0 +1,1055 @@
+[
+ {
+  "code": "DgJvDHfI1Mg",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "해외 여행지 밸런스 게임 글"
+ },
+ {
+  "code": "DgJnhhnIyZA",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "스이카 펭귄 은퇴 캠페인 뉴스"
+ },
+ {
+  "code": "DgJksIgI4BE",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "해돋이 임시열차 운행 뉴스"
+ },
+ {
+  "code": "DgJhAPToxqH",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "일본 세븐일레븐 콜라보 상품 출시 뉴스"
+ },
+ {
+  "code": "DgHzaI7o9Es",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 6,
+  "places": [
+   {
+    "name_as_written": "오라카이 송도파크 호텔",
+    "search_name": "오라카이 송도파크 호텔",
+    "address_raw": null,
+    "hint": "송도",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "그랜드 워커힐 서울",
+    "search_name": "그랜드 워커힐 서울",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "노보텔 앰배서더 서울 동대문",
+    "search_name": "노보텔 앰배서더 서울 동대문",
+    "address_raw": null,
+    "hint": "서울 동대문",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "글래드 여의도",
+    "search_name": "글래드 여의도",
+    "address_raw": null,
+    "hint": "여의도",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "풀만 앰배서더 서울 이스트폴",
+    "search_name": "풀만 앰배서더 서울 이스트폴",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "호텔아델라 부산 영도",
+    "search_name": "호텔아델라 부산 영도",
+    "address_raw": null,
+    "hint": "부산 영도",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgHQoxvI4c1",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "나고야 항공권 할인 프로모션 글"
+ },
+ {
+  "code": "DgHCuVlo_Dw",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "아다치 미술관",
+    "search_name": "아다치 미술관",
+    "address_raw": null,
+    "hint": "일본 시마네현 야스기",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgG80RHI3sv",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "슈퍼문 관측 뉴스"
+ },
+ {
+  "code": "DgcGfyCk7Rs",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 5,
+  "places": [
+   {
+    "name_as_written": "더 마고 그릴",
+    "search_name": "JW 메리어트 호텔 서울 더 마고 그릴",
+    "address_raw": "서울 서초구 신반포로 176 7층",
+    "hint": "서울 서초구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "더 테라스 키친",
+    "search_name": "그랜드 하얏트 서울 더 테라스 키친",
+    "address_raw": "서울 용산구 소월로 322 로비층",
+    "hint": "서울 용산구",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "더 마켓 키친",
+    "search_name": "포시즌스 호텔 서울 더 마켓 키친",
+    "address_raw": "서울 종로구 새문안로 97 LL층",
+    "hint": "서울 종로구",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "코너스톤",
+    "search_name": "파크 하얏트 서울 코너스톤",
+    "address_raw": "서울 강남구 테헤란로 606 2층",
+    "hint": "서울 강남구",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "모모카페",
+    "search_name": "코트야드 메리어트 서울 명동 모모카페",
+    "address_raw": "서울 중구 남대문로 9 2층",
+    "hint": "서울 중구",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgbfc2cE6bJ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "카페씨떼 성수",
+    "search_name": "카페씨떼 성수",
+    "address_raw": "서울 성동구 성수이로 71",
+    "hint": "서울 성동구 성수동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgUnpbkEzUs",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "이화에 월백하고",
+    "search_name": "이화에 월백하고",
+    "address_raw": "강원도 평창군 평창읍 고길천로 859",
+    "hint": "강원도 평창군 평창읍",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgRzqQMzv_n",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "그랜드 인터컨티넨탈 서울 파르나스 로비 라운지&바",
+    "search_name": "그랜드 인터컨티넨탈 서울 파르나스 로비 라운지&바",
+    "address_raw": "서울 강남구 테헤란로 521 1층",
+    "hint": "서울 강남구 삼성동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgOt0PyE55d",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 11,
+  "places": [
+   {
+    "name_as_written": "나바호",
+    "search_name": "나바호",
+    "address_raw": "경기도 파주시 하우고개길 174",
+    "hint": "경기도 파주시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "로즈스텔라 정원",
+    "search_name": "로즈스텔라 정원",
+    "address_raw": "인천 계양구 다남로143번길 12",
+    "hint": "인천 계양구",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "스웨이 커피스테이션",
+    "search_name": "스웨이 커피스테이션",
+    "address_raw": "서울 서대문구 연희로11길 61",
+    "hint": "서울 서대문구",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "마가렛 연남",
+    "search_name": "마가렛 연남",
+    "address_raw": "서울 마포구 성미산로29길 10",
+    "hint": "서울 마포구 연남",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "맨홀커피웨스턴 책방",
+    "search_name": "맨홀커피웨스턴 책방",
+    "address_raw": "서울 영등포구 영등포로27길 24",
+    "hint": "서울 영등포구",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "맨홀커피웨스턴",
+    "search_name": "맨홀커피웨스턴",
+    "address_raw": "서울 영등포구 영등포로27길 26",
+    "hint": "서울 영등포구",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "투하츠 베이커리",
+    "search_name": "투하츠 베이커리",
+    "address_raw": "경기도 의정부시 호국로 1800",
+    "hint": "경기도 의정부시",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "킴스델리마켓 일산",
+    "search_name": "킴스델리마켓 일산",
+    "address_raw": "경기도 고양시 일산동구 장항로 76-3",
+    "hint": "경기도 고양시 일산동구",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "포레스트아웃팅스 일산",
+    "search_name": "포레스트아웃팅스 일산",
+    "address_raw": "경기도 고양시 일산동구 고양대로 1124",
+    "hint": "경기도 고양시 일산동구",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "빠니드 엠 무니",
+    "search_name": "빠니드 엠 무니",
+    "address_raw": "서울 강남구 압구정로56길 16",
+    "hint": "서울 강남구",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "인크커피 가산",
+    "search_name": "인크커피 가산",
+    "address_raw": "서울 금천구 가산디지털2로 127-20",
+    "hint": "서울 금천구",
+    "phone": null,
+    "order": 10,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgMo1BWzPnB",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "인크커피 가산점",
+    "search_name": "인크커피 가산점",
+    "address_raw": "서울 금천구 가산디지털2로 127-20",
+    "hint": "서울 금천구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgKFAxokSGO",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "투하츠 베이커리",
+    "search_name": "투하츠 베이커리",
+    "address_raw": "경기도 의정부시 호국로 1800",
+    "hint": "경기도 의정부시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1DGcDhHT0",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "데이도트",
+    "search_name": "데이도트",
+    "address_raw": null,
+    "hint": "안양 범계",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgttSh1lFR4",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "낭만클럽",
+    "search_name": "낭만클럽",
+    "address_raw": "시민대로 280 샤르망스위트 오피스텔 1층 103호",
+    "hint": "안양 평촌",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgrGjc6FDeS",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "육심도",
+    "search_name": "육심도",
+    "address_raw": "서울 구로구 디지털로32나길 17-23 1층 103호",
+    "hint": "서울 구로구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DglwApYFADW",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "드므",
+    "search_name": "드므",
+    "address_raw": "충무로5길 24 4층",
+    "hint": "을지로3가",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgg76-cAd0X",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "사카바호빈",
+    "search_name": "사카바호빈",
+    "address_raw": "서울 강남구 언주로153길 13 1층 102호",
+    "hint": "서울 강남구 압구정",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgfAgT_E4Cf",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "카페 굿웨더 범계",
+    "search_name": "카페 굿웨더 범계",
+    "address_raw": "경기 안양시 동안구 평촌대로217번길 25 3층",
+    "hint": "경기 안양시 동안구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgZKX9fAV_f",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "데이에프터세븐",
+    "search_name": "데이에프터세븐",
+    "address_raw": null,
+    "hint": "안양 안양일번가",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgUnLRtlBHl",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "김쁘띠케이크",
+    "search_name": "김쁘띠케이크",
+    "address_raw": null,
+    "hint": "안양 의왕",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgPIAjAFDOR",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "오시",
+    "search_name": "오시",
+    "address_raw": null,
+    "hint": "일산",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgMHDMJlNuu",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "코무",
+    "search_name": "코무",
+    "address_raw": "서울 광진구 광나루로 434-1 1층",
+    "hint": "서울 광진구 군자",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgL6DBRFKe0",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "좋아서하는술집",
+    "search_name": "좋아서하는술집",
+    "address_raw": null,
+    "hint": "안양 범계",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgJYYHKAdCj",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "땀땀",
+    "search_name": "땀땀 롯데백화점 평촌점",
+    "address_raw": "롯백 지하 1층",
+    "hint": "안양 범계 롯데백화점 평촌점",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgG6va3gSev",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "주민센터",
+    "search_name": "주민센터",
+    "address_raw": "경기 안양시 동안구 평촌대로223번길 11 3층 307호",
+    "hint": "경기 안양시 동안구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgOjreCgRI5",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "패션 위시템 상품 추천 글"
+ },
+ {
+  "code": "DgMyc4jGPMw",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "강아지 인플루언서 소개 글"
+ },
+ {
+  "code": "DgMeBDmk_wS",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "온라인 영양제 상품 광고"
+ },
+ {
+  "code": "DgMdvYwk4_8",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "샤넬 홀리데이 팝업",
+    "search_name": "샤넬 홀리데이 팝업",
+    "address_raw": "서울특별시 성동구 성수이로7가길 9",
+    "hint": "서울특별시 성동구 성수",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgMWju7k6sU",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상생 캠페인 광고"
+ },
+ {
+  "code": "DgMTo6jknXV",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "개인 집 인테리어 소개 글"
+ },
+ {
+  "code": "DgMMyosiWvM",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "카페 푸에블로",
+    "search_name": "카페 푸에블로",
+    "address_raw": null,
+    "hint": "보문동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgMF6MUkt3l",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "온라인으로 파는 주방용품 브랜드 소개 글"
+ },
+ {
+  "code": "DgMCRfOE3Vv",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "착즙기 상품 광고"
+ },
+ {
+  "code": "DgL4NPtk7Tx",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgLtfETCYen",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "KFC 건대입구역점",
+    "search_name": "KFC 건대입구역점",
+    "address_raw": "서울 광진구 아차산로 225",
+    "hint": "서울 광진구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgKbQOFE9ce",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 10,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgKP9GTk45O",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgKHXK-E2ul",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "앤드지 [롯데아울렛 서울역점]",
+    "search_name": "앤드지 롯데아울렛 서울역점",
+    "address_raw": null,
+    "hint": "롯데아울렛 서울역점",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgJ_tS7Ezjq",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgJ06ick-fE",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgJnkn2kgQT",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "웹사이트 추천 글"
+ },
+ {
+  "code": "DgJg2GWEu3v",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "다이어트 식단 레시피 글"
+ },
+ {
+  "code": "DgJS-_YEycv",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgJMQTVEmdt",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "도시락 인스타 계정 소개 글"
+ },
+ {
+  "code": "DgHy2uaEyDR",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgHsKICk6sb",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "진성만두 망원본점",
+    "search_name": "진성만두 망원본점",
+    "address_raw": "서울 마포구 월드컵로13길 9 1층 2호",
+    "hint": "서울 마포구 망원",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgHh3Clzm5q",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "특정 지점 없는 원할머니보쌈 신메뉴 광고"
+ },
+ {
+  "code": "DgHRVGBk-pz",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgHNb2Fkz99",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "수건 상품 광고"
+ },
+ {
+  "code": "DgHC6oCGN5W",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 5,
+  "places": [
+   {
+    "name_as_written": "IN - N - OUT BURGER",
+    "search_name": "In-N-Out Burger",
+    "address_raw": null,
+    "hint": "미국 LA",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "crumbl cookies",
+    "search_name": "Crumbl Cookies",
+    "address_raw": null,
+    "hint": "미국 LA",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "Chili’s",
+    "search_name": "Chili's",
+    "address_raw": null,
+    "hint": "미국 LA",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "CHIPOTLE",
+    "search_name": "Chipotle",
+    "address_raw": null,
+    "hint": "미국 LA",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "Courage Bagels",
+    "search_name": "Courage Bagels",
+    "address_raw": null,
+    "hint": "미국 LA",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgG8H4mknOf",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "요이",
+    "search_name": "요이",
+    "address_raw": "서울 특별시 창덕궁1길 39 2F",
+    "hint": "서울 창덕궁1길",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgGuhqQk8KV",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ }
+]

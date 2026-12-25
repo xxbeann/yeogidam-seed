@@ -1,0 +1,1101 @@
+[
+ {
+  "code": "DgKF4ETz2Qn",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgH6vq4TCgM",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "한사발포차 한양대점",
+    "search_name": "한사발포차 한양대점",
+    "address_raw": "서울 성동구 마조로5길 11 1층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgG6rOATokN",
+  "relevant": true,
+  "need_media": true,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhU1RSDBI01",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "서울광장스케이트장",
+    "search_name": "서울광장 스케이트장",
+    "address_raw": null,
+    "hint": "서울시청",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "진진만두",
+    "search_name": "진진만두",
+    "address_raw": null,
+    "hint": "서울시청",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSQXRghVPr",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [],
+  "skip_reason": "지점을 알 수 없는 체인 브랜드의 신메뉴 홍보 글"
+ },
+ {
+  "code": "DhPrn4uhiEr",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "구슬커피&김동훈커피",
+    "search_name": "김동훈커피",
+    "address_raw": null,
+    "hint": "남대문",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhNL14mJJlI",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "닭궁뎅이",
+    "search_name": "닭궁뎅이",
+    "address_raw": null,
+    "hint": "안국",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhKh_ouB2UG",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "숙취해소제 상품 광고"
+ },
+ {
+  "code": "DhH9OA7hjlQ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "홍탁목포집",
+    "search_name": "홍탁목포집",
+    "address_raw": null,
+    "hint": "신당동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhCzossBaVf",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "뷰티 기기 상품 소개"
+ },
+ {
+  "code": "DhAO4qyBWSs",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "편의점 케이크 상품 소개"
+ },
+ {
+  "code": "Dg9qCJyBshV",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "스노우",
+    "search_name": "SNOWS 신치토세 공항",
+    "address_raw": "신치토세 공항 국제선 터미널 빌딩 3층",
+    "hint": "일본 홋카이도 신치토세 공항",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "스노우",
+    "search_name": "SNOWS 나리타 국제공항",
+    "address_raw": "나리타 국제공항 제1터미널 남쪽 윙 3층",
+    "hint": "일본 나리타 국제공항",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg7EyQ7EgLy",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "강남빈대떡",
+    "search_name": "강남빈대떡",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg4iTqRSthD",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg17nvWB0cT",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "김자순수제돈까스",
+    "search_name": "김자순수제돈까스",
+    "address_raw": null,
+    "hint": "잠실새내",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgwyH1yx0hX",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "편의점 추천 상품 광고"
+ },
+ {
+  "code": "DguVAavEoQL",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "유에린",
+    "search_name": "유에린",
+    "address_raw": null,
+    "hint": "잠실",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgroh6PRNuW",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "유진짬뽕",
+    "search_name": "유진짬뽕",
+    "address_raw": null,
+    "hint": "동대문",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgpJP8REhxh",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "산골",
+    "search_name": "산골",
+    "address_raw": null,
+    "hint": "봉천동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgmrNRESbH-",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "철철복집",
+    "search_name": "철철복집",
+    "address_raw": null,
+    "hint": "을지로",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgj7WM0kgI2",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "내고향소머리국밥",
+    "search_name": "내고향소머리국밥",
+    "address_raw": null,
+    "hint": "신도림",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dge5PT-yzEb",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "올리브영 세일 추천 상품 소개"
+ },
+ {
+  "code": "DgcMQ2IEvxa",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "월래순교자관",
+    "search_name": "월래순교자관",
+    "address_raw": null,
+    "hint": "가산디지털단지",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgZntRKSSEJ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "남해식당",
+    "search_name": "남해식당",
+    "address_raw": null,
+    "hint": "남대문시장",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgXLWqVkpzn",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "한잔의추억",
+    "search_name": "한잔의추억",
+    "address_raw": null,
+    "hint": "압구정",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgUdU8ORCKC",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "이복희해장",
+    "search_name": "이복희해장",
+    "address_raw": null,
+    "hint": "종로",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgR4k6YxkNB",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "레디영약국",
+    "search_name": "레디영약국",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgMvfJFktZ8",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "만포순대국",
+    "search_name": "만포순대국",
+    "address_raw": null,
+    "hint": "구로",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgKKL43x_zS",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "편의점 케이크 상품 소개"
+ },
+ {
+  "code": "DgHxMUzklun",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "황도바지락칼국수",
+    "search_name": "황도바지락칼국수",
+    "address_raw": null,
+    "hint": "송파",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhVDvlZT5g5",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "엔야",
+    "search_name": "엔야",
+    "address_raw": "전남광주 서구 운천로184번길 8 1층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhU2AmNz8pS",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "불탄왕뼈구이 첨단점",
+    "search_name": "불탄왕뼈구이 첨단점",
+    "address_raw": "전남광주 광산구 첨단중앙로124번길 51",
+    "hint": null,
+    "phone": "062-973-5236",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUmXaAzAfi",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "해안선 상무점",
+    "search_name": "해안선 상무점",
+    "address_raw": "전남광주 서구 상무평화로 101 해안선 1층",
+    "hint": null,
+    "phone": "0507-1332-8889",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSf1TxzYOr",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "봉선 온담",
+    "search_name": "온담 봉선점",
+    "address_raw": "전남광주 남구 봉선중앙로 55 1층 온담 봉선점",
+    "hint": null,
+    "phone": "0507-1367-2816",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSQVsCTT0C",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "대궐갈비",
+    "search_name": "대궐갈비",
+    "address_raw": "전남광주 나주시 남평읍 풍림죽림길 86",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhQBvS1TVW6",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "홍빈당",
+    "search_name": "홍빈당",
+    "address_raw": "전남광주 동구 동명로 6 지하1층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPzAuJz289",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "하모니과자점",
+    "search_name": "하모니과자점",
+    "address_raw": null,
+    "hint": "운남동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPef80z0Ya",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "시어링동명 상무본점",
+    "search_name": "시어링동명 상무본점",
+    "address_raw": "전남광주 서구 내방로 25 . 1층",
+    "hint": null,
+    "phone": "0507-1389-0968",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhNB0ndTQm3",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "타마",
+    "search_name": "타마",
+    "address_raw": "전남광주 동구 서석로7번길 12-31 1층",
+    "hint": null,
+    "phone": "0507-1375-8695",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhMX4gzzqpe",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "재주옥",
+    "search_name": "재주옥",
+    "address_raw": "전남광주 동구 동명로14번길 1-1 1층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhHNfIPTgsI",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "칠플레이스",
+    "search_name": "칠플레이스",
+    "address_raw": "전남광주 광산구 임방울대로800번길 71 4층 401, 402, 403, 404, 405 호",
+    "hint": null,
+    "phone": "0507-1485-1592",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhE8qCGTQLt",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "안나스키친",
+    "search_name": "안나스키친",
+    "address_raw": "전남광주 담양군 월산면 도개길 185",
+    "hint": null,
+    "phone": "0507-1490-7076",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhDJaxyTJLB",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "하모니과자점",
+    "search_name": "하모니과자점",
+    "address_raw": null,
+    "hint": "운남동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhC3MkcTq77",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "진초동순두부 북구청 전남대점",
+    "search_name": "진초동순두부 북구청 전남대점",
+    "address_raw": "전남광주 북구 호동로 11 1층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhAVvefzomO",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "사카바료",
+    "search_name": "사카바료",
+    "address_raw": "전남광주 동구 동명로26번길 34 2층",
+    "hint": null,
+    "phone": "0507-1306-9637",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhAJhd1zFNN",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "호아무이",
+    "search_name": "호아무이",
+    "address_raw": "전남광주 서구 상무시민로 96 2층 201호",
+    "hint": null,
+    "phone": "1600-1692",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg9p9PoT2qu",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "동녘 동명점",
+    "search_name": "동녘 동명점",
+    "address_raw": "전남광주 동구 동명로25번길 9-1 1층",
+    "hint": null,
+    "phone": "0507-1389-0349",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg43iEJTtba",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "프렌치페이지",
+    "search_name": "프렌치페이지",
+    "address_raw": "전남광주 동구 서석로7번길 12-35 1층",
+    "hint": null,
+    "phone": "0507-1439-0468",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg319Y6zKQB",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "요쿄우라멘",
+    "search_name": "요쿄우라멘",
+    "address_raw": "전남광주 북구 첨단연신로 88 1층 116호",
+    "hint": null,
+    "phone": "0507-1471-7504",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1TV76zhZR",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "국립여수해양기상과학관",
+    "search_name": "국립여수해양기상과학관",
+    "address_raw": "전남 여수시 오동도로 61-9",
+    "hint": null,
+    "phone": "1899-3520",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgw5_o7z06Q",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "유달리 광주상무점",
+    "search_name": "유달리 광주상무점",
+    "address_raw": "전남광주 서구 시청로 77 샌트럴시티오피스텔 1층",
+    "hint": null,
+    "phone": "062-381-0072",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgwriHRz8ij",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "히든벨리 샤브&갈비&카페&펜션",
+    "search_name": "히든벨리갈비",
+    "address_raw": "전남광주 곡성군 곡성읍 서계길 73-30 1층",
+    "hint": null,
+    "phone": "0507-1419-9669",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgwCQ0fTEua",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "카페 테라엔",
+    "search_name": "카페 테라엔",
+    "address_raw": "전남광주 곡성군 오곡면 오지7길 37",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgt5KvFTIdb",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "육장옥",
+    "search_name": "육장옥",
+    "address_raw": "전남광주 동구 제봉로140번길 8 1층",
+    "hint": null,
+    "phone": "0507-1413-2333",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgtlPoUTOFS",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "12월 13일에 끝난 팝업 행사"
+ },
+ {
+  "code": "DgpfHSLTKsH",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "첨단포차",
+    "search_name": "첨단포차",
+    "address_raw": null,
+    "hint": "첨단",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgpK0Mdz8VU",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "츄로오브츄로",
+    "search_name": "츄로오브츄로",
+    "address_raw": "전남광주 동구 동계천로 135-6 1층",
+    "hint": null,
+    "phone": "0507-1333-9761",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DghO55pThSl",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "상무알찜 광주 상무본점",
+    "search_name": "상무알찜 광주 상무본점",
+    "address_raw": "전남광주 서구 상무화원로32번길 13-14 1층",
+    "hint": null,
+    "phone": "062-382-6166",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgglbZFzsL6",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "크림집",
+    "search_name": "크림집",
+    "address_raw": "전남광주 광산구 하완길 26-12 1층, 2층",
+    "hint": null,
+    "phone": "0507-1377-6278",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgfNDdjTuYY",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "짜이짜이 야장포차 충장로",
+    "search_name": "짜이짜이 야장포차 충장로",
+    "address_raw": "전남광주 동구 충장로안길 5-3 1층",
+    "hint": null,
+    "phone": "0507-1426-3592",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ }
+]

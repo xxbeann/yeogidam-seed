@@ -1,0 +1,149 @@
+[
+ {
+  "code": "DhUsqXGyeKl",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 1,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPcvt7o53Q",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "국립중앙박물관",
+    "search_name": "국립중앙박물관",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgpF-Yphms_",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 6,
+  "places": [
+   {
+    "name_as_written": "타르틴베이커리 한남점",
+    "search_name": "타르틴베이커리 한남점",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "이태원점",
+    "search_name": "타르틴베이커리 이태원점",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "용산아이파크몰점",
+    "search_name": "타르틴베이커리 용산아이파크몰점",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "대치점",
+    "search_name": "타르틴베이커리 대치점",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "청담점",
+    "search_name": "타르틴베이커리 청담점",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "판교점",
+    "search_name": "타르틴베이커리 판교점",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPyv8SI3dK",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg93LQhk3Bv",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg9qCJyBshV",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "스노우",
+    "search_name": "SNOWS 신치토세 공항",
+    "address_raw": "신치토세 공항 국제선 터미널 빌딩 3층",
+    "hint": "일본 홋카이도 신치토세 공항",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "스노우",
+    "search_name": "SNOWS 나리타 국제공항",
+    "address_raw": "나리타 국제공항 제1터미널 남쪽 윙 3층",
+    "hint": "일본 나리타 국제공항",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ }
+]

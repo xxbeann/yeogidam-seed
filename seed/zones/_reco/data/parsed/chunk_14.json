@@ -1,0 +1,1148 @@
+[
+ {
+  "code": "Dgb-qXso-DS",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 5,
+  "places": [
+   {
+    "name_as_written": "프론트서울",
+    "search_name": "프론트서울",
+    "address_raw": "서울 강남구 도산대로11길 29",
+    "hint": "강남구",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   },
+   {
+    "name_as_written": "현대백화점 압구정본점",
+    "search_name": "현대백화점 압구정본점",
+    "address_raw": "서울 강남구 압구정로 165",
+    "hint": "강남구",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 1
+   },
+   {
+    "name_as_written": "동녘",
+    "search_name": "동녘",
+    "address_raw": "서울 강남구 도산대로11길 32",
+    "hint": "강남구",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 2
+   },
+   {
+    "name_as_written": "따우전드",
+    "search_name": "따우전드",
+    "address_raw": "서울 강남구 강남대로162길 36",
+    "hint": "강남구",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 3
+   },
+   {
+    "name_as_written": "캐리마켓 신사",
+    "search_name": "캐리마켓 신사",
+    "address_raw": "서울 강남구 가로수길 82",
+    "hint": "강남구",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 4
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgbu8mHyq0i",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 4,
+  "places": [
+   {
+    "name_as_written": "갓덴스시",
+    "search_name": "갓덴스시",
+    "address_raw": null,
+    "hint": "잠실 롯데캐슬플라자",
+    "phone": null,
+    "from": "caption",
+    "confidence": "medium",
+    "order": 0
+   },
+   {
+    "name_as_written": "빕스",
+    "search_name": "빕스",
+    "address_raw": null,
+    "hint": "잠실 롯데캐슬플라자",
+    "phone": null,
+    "from": "caption",
+    "confidence": "medium",
+    "order": 1
+   },
+   {
+    "name_as_written": "팀홀튼",
+    "search_name": "팀홀튼",
+    "address_raw": null,
+    "hint": "잠실 롯데캐슬플라자",
+    "phone": null,
+    "from": "caption",
+    "confidence": "medium",
+    "order": 2
+   },
+   {
+    "name_as_written": "니토리",
+    "search_name": "니토리",
+    "address_raw": null,
+    "hint": "잠실 롯데캐슬플라자",
+    "phone": null,
+    "from": "caption",
+    "confidence": "medium",
+    "order": 3
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgbhiTKI40h",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "마라톤 제한 정책 뉴스"
+ },
+ {
+  "code": "Dgbc2uhI6nH",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "화장품 상품 추천"
+ },
+ {
+  "code": "DgZ8kYTS1Lu",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "롯데월드",
+    "search_name": "롯데월드",
+    "address_raw": null,
+    "hint": "잠실",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgZ1htdyH6s",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "강원쩍집",
+    "search_name": "강원쩍집",
+    "address_raw": null,
+    "hint": "잠실 롯데월드몰",
+    "phone": null,
+    "from": "caption",
+    "confidence": "medium",
+    "order": 0
+   },
+   {
+    "name_as_written": "가치서울",
+    "search_name": "가치서울",
+    "address_raw": null,
+    "hint": "잠실 롯데백화점",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 1
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgZxqwDy6hJ",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 1,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgZw53aqj2V",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#따우전드 신사점",
+    "search_name": "따우전드 신사점",
+    "address_raw": "서울 강남구 강남대로162길 36",
+    "hint": "강남구",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgZv0DgK4o4",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "지하철 지연 현장 소식"
+ },
+ {
+  "code": "DgZpVEdy3fX",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "잠실한강공원",
+    "search_name": "잠실한강공원 헬스장",
+    "address_raw": null,
+    "hint": "송파구 잠실한강공원",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgZnytII6Rh",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "음료 광고 이벤트"
+ },
+ {
+  "code": "DgZh8N4owqt",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "롯데월드",
+    "search_name": "롯데월드",
+    "address_raw": null,
+    "hint": "송파 잠실",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgZhicdKnDs",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "롯데백화점 본점",
+    "search_name": "롯데백화점 본점",
+    "address_raw": null,
+    "hint": "명동",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgZeksiGLwV",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#스케줄",
+    "search_name": "스케줄",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgZePd6I9QM",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "포켓몬 트리 빌리지",
+    "search_name": "포켓몬 트리 빌리지",
+    "address_raw": null,
+    "hint": "청계천 장통교",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgZWIGXSor9",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "놀이기구 대기줄 현장 소식"
+ },
+ {
+  "code": "DgZISEcI3ke",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "끝난 팬클럽데이 행사(12.13 종료)"
+ },
+ {
+  "code": "DgYqLMsE-9q",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "새해 인사 게시물"
+ },
+ {
+  "code": "DgXTvUUoy3K",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "끝난 기간 한정 팝업(12.15 종료)"
+ },
+ {
+  "code": "DgXK9xEo1Y7",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#한과와락",
+    "search_name": "한과와락",
+    "address_raw": null,
+    "hint": "강남",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgXJnXImBXJ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 8,
+  "places": [
+   {
+    "name_as_written": "화이트 보물트리 전시회",
+    "search_name": "화이트 보물트리 전시회",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   },
+   {
+    "name_as_written": "샤넬 홀리데이 팝업",
+    "search_name": "샤넬 홀리데이 팝업",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 1
+   },
+   {
+    "name_as_written": "디즈니 스타라이트 빌리지",
+    "search_name": "디즈니 스타라이트 빌리지",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 2
+   },
+   {
+    "name_as_written": "해리포터 호그와트 특별전",
+    "search_name": "해리포터 호그와트 특별전",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 3
+   },
+   {
+    "name_as_written": "루에브르 팝업",
+    "search_name": "루에브르 팝업",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 4
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgXJBV4owp1",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "석촌호수 동호 수변무대",
+    "search_name": "석촌호수 동호 수변무대",
+    "address_raw": null,
+    "hint": "송파구 석촌호수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgXGy3tmHis",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#디즈니스타라이트팝업",
+    "search_name": "디즈니 스타라이트 빌리지 팝업",
+    "address_raw": "성수 에스팩토리 D동 1층",
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgXC7GnGIqq",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#해리포터호그와트특별전",
+    "search_name": "해리포터 호그와트 특별전",
+    "address_raw": "서울 성동구 서울숲2길 32-14 갤러리아포레 G층 B2 (더서울라이티움)",
+    "hint": "성동구 서울숲",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgXBzVmI7-H",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "아파트 시세 뉴스"
+ },
+ {
+  "code": "DgW7OBio-4I",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "끝난 기간 한정 팝업(12.16 종료)"
+ },
+ {
+  "code": "DgW6pVFI5hl",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "아파트 청약 안내"
+ },
+ {
+  "code": "DgW4HZlGJjh",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "뚝섬 눈썰매장",
+    "search_name": "뚝섬 눈썰매장",
+    "address_raw": null,
+    "hint": "뚝섬한강공원",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgWw7aXmHt9",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "끝난 콘서트 공지(12.13 종료)"
+ },
+ {
+  "code": "DgWv9nHI249",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#더스크블루",
+    "search_name": "더스크블루",
+    "address_raw": null,
+    "hint": "영등포구청",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgWbs__I8nW",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 8,
+  "places": [
+   {
+    "name_as_written": "주술회전 사멸회유 팝업",
+    "search_name": "주술회전 사멸회유 팝업",
+    "address_raw": "AK PLAZA 홍대 4F LIMITION",
+    "hint": "홍대",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   },
+   {
+    "name_as_written": "롯데월드 아쿠아리움",
+    "search_name": "롯데월드 아쿠아리움",
+    "address_raw": null,
+    "hint": "잠실",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 1
+   },
+   {
+    "name_as_written": "너에게 닿기를 3기 콜라보카페",
+    "search_name": "너에게 닿기를 3기 콜라보카페",
+    "address_raw": "서울 마포구 양화로 78-17",
+    "hint": "마포구",
+    "phone": null,
+    "from": "caption",
+    "confidence": "medium",
+    "order": 2
+   },
+   {
+    "name_as_written": "가나디 우체국 팝업스토어",
+    "search_name": "가나디 우체국 팝업스토어",
+    "address_raw": "더현대서울 B1 아이코닉",
+    "hint": "여의도 더현대서울",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 3
+   },
+   {
+    "name_as_written": "듀오링고: 듀오마트 팝업",
+    "search_name": "듀오링고 듀오마트 팝업",
+    "address_raw": null,
+    "hint": "잠실 롯데월드몰",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 4
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgWPQDxI1kx",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "CASETiFY 도산 플래그십",
+    "search_name": "케이스티파이 도산 플래그십",
+    "address_raw": "서울 강남구 압구정로46길 67",
+    "hint": "강남구",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgSA5O3ShlY",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "끝난 할인 팝업(12.3 종료)"
+ },
+ {
+  "code": "DgSAqT6K1AE",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "식품 신메뉴 상품 소개"
+ },
+ {
+  "code": "DgRjXQDGEK7",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#와아",
+    "search_name": "와아",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgRg7b8qfrm",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#공감블랙 신사",
+    "search_name": "공감블랙 신사",
+    "address_raw": "서울 강남구 강남대로158길 26",
+    "hint": "강남구",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgPkRGPym6V",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [
+   {
+    "name_as_written": "애슐리 퀸즈",
+    "search_name": "애슐리 퀸즈",
+    "address_raw": null,
+    "hint": "잠실 롯데캐슬플라자",
+    "phone": null,
+    "from": "caption",
+    "confidence": "medium",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgPePczKqCU",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "현대 모터스튜디오 서울",
+    "search_name": "현대 모터스튜디오 서울",
+    "address_raw": null,
+    "hint": "강남구",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgPcaoiKxjF",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "끝나는 전광판 광고 송출 소식"
+ },
+ {
+  "code": "DgPcAKGmARQ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 6,
+  "places": [
+   {
+    "name_as_written": "스케줄 성수",
+    "search_name": "스케줄 성수",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   },
+   {
+    "name_as_written": "어그 팝업",
+    "search_name": "어그 팝업",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 1
+   },
+   {
+    "name_as_written": "villa.1990",
+    "search_name": "villa.1990",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 2
+   },
+   {
+    "name_as_written": "디올 성수",
+    "search_name": "디올 성수",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 3
+   },
+   {
+    "name_as_written": "샤넬 홀리데이 팝업",
+    "search_name": "샤넬 홀리데이 팝업",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 4
+   },
+   {
+    "name_as_written": "데이지크",
+    "search_name": "데이지크",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 5
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgPKvQYyZU2",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "멧돼지 출몰 뉴스"
+ },
+ {
+  "code": "DgPIEI6qjRh",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "카페 신메뉴 상품 소개"
+ },
+ {
+  "code": "DgPA5CuIwwJ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "무교동유정낙지 압구정점",
+    "search_name": "무교동유정낙지 압구정점",
+    "address_raw": "서울 강남구 논현로163길 10",
+    "hint": "강남구",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgO_oC9oyFE",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#고속터미널역꽃시장",
+    "search_name": "고속터미널 꽃시장",
+    "address_raw": null,
+    "hint": "고속터미널 3F",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgO7WCuqGSX",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "남대문시장",
+    "search_name": "남대문시장",
+    "address_raw": null,
+    "hint": "중구 남대문",
+    "phone": null,
+    "from": "caption",
+    "confidence": "medium",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgO3R46GJ3q",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#한강나이트사우나",
+    "search_name": "한강 나이트 사우나",
+    "address_raw": null,
+    "hint": "뚝섬한강공원",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgOwrEmo_wY",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#맨홀커피웨스턴책방",
+    "search_name": "맨홀커피 웨스턴책방",
+    "address_raw": null,
+    "hint": "영등포구청",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgOlVW3I5NW",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "콘서트 공지"
+ },
+ {
+  "code": "DgOkJZKo8ZN",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "심야버스 운행 뉴스"
+ },
+ {
+  "code": "DgNMnWlz88d",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "연예인 목격 소식"
+ },
+ {
+  "code": "DgM2_yuSLlo",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "트램 개통 연기 뉴스"
+ },
+ {
+  "code": "DgMwryamK1u",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#삼옥",
+    "search_name": "삼옥",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgMsosqS7FR",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "마트 상품 광고"
+ },
+ {
+  "code": "DgMspv-kwuf",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "서울식물원",
+    "search_name": "서울식물원",
+    "address_raw": null,
+    "hint": "강서구 마곡",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgMr1S8tYif",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#츠케루",
+    "search_name": "츠케루",
+    "address_raw": null,
+    "hint": "건대입구",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgMh_36spTw",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#체크인나메코",
+    "search_name": "체크인나메코",
+    "address_raw": "서울 성동구 서울숲2길 11-17 2층",
+    "hint": "성동구 서울숲",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgMfUrOm1Zt",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "롯데월드 아쿠아리움",
+    "search_name": "롯데월드 아쿠아리움",
+    "address_raw": null,
+    "hint": "잠실",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgKZPOjmJap",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "끝난 할인 특가 안내(11.30 종료)"
+ },
+ {
+  "code": "DgKYxCBkw8m",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#신성다방",
+    "search_name": "신성다방",
+    "address_raw": null,
+    "hint": "문래",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgKXas3GHgi",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#라로즈",
+    "search_name": "라로즈",
+    "address_raw": null,
+    "hint": "성수",
+    "phone": null,
+    "from": "caption",
+    "confidence": "high",
+    "order": 0
+   }
+  ],
+  "skip_reason": null
+ }
+]

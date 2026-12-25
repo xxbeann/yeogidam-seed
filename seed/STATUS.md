@@ -1,4 +1,4 @@
-# 시드 현황 (2026-12-24 기준, scripts/status.py 가 생성)
+# 시드 현황 (2026-12-25 기준, scripts/status.py 가 생성)
 
 zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든다. 숫자는 로컬 산출물(accounts.csv, rounds/*/seed_data.json) 기준이며 운영 DB 검증은 RUNBOOK 의 SQL 로 한다.
 
@@ -8,7 +8,8 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 | gwangju | 광주·전남 | active | account | 48 | 42 | 6 | 8489 | 4046 | 6 | 2026-10-06 | 2026-10-06 | 2026-10-13 (지남) |
 | busan | 부산·경남동부 | active | account | 187 | 9 | 178 | 2566 | 3701 | 3 | 2026-10-06 | 2026-10-06 | 2026-10-13 (지남) |
 | seoul | 서울 수도권 | active | account | 130 | 8 | 122 | 2179 | 1572 | 2 | 2026-10-19 | 2026-10-19 | 2026-10-26 (지남) |
-| **합계** | | | | 365 | 59 | 306 | 13,344 | 9,441 (zone 간 중복 제거) | | | | |
+| _reco | 2차 추천 계정(전국) | once | account | 55 | 55 | 0 | 3008 | 6645 | 1 | 2026-12-24 | 2026-12-25 |  |
+| **합계** | | | | 420 | 114 | 306 | 16,352 | 15,615 (zone 간 중복 제거) | | | | |
 
 꺼 둔 시드 릴스(운영 DB 에서 분석 결과 cacheable = false, seed_data.json 에는 없음): busan 37, gwangju 109, seoul 4. 목록과 이유는 zones/_review/DISABLED_REELS.md.
 
@@ -49,6 +50,14 @@ zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든�
 | 02-yeogidamm-promo | 서울 2차: 여기담 공식 계정(@yeogidamm)이 올린 홍보 게시물 1개(성시경 먹을텐데 서울 맛집 10곳) | 2026-10-19 | 2026-10-19 | 1 | 10 |
 
 계정: tier A 4/52, tier B 2/19, tier C 2/22, tier D 0/37 (적재완료/전체). 목록은 zones/seoul/accounts.csv, 회차 기록은 collection-log.md.
+
+## _reco (2차 추천 계정(전국))
+
+| 회차 | 내용 | 수집 | 적재 | 릴스 | 장소 |
+|---|---|---|---|---|---|
+| reco-1224 | 2차 시드: 인스타 추천이 겹치고 회원이 공유한 적 있는 55계정의 최근 30일 글(장소 종류를 가리지 않음) | 2026-12-24 | 2026-12-25 | 3,008 | 6,645 |
+
+계정: tier R 55/55 (적재완료/전체). 목록은 zones/_reco/accounts.csv, 회차 기록은 collection-log.md.
 
 ---
 

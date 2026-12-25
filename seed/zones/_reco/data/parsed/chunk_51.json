@@ -1,0 +1,1687 @@
+[
+ {
+  "code": "DhFK4CxFZDj",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "스타필드 빌리지 청주",
+    "search_name": "스타필드 빌리지 청주",
+    "address_raw": "충북 청주시 청원구 충청대로 114, 엔포드호텔 B1~2F",
+    "hint": "청주시 청원구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhE7rqkkQDv",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "국립중앙박물관",
+    "search_name": "국립중앙박물관",
+    "address_raw": "서울 용산구 서빙고로 137",
+    "hint": "용산구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhCP58NDYXN",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "뮤지엄 산",
+    "search_name": "뮤지엄 산",
+    "address_raw": "강원 원주시 지정면 오크밸리2길 260",
+    "hint": "원주시 지정면",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhBvRehmVUk",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "타데우스 로팍 서울",
+    "search_name": "타데우스 로팍 서울",
+    "address_raw": "서울 용산구 독서당로 122-1 포트힐 1~2층",
+    "hint": "용산구 한남동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg_0y1qnitr",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "서울광장 스케이트장",
+    "search_name": "서울광장 스케이트장",
+    "address_raw": "서울 중구 세종대로 110",
+    "hint": "중구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg_ZZwtDEUm",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 12,
+  "places": [
+   {
+    "name_as_written": "정식당",
+    "search_name": "정식당",
+    "address_raw": "2 Harrison St",
+    "hint": "미국 뉴욕 트라이베카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "아토믹스",
+    "search_name": "아토믹스",
+    "address_raw": "104 E 30th St",
+    "hint": "미국 뉴욕 머레이힐",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "주옥",
+    "search_name": "주옥",
+    "address_raw": "22 W 32nd St 16층",
+    "hint": "미국 뉴욕 코리아타운",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "녹수",
+    "search_name": "녹수",
+    "address_raw": "49 W 32nd St",
+    "hint": "미국 뉴욕 헤럴드 스퀘어",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "메주",
+    "search_name": "메주",
+    "address_raw": "5-28 49th Ave",
+    "hint": "미국 뉴욕 롱아일랜드시티",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "제주 누들 바",
+    "search_name": "제주 누들 바",
+    "address_raw": "679 Greenwich St",
+    "hint": "미국 뉴욕 웨스트빌리지",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "주아",
+    "search_name": "주아",
+    "address_raw": "36 E 22nd St",
+    "hint": "미국 뉴욕 플랫아이언",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "꽃",
+    "search_name": "꽃",
+    "address_raw": "16 W 22nd St",
+    "hint": "미국 뉴욕 플랫아이언",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "꼬치",
+    "search_name": "꼬치",
+    "address_raw": "652 Tenth Ave",
+    "hint": "미국 뉴욕 헬스키친",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "마리",
+    "search_name": "마리",
+    "address_raw": "679 Ninth Ave",
+    "hint": "미국 뉴욕 헬스키친",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "오이지 미",
+    "search_name": "오이지 미",
+    "address_raw": "17 W 19th St",
+    "hint": "미국 뉴욕 플랫아이언",
+    "phone": null,
+    "order": 10,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "봄",
+    "search_name": "봄",
+    "address_raw": "17 W 19th St",
+    "hint": "미국 뉴욕 플랫아이언",
+    "phone": null,
+    "order": 11,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg9XJmCFRVJ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "신사하우스",
+    "search_name": "신사하우스",
+    "address_raw": null,
+    "hint": "강남구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg9BAQsDVQ8",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "더 신몬젠",
+    "search_name": "더 신몬젠",
+    "address_raw": null,
+    "hint": "일본 교토 기온",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg86QSfDWeK",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "63 스카이피크닉",
+    "search_name": "63 스카이피크닉",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg7FbQWldZ-",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "예술의전당 한가람미술관",
+    "search_name": "예술의전당 한가람미술관",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg6bkXvDUJP",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "날짜가 지난 천문 현상 소식"
+ },
+ {
+  "code": "Dg6XAkljUub",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "롯데뮤지엄",
+    "search_name": "롯데뮤지엄",
+    "address_raw": "서울 송파구 올림픽로 300 롯데월드타워 7층",
+    "hint": "송파구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg4FoOSjSDq",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "하나미야",
+    "search_name": "하나미야",
+    "address_raw": "교토시 시모교구 덴노초 155",
+    "hint": "일본 교토",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "요헤이 교토",
+    "search_name": "요헤이 교토",
+    "address_raw": null,
+    "hint": "일본 교토",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg39T0tDdqp",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "아직 문을 열지 않은 곳의 개장, 설계 소식"
+ },
+ {
+  "code": "Dg1wLkvlVsY",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "seven x seven 유후인",
+    "search_name": "seven x seven 유후인",
+    "address_raw": null,
+    "hint": "일본 오이타 유후인",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1KyyojWma",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "구겐하임 아부다비",
+    "search_name": "구겐하임 아부다비",
+    "address_raw": "아랍에미리트 아부다비 사디야트 섬, 사디야트 문화지구",
+    "hint": "아랍에미리트 아부다비",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgzXAlFlZUB",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 3,
+  "places": [
+   {
+    "name_as_written": "하오카오스탠 신당",
+    "search_name": "하오카오스탠 신당",
+    "address_raw": "서울 중구 퇴계로80길 26 1층",
+    "hint": "중구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "문래양가",
+    "search_name": "문래양가",
+    "address_raw": "서울 영등포구 경인로79길 17-2 1층",
+    "hint": "영등포구",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "보보식당 압구정",
+    "search_name": "보보식당 압구정",
+    "address_raw": "서울 강남구 언주로174길 30 로빈명품관 1층 103호",
+    "hint": "강남구",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgyfEysjYdS",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "광화문광장",
+    "search_name": "광화문광장",
+    "address_raw": "서울 종로구 세종대로 172",
+    "hint": "종로구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgwyHF0xsuu",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "호텔 브랜드 필름 공개 소식이고 장소 소개가 아님"
+ },
+ {
+  "code": "Dgv2HQTmtON",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "국립현대미술관 과천",
+    "search_name": "국립현대미술관 과천",
+    "address_raw": null,
+    "hint": "과천시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgubfZfnBDd",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "결제카드 상품 광고"
+ },
+ {
+  "code": "DgtxKRIDZMC",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "국립중앙박물관",
+    "search_name": "국립중앙박물관",
+    "address_raw": "서울 용산구 국립중앙박물관 특별전시실 1",
+    "hint": "용산구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgrNbjbFe4-",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "파크 하얏트 푸꾸옥",
+    "search_name": "파크 하얏트 푸꾸옥",
+    "address_raw": null,
+    "hint": "베트남 푸꾸옥",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgog1XfDVNr",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 10,
+  "places": [
+   {
+    "name_as_written": "오설록 녹차밭",
+    "search_name": "오설록 녹차밭",
+    "address_raw": null,
+    "hint": "서귀포",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "경복궁",
+    "search_name": "경복궁",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "삼천포대교",
+    "search_name": "삼천포대교",
+    "address_raw": null,
+    "hint": "사천시",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "대흥사",
+    "search_name": "대흥사",
+    "address_raw": null,
+    "hint": "단양군",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "미륵사지",
+    "search_name": "미륵사지",
+    "address_raw": null,
+    "hint": "익산시",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "석촌호수",
+    "search_name": "석촌호수",
+    "address_raw": null,
+    "hint": "송파구",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "강정습지",
+    "search_name": "강정습지",
+    "address_raw": null,
+    "hint": "구미시",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "광한루원",
+    "search_name": "광한루원",
+    "address_raw": null,
+    "hint": "남원시",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "용마루나무 언덕",
+    "search_name": "용마루나무 언덕",
+    "address_raw": null,
+    "hint": "영월군",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "황매산",
+    "search_name": "황매산",
+    "address_raw": null,
+    "hint": "합천군 산청군",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgmKSXWlRFj",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "KAI",
+    "search_name": "KAI",
+    "address_raw": "Papirøen 47",
+    "hint": "덴마크 코펜하겐",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgloKBlGrME",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 10,
+  "places": [
+   {
+    "name_as_written": "태고사",
+    "search_name": "태고사",
+    "address_raw": "충남 금산군 진산면 청림동로 440",
+    "hint": "금산군",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "금산칠백의총",
+    "search_name": "금산칠백의총",
+    "address_raw": "충남 금산군 금성면 의총길 50",
+    "hint": "금산군",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "보석사",
+    "search_name": "보석사",
+    "address_raw": "충남 금산군 남이면 보석사1길 30",
+    "hint": "금산군",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "월영산출렁다리",
+    "search_name": "월영산출렁다리",
+    "address_raw": "충남 금산군 제원면 천내리 241-8",
+    "hint": "금산군",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "하늘물빛정원",
+    "search_name": "하늘물빛정원",
+    "address_raw": "충남 금산군 추부면 검한1길 156",
+    "hint": "금산군",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "입암저수지",
+    "search_name": "입암저수지",
+    "address_raw": "충남 계룡시 두마면 입암리",
+    "hint": "계룡시",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "아르볼그란데366",
+    "search_name": "아르볼그란데366",
+    "address_raw": "충남 계룡시 엄사면 양정향한길 223",
+    "hint": "계룡시",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "연리지",
+    "search_name": "연리지",
+    "address_raw": "충남 계룡시 엄사면 향적산길 91",
+    "hint": "계룡시",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "향적산 치유의 숲",
+    "search_name": "향적산 치유의 숲",
+    "address_raw": "충남 계룡시 엄사면 향적산길 200",
+    "hint": "계룡시",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "괴목정",
+    "search_name": "괴목정",
+    "address_raw": "충남 계룡시 신도안면 용동리 11",
+    "hint": "계룡시",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgj0IKyFZBJ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "종로구립 김창열 화가의 집",
+    "search_name": "종로구립 김창열 화가의 집",
+    "address_raw": "서울 종로구 평창7길 74",
+    "hint": "종로구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgjjTo0k_Ju",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "아직 문을 열지 않은 곳의 개장, 설계 소식"
+ },
+ {
+  "code": "DgjDXlxmns1",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 15,
+  "places": [
+   {
+    "name_as_written": "화이트하우스",
+    "search_name": "화이트하우스",
+    "address_raw": "충남 예산군 대흥면 예당긍모로 395-1",
+    "hint": "예산군",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "느린호수길",
+    "search_name": "느린호수길",
+    "address_raw": "충남 예산군 응봉면 예당관광로 161",
+    "hint": "예산군",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "추사고택",
+    "search_name": "추사고택",
+    "address_raw": "충남 예산군 신암면 추사고택로 261",
+    "hint": "예산군",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "간양길 카페",
+    "search_name": "간양길 카페",
+    "address_raw": "충남 예산군 예산읍 간양길 197-26",
+    "hint": "예산군",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "덕산 메타세쿼이아길",
+    "search_name": "덕산 메타세쿼이아길",
+    "address_raw": "충남 예산군 덕산면 시량리 27-31",
+    "hint": "예산군",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "수덕사",
+    "search_name": "수덕사",
+    "address_raw": "충남 예산군 덕산면 수덕사안길 79",
+    "hint": "예산군",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "수덕여관",
+    "search_name": "수덕여관",
+    "address_raw": "충남 예산군 덕산면 수덕사안길 79",
+    "hint": "예산군",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "칠갑타워",
+    "search_name": "칠갑타워",
+    "address_raw": "충남 청양군 대치면 칠갑산로 704-10",
+    "hint": "청양군",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "칠갑호 스카이워크",
+    "search_name": "칠갑호 스카이워크",
+    "address_raw": "충남 청양군 대치면 칠갑산로 704-10",
+    "hint": "청양군",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "청양고추빵공장",
+    "search_name": "청양고추빵공장",
+    "address_raw": "충남 청양군 청양읍 문화예술로 185",
+    "hint": "청양군",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "천장호 출렁다리",
+    "search_name": "천장호 출렁다리",
+    "address_raw": "충남 청양군 정산면 천장호길 24-23",
+    "hint": "청양군",
+    "phone": null,
+    "order": 10,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "방기옥가옥",
+    "search_name": "방기옥가옥",
+    "address_raw": "충남 청양군 남양면 나래미길 60-4",
+    "hint": "청양군",
+    "phone": null,
+    "order": 11,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "한옥카페 지은",
+    "search_name": "한옥카페 지은",
+    "address_raw": "충남 청양군 남양면 나래미길 60-4",
+    "hint": "청양군",
+    "phone": null,
+    "order": 12,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "춘소커피",
+    "search_name": "춘소커피",
+    "address_raw": "충남 청양군 남양면 만수로 1597-2",
+    "hint": "청양군",
+    "phone": null,
+    "order": 13,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "고운식물원",
+    "search_name": "고운식물원",
+    "address_raw": "충남 청양군 청양읍 식물원길 398-2",
+    "hint": "청양군",
+    "phone": null,
+    "order": 14,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgg_pN3kSPr",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "더한옥헤리티지",
+    "search_name": "더한옥헤리티지",
+    "address_raw": null,
+    "hint": "영월군",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DggofxmDUCx",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "청계천 장통교",
+    "search_name": "청계천 장통교",
+    "address_raw": null,
+    "hint": "서울 청계천",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgghuV7jTfb",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "스키라 리트리트",
+    "search_name": "Skýra Retreat",
+    "address_raw": "Ahventie 77, 96900 Rovaniemi",
+    "hint": "핀란드 로바니에미",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgewpykFXwv",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "항공권 할인 광고이고 도시 이름만 나열"
+ },
+ {
+  "code": "Dgb3UwCla56",
+  "relevant": true,
+  "need_media": true,
+  "overseas": true,
+  "expected": 14,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgbef30DRWV",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "아직 문을 열지 않은 곳의 개장, 설계 소식"
+ },
+ {
+  "code": "DgWlHJDkZ-x",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "날짜가 지난 천문 현상 소식"
+ },
+ {
+  "code": "DgWH42OGgen",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 10,
+  "places": [
+   {
+    "name_as_written": "백제문화단지",
+    "search_name": "백제문화단지",
+    "address_raw": "충남 부여군 규암면 백제문로 455",
+    "hint": "부여군",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "궁남지",
+    "search_name": "궁남지",
+    "address_raw": "충남 부여군 부여읍 동남리",
+    "hint": "부여군",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "부소산성",
+    "search_name": "부소산성",
+    "address_raw": "충남 부여군 부여읍 부소로 31",
+    "hint": "부여군",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "구드래나루터",
+    "search_name": "구드래나루터",
+    "address_raw": "충남 부여군 부여읍 나루터로 72",
+    "hint": "부여군",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "정림사지",
+    "search_name": "정림사지",
+    "address_raw": "충남 부여군 부여읍 정림로 83",
+    "hint": "부여군",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "논산한옥마을",
+    "search_name": "논산한옥마을",
+    "address_raw": "충남 논산시 연산면 임3길 2",
+    "hint": "논산시",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "돈암서원",
+    "search_name": "돈암서원",
+    "address_raw": "충남 논산시 연산면 임3길 26-14",
+    "hint": "논산시",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "탑정호 출렁다리",
+    "search_name": "탑정호 출렁다리",
+    "address_raw": "충남 논산시 부적면 신풍리 769",
+    "hint": "논산시",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "명재고택",
+    "search_name": "명재고택",
+    "address_raw": "충남 논산시 노성면 노성산성길 50",
+    "hint": "논산시",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "강경 근대거리",
+    "search_name": "강경 근대거리",
+    "address_raw": "충남 논산시 강경읍 옥녀봉로 30-5",
+    "hint": "논산시",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgUdc36FcSz",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "아난티 코브",
+    "search_name": "아난티 코브",
+    "address_raw": null,
+    "hint": "부산",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgUGgctlczg",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "국립고궁박물관",
+    "search_name": "국립고궁박물관",
+    "address_raw": "서울 종로구 효자로 12",
+    "hint": "종로구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgTsAXwjHCu",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "날짜가 지난 퍼레이드 소식"
+ },
+ {
+  "code": "DgQ-XpajQ7I",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 11,
+  "places": [
+   {
+    "name_as_written": "마곡사",
+    "search_name": "마곡사",
+    "address_raw": "충남 공주시 사곡면 마곡사로 966",
+    "hint": "공주시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "공주 메타세콰이어길",
+    "search_name": "공주 메타세콰이어길",
+    "address_raw": "충남 공주시 의당면 청룡리 정안천 생태공원",
+    "hint": "공주시",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "금강신관공원",
+    "search_name": "금강신관공원",
+    "address_raw": "충남 공주시 금벽로 368",
+    "hint": "공주시",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "나태주 풀꽃문학관",
+    "search_name": "나태주 풀꽃문학관",
+    "address_raw": "충남 공주시 봉황로 85-16",
+    "hint": "공주시",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "충청남도역사박물관",
+    "search_name": "충청남도역사박물관",
+    "address_raw": "충남 공주시 국고개길 24",
+    "hint": "공주시",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "중동성당",
+    "search_name": "중동성당",
+    "address_raw": "성당길 6",
+    "hint": "공주시",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "쉐마롱",
+    "search_name": "쉐마롱",
+    "address_raw": "충남 공주시 제민천3길 14",
+    "hint": "공주시",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "뚜쥬루 빵돌가마마을",
+    "search_name": "뚜쥬루 빵돌가마마을",
+    "address_raw": "충남 천안시 동남구 풍세로 706",
+    "hint": "천안시 동남구",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "책방주의",
+    "search_name": "책방주의",
+    "address_raw": "충남 천안시 동남구 옛농고4길 11-1",
+    "hint": "천안시 동남구",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "뮤지엄호두",
+    "search_name": "뮤지엄호두",
+    "address_raw": "충남 천안시 동남구 광덕면 광풍로 315",
+    "hint": "천안시 동남구",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "차요재",
+    "search_name": "차요재",
+    "address_raw": "충남 천안시 동남구 성남면 종합휴양지로 164",
+    "hint": "천안시 동남구",
+    "phone": null,
+    "order": 10,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgPT6MtGRl1",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "끝난 기간 한정 푸드트럭 행사"
+ },
+ {
+  "code": "DgOV0pIGkSI",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "스타벅스 더남산서울타워점",
+    "search_name": "스타벅스 더남산서울타워점",
+    "address_raw": "서울 용산구 N서울타워 4·5층",
+    "hint": "용산구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgMu_MKFYId",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "이함캠퍼스",
+    "search_name": "이함캠퍼스",
+    "address_raw": "경기도 양평군 강하면",
+    "hint": "양평군 강하면",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgLzdnLjfVb",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "더 린디스",
+    "search_name": "더 린디스",
+    "address_raw": null,
+    "hint": "뉴질랜드 남섬 아후리리 밸리",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgKKTtGlVvx",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "스와로브스키 도산파크 플래그십 스토어",
+    "search_name": "스와로브스키 도산파크 플래그십 스토어",
+    "address_raw": "서울 강남구 언주로164길 30",
+    "hint": "강남구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgHlg-jlXcN",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "샤넬 홀리데이 팝업",
+    "search_name": "샤넬 홀리데이 팝업",
+    "address_raw": "서울 성동구 성수이로7가길 9",
+    "hint": "성동구 성수동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgHOfGWFQZa",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "천문 현상 소식"
+ },
+ {
+  "code": "DgGrE5Yjenj",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "에스더쉬퍼 서울",
+    "search_name": "에스더쉬퍼 서울",
+    "address_raw": null,
+    "hint": "용산구 한남동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhU1OVbByXA",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 1,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhWVZaNE5L4",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "죠죠의 기묘한 모험 : 스타더스트 크루세이더즈 팝업",
+    "search_name": "죠죠의 기묘한 모험 : 스타더스트 크루세이더즈 팝업",
+    "address_raw": "서울 마포구 월드컵북로2길 29, 0% SEOUL",
+    "hint": "마포구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhU8YDWzmGs",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "2026 로맨틱 한강 크리스마스 마켓",
+    "search_name": "2026 로맨틱 한강 크리스마스 마켓",
+    "address_raw": "뚝섬한강공원 한강플플 및 청담대교 하부",
+    "hint": "뚝섬한강공원",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUIjJ7BvQ3",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "서울호떡 연남직영점",
+    "search_name": "서울호떡 연남직영점",
+    "address_raw": "서울 마포구 동교로 226",
+    "hint": "마포구 연남동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUgg20GUpd",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "노화전당포",
+    "search_name": "노화전당포",
+    "address_raw": "서울 성동구 서울숲2길 43",
+    "hint": "성동구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUdI1VzT6d",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "강서 윈터 스케이트장",
+    "search_name": "강서 윈터 스케이트장",
+    "address_raw": "서울 강서구 마곡중앙5로 9",
+    "hint": "강서구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUZseSE_oX",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "미도",
+    "search_name": "미도",
+    "address_raw": "서울 마포구 희우정로16길 54-5 2층",
+    "hint": "마포구 망원동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUGqA4hLUx",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "롯데백화점 본점",
+    "search_name": "롯데백화점 본점",
+    "address_raw": null,
+    "hint": "명동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhT-T4rk4vG",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "새해 맞이 영화 추천 글"
+ },
+ {
+  "code": "DhTwjR5E5GK",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "구직자 모집 공고"
+ },
+ {
+  "code": "DhSoZ3dGTfq",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "쿵야 레스토랑즈 팝업",
+    "search_name": "쿵야 레스토랑즈 팝업",
+    "address_raw": "홍대 AK플라자 1층",
+    "hint": "홍대",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ }
+]

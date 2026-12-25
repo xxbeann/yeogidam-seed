@@ -1,0 +1,805 @@
+[
+ {
+  "code": "DgzCPQKCSTj",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgy7dPwGm_M",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "장소 소개가 아닌 레시피 글"
+ },
+ {
+  "code": "Dgyv5b2Gp0B",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 32,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgym1Pfj5_f",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "이치서울",
+    "search_name": "이치서울",
+    "address_raw": "서울특별시 강남구 강남대로158길 21 2층",
+    "hint": "강남구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgyf6uBiHfj",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "F&B 신상품 소식"
+ },
+ {
+  "code": "DgyZES1EzQi",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "인테리어 소품 브랜드 상품 소개"
+ },
+ {
+  "code": "Dgw46dimWqd",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgwyCwjj1Gn",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgwrO3YxMWB",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "지점 없이 브랜드 메뉴 조합을 소개하는 글"
+ },
+ {
+  "code": "DgwkX65GoTH",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 11,
+  "places": [
+   {
+    "name_as_written": "빅토리아 피크",
+    "search_name": "빅토리아 피크",
+    "address_raw": null,
+    "hint": "홍콩",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "JW 메리어트 호텔 홍콩",
+    "search_name": "JW 메리어트 호텔 홍콩",
+    "address_raw": null,
+    "hint": "홍콩",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "베이크하우스",
+    "search_name": "베이크하우스",
+    "address_raw": null,
+    "hint": "홍콩",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "란퐁유엔 소호점",
+    "search_name": "란퐁유엔 소호점",
+    "address_raw": null,
+    "hint": "홍콩",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "Fiata Pizza",
+    "search_name": "Fiata Pizza",
+    "address_raw": null,
+    "hint": "홍콩",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "초이홍 아파트",
+    "search_name": "초이홍 아파트",
+    "address_raw": null,
+    "hint": "홍콩",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "케네디타운 농구장 포토스팟",
+    "search_name": "케네디타운 농구장 포토스팟",
+    "address_raw": null,
+    "hint": "홍콩",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "Winstons Coffee",
+    "search_name": "Winstons Coffee",
+    "address_raw": null,
+    "hint": "홍콩",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "리펄스 베이",
+    "search_name": "리펄스 베이",
+    "address_raw": null,
+    "hint": "홍콩",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "몽콕",
+    "search_name": "몽콕",
+    "address_raw": null,
+    "hint": "홍콩",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "침사추이",
+    "search_name": "침사추이",
+    "address_raw": null,
+    "hint": "홍콩",
+    "phone": null,
+    "order": 10,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgwdcZsCVSR",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgwQcAgGmVp",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "멜로",
+    "search_name": "멜로",
+    "address_raw": "대전 서구 갈마역로25번길 67 1층 102호",
+    "hint": "대전 서구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgwCB9WE_zQ",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "장소 소개가 아닌 레시피 글"
+ },
+ {
+  "code": "Dgv7Hf_gEGM",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "도레도레",
+    "search_name": "도레도레",
+    "address_raw": "서울 성동구 성수이로7가길 19",
+    "hint": "성동구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "하츠베이커리",
+    "search_name": "하츠베이커리",
+    "address_raw": null,
+    "hint": "신세계 강남 스위트파크",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgubCV9mqUR",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DguUI2nFg4R",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DguNQmUjGtu",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DguBU0JIzID",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "지점 없이 브랜드 신메뉴를 먹어 본 글"
+ },
+ {
+  "code": "Dgt4plsDD0p",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgtdNH9mkqY",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "사우나 용품 소개"
+ },
+ {
+  "code": "Dgtq9zfGu_E",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "장소 소개가 아닌 레시피 글"
+ },
+ {
+  "code": "DgtkHUNmgNr",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "집밥 계정 추천 글"
+ },
+ {
+  "code": "DgtdNSUmiKP",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "브랜드 시즌 상품 광고"
+ },
+ {
+  "code": "DgtWViRlDzj",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "티살롱 바이 팔레드 신",
+    "search_name": "티살롱 바이 팔레드 신",
+    "address_raw": "서울 중구 퇴계로 67 레스케이프호텔 6F",
+    "hint": "중구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgr2LEyGhm1",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 11,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgrvVDOlk9d",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgroelQD-Vv",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgrhnTXk-Zi",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgratfsGl0B",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "료바",
+    "search_name": "료바",
+    "address_raw": "제주 제주시 삼양이동 2143-4",
+    "hint": "제주시 삼양이동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgrT2-niVBb",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgq_Rzvk1v0",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "동명 양과자점",
+    "search_name": "동명 양과자점",
+    "address_raw": "서울 마포구 성미산로17길 3 1층",
+    "hint": "마포구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgq4eMoE20K",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 12,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgqxh2PjDso",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgpYV27xgoK",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "그랜드 머큐어 임피리얼 팰리스 서울 강남",
+    "search_name": "그랜드 머큐어 임피리얼 팰리스 서울 강남",
+    "address_raw": "서울 강남구 언주로 640",
+    "hint": "강남구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgpKh3NmqsS",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgpDqa6ictq",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgo16u-mhOU",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgovEF7jMHD",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgooSBKI6iJ",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgohZLAI1Dj",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "장소 소개가 아닌 레시피 글"
+ },
+ {
+  "code": "DgmKX8mnR-d",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgkHyyomp9l",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgj6Fm0inWT",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgjleWTjYXT",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DghcJMQD3mo",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [
+   {
+    "name_as_written": "대관령양떼목장",
+    "search_name": "대관령양떼목장",
+    "address_raw": null,
+    "hint": "평창",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DghVTRYDW9I",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DghAq1-jEWR",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgg6rCVGiO3",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 20,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DggsEkko03o",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "르푸도레",
+    "search_name": "르푸도레",
+    "address_raw": "서울 강남구 테헤란로87길 46 오크우드호텔 1층",
+    "hint": "강남구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DggeV7iDEM6",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "F&B 신상품 소식"
+ },
+ {
+  "code": "Dge-M9oGgbl",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 11,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dge3WQAnXj7",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgeweqticYt",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgeb4SajYfP",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgeOOG4j5ha",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "쥐쥐씨",
+    "search_name": "쥐쥐씨",
+    "address_raw": "경기 수원시 팔달구 정조로 844 2층 201호",
+    "hint": "수원시 팔달구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgeAgotDxAN",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "올리페페 광화문점",
+    "search_name": "올리페페 광화문점",
+    "address_raw": "서울 종로구 청계천로 11 2층",
+    "hint": "종로구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgd5bNkGvmc",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "12월 19일까지 모두 끝난 팝업 소식"
+ },
+ {
+  "code": "DgcZartGsgf",
+  "relevant": true,
+  "need_media": true,
+  "overseas": true,
+  "expected": null,
+  "places": [
+   {
+    "name_as_written": "모루공원",
+    "search_name": "모루공원",
+    "address_raw": null,
+    "hint": "포르투갈 포르투",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "동루이스 다리",
+    "search_name": "동루이스 다리",
+    "address_raw": null,
+    "hint": "포르투갈 포르투",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgcSke5gjzu",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgcLtE8D5d3",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "지점 없이 브랜드 신메뉴를 알리는 광고"
+ }
+]

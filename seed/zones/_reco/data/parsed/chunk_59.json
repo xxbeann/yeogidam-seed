@@ -1,0 +1,1522 @@
+[
+ {
+  "code": "Dg86UlnhEBg",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "공항에서 한 인터뷰 글로 장소 소개가 아님"
+ },
+ {
+  "code": "Dg7P9wbo3F0",
+  "relevant": false,
+  "need_media": false,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": "일본 쇼핑 상품 목록 글"
+ },
+ {
+  "code": "Dg7MmhKo3p0",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 6,
+  "places": [
+   {
+    "name_as_written": "그랜드 워커힐 서울",
+    "search_name": "그랜드 워커힐 서울",
+    "address_raw": null,
+    "hint": "서울 광진구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "웨스틴 조선 서울",
+    "search_name": "웨스틴 조선 서울",
+    "address_raw": null,
+    "hint": "서울 중구",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "시그니엘 서울",
+    "search_name": "시그니엘 서울",
+    "address_raw": null,
+    "hint": "서울 송파구",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "그랜드 하얏트 서울",
+    "search_name": "그랜드 하얏트 서울",
+    "address_raw": null,
+    "hint": "서울 용산구",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "포시즌스 호텔 서울",
+    "search_name": "포시즌스 호텔 서울",
+    "address_raw": null,
+    "hint": "서울 종로구",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "그랜드 머큐어 임피리얼 팰리스 서울 강남",
+    "search_name": "그랜드 머큐어 임피리얼 팰리스 서울 강남",
+    "address_raw": null,
+    "hint": "서울 강남구",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg7B_S5o96U",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 4,
+  "places": [
+   {
+    "name_as_written": "마추픽추",
+    "search_name": "마추픽추",
+    "address_raw": "강원 평창군 봉평면 태기로 352",
+    "hint": "평창군 봉평면",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "눈꽃마을",
+    "search_name": "눈꽃마을",
+    "address_raw": "강원 평창군 대관령면 차항서녘길 27-22",
+    "hint": "평창군 대관령면",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "엘림",
+    "search_name": "엘림",
+    "address_raw": "강원 평창군 진부면 땅골길 2-57",
+    "hint": "평창군 진부면",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "황토구들마을",
+    "search_name": "황토구들마을",
+    "address_raw": "강원 평창군 용평면 의풍포길 23-10",
+    "hint": "평창군 용평면",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg6_GPKo77u",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 6,
+  "places": [
+   {
+    "name_as_written": "호미곶",
+    "search_name": "호미곶",
+    "address_raw": null,
+    "hint": "포항시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "해동용궁사",
+    "search_name": "해동용궁사",
+    "address_raw": null,
+    "hint": "부산",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "정동진",
+    "search_name": "정동진",
+    "address_raw": null,
+    "hint": "강릉시",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "촛대바위",
+    "search_name": "촛대바위",
+    "address_raw": null,
+    "hint": "동해시",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "광안대교",
+    "search_name": "광안대교",
+    "address_raw": null,
+    "hint": "부산",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "영금정",
+    "search_name": "영금정",
+    "address_raw": null,
+    "hint": "속초시",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg67IMBo7wg",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 3,
+  "places": [
+   {
+    "name_as_written": "낙산사",
+    "search_name": "낙산사",
+    "address_raw": "강원 양양군 강현면 낙산사로 100",
+    "hint": "양양군 강현면",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "양양전통시장",
+    "search_name": "양양전통시장",
+    "address_raw": "강원 양양군 양양읍 남문5길 9",
+    "hint": "양양군 양양읍",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "오산리선사유적지·박물관",
+    "search_name": "오산리선사유적박물관",
+    "address_raw": "강원 양양군 손양면 학포길 33",
+    "hint": "양양군 손양면",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg63mbBo74i",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "올해 여행을 댓글로 결산하자는 참여 유도 글"
+ },
+ {
+  "code": "Dg6bi9mI4G4",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "캐비넷클럽라운지 부산 하버점",
+    "search_name": "캐비넷클럽라운지 부산 하버점",
+    "address_raw": "부산 중구 대교로 135, 노티스 1층",
+    "hint": "부산 중구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg4WLiXI7aW",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "롯데월드타워",
+    "search_name": "롯데월드타워",
+    "address_raw": null,
+    "hint": "잠실",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "석촌호수 동호",
+    "search_name": "석촌호수 동호",
+    "address_raw": null,
+    "hint": "잠실",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg34OpfI_AY",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "아니(Ani) 유적",
+    "search_name": "Ani 유적",
+    "address_raw": null,
+    "hint": "튀르키예 카르스",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "칠디르 호수",
+    "search_name": "칠디르 호수",
+    "address_raw": null,
+    "hint": "튀르키예 카르스",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1VQRIIyok",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 14,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1LkvuI3j-",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 9,
+  "places": [
+   {
+    "name_as_written": "호텔 랑가",
+    "search_name": "호텔 랑가",
+    "address_raw": null,
+    "hint": "아이슬란드",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "트리호텔",
+    "search_name": "트리호텔",
+    "address_raw": null,
+    "hint": "스웨덴",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "레빈 이글루트",
+    "search_name": "레빈 이글루트",
+    "address_raw": null,
+    "hint": "핀란드",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "블래치포드",
+    "search_name": "블래치포드",
+    "address_raw": null,
+    "hint": "캐나다",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "링엔 노스",
+    "search_name": "링엔 노스",
+    "address_raw": null,
+    "hint": "노르웨이",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "이온 호텔",
+    "search_name": "이온 호텔",
+    "address_raw": null,
+    "hint": "아이슬란드",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "아이스호텔",
+    "search_name": "아이스호텔",
+    "address_raw": null,
+    "hint": "스웨덴",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "호텔 후사펠",
+    "search_name": "호텔 후사펠",
+    "address_raw": null,
+    "hint": "아이슬란드",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "칵슬라우타넨",
+    "search_name": "칵슬라우타넨",
+    "address_raw": null,
+    "hint": "핀란드",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgzhx-QI95x",
+  "relevant": false,
+  "need_media": false,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": "일본 동물원 원숭이의 사망 소식"
+ },
+ {
+  "code": "DgzQd-jIzoR",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [
+   {
+    "name_as_written": "The Prelude Shop",
+    "search_name": "The Prelude Shop",
+    "address_raw": null,
+    "hint": "대전",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "한방카페 아토",
+    "search_name": "한방카페 아토",
+    "address_raw": null,
+    "hint": "대전",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "유성온천사이언스",
+    "search_name": "유성온천사이언스",
+    "address_raw": null,
+    "hint": "대전 유성",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "흑백삼겹살",
+    "search_name": "흑백삼겹살",
+    "address_raw": null,
+    "hint": "대전",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "아늑 료칸 호텔 대전 유성점",
+    "search_name": "아늑 료칸 호텔 대전 유성점",
+    "address_raw": null,
+    "hint": "대전 유성",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "우림칼국수 신탄진점",
+    "search_name": "우림칼국수 신탄진점",
+    "address_raw": null,
+    "hint": "대전 신탄진",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "이응노미술관",
+    "search_name": "이응노미술관",
+    "address_raw": null,
+    "hint": "대전",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgzJvAooybk",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "시골집 숙소 전환 캠페인 모집 공지"
+ },
+ {
+  "code": "DgzCytoI0g-",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 6,
+  "places": [
+   {
+    "name_as_written": "사담재",
+    "search_name": "사담재",
+    "address_raw": null,
+    "hint": "경북 문경시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "코오롱호텔",
+    "search_name": "코오롱호텔",
+    "address_raw": null,
+    "hint": "경북",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "선성현문화단지",
+    "search_name": "선성현문화단지",
+    "address_raw": null,
+    "hint": "경북",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "소노캄경주 웰니스풀앤스파",
+    "search_name": "소노캄경주 웰니스풀앤스파",
+    "address_raw": null,
+    "hint": "경주시",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "국립산림치유원",
+    "search_name": "국립산림치유원",
+    "address_raw": null,
+    "hint": "경북",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "경산동의한방촌",
+    "search_name": "경산동의한방촌",
+    "address_raw": null,
+    "hint": "경산시",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgy--e6oy6u",
+  "relevant": false,
+  "need_media": false,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": "대학생의 유럽 여행 에세이를 소개한 글"
+ },
+ {
+  "code": "Dgw8qerI6sr",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 5,
+  "places": [
+   {
+    "name_as_written": "사쿠라신궁",
+    "search_name": "사쿠라신궁",
+    "address_raw": null,
+    "hint": "일본 도쿄",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "하세데라",
+    "search_name": "하세데라",
+    "address_raw": null,
+    "hint": "일본 가마쿠라",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "도고신사",
+    "search_name": "도고신사",
+    "address_raw": null,
+    "hint": "일본 도쿄",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "이시우라신사",
+    "search_name": "이시우라신사",
+    "address_raw": null,
+    "hint": "일본 가나자와",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "칸다묘진신사",
+    "search_name": "칸다묘진신사",
+    "address_raw": null,
+    "hint": "일본 도쿄",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgw0m0_Iy2d",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "대관령 눈꽃썰매장",
+    "search_name": "대관령 눈꽃썰매장",
+    "address_raw": "강원 평창군 대관령면 차항서녘길 27-22",
+    "hint": "평창군 대관령면",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgwkV4uhLJA",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 5,
+  "places": [
+   {
+    "name_as_written": "과편당",
+    "search_name": "과편당",
+    "address_raw": null,
+    "hint": "영덕군",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "괴시리전통마을",
+    "search_name": "괴시리전통마을",
+    "address_raw": null,
+    "hint": "영덕군",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "고래불 해수욕장",
+    "search_name": "고래불 해수욕장",
+    "address_raw": null,
+    "hint": "영덕군",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "카페 하버바",
+    "search_name": "카페 하버바",
+    "address_raw": null,
+    "hint": "영덕군",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "하벳리조트",
+    "search_name": "하벳리조트",
+    "address_raw": null,
+    "hint": "영덕군",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgwWsyUIwMY",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "네이버페이 카드 광고"
+ },
+ {
+  "code": "DgwKv5xo-wf",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "도쿄역",
+    "search_name": "도쿄역",
+    "address_raw": null,
+    "hint": "일본 도쿄 마루노우치",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgv6MwdEtxC",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "M&M ATV Adventure",
+    "search_name": "M&M ATV Adventure",
+    "address_raw": null,
+    "hint": "태국 나콘나욕 사리카 폭포 근처",
+    "phone": "084-892-9233",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgurrDjIyTr",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "청계천",
+    "search_name": "청계천",
+    "address_raw": "서울 청계천 일대 (장통교~삼일교)",
+    "hint": "서울 청계천",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgum1qzo92S",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "인천공항 수상 뉴스"
+ },
+ {
+  "code": "DguT_sOI_8H",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "항공권 특가 일정 안내 글"
+ },
+ {
+  "code": "DguPZtwI0XM",
+  "relevant": true,
+  "need_media": true,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DguMbZGI9yL",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "제주신라호텔",
+    "search_name": "제주신라호텔",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgt2XK4o2jq",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "파푹 지질공원",
+    "search_name": "Papuk Geopark",
+    "address_raw": null,
+    "hint": "크로아티아 슬라보니아",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "얀코바츠 숲공원",
+    "search_name": "Jankovac",
+    "address_raw": null,
+    "hint": "크로아티아 파푹",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgrz3g0IwIl",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "롯코산 스노파크",
+    "search_name": "롯코산 스노파크",
+    "address_raw": null,
+    "hint": "일본 고베",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgrjmkZo7EK",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "출국납부금 환급 안내 글"
+ },
+ {
+  "code": "DgremLXoxWa",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "ZeroBase 시부야",
+    "search_name": "ZeroBase 시부야",
+    "address_raw": null,
+    "hint": "일본 도쿄 시부야",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgrcKzdo6HM",
+  "relevant": false,
+  "need_media": false,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": "미국 국립공원 추가 입장료 뉴스"
+ },
+ {
+  "code": "DgrA5wRI5rU",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 8,
+  "places": [
+   {
+    "name_as_written": "정동진",
+    "search_name": "정동진",
+    "address_raw": null,
+    "hint": "강릉시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "관악산 연주대",
+    "search_name": "관악산 연주대",
+    "address_raw": null,
+    "hint": "서울 관악구",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "광장시장",
+    "search_name": "광장시장",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "양양 낙산사 홍련암",
+    "search_name": "양양 낙산사 홍련암",
+    "address_raw": null,
+    "hint": "양양군",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "팔공산 갓바위",
+    "search_name": "팔공산 갓바위",
+    "address_raw": null,
+    "hint": "대구",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "용가훠궈",
+    "search_name": "용가훠궈",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "그랜드 하얏트 서울",
+    "search_name": "그랜드 하얏트 서울",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "바 ‘CHE’",
+    "search_name": "바 CHE",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgq55S9I3YS",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "BBC의 여행지 선정 뉴스"
+ },
+ {
+  "code": "DgqquheBGnm",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "유튜브 영상 예고로 소개한 장소가 없음"
+ },
+ {
+  "code": "DgpP_x2o8VG",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "하네다 에어포트 가든",
+    "search_name": "하네다 에어포트 가든",
+    "address_raw": null,
+    "hint": "일본 도쿄 하네다공항",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "하네다 이노베이션 시티",
+    "search_name": "하네다 이노베이션 시티",
+    "address_raw": null,
+    "hint": "일본 도쿄 덴쿠바시역",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgo3PUZI2YQ",
+  "relevant": false,
+  "need_media": false,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": "페로 제도 자원봉사 여행자 모집 소식"
+ },
+ {
+  "code": "DgozcBVo4TK",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "여행 에세이에 대한 의견을 묻는 글"
+ },
+ {
+  "code": "Dgos5dnIwEQ",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "남산서울타워 휴장 뉴스"
+ },
+ {
+  "code": "Dgoo91lI2st",
+  "relevant": false,
+  "need_media": false,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": "연예인의 괌 사진과 옷 홍보 글"
+ },
+ {
+  "code": "DgoXaGMox9N",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "구시가지 광장",
+    "search_name": "Sibiu Old Town Square",
+    "address_raw": null,
+    "hint": "루마니아 시비우",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgmPnIUI9ug",
+  "relevant": false,
+  "need_media": false,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": "부산 나가사키 직항 뉴스"
+ },
+ {
+  "code": "DgluvMuIy5F",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 10,
+  "places": [
+   {
+    "name_as_written": "오설록 녹차밭",
+    "search_name": "오설록 녹차밭",
+    "address_raw": null,
+    "hint": "제주 서귀포",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "경복궁",
+    "search_name": "경복궁",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "삼천포대교",
+    "search_name": "삼천포대교",
+    "address_raw": null,
+    "hint": "사천시",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "대흥사",
+    "search_name": "대흥사",
+    "address_raw": null,
+    "hint": "단양군",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "미륵사지",
+    "search_name": "미륵사지",
+    "address_raw": null,
+    "hint": "익산시",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "석촌호수",
+    "search_name": "석촌호수",
+    "address_raw": null,
+    "hint": "서울 송파구",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "강정습지",
+    "search_name": "강정습지",
+    "address_raw": null,
+    "hint": "구미시",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "광한루원",
+    "search_name": "광한루원",
+    "address_raw": null,
+    "hint": "남원시",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "용마루나무 언덕",
+    "search_name": "용마루나무 언덕",
+    "address_raw": null,
+    "hint": "영월군",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "황매산",
+    "search_name": "황매산",
+    "address_raw": null,
+    "hint": "합천 산청",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgjeLz5o9GK",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "루덴시아",
+    "search_name": "루덴시아",
+    "address_raw": "경기 여주시 산북면 금품1로 177",
+    "hint": "여주시 산북면",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgjbR2vo-qU",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "그랜드 하얏트 서울 아이스링크",
+    "search_name": "그랜드 하얏트 서울 아이스링크",
+    "address_raw": null,
+    "hint": "서울 용산구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgjIi_coySx",
+  "relevant": false,
+  "need_media": false,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": "도시 단위 여행지만 나열해 뽑을 장소가 없음"
+ },
+ {
+  "code": "Dghhaw7o8vO",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "연말 봉사활동 단체를 안내한 글"
+ },
+ {
+  "code": "DghcTONIy15",
+  "relevant": false,
+  "need_media": false,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": "괌 팸투어 참가자 모집 공지"
+ },
+ {
+  "code": "DghR1oFo8oP",
+  "relevant": false,
+  "need_media": false,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": "도시 단위 여행지만 나열해 뽑을 장소가 없음"
+ },
+ {
+  "code": "DghOdBkIyKu",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "하루카스300 전망대",
+    "search_name": "하루카스300 전망대",
+    "address_raw": "오사카시 아베노구 아베노스지 1-1-43, 아베노 하루카스 58~60층",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DghAys0I-yG",
+  "relevant": false,
+  "need_media": false,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": "일본 편의점 디저트 순위 글"
+ },
+ {
+  "code": "Dggymbto_aj",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "레스터 스퀘어 크리스마스 마켓",
+    "search_name": "Leicester Square Christmas Market",
+    "address_raw": "Leicester Square, London WC2H 7LU, UK",
+    "hint": "영국 런던",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "윈터 바이 더 리버",
+    "search_name": "Winter by the River",
+    "address_raw": "Queen’s Walk, London Bridge City, London SE1 2DB, UK",
+    "hint": "영국 런던",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dggnb0Qo2Rz",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "엔화 환율 뉴스"
+ },
+ {
+  "code": "DggkzuVI5FH",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 3,
+  "places": [
+   {
+    "name_as_written": "케익부띠끄 본점",
+    "search_name": "성심당 케익부띠끄 본점",
+    "address_raw": null,
+    "hint": "대전",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "롯데점",
+    "search_name": "성심당 롯데점",
+    "address_raw": null,
+    "hint": "대전",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "DCC점",
+    "search_name": "성심당 DCC점",
+    "address_raw": null,
+    "hint": "대전",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgewmOfoxHo",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "항공권 할인 행사 광고"
+ },
+ {
+  "code": "DgeqlzEoyg4",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgeizQAI082",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "신용카드 광고"
+ },
+ {
+  "code": "DgeVeO-oxsy",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "치이카와 모구모구 본포 가마쿠라점",
+    "search_name": "치이카와 모구모구 본포 가마쿠라점",
+    "address_raw": null,
+    "hint": "일본 가나가와현 가마쿠라",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgcPLyIo_Ag",
+  "relevant": true,
+  "need_media": true,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ }
+]

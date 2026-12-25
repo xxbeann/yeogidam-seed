@@ -48,3 +48,31 @@ seed/zones/*/data/kakao_api_cache.json
 # Claude Code 개인 설정과 에이전트 워크트리(스킬 .claude/skills/ 만 커밋한다)
 .claude/settings.local.json
 .claude/worktrees/
+
+# 2차 시드 판독 입력(원본에서 다시 만든다)
+seed/zones/*/data/media_in/
+seed/zones/_reco/data/recheck_[0-9l]*.json
+seed/zones/_reco/data/resolve_cache.jsonl
+seed/zones/_reco/data/sample_[0-9].json
+seed/zones/_reco/data/kakao_api_cache.json
+seed/zones/_reco/data/review_batch_*.json
+seed/zones/_reco/data/audit_auto.json
+seed/zones/_reco/data/panel3/
+seed/zones/_reco/data/audit/in_*
+seed/zones/_reco/data/*.log
+seed/zones/_reco/data/resolved.json
+seed/zones/_reco/data/qa_key.json
+seed/zones/_reco/data/audit2/in_*
+seed/zones/_reco/data/details.jsonl
+seed/zones/_reco/data/leftover_*.json
+seed/zones/_reco/data/prechecks.json
+seed/zones/_reco/data/final_check/in_*
+seed/zones/_reco/data/google/in_*
+seed/zones/_reco/data/google_c*.json
+seed/zones/_reco/data/appcheck/in_*
+seed/zones/_reco/data/appimg/in_*
+seed/zones/_reco/data/need_media*.txt
+seed/zones/_reco/data/ledger.json
+seed/zones/_reco/data/appimg/decin_*
+seed/zones/_reco/data/google/*_in_*
+seed/zones/_reco/data/google_details.json

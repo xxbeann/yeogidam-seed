@@ -1,0 +1,492 @@
+[
+ {
+  "chunk": "35",
+  "code": "DguG7aKDxVP",
+  "verdict": "minor",
+  "problem": "캡션에는 「청계천 일대」만 있는데 hint 에 캡션에 없는 「종로구」를 붙였다. 이름도 행사 이름뿐이라 장소 번호가 안 나오면 청계천으로 찾아야 한다.",
+  "fix": "hint 를 「서울 청계천」으로 고치고, 「서울빛초롱축제」로 찾지 못하면 「청계천」으로 찾는다."
+ },
+ {
+  "chunk": "35",
+  "code": "Dgl-wF9jJEx",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "35",
+  "code": "DgWJGqeGR9O",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "35",
+  "code": "Dgm7g0Jm1ta",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "36",
+  "code": "DgQ_D8EHMr8",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "36",
+  "code": "DgRjz5Kw21e",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "36",
+  "code": "DhSXQaiD-nb",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "36",
+  "code": "DhFRiceotOp",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "37",
+  "code": "DgZYrChB95q",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "37",
+  "code": "Dg4hWtoEmon",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "37",
+  "code": "DhIUs_HEpWn",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "37",
+  "code": "DgJw8NFTZSD",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "38",
+  "code": "DhPQKJKG2jO",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "38",
+  "code": "DgsAPi8EknE",
+  "verdict": "minor",
+  "problem": "위치 태그가 「청담동」인데 hint 가 null 이다. 주소가 「압구정로 435」뿐이라 시, 군, 구 단서가 없다.",
+  "fix": "hint 를 「청담동」으로 적는다."
+ },
+ {
+  "chunk": "38",
+  "code": "DhRgWjxj5Hi",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "38",
+  "code": "DhVEzy3nwux",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "39",
+  "code": "DhEvNkBmp40",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "39",
+  "code": "Dg6_j6ZjtNO",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "39",
+  "code": "DhFfRjAgacA",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "39",
+  "code": "Dg4geHyCQq0",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "40",
+  "code": "DgwyCwjj1Gn",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "40",
+  "code": "Dgq_Rzvk1v0",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "40",
+  "code": "DghAq1-jEWR",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "40",
+  "code": "DgzCPQKCSTj",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "41",
+  "code": "DgUIsrjj8QA",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "41",
+  "code": "DgJ1huJiH6F",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "41",
+  "code": "DgZZNEpmskl",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "41",
+  "code": "DgYv-DLCJ9a",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "42",
+  "code": "DhNNqepkWoK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "42",
+  "code": "DhJrTPck3Bx",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "42",
+  "code": "DhMI1bKytpo",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "42",
+  "code": "DhH5wPxEUPi",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "43",
+  "code": "Dg3iPQby7Ae",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "43",
+  "code": "Dg33HOQks10",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "43",
+  "code": "Dg1S1iPEup3",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "43",
+  "code": "DhCbX1QkxTl",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "44",
+  "code": "DgwyH0zk-ol",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "44",
+  "code": "DgrXR7lk57Y",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "44",
+  "code": "Dgoad7Hkq4l",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "44",
+  "code": "DgoyQpyTUkL",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "45",
+  "code": "Dge6YojEmRi",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "45",
+  "code": "Dge3YQDk6UX",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "45",
+  "code": "DghAprxkeA3",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "45",
+  "code": "DgmzcwWE4G1",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "46",
+  "code": "DgPaXxmExmv",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "46",
+  "code": "DgPV5kiExz9",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "46",
+  "code": "DgWiTI6GCqr",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "46",
+  "code": "DgZVhhdzDIK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "47",
+  "code": "DhHMCdvQyq7",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "47",
+  "code": "DguNQzkhLQ3",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "47",
+  "code": "Dgy7dZHIK1m",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "47",
+  "code": "Dgeiz0RoHIu",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "48",
+  "code": "DhCn2kqtVc0",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "48",
+  "code": "Dg9hpTINxh4",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "48",
+  "code": "Dge3ci7tL3Q",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "48",
+  "code": "DgWquREtcWK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "49",
+  "code": "Dg7iXXvHwtS",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "49",
+  "code": "DhPEh9Osbry",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "49",
+  "code": "Dgusqp2sUwh",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "49",
+  "code": "DgpROFtn-96",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "50",
+  "code": "DgUtXikMPin",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "50",
+  "code": "Dge4dktsHzd",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "50",
+  "code": "DgeSJe-MeCH",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "50",
+  "code": "DhMtZQQkaUu",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "51",
+  "code": "DgHOfGWFQZa",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "51",
+  "code": "Dg86QSfDWeK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "51",
+  "code": "DgrNbjbFe4-",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "51",
+  "code": "Dg39T0tDdqp",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "52",
+  "code": "DhErz5mE11m",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "52",
+  "code": "DhJ1aWwEy6c",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ }
+]

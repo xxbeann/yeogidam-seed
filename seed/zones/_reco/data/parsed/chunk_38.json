@@ -1,0 +1,1451 @@
+[
+ {
+  "code": "DgwSyjpEos2",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "도미인 프리미엄 라 비스타 후라노 힐스",
+    "search_name": "도미인 프리미엄 라 비스타 후라노 힐스",
+    "address_raw": null,
+    "hint": "일본 홋카이도 후라노",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DguhFhEkpDo",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgubTvZEi9t",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "어반소피스티케이션 북촌 플래그십 스토어",
+    "search_name": "어반소피스티케이션 북촌 플래그십 스토어",
+    "address_raw": "윤보선길 31",
+    "hint": "북촌",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgtxtIOkm93",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 3,
+  "places": [
+   {
+    "name_as_written": "고시고에역",
+    "search_name": "고시고에역",
+    "address_raw": null,
+    "hint": "일본 가마쿠라",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "가마쿠라코코마에역",
+    "search_name": "가마쿠라코코마에역",
+    "address_raw": null,
+    "hint": "일본 가마쿠라",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "시치리가하마역",
+    "search_name": "시치리가하마역",
+    "address_raw": null,
+    "hint": "일본 가마쿠라",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgsENTdEsYO",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "필터와 촬영 클래스 홍보 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DgsAPi8EknE",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "까르띠에 메종 청담",
+    "search_name": "까르띠에 메종 청담",
+    "address_raw": "압구정로 435",
+    "hint": "청담동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgrW-Iwkrtl",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "낫띵리튼",
+    "search_name": "낫띵리튼",
+    "address_raw": "한남대로 40길 14-5",
+    "hint": "한남동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgpSBeVkkGM",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "비에이역",
+    "search_name": "비에이역",
+    "address_raw": null,
+    "hint": "일본 홋카이도 비에이",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgo8gFdktng",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "필터와 촬영 클래스 홍보 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "Dgop5L6yv7L",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 6,
+  "places": [
+   {
+    "name_as_written": "그래픽 이태원",
+    "search_name": "그래픽 이태원",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "토오베 한강",
+    "search_name": "토오베 한강",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "치커리",
+    "search_name": "치커리",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "연남동 시시",
+    "search_name": "연남동 시시",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "루이지",
+    "search_name": "루이지",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "콤포타블 북촌",
+    "search_name": "콤포타블 북촌",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgmzPBlkv9i",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "프라다 우체국",
+    "search_name": "프라다 뷰티 홀리데이 팝업",
+    "address_raw": "롯데백화점 본점 B1",
+    "hint": "명동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgjg_cpyu4r",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 8,
+  "places": [
+   {
+    "name_as_written": "cafe bar trax",
+    "search_name": "cafe bar trax",
+    "address_raw": null,
+    "hint": "일본 도쿄",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "에도 도쿄 건축 정원",
+    "search_name": "에도 도쿄 건축 정원",
+    "address_raw": null,
+    "hint": "일본 도쿄",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "도쿄도 정원미술관",
+    "search_name": "도쿄도 정원미술관",
+    "address_raw": null,
+    "hint": "일본 도쿄",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "리가로얄 호텔 도쿄 로비 카페",
+    "search_name": "리가로얄 호텔 도쿄 로비 카페",
+    "address_raw": null,
+    "hint": "일본 도쿄",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "이와사키 저택 정원",
+    "search_name": "이와사키 저택 정원",
+    "address_raw": null,
+    "hint": "일본 도쿄",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "Loops 도쿄",
+    "search_name": "Loops 도쿄",
+    "address_raw": null,
+    "hint": "일본 도쿄",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "마에다 가문의 저택 서양관",
+    "search_name": "마에다 가문의 저택 서양관",
+    "address_raw": null,
+    "hint": "일본 도쿄",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "긴자 웨스트 본점",
+    "search_name": "긴자 웨스트 본점",
+    "address_raw": null,
+    "hint": "일본 도쿄",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgjRUp5EjpA",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "스티머스 커피하우스",
+    "search_name": "스티머스 커피하우스",
+    "address_raw": null,
+    "hint": "과천",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgh4tn_kn4W",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "그랜드 하얏트 서울",
+    "search_name": "그랜드 하얏트 서울",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "location_tag",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DggnaH-kgKp",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 4,
+  "places": [
+   {
+    "name_as_written": "타이프 한강",
+    "search_name": "타이프 한강",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "채그로",
+    "search_name": "채그로",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "토오베 한강",
+    "search_name": "토오베 한강",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "빈브라더스 커피하우스 서울",
+    "search_name": "빈브라더스 커피하우스 서울",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgd_h20yFqd",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "패닌슐라 라운지 & 바",
+    "search_name": "패닌슐라 라운지 & 바",
+    "address_raw": null,
+    "hint": "더그랜드롯데 서울 명동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgbzwVGkvyh",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "호텔 더일마",
+    "search_name": "호텔 더일마",
+    "address_raw": null,
+    "hint": "서판교 운중동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgZQW3dE6NX",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "필터와 촬영 클래스 홍보 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DgW483SkirZ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "나카가와 마사시치",
+    "search_name": "나카가와 마사시치",
+    "address_raw": "자하문로 50",
+    "hint": "서촌",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgWzRMoEhx5",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "필터와 촬영 클래스 홍보 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DgUOWc2EkaL",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DgSO1khEkIy",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "삼청동 눈 풍경 영상이라 특정 장소가 없음"
+ },
+ {
+  "code": "DgR7MlGSA-4",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "루미에르 서울",
+    "search_name": "루미에르 서울",
+    "address_raw": "롯데백화점 본점 지하 1층",
+    "hint": "롯데백화점 본점",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgRmtEcElHe",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "대림미술관",
+    "search_name": "대림미술관",
+    "address_raw": null,
+    "hint": "서촌",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgRYiOTko5O",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "티파니",
+    "search_name": "티파니 잠실 팝업",
+    "address_raw": "롯백 잠실점 에비뉴엘 1층 다이버홀",
+    "hint": "잠실",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgO77EDEq3Q",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "빠네 pane",
+    "search_name": "빠네",
+    "address_raw": null,
+    "hint": "신사동 가로수길",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgMuUSlkown",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "시라카와고",
+    "search_name": "시라카와고",
+    "address_raw": null,
+    "hint": "일본 시라카와고",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgKIrV5ErjQ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 4,
+  "places": [
+   {
+    "name_as_written": "그라운드시소 센트럴",
+    "search_name": "그라운드시소 센트럴",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "에스더쉬퍼 서울",
+    "search_name": "에스더쉬퍼 서울",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "퐁피두센터 한화",
+    "search_name": "퐁피두센터 한화",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "서울공예박물관",
+    "search_name": "서울공예박물관",
+    "address_raw": null,
+    "hint": "서울",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgKGwW-kpNT",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "12월 6일에 끝난 게스 팝업"
+ },
+ {
+  "code": "DgHHP-LkrxZ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "퐁피두센터 한화",
+    "search_name": "퐁피두센터 한화",
+    "address_raw": null,
+    "hint": "여의도",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhVEzy3nwux",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUxSaVmy7e",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUmR5giXq-",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUZwzNGlT_",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUPe2xj2B4",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 12,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUIYBbj2K-",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhT-PumG0aC",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 6,
+  "places": [
+   {
+    "name_as_written": "앨리스 프로젝트",
+    "search_name": "앨리스 프로젝트 팝업",
+    "address_raw": "신세계백화점 강남점 B1 스위트파크",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "르몽블랑",
+    "search_name": "르몽블랑 팝업",
+    "address_raw": "신세계백화점 강남점 B1 스위트파크",
+    "hint": null,
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "플디",
+    "search_name": "플디 팝업",
+    "address_raw": "신세계백화점 강남점 B1 스위트파크",
+    "hint": null,
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "브라운트리",
+    "search_name": "브라운트리 팝업",
+    "address_raw": "서울 성동구 성수이로14길 15",
+    "hint": null,
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "하트티라미수",
+    "search_name": "하트티라미수 팝업",
+    "address_raw": "영등포 타임스퀘어 1F",
+    "hint": null,
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "골든치즈",
+    "search_name": "골든치즈 팝업",
+    "address_raw": "롯데백화점 인천점 B1F",
+    "hint": null,
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSk-KKD6Cs",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "호보코",
+    "search_name": "군산 호보코",
+    "address_raw": "전북 군산시 동령길 12 2층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSeJUqI2FL",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 12,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSXQUOiex6",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSQauBnGqW",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSJf3fD646",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "올해의 남자 인물 모음이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhSCpjAD0cx",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhR7x42CScH",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhRgWjxj5Hi",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 35,
+  "places": [
+   {
+    "name_as_written": "참누렁소",
+    "search_name": "참누렁소",
+    "address_raw": "서울 노원구 하계동",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "모꼬지에",
+    "search_name": "모꼬지에",
+    "address_raw": "서울 송파구 송파동",
+    "hint": null,
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "도일처",
+    "search_name": "도일처",
+    "address_raw": "서울 강서구 방화동",
+    "hint": null,
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "미로정",
+    "search_name": "미로정",
+    "address_raw": "서울 강남구 역삼동",
+    "hint": null,
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "이문설렁탕",
+    "search_name": "이문설렁탕",
+    "address_raw": "서울 종로구 견지동",
+    "hint": null,
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "청평매운탕",
+    "search_name": "청평매운탕",
+    "address_raw": "서울 중랑구 묵동",
+    "hint": null,
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "선동 보리밥",
+    "search_name": "선동 보리밥",
+    "address_raw": "서울 성북구 성북동",
+    "hint": null,
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "가마솥곰탕",
+    "search_name": "가마솥곰탕",
+    "address_raw": "평택시 안중읍",
+    "hint": null,
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "궁중해물탕",
+    "search_name": "궁중해물탕",
+    "address_raw": "안성시 양성면",
+    "hint": null,
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "옥천면옥",
+    "search_name": "옥천면옥",
+    "address_raw": "양평군 옥천면",
+    "hint": null,
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "동양장",
+    "search_name": "동양장",
+    "address_raw": "평택시 오성면",
+    "hint": null,
+    "phone": null,
+    "order": 10,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "황주식당",
+    "search_name": "황주식당",
+    "address_raw": "동두천시 생연동",
+    "hint": null,
+    "phone": null,
+    "order": 11,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "용마루",
+    "search_name": "용마루",
+    "address_raw": "광주시 남한산성면",
+    "hint": null,
+    "phone": null,
+    "order": 12,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "송도갈매기 본점",
+    "search_name": "송도갈매기 본점",
+    "address_raw": "인천 연수구 옥련동",
+    "hint": null,
+    "phone": null,
+    "order": 13,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "구드래돌쌈밥",
+    "search_name": "구드래돌쌈밥",
+    "address_raw": "부여군 부여읍",
+    "hint": null,
+    "phone": null,
+    "order": 14,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "진미식당",
+    "search_name": "진미식당",
+    "address_raw": "서천군 판교면",
+    "hint": null,
+    "phone": null,
+    "order": 15,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "팔도강산",
+    "search_name": "팔도강산",
+    "address_raw": "보령시 신흑동",
+    "hint": null,
+    "phone": null,
+    "order": 16,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "구옹진식당",
+    "search_name": "구옹진식당",
+    "address_raw": "서산시 읍내동",
+    "hint": null,
+    "phone": null,
+    "order": 17,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "비봉횟집",
+    "search_name": "비봉횟집",
+    "address_raw": "청양군 청양읍",
+    "hint": null,
+    "phone": null,
+    "order": 18,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "새이학가든",
+    "search_name": "새이학가든",
+    "address_raw": "공주시 금성동",
+    "hint": null,
+    "phone": null,
+    "order": 19,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "충남왕족발",
+    "search_name": "충남왕족발",
+    "address_raw": "예산군 예산읍",
+    "hint": null,
+    "phone": null,
+    "order": 20,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "곰보식당",
+    "search_name": "곰보식당",
+    "address_raw": "부산 사상구 삼락동",
+    "hint": null,
+    "phone": null,
+    "order": 21,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "88완당집 본점",
+    "search_name": "88완당집 본점",
+    "address_raw": "부산 해운대구 반송동",
+    "hint": null,
+    "phone": null,
+    "order": 22,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "양산집",
+    "search_name": "양산집",
+    "address_raw": "부산 중구 부평동2가",
+    "hint": null,
+    "phone": null,
+    "order": 23,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "대동강",
+    "search_name": "대동강",
+    "address_raw": "대구 남구",
+    "hint": null,
+    "phone": null,
+    "order": 24,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "일월정",
+    "search_name": "일월정",
+    "address_raw": "대구 달성군",
+    "hint": null,
+    "phone": null,
+    "order": 25,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "산호찜갈비",
+    "search_name": "산호찜갈비",
+    "address_raw": "대구 중구 동인동1가",
+    "hint": null,
+    "phone": null,
+    "order": 26,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "언양공원불고기",
+    "search_name": "언양공원불고기",
+    "address_raw": "울산 울주군 언양읍",
+    "hint": null,
+    "phone": null,
+    "order": 27,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "전주우족설렁탕",
+    "search_name": "전주우족설렁탕",
+    "address_raw": "군산시 금광동",
+    "hint": null,
+    "phone": null,
+    "order": 28,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "중앙횟집",
+    "search_name": "중앙횟집",
+    "address_raw": "목포시 만호동",
+    "hint": null,
+    "phone": null,
+    "order": 29,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "한양팥죽",
+    "search_name": "한양팥죽",
+    "address_raw": "화순군 화순읍",
+    "hint": null,
+    "phone": null,
+    "order": 30,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "삼학집",
+    "search_name": "삼학집",
+    "address_raw": "여수시 종화동",
+    "hint": null,
+    "phone": null,
+    "order": 31,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "소소산식",
+    "search_name": "소소산식",
+    "address_raw": "순천시 송광면",
+    "hint": null,
+    "phone": null,
+    "order": 32,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "목포관광오리탕",
+    "search_name": "목포관광오리탕",
+    "address_raw": "목포시 호남동",
+    "hint": null,
+    "phone": null,
+    "order": 33,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "전주식당",
+    "search_name": "전주식당",
+    "address_raw": "함평군 함평읍",
+    "hint": null,
+    "phone": null,
+    "order": 34,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhRZca-E57M",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "찻집온유",
+    "search_name": "찻집온유",
+    "address_raw": "서울 중랑구 면목로 476 3층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhP5X34Gtwd",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "롯데월드타워",
+    "search_name": "롯데월드타워",
+    "address_raw": null,
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPydAWDzqh",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPrl_yF6Id",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPmvIqGsdE",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "아뜰리에 보네",
+    "search_name": "아뜰리에 보네",
+    "address_raw": "서울 종로구 성균관로 7-2 2층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPe1DqGpkZ",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 12,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPW_QDDXts",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPQKJKG2jO",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPJUjGm02N",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhO7lNIm8MI",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 12,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhO0qenCEsU",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhNUhvXhEdP",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "스타필드 빌리지 청주",
+    "search_name": "스타필드 빌리지 청주",
+    "address_raw": "충북 청주시 청원구 충청대로 114",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhNNqXeE1kW",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhNG07CiM3n",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 6,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhM_-3EpbDJ",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ }
+]

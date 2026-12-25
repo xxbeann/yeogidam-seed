@@ -1,0 +1,575 @@
+[
+ {
+  "code": "DhR4Z8rxZ9N",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "브랜드 메뉴나 상품 소개라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhR06WppkQu",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhRuDaoRPbc",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "음식 이야기나 유머 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhRnQAYhksc",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "올기",
+    "search_name": "올기",
+    "address_raw": "서울 성동구 성수일로4길 48-2 1층",
+    "hint": "성동구 성수동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhRj1xURW7h",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "DhRgVhlhXUx",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhRbfMUST9Z",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "브랜드 할인이나 판매 행사 공지라 장소 소개가 아님"
+ },
+ {
+  "code": "DhPyzznkjLt",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "브랜드 할인이나 판매 행사 공지라 장소 소개가 아님"
+ },
+ {
+  "code": "DhPrpwxxjfh",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "브랜드 메뉴나 상품 소개라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhPkxDoHbDw",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "제주맥주 베이크하우스 & 탭하우스",
+    "search_name": "제주맥주 베이크하우스 & 탭하우스",
+    "address_raw": "제주특별자치도 제주시 연오로 5",
+    "hint": "제주시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPd6nDxoxI",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "DhPQJFBEqnq",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 40,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPJTckv5n2",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "음식 이야기나 유머 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhPCLdnBZfM",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhO6rHRSF3Q",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "음식 이야기나 유머 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhO0a0ARcyY",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhNUhfdRuLJ",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "음식 이야기나 유머 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhNDZmWCUDF",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "DhM5K_dhl7o",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "DhMtrfRSb4L",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "DhMkw6ISyLp",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "브랜드 메뉴나 상품 소개라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhMWpbKSFeU",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "12월 25일 당일에 끝나는 기간 한정 생일카페 행사"
+ },
+ {
+  "code": "DhKe2uEScNm",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "DhKZ8EwyiU_",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "DhJx8-yEtgu",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "음식 이야기나 유머 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhIR6BBleuT",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "음식 이야기나 유머 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhHvf5fJjgx",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "아임도넛 도넛을 파김치와 먹어본 후기라 장소 소개가 아님"
+ },
+ {
+  "code": "DhHGP92ElvH",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "뉴스나 신상 정보 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhFXYmlyFGs",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "음식 이야기나 유머 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhFRloUy2Lo",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhCmgUzknR-",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "코스트코 추천 상품 목록이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhE9t7IHrl7",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "음식 이야기나 유머 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhEyscMyGon",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "DhEoWQcIdU-",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhEeGq0yqRW",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "브랜드 메뉴나 상품 소개라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhC6d7Sx264",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "뉴스나 신상 정보 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhC3BshkuWP",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "배스킨라빈스 무제한 행사 안내라 매장이 특정되지 않음"
+ },
+ {
+  "code": "DhCzrWYBzoc",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "요거트빌리지",
+    "search_name": "요거트빌리지",
+    "address_raw": "서울 강동구 구천면로 436 1층",
+    "hint": "강동구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhC3EYPxOjO",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "음식 이야기나 유머 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhCszHEvyNQ",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhCpWnkyo9w",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "DhCl_bzytsD",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhCbg37x2Qq",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "DhCCcrpSre7",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "DhAjZ3JRX_d",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "음식 이야기나 유머 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "DhAH8jqNdD8",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhAEinjNfQS",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "아마스빈 추천 메뉴 소개라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "DhABIfSnXwL",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "Dg_9ugcSRPV",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "음식 이야기나 유머 글이라 장소 소개가 아님"
+ },
+ {
+  "code": "Dg_6URJhIu1",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "Dg_zaO_RWHi",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "Dg_yQ6rvZHE",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "브랜드 할인이나 판매 행사 공지라 장소 소개가 아님"
+ },
+ {
+  "code": "Dg_seiKv6gI",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "Dg_lppbyART",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "Dg_iUI-h4bt",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "브랜드 할인이나 판매 행사 공지라 장소 소개가 아님"
+ },
+ {
+  "code": "Dg_evzWBeiO",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "Dg930psxFr9",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "브랜드 메뉴나 상품 소개라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "Dg9tkdyv7ll",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "레시피나 먹는 방법 소개"
+ },
+ {
+  "code": "Dg9p3IRNKVG",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "상품이나 브랜드 광고라 특정 장소 소개가 아님"
+ },
+ {
+  "code": "Dg9motkx0Kr",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "음식 이야기나 유머 글이라 장소 소개가 아님"
+ }
+]

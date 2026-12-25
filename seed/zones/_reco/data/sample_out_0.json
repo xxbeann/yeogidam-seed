@@ -1,0 +1,492 @@
+[
+ {
+  "chunk": "00",
+  "code": "Dg7JZFOkuAU",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "00",
+  "code": "DgpWVacS_B_",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "00",
+  "code": "DhAP3TcEg89",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "00",
+  "code": "Dgj6ekSkkRK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "01",
+  "code": "DgUnCcPxaS1",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "01",
+  "code": "Dglu4lStZqq",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "01",
+  "code": "DgyoTPvKz-t",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "01",
+  "code": "Dg2JbUYtm98",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "02",
+  "code": "DhDDrQ_P3sw",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "02",
+  "code": "DgOkn3WT0kS",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "02",
+  "code": "DgRIdwetEy9",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "02",
+  "code": "Df_dtsKTDiP",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "03",
+  "code": "DhUBvyVk8Pr",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "03",
+  "code": "DhJrGchk9jn",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "03",
+  "code": "DhUZylNobF5",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "03",
+  "code": "DhEvR-wk5rK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "04",
+  "code": "DgT3QPnKZ4-",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "04",
+  "code": "DgbU13ooTfJ",
+  "verdict": "minor",
+  "problem": "세 곳의 이름과 위치는 캡션, 카드와 같고 이름 없는 노점(서안약국 옆, 망원역 2번 출구)을 뺀 것도 맞다. 다만 「오카니 보석 공방」은 카드의 이름 자리에 적혔지만 상호로 보아 붕어빵 가게인지 노점 위치를 알리는 옆 가게인지 게시물만으로는 확실하지 않다",
+  "fix": "places 는 그대로 두고(confidence medium 유지) 카카오 확정 때 홍익로3길 20 의 같은 이름 장소가 붕어빵을 파는 곳인지 확인한다"
+ },
+ {
+  "chunk": "04",
+  "code": "DgO4TY7oTBQ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "04",
+  "code": "DgJ8b-hhilZ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "05",
+  "code": "Dge_zx0BHye",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "05",
+  "code": "DgcSFdySR77",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "05",
+  "code": "DhNZwAGNdzq",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "05",
+  "code": "DhP-FstxOSr",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "06",
+  "code": "DhAPKw8ykio",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "06",
+  "code": "DgTxJppxCYr",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "06",
+  "code": "DgRJ7p9RgYF",
+  "verdict": "minor",
+  "problem": "캡션은 「초장집 (청해진)」으로 업종과 상호를 나눠 적었는데 search_name 이 「청해진 초장집」이라 업종이 이름에 붙었다",
+  "fix": "order 1 의 search_name 을 「청해진」으로 고친다"
+ },
+ {
+  "chunk": "06",
+  "code": "DgygdqqTE4O",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "07",
+  "code": "DhU0KLUgfIk",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "07",
+  "code": "DhRLuCMCWQk",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "07",
+  "code": "DhSSvqyI3xw",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "07",
+  "code": "DgWRcKTTG4D",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "08",
+  "code": "DgzW5desEWb",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "08",
+  "code": "Dg9Va1wARNb",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "08",
+  "code": "Dg7Iqk0AnA-",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "08",
+  "code": "Dg7FOxBkRCP",
+  "verdict": "minor",
+  "problem": "팝업이 열리는 곳인 「LECT 성수」가 힌트에 없다. 주소는 맞다",
+  "fix": "hint 를 「성동구 LECT 성수」로 적는다"
+ },
+ {
+  "chunk": "09",
+  "code": "DghOacmj1Hj",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "09",
+  "code": "Dgt4usGF3pY",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "09",
+  "code": "DgeeQLyoxuw",
+  "verdict": "minor",
+  "problem": "30곳의 이름과 주소가 모두 맞고 order 7 의 표기만 「에이투비 Cafe&Bar」에서 뒤가 빠졌다",
+  "fix": "order 7 의 name_as_written 을 「에이투비 Cafe&Bar」로 적는다"
+ },
+ {
+  "chunk": "09",
+  "code": "Dgwdc3Vj7pw",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "10",
+  "code": "DgZgH07hOUh",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "10",
+  "code": "DgPaoINMEmk",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "10",
+  "code": "DgPJcilEjRX",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "10",
+  "code": "DgXEWuGowOi",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "11",
+  "code": "DgHQjSgIwiX",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "11",
+  "code": "DhUknp-ozp-",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "11",
+  "code": "DhRrY5wyi7-",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "11",
+  "code": "DhPzFIZSIMD",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "12",
+  "code": "DhAGJb-hLxZ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "12",
+  "code": "DhCyNFzoy5s",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "12",
+  "code": "Dg17j4xxGMI",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "12",
+  "code": "DgzWwCDRj-u",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "13",
+  "code": "Dge71pnmBh-",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "13",
+  "code": "DgrQ2RJquHc",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "13",
+  "code": "DgtyQdtu_N-",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "13",
+  "code": "DgmrW5MRejP",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "14",
+  "code": "DgXK9xEo1Y7",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "14",
+  "code": "DgXJBV4owp1",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "14",
+  "code": "DgKYxCBkw8m",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "14",
+  "code": "Dgbc2uhI6nH",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "15",
+  "code": "DhO7KY3xqBC",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "15",
+  "code": "DgNJ83Pv7bD",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "15",
+  "code": "DghROwthQ7A",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "15",
+  "code": "DhUUWl_vKyQ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "16",
+  "code": "DgO-KPXxyMx",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "16",
+  "code": "DghQFLqR_yT",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "16",
+  "code": "DgL_dP_IXAE",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "16",
+  "code": "DhFNafVzY8l",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "17",
+  "code": "Dg9gZF1TjFB",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "17",
+  "code": "DgypJfqIivK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ }
+]

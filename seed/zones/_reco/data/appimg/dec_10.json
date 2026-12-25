@@ -1,0 +1,185 @@
+[
+ {
+  "code": "DgY5UzMswoF",
+  "places": [],
+  "why": "오봉집 신메뉴 글이고 영상 자막, 그릇, 쟁반에 상표만 보인다. 캡션이 가까운 지점을 가라고 하고 찾아간 지점을 가릴 단서가 없다"
+ },
+ {
+  "code": "DgRTKpgMCRw",
+  "places": [],
+  "why": "샤브올데이 신메뉴 글이고 카운터 로고와 자막에 상표만 보인다. 여섯 장면 어디에도 지점 이름이나 주소가 없다"
+ },
+ {
+  "code": "Dgv0aI-kxbJ",
+  "places": [
+   {
+    "name_as_written": "전라도횟집",
+    "search_name": "전라도횟집",
+    "address_raw": "광장시장 동부A 23호",
+    "hint": "서울 종로구 광장시장",
+    "phone": null,
+    "order": 1,
+    "from": "image",
+    "confidence": "high",
+    "overseas": false
+   }
+  ],
+  "why": "글 전체가 광장시장의 한 가게에서 먹은 15,000원 모듬회 이야기이고, 두 번째 사진이 「동부 A 23호 전라도횟집」 간판을 화살표로 가리키며 사장님 이야기를 하고 마지막 사진이 같은 가게 매대를 보여 주며 추천한다. 앞서 뽑은 광장시장은 자막에 적혀 있어 그대로 맞다"
+ },
+ {
+  "code": "DhHVAkfTxQi",
+  "places": [],
+  "why": "12월 24일에 끝난 롯데백화점 지하 1층 순대 팝업만 다뤘다. 전남친은 포장지의 상표이고 따로 소개한 상설 매장이 없으며, 롯데백화점은 행사 자리로만 나온다"
+ },
+ {
+  "code": "DhJx8-yEtgu",
+  "places": [],
+  "why": "겨울 길거리 간식을 파는 아저씨를 간식 종류로 소개한 글이다. 옛날가마솥순대, 유성타코, 공주 군밤은 예시 사진 속 트럭과 수레의 글자이고 자막은 순대아저씨, 타코야끼아저씨, 군밤아저씨라고만 적어 찾아갈 가게로 소개하지 않는다"
+ },
+ {
+  "code": "DhHvf5fJjgx",
+  "places": [],
+  "why": "아임도넛 도넛에 파김치를 올려 먹은 후기이고 상자에 상표만 보인다. 자막에 웨이팅해서 샀다고만 있고 산 매장을 가릴 단서가 없다"
+ },
+ {
+  "code": "DhCszHEvyNQ",
+  "places": [],
+  "why": "배고픈덮밥이 배달 메뉴 광고이고 용기에 상표만 보인다. 지점 이름이나 주소가 없는 체인이다"
+ },
+ {
+  "code": "DgZwt_eMLJM",
+  "places": [],
+  "why": "브런치빈 광고이고 접시에 상표만 보인다. 캡션이 전국이라고 적고 영업시간도 지점에 확인하라고 해 찾아간 지점을 가릴 수 없다"
+ },
+ {
+  "code": "Dg9z6RcsUzr",
+  "places": [],
+  "why": "홋카이도 교통패스 광고이고 캡션에는 도시 이름만 있다. OTARU churros 간판과 일부만 읽히는 탑 간판은 「훨씬 저렴하고」 자막 뒤 거리 풍경에 우연히 나온 배경이다"
+ },
+ {
+  "code": "DgZrQRZmawU",
+  "places": [
+   {
+    "name_as_written": "다이센산",
+    "search_name": "大山",
+    "address_raw": null,
+    "hint": "일본 돗토리현",
+    "phone": null,
+    "order": 1,
+    "from": "image",
+    "confidence": "high",
+    "overseas": true
+   },
+   {
+    "name_as_written": "후요 별관",
+    "search_name": "芙蓉別館",
+    "address_raw": null,
+    "hint": "일본 요나고",
+    "phone": null,
+    "order": 2,
+    "from": "image",
+    "confidence": "high",
+    "overseas": true
+   },
+   {
+    "name_as_written": "텐스이 료칸",
+    "search_name": "皆生グランドホテル天水",
+    "address_raw": null,
+    "hint": "일본 요나고",
+    "phone": null,
+    "order": 3,
+    "from": "image",
+    "confidence": "high",
+    "overseas": true
+   },
+   {
+    "name_as_written": "미쓰이",
+    "search_name": "三井別館",
+    "address_raw": null,
+    "hint": "일본 요나고",
+    "phone": null,
+    "order": 4,
+    "from": "image",
+    "confidence": "medium",
+    "overseas": true
+   },
+   {
+    "name_as_written": "코난마을",
+    "search_name": "コナン通り",
+    "address_raw": null,
+    "hint": "일본 돗토리현 호쿠에이",
+    "phone": null,
+    "order": 5,
+    "from": "image",
+    "confidence": "medium",
+    "overseas": true
+   },
+   {
+    "name_as_written": "青山剛昌ふるさと館",
+    "search_name": "青山剛昌ふるさと館",
+    "address_raw": null,
+    "hint": "일본 돗토리현 호쿠에이",
+    "phone": null,
+    "order": 6,
+    "from": "image",
+    "confidence": "high",
+    "overseas": true
+   },
+   {
+    "name_as_written": "미즈키시게루로드",
+    "search_name": "水木しげるロード",
+    "address_raw": null,
+    "hint": "일본 돗토리현 사카이미나토",
+    "phone": null,
+    "order": 7,
+    "from": "image",
+    "confidence": "high",
+    "overseas": true
+   },
+   {
+    "name_as_written": "돗토리사구",
+    "search_name": "鳥取砂丘",
+    "address_raw": null,
+    "hint": "일본 돗토리현 돗토리",
+    "phone": null,
+    "order": 8,
+    "from": "image",
+    "confidence": "high",
+    "overseas": true
+   },
+   {
+    "name_as_written": "やきとり 葵屋",
+    "search_name": "やきとり 葵屋",
+    "address_raw": null,
+    "hint": "일본 요나고 요나고역",
+    "phone": null,
+    "order": 9,
+    "from": "image",
+    "confidence": "medium",
+    "overseas": true
+   },
+   {
+    "name_as_written": "요나고 돈키호테",
+    "search_name": "ドン・キホーテ 米子",
+    "address_raw": null,
+    "hint": "일본 요나고",
+    "phone": null,
+    "order": 10,
+    "from": "image",
+    "confidence": "medium",
+    "overseas": true
+   }
+  ],
+  "why": "사진 카드가 상품에 든 숙소(후요 별관, 텐스이 료칸, 미쓰이)와 가 볼 곳(다이센산, 코난마을, 미즈키시게루로드, 돗토리사구)을 이름으로 소개한다. 미쓰이는 「가성비 료칸」이라고만 적혀 같은 회차에서 같은 상품을 다룬 글이 찾은 미쓰이 별관(三井別館)으로 본다. 코난마을은 사진 안내판이 가리키는 호쿠에이초의 코난 거리이고, 코난 카드가 여권 할인이 된다고 권한 박물관은 앞 카드 간판의 青山剛昌ふるさと館 이다. 「이자카야들은 요나고역으로, 요나고 돈키호테 있습니다」 카드에서 사진 한가운데 간판이 뚜렷한 葵屋 와 돈키호테를 중간 확신으로 넣는다. 다이센목장은 팔로워가 보낸 메시지 캡처에만 나오고, 田川 라멘집과 기타로 기념품점은 옆 가게 간판이고, 코난 대교와 코난 탐정사와 코난의 집은 코난마을 사진의 일부이고, 요나고역은 위치 안내라 뺀다. 앞서 뽑은 워싱턴호텔은 카드에도 요나고역 바로 앞 시내 호텔로 나와 맞다"
+ },
+ {
+  "code": "DhDPsUOP7wM",
+  "places": [],
+  "why": "하프커피 딸기 신메뉴 글이고 컵과 캔에 상표만 보인다. 네 장면 어디에도 지점 이름이나 주소가 없다"
+ },
+ {
+  "code": "Dg_iUI-h4bt",
+  "places": [],
+  "why": "12월 17일 맥도날드 해피밀 구매 방법 안내다. 서울역점과 양주휴게소점은 팔지 않는 매장으로 적혀 찾아가라고 소개한 곳이 아니다"
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "code": "DhDBA0No6M3",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "롯데월드",
+    "search_name": "롯데월드 어드벤처",
+    "address_raw": null,
+    "hint": "잠실",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg4T19GTYhe",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "더현대서울점",
+    "search_name": "골든치즈 더현대서울점",
+    "address_raw": null,
+    "hint": "더현대서울",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "현대백화점 판교점",
+    "search_name": "골든치즈 현대백화점 판교점",
+    "address_raw": null,
+    "hint": "판교",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dgtzccyzahu",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "SNOWS",
+    "search_name": "SNOWS 신치토세 공항",
+    "address_raw": "신치토세 공항 국제선 터미널 빌딩 3층",
+    "hint": "일본 신치토세 공항",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "SNOWS",
+    "search_name": "SNOWS 나리타 국제공항",
+    "address_raw": "나리타 국제공항 제1터미널 남쪽 윙 3층",
+    "hint": "일본 나리타 국제공항",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ }
+]

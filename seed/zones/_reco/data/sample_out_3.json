@@ -1,0 +1,650 @@
+[
+ {
+  "chunk": "52",
+  "code": "DhHQneAkwPP",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "52",
+  "code": "DhCYKUOCAZY",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "53",
+  "code": "DgzP-1Vk7vX",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "53",
+  "code": "DgwCDajBRhO",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "53",
+  "code": "DgbdjHkzXEJ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "53",
+  "code": "Dgd5np3ky4E",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "54",
+  "code": "DgZhm6FEx-4",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "54",
+  "code": "Dg2EUwZzBRZ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "54",
+  "code": "DhAFhpgSVXb",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "54",
+  "code": "DgZtwvzE3jl",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "55",
+  "code": "DhCvPdpTb__",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "55",
+  "code": "DhFT69fzSMo",
+  "verdict": "major",
+  "problem": "위치 태그가 「신사역」인데 hint 를 비웠다. 지점이 여럿인 체인이라 지점 단서가 없어져 카카오 확정이 multi 로 남았다(후보에 긴자료코 신사본점이 있다). 장소 자체는 맞게 뽑았다.",
+  "fix": {
+   "places": [
+    {
+     "name_as_written": "긴자료코",
+     "search_name": "긴자료코",
+     "address_raw": null,
+     "hint": "신사역",
+     "phone": null,
+     "order": 0,
+     "from": "caption",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ {
+  "chunk": "55",
+  "code": "Dgch3xwTLA1",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "55",
+  "code": "DgMfBDGTx-e",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "56",
+  "code": "DgfNDdjTuYY",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "56",
+  "code": "DhSQXRghVPr",
+  "verdict": "major",
+  "problem": "하프커피 체인의 딸기 신메뉴 홍보 글이고 캡션, 위치 태그, 표지 어디에도 지점이나 지역이 없다. 브랜드 자체는 뽑지 않는 규칙(PARSE 1번)에 어긋난다.",
+  "fix": {
+   "relevant": false,
+   "places": [],
+   "skip_reason": "지점을 알 수 없는 체인 브랜드의 신메뉴 홍보 글"
+  }
+ },
+ {
+  "chunk": "56",
+  "code": "DgpK0Mdz8VU",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "56",
+  "code": "DgpJP8REhxh",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "57",
+  "code": "Dg-F4HwTIsT",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "57",
+  "code": "DgXRiZ7zGMW",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "57",
+  "code": "DgKmDdIz6iz",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "57",
+  "code": "Dg43eJTz2ho",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "58",
+  "code": "DhNAz-euPvx",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "58",
+  "code": "Dg9m5prI9Bp",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "58",
+  "code": "DhPugqbI5sD",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "58",
+  "code": "DhFJ3WKo5VU",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "59",
+  "code": "DgeizQAI082",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "59",
+  "code": "Dgos5dnIwEQ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "59",
+  "code": "Dgt2XK4o2jq",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "59",
+  "code": "Dg6_GPKo77u",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "60",
+  "code": "DhPfxKRz8mq",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "60",
+  "code": "Dg41iByzmC1",
+  "verdict": "major",
+  "problem": "장소 셋은 맞지만 호텔 안 식당 온반상과 숙수의 hint 에 시군구가 없고 호텔 이름만 있다. 그래서 숙수는 전국 동명 후보(multi)로 남았고, 같은 주소의 「숙수 충장점」(금남로 226-11)이 후보에 들지 못했다.",
+  "fix": {
+   "places": [
+    {
+     "name_as_written": "ACC디자인 호텔",
+     "search_name": "ACC디자인호텔",
+     "address_raw": "전남광주 동구 금남로2가 28",
+     "hint": "동구 금남로",
+     "phone": null,
+     "order": 0,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "온반상",
+     "search_name": "온반상",
+     "address_raw": null,
+     "hint": "전남광주 동구 금남로2가 ACC디자인호텔",
+     "phone": null,
+     "order": 1,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "숙수",
+     "search_name": "숙수",
+     "address_raw": null,
+     "hint": "전남광주 동구 금남로2가 ACC디자인호텔",
+     "phone": null,
+     "order": 2,
+     "from": "caption",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ {
+  "chunk": "60",
+  "code": "DhFPYK0MIGv",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "60",
+  "code": "DhM8tOts41K",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "61",
+  "code": "DgMkq4hMvkv",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "61",
+  "code": "Dgjyx3MMzA1",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "61",
+  "code": "Dgr-PkJTWe_",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "61",
+  "code": "Dg69fOsMTBW",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "62",
+  "code": "DhNcrLQTKlG",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "62",
+  "code": "Dgei25kTtbW",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "62",
+  "code": "DgbbhVgzrUX",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "62",
+  "code": "DgHZhVxTt6M",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "63",
+  "code": "DhCE3RvBoOZ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "63",
+  "code": "DhUL8xhNZZu",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "63",
+  "code": "Dg433Y1O3Y-",
+  "verdict": "major",
+  "problem": "글의 주제가 동탄 롯데백화점 하루 데이트코스이고 다섯 순서 가운데 넷(트리, 포토존, 소품, 케이크와 와인)이 백화점 자체인데 롯데백화점 동탄점을 빠뜨렸다. 땀땀 세 지점은 맞다. 큰 시설 안의 가게만 뽑는 규칙으로 보면 지금 결과도 가능해 판단이 갈릴 수 있다.",
+  "fix": {
+   "expected": 4,
+   "places": [
+    {
+     "name_as_written": "동탄 롯데백화점",
+     "search_name": "롯데백화점 동탄점",
+     "address_raw": null,
+     "hint": "화성시 동탄",
+     "phone": null,
+     "order": 0,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "땀땀 롯데백화점 동탄점",
+     "search_name": "땀땀 롯데백화점 동탄점",
+     "address_raw": null,
+     "hint": "화성시 동탄",
+     "phone": null,
+     "order": 1,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "땀땀 타임빌라스 수원점",
+     "search_name": "땀땀 타임빌라스 수원점",
+     "address_raw": null,
+     "hint": "수원시",
+     "phone": null,
+     "order": 2,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "땀땀 갤러리아 백화점 광교점",
+     "search_name": "땀땀 갤러리아 백화점 광교점",
+     "address_raw": null,
+     "hint": "수원시 광교",
+     "phone": null,
+     "order": 3,
+     "from": "caption",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ {
+  "chunk": "63",
+  "code": "DgWS36tB78R",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "64",
+  "code": "DgIF8AEvDgg",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "64",
+  "code": "Dg2PrTsmSGL",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "64",
+  "code": "DgRU8SlvTVs",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "64",
+  "code": "DhSEWb5vHXn",
+  "verdict": "major",
+  "problem": "맛집 5곳은 맞지만, 따로 칸을 내어 소개한 송해공원(2027년 2월 말까지 하는 달성 윈터 원더 레이크, 눈썰매장과 아이스링크장)을 빠뜨렸다. 연지담의 캡션 표기는 「송해공원 연지담」이다.",
+  "fix": {
+   "expected": 6,
+   "places": [
+    {
+     "name_as_written": "송해공원",
+     "search_name": "송해공원",
+     "address_raw": null,
+     "hint": "대구 달성군 옥포읍",
+     "phone": null,
+     "order": 0,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "송해공원 연지담",
+     "search_name": "송해공원 연지담",
+     "address_raw": "대구 달성군 옥포읍 기세리 768-2",
+     "hint": null,
+     "phone": null,
+     "order": 1,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "바토플루이르 화원송해",
+     "search_name": "바토플루이르 화원송해",
+     "address_raw": "대구 달성군 옥포읍 기세리 694",
+     "hint": null,
+     "phone": null,
+     "order": 2,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "오늘한쌈 송해공원점",
+     "search_name": "오늘한쌈 송해공원점",
+     "address_raw": "대구 달성군 옥포읍 기세리 586",
+     "hint": null,
+     "phone": null,
+     "order": 3,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "오데뜨 송해공원본점",
+     "search_name": "오데뜨 송해공원본점",
+     "address_raw": "대구 달성군 옥포읍 기세리 689-4",
+     "hint": null,
+     "phone": null,
+     "order": 4,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "올렌스커피",
+     "search_name": "올렌스커피",
+     "address_raw": "대구 달성군 옥포읍 기세리 765",
+     "hint": null,
+     "phone": null,
+     "order": 5,
+     "from": "caption",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ {
+  "chunk": "65",
+  "code": "DgR-7sHhmob",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "65",
+  "code": "Dg9qW_lk7A2",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "65",
+  "code": "DgZbIf-E9GL",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "65",
+  "code": "DhKxLm3Tcp4",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "66",
+  "code": "DgjIGRDvz-X",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "66",
+  "code": "DgHhIOeRZrU",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "66",
+  "code": "Dg42oAdERed",
+  "verdict": "minor",
+  "problem": "캡션이 꿀잠(황토 찜질방)과 꽃잠(핀란드 사우나) 두 채를 나란히 소개하는데 꿀잠만 적었다. 같은 숙소의 객실 구분으로 보여 카카오 확정(춘천 강촌로 꿀잠)에는 지장이 없다. 슬라이드 19장은 받지 않아 숙소 전체 이름은 확인하지 못했다.",
+  "fix": "꽃잠이 따로 등록된 숙소이면 hint 「춘천시 강촌역」으로 order 1 에 더한다."
+ },
+ {
+  "chunk": "66",
+  "code": "DhGg8PQI1Hr",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "67",
+  "code": "DhRvOOKB2VZ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "67",
+  "code": "DhPik-0uReL",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "67",
+  "code": "Dg6W9vOhizy",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "67",
+  "code": "DhO6XSNOxVw",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "68",
+  "code": "DgPNOc1EUTK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "68",
+  "code": "DgeJDgSI4zi",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "68",
+  "code": "DgMIXcvCDCe",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "68",
+  "code": "DgZEwiJkbag",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "69",
+  "code": "DgRzqQMzv_n",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "69",
+  "code": "DgrGjc6FDeS",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "69",
+  "code": "DgMyc4jGPMw",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "69",
+  "code": "DgGuhqQk8KV",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ }
+]
