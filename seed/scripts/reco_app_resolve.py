@@ -1,10 +1,11 @@
 """앱 기준으로 다시 읽어 나온 칸(data/appcheck/out_*.json, data/appimg/dec_*.json)을 찾는다. 국내는 카카오 API(usershare_resolve.resolve) → 카카오맵 웹 화면(data/screen/todo_8N.tsv 를 만들고 found_8N.jsonl 을 읽음) → Google, 해외는 Google 이다.
 쓰는 것: data/app_cells.json({"code:order": {name, search, addr, hint, overseas, kakao: [...], web: [...], google: [...]}}). 칸 번호는 100 부터라 앞선 칸과 겹치지 않는다. 고르는 일은 감사가 한다.
 사용 (seed/ 에서): KAKAO_REST_API_KEY=... python3 scripts/reco_app_resolve.py"""
+from reco_env import KEYD, RR, RZ
 import concurrent.futures as cf, glob, json, os, pathlib, re, sys
-os.environ["USERSHARE_ZONE"] = "_reco"; os.environ["USERSHARE_ALL_TYPES"] = "1"
+os.environ["USERSHARE_ZONE"] = RZ; os.environ["USERSHARE_ALL_TYPES"] = "1"
 import usershare_resolve as U
-S = pathlib.Path(__file__).resolve().parent.parent; D = S / "zones" / "_reco" / "data"; posts = {p["code"]: p for p in json.load(open(D / "posts" / "usershare.json"))}
+S = pathlib.Path(__file__).resolve().parent.parent; D = S / "zones" / RZ / "data"; posts = {p["code"]: p for p in json.load(open(D / "posts" / "usershare.json"))}
 argv, sys.argv = sys.argv, ["reco_google.py"]; g = {"__file__": str(S / "scripts" / "reco_google.py")}; exec(compile(open(S / "scripts" / "reco_google.py").read().split("\nif len(sys.argv) > 2")[0], "g", "exec"), g); sys.argv = argv; ask, cache = g["ask"], g["cache"]
 cells = {}; DROP = json.load(open(D / "app_drop.json"))   # 기준에 맞지 않아 뺀 글과 까닭
 for f in sorted(glob.glob(str(D / "appcheck" / "out_*.json"))) + sorted(glob.glob(str(D / "appimg" / "dec_*.json"))):

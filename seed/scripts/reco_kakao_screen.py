@@ -3,8 +3,9 @@
   python3 scripts/reco_kakao_screen.py check NN             → data/screen/found_NN.jsonl 이 목록과 맞는지 검사한다
 결과 한 줄: {"id": 번호, "q": 검색어, "rows": [[이름, 주소, 카카오 장소 번호], ...]}  결과가 없으면 rows 는 [] 이다.
 """
+from reco_env import KEYD, RR, RZ
 import argparse, glob, json, os, pathlib, re, sys
-os.environ["USERSHARE_ZONE"] = "_reco"; os.environ["USERSHARE_ALL_TYPES"] = "1"; os.environ.setdefault("KAKAO_REST_API_KEY", "x")
+os.environ["USERSHARE_ZONE"] = RZ; os.environ["USERSHARE_ALL_TYPES"] = "1"; os.environ.setdefault("KAKAO_REST_API_KEY", "x")
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import addrlib, usershare_resolve as U
 ap = argparse.ArgumentParser(); ap.add_argument("cmd"); ap.add_argument("n", nargs="?"); ap.add_argument("--size", type=int, default=120); a = ap.parse_args()

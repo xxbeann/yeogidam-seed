@@ -1,7 +1,8 @@
 """칸마다 어디까지 찾아봤는지, 글마다 사진을 다 봤는지 장부를 만들고, 빈틈이 있으면 오류로 끝난다(2026-12-25). 비운 칸은 카카오 API, 카카오맵 웹 화면, Google 을 모두 거쳐야 「없음」이 된다.
 지점을 가를 단서가 없거나 끝난 행사처럼 찾을 필요가 없는 칸은 까닭을 적고 뺀다. 되살린 칸(app_cells.json)은 비웠으면 까닭을 data/app_blank.json({"code:order": 까닭})에 적거나 카카오맵 웹까지 거쳐야 하고, 국내인데 Google 로 붙인 칸도 카카오맵 웹을 거쳐야 한다. 장소 없음으로 뺀 글은 사진을 모두 훑은 기록(appimg/out_*.json)이 있어야 한다. 결과: data/ledger.json   사용 (seed/ 에서): python3 scripts/reco_ledger.py"""
+from reco_env import KEYD, RR, RZ
 import collections, glob, json, pathlib, re, sys
-D = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco" / "data"; L = lambda n, d=None: json.load(open(D / n)) if (D / n).exists() else d
+D = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data"; L = lambda n, d=None: json.load(open(D / n)) if (D / n).exists() else d
 F = L("final.json"); cell = {f"{c}:{r['order']}": r for c, v in L("resolved.json").items() for r in v}; drop = L("drop_posts.json", {}); n = lambda s: re.sub(r"\s", "", s or "")
 why = collections.defaultdict(str)
 for f in glob.glob(str(D / "audit" / "out_*.json")) + glob.glob(str(D / "audit2" / "out_*.json")):
@@ -28,7 +29,7 @@ for k, x in A.items():
     else: st["찾아보고 비움"] += 1; seen or not dom or bad.append((k, x["name"], "비웠는데 까닭도 웹 검색도 없음"))
 print("되살린 칸", len(A), dict(st)); O2 = [f"{e['code']}:{x['order']}" for e in L("overseas.json", []) for x in e["places"] if f"{e['code']}:{x['order']}" not in GF]; print("해외 칸 가운데 감사 결과가 없는 칸", len(O2), O2[:5])
 # 뺀 글은 사진을 다 봤는지
-S = {r["shortcode"] for r in json.load(open(D.parent / "rounds" / "reco-1224" / "seed_data.json"))["reels"]}; scan = {x["code"] for f in glob.glob(str(D / "appimg" / "out_*.json")) for x in json.load(open(f))}; cells = {k.split(":")[0] for k in list(F) + list(GF)}
+S = {r["shortcode"] for r in json.load(open(D.parent / "rounds" / RR / "seed_data.json"))["reels"]}; scan = {x["code"] for f in glob.glob(str(D / "appimg" / "out_*.json")) for x in json.load(open(f))}; cells = {k.split(":")[0] for k in list(F) + list(GF)}
 nop = {l.split()[0] for f in glob.glob(str(D / "appcheck" / "in_*.md")) for l in [y[2:] for y in open(f).read().split("\n") if re.match(r"# [\w-]{11}$", y)]}; gap = sorted(nop - scan)
 print("장소 없음으로 뺐던 글", len(nop), "/ 사진을 다 훑은 글", len(nop & scan), "/ 안 훑은 글", len(gap), gap[:10]); print("빈틈", len(bad) + len(miss) + len(missg) + len(gap) + len(O2)); [print("  ", *b) for b in bad[:30]]
 sys.exit(1 if miss or missg or bad or gap or O2 else 0)

@@ -6,8 +6,9 @@
 쓰는 것: data/audit/in_NNN.md(감사가 읽는 글), data/audit/in_NNN.json(칸 목록, 검사용)
 사용 (seed/ 에서): python3 scripts/reco_audit_batches.py [--chars 100000] [--all]
 """
+from reco_env import KEYD, RR, RZ
 import argparse, glob, hashlib, json, pathlib, random
-Z = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco"; D = Z / "data"; A = D / "audit"; A.mkdir(exist_ok=True)
+Z = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ; D = Z / "data"; A = D / "audit"; A.mkdir(exist_ok=True)
 ap = argparse.ArgumentParser(); ap.add_argument("--chars", type=int, default=100000); ap.add_argument("--all", action="store_true"); a = ap.parse_args()
 R = json.load(open(D / "resolved.json")); S = {p["code"]: p for f in glob.glob(str(D / "chunks" / "*.json")) for p in json.load(open(f))}
 WAIT = ("none", "far", "one_outside_region")
@@ -19,7 +20,7 @@ for f in sorted(glob.glob(str(A / "in_*.json"))):
 def c1(c, mark=""):
     d = c.get("dist_m") or {}; ad = c.get("road_address") or ""; jb = c.get("address") or ""
     return f"{mark}{c['kakao_place_id']} {c['name']} | {c.get('category') or '-'} | {ad}{' (' + jb + ')' if jb else ''}" + (f" | {c['telephone']}" if c.get("telephone") else "") + ("".join(f" | {k} {v}m" for k, v in d.items()))
-TF = pathlib.Path.home() / ".cache" / "yeogidam-reco" / "key.json"; traps = json.load(open(TF)) if TF.exists() else {}; random.seed(1225 + len(traps))
+TF = KEYD / "key.json"; traps = json.load(open(TF)) if TF.exists() else {}; random.seed(1225 + len(traps))
 def trap(code, rows):   # 자동 확정 칸의 제안을 틀린 장소로
     c = [r for r in rows if r["auto"] and r.get("picked")]
     if not c: return rows
@@ -42,9 +43,11 @@ def block(code, rows):
                 if not pk or c["kakao_place_id"] != pk["kakao_place_id"]: o.append("  후보 " + c1(c))
         for n in (r.get("naver") or [])[:3] if not r["auto"] else []: o.append(f"  네이버 {n['name']} | {n.get('category') or '-'} | {n.get('road_address') or '-'} ({n.get('address') or '-'})")
     return "\n".join(o) + "\n\n"
+HOLD = {c for f in D.glob("need_media*.txt") for c in f.read_text().split() if not (D / "parsed_media" / f"{c}.json").exists()} if not a.all else set()   # 사진 판독을 기다리는 글
 todo, wait = [], 0
 for code, rows in R.items():
-    if not a.all and any(not r.get("picked") and r["method"].split("+")[0].replace("naver:", "") in WAIT for r in rows): wait += 1; continue
+    if code in HOLD: wait += 1; continue
+    if not a.all and any(not r.get("picked") and "+screen" not in r["method"] and r["method"].split("+")[0].replace("naver:", "") in WAIT for r in rows): wait += 1; continue
     if all(seen.get((code, r["order"])) == fp(r) for r in rows): continue
     todo.append((code, rows))
 n = max(nums or [-1]) + 1; first = n; cur, keys, size = [], [], 0

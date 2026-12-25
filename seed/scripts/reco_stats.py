@@ -1,6 +1,7 @@
 """zones/_reco 의 받은 글, 뺀 글과 까닭을 센다(캡션 파싱에 사진 판독 결과를 덮어쓴 값). 사용 (seed/ 에서): python3 scripts/reco_stats.py"""
+from reco_env import KEYD, RR, RZ
 import collections, csv, glob, json, pathlib, re
-D = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco" / "data"
+D = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data"
 full = json.load(open(D / "feed-bundle-1224.json")); sk = collections.Counter(s["why"] for s in json.load(open(D / "skipped.json")))
 P = {e["code"]: e for f in sorted(glob.glob(str(D / "parsed" / "chunk_*.json"))) for e in json.load(open(f))}
 for f in glob.glob(str(D / "parsed_media" / "*.json")): e = json.load(open(f)); P[e["code"]] = {**P.get(e["code"], {}), **e, "need_media": False}

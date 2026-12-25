@@ -2,8 +2,9 @@
 위치 태그가 도시나 나라뿐이면(Seoul, Korea) 도시 이름을 한국어로 적는다. 표본 대조에서 위치 태그를 옮기지 않아 지점을 못 가린 글(긴자료코 신사역)이 나와 더했다(2026-12-25).
 사용 (seed/ 에서): python3 scripts/reco_postprocess.py [--dry-run]
 """
+from reco_env import KEYD, RR, RZ
 import glob, json, pathlib, re, sys
-D = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco" / "data"; dry = "--dry-run" in sys.argv
+D = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data"; dry = "--dry-run" in sys.argv
 CITY = {"seoul": "서울", "busan": "부산", "daegu": "대구", "incheon": "인천", "gwangju": "광주", "daejeon": "대전", "ulsan": "울산", "jeju": "제주", "suwon": "수원", "gangneung": "강릉"}
 S = {p["code"]: p for f in glob.glob(str(D / "chunks" / "*.json")) for p in json.load(open(f))}
 def tag(code):

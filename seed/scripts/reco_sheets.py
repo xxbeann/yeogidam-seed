@@ -2,8 +2,9 @@
 쓰는 것: media/<code>/sheet_NN.jpg(슬라이드는 왼쪽 위부터 오른쪽, 아래 순서), data/media_in/batch_NN.json(서브에이전트에 나눠 줄 묶음)
 사용 (seed/ 에서): python3 scripts/reco_sheets.py [--per 45]
 """
+from reco_env import KEYD, RR, RZ
 import argparse, concurrent.futures as cf, json, pathlib, subprocess
-ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco"
+ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ
 ap = argparse.ArgumentParser(); ap.add_argument("--per", type=int, default=45); ap.add_argument("--codes", default="need_media.txt"); ap.add_argument("--start", type=int, default=0, help="묶음 번호를 이어서 매길 때 첫 번호"); a = ap.parse_args()
 posts = {p["code"]: p for p in json.load(open(ROOT / "data/posts/usershare.json"))}
 codes = (ROOT / "data" / a.codes).read_text().split()
@@ -39,5 +40,5 @@ par = {e["code"]: e for f in sorted((ROOT / "data/parsed").glob("chunk_*.json"))
 (ROOT / "data/media_in").mkdir(exist_ok=True)
 for i, b in enumerate(batches):
     json.dump([{**{k: src[c][k] for k in ("code", "handle", "date", "media_type", "carousel_count", "caption", "location", "usertags")}, "expected": par[c].get("expected"), "overseas": par[c]["overseas"], "caption_places": par[c]["places"],
-                "sheets": [f"zones/_reco/media/{c}/{x.name}" for x in sorted((ROOT / "media" / c).glob("sheet_*.jpg"))]} for c in b], open(ROOT / f"data/media_in/batch_{i + a.start:02d}.json", "w"), ensure_ascii=False, indent=0)
+                "sheets": [f"zones/{RZ}/media/{c}/{x.name}" for x in sorted((ROOT / "media" / c).glob("sheet_*.jpg"))]} for c in b], open(ROOT / f"data/media_in/batch_{i + a.start:02d}.json", "w"), ensure_ascii=False, indent=0)
 print(f"게시물 {len(codes)} / 시트 {sum(r[1] for r in res)} / 실패 {len(bad)} {bad[:5]} / 묶음 {len(batches)}")

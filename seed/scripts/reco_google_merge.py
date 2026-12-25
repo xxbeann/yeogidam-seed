@@ -1,8 +1,9 @@
 """Google 장소의 두 감사(data/google/out_N, out2_N, dom_out_N, dom_out2_N, app 은 app_out_N, app_out2_N)를 합친다. 같으면 정하고, 다르면 data/google/conflict.json 에 모아 본 세션이 정해 data/google/overrides.json({"code:order": {"id", "why"}})에 적는다.
 둘 가운데 하나라도 low 이면 비운다(틀린 핀이 빈칸보다 나쁘다). 빠진 곳(missing)은 두 감사가 모두 찾았거나 하나가 high 로 찾은 것만 넣는다.
 쓰는 것: data/google_final.json({"code:order": {id, name, country, by}})   사용 (seed/ 에서): python3 scripts/reco_google_merge.py"""
+from reco_env import KEYD, RR, RZ
 import collections, glob, json, pathlib, re
-G = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco" / "data" / "google"; O = json.load(open(G / "overrides.json")) if (G / "overrides.json").exists() else {}
+G = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data" / "google"; O = json.load(open(G / "overrides.json")) if (G / "overrides.json").exists() else {}
 n = lambda s: re.sub(r"[\W_]", "", (s or "").lower())
 def load(p):
     r = {}

@@ -5,8 +5,9 @@
 쓰는 것: data/resolved.json, data/review_batch_NN.json(감사 대상), data/audit_auto.json(바로 확정한 것)
 사용 (seed/ 에서): KAKAO_REST_API_KEY=... python3 scripts/reco_resolve.py [--batch 40] [--workers 6] [--stage1]
 """
+from reco_env import KEYD, RR, RZ
 import argparse, concurrent.futures as cf, glob, hashlib, json, os, sys, threading, time
-os.environ["USERSHARE_ZONE"] = "_reco"; os.environ["USERSHARE_ALL_TYPES"] = "1"
+os.environ["USERSHARE_ZONE"] = RZ; os.environ["USERSHARE_ALL_TYPES"] = "1"
 import re
 import naver_search as N
 import usershare_resolve as U

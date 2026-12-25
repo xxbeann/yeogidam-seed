@@ -2,9 +2,10 @@
 읽기와 규칙은 kakaomap_place_info.py 그대로다(2초 간격, 막히면 멈춤). 응답 시간 초과만 쉬었다 다시 읽고, 받은 JSON 은 data/panel3/ 에 두어 이어서 돈다.
 사용 (seed/ 에서): python3 scripts/reco_details.py <id 목록 파일>   → data/details.jsonl
 """
+from reco_env import KEYD, RR, RZ
 import json, pathlib, socket, sys, time, urllib.error
 import kakaomap_place_info as K
-D = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco" / "data"; OUT = D / "details.jsonl"
+D = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data"; OUT = D / "details.jsonl"
 have = {json.loads(l)["kakao_place_id"] for l in open(OUT)} if OUT.exists() else set()
 ids = [x for x in dict.fromkeys(open(sys.argv[1]).read().split()) if x not in have]; print("읽을 장소", len(ids), "이미 읽음", len(have), flush=True)
 with open(OUT, "a") as f:

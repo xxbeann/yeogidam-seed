@@ -4,10 +4,11 @@
 - moved: 검색 API 좌표와 카카오맵 상세 좌표가 200m 넘게 다른 장소    - count: 글이 말한 곳 수보다 붙은 장소가 크게 적은 글
 - form: 영업시간과 메뉴 형식, 좌표 범위, 없는 장소 번호    사용 (seed/ 에서): KAKAO_REST_API_KEY=... python3 scripts/reco_prechecks.py
 """
+from reco_env import KEYD, RR, RZ
 import collections, concurrent.futures as cf, glob, json, pathlib, re
 import addrlib
 from addrlib import CITIES, addr_token, coords, dist_m
-D = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco" / "data"
+D = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data"
 AREA = re.compile(r"(South Korea|Korea|대한민국|특별시|광역시|특별자치|신도시|[시군구동읍면리가]$|해수욕장|해변|해안|역$|공원|시장$|거리$|마을$|섬$|산$|호수|저수지|계곡|강$|천$|대학교?$|백화점|아울렛|터미널|공항|항$|포구|전망대|캠퍼스|상가$)", re.I)
 BRANCH = re.compile(r"(본점|직영점|[가-힣A-Za-z0-9]+점)$")
 norm = lambda s: re.sub(r"[^가-힣a-z0-9]", "", (s or "").lower())
@@ -17,7 +18,7 @@ def core(name):
     return BRANCH.sub("", norm(" ".join(t))) if len(t) == 1 else norm(" ".join(t))
 def is_area(t): n = norm(t); return bool(AREA.search(t.strip())) or not re.search(r"[가-힣]", t) or n in CITIES or any(n == norm(c) + x for c in CITIES for x in ("", "시", "군", "구"))
 def mentions(tag, name): tn, cn = norm(tag), core(name); return len(cn) >= 2 and (cn in tn or (len(tn) >= 3 and tn in cn))
-S = json.load(open(D.parent / "rounds" / "reco-1224" / "seed_data.json")); pl = {p["kakao_place_id"]: p for p in S["places"]}; pl.update({g["google_place_id"]: {**g, "kakao_place_id": g["google_place_id"]} for g in S.get("google_places") or []}); reel = {r["shortcode"]: r for r in S["reels"]}
+S = json.load(open(D.parent / "rounds" / RR / "seed_data.json")); pl = {p["kakao_place_id"]: p for p in S["places"]}; pl.update({g["google_place_id"]: {**g, "kakao_place_id": g["google_place_id"]} for g in S.get("google_places") or []}); reel = {r["shortcode"]: r for r in S["reels"]}
 F = json.load(open(D / "final.json")); cell = {f"{c}:{r['order']}": r for c, v in json.load(open(D / "resolved.json")).items() for r in v}
 js = lambda n: json.load(open(D / n)) if (D / n).exists() else {}
 for k, x in js("app_cells.json").items(): cell[k] = {"name_as_written": x["name"], "address_raw": None if x["overseas"] else x["addr"], "hint": x["hint"]}   # 되살린 칸

@@ -1,8 +1,9 @@
 """zones/_reco 감사 판정(data/audit/out_NNN.json)이 입력과 맞는지 검사한다.
 사용 (seed/ 에서): python3 scripts/reco_check_audit.py NNN [NNN ...] | all
 """
+from reco_env import KEYD, RR, RZ
 import collections, glob, json, pathlib, sys
-A = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco" / "data" / "audit"
+A = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data" / "audit"
 ids = [x for x in sys.argv[1:] if not x.startswith("--")]
 if ids == ["all"]: ids = [pathlib.Path(f).stem[4:] for f in sorted(glob.glob(str(A / "out_*.json")))]
 errs = 0; tot = collections.Counter()

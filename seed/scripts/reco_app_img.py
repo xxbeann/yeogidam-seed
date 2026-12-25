@@ -1,7 +1,8 @@
 """앱 기준으로 다시 읽어도 장소가 없던 글의 시트를 모두 훑을 묶음을 만든다(APPIMG.md). 안쪽 사진이 다 받아진 글만 넣고, 이미 묶음에 든 글은 다시 넣지 않아 여러 번 나눠 돌릴 수 있다.
 --final 을 주면 덜 받아진 글도 받은 만큼 넣는다. 쓰는 것: data/appimg/in_NN.md   사용 (seed/ 에서): python3 scripts/reco_app_img.py [--per 150(묶음마다 시트 수)] [--final]"""
+from reco_env import KEYD, RR, RZ
 import argparse, concurrent.futures as cf, glob, json, pathlib, re, subprocess
-R = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco"; D = R / "data"; M = R / "media"; I = D / "appimg"; I.mkdir(exist_ok=True)
+R = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ; D = R / "data"; M = R / "media"; I = D / "appimg"; I.mkdir(exist_ok=True)
 ap = argparse.ArgumentParser(); ap.add_argument("--per", type=int, default=150); ap.add_argument("--final", action="store_true"); a = ap.parse_args(); posts = {p["code"]: p for p in json.load(open(D / "posts" / "usershare.json"))}
 src = open(R.parent.parent / "scripts" / "reco_sheets.py").read(); fn = src[src.index("def tile("):src.index("def one(")]; exec(fn)
 A = {x["code"]: x for f in glob.glob(str(D / "appcheck" / "out_*.json")) for x in json.load(open(f))}; used = {l[2:].strip() for f in glob.glob(str(I / "in_*.md")) for l in open(f) if re.match(r"# [\w-]{8,14}$", l)}
@@ -27,5 +28,5 @@ def flush():
     if cur: (I / f"in_{n:02d}.md").write_text(cur); made.append((n, size)); n += 1; cur, size = "", 0
 for c, s in S:
     if size and size + len(s) > a.per: flush()
-    cap = re.sub(r"\s+", " ", posts[c].get("caption") or "")[:260]; cur += f"\n# {c}\n시트 {len(s)}장: zones/_reco/media/{c}/ {', '.join(s)}\n캡션 앞부분: {cap}\n"; size += len(s)
+    cap = re.sub(r"\s+", " ", posts[c].get("caption") or "")[:260]; cur += f"\n# {c}\n시트 {len(s)}장: zones/{RZ}/media/{c}/ {', '.join(s)}\n캡션 앞부분: {cap}\n"; size += len(s)
 flush(); print("글", len(S), "시트", sum(len(s) for _, s in S), "묶음", made, "/ 아직 안 넣은 글", len([c for c in A if c not in used]) - len(S))

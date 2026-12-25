@@ -3,18 +3,19 @@
 쓰는 것: data/audit2/in_NNN.md, in_NNN.json, data/audit2/reason.json(왜 뽑혔는지, 감사에게 보이지 않음)
 사용 (seed/ 에서): KAKAO_REST_API_KEY=... python3 scripts/reco_audit2.py [--chars 90000]
 """
+from reco_env import KEYD, RR, RZ
 import argparse, glob, json, os, pathlib, random, re, sys
 ap = argparse.ArgumentParser(); ap.add_argument("--chars", type=int, default=90000); a = ap.parse_args()
-os.environ["USERSHARE_ZONE"] = "_reco"; os.environ["USERSHARE_ALL_TYPES"] = "1"
+os.environ["USERSHARE_ZONE"] = RZ; os.environ["USERSHARE_ALL_TYPES"] = "1"
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); sys.argv = [sys.argv[0]]
 import addrlib, kakaomap_place_info as K, usershare_resolve as U
 Z = U.ROOT; D = U.DATA; A1 = D / "audit"; A2 = D / "audit2"; A2.mkdir(exist_ok=True); random.seed(20261225)
 S = {p["code"]: p for f in glob.glob(str(D / "chunks" / "*.json")) for p in json.load(open(f))}
 R = {(c, r["order"]): r for c, v in json.load(open(D / "resolved.json")).items() for r in v}
-KF = pathlib.Path.home() / ".cache" / "yeogidam-reco" / "key.json"; traps = json.load(open(KF)) if KF.exists() else {}
+KF = KEYD / "key.json"; traps = json.load(open(KF)) if KF.exists() else {}
 done = set()
 for f in glob.glob(str(A2 / "in_*.json")): done |= {(x["code"], x["order"]) for x in json.load(open(f))}
-pick = {}
+pick = {}; OV = json.load(open(D / "final_overrides.json")) if (D / "final_overrides.json").exists() else {}   # 본 세션이 이미 정한 칸은 마지막 확인(in_fill)에서 다시 본다
 # 같은 장소를 두고 글마다 판정이 엇갈리면(한쪽은 맞음, 다른 쪽은 틀림) 맞다고 한 칸도 다시 본다. 묶음이 달라 감사끼리 서로 모르기 때문이다
 ALL = [(f, x) for f in sorted(glob.glob(str(A1 / "out_*.json"))) for x in json.load(open(f))]; good, bad = set(), set()
 for f, x in ALL:
@@ -24,7 +25,7 @@ split = good & bad
 for f in sorted(glob.glob(str(A1 / "out_*.json"))):
     for x in json.load(open(f)):
         k = (x["code"], x["order"])
-        if k in done or k not in R: continue
+        if k in done or k not in R or f"{k[0]}:{k[1]}" in OV: continue
         t = f"{k[0]}:{k[1]}" in traps
         why = "섞은 칸" if t else "바뀜" if x["v"] != "ok" else "확신 낮음" if x["sure"] != "high" else "엇갈림" if str(((R[k].get("picked") or {}).get("kakao_place_id"))) in split else "무작위" if random.random() < (0.12 if int(pathlib.Path(f).stem[4:]) >= 22 else 0.05) else None   # 022 부터는 섞은 칸이 17개뿐이라 무작위로 다시 보는 비율을 올린다
         if why: pick[k] = (why, x)

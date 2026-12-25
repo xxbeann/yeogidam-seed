@@ -2,8 +2,9 @@
 이름이 겹치고 캡션 주소의 도로명과 번지가 같은 곳이 하나면 screen:address 로 제안하고, 지역 안에 이름이 겹치는 곳이 하나면 screen:region 으로 제안한다. 나머지는 후보로만 둔다. 모두 감사가 다시 본다.
 reco_resolve.py 를 돌린 뒤 이 스크립트를 돌린다(resolved.json 을 고친다). 사용 (seed/ 에서): python3 scripts/reco_merge_screen.py
 """
+from reco_env import KEYD, RR, RZ
 import glob, json, os, pathlib, re, sys
-os.environ["USERSHARE_ZONE"] = "_reco"; os.environ["USERSHARE_ALL_TYPES"] = "1"; os.environ.setdefault("KAKAO_REST_API_KEY", "x")
+os.environ["USERSHARE_ZONE"] = RZ; os.environ["USERSHARE_ALL_TYPES"] = "1"; os.environ.setdefault("KAKAO_REST_API_KEY", "x")
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); sys.argv = [sys.argv[0], "none"]
 import addrlib, kakaomap_place_info as K, usershare_resolve as U
 src = open(pathlib.Path(__file__).with_name("reco_kakao_screen.py")).read(); ns = {"re": __import__("re"), "addrlib": addrlib, "U": U}

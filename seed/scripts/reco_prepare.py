@@ -4,14 +4,17 @@
 그 뒤는 usershare_resolve.py, usershare_build.py 를 USERSHARE_ZONE=_reco USERSHARE_ALL_TYPES=1 로 돌린다.
 사용 (seed/ 에서): python3 scripts/reco_prepare.py --bundle ~/Downloads/xxx.json --round reco-1224 [--size 60]
 """
+from reco_env import KEYD, RR, RZ
 import argparse, csv, datetime, glob, json, pathlib, shutil
-SEED = pathlib.Path(__file__).resolve().parent.parent; ROOT = SEED / "zones" / "_reco"; DATA = ROOT / "data"
+SEED = pathlib.Path(__file__).resolve().parent.parent; ROOT = SEED / "zones" / RZ; DATA = ROOT / "data"
 ap = argparse.ArgumentParser(); ap.add_argument("--bundle", required=True); ap.add_argument("--round", required=True); ap.add_argument("--size", type=int, default=60)
 ap.add_argument("--shares", default=str(SEED.parent / "data-migration/work/seedplan_1224/shares_by_post.tsv")); a = ap.parse_args()
 bundle = json.load(open(pathlib.Path(a.bundle).expanduser()))
 seeded = set()
 for f in glob.glob(str(SEED / "zones" / "*" / "rounds" / "*" / "seed_data.json")) + glob.glob(str(SEED / "zones" / "_*" / "seed_data.json")):
-    if "_reco" not in f: seeded |= {r["shortcode"] for r in json.load(open(f))["reels"]}
+    if f"/{RZ}/" not in f: seeded |= {r["shortcode"] for r in json.load(open(f))["reels"]}
+for f in glob.glob(str(SEED / "zones" / "_reco*" / "targets.tsv")):   # 앞선 2차 시드 회차가 이미 읽은 글(장소가 없어 뺀 글까지)
+    if f"/{RZ}/" not in f: seeded |= {l.split("\t")[0] for l in open(f).read().splitlines()[1:]}
 shared = {r["shortcode"] for r in csv.DictReader(open(a.shares), delimiter="\t")}
 posts, skipped, acc = {}, [], []
 for h, arr in bundle.items():

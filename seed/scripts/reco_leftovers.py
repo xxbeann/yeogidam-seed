@@ -5,10 +5,11 @@
 - tenant: 백화점, 쇼핑몰, 공원 본체에 붙은 칸 가운데 그 안에 같은 이름의 매장이나 행사가 따로 등록된 곳 → data/leftover_tenant.json
 - same: 이름과 주소가 같은데 번호가 다르거나, 같은 구 안에서 같은 이름이 갈리거나, 1차 감사와 다른 번호로 덮은 칸(통일하다 엉뚱한 칸까지 덮은 사고를 잡는다) → 화면 출력
 사용 (seed/ 에서): KAKAO_REST_API_KEY=... python3 scripts/reco_leftovers.py empty|short|tenant|same"""
+from reco_env import KEYD, RR, RZ
 import collections, concurrent.futures as cf, glob, json, pathlib, re, sys
 import addrlib
 from addrlib import LOT, STREET, addr_token, norm_addr
-D = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco" / "data"; S = json.load(open(D.parent / "rounds" / "reco-1224" / "seed_data.json")); pl = {p["kakao_place_id"]: p for p in S["places"]}
+D = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data"; S = json.load(open(D.parent / "rounds" / RR / "seed_data.json")); pl = {p["kakao_place_id"]: p for p in S["places"]}
 F = json.load(open(D / "final.json")); cell = {f"{c}:{r['order']}": r for c, v in json.load(open(D / "resolved.json")).items() for r in v}
 load = lambda d: {f"{x['code']}:{x['order']}": x for f in glob.glob(str(D / d / "out_*.json")) for x in json.load(open(f))}; one, two = load("audit"), load("audit2")
 norm = lambda s: re.sub(r"[^가-힣a-z0-9]", "", (s or "").lower()); bg = lambda x: {x[i:i + 2] for i in range(len(x) - 1)} if len(x) > 1 else {x}; ov = lambda a, b: len(bg(a) & bg(b)) / max(1, min(len(bg(a)), len(bg(b))))

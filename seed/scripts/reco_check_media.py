@@ -1,6 +1,7 @@
 """zones/_reco 사진 판독 결과(data/parsed_media/<code>.json)를 검사한다. 사용 (seed/ 에서): python3 scripts/reco_check_media.py NN [NN ...] | all"""
+from reco_env import KEYD, RR, RZ
 import glob, json, pathlib, sys
-D = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco" / "data"
+D = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data"
 ids = sys.argv[1:]
 if ids == ["all"]: ids = [f[-7:-5] for f in sorted(glob.glob(str(D / "media_in" / "batch_*.json")))]
 errs = n = places = skipped = less = 0

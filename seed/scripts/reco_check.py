@@ -1,8 +1,9 @@
 """zones/_reco 캡션 파싱 결과(data/parsed/chunk_NN.json)가 입력과 맞는지 검사한다. 지어낸 이름을 찾으려고 캡션, 위치 태그, 계정 태그에 없는 이름도 알려 준다.
 사용 (seed/ 에서): python3 scripts/reco_check.py NN [NN ...] | all
 """
+from reco_env import KEYD, RR, RZ
 import glob, json, pathlib, re, sys
-D = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco" / "data"
+D = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data"
 ids = sys.argv[1:]
 if ids == ["all"]: ids = [f[-7:-5] for f in sorted(glob.glob(str(D / "chunks" / "chunk_*.json")))]
 n = lambda s: re.sub(r"[^0-9a-z가-힣ぁ-んァ-ヶ一-龥]", "", (s or "").lower())

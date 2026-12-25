@@ -79,6 +79,14 @@ KAKAO_REST_API_KEY=$KAKAO_REST_API_KEY python3 scripts/apply_audit.py --zone $Z 
 5. 상세 확인: 붙인 장소를 모두 카카오맵 상세로 읽어 없어진 번호를 거른다. 감사가 옛 시드 파일의 번호를 적어 줄 때가 있어서 꼭 거친다(시화커피하우스 564804933).
 6. 적재 전 점검은 `scripts/reco_prechecks.py`, 원본 대조 묶음은 `scripts/reco_final_check.py` 로 만든다.
 
+다음 회차를 돌릴 때(2026-12-26, `zones/_reco2` 에서 고친 것)
+
+- 새 회차는 zone 폴더를 따로 만들고 `export RECO_ZONE=_reco2 RECO_ROUND=reco2-1225` 처럼 환경 변수로 zone 과 회차를 바꿔 같은 스크립트를 돌린다(`scripts/reco_env.py`). 회차 설명은 `round_meta.json` 에 적는다. 앞 회차가 읽은 글은 `targets.tsv` 를 보고 자동으로 뺀다.
+- 캡션 파싱 지시(`zones/_reco2/PARSE.md`)에 앱 기준(숙소, 매장, 새로 여는 곳)을 처음부터 넣어 뺀 글을 앱 기준으로 다시 읽는 일을 줄였다. 뺀 글은 사진 훑기(`APPIMG.md`), 되살릴지 정하기(`APPDEC.md`), 캡션 다시 읽기(`RECHECK.md`)로 한 번 더 본다.
+- 계정은 55계정 밖에서 회원 2명 이상이 공유했거나 3번 이상 공유된 곳, 글은 최근 14일이 효율이 좋다. 11월 말과 12월 초로 거꾸로 계산하면 30일 치에서 맞는 글의 74~92%가 14일 치 안에 있었다.
+- Google Places 텍스트 검색은 운영 앱과 분당 한도를 나눠 쓴다. `scripts/reco_google.py` 가 모든 프로세스를 합쳐 분당 45번으로 묶으니 풀지 않는다.
+- 5시간 한도를 볼 때 이미 도는 감사 에이전트가 더 쓸 양까지 더해서 본다. 73% 에서 감사 셋을 띄웠다가 100% 에 닿아 세 시간 넘게 멈췄다. 60% 를 넘으면 감사 에이전트를 한 번에 둘까지만 띄운다.
+
 ## 5. 조립 → 사용자 검토
 
 ```bash

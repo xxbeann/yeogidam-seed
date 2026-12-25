@@ -2,8 +2,9 @@
 표지는 media/<code>/cover.jpg, 판독할 게시물(--only-file 의 코드 목록)은 캐러셀 칸 slide_NN.jpg 와 영상 프레임(fNN.jpg, slide_NN_fNN.jpg)까지 받는다.
 사용 (seed/ 에서): python3 scripts/reco_media.py --covers | python3 scripts/reco_media.py --only-file codes.txt [--every 3 --secs 60]
 """
+from reco_env import KEYD, RR, RZ
 import argparse, concurrent.futures as cf, json, pathlib, subprocess, time, urllib.request
-ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco"
+ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ
 UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
 ap = argparse.ArgumentParser(); ap.add_argument("--covers", action="store_true"); ap.add_argument("--only-file"); ap.add_argument("--every", type=int, default=3); ap.add_argument("--secs", type=int, default=60); ap.add_argument("--workers", type=int, default=4); a = ap.parse_args()
 posts = json.load(open(ROOT / "data" / "posts" / "usershare.json"))

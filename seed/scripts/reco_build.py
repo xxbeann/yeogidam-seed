@@ -4,10 +4,12 @@ build_seed.py 와 같은 꼴이고 다른 점은 셋이다. 장소 종류를 가
 data/drop_posts.json({"code": 까닭})의 글은 넣지 않는다. 적재일 전에 끝난 행사는 넣지 않는다: data/event_ends.json(글의 캡션에 적힌 끝나는 날)의 글과 data/event_periods.json(카카오 행사 기간, reco_event_periods.py)의 행사 장소.
 사용 (seed/ 에서): KAKAO_REST_API_KEY=... python3 scripts/reco_build.py [적재일 YYYY-MM-DD, 없으면 오늘]
 """
+from reco_env import KEYD, RR, RZ
 import collections, csv, datetime, glob, json, os, pathlib, re, sys
 import kakao_form
 assert os.environ.get("KAKAO_REST_API_KEY"), "KAKAO_REST_API_KEY 필요"
-Z = pathlib.Path(__file__).resolve().parent.parent / "zones"; D = Z / "_reco" / "data"; M = Z / "_reco" / "media"; R = Z / "_reco" / "rounds" / "reco-1224"; R.mkdir(parents=True, exist_ok=True)
+Z = pathlib.Path(__file__).resolve().parent.parent / "zones"; D = Z / RZ / "data"; M = Z / RZ / "media"; R = Z / RZ / "rounds" / RR; R.mkdir(parents=True, exist_ok=True)
+META = json.load(open(Z / RZ / "round_meta.json")) if (Z / RZ / "round_meta.json").exists() else {}   # 회차마다 다른 설명
 SIDO = re.compile(r"^(서울|부산|대구|인천|광주|대전|울산|세종|경기|강원|충북|충남|전북|전남|경북|경남|제주)")
 F = json.load(open(D / "final.json")); Rz = json.load(open(D / "resolved.json")); posts = {p["code"]: p for p in json.load(open(D / "posts" / "usershare.json"))}
 drop = json.load(open(D / "drop_posts.json")) if (D / "drop_posts.json").exists() else {}
@@ -67,7 +69,7 @@ for c, p in posts.items():
                   "kakao_place_ids": ids, **({"google_place_ids": [x[7:] for x in order if x.startswith("GOOGLE:")]} if len(order) > len(ids) else {}), **({"place_order": order} if ids and len(order) > len(ids) else {}), "taken_at": int(p["taken_at"]), "media_type": mt, "unresolved_places": missed})
 kakao_form.save_cache()
 ug = {i for r in reels for i in r.get("google_place_ids") or []}; gplaces = {k: v for k, v in gplaces.items() if k in ug}; used = {i for r in reels for i in r["kakao_place_ids"]}; places = {k: v for k, v in places.items() if k in used}
-json.dump({"google_places": list(gplaces.values()), "seed_user_id": None, "zone": "_reco", "round": "reco-1224", "note": "인스타 추천이 겹치고 회원이 공유한 적 있는 55계정의 최근 30일 글(2026-11-24 부터 12-24 까지). 장소 종류를 가리지 않는다.", "places": list(places.values()), "reels": reels}, open(R / "seed_data.json", "w"), ensure_ascii=False, indent=1)
+json.dump({"google_places": list(gplaces.values()), "seed_user_id": None, "zone": RZ, "round": RR, "note": META.get("note", "인스타 추천이 겹치고 회원이 공유한 적 있는 55계정의 최근 30일 글(2026-11-24 부터 12-24 까지). 장소 종류를 가리지 않는다."), "places": list(places.values()), "reels": reels}, open(R / "seed_data.json", "w"), ensure_ascii=False, indent=1)
 with open(R / "reels.csv", "w", newline="") as f:
     w = csv.writer(f); w.writerow(["shortcode", "canonical_url", "author_username", "taken_at", "media_type", "thumbnail_file", "place_count"])
     for r in reels: w.writerow([r["shortcode"], r["canonical_url"], r["author_username"], datetime.date.fromtimestamp(r["taken_at"]), r["media_type"], r["thumbnail_file"], len(r["kakao_place_ids"]) + len(r.get("google_place_ids") or [])])

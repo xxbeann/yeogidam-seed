@@ -1,8 +1,9 @@
 """뺀 글 재검토 결과(data/recheck_out_*.json)를 data/parsed 에 반영한다. 지도나 이름을 댓글, DM 으로만 주는 글은 사용자 결정(2026-11-09)대로 되살리지 않고, 2026-12-25 에 끝나는 행사도 뺀다.
 사용 (seed/ 에서): python3 scripts/reco_merge_recheck.py 2 3 4 5
 """
+from reco_env import KEYD, RR, RZ
 import glob, json, pathlib, sys
-D = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco" / "data"
+D = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data"
 SKIP = {"DhFmJHxAVWy", "DhMWpbKSFeU", "Dg1Nbq7PIuJ", "DhPkwwTIzNN", "Dg1VQRIIyok", "DgeqlzEoyg4"}
 fix = {}
 for i in sys.argv[1:]:

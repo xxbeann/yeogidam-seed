@@ -1,7 +1,8 @@
 """붙인 장소 가운데 카카오맵 상세의 영업시간 안내에 행사 기간(「2026.12.12.(토) ~ 2026.12.13.(일)」)이 적힌 곳을 뽑아 data/event_periods.json 에 끝나는 날을 적는다.
 적재일 전에 끝난 행사는 reco_build.py 가 붙이지 않는다(그 장소뿐인 글은 함께 빠진다). 사용 (seed/ 에서): python3 scripts/reco_event_periods.py"""
+from reco_env import KEYD, RR, RZ
 import concurrent.futures as cf, json, pathlib, re
-D = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco" / "data"; F = json.load(open(D / "final.json")); F.update({k: v for n in ("google_final.json", "app_extra.json") if (D / n).exists() for k, v in json.load(open(D / n)).items() if (v["id"] or "").isdigit() and not (F.get(k) or {}).get("id")}); ids = sorted({v["id"] for v in F.values() if v["id"]})
+D = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data"; F = json.load(open(D / "final.json")); F.update({k: v for n in ("google_final.json", "app_extra.json") if (D / n).exists() for k, v in json.load(open(D / n)).items() if (v["id"] or "").isdigit() and not (F.get(k) or {}).get("id")}); ids = sorted({v["id"] for v in F.values() if v["id"]})
 P = re.compile(r"(20\d\d)\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})[^~]{0,8}~\s*(?:(20\d\d)\s*[.\-/년]\s*)?(\d{1,2})\s*[.\-/월]\s*(\d{1,2})")
 def one(i):
     f = D / "panel3" / f"{i}.json"

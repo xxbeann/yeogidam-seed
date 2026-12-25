@@ -6,8 +6,9 @@
 - data/extra_places.json 은 감사가 찾은 빠진 곳이고 글의 마지막 칸 뒤에 붙인다.
 쓰는 것: data/final.json({"code:order": {"id", "by", "why"}}), data/adjudicate.json   사용 (seed/ 에서): python3 scripts/reco_adjudicate.py
 """
+from reco_env import KEYD, RR, RZ
 import collections, glob, json, pathlib, re
-D = pathlib.Path(__file__).resolve().parent.parent / "zones" / "_reco" / "data"; KF = pathlib.Path.home() / ".cache" / "yeogidam-reco" / "key.json"
+D = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data"; KF = KEYD / "key.json"
 T = json.load(open(KF)); R = {f"{c}:{r['order']}": r for c, v in json.load(open(D / "resolved.json")).items() for r in v}
 O = json.load(open(D / "final_overrides.json")) if (D / "final_overrides.json").exists() else {}
 one = {f"{x['code']}:{x['order']}": x for f in sorted(glob.glob(str(D / "audit" / "out_*.json"))) for x in json.load(open(f))}
