@@ -23,6 +23,7 @@ import hashlib
 import io
 import json
 import os
+import re
 import sys
 import tarfile
 
@@ -158,6 +159,13 @@ def after_sql(rnd, d, fixes, state, report_media):
              "  SUM(p.thumbnail_source = 'INSTAGRAM') AS instagram_thumb, SUM(p.opening_hours IS NOT NULL) AS hours, SUM(p.menus IS NOT NULL) AS menus,",
              "  MIN(mm.place_id) AS min_place_id, MAX(mm.place_id) AS max_place_id",
              f"FROM yeogidam_migration.map_place mm JOIN places p ON p.id = mm.place_id WHERE mm.batch_id > {last} GROUP BY mm.batch_id ORDER BY mm.batch_id;"]
+    # 새 장소의 사진 출처: KAKAO 는 카카오 대표 사진, INSTAGRAM 은 게시물 표지다. 카카오 장소의 INSTAGRAM 수는 사진이 없던 곳 수와 같아야 한다.
+    relink_names = [f for f in fixes if f.startswith("relink_")]
+    lines += ["SELECT x.src, p.map_provider, p.thumbnail_source, COUNT(*) AS new_places FROM (",
+              f"  SELECT CONCAT('batch ', batch_id) AS src, place_id FROM yeogidam_migration.map_place WHERE inserted = 1 AND batch_id > {last}",
+              "  UNION ALL SELECT fix, row_id FROM yeogidam_migration.mg_fix_backup",
+              f"  WHERE table_name = 'places' AND action = 'insert' AND fix IN ({ids_sql(relink_names)})",
+              ") x JOIN places p ON p.id = x.place_id GROUP BY x.src, p.map_provider, p.thumbnail_source ORDER BY x.src, p.map_provider;"]
     if mids:
         lines += ["SELECT m.id AS media_id, m.extraction_status AS status, m.source_type, m.thumbnail_key AS cover_key,",
                   "  (SELECT COUNT(*) FROM media_places mp WHERE mp.media_id = m.id) AS places",
@@ -214,6 +222,15 @@ def after_sql(rnd, d, fixes, state, report_media):
 
 def count_asserts(path):
     return open(path, encoding="utf-8").read().count("AS assert")
+
+
+def place_photo_keys(fixes):
+    """고치기 SQL 이 새 카카오 장소에 쓸 수 있는 카카오 대표 사진의 S3 키."""
+    found = set()
+    for fix in fixes:
+        path = os.path.join(BATCH_DIR, fix, "batch.sql")
+        found |= set(re.findall(r"yeogidam/prod/place-thumbnails/\d+\.webp", open(path, encoding="utf-8").read()))
+    return sorted(found)
 
 
 def main():
@@ -317,6 +334,8 @@ def main():
               "applyAsserts": {f: count_asserts(os.path.join(BATCH_DIR, f, "batch.sql")) for f in fixes},
               "failedAfter": len(rl.rds_failed_ids()), "checkedUntil": rl.checked_until(), "lastBatchIdBefore": state["lastBatchId"],
               "media": d["media"], "relinkMedia": d["rel_media"], "reportMedia": report_media}
+    photos = place_photo_keys(fixes)
+    expect["placePhotos"] = len(photos)
     expect["checkAssertsTotal"] = sum(expect["checkAsserts"].values())
     rl.dump_private_json(os.path.join(out_dir, "expect.json"), expect)
     # 넣은 뒤 새 장소 번호를 seed new_places_<날짜>.tsv 에 적도록 읽기 때 최대 장소 id 뒤의 장소를 먼저 읽는다.
@@ -330,6 +349,9 @@ def main():
     print(f"묶음 {rnd.bundle}: 고치기 {', '.join(fixes)}, tgz {len(tgz)}바이트, 덩어리 {len(parts)}개, b64 sha256 {b64_sha[:16]}")
     print("확인 assert: " + ", ".join(f"{f} {n}" for f, n in expect["checkAsserts"].items()) + f" (모두 {expect['checkAssertsTotal']}개)")
     print(f"넣은 뒤 실패 게시물은 seed rds_failed.tsv 와 같은 {expect['failedAfter']}개, 새 기준 시각 {expect['checkedUntil']}")
+    if photos:
+        print(f"카카오 대표 사진 {len(photos)}장: 넣으라는 답을 들은 뒤, 덤프 전에 노트북에서 "
+              f"python3 batch/make_place_photos.py --round {rnd.name} --upload 를 돌리고 「사진이 모두 있습니다」를 본 뒤에만 넣습니다.")
     print(f"파일: {out_dir}/steps.html, expect.json, cleanup.txt")
 
 

@@ -7,7 +7,7 @@
 -- 규칙
 -- - 게시물의 장소: 잘못 붙은 행의 place_id를 옳은 장소로 바꿔 순서를 지킨다. 옳은 장소를 못 찾았거나 같은 게시물에 이미 붙어
 --   있으면 잘못 붙은 행만 지운다.
--- - 옳은 장소가 운영에 없으면 batch처럼 넣는다(사진은 게시물 표지 INSTAGRAM). 있으면 영업시간과 메뉴가 비어 있을 때만 채운다.
+-- - 옳은 장소가 운영에 없으면 batch처럼 넣는다(사진은 카카오 대표 사진 KAKAO, 없으면 게시물 표지 INSTAGRAM). 있으면 영업시간과 메뉴가 비어 있을 때만 채운다.
 -- - 장소는 26_fill_batch.sql처럼 Flyway V7의 map_provider와 external_place_id로 찾는다. 카카오 장소는 'KAKAO'와 카카오 ID이고,
 --   새 장소에는 country_code 'KR'과 kakao_place_id도 채운다.
 -- - 옳은 장소가 해외라 Google에만 있으면(2026-11-19 정콩 결정) 'GOOGLE'과 Places API 장소 ID로 찾는다. 새 장소는 앱이 넣는 Google
@@ -58,10 +58,12 @@ CREATE TABLE rl_input
     telephone           VARCHAR(30),
     opening_hours       JSON,
     menus               JSON,
+    thumbnail_key       VARCHAR(255),
     PRIMARY KEY (shortcode, wrong_place_id)
 );
 INSERT INTO rl_input (shortcode, wrong_place_id, correct_provider, correct_external_id, correct_country, expected_place_id, name,
-                      category, land_lot_address, road_address, latitude, longitude, telephone, opening_hours, menus)
+                      category, land_lot_address, road_address, latitude, longitude, telephone, opening_hours, menus,
+                      thumbnail_key)
 VALUES
 {{RELINK_ROWS}};
 
@@ -110,6 +112,7 @@ CREATE TABLE rl_add
     telephone        VARCHAR(30),
     opening_hours    JSON,
     menus            JSON,
+    thumbnail_key    VARCHAR(255),
     media_id         BIGINT,
     place_id         BIGINT,
     place_new        TINYINT         NOT NULL DEFAULT 0,
@@ -345,7 +348,7 @@ WHERE media_id IN (SELECT media_id FROM rl_target UNION SELECT media_id FROM rl_
 
 -- ==== apply ====
 -- 1. 옳은 장소: 운영에 없으면 넣고, 있으면 비어 있는 영업시간과 메뉴만 채운다. 여러 게시물이 같은 새 장소로 가면 한 번만 넣고,
---    사진은 게시물 번호가 가장 작은 게시물의 표지를 쓴다.
+--    사진은 카카오 대표 사진을 먼저 쓰고, 없으면 게시물 번호가 가장 작은 게시물의 표지를 쓴다.
 INSERT INTO {{TARGET}}.places (map_provider, external_place_id, country_code, kakao_place_id, name, category, land_lot_address,
                                road_address, latitude, longitude, kakao_place_url, telephone, thumbnail_key, thumbnail_source,
                                opening_hours, menus, created_at)
@@ -353,7 +356,9 @@ SELECT i.correct_provider, i.correct_external_id, i.correct_country,
        IF(i.correct_provider = 'KAKAO', i.correct_external_id, NULL), i.name, i.category, i.land_lot_address, i.road_address,
        i.latitude, i.longitude,
        IF(i.correct_provider = 'KAKAO', CONCAT('https://place.map.kakao.com/', i.correct_external_id), NULL), i.telephone,
-       x.thumbnail_key, IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'), i.opening_hours, i.menus, CURRENT_TIMESTAMP(6)
+       COALESCE(i.thumbnail_key, x.thumbnail_key),
+       CASE WHEN i.thumbnail_key IS NOT NULL THEN 'KAKAO' WHEN x.thumbnail_key IS NOT NULL THEN 'INSTAGRAM' END,
+       i.opening_hours, i.menus, CURRENT_TIMESTAMP(6)
 FROM (SELECT correct_provider, correct_external_id, MIN(media_id) AS media_id
       FROM rl_target WHERE action = 'replace' AND correct_new = 1 GROUP BY correct_provider, correct_external_id) f
 JOIN rl_target t ON t.correct_provider = f.correct_provider AND t.correct_external_id = f.correct_external_id
@@ -383,14 +388,16 @@ JOIN rl_target t ON t.correct_place_id = c.id AND t.action = 'replace' AND t.cor
 JOIN {{TARGET}}.media x ON x.id = t.media_id
 JOIN rl_input i ON i.shortcode = x.media_shortcode AND i.wrong_place_id = t.wrong_place_id
 SET c.opening_hours = COALESCE(c.opening_hours, i.opening_hours), c.menus = COALESCE(c.menus, i.menus);
--- 붙일 장소도 운영에 없으면 넣고(사진은 그 게시물 표지), 있으면 비어 있는 영업시간과 메뉴만 채운다.
+-- 붙일 장소도 운영에 없으면 넣고(사진은 카카오 대표 사진, 없으면 그 게시물 표지), 있으면 비어 있는 영업시간과 메뉴만 채운다.
 INSERT INTO {{TARGET}}.places (map_provider, external_place_id, country_code, kakao_place_id, name, category, land_lot_address,
                                road_address, latitude, longitude, kakao_place_url, telephone, thumbnail_key, thumbnail_source,
                                opening_hours, menus, created_at)
 SELECT a.add_provider, a.add_external_id, a.add_country, IF(a.add_provider = 'KAKAO', a.add_external_id, NULL), a.name, a.category,
        a.land_lot_address, a.road_address, a.latitude, a.longitude,
-       IF(a.add_provider = 'KAKAO', CONCAT('https://place.map.kakao.com/', a.add_external_id), NULL), a.telephone, x.thumbnail_key,
-       IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'), a.opening_hours, a.menus, CURRENT_TIMESTAMP(6)
+       IF(a.add_provider = 'KAKAO', CONCAT('https://place.map.kakao.com/', a.add_external_id), NULL), a.telephone,
+       COALESCE(a.thumbnail_key, x.thumbnail_key),
+       CASE WHEN a.thumbnail_key IS NOT NULL THEN 'KAKAO' WHEN x.thumbnail_key IS NOT NULL THEN 'INSTAGRAM' END,
+       a.opening_hours, a.menus, CURRENT_TIMESTAMP(6)
 FROM (SELECT add_key, MIN(media_id) AS media_id FROM rl_add WHERE place_new = 1 GROUP BY add_key) f
 JOIN rl_add a ON a.add_key = f.add_key AND a.media_id = f.media_id
 JOIN {{TARGET}}.media x ON x.id = a.media_id

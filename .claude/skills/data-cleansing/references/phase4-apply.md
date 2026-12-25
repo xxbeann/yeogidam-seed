@@ -43,9 +43,20 @@ ssh 를 쓸 수 없고 작업자가 허락하면 Claude 가 크롬(Claude in Chr
 
 맞으면 작업자에게 결론과 숫자(넣을 게시물, 새 장소, 바뀌는 연결, 회원 보관 변화, 넣은 뒤 실패 수)를 보이고 「넣을까요」라고 묻는다. 작업자가 넣으라고 한 뒤에만 5번을 안내한다.
 
+## 장소 사진 올리기(5번 덤프 전)
+
+`expect.json` 의 `placePhotos` 가 0 보다 크면, 작업자가 넣으라고 한 뒤 덤프 전에 노트북에서 올린다.
+
+```
+cd data-migration && python3 batch/make_place_photos.py --round <회차> --upload
+```
+
+이미 S3 에 있는 키는 덮지 않는다. 끝에 「사진이 모두 있습니다」가 나와야 apply 를 돌린다. 올리지 않고 넣으면 앱에서 장소 사진이 깨진다.
+
 ## 넣기 출력 맞추기(6번)
 
 - 고치기마다 assert 가 모두 ok 이고, 회차 batch 의 요약(places_new, media_converted, shares_converted, saved_new, links_new)과 표지 고치기의 places_get_cover, 연결 고치기의 rows_changed 와 맞춰 보기 표(wrong_still_linked 0, correct_linked, adds_out_of_order 0, wrong_links_left 0), 영업시간의 places_filled 가 seed 결과와 같은지 본다. 영업시간과 메뉴의 hours_kept, menus_kept 는 확인 때 0 이어도, 같은 묶음의 회차 batch 와 연결 고치기가 같은 장소를 먼저 채우면 넣을 때 0 보다 클 수 있다(2026-11-29 29칸, 26칸). not_matching_filled 가 0 이면 된다.
+- 새 장소의 사진 출처: 넣은 뒤 확인의 `new_places` 표에서 `thumbnail_source` 별 수를 본다. 카카오 장소의 INSTAGRAM 수는 `make_place_photos.py` 가 「게시물 표지로 남을 곳」으로 찍은 장소 가운데 새로 넣은 수와 같아야 하고, 더 많으면 사진을 받기 전에 SQL 을 만든 것이다. 새 Google 장소는 모두 INSTAGRAM 이다.
 - 넣은 뒤 확인: 운영 실패 게시물이 `expect.json` 의 `failedAfter` 와 같고 `failed_media_ids` 가 seed `rds_failed.tsv` 와 같은지, 새 기준 시각 뒤 실패(`failed_after_new_cp`)와 batch 10 경우가 0 인지, 제보 게시물 연결이 검사 결과대로인지, `dup_external` 이 0 인지.
 - 맨 끝 `after_json:` 줄을 `work/read/<읽기 폴더>/after.txt` 에 저장한다. 작업자가 화면 끝까지 복사했다고 하면 `python3 batch/decode_read.py --round <회차> --after` 로 저장한다. 이 명령은 클립보드를 UTF-8 로 읽어 `after_json:` 줄만 옮기고, 글자가 깨졌으면 멈춘다. 셸 로캘이 C 이면 `pbpaste > 파일` 이 한글을 ? 로 바꾸고, `make_records.py` 도 그런 파일은 받지 않는다(2026-11-23).
 

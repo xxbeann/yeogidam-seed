@@ -8,8 +8,8 @@
 --
 -- 규칙은 25_convert_failed.sql과 같다.
 -- - 게시물은 SEEDED, 성공, 버전 0이다. 캡션, 작성자, 표지는 운영 값을 그대로 둔다(Spring이 메타데이터를 먼저 저장한다).
--- - 장소가 운영에 없으면 넣고, 만든 시각은 그 게시물의 첫 공유 시각(공유가 없으면 게시물 시각)이다. 사진은 Spring이 카카오
---   사진을 못 찾을 때처럼 게시물 표지(INSTAGRAM)를 쓴다. 운영에 이미 있으면 그 행을 쓴다.
+-- - 장소가 운영에 없으면 넣고, 만든 시각은 그 게시물의 첫 공유 시각(공유가 없으면 게시물 시각)이다. 사진은 앱처럼
+--   카카오 대표 사진(KAKAO, make_place_photos.py)을 먼저 쓰고 없으면 게시물 표지(INSTAGRAM)를 쓴다. 운영에 이미 있으면 그 행을 쓴다.
 -- - 장소는 Flyway V7의 지도 제공자와 제공자 장소 ID(map_provider, external_place_id)로 찾는다. 카카오 장소는 'KAKAO'와 카카오
 --   ID이고, 새 장소에는 나라(country_code 'KR')와 kakao_place_id도 채우며, contract 버전이 kakao_place_id 컬럼을 지울 때 넣는
 --   컬럼에서도 뺀다.
@@ -53,11 +53,13 @@ CREATE TEMPORARY TABLE fo_all
     telephone        VARCHAR(30),
     opening_hours    JSON,
     menus            JSON,
+    thumbnail_key    VARCHAR(255),
     PRIMARY KEY (media_id, ord),
     UNIQUE KEY (media_id, place_key)
 );
 INSERT INTO fo_all (media_id, ord, place_key, map_provider, external_place_id, country_code, expected_place_id, name, category,
-                    land_lot_address, road_address, latitude, longitude, kakao_place_url, telephone, opening_hours, menus)
+                    land_lot_address, road_address, latitude, longitude, kakao_place_url, telephone, opening_hours, menus,
+                    thumbnail_key)
 VALUES
 {{PLACE_ROWS}};
 DROP TEMPORARY TABLE IF EXISTS fo_places;
@@ -78,6 +80,7 @@ CREATE TEMPORARY TABLE fo_places
     telephone        VARCHAR(30),
     opening_hours    JSON,
     menus            JSON,
+    thumbnail_key    VARCHAR(255),
     existed          TINYINT         NOT NULL DEFAULT 0,
     place_id         BIGINT
 );
@@ -179,9 +182,9 @@ SET @places_existing = 0;
 -- ==== apply ====
 DELETE FROM fo_places;
 INSERT INTO fo_places (ord, place_key, map_provider, external_place_id, country_code, name, category, land_lot_address,
-                       road_address, latitude, longitude, kakao_place_url, telephone, opening_hours, menus)
+                       road_address, latitude, longitude, kakao_place_url, telephone, opening_hours, menus, thumbnail_key)
 SELECT ord, place_key, map_provider, external_place_id, country_code, name, category, land_lot_address, road_address, latitude,
-       longitude, kakao_place_url, telephone, opening_hours, menus
+       longitude, kakao_place_url, telephone, opening_hours, menus, thumbnail_key
 FROM fo_all
 WHERE media_id = @media_id;
 SET @first_at = COALESCE((SELECT MIN(created_at) FROM {{TARGET}}.shared_media WHERE media_id = @media_id),
@@ -197,8 +200,9 @@ INSERT INTO {{TARGET}}.places (map_provider, external_place_id, country_code, ka
                                road_address, latitude, longitude, kakao_place_url, telephone, thumbnail_key, thumbnail_source,
                                opening_hours, menus, created_at)
 SELECT f.map_provider, f.external_place_id, f.country_code, IF(f.map_provider = 'KAKAO', f.external_place_id, NULL), f.name,
-       f.category, f.land_lot_address, f.road_address, f.latitude, f.longitude, f.kakao_place_url, f.telephone, x.thumbnail_key,
-       IF(x.thumbnail_key IS NULL, NULL, 'INSTAGRAM'),
+       f.category, f.land_lot_address, f.road_address, f.latitude, f.longitude, f.kakao_place_url, f.telephone,
+       COALESCE(f.thumbnail_key, x.thumbnail_key),
+       CASE WHEN f.thumbnail_key IS NOT NULL THEN 'KAKAO' WHEN x.thumbnail_key IS NOT NULL THEN 'INSTAGRAM' END,
        f.opening_hours, f.menus, @first_at
 FROM fo_places f
 JOIN {{TARGET}}.media x ON x.id = @media_id

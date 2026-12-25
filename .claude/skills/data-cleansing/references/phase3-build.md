@@ -7,6 +7,7 @@ seed 단계 결과로 운영에 넣을 고치기를 만든다. 고치기마다 `
 | 고치기 | 언제 | 명령 | 이름 |
 |---|---|---|---|
 | 회차 batch | 실패 게시물에 장소를 찾았을 때 | `python3 batch/make_batch.py --round <회차>` | `work/batch/<회차>/` |
+| 장소 사진 | 회차 batch 나 연결 고치기에 카카오 장소가 있을 때(맨 먼저) | `python3 batch/make_place_photos.py --round <회차>` | `work/thumbs/yeogidam/prod/place-thumbnails/` |
 | Google 장소 값 | 회차 batch 나 연결 고치기에 Google 장소가 있을 때(먼저) | `python3 batch/fetch_google_places.py --file <seed 사본>` | `work/failed_<꼬리표>/google_places.json` |
 | 표지 고치기 | 운영에 표지가 없던 게시물을 성공시킬 때 | `python3 batch/make_cover_fix.py --round <회차>` | `work/batch/cover_<날짜>/` |
 | 캡션 되돌리기 | 운영 캡션이 인스타 로그인 안내 문구로 저장된 게시물이 있을 때(표지 고치기 뒤) | `python3 batch/make_meta_fix.py --round <회차>` | `work/batch/meta_<날짜>/` |
@@ -18,8 +19,22 @@ seed 단계 결과로 운영에 넣을 고치기를 만든다. 고치기마다 `
 ## 회차 batch
 
 - `make_batch.py --round` 는 `seed/zones/_rdsfailed/seed_data.json` 에서 그 회차 reel 을 골라 `sql/26_fill_batch.sql` 로 batch 하나를 만든다. 찍히는 게시물과 장소 이름이 seed 단계 결과와 같은지 본다.
-- 새 장소는 운영에 없을 때만 넣고(사진은 게시물 표지), 운영에 있던 장소는 영업시간과 메뉴가 비어 있을 때만 채운다. 게시물과 공유를 성공으로 바꾸고 공유한 회원의 보관과 연결을 넣는다. 원래 값은 작업용 DB(`yeogidam_migration`)의 mg_conv_* 표에 남아 `--rollback N` 으로 되돌릴 수 있다.
+- 새 장소는 운영에 없을 때만 넣고(사진은 아래 「장소 사진」 순서), 운영에 있던 장소는 영업시간과 메뉴가 비어 있을 때만 채운다. 게시물과 공유를 성공으로 바꾸고 공유한 회원의 보관과 연결을 넣는다. 원래 값은 작업용 DB(`yeogidam_migration`)의 mg_conv_* 표에 남아 `--rollback N` 으로 되돌릴 수 있다.
 - 확인 부분(preflight.sql)은 `make_round_bundle.py` 가 batch.sql 앞부분(`CREATE TABLE IF NOT EXISTS mg_conv_media` 줄 앞까지)으로 만든다.
+
+## 장소 사진
+
+장소 사진은 앱(PlaceThumbnailService)과 같은 순서로 정한다(2026-12-26 정콩 결정).
+
+1. 운영에 저장된 사진: 운영에 이미 있는 장소는 사진을 바꾸지 않는다.
+2. 카카오 대표 사진: 새 카카오 장소는 대표 사진을 쓴다(`thumbnail_source` 는 KAKAO).
+3. 게시물 표지: 대표 사진이 없거나, 받지 못했거나, 긴 변이 400px 보다 짧으면 게시물 표지를 쓴다(INSTAGRAM). 새 Google 장소는 늘 게시물 표지를 쓴다.
+
+- `make_batch.py` 와 `make_relink.py` 보다 먼저 `python3 batch/make_place_photos.py --round <회차>` 를 돌린다. 회차의 새 카카오 장소 사진을 받아 WebP 로 줄이고, 사진을 쓸 곳 수와 표지로 남을 곳을 찍는다. 순서를 바꾸면 새 장소가 모두 게시물 표지로 들어간다.
+- 사진 주소는 seed 가 받아 둔 카카오맵 상세(`data/panel3/`)에서 읽고, 없으면 상세를 2초 간격으로 읽는다. 받지 못한 곳(fail)은 한 번 더 돌린다.
+- 3단계에서는 S3 에 올리지 않는다. 4단계에서 작업자가 넣으라고 한 뒤 `--upload` 로 올린다.
+- 표지 고치기(`make_cover_fix.py`)는 사진이 빈 새 장소에만 표지를 쓰므로, 카카오 대표 사진이 들어간 장소는 건드리지 않는다.
+- 노트북에서 ssh 를 쓸 수 없는 회차는 사진을 S3 에 올릴 수 없다. `PLACE_PHOTOS=off python3 batch/make_batch.py …` 처럼 앞에 붙여 게시물 표지로 넣고, 정콩에게 알린다.
 
 ## Google 장소
 

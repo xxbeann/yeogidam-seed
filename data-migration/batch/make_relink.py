@@ -25,6 +25,7 @@ import re
 import subprocess
 
 from make_batch import COLLATION, LOCAL_MYSQL, ROOT, SECTION, info_json, quote, text_or_none
+from make_place_photos import photo_key
 
 TEMPLATE = os.path.join(ROOT, "sql", "72_relink_places.sql")
 
@@ -75,7 +76,7 @@ def google_values(shortcode, google, fetched):
 def google_row(shortcode, wrong, google, fetched):
     """옳은 장소가 Google에만 있는 짝. 앱처럼 카카오 주소, 전화번호, 영업시간, 메뉴는 넣지 않는다."""
     place_id, country, existing, name, category, address, lat, lng = google_values(shortcode, google, fetched)
-    return (shortcode, wrong, "GOOGLE", place_id, country, existing, name, category, address, None, lat, lng, None, None, None)
+    return (shortcode, wrong, "GOOGLE", place_id, country, existing, name, category, address, None, lat, lng, None, None, None, None)
 
 
 def relink_row(item, fetched):
@@ -90,7 +91,7 @@ def relink_row(item, fetched):
     if google:
         return google_row(shortcode, wrong, google, fetched)
     if not correct:
-        return (shortcode, wrong) + (None,) * 13
+        return (shortcode, wrong) + (None,) * 14
     kakao_id = str(pick(correct, "kakao_place_id", "kakaoPlaceId"))
     if not kakao_id.isdigit():
         raise SystemExit(f"{shortcode}: 옳은 장소의 kakao_place_id가 틀렸습니다 {kakao_id}")
@@ -102,7 +103,7 @@ def relink_row(item, fetched):
     lat, lng = pick(correct, "latitude", "y"), pick(correct, "longitude", "x")
     return (shortcode, wrong, "KAKAO", kakao_id, "KR", None, name, text_or_none(pick(correct, "category", "category_name"), 100),
             land, road, None if lat is None else f"{float(lat):.10f}", None if lng is None else f"{float(lng):.10f}",
-            text_or_none(pick(correct, "telephone", "phone"), 30), hours, menus)
+            text_or_none(pick(correct, "telephone", "phone"), 30), hours, menus, photo_key(kakao_id))
 
 
 def add_row(item, fetched):
@@ -119,7 +120,7 @@ def add_row(item, fetched):
         if name is None or address is None or lat is None or lng is None or country is None:
             raise SystemExit(f"{shortcode} {order}칸: 붙일 Google 장소의 이름, 주소, 좌표, 나라가 필요합니다.")
         return (shortcode, order, f"GOOGLE:{place_id}", "GOOGLE", place_id, country, existing, name, category, address, None,
-                lat, lng, None, None, None)
+                lat, lng, None, None, None, None)
     kakao_id = str(pick(place, "kakao_place_id", "kakaoPlaceId"))
     name = text_or_none(pick(place, "name"))
     road = text_or_none(pick(place, "road_address", "roadAddress"))
@@ -131,7 +132,7 @@ def add_row(item, fetched):
                               "opening_hours": pick(place, "opening_hours", "openingHours"), "menus": pick(place, "menus")})
     return (shortcode, order, f"KAKAO:{kakao_id}", "KAKAO", kakao_id, "KR", None, name,
             text_or_none(pick(place, "category", "category_name"), 100), land, road, f"{float(lat):.10f}", f"{float(lng):.10f}",
-            text_or_none(pick(place, "telephone", "phone"), 30), hours, menus)
+            text_or_none(pick(place, "telephone", "phone"), 30), hours, menus, photo_key(kakao_id))
 
 
 def slot_key(entry, shortcode):
@@ -213,7 +214,7 @@ def main():
         return ",\n".join("(" + ", ".join(quote(v) for v in row) + ")" for row in table)
 
     add_sql = ("INSERT INTO rl_add (shortcode, ord, add_key, add_provider, add_external_id, add_country, expected_place_id, name, "
-               "category, land_lot_address, road_address, latitude, longitude, telephone, opening_hours, menus)\nVALUES\n"
+               "category, land_lot_address, road_address, latitude, longitude, telephone, opening_hours, menus, thumbnail_key)\nVALUES\n"
                + values(adds) + ";") if adds else ""
     list_sql = ("INSERT INTO rl_order (shortcode, position, link_id, add_key)\nVALUES\n" + values(orders) + ";") if orders else ""
     head_part = fill(part["head"])

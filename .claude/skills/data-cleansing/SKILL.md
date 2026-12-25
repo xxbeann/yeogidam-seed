@@ -69,6 +69,8 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 
 자세한 것은 `references/phase3-build.md` 에 있다. `data-migration/` 에서 돌린다.
 
+맨 먼저 `python3 batch/make_place_photos.py --round <회차>` 로 새 카카오 장소의 대표 사진을 받는다. 장소 사진은 운영에 저장된 사진, 카카오 대표 사진, 게시물 표지 순서로 쓴다.
+
 1. 실패 게시물을 찾았으면 `python3 batch/make_batch.py --round <회차>`. 회차에 Google 장소가 있으면 먼저 `python3 batch/fetch_google_places.py` 로 Places API 값을 받아 `--google` 로 넘긴다.
 2. 운영에 표지가 없던 게시물을 성공시키면 `python3 batch/make_cover_fix.py --round <회차>`.
 3. 검사에서 바꿀 연결이나 빠진 칸이 있으면 `python3 batch/make_relink.py --file ../seed/zones/_linkaudit/wrong_links_<날짜>.json --fix relink_linkaudit_<날짜>`.
@@ -81,7 +83,7 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 
 1. `python3 batch/make_round_bundle.py --round <회차>` 로 넣기 묶음을 만들고 `open work/ssm/<묶음>/steps.html` 로 작업자 브라우저에 연다. `expect.json` 에 확인 assert 수와 넣은 뒤 기대값이 있다.
 2. 작업자가 덩어리를 붙여 넣고 `bash run.sh check && bash impact.sh` 출력을 보내면, assert 가 모두 ok 인지와 수가 `expect.json` 과 같은지, 영향 조회(운영에 이미 있는 장소, 회원 보관 수 변화)가 seed 결과와 맞는지 맞춰 본다. 이름이 다른 기존 장소 같은 어긋남은 작업자에게 알린다.
-3. 맞으면 작업자에게 숫자를 보이고 넣을지 묻는다. 영향 조회의 「운영에 이미 있는 장소」 이름이 seed 이름과 다르면(카카오에서 이름이 바뀐 같은 가게) 넣은 뒤 이름 고치기(`exceptions.md`)가 필요한지 함께 묻는다. 작업자가 넣으라고 하면 덤프(표지가 있으면 `bash upload.sh && bash run.sh dump`) 뒤 `bash run.sh apply && bash after.sh` 를 돌리게 한다.
+3. 맞으면 작업자에게 숫자를 보이고 넣을지 묻는다. 영향 조회의 「운영에 이미 있는 장소」 이름이 seed 이름과 다르면(카카오에서 이름이 바뀐 같은 가게) 넣은 뒤 이름 고치기(`exceptions.md`)가 필요한지 함께 묻는다. 작업자가 넣으라고 하면 `expect.json` 의 `placePhotos` 가 0 보다 클 때 `python3 batch/make_place_photos.py --round <회차> --upload` 로 사진을 먼저 올리고, 덤프(표지가 있으면 `bash upload.sh && bash run.sh dump`) 뒤 `bash run.sh apply && bash after.sh` 를 돌리게 한다.
 4. 넣기 출력의 assert 와 넣은 뒤 확인을 맞춘다. 맨 끝 `after_json:` 한 줄을 `work/read/<읽기 폴더>/after.txt` 에 저장한다(작업자가 화면 끝까지 복사했다고 하면 `python3 batch/decode_read.py --round <회차> --after`. 셸 로캘이 C 이면 `pbpaste > 파일` 은 한글을 ? 로 깨뜨린다).
 
 ## 5. 기록과 정리

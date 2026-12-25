@@ -31,6 +31,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, ROOT)
 import run_sql  # noqa: E402
+from make_place_photos import photo_key  # noqa: E402
 
 TEMPLATE = os.path.join(ROOT, "sql", "26_fill_batch.sql")
 ROLLBACK = os.path.join(ROOT, "sql", "40_rollback.sql")
@@ -112,6 +113,7 @@ def place_row(media_id, ord_, place, skip_info=False):
         "https://place.map.kakao.com/" + str(place["kakao_place_id"]),
         text_or_none(place.get("telephone"), 30),
         *((None, None) if skip_info else info_json(place)),
+        photo_key(place["kakao_place_id"]),
     ]
     return "(" + ", ".join(quote(v) for v in values) + ")"
 
@@ -119,7 +121,7 @@ def place_row(media_id, ord_, place, skip_info=False):
 def google_place_row(media_id, ord_, google, fetched):
     """Google 장소 한 줄. 장소 키는 'GOOGLE:<장소 ID>'다. 새 장소 값은 Places API에서 받은 앱과 같은 꼴을 쓰고, 가게가 아닌
     주소 장소는 seed-data가 적은 가게 이름을 쓴다. 운영에 있다고 본 장소(existing_place_id)는 SQL이 그 장소인지 확인만 하므로
-    seed 값을 그대로 둔다. 앱처럼 전화번호, 영업시간, 메뉴는 넣지 않는다."""
+    seed 값을 그대로 둔다. 앱처럼 전화번호, 영업시간, 메뉴는 넣지 않고 사진은 게시물 표지를 쓴다."""
     place_id = str(google["google_place_id"])
     existing = google.get("existing_place_id")
     if existing is not None:
@@ -139,7 +141,7 @@ def google_place_row(media_id, ord_, google, fetched):
         raise SystemExit(f"{place_id}: Google 장소의 이름, 주소, 좌표, 나라가 필요합니다.")
     values = [media_id, ord_, "GOOGLE:" + place_id, "GOOGLE", place_id, country, existing, text_or_none(name, 255),
               text_or_none(category, 100), text_or_none(address, 255), None, f"{float(lat):.10f}", f"{float(lng):.10f}",
-              None, None, None, None]
+              None, None, None, None, None]
     return "(" + ", ".join(quote(v) for v in values) + ")", name
 
 
