@@ -41,7 +41,7 @@ python3 scripts/fetch_media.py --zone $Z --round $R           # needs_media 게�
 
 목록 이미지(가게 여러 곳을 칸으로 나눈 이미지)는 맥 OCR(`scripts/ocr_media.py`)로 읽지 않고 Opus 이미지 판독으로 읽는다(PARSE_GUIDE 8). 맥 OCR 은 글자를 줄 순서로 읽어 옆 칸 주소가 붙고 꾸민 글씨를 깨뜨려서, 부산 목록 게시물 135개를 다시 보니 빠진 음식점이 388곳 나왔다(2026-10-10). 이미지 판독이 막혀 OCR 을 써야 하면, 그 회차 안에서 목록 게시물을 이미지로 다시 점검한다(listaudit 방식, `zones/busan/data/region_audit/listaudit_*`).
 
-해외 글은 빼지 않는다(2026-12-25 사용자 결정으로 고침). 카카오로 찾으면 국내의 같은 이름 지점에 잘못 붙으므로, 파싱에서 `overseas: true` 로 표시해 카카오 확정에는 넣지 않고 따로 Google 장소로 붙인다. 순서는 `scripts/reco_google.py`(Places API 텍스트 검색으로 후보 뽑기) → Opus 감사(`zones/_reco/GOOGLE.md`) → 다른 모델의 두 번째 감사이고, 게시물에는 `google_place_ids`, 파일 맨 위에는 `google_places` 로 적는다. 국내와 해외가 섞인 글은 `place_order` 에 `KAKAO:<id>`, `GOOGLE:<id>` 를 칸 순서대로 적는다. 해외의 도시, 섬, 온천 마을처럼 넓은 곳도 글이 소개했으면 붙인다(`decisions.md` 「해외 장소」). 국내 시, 도, 군, 구, 동 이름은 앱처럼 장소로 붙이지 않는다.
+해외 글은 빼지 않는다(2026-12-25 사용자 결정으로 고침). 카카오로 찾으면 국내의 같은 이름 지점에 잘못 붙으므로, 파싱에서 `overseas: true` 로 표시해 카카오 확정에는 넣지 않고 따로 Google 장소로 붙인다. 순서는 후보 찾기(2026-12-31 까지는 크롬의 구글 지도 화면, 1월부터는 한 달 한도를 정한 `scripts/reco_google.py`) → Opus 감사(`zones/_reco/GOOGLE.md`) → 다른 모델의 두 번째 감사이고, 게시물에는 `google_place_ids`, 파일 맨 위에는 `google_places` 로 적는다. 국내와 해외가 섞인 글은 `place_order` 에 `KAKAO:<id>`, `GOOGLE:<id>` 를 칸 순서대로 적는다. 해외의 도시, 섬, 온천 마을처럼 넓은 곳도 글이 소개했으면 붙인다(`decisions.md` 「해외 장소」). 국내 시, 도, 군, 구, 동 이름은 앱처럼 장소로 붙이지 않는다.
 
 모든 장소 종류를 넣는 회차(`zones/_reco`, `zones/_reco2`)는 지금 앱이 뽑는 기준을 따른다(2026-12-25 사용자 결정). 기준은 앱 저장소 `be-release` 브랜치의 `GeminiPlaceSearchHintExtractor`(숙소, 쇼핑몰, 편의점, 행사장까지 종류 제한 없음)이고, 카카오에 없는 국내 장소는 앱의 `GoogleDomesticPlaceSearcher` 처럼 Google 에서 한 번 더 찾는다. 장소가 없다고 뺀 글은 `zones/_reco/APPCHECK.md` 로 앱 기준에 맞춰 한 번 더 읽는다. 장소 이름 자체를 DM 으로만 알려 주는 글과 끝난 행사만 다룬 글은 그대로 뺀다. 지도나 예약 링크만 DM 으로 주고 캡션이나 사진 카드가 이름을 보여 주면 보여 준 이름을 붙인다(`decisions.md` 「공통」).
 
@@ -87,7 +87,8 @@ KAKAO_REST_API_KEY=$KAKAO_REST_API_KEY python3 scripts/apply_audit.py --zone $Z 
 - 새 회차는 zone 폴더를 따로 만들고 `export RECO_ZONE=_reco2 RECO_ROUND=reco2-1225` 처럼 환경 변수로 zone 과 회차를 바꿔 같은 스크립트를 돌린다(`scripts/reco_env.py`). 회차 설명은 `round_meta.json` 에 적는다. 앞 회차가 읽은 글은 `targets.tsv` 를 보고 자동으로 뺀다. 지시문은 `zones/_reco2/` 의 것을 베끼고, 끝난 행사를 가르는 날짜(2026-12-26)를 넣을 날로 바꾼다.
 - 캡션 파싱 지시(`zones/_reco2/PARSE.md`)에 앱 기준(숙소, 매장, 새로 여는 곳)을 처음부터 넣어 뺀 글을 앱 기준으로 다시 읽는 일을 줄였다. 뺀 글은 사진 훑기(`APPIMG.md`), 되살릴지 정하기(`APPDEC.md`), 캡션 다시 읽기(`RECHECK.md`)로 한 번 더 본다.
 - 계정은 55계정 밖에서 회원 2명 이상이 공유했거나 3번 이상 공유된 곳, 글은 최근 14일이 효율이 좋다. 11월 말과 12월 초로 거꾸로 계산하면 30일 치에서 맞는 글의 74~92%가 14일 치 안에 있었다.
-- Google Places 텍스트 검색은 운영 앱과 분당 한도를 나눠 쓴다. `scripts/reco_google.py` 가 모든 프로세스를 합쳐 분당 45번으로 묶으니 풀지 않는다.
+- Google Places 텍스트 검색(`reco_google.py`, `reco_google_domestic.py`)은 2026-12-31 까지 부르지 않는다(2026-12-26 정콩 결정). 한 달 5,000건까지 무료인 몫을 운영 앱과 함께 쓰는데, 12월에 시드 해외 검색으로 6,134건을 불러 요금이 나왔다. 크롬으로 구글 지도를 열어 하나씩 찾고(`decisions.md` 「해외 장소」), 화면을 자동으로 긁는 스크립트나 다른 계정의 키는 쓰지 않는다. 2027년 1월부터는 운영 앱이 쓸 몫을 남기고 회차에 쓸 한도를 사용자와 정한 뒤 `GOOGLE_SEARCH_MONTH_LIMIT` 로 적어야 돈다. 받아 둔 `data/google_cache.json` 은 지우지 않는다.
+- 분당 한도도 운영 앱과 나눠 쓴다. `scripts/reco_google.py` 가 모든 프로세스를 합쳐 분당 45번으로 묶으니 풀지 않는다.
 - 뒤늦게 찾은 칸(`data/extra_places.json`, 해외의 `missing`)은 지금 글의 맨 뒤에 붙는다. 연결 감사는 빠진 칸을 글의 순서 자리에 넣으므로(2026-11-11 결정), 다음 회차 전에 `reco_adjudicate.py` 와 `reco_build.py` 가 칸 번호를 받게 고친다.
 - 5시간 한도를 볼 때 이미 도는 감사 에이전트가 더 쓸 양까지 더해서 본다. 73% 에서 감사 셋을 띄웠다가 100% 에 닿아 세 시간 넘게 멈췄다. 60% 를 넘으면 감사 에이전트를 한 번에 둘까지만 띄운다.
 

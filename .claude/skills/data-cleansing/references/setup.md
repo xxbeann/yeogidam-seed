@@ -32,7 +32,7 @@
 | `seed/.env.local` | `KAKAO_REST_API_KEY` | 카카오 검색 API(장소 확정, 연결 감사의 옳은 가게 찾기) | 정콩께 따로 받는다 |
 | `seed/.env.local` | `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`(옛 키면 `NAVER_API_LEGACY=1`) | 네이버 지역과 블로그 검색 | 정콩께 따로 받는다 |
 | `data-migration/local.env` | `YEOGIDAM_SSH_TARGET`, `YEOGIDAM_SSH_KEY`(선택) | 운영 앱 서버 ssh(`batch/remote.py`), 없으면 Session Manager 를 쓴다 | 정콩께 따로 받는다 |
-| `data-migration/local.env` | `GOOGLE_PLACES_API_KEY` | 해외 장소와 국내 보조 검색 Google 장소 값(`fetch_google_places.py`), Google 텍스트 검색(`seed/scripts/reco_google.py`) | 정콩께 따로 받는다 |
+| `data-migration/local.env` | `GOOGLE_PLACES_API_KEY` | 해외 장소와 국내 보조 검색 Google 장소 값(`fetch_google_places.py`), Google 텍스트 검색(`seed/scripts/reco_google.py`, 2026-12-31 까지 쓰지 않음) | 정콩께 따로 받는다 |
 
 키는 채팅, 저장소, 노션에 붙여 넣지 않고 파일에 직접 적는다. 확인은 `grep -c '^KAKAO_REST_API_KEY=' seed/.env.local` 처럼 이름만 센다.
 

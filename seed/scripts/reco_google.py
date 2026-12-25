@@ -11,9 +11,15 @@ def slow():   # 운영 앱이 같은 프로젝트의 분당 한도를 나눠 쓰
     with _lock, open(LF, "a+") as fh:
         fcntl.flock(fh, fcntl.LOCK_EX); fh.seek(0); t = float(fh.read() or 0); w = GAP - (time.time() - t); w > 0 and time.sleep(w); fh.seek(0); fh.truncate(); fh.write(str(time.time())); fh.flush(); _n[0] += 1
         if _n[0] % 50 == 0 and not (len(sys.argv) > 1 and sys.argv[1] == "-q"): CF.write_text(json.dumps(dict(cache), ensure_ascii=False))
+def allowed():   # 텍스트 검색은 한 달 5,000건까지 무료이고 운영 앱과 함께 쓴다. 2026년 12월에 6,134건을 불러 요금이 나와서, 12월 31일까지는 부르지 않고 1월부터는 회차에 쓸 한도를 정해야 돈다(2026-12-26 정콩 결정)
+    day = time.strftime("%Y-%m-%d"); lim = int(os.environ.get("GOOGLE_SEARCH_MONTH_LIMIT", "0")); f = pathlib.Path.home() / ".cache" / "yeogidam-google" / f"searchtext-{day[:7]}.count"; f.parent.mkdir(parents=True, exist_ok=True)
+    with open(f, "a+") as fh:
+        fcntl.flock(fh, fcntl.LOCK_EX); fh.seek(0); n = int(fh.read() or 0); stop = "2026-12-31 까지 Google 텍스트 검색을 부르지 않는다" if day < "2027-01-01" else "GOOGLE_SEARCH_MONTH_LIMIT 에 이번 달 우리가 쓸 한도를 적어야 한다" if not lim else f"이번 달 한도 {lim}건을 다 썼다" if n >= lim else ""
+        if stop: CF.write_text(json.dumps(dict(cache), ensure_ascii=False)) if cache else None; raise SystemExit(f"{stop}. 크롬으로 구글 지도를 열어 직접 찾는다(decisions.md 「해외 장소」)")
+        fh.seek(0); fh.truncate(); fh.write(str(n + 1))
 def ask(q):
     if q in cache: return
-    slow()
+    allowed(); slow()
     r = urllib.request.Request("https://places.googleapis.com/v1/places:searchText", data=json.dumps({"textQuery": q, "languageCode": "ko", "pageSize": 6}).encode(), headers={"Content-Type": "application/json", "X-Goog-Api-Key": key, "X-Goog-FieldMask": MASK})
     for t in range(3):
         try: cache[q] = json.load(urllib.request.urlopen(r, timeout=20)).get("places") or []; return
