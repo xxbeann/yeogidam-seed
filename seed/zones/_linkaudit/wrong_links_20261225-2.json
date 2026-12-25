@@ -1,0 +1,143 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-25T22:09:07+09:00",
+ "scope": "연결 감사 41차에서 애매해 남겨 둔 연결 가운데 러키가 2026-12-25 에 답한 것(회차 2026-12-25-2). 새 감사 대상은 보지 않았고 감사 기준은 46990 그대로다.",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "제주 여행 글(DeInoR3N_5p)의 거부기밥 칸은 러키가 붙이지 않기로 정해 adds 에 넣지 않았다."
+ ],
+ "items": [
+  {
+   "link_id": 46974,
+   "wrong_place_id": 25295,
+   "shortcode": "DhVDA92hfHr",
+   "media_id": 19664,
+   "wrong_place_name": "피크닉박스",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1014983757",
+    "name": "피크닉박스 송내역점",
+    "address": "경기 부천시 원미구 상동 455",
+    "road_address": "경기 부천시 원미구 부일로221번길 26",
+    "latitude": 37.48951325552815,
+    "longitude": 126.75511398341645,
+    "category": "음식점 > 패스트푸드",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "픽윙",
+      "price": 7400
+     },
+     {
+      "name": "뿌링순살",
+      "price": 8400
+     },
+     {
+      "name": "픽순살",
+      "price": 6900
+     },
+     {
+      "name": "프로틴텐더",
+      "price": 6900
+     },
+     {
+      "name": "뿌링텐더",
+      "price": 8400
+     },
+     {
+      "name": "뿌링윙",
+      "price": 8900
+     },
+     {
+      "name": "닭강정",
+      "price": 6900
+     },
+     {
+      "name": "후라이드치킨(뼈)",
+      "price": 8900
+     },
+     {
+      "name": "뿌링치킨(뼈)",
+      "price": 10900
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1014983757",
+     "menus": "https://place.map.kakao.com/1014983757"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "게시물의 가게는 부일로221번길 26 의 버거 가게인데 조마루로 87 의 분식집이 붙었다. 러키가 카카오맵에서 찾아 준 피크닉박스 송내역점이 캡션 주소와 같고 영업 중이다. 카카오 검색 API 에는 나오지 않는다."
+  }
+ ],
+ "adds": [],
+ "lists": [],
+ "overseas_only": []
+}
