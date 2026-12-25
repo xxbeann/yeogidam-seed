@@ -82,7 +82,7 @@ def main():
     for r in media:
         if not r["audit"]:
             continue
-        amedia.append({"mediaId": r["mediaId"], "shortcode": r["shortcode"], "createdAt": z(r["createdUtc"]), "extractionVersion": r["extractionVersion"],
+        amedia.append({"mediaId": r["mediaId"], "shortcode": r["shortcode"], "sourceType": r["sourceType"], "createdAt": z(r["createdUtc"]), "extractionVersion": r["extractionVersion"],
                        "shares": r["shares"], "liveShares": r["liveShares"], "firstSharedAt": z(r["firstSharedUtc"]), "lastSharedAt": z(r["lastSharedUtc"]),
                        "caption": mask(r["caption"]),
                        "places": [{"order": i + 1, "linkId": l["linkId"], "placeId": l["placeId"], "kakaoPlaceId": l["kakaoPlaceId"],
@@ -90,7 +90,7 @@ def main():
                                    "name": l["name"], "category": l["category"], "landLotAddress": l["landLotAddress"], "roadAddress": l["roadAddress"],
                                    "newAppLink": bool(l["newLink"]) and not bool(l["byDataMigration"]), "byDataMigration": bool(l["byDataMigration"])}
                                   for i, l in enumerate(links[r["mediaId"]])]})
-    audit = {"scope": f"운영 media 중 source_type EXTRACTED, extraction_status SUCCEEDED이고, 지난 감사(media_places.id {prev_mp}) 뒤 앱이 붙인 연결이 하나라도 있는 게시물(회원 공유에서 앱이 새로 뽑은 게시물)",
+    audit = {"scope": f"운영 media 중 source_type EXTRACTED, extraction_status SUCCEEDED이고, 지난 감사(media_places.id {prev_mp}) 뒤 앱이 붙인 연결이 하나라도 있는 게시물(회원 공유에서 앱이 새로 뽑은 게시물). 새 제보가 온 성공 게시물은 시드(SEEDED)여도 함께 담는다",
              "note": "places는 media_places 순서(order)대로 담았다. newAppLink가 true인 연결이 이번 감사 대상이고, false인 연결은 지난 감사에서 봤거나 data-migration이 넣은 연결이다. 캡션의 @계정은 @…로 가렸다. 회원 번호와 이름은 넣지 않았다.",
              "checkpoint": cp, "count": len(amedia), "links": sum(len(m["places"]) for m in amedia),
              "newAppLinks": sum(p["newAppLink"] for m in amedia for p in m["places"]), "media": amedia}

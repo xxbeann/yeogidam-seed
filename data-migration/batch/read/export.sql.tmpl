@@ -29,6 +29,10 @@ WITH audit_media AS (
     AND EXISTS (SELECT 1 FROM media_places mp WHERE mp.media_id = m.id AND mp.id > {{AUDIT_FROM}}
       AND mp.id NOT IN (SELECT row_id FROM yeogidam_migration.mg_conv_row WHERE table_name = 'media_places')
       AND mp.id NOT IN (SELECT row_id FROM yeogidam_migration.mg_fix_backup WHERE table_name = 'media_places' AND action = 'insert'))
+  UNION
+  -- succeeded media with a new report is checked whatever its source is (2026-12-26: reports on SEEDED media were missed)
+  SELECT rm.id FROM shared_media_reports r JOIN shared_media rs ON rs.id = r.shared_media_id JOIN media rm ON rm.id = rs.media_id
+  WHERE r.id > {{REPORT_FROM}} AND rm.extraction_status = 'SUCCEEDED'
 ), pi_media AS (
   SELECT DISTINCT mp.media_id AS id FROM media_places mp
   JOIN places p ON p.id = mp.place_id
@@ -51,6 +55,10 @@ WITH audit_media AS (
     AND EXISTS (SELECT 1 FROM media_places mp WHERE mp.media_id = m.id AND mp.id > {{AUDIT_FROM}}
       AND mp.id NOT IN (SELECT row_id FROM yeogidam_migration.mg_conv_row WHERE table_name = 'media_places')
       AND mp.id NOT IN (SELECT row_id FROM yeogidam_migration.mg_fix_backup WHERE table_name = 'media_places' AND action = 'insert'))
+  UNION
+  -- succeeded media with a new report is checked whatever its source is (2026-12-26: reports on SEEDED media were missed)
+  SELECT rm.id FROM shared_media_reports r JOIN shared_media rs ON rs.id = r.shared_media_id JOIN media rm ON rm.id = rs.media_id
+  WHERE r.id > {{REPORT_FROM}} AND rm.extraction_status = 'SUCCEEDED'
 ), pi_media AS (
   SELECT DISTINCT mp.media_id AS id FROM media_places mp
   JOIN places p ON p.id = mp.place_id

@@ -8,7 +8,7 @@
   python3 batch/make_place_photos.py --round 2026-12-26 --upload   # 넣어도 된다는 답을 들은 뒤 덤프 전에 S3에 올리고 다시 읽어 확인한다
   python3 batch/make_place_photos.py --seed <seed_data.json>       # 시드 적재(make_seed_load.py)에 쓸 사진. --upload도 같다
 
-사진 주소는 seed가 받아 둔 카카오맵 상세(seed/zones/*/data/panel3/<카카오 id>.json)에 있으면 그 값을 쓰고, 없으면 상세를 2초
+사진 주소는 받아 둔 카카오맵 상세(seed/zones/*/data/panel3/, work/seedwork/<회차>/**/kakao_raw/의 <카카오 id>.json)에 있으면 그 값을 쓰고, 없으면 상세를 2초
 간격으로 읽는다. 받는 규칙은 fetch_images.py와 같고 결과는 work/images/kakao.jsonl에 덧붙인다. 다시 돌리면 끝난 장소는 건너뛴다.
 make_batch.py, make_relink.py, make_seed_load.py는 만든 WebP가 있는 장소에 그 키를 넣으므로, 올리지 않고 넣으면 사진이 깨진다.
 ssh를 쓸 수 없어 S3에 올리지 못하는 회차는 사진을 받지 않거나, SQL을 만들 때 PLACE_PHOTOS=off를 앞에 붙여 게시물 표지로 넣는다.
@@ -78,14 +78,18 @@ def seed_ids(path):
 
 
 def saved_photo_urls(ids):
-    """seed가 받아 둔 카카오맵 상세에서 대표 사진 주소를 읽는다. 상세가 있는데 사진이 없으면 빈 글자다."""
+    """seed와 정기 회차가 받아 둔 카카오맵 상세에서 대표 사진 주소를 읽는다. 상세가 있는데 사진이 없으면 빈 글자다."""
     wanted, urls = set(ids), {}
-    for path in glob.glob(os.path.join(SEED, "zones", "*", "data", "panel3", "*.json")):
+    saved = glob.glob(os.path.join(SEED, "zones", "*", "data", "panel3", "*.json"))
+    saved += sorted(glob.glob(os.path.join(ROOT, "work", "seedwork", "*", "**", "kakao_raw", "*.json"), recursive=True))
+    for path in saved:
         place_id = os.path.basename(path)[:-5]
         if place_id in wanted:
             try:
                 with open(path, encoding="utf-8") as f:
-                    urls[place_id] = (json.load(f).get("summary") or {}).get("main_photo_url") or ""
+                    detail = json.load(f)
+                if "summary" in detail:
+                    urls[place_id] = (detail["summary"] or {}).get("main_photo_url") or ""
             except (ValueError, AttributeError):
                 continue
     return urls

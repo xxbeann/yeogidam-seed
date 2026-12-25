@@ -1,6 +1,6 @@
 # data-migration 작업 지침
 
-data-migration은 운영 Supabase의 실사용자 데이터와 woowa-prototype 시드 데이터를 Spring 스키마(2026-Yeogidam be-dev의 `Backend/src/main/resources/schema.sql`)에 맞춰 운영 RDS MySQL로 옮기는 data migration 작업이다(로드맵 사이클 14). 계획과 결정은 아티팩트 https://claude.ai/artifact/QkWTTAW98PHdfEsYvegrRy 에 있다. 바깥의 woowa-prototype(seed)과는 별개의 git 프로젝트이고, 바깥 저장소는 `.git/info/exclude`로 data-migration/을 무시한다.
+data-migration은 운영 Supabase의 실사용자 데이터와 woowa-prototype 시드 데이터를 Spring 스키마(2026-Yeogidam be-dev의 `Backend/src/main/resources/schema.sql`)에 맞춰 운영 RDS MySQL로 옮기는 data migration 작업이다(로드맵 사이클 14). 계획과 결정은 아티팩트 https://claude.ai/artifact/QkWTTAW98PHdfEsYvegrRy 에 있다. 2026-11-01부터 seed와 같은 저장소(yeogidam-seed)에 있다. seed-data 세션과 러키도 같은 저장소를 쓰므로 커밋할 때는 data-migration/ 경로만 고른다.
 
 ## 구성
 
@@ -26,7 +26,7 @@ data-migration은 운영 Supabase의 실사용자 데이터와 woowa-prototype �
 - 운영 Supabase는 2026-10-10 새벽부터 프로젝트 전체가 402였다가 2026-10-12에 사용자가 Pro로 결제해 다시 동작한다(DB 읽기는 `supabase db query --linked`). Supabase를 쓰는 앱(1.1.0과, 2026-10-12에 FE 팀이 따로 심사에 내는 1.1.1)이 계속 Supabase에 쓰므로, 본 실행 뒤 출시 직전에 보충 실행을 한다. Spring 서버를 쓰는 첫 앱은 API 호환이 깨져 2.0.0이고(FE 팀 합의 2026-10-12, 제출 목표 10-15~16), data migration의 심사 기간은 2.0.0 심사 기간이며 본 실행은 2.0.0 제출 뒤에 한다. 보충 실행은 시각으로 새 행만 고르지 않고 같은 내보내기와 같은 SQL로 Supabase 전체를 다시 읽어, 새 행은 넣고 data migration이 넣은 행 중 바뀐 것은 맞추고 Supabase에서 지워진 것은 지운다(기록하지 않은 행이 가리키면 남기고 목록으로 낸다). 실행마다 Supabase를 읽기 시작한 시각을 mg_batch에 남긴다. 출시 순서는 보충 실행과 검증 → Edge Function 최소 버전을 2.0.0으로 올려 1.1.0과 1.1.1 차단 → 보충 실행 한 번 더 → 스토어 출시로 확정했고(사용자 결정 2026-10-12), 마지막 보충 때까지 분석이 끝나지 않은 공유는 FAILED(UNEXPECTED)로 넣는다(같은 버전에서도 다시 시도 가능). 사진 올리기는 실행 날 사용자가 캠퍼스에 있을 때 한다. Pro는 매달 자동 갱신이라 종료 단계에서 Free로 내리기 전에 마지막 내보내기를 끝낸다(api-migration 절차서 3단계 12번, 4단계 14번).
 - PR #329가 썸네일 경로를 프로필별(`yeogidam/local/`, `yeogidam/dev/`, `yeogidam/prod/`)로 나눴고 2026-10-11에 머지됐다. DB에는 경로까지 들어간 전체 키가 저장되므로 data migration은 `yeogidam/prod/`로 시작하는 키를 넣는다.
 - `../seed/`는 읽기만 한다. seed 작업과 seed 커밋은 seed-data 세션이 맡는다.
-- 카카오 panel3와 인스타그램 페이지는 요청 사이를 쉰다(카카오 0.7초, 인스타그램 1.5초). 403이나 429가 이어지면 멈추고 seed-data 세션과 시간을 나눈다.
+- 카카오 panel3와 인스타그램 페이지는 요청 사이를 쉰다(카카오 2초, 인스타그램 1.5초). 403이나 429가 이어지면 멈추고 seed-data 세션과 시간을 나눈다. Google Places API는 운영 앱과 분당 한도를 나눠 쓰므로 1분에 45번 아래로 부른다(`fetch_google_places.py`가 지킨다).
 
 ## 데이터와 커밋
 

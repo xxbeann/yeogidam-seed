@@ -7,7 +7,9 @@
 -- mg_place_found_at, mg_conv_*)을 남겨 40_rollback.sql(@batch = 이 batch)로 되돌릴 수 있다.
 --
 -- 규칙은 25_convert_failed.sql과 같다.
--- - 게시물은 SEEDED, 성공, 버전 0이다. 캡션, 작성자, 표지는 운영 값을 그대로 둔다(Spring이 메타데이터를 먼저 저장한다).
+-- - 게시물은 SEEDED, 성공, 버전 0이다. 캡션, 작성자, 표지는 운영 값을 그대로 두고(Spring이 메타데이터를
+--   먼저 저장한다), 캡션과 작성자가 비어 있으면 seed 값으로 채운다(2026-12-26, 앱은 캡션 없는 게시물을 「저장한 콘텐츠」로 보여 준다).
+--   빈 표지는 make_cover_fix.py가 S3에 올린 뒤 채운다.
 -- - 장소가 운영에 없으면 넣고, 만든 시각은 그 게시물의 첫 공유 시각(공유가 없으면 게시물 시각)이다. 사진은 앱처럼
 --   카카오 대표 사진(KAKAO, make_place_photos.py)을 먼저 쓰고 없으면 게시물 표지(INSTAGRAM)를 쓴다. 운영에 이미 있으면 그 행을 쓴다.
 -- - 장소는 Flyway V7의 지도 제공자와 제공자 장소 ID(map_provider, external_place_id)로 찾는다. 카카오 장소는 'KAKAO'와 카카오
@@ -123,9 +125,6 @@ SELECT IF(NOT EXISTS (SELECT 1 FROM {{TARGET}}.shared_media WHERE media_id = @me
           (SELECT 'stop' UNION SELECT 'share is extracting again')) AS assert_not_extracting;
 SELECT IF(EXISTS (SELECT 1 FROM fo_all WHERE media_id = @media_id), 'ok',
           (SELECT 'stop' UNION SELECT 'no places for this media')) AS assert_has_places;
-SELECT IF(NOT EXISTS (SELECT 1 FROM map_place mm JOIN fo_all f ON f.place_key = mm.kakao_place_id
-                      WHERE f.media_id = @media_id AND mm.gone = 1), 'ok',
-          (SELECT 'stop' UNION SELECT 'map_place row is gone')) AS assert_map_place;
 
 -- ==== begin ====
 CREATE TABLE IF NOT EXISTS mg_conv_media
@@ -222,6 +221,8 @@ WHERE f.existed = 1
 UPDATE {{TARGET}}.places p
 JOIN mg_conv_place_info i ON i.batch_id = @b AND i.place_id = p.id
 SET p.opening_hours = COALESCE(p.opening_hours, i.opening_hours), p.menus = COALESCE(p.menus, i.menus);
+-- 예전에 지운 장소(gone = 1)를 다시 쓰면 옛 기록을 빼고 이번 batch로 적는다. 앱이 그사이 다시 만든 장소면 inserted가 0이라 되돌릴 때 지우지 않는다.
+DELETE mm FROM map_place mm JOIN fo_places f ON f.place_key = mm.kakao_place_id WHERE mm.gone = 1;
 INSERT INTO map_place (kakao_place_id, place_id, inserted, batch_id, snap)
 SELECT f.place_key, x.id, 1 - f.existed, @b,
        SHA2(CONCAT_WS('|', x.name, x.category, x.land_lot_address, x.road_address, x.latitude, x.longitude, x.telephone,
@@ -241,7 +242,8 @@ SELECT @b, x.id, x.extraction_status, x.failure_reason, x.extraction_version, x.
 FROM {{TARGET}}.media x
 WHERE x.id = @media_id;
 UPDATE {{TARGET}}.media x
-SET x.source_type = 'SEEDED', x.extraction_status = 'SUCCEEDED', x.failure_reason = NULL, x.extraction_version = 0
+SET x.source_type = 'SEEDED', x.extraction_status = 'SUCCEEDED', x.failure_reason = NULL, x.extraction_version = 0,
+    x.caption = COALESCE(NULLIF(x.caption, ''), @seed_caption), x.author = COALESCE(NULLIF(x.author, ''), @seed_author)
 WHERE x.id = @media_id AND x.extraction_status = 'FAILED';
 INSERT INTO map_media (shortcode, media_id, inserted, batch_id, snap)
 SELECT x.media_shortcode, x.id, 0, @b,

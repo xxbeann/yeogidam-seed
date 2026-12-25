@@ -27,7 +27,7 @@ import json
 import os
 import subprocess
 
-from make_batch import COLLATION, ROOT, SECTION, google_place_row, place_refs, place_row, quote, text_or_none
+from make_batch import COLLATION, ROOT, SECTION, app_caption, google_place_row, place_refs, place_row, quote, text_or_none
 from make_place_photos import photo_key
 
 TEMPLATE = os.path.join(ROOT, "sql", "29_load_seed.sql")
@@ -91,7 +91,7 @@ def seed_rows(path, round_, shortcodes, fetched, uploaded):
         if thumbnail is None:
             no_thumb.append(reel["shortcode"])
         url = text_or_none(reel.get("canonical_url")) or f"https://www.instagram.com/p/{reel['shortcode']}/"
-        reel_rows.append((ord_, reel["shortcode"], None, text_or_none(reel.get("description")),
+        reel_rows.append((ord_, reel["shortcode"], None, app_caption(reel.get("author_username"), reel.get("description")),
                           text_or_none(reel.get("author_username"), 100), thumbnail, url))
         names = []
         for slot, (provider, place_id) in enumerate(refs, start=1):

@@ -162,6 +162,20 @@ def place_refs(reel):
     return refs
 
 
+APP_CAPTION = re.compile(r'^[^"“”＂\n]*\S (?:on|-) [^"“”＂\n]{2,60}: "')
+
+
+def app_caption(author, caption):
+    """캡션을 앱이 저장하는 꼴로 돌려준다. 앱은 인스타 og:description을 「133 likes, 1 comments - 계정 - December 24, 2026: "본문"」처럼
+    그대로 저장하고, 화면은 첫 따옴표 앞을 머리말로 보고 버린다. 본문만 넣으면 본문에 따옴표가 있는 글은 앞부분이 잘려 보이므로
+    「계정 on Instagram: "본문"」으로 감싼다(2026-12-26). 이미 앱 꼴이거나 빈 캡션은 그대로 둔다."""
+    text = text_or_none(caption)
+    if text is None or APP_CAPTION.match(text):
+        return text
+    head = text_or_none(author)
+    return (f"{head} on Instagram: " if head else "Instagram: ") + f'"{text}"'
+
+
 def seed_commit(zone):
     out = subprocess.run(["git", "-C", zone, "log", "-1", "--format=%h", "--", "seed_data.json"], capture_output=True, text=True)
     return out.stdout.strip()
@@ -199,7 +213,7 @@ def build_fill(args):
     places = {str(p["kakao_place_id"]): p for p in data["places"]}
     google_places = {str(g["google_place_id"]): g for g in data.get("google_places") or []}
     fetched = json.load(open(args.google, encoding="utf-8"))["places"] if args.google else {}
-    rows, listing = [], []
+    rows, listing, meta = [], [], {}
     for reel in reels:
         if not reel.get("rds_media_id"):
             raise SystemExit(f"{reel['shortcode']}에 rds_media_id가 없습니다.")
@@ -219,6 +233,8 @@ def build_fill(args):
                 row, name = google_place_row(media_id, n, google_places[place_id], fetched)
                 rows.append(row)
                 names.append(f"{name}(Google)")
+        author = text_or_none((reel.get("author_username") or "").strip().lower(), 100)
+        meta[media_id] = (app_caption(author, reel.get("description")), author)
         listing.append((reel["shortcode"], media_id, names))
     commit = seed_commit(args.zone)
     label = args.round or (listing[0][0] + (f"-and-{len(listing) - 1}" if len(listing) > 1 else ""))
@@ -232,7 +248,9 @@ def build_fill(args):
         return text.replace("{{TARGET}}", args.target).replace("{{STAGE}}", args.stage)
 
     def per_media(code, media_id):
-        return f"SET @shortcode = {quote(code)};\nSET @media_id = {media_id};\n"
+        caption, author = meta[media_id]
+        return (f"SET @shortcode = {quote(code)};\nSET @media_id = {media_id};\n"
+                f"SET @seed_caption = {quote(caption)};\nSET @seed_author = {quote(author)};\n")
 
     sql = (f"SET NAMES utf8mb4 COLLATE {COLLATION};\n"
            f"SET @seed_commit = {quote(commit)};\n"

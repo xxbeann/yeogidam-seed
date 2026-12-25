@@ -12,6 +12,8 @@
 """
 import argparse
 import datetime as dt
+import fcntl
+import glob
 import json
 import os
 import sys
@@ -29,6 +31,29 @@ ENDPOINT = "https://places.googleapis.com/v1/places/"
 # 앱의 Text Search 필드(places.id, places.displayName 등)를 Place Details 꼴로 받는다.
 FIELD_MASK = "id,displayName,formattedAddress,location,primaryType,types,addressComponents"
 LANGUAGE_CODE = "ko"
+# 운영 앱과 프로젝트의 분당 한도를 나눠 쓰므로 1분에 45번 아래로 부른다(2026-12-26). seed/scripts/reco_google.py가 zone마다 적는 마지막
+# 호출 시각(~/.cache/yeogidam-reco*/google.last)도 함께 보고 간격을 둔다.
+GAP_SECONDS = 1.4
+LAST_CALL = os.path.join(os.path.expanduser("~"), ".cache", "yeogidam-reco", "google.last")
+RETRY_AFTER_SECONDS = 65
+
+
+def wait_turn():
+    os.makedirs(os.path.dirname(LAST_CALL), exist_ok=True)
+    with open(LAST_CALL, "a+", encoding="utf-8") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        last = 0.0
+        for path in glob.glob(os.path.join(os.path.dirname(os.path.dirname(LAST_CALL)), "yeogidam-reco*", "google.last")):
+            with open(path, encoding="utf-8") as other:
+                last = max(last, float(other.read() or 0))
+        wait = GAP_SECONDS - (time.time() - last)
+        if wait > 0:
+            time.sleep(wait)
+        f.seek(0)
+        f.truncate()
+        f.write(str(time.time()))
+
+
 RESTAURANT = "음식점"
 
 # be-dev GooglePlaceCategory.KAKAO_CATEGORIES와 같은 표다. 앱의 표가 바뀌면 같이 고친다.
@@ -103,11 +128,17 @@ def place_details(place_id, region_code, key):
     query = urllib.parse.urlencode({"languageCode": LANGUAGE_CODE, "regionCode": region_code})
     url = ENDPOINT + urllib.parse.quote(place_id, safe="") + "?" + query
     request = urllib.request.Request(url, headers={"X-Goog-Api-Key": key, "X-Goog-FieldMask": FIELD_MASK})
-    try:
-        with urllib.request.urlopen(request, timeout=20) as response:
-            return json.load(response)
-    except urllib.error.HTTPError as error:
-        raise SystemExit(f"{place_id}: Places API {error.code} {error.read().decode('utf-8', 'replace')[:300]}")
+    for last in (False, False, True):
+        wait_turn()
+        try:
+            with urllib.request.urlopen(request, timeout=20) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            if error.code == 429 and not last:
+                print(f"{place_id}: 분당 한도에 걸려 {RETRY_AFTER_SECONDS}초 쉽니다.")
+                time.sleep(RETRY_AFTER_SECONDS)
+                continue
+            raise SystemExit(f"{place_id}: Places API {error.code} {error.read().decode('utf-8', 'replace')[:300]}")
 
 
 def main():
@@ -162,7 +193,6 @@ def main():
         }
         print(f"{label} {place_id}: {places[place_id]['name']} | {places[place_id]['category']} | "
               f"{places[place_id]['country']} | {places[place_id]['primaryType']}")
-        time.sleep(0.3)
     result = {"fetchedAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "source": args.file,
               "fieldMask": FIELD_MASK, "languageCode": LANGUAGE_CODE, "places": places}
     with open(os.open(args.out, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600), "w", encoding="utf-8") as f:

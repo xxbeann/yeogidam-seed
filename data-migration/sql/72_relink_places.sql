@@ -262,11 +262,11 @@ SELECT IF(NOT EXISTS (SELECT 1 FROM rl_empty e JOIN {{TARGET}}.media x ON x.id =
           (SELECT 'stop' UNION SELECT 'seeded media would lose all places')) AS assert_not_seeded;
 SELECT IF(NOT EXISTS (SELECT 1 FROM rl_saved WHERE rule <> 'update' AND folder_links > 0), 'ok',
           (SELECT 'stop' UNION SELECT 'folder links would be lost')) AS assert_folders;
--- 붙이는 게시물은 운영에 있는 앱 추출 성공 게시물이고 추출 중인 공유가 없어야 하며, 기존 연결이 남으면 칸 순서(rl_order)가 있어야 한다.
+-- 붙이는 게시물은 운영에 있는 성공 게시물(제보가 온 시드 게시물도 됨, 2026-12-26)이고 추출 중인 공유가 없어야 하며, 기존 연결이 남으면 칸 순서(rl_order)가 있어야 한다.
 SELECT IF(NOT EXISTS (SELECT 1 FROM rl_add a LEFT JOIN {{TARGET}}.media x ON x.id = a.media_id
-                      WHERE x.id IS NULL OR x.extraction_status <> 'SUCCEEDED' OR x.source_type <> 'EXTRACTED'
+                      WHERE x.id IS NULL OR x.extraction_status <> 'SUCCEEDED' OR x.source_type NOT IN ('EXTRACTED', 'SEEDED')
                          OR EXISTS (SELECT 1 FROM {{TARGET}}.shared_media s WHERE s.media_id = x.id AND s.extraction_status = 'EXTRACTING')),
-          'ok', (SELECT 'stop' UNION SELECT 'add media missing or not extracted')) AS assert_add_media;
+          'ok', (SELECT 'stop' UNION SELECT 'add media missing or not succeeded')) AS assert_add_media;
 SELECT IF(NOT EXISTS (SELECT 1 FROM rl_add a JOIN {{TARGET}}.media_places mp ON mp.media_id = a.media_id
                       WHERE mp.id NOT IN (SELECT d.mp_id FROM rl_target d WHERE d.action = 'drop')
                         AND NOT EXISTS (SELECT 1 FROM rl_order o WHERE o.media_id = a.media_id)), 'ok',
@@ -369,6 +369,10 @@ UPDATE rl_target t
 JOIN {{TARGET}}.places c ON c.map_provider = t.correct_provider AND c.external_place_id = t.correct_external_id
 SET t.correct_place_id = c.id
 WHERE t.correct_new = 1;
+-- 예전에 지운 장소(gone = 1)를 다시 쓰면 옛 기록을 뺀다. 남겨 두면 장소가 있는데 지웠다고 적힌 채 남는다. 새로 넣은 장소는 mg_fix_backup에 적는다.
+DELETE FROM map_place
+WHERE gone = 1 AND kakao_place_id IN (SELECT IF(t.correct_provider = 'KAKAO', t.correct_external_id, CONCAT('GOOGLE:', t.correct_external_id))
+                                      FROM rl_target t WHERE t.action = 'replace');
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
 SELECT @fix, 'places', c.id, 'insert', JSON_OBJECT('id', c.id, 'map_provider', c.map_provider, 'external_place_id', c.external_place_id)
 FROM {{TARGET}}.places c
@@ -406,6 +410,8 @@ ORDER BY a.media_id, a.ord;
 UPDATE rl_add a JOIN {{TARGET}}.places c ON c.map_provider = a.add_provider AND c.external_place_id = a.add_external_id
 SET a.place_id = c.id
 WHERE a.place_new = 1;
+DELETE FROM map_place
+WHERE gone = 1 AND kakao_place_id IN (SELECT IF(a.add_provider = 'KAKAO', a.add_external_id, CONCAT('GOOGLE:', a.add_external_id)) FROM rl_add a);
 INSERT INTO mg_fix_backup (fix, table_name, row_id, action, payload)
 SELECT @fix, 'places', c.id, 'insert', JSON_OBJECT('id', c.id, 'map_provider', c.map_provider, 'external_place_id', c.external_place_id)
 FROM {{TARGET}}.places c

@@ -123,15 +123,17 @@ SELECT IF(NOT EXISTS (SELECT 1 FROM sl_place
                                  OR (map_provider = 'GOOGLE' AND place_key = CONCAT('GOOGLE:', external_place_id)))
                          OR (expected_place_id IS NOT NULL AND NOT (place_id <=> expected_place_id))), 'ok',
           (SELECT 'stop' UNION SELECT 'place key, provider or expected place is wrong')) AS assert_place_keys;
--- 예전에 우리가 지운 장소(gone = 1)를 새 게시물이 쓰면 다시 넣는다. 지웠다고 적었는데 운영에 있으면 기록이 어긋난 것이라 멈춘다.
-SELECT IF(NOT EXISTS (SELECT 1 FROM sl_place p JOIN map_place mm ON mm.kakao_place_id = p.place_key AND mm.gone = 1
-                      WHERE p.place_new = 0), 'ok',
-          (SELECT 'stop' UNION SELECT 'map_place row is gone but place exists')) AS assert_map_place;
 
 -- 미리 보기: 게시물, 장소, 회원 공유와 보관이 얼마나 바뀌는지
 SELECT COUNT(*) AS reels, SUM(existed = 0) AS new_media, SUM(existed = 1) AS existing_media, SUM(share_new) AS shares_to_add,
        SUM(@member IS NOT NULL AND share_new = 0) AS already_shared
 FROM sl_reel;
+-- 운영에 있는 장소인데 이름이나 도로명이 seed와 다른 곳. 값은 바꾸지 않으니, 가게가 바뀌었는지 보고 make_place_refresh.py로 고칠지 정한다.
+SELECT DISTINCT c.id AS place_id, p.place_key, c.name AS name_now, p.name AS name_seed, c.road_address AS road_now, p.road_address AS road_seed
+FROM sl_place p JOIN sl_reel r ON r.ord = p.reel_ord JOIN {{TARGET}}.places c ON c.id = p.place_id
+WHERE r.existed = 0 AND p.place_new = 0
+  AND (p.name <> c.name OR (p.road_address IS NOT NULL AND c.road_address IS NOT NULL AND p.road_address <> c.road_address))
+ORDER BY c.id;
 SELECT COUNT(DISTINCT CASE WHEN r.existed = 0 AND p.place_new = 1 THEN p.place_key END) AS places_to_insert,
        COUNT(DISTINCT CASE WHEN r.existed = 0 AND p.place_new = 0 THEN p.place_id END) AS existing_places_for_new_media,
        SUM(r.existed = 1) AS seed_rows_ignored_for_existing_media
@@ -196,9 +198,10 @@ UPDATE sl_place p
 JOIN {{TARGET}}.places c ON c.map_provider = p.map_provider AND c.external_place_id = p.external_place_id
 SET p.place_id = c.id
 WHERE p.place_new = 1;
--- 예전에 지운 장소를 다시 넣었으면 옛 기록을 빼고 이번 batch로 적는다(되돌리기가 이번 batch에서 지운다).
+-- 예전에 지운 장소(gone = 1)를 다시 쓰면 옛 기록을 빼고 이번 batch로 적는다. 앱이 그사이 다시 만든 장소면 inserted가 0이라 되돌릴 때
+-- 지우지 않는다.
 DELETE mm FROM map_place mm
-JOIN sl_place p ON p.place_key = mm.kakao_place_id AND p.place_new = 1
+JOIN sl_place p ON p.place_key = mm.kakao_place_id
 JOIN sl_reel r ON r.ord = p.reel_ord AND r.existed = 0
 WHERE mm.gone = 1;
 INSERT INTO map_place (kakao_place_id, place_id, inserted, batch_id, snap)

@@ -295,6 +295,9 @@ def main():
     per_part = -(-len(lines) // count)
     chunks = [lines[i:i + per_part] for i in range(0, len(lines), per_part)]
     parts = [f"cat {'>' if n == 0 else '>>'} {rnd.bundle}.b64 <<'EOF'\n" + "\n".join(chunk) + "\nEOF" for n, chunk in enumerate(chunks)]
+    photos = place_photo_keys(fixes)
+    photo_note = (f"새 카카오 장소 사진 {len(photos)}장은 노트북에서 python3 batch/make_place_photos.py --round {rnd.name} --upload 로 먼저 올립니다. "
+                  "Claude Code에게 사진 올리기가 끝났는지 확인한 뒤 돌립니다. " if photos else "")
     items, b64_sha = msb.steps(rnd.bundle, fixes, "\n".join(lines) + "\n", parts)
 
     # 작업자의 Session Manager 창이 이미 ec2-user 로 열려 있다고 보고 처음 두 단계는 뺀다(첫 단계 설명에 다시 여는 법을 적는다).
@@ -308,11 +311,11 @@ def main():
             out.append((title, desc + " 이어서 붙일 장소가 운영에 있는지와 회원 보관 수 변화를 읽기만 하는 영향 조회를 돌립니다.",
                         "bash run.sh check && bash impact.sh", "화면 출력을 Claude Code 창에 그대로 보내 주세요. 숫자를 맞춰 본 뒤 다음 단계를 말씀드립니다."))
         elif cmd == "bash run.sh dump" and cover:
-            out.append(("표지 올리기와 덤프 남기기", f"표지 WebP {len(cover['files'])}장을 S3에 올리고(이미 있는 키면 하나도 올리지 않고 멈추며, 올린 뒤 키와 크기를 다시 읽음) 이어서 " + desc,
+            out.append(("표지 올리기와 덤프 남기기", photo_note + f"표지 WebP {len(cover['files'])}장을 S3에 올리고(이미 있는 키면 하나도 올리지 않고 멈추며, 올린 뒤 키와 크기를 다시 읽음) 이어서 " + desc,
                         " && ".join(f"bash {u}" for u in uploads) + " && bash run.sh dump",
                         "Claude Code가 확인 출력을 맞춰 본 뒤 말씀드리면 돌립니다. 「올리기 끝」과 Dump completed 두 줄을 봅니다."))
         elif cmd == "bash run.sh dump":
-            out.append((title, desc, cmd, "Claude Code가 확인 출력을 맞춰 본 뒤 말씀드리면 돌립니다. Dump completed 두 줄을 봅니다."))
+            out.append((title, photo_note + desc, cmd, "Claude Code가 확인 출력을 맞춰 본 뒤 말씀드리면 돌립니다. Dump completed 두 줄을 봅니다."))
         elif cmd == "bash run.sh apply":
             out.append((title, desc + " 다 넣으면 이어서 실패 수, 새 batch와 새 장소, 고치기 백업 수를 읽기만 하는 확인 조회를 돌립니다(회원 번호와 캡션은 찍지 않음).",
                         "bash run.sh apply && bash after.sh", "화면 출력을 Claude Code 창에 그대로 보내 주세요. 맨 끝의 after_json 한 줄로 기록을 만듭니다."))
@@ -334,7 +337,6 @@ def main():
               "applyAsserts": {f: count_asserts(os.path.join(BATCH_DIR, f, "batch.sql")) for f in fixes},
               "failedAfter": len(rl.rds_failed_ids()), "checkedUntil": rl.checked_until(), "lastBatchIdBefore": state["lastBatchId"],
               "media": d["media"], "relinkMedia": d["rel_media"], "reportMedia": report_media}
-    photos = place_photo_keys(fixes)
     expect["placePhotos"] = len(photos)
     expect["checkAssertsTotal"] = sum(expect["checkAsserts"].values())
     rl.dump_private_json(os.path.join(out_dir, "expect.json"), expect)

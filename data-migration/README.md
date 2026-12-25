@@ -117,7 +117,21 @@ python3 run_sql.py --env prod --cnf <접속 파일> --set kind=delta --set final
 - `30_verify.sql`은 2.0.0 사용자가 지우거나 바꾼 행(대응 표의 gone, 해시가 다른 행)을 기대값에서 빼고 따로 센다.
 - `20_apply.sql`은 보충 실행으로 장소가 더해진 게시물 가운데 data migration이 넣은 행만 있는 게시물의 장소 행을 다시 넣어 시드 순서를 맞추고, 장소 별칭으로 쓰지 않게 된 장소를 가리키는 행이 없으면 지운다.
 
-### 시드 게시물만 먼저 넣기(2026-10-19)
+### 새 시드 회차 넣기(2026-12-26부터 쓰는 순서)
+
+2026-11-19부터 새 시드 게시물은 `batch/make_seed_load.py`와 `sql/29_load_seed.sql`로 넣는다. 아래 두 절(「시드 게시물만 먼저 넣기」, 「출시 뒤 시드 반영」)의 보충 실행(`export_data.py`, `20_apply.sql`)은 기록으로만 둔다. 보충 실행은 Google 장소와 영업시간과 메뉴를 읽지 않는다.
+
+1. `round_lock.py show`로 진행 중인 정기 회차가 없는지 본다. 있으면 끝날 때까지 기다린다.
+2. `make_place_photos.py --seed <seed_data.json>`으로 카카오 대표 사진을, `prepare_thumbnails.py --only seed`로 표지를 준비한다. 표지 원본은 seed-data가 지우기 전에 줄여 둔다.
+3. Google 장소가 있으면 `fetch_google_places.py --file <seed_data.json> --out <파일>`로 값을 받는다. 1분에 45번 아래로 부르므로 1,000곳에 25분쯤 걸린다.
+4. `make_seed_load.py --seed <seed_data.json> --round <회차> --google <파일> --thumbs-prepared --name <회차>`로 SQL을 만들고, 운영에서 `preflight.sql`로 확인과 미리 보기를 돌린다(운영은 읽기만 한다). 실패했거나 추출 중인 게시물이 섞이면 멈추므로 그 글은 정기 회차로 넘긴다. 이름이나 도로명이 다른 기존 장소 목록도 본다.
+5. 회원 정보가 없는 표를 로컬 MySQL에 복제해 넣기와 되돌리기를 해 보고, 숫자를 정콩에게 보여 넣으라는 답을 받는다.
+6. 덤프 둘을 뜨고, `upload_thumbnails.py --only instagram --apply`와 `make_place_photos.py --seed <파일> --upload`로 사진을 올린 뒤 `batch.sql`을 넣는다.
+7. 회원 행(공유, 보관, 보관 연결)이 그대로인지와 새 장소의 `thumbnail_source`별 수를 보고, `round_state.json`의 `lastBatchId`, 이 파일, 노션 batch 표에 적은 뒤 덤프를 지운다.
+
+되돌리기는 `make_batch.py --rollback <번호>`이고, 늦은 batch부터 하나씩 되돌린다. 뒤에 넣은 batch가 남아 있으면 SQL이 멈춘다.
+
+### 시드 게시물만 먼저 넣기(2026-10-19, 기록)
 
 출시 날 보충 실행을 기다리지 않고 새 시드 회차만 운영에 넣을 때 쓴다. Supabase를 다시 읽으면 그동안 쌓인 실사용자 공유도 함께 들어가므로, 마지막으로 운영에 넣은 내보내기의 Supabase 행을 그대로 쓰고 시드 파일과 S3 키 목록만 새로 읽는다(`--supabase-from`). 시드 계정이 그 내보내기 때와 같아야 한다.
 
@@ -140,7 +154,7 @@ python3 run_sql.py --env prod --cnf <접속 파일> sql/30_verify.sql
 - 2026-10-19 04:53 UTC 운영 batch 5로 같은 게시물을 넣었다. 리허설과 같은 행 수였고 검증 33개를 통과했다.
 - 출시 뒤(Supabase를 더 읽지 않음)에는 마지막 내보내기(20261019T070246Z)를 `--supabase-from`으로 주고 `final=1`로 넣는다. 2026-10-19 batch 7로 실패 게시물 3개를 seed-data 결과로 바꿀 때 이렇게 했다.
 
-### 출시 뒤 시드 반영(2026-10-19 정콩 지시)
+### 출시 뒤 시드 반영(2026-10-19 정콩 지시, 기록)
 
 2.0.0 출시 날 1.1.x를 막고 마지막 내보내기(20261019T070246Z)를 끝냈으므로 이제 Supabase는 읽지도 쓰지도 않는다. 시드가 바뀌면 seed-data와 data-migration 두 세션만 주고받아 RDS와 S3를 맞춘다.
 
@@ -535,6 +549,14 @@ python3 run_sql.py --env prod --cnf <접속 파일> sql/30_verify.sql           
 - 2026-12-26 예전 회차 장소 사진 교체(정콩 지시, ssh, fix place_photo_20261226_2): 11월 1일 뒤 정기 회차(batch와 relink)의 카카오 장소 1,615곳과 전시회 시드(batch 43~45) 74곳도 게시물 표지로 들어가 있어서 카카오 대표 사진으로 바꿨다.
   - 1,689곳 가운데 1,657곳을 20:07 UTC에 바꿨다. 32곳은 표지로 남았다(대표 사진 없음 27, 카카오맵 장소 페이지 없음 4, 사진이 5MB보다 큼 1).
   - 카카오 장소의 사진은 카카오 대표 사진 22,968곳, 게시물 표지 270곳이 되었고, Google 장소 2,770곳은 모두 게시물 표지다. 로컬 복제본에서 넣기와 되돌리기를 먼저 확인했고, 덤프 둘은 확인 뒤 지웠다.
+- 2026-12-26 앱과 다르게 넣던 규칙 고치기(seed-data가 be-release d00f2dc와 견준 결과, 운영 값은 바꾸지 않음):
+  - 캡션: 앱 화면은 첫 따옴표 앞을 머리말로 보고 버린다. 본문만 넣으면 본문에 따옴표가 있는 글의 앞부분이 잘려서, `make_batch.py`의 `app_caption`이 「계정 on Instagram: "본문"」으로 감싼다. `make_seed_load.py`와 `make_meta_fix.py`도 같은 함수를 쓴다.
+  - 빈 캡션: `26_fill_batch.sql`이 캡션과 작성자가 빈 실패 게시물을 살릴 때 seed 값으로 채운다. 표지는 S3에 먼저 올려야 해서 `make_cover_fix.py`가 맡는다.
+  - 제보: 새 제보가 온 성공 게시물은 시드(SEEDED)여도 연결 감사 목록에 넣고, `72_relink_places.sql`이 시드 게시물에도 빠진 칸을 붙인다. 장소를 모두 빼는 것은 여전히 멈춘다.
+  - 지운 장소: 예전에 지운 장소(map_place의 gone)를 다시 쓰면 26, 29, 72가 모두 옛 기록을 빼고 이어 간다.
+  - 이름이 바뀐 장소: `29_load_seed.sql` 미리 보기가 이름이나 도로명이 seed와 다른 기존 장소를 목록으로 보여 준다.
+  - Google Places API: `fetch_google_places.py`가 1분에 45번 아래로 부르고, 429가 나오면 65초 쉬고 다시 부른다.
+  - 로컬 임시 DB에 12-25 회차와 reco2-1225 자료를 넣어 확인했고, 제보 목록은 운영을 읽기만 해서 시드 게시물이 나오는 것을 봤다.
 - `40_rollback.sql`은 `25_convert_failed.sql`이 바꾼 행과 이 실행이 넣은 보관과 연결을 되돌린다. `20_apply.sql`이 같은 실행에서 바꾼 C 묶음 게시물과 공유의 상태, 게시물의 장소는 되돌리지 않으므로 실행 전 덤프로 돌린다(batch 7, 8과 같다).
 
 ## 2026-10-17 결정 7 사진 보충

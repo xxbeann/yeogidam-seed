@@ -20,6 +20,7 @@ import csv
 import os
 
 import make_cover_fix as mcf
+from make_batch import app_caption
 import roundlib as rl
 
 LOGIN = "Instagram을 다시 방문"
@@ -70,7 +71,7 @@ def pick(rnd, skip):
         if needs_cover and not (src and os.path.exists(src)):
             problems.append(f"{mid} {t['shortcode']}: 표지가 없는 게시물인데 cover_file 이 없습니다({src})")
             continue
-        items.append({"media_id": mid, "shortcode": t["shortcode"], "caption": caption, "author": author,
+        items.append({"media_id": mid, "shortcode": t["shortcode"], "caption": app_caption(author, caption), "author": author,
                       "cover": needs_cover, "src": src if needs_cover else None})
     if problems:
         raise SystemExit("멈춤:\n  " + "\n  ".join(problems) + "\n받지 못한 게시물은 --skip 으로 빼고 다시 돌립니다.")
