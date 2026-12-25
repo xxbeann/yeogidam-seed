@@ -1,4 +1,4 @@
-# 확인을 권하는 곳 15개(_reco2 / reco2-1225)
+# 확인을 권하는 곳 14개(_reco2 / reco2-1225)
 
 감사 두 번과 마지막 확인을 통과했지만 글과 카카오가 어긋나거나 단서가 약한 연결이다. 바꾸려면 `data/final_overrides.json` 을 고친 뒤 `reco_adjudicate.py` 와 `reco_build.py 2026-12-26` 을 다시 돌린다.
 
@@ -16,7 +16,6 @@
 | [홍콩반점](https://www.instagram.com/p/DhMMaXYSEJs/) | 안양시 범계 | [홍콩반점0410 범계역점](https://place.map.kakao.com/19637406) | 경기 안양시 동안구 평촌대로223번길 49 | 지점 이름이 없고 안양 위치 태그와 #범계맛집만 있다. 범계에는 범계역점 하나다. |
 | [아메리칸핫도그](https://www.instagram.com/p/Dg9Q7zvhGxc/) | 광주 동구 지산동 502-9 | [아메리칸핫도그](https://place.map.kakao.com/21363083) | 전남광주통합특별시 동구 필문대로273번길 32 | 글에 가게 이름이 없다. 네이버가 글의 주소에 핫도그 가게를 적고 있고 카카오는 바로 옆 번지다. |
 | [평창 육십마지기](https://www.instagram.com/p/DhISv9lIMkH/) | 강원 평창군 산너미길 210 | [산너미목장](https://place.map.kakao.com/685003651) | 강원특별자치도 평창군 미탄면 산너미길 225-10 | 글의 전망 언덕이 산너미목장 안에 있어 목장으로 붙였다. |
-| [홈플러스 시화점](https://www.instagram.com/p/Dg87x7ozAuI/) | 경기 시흥시 희망공원로 269 | [홈플러스 메가푸드마켓 시화점](https://place.map.kakao.com/8163344) | 경기 시흥시 희망공원로 269 | 12월 18일부터 한 달 정리세일을 하고 문을 닫는다는 글이다. 곧 없어질 핀이라 뺄지 정한다. |
 | [현대백화점 목동점 팝업](https://www.instagram.com/p/Dg2cE3Pxe6U/) | 서울 양천구 | [현대백화점 목동점](https://place.map.kakao.com/26825477) | 서울 양천구 목동동로 257 | 팝업이 끝나는 날이 글에 없다. |
 | [롯데백화점 동탄점 팝업](https://www.instagram.com/p/DhSQ9BPy8S2/) | 경기 화성시 | [롯데백화점 동탄점](https://place.map.kakao.com/1323091167) | 경기 화성시 동탄구 동탄역로 160 | 팝업이 끝나는 날이 글에 없다. |
 
