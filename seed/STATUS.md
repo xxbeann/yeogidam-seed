@@ -1,4 +1,4 @@
-# 시드 현황 (2026-12-25 기준, scripts/status.py 가 생성)
+# 시드 현황 (2026-12-26 기준, scripts/status.py 가 생성)
 
 zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든다. 숫자는 로컬 산출물(accounts.csv, rounds/*/seed_data.json) 기준이며 운영 DB 검증은 RUNBOOK 의 SQL 로 한다.
 

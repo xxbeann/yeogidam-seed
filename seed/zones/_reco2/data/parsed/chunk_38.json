@@ -1,0 +1,595 @@
+[
+ {
+  "code": "DhJrYe0yt4N",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "연말정산 정보 글"
+ },
+ {
+  "code": "DhIUU-gyJxi",
+  "relevant": true,
+  "need_media": true,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhHuWJpuWCI",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "체인 케이크 할인 글, 지점 없음"
+ },
+ {
+  "code": "DhHb50ayL3G",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "할인 정보 글, 장소 단서 없음"
+ },
+ {
+  "code": "DhHKS7TsKZU",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhG8OBNS6ud",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "지진 뉴스"
+ },
+ {
+  "code": "DhG3_H5SrY3",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "서비스 연기 뉴스"
+ },
+ {
+  "code": "DhFu-FZlnva",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "마트 편의점 가격 비교 글"
+ },
+ {
+  "code": "DhFZO29OB9U",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "산행 자제를 알리는 기상 뉴스"
+ },
+ {
+  "code": "DhFD-rJuUqI",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "체인 할인 글, 지점 없음"
+ },
+ {
+  "code": "DhE1xLuuNpE",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "여행 시기 정보 글, 소개한 장소 없음"
+ },
+ {
+  "code": "DhEiqeAufU9",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "날씨 뉴스"
+ },
+ {
+  "code": "DhEUWelyF0N",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "유류할증료 정보 글"
+ },
+ {
+  "code": "DhDbhNvy78T",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "생활 습관 글"
+ },
+ {
+  "code": "DhC_BntOyYk",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "명동성당",
+    "search_name": "명동성당",
+    "address_raw": null,
+    "hint": "중구 명동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhC0GdeOvn0",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "사이버 장애 뉴스"
+ },
+ {
+  "code": "DhCiRWhOM8L",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "라멘 브랜드 화제 글, 장소 소개 아님"
+ },
+ {
+  "code": "DhCKcBQuiJy",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "체인 카드 할인 글, 지점 없음"
+ },
+ {
+  "code": "DhBtVcGyYB_",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "자동차 수리비 뉴스"
+ },
+ {
+  "code": "DhAsrhnMeao",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "문화 차이 글"
+ },
+ {
+  "code": "DhAcYZLytAh",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "방송 행사 소식"
+ },
+ {
+  "code": "DhAAFxDJjRW",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg_pgC8OkYo",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "체인 굿즈 판매 글, 지점 없음"
+ },
+ {
+  "code": "Dg_MdSoMHcT",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "방송 프로그램 화제 글"
+ },
+ {
+  "code": "Dg-KxMjSTMy",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "운세 글"
+ },
+ {
+  "code": "Dg9y8nFS8Qd",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "체인 무료 토핑 행사, 지점 없음"
+ },
+ {
+  "code": "Dg9ixZVuP9s",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "구인 관련 글"
+ },
+ {
+  "code": "Dg9WZtmFsj8",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "크랩야시장 시흥 거북섬",
+    "search_name": "크랩야시장 시흥 거북섬",
+    "address_raw": null,
+    "hint": "시흥시 거북섬",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg9HTdYO6gW",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg859G4Opl3",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg8s8Q0ud9s",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg7RA8Bu6oQ",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [
+   {
+    "name_as_written": "월미도",
+    "search_name": "월미도",
+    "address_raw": null,
+    "hint": "인천 월미도",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg67w65uKPf",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "서울 올림픽공원 올림픽홀",
+    "search_name": "올림픽홀",
+    "address_raw": null,
+    "hint": "서울 올림픽공원",
+    "phone": null,
+    "order": 0,
+    "from": "image",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg6gFghuMYt",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg6QNOts3o-",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "편의점 먹거리 상품 글"
+ },
+ {
+  "code": "Dg59zOpu1eO",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "1100고지",
+    "search_name": "1100고지",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg4_87nuq7G",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "편의점 굿즈 글, 지점 없음"
+ },
+ {
+  "code": "Dg4qkIvuFzZ",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "브랜드 영업종료 소식"
+ },
+ {
+  "code": "Dg4b3bVO4mJ",
+  "relevant": true,
+  "need_media": true,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1O4cwFvZl",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "함백산",
+    "search_name": "함백산",
+    "address_raw": null,
+    "hint": "정선군",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1B_2eypRn",
+  "relevant": true,
+  "need_media": true,
+  "overseas": true,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhXZtjCRrte",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "실시간 거리 혼잡 소식"
+ },
+ {
+  "code": "DhSZH5AKG5X",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "집회와 교통 통제 뉴스"
+ },
+ {
+  "code": "DhSDToIqC1F",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "용가회전훠궈 현대유플렉스 신촌점",
+    "search_name": "용가회전훠궈 현대유플렉스 신촌점",
+    "address_raw": "서울 서대문구 연세로 13 현대백화점 유플렉스 9층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhK24WGxmel",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "오꼬로",
+    "search_name": "오꼬로",
+    "address_raw": "서울 마포구 독막로3길 46 지1층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhHwBI0RANf",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "한접시",
+    "search_name": "한접시",
+    "address_raw": "서울 마포구 독막로 53 1층 102호",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhFLiYdRJP2",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "동백가옥 합정점",
+    "search_name": "동백가옥 합정점",
+    "address_raw": "서울 마포구 양화로6길 38 1층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhCmcngibi5",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "서담헌 홍대본점",
+    "search_name": "서담헌 홍대본점",
+    "address_raw": "서울 마포구 연희로1길 40-3 1층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg47VxKy9Re",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "아콘스톨",
+    "search_name": "아콘스톨",
+    "address_raw": "서울 서대문구 신촌역로 17 1층 110호",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1tvtdRe1n",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "유메오뎅 연남점",
+    "search_name": "유메오뎅 연남점",
+    "address_raw": "서울 마포구 동교로 262 1층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ }
+]

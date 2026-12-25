@@ -1,0 +1,648 @@
+[
+ {
+  "chunk": "00",
+  "code": "DhSJKKuAG3b",
+  "verdict": "minor",
+  "problem": "캡션 상호는 「유메오뎅 인천부평」인데 search_name 에 캡션에 없는 「점」을 붙여 「유메오뎅 인천부평점」으로 적었다. 이름과 주소는 맞아 카카오 확정에는 지장이 없다.",
+  "fix": "order 0 의 search_name 을 「유메오뎅 인천부평」으로 고친다."
+ },
+ {
+  "chunk": "00",
+  "code": "DhIAQs4xdbe",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "01",
+  "code": "Dg448taRPOz",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "01",
+  "code": "DhM6Zd8xJmg",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "02",
+  "code": "DhClEpsS0-d",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "02",
+  "code": "DhF5fLDh5hK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "03",
+  "code": "DhKVp6JnJlM",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "03",
+  "code": "DhMrkqfCIUZ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "04",
+  "code": "Dg4u3U5jBxi",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "04",
+  "code": "Dg86FcjJQiy",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "05",
+  "code": "DhFmHtHhv6e",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "05",
+  "code": "Dg1E1RXDMJQ",
+  "verdict": "major",
+  "problem": "캡션의 12곳(1일차 6곳, 2일차 6곳) 가운데 마지막 칸 「규카츠 모토무라」를 빠뜨렸다. expected 는 12인데 places 는 11개이다. 체인이지만 slide_03 이 「화로에 직접 구워 먹는 시부야 규카츠」와 「스크램블 스퀘어에서 도보 4분」으로 시부야 매장임을 알려 준다(시부야에 매장이 둘 이상이면 확정 때 스크램블 스퀘어에서 도보 4분인 곳을 고른다).",
+  "fix": {
+   "relevant": true,
+   "need_media": false,
+   "overseas": true,
+   "expected": 12,
+   "places": [
+    {
+     "name_as_written": "센소지",
+     "search_name": "센소지",
+     "address_raw": null,
+     "hint": "일본 도쿄",
+     "phone": null,
+     "order": 0,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "나카미세도리",
+     "search_name": "나카미세도리",
+     "address_raw": null,
+     "hint": "일본 도쿄",
+     "phone": null,
+     "order": 1,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "라멘 요로이야",
+     "search_name": "라멘 요로이야",
+     "address_raw": null,
+     "hint": "일본 도쿄",
+     "phone": null,
+     "order": 2,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "우에노 공원",
+     "search_name": "우에노 공원",
+     "address_raw": null,
+     "hint": "일본 도쿄",
+     "phone": null,
+     "order": 3,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "아메요코",
+     "search_name": "아메요코",
+     "address_raw": null,
+     "hint": "일본 도쿄",
+     "phone": null,
+     "order": 4,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "이센 본점",
+     "search_name": "이센 본점",
+     "address_raw": null,
+     "hint": "일본 도쿄",
+     "phone": null,
+     "order": 5,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "메이지 신궁",
+     "search_name": "메이지 신궁",
+     "address_raw": null,
+     "hint": "일본 도쿄",
+     "phone": null,
+     "order": 6,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "마이센 본점",
+     "search_name": "마이센 본점",
+     "address_raw": null,
+     "hint": "일본 도쿄",
+     "phone": null,
+     "order": 7,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "오모테산도 힐즈",
+     "search_name": "오모테산도 힐즈",
+     "address_raw": null,
+     "hint": "일본 도쿄",
+     "phone": null,
+     "order": 8,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "다케시타도리",
+     "search_name": "다케시타도리",
+     "address_raw": null,
+     "hint": "일본 도쿄",
+     "phone": null,
+     "order": 9,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "스크램블 스퀘어",
+     "search_name": "시부야 스크램블 스퀘어",
+     "address_raw": null,
+     "hint": "일본 도쿄",
+     "phone": null,
+     "order": 10,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "규카츠 모토무라",
+     "search_name": "규카츠 모토무라 시부야",
+     "address_raw": null,
+     "hint": "일본 도쿄 시부야",
+     "phone": null,
+     "order": 11,
+     "from": "caption",
+     "confidence": "high"
+    }
+   ],
+   "skip_reason": null
+  }
+ },
+ {
+  "chunk": "06",
+  "code": "DhCl3mOxamH",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "06",
+  "code": "Dg7JwRgFM_v",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "07",
+  "code": "DhKkuSVIkAC",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "07",
+  "code": "Dg_4YVlocOn",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "08",
+  "code": "DhR7hYwu00H",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "08",
+  "code": "Dg1vuKnOPfT",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "09",
+  "code": "DhCGMGrIm6y",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "09",
+  "code": "Dg4gcRUkqvk",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "10",
+  "code": "DhXtuiuTM7F",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "10",
+  "code": "DhUVjOWSsdo",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "11",
+  "code": "Dg6QWzjoxs_",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "11",
+  "code": "DhB6iabSMUt",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "12",
+  "code": "DhO9a7BTuxW",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "12",
+  "code": "DhKL2zAzRMK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "13",
+  "code": "DhUdyIgAawz",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "13",
+  "code": "DhPDUxCJP3A",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "14",
+  "code": "Dg82RM9iB97",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "14",
+  "code": "Dg9-ot9E_9Q",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "15",
+  "code": "DhOzlcUCQDV",
+  "verdict": "major",
+  "problem": "충청도 겨울축제 목록에서 이름에 장소가 든 축제 셋만 장소 이름(알프스마을, 지중해마을, 남당항)으로 바꿔 뽑고, 아직 끝나지 않은 축제 여섯(대천겨울바다사랑축제, 제천 빨간오뎅축제와 겨울왕국 페스티벌, 겨울공주 군밤축제, 단양 겨울놀이축제, 영동 곶감축제)을 빠뜨렸다. 행사 이름이 적힌 칸은 카카오의 같은 행사로, 없으면 열리는 곳 본체로 붙이는 기준(AUDIT 6번)이고, 1차 시드의 축제 목록 글(Dgv7K32kxhB)도 축제마다 칸을 두었다. 12/24와 12/25에 끝나는 메리한빛크리스마스와 천안 세계크리스마스축제, 도시 이름만 있는 해넘이와 해돋이 칸은 빼는 것이 맞다. 받은 사진이 표지 한 장뿐이라 열리는 곳은 확인하지 못했다.",
+  "fix": {
+   "relevant": true,
+   "need_media": false,
+   "overseas": false,
+   "expected": 9,
+   "places": [
+    {
+     "name_as_written": "알프스마을 얼음분수축제",
+     "search_name": "알프스마을 얼음분수축제",
+     "address_raw": null,
+     "hint": "청양군",
+     "phone": null,
+     "order": 0,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "대천겨울바다사랑축제",
+     "search_name": "대천겨울바다사랑축제",
+     "address_raw": null,
+     "hint": "보령시",
+     "phone": null,
+     "order": 1,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "빨간오뎅축제",
+     "search_name": "제천 빨간오뎅축제",
+     "address_raw": null,
+     "hint": "제천시",
+     "phone": null,
+     "order": 2,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "겨울왕국 페스티벌 시즌2",
+     "search_name": "제천 겨울왕국 페스티벌",
+     "address_raw": null,
+     "hint": "제천시",
+     "phone": null,
+     "order": 3,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "남당항 새조개축제",
+     "search_name": "남당항 새조개축제",
+     "address_raw": null,
+     "hint": "홍성군",
+     "phone": null,
+     "order": 4,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "겨울공주 군밤축제",
+     "search_name": "겨울공주 군밤축제",
+     "address_raw": null,
+     "hint": "공주시",
+     "phone": null,
+     "order": 5,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "지중해마을 크리스마스 축제",
+     "search_name": "지중해마을 크리스마스 축제",
+     "address_raw": null,
+     "hint": "아산시",
+     "phone": null,
+     "order": 6,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "겨울놀이축제",
+     "search_name": "단양 겨울놀이축제",
+     "address_raw": null,
+     "hint": "단양군",
+     "phone": null,
+     "order": 7,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "곶감축제",
+     "search_name": "영동 곶감축제",
+     "address_raw": null,
+     "hint": "영동군",
+     "phone": null,
+     "order": 8,
+     "from": "caption",
+     "confidence": "high"
+    }
+   ],
+   "skip_reason": null
+  }
+ },
+ {
+  "chunk": "15",
+  "code": "DhMRB9HSXDO",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "16",
+  "code": "DhFQf9lys7z",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "16",
+  "code": "DhH7DCXS8Du",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "17",
+  "code": "Dg3z-34K4QQ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "17",
+  "code": "DhW8I_8qIPa",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "18",
+  "code": "DhNBjsJkj39",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "18",
+  "code": "DhRJAQ4sD6x",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "19",
+  "code": "DhO2Y2RBHWv",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "19",
+  "code": "DhUwwj6Bf-M",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "20",
+  "code": "DhXOhHYvAGG",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "20",
+  "code": "Dg10b35ycae",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "21",
+  "code": "DhSM8OJPu1a",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "21",
+  "code": "DhE5ZVgAI_M",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "22",
+  "code": "DhUgm-0k682",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "22",
+  "code": "Dg9buQLk4cF",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "23",
+  "code": "DhSbxV8SSE2",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "23",
+  "code": "DhNpgHWS7lr",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "24",
+  "code": "DhRwgePzSHC",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "24",
+  "code": "DhXTHD8zWbK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "25",
+  "code": "DhM47xqTaZR",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "25",
+  "code": "DhO-YbxSIUG",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "26",
+  "code": "DhUOcOXBRpV",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "26",
+  "code": "DhM_rl7S6w4",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "27",
+  "code": "DhHzzsVhbMU",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "27",
+  "code": "DhMjD9vhbCZ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "28",
+  "code": "DhNL5KOq7R8",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "28",
+  "code": "DhSJjCUPoI5",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "29",
+  "code": "Dg7Y2fkoC6Z",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "29",
+  "code": "Dg4kHQaO05D",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ }
+]

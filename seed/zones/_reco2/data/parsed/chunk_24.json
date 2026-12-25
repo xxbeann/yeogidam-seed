@@ -1,0 +1,1845 @@
+[
+ {
+  "code": "DhG8mVxO2rd",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "TEA라미수",
+    "search_name": "TEA라미수",
+    "address_raw": "서울 영등포구 여의도동 22 (지하1층 마트앞)",
+    "hint": "더현대서울",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhEXx1LuR8W",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [
+   {
+    "name_as_written": "정동문화사",
+    "search_name": "정동문화사",
+    "address_raw": null,
+    "hint": "대전",
+    "phone": null,
+    "order": 0,
+    "from": "video",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "손수 베이커리",
+    "search_name": "손수베이커리",
+    "address_raw": null,
+    "hint": "대전",
+    "phone": null,
+    "order": 1,
+    "from": "video",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "Cold Butter BakeShop",
+    "search_name": "콜드버터베이크샵",
+    "address_raw": null,
+    "hint": "대전",
+    "phone": null,
+    "order": 2,
+    "from": "video",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "성심당 본점",
+    "search_name": "성심당 본점",
+    "address_raw": null,
+    "hint": "대전",
+    "phone": null,
+    "order": 3,
+    "from": "video",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "성심당 대전역점",
+    "search_name": "성심당 대전역점",
+    "address_raw": null,
+    "hint": "대전",
+    "phone": null,
+    "order": 4,
+    "from": "video",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhBzBSQuaux",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "생굴무침 온라인 판매 상품 글"
+ },
+ {
+  "code": "Dg_OMEcO_ub",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "아라리향수",
+    "search_name": "아라리향수",
+    "address_raw": "서울 동대문구 신설동 117-12",
+    "hint": "동대문구 신설동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg6EjwkuOv_",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "생굴무침 온라인 판매 상품 글"
+ },
+ {
+  "code": "Dg07Aw5uFgW",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "수연만장:수원고색점",
+    "search_name": "수연만장 수원고색점",
+    "address_raw": "경기 수원시 권선구 서부로 1631",
+    "hint": "수원시 권선구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhXpPjTn0CJ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 8,
+  "places": [
+   {
+    "name_as_written": "무주덕유산리조트 스키장",
+    "search_name": "무주덕유산리조트 스키장",
+    "address_raw": "전북 무주군 설천면 만선로 185",
+    "hint": "무주군 설천면",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "덕유산 관광곤도라",
+    "search_name": "덕유산 관광곤도라",
+    "address_raw": null,
+    "hint": "무주군",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "남원 바래봉 눈썰매장",
+    "search_name": "남원 바래봉 눈썰매장",
+    "address_raw": "전북 남원시 운봉읍 바래봉길 214, 지리산허브밸리",
+    "hint": "남원시 운봉읍",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "임실치즈테마파크",
+    "search_name": "임실치즈테마파크",
+    "address_raw": "전북 임실군 성수면 도인2길 50",
+    "hint": "임실군 성수면",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "화순 금호리조트 아쿠아나·대온천탕",
+    "search_name": "화순 금호리조트 아쿠아나",
+    "address_raw": "전남 화순군 백아면 옥리길 14-21",
+    "hint": "화순군 백아면",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "보성 율포해수녹차센터",
+    "search_name": "율포해수녹차센터",
+    "address_raw": "전남 보성군 회천면 우암길 21",
+    "hint": "보성군 회천면",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "대한다원",
+    "search_name": "대한다원",
+    "address_raw": null,
+    "hint": "보성군",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "담양 죽녹원",
+    "search_name": "죽녹원",
+    "address_raw": "죽녹원로 119",
+    "hint": "담양군",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "메타세쿼이아길",
+    "search_name": "담양 메타세쿼이아길",
+    "address_raw": "메타세쿼이아로 12",
+    "hint": "담양군",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "진안 마이산 탑사",
+    "search_name": "마이산 탑사",
+    "address_raw": "전북 진안군 마령면 마이산남로 367",
+    "hint": "진안군 마령면",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUw4rHqxUN",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "꼰대김부장고기집 쌍촌점",
+    "search_name": "꼰대김부장고기집 쌍촌점",
+    "address_raw": "전남광주 서구 상일로 20",
+    "hint": "서구 쌍촌동",
+    "phone": "0507-1373-9233",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUQ_4ZijFG",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 7,
+  "places": [
+   {
+    "name_as_written": "레드온",
+    "search_name": "레드온",
+    "address_raw": null,
+    "hint": "광주",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "메종드프렛즐",
+    "search_name": "메종드프렛즐",
+    "address_raw": null,
+    "hint": "광주",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "더비",
+    "search_name": "더비",
+    "address_raw": null,
+    "hint": "광주",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "무드165",
+    "search_name": "무드165",
+    "address_raw": null,
+    "hint": "광주",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "쉐어쉐어파이샵",
+    "search_name": "쉐어쉐어파이샵",
+    "address_raw": null,
+    "hint": "광주",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "홉커피",
+    "search_name": "홉커피",
+    "address_raw": null,
+    "hint": "광주",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhT72g2yX94",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "단골가",
+    "search_name": "단골가",
+    "address_raw": "전남광주 서구 내방로 23",
+    "hint": "서구 상무지구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSW3TenzA5",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 6,
+  "places": [
+   {
+    "name_as_written": "퀸즈퀸즈",
+    "search_name": "퀸즈퀸즈",
+    "address_raw": null,
+    "hint": "광주 광산구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "크림집 수완점",
+    "search_name": "크림집 수완점",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "그런느낌",
+    "search_name": "그런느낌",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "부부더상록",
+    "search_name": "부부더상록",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "아따메디저트",
+    "search_name": "아따메디저트",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "윤슬베이커리",
+    "search_name": "윤슬베이커리",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhRWXkjo7Go",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 9,
+  "places": [
+   {
+    "name_as_written": "세컨드원 광주수완점",
+    "search_name": "세컨드원 광주수완점",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "리턴포인트",
+    "search_name": "리턴포인트",
+    "address_raw": null,
+    "hint": "광주",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "컴피코지",
+    "search_name": "컴피코지",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "모티프",
+    "search_name": "모티프",
+    "address_raw": null,
+    "hint": "광주",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "펭귄마을",
+    "search_name": "펭귄마을",
+    "address_raw": null,
+    "hint": "광주",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "국립아시아문화전당",
+    "search_name": "국립아시아문화전당",
+    "address_raw": null,
+    "hint": "광주",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "양림&크리스마스 문화축제",
+    "search_name": "양림 크리스마스 문화축제",
+    "address_raw": null,
+    "hint": "광주 양림동",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "광주실내빙상장",
+    "search_name": "광주실내빙상장",
+    "address_raw": null,
+    "hint": "광주",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "광주패밀리랜드 눈썰매장",
+    "search_name": "광주패밀리랜드 눈썰매장",
+    "address_raw": null,
+    "hint": "광주",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPwkxLH5fT",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 8,
+  "places": [
+   {
+    "name_as_written": "컬러드블록",
+    "search_name": "컬러드블록",
+    "address_raw": null,
+    "hint": "광주 첨단",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "모던로프트",
+    "search_name": "모던로프트",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "애프터나인",
+    "search_name": "애프터나인",
+    "address_raw": null,
+    "hint": "광주 전대",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "어반클래식",
+    "search_name": "어반클래식",
+    "address_raw": null,
+    "hint": "광주 전대",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "캠핑 어나더데이",
+    "search_name": "캠핑 어나더데이",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "온시즌",
+    "search_name": "온시즌",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "오버데어플레이스폴링",
+    "search_name": "오버데어플레이스폴링",
+    "address_raw": null,
+    "hint": "광주 동림동",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "세렌디피아",
+    "search_name": "세렌디피아",
+    "address_raw": null,
+    "hint": "광주 화정동",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhO1cF7Nyn-",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 9,
+  "places": [
+   {
+    "name_as_written": "금모래국밥",
+    "search_name": "금모래국밥",
+    "address_raw": null,
+    "hint": "광주 용봉동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "쪽갈비대장",
+    "search_name": "쪽갈비대장",
+    "address_raw": null,
+    "hint": "광주 용봉동",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "뼈칼집",
+    "search_name": "뼈칼집",
+    "address_raw": null,
+    "hint": "광주 용봉동",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "깐깐한족발",
+    "search_name": "깐깐한족발",
+    "address_raw": null,
+    "hint": "광주 용봉동",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "용봉삼겹",
+    "search_name": "용봉삼겹",
+    "address_raw": null,
+    "hint": "광주 용봉동",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "현덕쭈삼천국",
+    "search_name": "현덕쭈삼천국",
+    "address_raw": null,
+    "hint": "광주 용봉동",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "바다왕아구찜",
+    "search_name": "바다왕아구찜",
+    "address_raw": null,
+    "hint": "광주 용봉동",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "남촌황소곱창",
+    "search_name": "남촌황소곱창",
+    "address_raw": null,
+    "hint": "광주 용봉동",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "아메리칸피자",
+    "search_name": "아메리칸피자",
+    "address_raw": null,
+    "hint": "광주 용봉동",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhMtOvmB-wL",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "담담붕어빵",
+    "search_name": "담담붕어빵",
+    "address_raw": "전남광주 광산구 풍영로200번길 59 106호",
+    "hint": "광산구 장덕동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhJwNW8BpJw",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 10,
+  "places": [
+   {
+    "name_as_written": "동성현제",
+    "search_name": "동성현제",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "동국",
+    "search_name": "동국",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "호르몬치치",
+    "search_name": "호르몬치치",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "마초스테이크",
+    "search_name": "마초스테이크",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "평화숯불쭈꾸미",
+    "search_name": "평화숯불쭈꾸미",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "끝집",
+    "search_name": "끝집",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "카키노키",
+    "search_name": "카키노키",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "하이드파크",
+    "search_name": "하이드파크",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "휘핑디에그",
+    "search_name": "휘핑디에그",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "빵테",
+    "search_name": "빵테",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhFmPUen77h",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 8,
+  "places": [
+   {
+    "name_as_written": "하이드아웃다이닝",
+    "search_name": "하이드아웃다이닝",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "충장로 타마",
+    "search_name": "타마",
+    "address_raw": null,
+    "hint": "광주 충장로",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "쌍촌동 비코앤",
+    "search_name": "비코앤",
+    "address_raw": null,
+    "hint": "광주 쌍촌동",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "테스팅노트",
+    "search_name": "테스팅노트",
+    "address_raw": null,
+    "hint": "광주 화정동",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "테판야끼햄",
+    "search_name": "테판야끼햄",
+    "address_raw": null,
+    "hint": "광주 화정동",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "마리오쉐프",
+    "search_name": "마리오쉐프",
+    "address_raw": null,
+    "hint": "광주 양림동",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "온담",
+    "search_name": "온담",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "우쉬룸",
+    "search_name": "우쉬룸",
+    "address_raw": null,
+    "hint": "광주 동명동",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhE6m7XBQyX",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 10,
+  "places": [
+   {
+    "name_as_written": "기품장어",
+    "search_name": "기품장어",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "오늘바다다",
+    "search_name": "오늘바다다",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "쿠보다이닝",
+    "search_name": "쿠보다이닝",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "북촌가",
+    "search_name": "북촌가",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "율포갯마을",
+    "search_name": "율포갯마을",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "명불허전하하주",
+    "search_name": "명불허전하하주",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "산촌마을식당",
+    "search_name": "산촌마을식당",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "수완화덕생선구이",
+    "search_name": "수완화덕생선구이",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "오두막창",
+    "search_name": "오두막창",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "상무알찜",
+    "search_name": "상무알찜",
+    "address_raw": null,
+    "hint": "광주 상무지구",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhB3Fehh4Ad",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 10,
+  "places": [
+   {
+    "name_as_written": "정담어가",
+    "search_name": "정담어가",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "멘모찌",
+    "search_name": "멘모찌",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "득량집",
+    "search_name": "득량집",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "바다왕아구찜",
+    "search_name": "바다왕아구찜",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "광주1번정육식당",
+    "search_name": "광주1번정육식당",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "석암돌판집",
+    "search_name": "석암돌판집",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "쨍하고회뜰날",
+    "search_name": "쨍하고회뜰날",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "야끼장인",
+    "search_name": "야끼장인",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "로니로티",
+    "search_name": "로니로티",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "줄스시오",
+    "search_name": "줄스시오",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhALwPpH9v5",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 5,
+  "places": [
+   {
+    "name_as_written": "송정미술관",
+    "search_name": "송정미술관",
+    "address_raw": null,
+    "hint": "광주 광산구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "국립아시아문화전당",
+    "search_name": "국립아시아문화전당",
+    "address_raw": null,
+    "hint": "광주 동구",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "광주시립미술관",
+    "search_name": "광주시립미술관",
+    "address_raw": null,
+    "hint": "광주",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "하정웅미술관",
+    "search_name": "하정웅미술관",
+    "address_raw": null,
+    "hint": "광주 농성동",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "이이남 스튜디오",
+    "search_name": "이이남 스튜디오",
+    "address_raw": null,
+    "hint": "광주 남구 양림동",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg_YLVPBZB-",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "끝난 시승행사 플리마켓(2026-12-19~20)"
+ },
+ {
+  "code": "Dg9a2eDBkFQ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "동두천솥뚜껑삼겹살 광주풍암점",
+    "search_name": "동두천솥뚜껑삼겹살 광주풍암점",
+    "address_raw": "전남광주 서구 풍암1로 15 1층",
+    "hint": "서구 풍암동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg7OC60H6Cq",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "기간이 끝났거나 곧 끝나는 전북 축제 일정 모음(장소 이름 없음)"
+ },
+ {
+  "code": "Dg6Q-RnH0YG",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 8,
+  "places": [
+   {
+    "name_as_written": "명불허전하하주",
+    "search_name": "명불허전하하주",
+    "address_raw": "광주 서구 내방로 208-1",
+    "hint": "서구 쌍촌동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "수완닭발통닭",
+    "search_name": "수완닭발통닭",
+    "address_raw": "광주 광산구 수완로74번길 30-3",
+    "hint": "광산구",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "머시기쪽갈비 수완흑석점",
+    "search_name": "머시기쪽갈비 수완흑석점",
+    "address_raw": "광주 광산구 풍영로101번길 9",
+    "hint": "광산구",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "녹돈집",
+    "search_name": "녹돈집",
+    "address_raw": "광주 북구 군왕로 227",
+    "hint": "북구 각화동",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "득량집 수완지구",
+    "search_name": "득량집 수완지구",
+    "address_raw": "광주 광산구 수완로74번길 11-2",
+    "hint": "광산구 수완지구",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "맛담 광주운천역 본점",
+    "search_name": "맛담 광주운천역 본점",
+    "address_raw": "광주 서구 상무대로868번길 18 2층",
+    "hint": "광주 서구",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "모미지",
+    "search_name": "모미지",
+    "address_raw": "광주 서구 풍암2로53번길 4-1",
+    "hint": "서구 풍암동",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "쇼쿠도슌슌",
+    "search_name": "쇼쿠도슌슌",
+    "address_raw": "광주 남구 봉선1로47번길 3-3",
+    "hint": "남구 봉선동",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg3aFeczFps",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "카페 산보",
+    "search_name": "카페 산보",
+    "address_raw": null,
+    "hint": "광주 수완지구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1HnqXhfQ3",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "메가베스트상무약국",
+    "search_name": "메가베스트상무약국",
+    "address_raw": "전남광주 서구 운천로 237",
+    "hint": "서구 상무지구",
+    "phone": "0507-1315-2370",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhXTHD8zWbK",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "중화각",
+    "search_name": "중화각",
+    "address_raw": "경기 부천시 소사구 소사로 237-3",
+    "hint": "부천시 소사구 소사본동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUu-0AzzSV",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "덕구오리농장",
+    "search_name": "덕구오리농장",
+    "address_raw": "경기 광명시 철산로30번길 14 1층 101호",
+    "hint": "광명시 철산동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSKlsFzD6k",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "한입온",
+    "search_name": "한입온",
+    "address_raw": "경기 부천시 소사구 경인옛로 37 힐스테이트 소사역 상가 3층 302호",
+    "hint": "부천시 소사구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPja6OT7n9",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "글로리칼국수 물왕저수지점",
+    "search_name": "글로리칼국수 물왕저수지점",
+    "address_raw": "경기 시흥시 동서로 865-13 1층, 2층",
+    "hint": "시흥시 물왕동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DgwCT6roDgj",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "신사동소라탕죽이는맛집",
+    "search_name": "신사동소라탕죽이는맛집",
+    "address_raw": "경기 부천시 원미구 중동로262번길 92",
+    "hint": "부천시 원미구 중동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhNAV6wRpZw",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "통굴통굴 시흥본점",
+    "search_name": "통굴통굴 시흥본점",
+    "address_raw": "경기 시흥시 비둘기공원4길 9",
+    "hint": "시흥시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "통굴통굴 광명점",
+    "search_name": "통굴통굴 광명점",
+    "address_raw": "경기 광명시 오리로995번길 1",
+    "hint": "광명시",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhH2HR3Royg",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "북해도목장 철산점",
+    "search_name": "북해도목장 철산점",
+    "address_raw": "경기 광명시 오리로854번길 16-11",
+    "hint": "광명시 철산동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhHR3fzRiUM",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "이가네생칼국수",
+    "search_name": "이가네생칼국수",
+    "address_raw": "경기 시흥시 신천3길 9",
+    "hint": "시흥시 신천동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhAIOb7yChp",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "조선식탁오정족발",
+    "search_name": "조선식탁오정족발",
+    "address_raw": "경기 광명시 오리로854번길 16-11 1층",
+    "hint": "광명시 철산동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg9jYsHRD0y",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "명가순대국",
+    "search_name": "명가순대국",
+    "address_raw": "경기 부천시 원미구 지봉로 98",
+    "hint": "부천시 원미구 역곡동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg88EgJIPVv",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "비비닭강정 본점",
+    "search_name": "비비닭강정 본점",
+    "address_raw": "경기 시흥시 삼미시장2길 39",
+    "hint": "시흥시 신천동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg4Z-cdR_Dl",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "한짬뽕",
+    "search_name": "한짬뽕",
+    "address_raw": "경기 부천시 원미구 부흥로315번길 61",
+    "hint": "부천시 원미구 중동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhW5332z0fY",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "든든아구",
+    "search_name": "든든아구",
+    "address_raw": "서울 강남구 역삼로 140 1층",
+    "hint": "강남구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhRwgePzSHC",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "기간이 끝난 팝업(12월 18일~24일)"
+ },
+ {
+  "code": "DhSNmbpTavV",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "강릉중앙시장",
+    "search_name": "강릉중앙시장",
+    "address_raw": "강원 강릉시 금성로 21",
+    "hint": "강릉시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPY6DBzlpY",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "그랜드키친",
+    "search_name": "그랜드키친",
+    "address_raw": "제주 제주시 노연로 12 제주 드림타워 4층",
+    "hint": "제주시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhNGEIQyne-",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "경회루인생순대",
+    "search_name": "경회루인생순대",
+    "address_raw": "서울 강동구 구천면로 229-1 지1층",
+    "hint": "강동구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhMa2BmyKBg",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "빨간낙지 & 통영굴찜",
+    "search_name": "빨간낙지 & 통영굴찜",
+    "address_raw": "인천 부평구 경원대로1377번길 9-1 1층",
+    "hint": "부평구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhJ4-NWE8uO",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "프랜차이즈 케이크 앱 쿠폰 행사(지점 없음)"
+ },
+ {
+  "code": "DhHP2iazv6f",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "오징어야 3호점",
+    "search_name": "오징어야 3호점",
+    "address_raw": "서울 동작구 만양로14길 9",
+    "hint": "동작구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhFGYfQztQ8",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "마니마니조개구이",
+    "search_name": "마니마니조개구이",
+    "address_raw": "충남 보령시 해수욕장4길 26",
+    "hint": "보령시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhCKhTOzYGG",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "고속도로 화재 소식"
+ },
+ {
+  "code": "DhAkzvbzdym",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "코돈부르 광화문본점",
+    "search_name": "코돈부르 광화문본점",
+    "address_raw": "서울 종로구 종로 19 르메이에르 종로타운 2층 215호",
+    "hint": "종로구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg_jf_JT31u",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "남은대게",
+    "search_name": "남은대게",
+    "address_raw": "경북 영덕군 강구면 강구대게길 43-1",
+    "hint": "영덕군 강구면",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ }
+]

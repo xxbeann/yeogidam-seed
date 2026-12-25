@@ -1,0 +1,888 @@
+[
+ {
+  "code": "Dg_-gFPEzY2",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "버거킹 신상 파이, 지점 단서 없음"
+ },
+ {
+  "code": "Dg_39X8k64V",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "버거 나눔 사이트 소개"
+ },
+ {
+  "code": "Dg_gHq9kwNo",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "맥도날드 해피밀 판매 공지, 지점 단서 없음"
+ },
+ {
+  "code": "Dg_fL_NE7Pz",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "고양이 화제 글"
+ },
+ {
+  "code": "Dg_bJWwk1MF",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "이삭토스트 화제 뉴스"
+ },
+ {
+  "code": "Dg9xKTEk3OB",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "CHIIKAWA SHOP in TAIPEI",
+    "search_name": "CHIIKAWA SHOP in TAIPEI",
+    "address_raw": null,
+    "hint": "대만 타이베이",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg9saJkkwEu",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "과자 신제품"
+ },
+ {
+  "code": "Dg9pobnogvB",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "스낵 신제품 광고"
+ },
+ {
+  "code": "Dg9jPDHBHAA",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "꾸브라꼬 신메뉴 광고, 지점 단서 없음"
+ },
+ {
+  "code": "Dg9cVA5xfU5",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "오오극장",
+    "search_name": "오오극장",
+    "address_raw": null,
+    "hint": "대구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg9Y6tBk0_F",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "도시락 계정 소개"
+ },
+ {
+  "code": "Dg9VcABFvRY",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "롤링파스타 신메뉴 광고, 지점 단서 없음"
+ },
+ {
+  "code": "Dg9D7tVE05x",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "밈 소개"
+ },
+ {
+  "code": "Dg84CrCk2zO",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "설빙 신메뉴, 지점 단서 없음"
+ },
+ {
+  "code": "Dg8xoLJkw5C",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "메가MGC커피 재출시 소식, 지점 단서 없음"
+ },
+ {
+  "code": "Dg8wIoLk512",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "하이디라오 신메뉴, 지점 단서 없음"
+ },
+ {
+  "code": "Dg7MF8kEn2N",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "GS25 콜라보 상품"
+ },
+ {
+  "code": "Dg7IvGDE3SZ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "경북대점",
+    "search_name": "아마스빈 경북대점",
+    "address_raw": null,
+    "hint": "대구 경북대",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg7FTDvCMpy",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "커피 캡슐 상품 광고"
+ },
+ {
+  "code": "Dg7By4tExUY",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "강아지 게임 글"
+ },
+ {
+  "code": "Dg6-uw6BKSW",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "왓더버거 신메뉴 광고, 지점 단서 없음"
+ },
+ {
+  "code": "Dg68EoAE-fj",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "가격 인상 소식 모음, 지점 단서 없음"
+ },
+ {
+  "code": "Dg64zOpvAx7",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "가전 상품 광고"
+ },
+ {
+  "code": "Dg6y7lXE-Eo",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "버거킹 할인, 지점 단서 없음"
+ },
+ {
+  "code": "Dg6aIeLk0he",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "홈파티 상품 모음"
+ },
+ {
+  "code": "Dg4FAutE9iJ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 16,
+  "places": [
+   {
+    "name_as_written": "카페 릴리블랑",
+    "search_name": "카페 릴리블랑",
+    "address_raw": "서울 서초구 양재천로19길 52",
+    "hint": "서초구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "티아레나",
+    "search_name": "티아레나",
+    "address_raw": "서울 서대문구 연희맛로 43-2",
+    "hint": "서대문구 연희동",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "티개더",
+    "search_name": "티개더",
+    "address_raw": "인천 연수구 동춘동 698-11",
+    "hint": "인천 연수구 동춘동",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "트리아농 청담",
+    "search_name": "트리아농 청담",
+    "address_raw": "서울 강남구 청담동 26-5",
+    "hint": "강남구 청담동",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "대전사람수부씨",
+    "search_name": "대전사람수부씨",
+    "address_raw": "대전 서구 변동 67-2",
+    "hint": "대전 서구 변동",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "차의 계절",
+    "search_name": "차의 계절",
+    "address_raw": "대전 서구 갈마동 375-15",
+    "hint": "대전 서구 갈마동",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "히스밀",
+    "search_name": "히스밀",
+    "address_raw": "대전 유성구 죽동로279번길 80",
+    "hint": "대전 유성구",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "로로네집",
+    "search_name": "로로네집",
+    "address_raw": "대전 유성구 원신흥남로41번길 11-12",
+    "hint": "대전 유성구",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "다즐링",
+    "search_name": "다즐링",
+    "address_raw": "대구 동구 화랑로 23",
+    "hint": "대구 동구",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "홍차왕자",
+    "search_name": "홍차왕자",
+    "address_raw": "경남 양산시 주진동 583-6",
+    "hint": "양산시 주진동",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "ffs",
+    "search_name": "ffs",
+    "address_raw": "대구 서구 평리로50길 39",
+    "hint": "대구 서구",
+    "phone": null,
+    "order": 10,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "그랜드 조선 부산",
+    "search_name": "그랜드 조선 부산",
+    "address_raw": "부산 해운대구 중동 1405-16",
+    "hint": "부산 해운대구 중동",
+    "phone": null,
+    "order": 11,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "오월의 동명동",
+    "search_name": "오월의 동명동",
+    "address_raw": "광주 동구 동명로 40",
+    "hint": "광주 동구 동명동",
+    "phone": null,
+    "order": 12,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "쁘띠보네르",
+    "search_name": "쁘띠보네르",
+    "address_raw": "전남 담양군 담양읍 깊은실길 84-72",
+    "hint": "담양군 담양읍",
+    "phone": null,
+    "order": 13,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "디오니소스 카페&바",
+    "search_name": "디오니소스 카페&바",
+    "address_raw": "광주 서구 상무누리로 55",
+    "hint": "광주 서구",
+    "phone": null,
+    "order": 14,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "홍차이야기",
+    "search_name": "홍차이야기",
+    "address_raw": "전북 군산시 우체통거리1길 11",
+    "hint": "군산시",
+    "phone": null,
+    "order": 15,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1XlK7E0wf",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 1,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1LmT0k8ZB",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": 0,
+  "places": [],
+  "skip_reason": "F&B 신상 상품 모음, 지점 단서 없음"
+ },
+ {
+  "code": "DhXn3dnGneY",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "Ramen 翡翠",
+    "search_name": "Ramen 翡翠",
+    "address_raw": "東京都港区赤坂3-15-4 日月ビル 2F",
+    "hint": "일본 도쿄 미나토구 아카사카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhU92qbDFt4",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "MENSHO",
+    "search_name": "MENSHO",
+    "address_raw": "東京都文京区音羽1-17-16 中銀音羽マンシオン 1F",
+    "hint": "일본 도쿄 분쿄구 오토와",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSaLgHGnZV",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "すごい煮干ラーメン凪 新宿ゴールデン街店 本館",
+    "search_name": "すごい煮干ラーメン凪 新宿ゴールデン街店 本館",
+    "address_raw": "東京都新宿区歌舞伎町1-1-10 2F",
+    "hint": "일본 도쿄 신주쿠",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhQAxZqGrUD",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "麺匠ようすけ 鶏煮亭",
+    "search_name": "麺匠ようすけ 鶏煮亭",
+    "address_raw": "神奈川県川崎市川崎区砂子2-8-5 仲見世共同ビル 1F",
+    "hint": "일본 가나가와 가와사키",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhNUnoZmgsE",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "奈つやの中華そば",
+    "search_name": "奈つやの中華そば",
+    "address_raw": "東京都大田区下丸子4-4-8",
+    "hint": "일본 도쿄 오타구 시모마루코",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhKxUIjmidi",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "麺亭 英",
+    "search_name": "麺亭 英",
+    "address_raw": "東京都練馬区東大泉6-34-43",
+    "hint": "일본 도쿄 네리마구 오이즈미가쿠엔",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhJ6cFuGhpj",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "中華そば きなり",
+    "search_name": "中華そば きなり",
+    "address_raw": "東京都中野区沼袋3-5-2",
+    "hint": "일본 도쿄 나카노구 누마부쿠로",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhIK7LLmrEo",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "Japanese Ramen 五感",
+    "search_name": "Japanese Ramen 五感",
+    "address_raw": "東京都豊島区東池袋2-57-2 コスモ東池袋 101",
+    "hint": "일본 도쿄 도시마구 이케부쿠로",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhHUQv4CLVN",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "鶏王けいすけ 秋葉原店",
+    "search_name": "鶏王けいすけ 秋葉原店",
+    "address_raw": "東京都千代田区外神田1-3-4 第3ナガシマビル 1F",
+    "hint": "일본 도쿄 아키하바라",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhFtQ-lk_z4",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "中華そば 津もと",
+    "search_name": "中華そば 津もと",
+    "address_raw": "東京都北区東十条1-22-6",
+    "hint": "일본 도쿄 기타구 히가시주조",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhDINgqE1kH",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "Ramen にじゅうぶんのいち",
+    "search_name": "Ramen にじゅうぶんのいち",
+    "address_raw": "東京都荒川区東尾久2-19-10 西脇ビル 1F",
+    "hint": "일본 도쿄 아라카와구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhAVsbAGsG-",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "海の幸 翔",
+    "search_name": "海の幸 翔",
+    "address_raw": "東京都千代田区神田東松下町12 宮川ビル東棟 1F",
+    "hint": "일본 도쿄 간다",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg93OQ4GiUs",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "麺処 懐や",
+    "search_name": "麺処 懐や",
+    "address_raw": "神奈川県川崎市宮前区鷺沼3-3-8",
+    "hint": "일본 가나가와 가와사키 사기누마",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg7TKdIGmW1",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "桜上水 船越",
+    "search_name": "桜上水 船越",
+    "address_raw": "東京都杉並区下高井戸1-21-10",
+    "hint": "일본 도쿄 스기나미구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg4uVMvGsT2",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "麺屋 さくら井",
+    "search_name": "麺屋 さくら井",
+    "address_raw": "東京都武蔵野市西久保2-15-27",
+    "hint": "일본 도쿄 무사시노 미타카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg33YD5Gmra",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "入鹿TOKYO 六本木",
+    "search_name": "入鹿TOKYO 六本木",
+    "address_raw": null,
+    "hint": "일본 도쿄 롯폰기",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg2CfipGkdK",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "麺や 金時",
+    "search_name": "麺や 金時",
+    "address_raw": "東京都練馬区小竹町1-2-7",
+    "hint": "일본 도쿄 네리마구 에코다",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1SdwHGo7X",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "飯田商店",
+    "search_name": "飯田商店",
+    "address_raw": "神奈川県足柄下郡湯河原町土肥2-12-14",
+    "hint": "일본 가나가와 유가와라",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSkC_auInU",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "조개정석 월미도본점",
+    "search_name": "조개정석 월미도본점",
+    "address_raw": "인천 제물포구 월미로234번길 10 201, 202, 203호",
+    "hint": "인천 월미도",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhNZ4A-OwRL",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "조개대표 을왕리직영점",
+    "search_name": "조개대표 을왕리직영점",
+    "address_raw": "인천 영종구 을왕로 6 3층",
+    "hint": "인천 을왕리",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhK6HMIBCb5",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "야키토리동작 인천시청점",
+    "search_name": "야키토리동작 인천시청점",
+    "address_raw": "인천 남동구 미래로 15",
+    "hint": "인천 남동구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhIChZ9BvEB",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "로니로티 부평점",
+    "search_name": "로니로티 부평점",
+    "address_raw": "인천 부평구 시장로 19 2층",
+    "hint": "인천 부평구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ }
+]

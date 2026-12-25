@@ -1,0 +1,646 @@
+[
+ {
+  "chunk": "30",
+  "code": "DhPgND0h97Q",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "30",
+  "code": "DhFRodYxTmt",
+  "verdict": "major",
+  "problem": "캡션이 📍 로 적은 「카프리쵸사 현대백화점 팝업」(현대백화점 대구점, 12월 26일~12월 31일) 칸을 빠뜨렸다. 아직 열리지 않은 팝업이고, 1차 시드는 백화점 팝업 글(DhCpUovCMcv 등)에 열리는 백화점 지점을 붙였다. 죽전점 칸은 맞다. 카카오에는 백화점이 「더현대 대구」로 올라 있다.",
+  "fix": {
+   "relevant": true,
+   "need_media": false,
+   "overseas": false,
+   "expected": 2,
+   "places": [
+    {
+     "name_as_written": "카프리쵸사죽전점",
+     "search_name": "카프리쵸사 죽전점",
+     "address_raw": null,
+     "hint": "대구 죽전동",
+     "phone": null,
+     "order": 0,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "카프리쵸사 현대백화점 팝업",
+     "search_name": "현대백화점 대구점",
+     "address_raw": null,
+     "hint": "대구 현대백화점 대구점",
+     "phone": null,
+     "order": 1,
+     "from": "caption",
+     "confidence": "high"
+    }
+   ],
+   "skip_reason": null
+  }
+ },
+ {
+  "chunk": "30",
+  "code": "DhEvojIBqXP",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "30",
+  "code": "DhAZ_BtBw-4",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "31",
+  "code": "DhU1MEykUlZ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "31",
+  "code": "Dg_dmhIkfcY",
+  "verdict": "major",
+  "problem": "주간 새소식 글이라 뺐지만, 📍 와 주소로 적은 찾아갈 수 있는 장소가 있다. 12월 31일 무료 공연이 열리는 인스파이어 오로라, 로또 1등 판매점 두 곳(솔드아웃 용현점, 노다지복권방), 새로 생긴 송도문화마루이다. 1차 시드는 같은 꼴의 주간 새소식 글(Dgbaerui9ic, DhRfLEmiqKW, DgJY6DJBJY9)에서 장소를 뽑아 붙였다. 송도문화마루 재즈 공연은 12월 18일에 끝났지만 시설은 상설이고, 주소는 마지막 사진 포스터에 있다. 버스 증차, 돌봄시설, 푸드마켓 소식은 장소 이름이 없어 뺀 것이 맞다.",
+  "fix": {
+   "relevant": true,
+   "need_media": false,
+   "overseas": false,
+   "expected": 4,
+   "places": [
+    {
+     "name_as_written": "인스파이어 엔터테인먼트 리조트 오로라",
+     "search_name": "인스파이어 오로라",
+     "address_raw": null,
+     "hint": "인천 영종도",
+     "phone": null,
+     "order": 0,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "솔드아웃 용현점",
+     "search_name": "솔드아웃 용현점",
+     "address_raw": "미추홀구 독배로 390-1 1층",
+     "hint": "인천 미추홀구",
+     "phone": null,
+     "order": 1,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "노다지복권방",
+     "search_name": "노다지복권방",
+     "address_raw": "미추홀구 한나루로 400 125호",
+     "hint": "인천 미추홀구",
+     "phone": null,
+     "order": 2,
+     "from": "caption",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "송도문화마루",
+     "search_name": "송도문화마루",
+     "address_raw": "랜드마크로94번길 21",
+     "hint": "인천 송도",
+     "phone": null,
+     "order": 3,
+     "from": "caption",
+     "confidence": "medium"
+    }
+   ],
+   "skip_reason": null
+  }
+ },
+ {
+  "chunk": "31",
+  "code": "DhMoYE8STtg",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "31",
+  "code": "DhMe__Dqqqq",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "32",
+  "code": "DhPrmuPhneu",
+  "verdict": "minor",
+  "problem": "행사 이름과 힌트는 맞지만 search_name 이 행사 이름뿐이라 카카오에서 후보가 나오지 않았다. 열리는 곳은 캡션의 「이머시브 플랫폼 딥(DEEP)」이다.",
+  "fix": "행사가 카카오에 없으면 열리는 곳 「이머시브플랫폼딥」(잠실)으로 찾는다. 부산 지점과 가려야 한다."
+ },
+ {
+  "chunk": "32",
+  "code": "DhUrlL8Ri6d",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "32",
+  "code": "DhUlmqmjNoo",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "32",
+  "code": "DhSJidIDMXC",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "33",
+  "code": "Dg_6Ry-k1a_",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "33",
+  "code": "Dg_X4qEgep3",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "33",
+  "code": "DhO-MoizRrZ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "33",
+  "code": "Dg_9PPSk7iV",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "34",
+  "code": "DhCXqouDw_G",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "34",
+  "code": "DhU7FxJIMVm",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "34",
+  "code": "DhJ-iF9mW5K",
+  "verdict": "minor",
+  "problem": "캡션 14칸에서 12곳을 뽑았고 장소는 맞다. 빠진 두 칸은 버스 노선인 한라산 눈꽃버스와, 사진 카드에 11월 중순 진행이라고 적힌 방어 맨손잡기 체험(끝난 최남단방어축제)이라 빼는 것이 맞다. 다만 「에코랜드 겨울기차」, 「보롬왓 산타기차」, 「해리포터 금지된 숲」처럼 체험 이름으로 적은 search_name 은 카카오에서 후보가 나오지 않았고, 사진 카드에 있는 주소도 적지 않았다.",
+  "fix": "search_name 을 에코랜드, 보롬왓으로 고치고, 해리포터 금지된 숲은 카카오의 같은 행사로, 없으면 루나폴로 찾는다. 사진 카드의 주소를 적는다: 에코랜드 제주시 조천읍 대흘리 1221-1, 어승생 눈썰매장 제주시 해안동 1100고지(어승생삼거리), 보롬왓 서귀포시 표선면 성읍리 3229-4, 제주온쉼 제주시 조천읍 조천리 3093-1, 산방산 탄산온천 서귀포시 안덕면 사계리 981, 1100고지 휴게소 서귀포시 색달동 산1-3, 세화 오몽 크리스마스 마을 제주시 구좌읍 세화리 일대(세화해수욕장 주변), 목화오름 서귀포시 안덕면 광평리 319, 한라산 서귀포시 토평동 산15-1, 해리포터 금지된 숲 서귀포시 안덕면 덕수리 산27(루나폴), 어린왕자감귤밭 서귀포시 대정읍 안성리 1701, 카르마커피 제주시 구좌읍 행원리 1518. 1100고지 휴게소는 자동으로 붙은 주차장이 아니라 휴게소 본체를 고른다."
+ },
+ {
+  "chunk": "34",
+  "code": "DhNKsjmP6l4",
+  "verdict": "minor",
+  "problem": "장소는 맞지만 name_as_written 이 캡션 표기 「거제 농업개발원 거제동백원」과 다르고, search_name 에 두 이름을 이어 붙여 카카오에서 후보가 나오지 않았다.",
+  "fix": "name_as_written 을 「거제 농업개발원 거제동백원」으로 적고, search_name 은 「거제동백원」으로 찾은 뒤 없으면 농업개발원으로 다시 찾는다."
+ },
+ {
+  "chunk": "35",
+  "code": "DhP5U-_iPsq",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "35",
+  "code": "Dg_zXEACNLn",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "35",
+  "code": "Dg89s6YRyIv",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "35",
+  "code": "DhCHBXWoIav",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "36",
+  "code": "DhMWvYktLXs",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "36",
+  "code": "Dg4E-wVGalY",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "36",
+  "code": "DhWp59sJtjP",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "36",
+  "code": "DhUFJObosZM",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "37",
+  "code": "DhUGoqwOEGP",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "37",
+  "code": "Dg8hOb3Bu-E",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "37",
+  "code": "Dg_OrL5BNyj",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "37",
+  "code": "Dg7AfOrhvfq",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "38",
+  "code": "Dg67w65uKPf",
+  "verdict": "major",
+  "problem": "콘서트 소식이라 뺐지만, 한 장짜리 사진이 서울 공연(2027년 2월 19일~21일) 장소를 「서울 올림픽공원 올림픽홀」로 적었다. 1차 시드는 같은 가수의 같은 소식 글(Dg6LJl4T61p)에 올림픽홀을 붙였다. 대전, 광주, 부산 공연은 사진이 장소를 추후 공지라고 적어 칸을 두지 않는다.",
+  "fix": {
+   "relevant": true,
+   "need_media": false,
+   "overseas": false,
+   "expected": 1,
+   "places": [
+    {
+     "name_as_written": "서울 올림픽공원 올림픽홀",
+     "search_name": "올림픽홀",
+     "address_raw": null,
+     "hint": "서울 올림픽공원",
+     "phone": null,
+     "order": 0,
+     "from": "image",
+     "confidence": "high"
+    }
+   ],
+   "skip_reason": null
+  }
+ },
+ {
+  "chunk": "38",
+  "code": "Dg7RA8Bu6oQ",
+  "verdict": "minor",
+  "problem": "need_media 로 둔 것은 맞다. 사진은 월미도 불꽃축제를 2027년 10월 21일 목표로 추진 중이라는 소식이고, 장소를 「인천 월미도 문화의 거리 일대」로 적었는데 칸은 「월미도」뿐이다. 같은 소식 글 DhW3vFWk75l 은 파싱에서 뺐으므로 두 글의 판단을 맞춰야 한다.",
+  "fix": "붙인다면 search_name 을 「월미도 문화의거리」로 고친다. 아직 추진 단계인 행사를 뺀다면 DhW3vFWk75l 과 함께 뺀다."
+ },
+ {
+  "chunk": "38",
+  "code": "DhFZO29OB9U",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "38",
+  "code": "Dg1tvtdRe1n",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "39",
+  "code": "Dg9chU2T6U2",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "39",
+  "code": "DhEQ6YfBNm5",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "39",
+  "code": "DhQHXV6yTO5",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "39",
+  "code": "DhFMlUUTZfv",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "40",
+  "code": "Dg_p0M8iPsM",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "40",
+  "code": "Dg1HM0Mxy1D",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "40",
+  "code": "DhQFyBLB1TG",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "40",
+  "code": "DhHJrEYxJYi",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "41",
+  "code": "DhIM7nmtNIK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "41",
+  "code": "Dg06Hn4zg_z",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "41",
+  "code": "Dg2NAD2NgwQ",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "41",
+  "code": "Dg41x6WtYcC",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "42",
+  "code": "DhP3INsIiKj",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "42",
+  "code": "Dg4_z3QIXvH",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "42",
+  "code": "DgzAm0TBZa1",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "42",
+  "code": "DhAlr1cGkkp",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "43",
+  "code": "DhFb5G1hwiG",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "43",
+  "code": "DhEiS_xTHsP",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "43",
+  "code": "DhC3BvNhB1_",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "43",
+  "code": "DhUxxlBTb1v",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "44",
+  "code": "Dg9saJkkwEu",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "44",
+  "code": "DhAVsbAGsG-",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "44",
+  "code": "DhU92qbDFt4",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "44",
+  "code": "Dg7TKdIGmW1",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "45",
+  "code": "Dg4sCC9veso",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "45",
+  "code": "DhXHHD4xFDl",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "45",
+  "code": "DhNCH-9BJ1q",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "45",
+  "code": "Dg__8crMdJM",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "46",
+  "code": "DhEiQYExEak",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "46",
+  "code": "DhCcdCEiDRe",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "46",
+  "code": "DhVK0VORKBK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "46",
+  "code": "Dg1h-WLPJyT",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "47",
+  "code": "DhM5IxIB0rw",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "47",
+  "code": "DhFeSa8yZJ_",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "47",
+  "code": "Dg9mZlVRZz6",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "47",
+  "code": "DhRenuEJlcs",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "48",
+  "code": "Dg4ZJvKykSi",
+  "verdict": "major",
+  "problem": "로또 당첨 뉴스라 뺐지만, 캡션이 당첨 판매점의 이름과 주소를 📍 로 적었고 글의 주제가 판매점이다. 1차 시드는 소식 글이 이름과 주소로 적은 로또 판매점(럭키복권, 현대화체인)을 붙였다. 표지 사진에는 판매점 이름이 없어 사진 훑기로는 되살아나지 않는다.",
+  "fix": {
+   "relevant": true,
+   "need_media": false,
+   "overseas": false,
+   "expected": 1,
+   "places": [
+    {
+     "name_as_written": "용꿈돼지꿈복권전문점",
+     "search_name": "용꿈돼지꿈복권전문점",
+     "address_raw": "동해시 중앙로 234 이주민상가 1층 15호",
+     "hint": "동해시 천곡동",
+     "phone": null,
+     "order": 0,
+     "from": "caption",
+     "confidence": "high"
+    }
+   ],
+   "skip_reason": null
+  }
+ },
+ {
+  "chunk": "48",
+  "code": "DhKeY85En0S",
+  "verdict": "minor",
+  "problem": "두 곳은 맞지만 첫 칸의 search_name 「스타벅스 낙산」은 캡션에 없는 지점명이다. 캡션은 양양 낙산해수욕장 파르나스 호텔 1층이라고만 적었다.",
+  "fix": "search_name 을 「스타벅스 양양 파르나스」로 고친다(카카오 후보는 스타벅스 양양파르나스점)."
+ },
+ {
+  "chunk": "48",
+  "code": "DhFLpyfh2yU",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "48",
+  "code": "DhRqHyDSpBM",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ }
+]

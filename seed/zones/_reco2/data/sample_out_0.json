@@ -1,0 +1,480 @@
+[
+ {
+  "chunk": "00",
+  "code": "Dg4Xq86SMLN",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "00",
+  "code": "Dg9u83yyBzK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "01",
+  "code": "DhWcK4APrT8",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "01",
+  "code": "Dg-FyLURda2",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "02",
+  "code": "Dg8-Sg5SMcp",
+  "verdict": "minor",
+  "problem": "캡션 예약방법에 적힌 전화 01084171884 를 적지 않았다. 이름과 주소는 맞다.",
+  "fix": "phone 을 「010-8417-1884」로 적는다."
+ },
+ {
+  "chunk": "02",
+  "code": "DhSleqUNFAg",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "03",
+  "code": "DhRgrBODWKF",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "03",
+  "code": "DhIZfGqj1cw",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "04",
+  "code": "Dg5XfmADMtU",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "04",
+  "code": "Dg9PXR7DvbA",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "05",
+  "code": "DhC7FMOBy5B",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "05",
+  "code": "Dg99aZezwWA",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "06",
+  "code": "DhWoou4hx8-",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "06",
+  "code": "Dg4sUJOPrUD",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "07",
+  "code": "Dg_Y2b8I3LC",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "07",
+  "code": "DhAiXlMlL1I",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "08",
+  "code": "DhCOa49u5qY",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "08",
+  "code": "Dg2Qn5TIOCK",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "09",
+  "code": "DhW-g5Fl05F",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "09",
+  "code": "DhE88S0w3EH",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "10",
+  "code": "DhFTCT_k3H6",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "10",
+  "code": "Dg9ZpygE19y",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "11",
+  "code": "DhDFvSayYPu",
+  "verdict": "minor",
+  "problem": "캡션은 줄인 이름 「카마바」이고, 위치 태그 「티키타테 카마바」와 계정 태그 takitate.kamaba 에 있는 정식 이름을 적지 않았다. 주소가 있어 장소는 가릴 수 있다.",
+  "fix": "이름은 그대로 두고, 카카오에서 「카마바」로 나오지 않으면 「타키타테 카마바」(계정 태그 표기)로 다시 찾는다."
+ },
+ {
+  "chunk": "11",
+  "code": "DhMUk0nu-6B",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "12",
+  "code": "DhCuB17TYKT",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "12",
+  "code": "Dg3yFPbzxSt",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "13",
+  "code": "DhSKXlAhWPi",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "13",
+  "code": "DhCFG8pBZ_-",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "14",
+  "code": "Dg7Etu1gYPy",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "14",
+  "code": "DhATZiAgZY4",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "15",
+  "code": "Dg9mnZ5B_Nc",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "15",
+  "code": "DhRs4wCHyJ9",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "16",
+  "code": "DhAHOIxj9xW",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "16",
+  "code": "DhSKoiRSpFw",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "17",
+  "code": "DhMdrAgngss",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "17",
+  "code": "DhJ9xkfmMIG",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "18",
+  "code": "DhSLvlrydYL",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "18",
+  "code": "Dg86opRSn-t",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "19",
+  "code": "DhSaEC3S-G5",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "19",
+  "code": "Dg-AYlZBIyG",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "20",
+  "code": "DhCsONJSM0G",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "20",
+  "code": "Dg6akeihqgh",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "21",
+  "code": "DhCagkohN5l",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "21",
+  "code": "DhT7JXfBhd1",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "22",
+  "code": "DhHiXBjTZSG",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "22",
+  "code": "DhWn1tBz8hX",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "23",
+  "code": "DhAbagIH4Uu",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "23",
+  "code": "DhCRJkaStN2",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "24",
+  "code": "DhEXx1LuR8W",
+  "verdict": "major",
+  "problem": "버스 투어 상품 글로 보고 뺐지만, 영상은 대전 빵집을 차례로 들러 소개한다. 받아 둔 프레임에 정동문화사 간판(f04), SONSU BAKERY 벽 글자와 「손수 베이커리」 포장(f05, f07), Cold Butter BakeShop 안내판(f06), 자막 「마지막 성심당 본점 & 대전역점 택1」(f09)이 보인다. 자막 「5개 빵집을 한번에 모아 놓은」(f07)의 가게와 f08 의 빵집은 프레임 10장으로 이름을 알 수 없다.",
+  "fix": {
+   "relevant": true,
+   "need_media": true,
+   "overseas": false,
+   "expected": null,
+   "places": [
+    {
+     "name_as_written": "정동문화사",
+     "search_name": "정동문화사",
+     "address_raw": null,
+     "hint": "대전",
+     "phone": null,
+     "order": 0,
+     "from": "video",
+     "confidence": "medium"
+    },
+    {
+     "name_as_written": "손수 베이커리",
+     "search_name": "손수베이커리",
+     "address_raw": null,
+     "hint": "대전",
+     "phone": null,
+     "order": 1,
+     "from": "video",
+     "confidence": "medium"
+    },
+    {
+     "name_as_written": "Cold Butter BakeShop",
+     "search_name": "콜드버터베이크샵",
+     "address_raw": null,
+     "hint": "대전",
+     "phone": null,
+     "order": 2,
+     "from": "video",
+     "confidence": "medium"
+    },
+    {
+     "name_as_written": "성심당 본점",
+     "search_name": "성심당 본점",
+     "address_raw": null,
+     "hint": "대전",
+     "phone": null,
+     "order": 3,
+     "from": "video",
+     "confidence": "high"
+    },
+    {
+     "name_as_written": "성심당 대전역점",
+     "search_name": "성심당 대전역점",
+     "address_raw": null,
+     "hint": "대전",
+     "phone": null,
+     "order": 4,
+     "from": "video",
+     "confidence": "high"
+    }
+   ],
+   "skip_reason": null
+  }
+ },
+ {
+  "chunk": "24",
+  "code": "DhUw4rHqxUN",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "25",
+  "code": "DhSEYSGpWY8",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "25",
+  "code": "DhUM_NLPdVl",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "26",
+  "code": "DhKZF3AyK6N",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "26",
+  "code": "DhH0lo3Ssa5",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "27",
+  "code": "Dg31NxVhB4-",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "27",
+  "code": "DhRlXxWBw5p",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "28",
+  "code": "DhDfs7-hYgy",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "28",
+  "code": "DhSO-oUqq2v",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "29",
+  "code": "DhKrd4KoE3g",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ },
+ {
+  "chunk": "29",
+  "code": "DhSo-9qoHz4",
+  "verdict": "ok",
+  "problem": null,
+  "fix": null
+ }
+]

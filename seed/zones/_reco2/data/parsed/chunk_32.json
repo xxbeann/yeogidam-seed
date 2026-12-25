@@ -1,0 +1,1221 @@
+[
+ {
+  "code": "Dg9ZrHNKlZJ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "이구홈 성수 1호점",
+    "search_name": "이구홈 성수 1호점",
+    "address_raw": "서울 성동구 성수동2가 315-10",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "이구홈 성수 2호점",
+    "search_name": "이구홈 성수 2호점",
+    "address_raw": "서울 성동구 성수동2가 275-14",
+    "hint": null,
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg9BANZSqEL",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "히키니쿠토코메 이마이즈미 / 挽肉と米 今泉",
+    "search_name": "挽肉と米 今泉",
+    "address_raw": "1 Chome-4-11 Imaizumi, Chuo Ward, Fukuoka, 810-0021",
+    "hint": "일본 후쿠오카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg6U41_yH8D",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "이모네 하카타점 / Imonne いもんね 博多店",
+    "search_name": "いもんね 博多店",
+    "address_raw": "〒812-0012 Fukuoka, Hakata Ward, Hakataekichuogai, 9−1 1F",
+    "hint": "일본 후쿠오카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg4x0akGI1T",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "델피노 더엠브로시아",
+    "search_name": "델피노 더엠브로시아",
+    "address_raw": "강원 고성군 토성면 미시령옛길 1153 소노펠리체 델피노 EAST 10층",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhAhaWLSBNz",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1MvD6MVEF",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "소고기 직거래 구매 방법, 장소 없음"
+ },
+ {
+  "code": "DhUrlL8Ri6d",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "이치란 교토 가라스마점",
+    "search_name": "이치란 교토 가라스마점",
+    "address_raw": "〒600-8006 Kyoto, Shimogyo Ward, Tachiuri Nakanocho, 102-3 ミューズ３８９京都 2F",
+    "hint": "일본 교토",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhM2UYlR1pT",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 10,
+  "places": [
+   {
+    "name_as_written": "LIFE Nakazakichō Ekimaeten",
+    "search_name": "LIFE Nakazakichō Ekimaeten",
+    "address_raw": "2-15 Banzaicho, Kita Ward, Osaka, 530-0028",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "AEON FOOD STYLE Nakazakicho Store",
+    "search_name": "AEON FOOD STYLE Nakazakicho Store",
+    "address_raw": "4 Chome-3-25 Nakazakinishi, Kita Ward, Osaka, 530-0015",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "Hankyu Oasis Kitchen & Market",
+    "search_name": "Hankyu Oasis Kitchen & Market",
+    "address_raw": "〒530-8217 Osaka, Kita Ward, Umeda, 3 Chome−1−3 ルクア大阪 B2F",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "이온 푸드 스타일 히가시신사이바시점",
+    "search_name": "이온 푸드 스타일 히가시신사이바시점",
+    "address_raw": "1 Chome-5-9 Higashishinsaibashi, Chuo Ward, Osaka, 542-0083",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "LIFE Sakaisuji Hommachi Store",
+    "search_name": "LIFE Sakaisuji Hommachi Store",
+    "address_raw": "1 Chome-7-5 Kyutaromachi, Chuo Ward, Osaka, 541-0056",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "AEON FOOD STYLE Yotsubashi Store",
+    "search_name": "AEON FOOD STYLE Yotsubashi Store",
+    "address_raw": "1 Chome-5-8 Shinmachi, Nishi Ward, Osaka, 550-0013",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "라이프 센트럴 스퀘어 난바점",
+    "search_name": "라이프 센트럴 스퀘어 난바점",
+    "address_raw": "1 Chome-2-3 Minatomachi, Naniwa Ward, Osaka, 556-0017",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "LIFE Daikokucho Store",
+    "search_name": "LIFE Daikokucho Store",
+    "address_raw": "1 Chome-4-1 Shikitsunishi, Naniwa Ward, Osaka, 556-0015",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "Tamade Supermarket - Shin-imamiya store",
+    "search_name": "Tamade Supermarket - Shin-imamiya store",
+    "address_raw": "1 Chome-1-10 Hanazonokita, Nishinari Ward, Osaka, 557-0016",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "이토요카도 아베노점",
+    "search_name": "이토요카도 아베노점",
+    "address_raw": "1 Chome-6-1 Abenosuji, Abeno Ward, Osaka, 545-0052",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhNRAnqR1JU",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "#食堂コメ",
+    "search_name": "食堂コメ",
+    "address_raw": "〒530-0024 Osaka, Kita Ward, Yamazakicho, 1−13 ＩＢビル 1F",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhNYqh4xtKj",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "야키니쿠 코지마 하나레 아메무라점",
+    "search_name": "야키니쿠 코지마 하나레 아메무라점",
+    "address_raw": "〒542-0086 Osaka, Chuo Ward, Nishishinsaibashi, 2 Chome−10−33 2F・3F",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhITVQ2xZWO",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 4,
+  "places": [
+   {
+    "name_as_written": "らーめん亀王 阪急東通り店",
+    "search_name": "らーめん亀王 阪急東通り店",
+    "address_raw": "〒530-0018 Osaka, Kita Ward, Komatsubaracho, 4−6 加納ビル 1階",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "九州らーめん亀王 堂島店",
+    "search_name": "九州らーめん亀王 堂島店",
+    "address_raw": "2 Chome-2-37 Dojima, Kita Ward, Osaka, 530-0003",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "らーめん亀王 難波ＮＧＫ前店",
+    "search_name": "らーめん亀王 難波ＮＧＫ前店",
+    "address_raw": "10-13 Nanbasennichimae, Chuo Ward, Osaka, 542-0075",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "九州ラーメン亀王 恵美須町店",
+    "search_name": "九州ラーメン亀王 恵美須町店",
+    "address_raw": "2 Chome-1-32 Ebisunishi, Naniwa Ward, Osaka, 556-0003",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhKot0dzcqc",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "오도루 우동",
+    "search_name": "오도루 우동",
+    "address_raw": "〒530-0001 Osaka, Kita Ward, Umeda, 1 Chome−1−1 Osaka Station 3 Building, 地下2階",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhFmBDpxtU2",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "promart tennma",
+    "search_name": "promart tennma",
+    "address_raw": "〒530-0033 Osaka, Kita Ward, Ikedacho, 3−1 ぷららてんま B1F",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg7hhwpTXaX",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "컵라면 추천, 장소 없음"
+ },
+ {
+  "code": "Dg7YzVOMegM",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "Naniwa Sushi",
+    "search_name": "Naniwa Sushi",
+    "address_raw": "4 Chome-8-8 Namba, Chuo Ward, Osaka, 542-0076",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg7gVKYxE5o",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "지도 앱 이용 팁, 장소 소개 없음"
+ },
+ {
+  "code": "Dg7LuKCxGEh",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 4,
+  "places": [
+   {
+    "name_as_written": "오도리타코 신사이바시점",
+    "search_name": "오도리타코 신사이바시점",
+    "address_raw": "〒542-8501 Osaka, Chuo Ward, Shinsaibashisuji, 1 Chome−7−1 パルコ 地下2階",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "신사이바시 파르코 스시 센터",
+    "search_name": "신사이바시 파르코 스시 센터",
+    "address_raw": null,
+    "hint": "일본 오사카 신사이바시 파르코 지하",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "대중 중식주점 WAKABAYASI",
+    "search_name": "대중 중식주점 WAKABAYASI",
+    "address_raw": null,
+    "hint": "일본 오사카 신사이바시 파르코 지하",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "Sonoda",
+    "search_name": "Sonoda",
+    "address_raw": null,
+    "hint": "일본 오사카 신사이바시 파르코 지하",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DeZe-vbTp99",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "551 Horai Nankai Namba Station",
+    "search_name": "551 Horai Nankai Namba Station",
+    "address_raw": "〒542-0076 Osaka, Chuo Ward, Namba, 5 Chome−1−60 難波駅 3F",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg2CIiYxNX8",
+  "relevant": true,
+  "need_media": false,
+  "overseas": true,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "생선요리 츠무기야",
+    "search_name": "생선요리 츠무기야",
+    "address_raw": "2 Chome-1-1 Funakoshicho, Chuo Ward, Osaka, 540-0036",
+    "hint": "일본 오사카",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhXTKe3ARbr",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "아이돌 노래 모음"
+ },
+ {
+  "code": "DhXFYmoihb1",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 7,
+  "places": [
+   {
+    "name_as_written": "옛 김유정역",
+    "search_name": "김유정역",
+    "address_raw": null,
+    "hint": "강원 춘천",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "구둔역",
+    "search_name": "구둔역",
+    "address_raw": null,
+    "hint": "경기 양평",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "옛 능내역",
+    "search_name": "능내역",
+    "address_raw": null,
+    "hint": "경기 남양주",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "임피역",
+    "search_name": "임피역",
+    "address_raw": null,
+    "hint": "전북 군산",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "춘포역",
+    "search_name": "춘포역",
+    "address_raw": null,
+    "hint": "전북 익산",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "화본역",
+    "search_name": "화본역",
+    "address_raw": null,
+    "hint": "대구 군위",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "반곡역",
+    "search_name": "반곡역",
+    "address_raw": null,
+    "hint": "강원 원주",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhW3pP6GKWk",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "마트 와인 상품 추천, 지점 없음"
+ },
+ {
+  "code": "DhWwxeghjiB",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "TV 광고 이야기"
+ },
+ {
+  "code": "DhWtUa8n3wa",
+  "relevant": true,
+  "need_media": true,
+  "overseas": true,
+  "expected": 10,
+  "places": [
+   {
+    "name_as_written": "사우스레이크타호",
+    "search_name": "South Lake Tahoe",
+    "address_raw": null,
+    "hint": "미국",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "푼타델에스테",
+    "search_name": "Punta del Este",
+    "address_raw": null,
+    "hint": "우루과이",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhVIBeOn12S",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "보신각",
+    "search_name": "보신각",
+    "address_raw": null,
+    "hint": "서울 종로구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSQZIWB2EW",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "위클리 크리스마스 마켓",
+    "search_name": "타임스퀘어 위클리 크리스마스 마켓",
+    "address_raw": "서울 영등포구 영중로 15, 타임스퀘어 1층 아트리움",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUuTqFjHba",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "연말 선물 상품 추천"
+ },
+ {
+  "code": "DhUnexIB1Kt",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "일본 KFC 크리스마스 유래 이야기"
+ },
+ {
+  "code": "DhUnhNWH57_",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 10,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUlmqmjNoo",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "체인 한정 메뉴 소식, 지점 없음"
+ },
+ {
+  "code": "DhUgk2hDOJP",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "크리스마스 영화 모음"
+ },
+ {
+  "code": "DhUfWkVAwNV",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "아이돌 여행 홍보 캠페인 뉴스"
+ },
+ {
+  "code": "DhUS127jHy_",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 6,
+  "places": [
+   {
+    "name_as_written": "숲속한방랜드",
+    "search_name": "숲속한방랜드",
+    "address_raw": null,
+    "hint": "서울 서대문구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "건영스파밸리",
+    "search_name": "건영스파밸리",
+    "address_raw": null,
+    "hint": "서울 노원구",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "더파크 스파랜드",
+    "search_name": "더파크 스파랜드",
+    "address_raw": null,
+    "hint": "서울 영등포구",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "베뉴지아쿠아24",
+    "search_name": "베뉴지아쿠아24",
+    "address_raw": null,
+    "hint": "서울 강서구",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "우이령불가마 주쉼사우나",
+    "search_name": "우이령불가마 주쉼사우나",
+    "address_raw": null,
+    "hint": "서울 강북구",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "클럽케이서울",
+    "search_name": "클럽케이서울",
+    "address_raw": null,
+    "hint": "서울 강남구",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUMEHzBqNt",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "슬램덩크 디 오리진 팝업스토어",
+    "search_name": "슬램덩크 디 오리진 팝업스토어",
+    "address_raw": null,
+    "hint": "용산 아이파크몰 6층 대원뮤지엄",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUHDcQmzfr",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 8,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUBsg2nxxk",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 10,
+  "places": [
+   {
+    "name_as_written": "철원 한탄강 물윗길",
+    "search_name": "한탄강 물윗길",
+    "address_raw": null,
+    "hint": "강원 철원",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "무주 설천봉",
+    "search_name": "설천봉",
+    "address_raw": null,
+    "hint": "전북 무주",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "부산 해변열차",
+    "search_name": "부산 해변열차",
+    "address_raw": null,
+    "hint": "부산",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "한라산",
+    "search_name": "한라산",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSX_qODqKx",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "웹예능 배우 소식"
+ },
+ {
+  "code": "DhSR1qsAOI7",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "스타필드 안성 별마당도서관",
+    "search_name": "스타필드 안성 별마당도서관",
+    "address_raw": null,
+    "hint": "경기 안성",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSJidIDMXC",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "체인 케이크 상품 소개, 지점 없음"
+ },
+ {
+  "code": "DhR7xoIExg7",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 8,
+  "places": [
+   {
+    "name_as_written": "인천 차이나타운",
+    "search_name": "인천 차이나타운",
+    "address_raw": null,
+    "hint": "인천",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "짜장면박물관",
+    "search_name": "짜장면박물관",
+    "address_raw": null,
+    "hint": "인천",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "송월동 동화마을",
+    "search_name": "송월동 동화마을",
+    "address_raw": null,
+    "hint": "인천",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "자유공원",
+    "search_name": "자유공원",
+    "address_raw": null,
+    "hint": "인천",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "제물포구락부",
+    "search_name": "제물포구락부",
+    "address_raw": null,
+    "hint": "인천",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "인천개항박물관",
+    "search_name": "인천개항박물관",
+    "address_raw": null,
+    "hint": "인천",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "인천아트플랫폼",
+    "search_name": "인천아트플랫폼",
+    "address_raw": null,
+    "hint": "인천",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "신포국제시장",
+    "search_name": "신포국제시장",
+    "address_raw": null,
+    "hint": "인천",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhR2JBahyme",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "산리오캐릭터즈 물음표 상점 : 크리스마스 기프트숍",
+    "search_name": "산리오캐릭터즈 물음표 상점 크리스마스 기프트숍",
+    "address_raw": null,
+    "hint": "용산 아이파크몰 리빙파크 6층",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhRuFgIj0ve",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "크리스마스 노래 재생 팁"
+ },
+ {
+  "code": "DhRgUFijVXP",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 7,
+  "places": [
+   {
+    "name_as_written": "피에트라",
+    "search_name": "피에트라",
+    "address_raw": null,
+    "hint": "서울 연남동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "녹기 전에",
+    "search_name": "녹기 전에",
+    "address_raw": null,
+    "hint": "서울 염리동",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "젤라떼리아도도 파르나스",
+    "search_name": "젤라떼리아도도 파르나스",
+    "address_raw": null,
+    "hint": "서울 삼성동",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "스쿠퍼젤라또 경복궁점",
+    "search_name": "스쿠퍼젤라또 경복궁점",
+    "address_raw": null,
+    "hint": "서울 통의동",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "glt젤라또",
+    "search_name": "glt젤라또",
+    "address_raw": null,
+    "hint": "서울 동교동",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "글라쎄",
+    "search_name": "글라쎄",
+    "address_raw": null,
+    "hint": "서울 한강로3가",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "Softbar",
+    "search_name": "Softbar",
+    "address_raw": null,
+    "hint": "서울 용산동2가",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhRc8SbhSV3",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "아마스빈 경북대북문점",
+    "search_name": "아마스빈 경북대북문점",
+    "address_raw": "대구 북구 대학로23길 34",
+    "hint": null,
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPrmuPhneu",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "빵빵이의 일상 <옥지의 퇴마록: 지옥편>",
+    "search_name": "이머시브 플랫폼 딥",
+    "address_raw": null,
+    "hint": "송파구 잠실",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPkbLnj-wM",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "끝난 하루짜리 슈퍼문 소식(12월 24일)"
+ },
+ {
+  "code": "DhPd2cUE0X0",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "밈과 챌린지 모음"
+ },
+ {
+  "code": "DhPW-5Vj8Ph",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "크리스마스트리 상식"
+ },
+ {
+  "code": "DhPQMVNEzPx",
+  "relevant": true,
+  "need_media": true,
+  "overseas": true,
+  "expected": 10,
+  "places": [
+   {
+    "name_as_written": "이세시마",
+    "search_name": "伊勢志摩",
+    "address_raw": null,
+    "hint": "일본",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "메갈라야",
+    "search_name": "Meghalaya",
+    "address_raw": null,
+    "hint": "인도",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPJQPzI7aU",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 16,
+  "places": [],
+  "skip_reason": null
+ }
+]

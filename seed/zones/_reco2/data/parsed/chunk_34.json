@@ -1,0 +1,1278 @@
+[
+ {
+  "code": "Dg7FQzGE4FU",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "2026년 유행어와 화제 결산 글"
+ },
+ {
+  "code": "Dg6--doAYXJ",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "콘서트 공연 안내 글(장소 소개 아님)"
+ },
+ {
+  "code": "Dg6cBxLAf8C",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "유성우 관측 안내 뉴스"
+ },
+ {
+  "code": "Dg6Yl_BEfcj",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 8,
+  "places": [
+   {
+    "name_as_written": "식물원김밥",
+    "search_name": "식물원김밥",
+    "address_raw": null,
+    "hint": "서울 서초",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "계절곳간",
+    "search_name": "계절곳간",
+    "address_raw": null,
+    "hint": "수원시",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "오월의김밥",
+    "search_name": "오월의김밥",
+    "address_raw": null,
+    "hint": "서울 관악구",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "백나예김밥",
+    "search_name": "백나예김밥",
+    "address_raw": null,
+    "hint": "성남시",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "조아분식",
+    "search_name": "조아분식",
+    "address_raw": null,
+    "hint": "원주시",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "수아당",
+    "search_name": "수아당",
+    "address_raw": null,
+    "hint": "서울 성북구",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "장홍김밥",
+    "search_name": "장홍김밥",
+    "address_raw": null,
+    "hint": "속초시",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg6OTNeiCbR",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "로컬러 단독 팝업스토어",
+    "search_name": "로컬러 팝업스토어 스타필드 고양",
+    "address_raw": null,
+    "hint": "고양시 스타필드 고양",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhXVigXpyrc",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "지점 단서 없는 체인 카페 신메뉴 글"
+ },
+ {
+  "code": "DhWppqVpx1f",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "수상한막창 본점",
+    "search_name": "수상한막창 본점",
+    "address_raw": "서울 성동구 무학봉28길 20 1층",
+    "hint": "성동구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhUxR56pqUU",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "야화 논현점",
+    "search_name": "야화 논현점",
+    "address_raw": null,
+    "hint": "강남구 논현",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhRqi3iJqKE",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "홍익게장 홍대본점",
+    "search_name": "홍익게장 홍대본점",
+    "address_raw": "서울 마포구 월드컵북로 59 1층",
+    "hint": "마포구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPD6eTJxI-",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "라면 레시피"
+ },
+ {
+  "code": "DhNBMTvpfld",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "강릉치킨포차",
+    "search_name": "강릉치킨포차",
+    "address_raw": "강원 강릉시 해안로 517 1층",
+    "hint": "강릉시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhJvQBPp5Os",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 4,
+  "places": [
+   {
+    "name_as_written": "AVA 아바 성수점",
+    "search_name": "AVA 아바 성수점",
+    "address_raw": "서울 성동구 아차산로 15-8 1층",
+    "hint": "성동구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "스타필드 하남",
+    "search_name": "AVA 아바 스타필드 하남",
+    "address_raw": null,
+    "hint": "하남시",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "현대백화점 코엑스",
+    "search_name": "AVA 아바 현대백화점 코엑스",
+    "address_raw": null,
+    "hint": "강남구 삼성동",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "medium"
+   },
+   {
+    "name_as_written": "아이파크몰 용산",
+    "search_name": "AVA 아바 아이파크몰 용산",
+    "address_raw": null,
+    "hint": "용산구",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhEwcqapNTd",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "토향",
+    "search_name": "토향",
+    "address_raw": "경기 파주시 탄현면 성동로 19-87",
+    "hint": "파주시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhDHLY-pehC",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "HOUSE OF BUTTER",
+    "search_name": "하우스오브버터",
+    "address_raw": null,
+    "hint": "군자",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhAskbkJVLk",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "통가마막창 암사직영점",
+    "search_name": "통가마막창 암사직영점",
+    "address_raw": "서울 강동구 상암로 28",
+    "hint": "강동구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg-BF6Hp1u8",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "컵누들 레시피"
+ },
+ {
+  "code": "Dg6_vhypf9K",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "고메램 강남점",
+    "search_name": "고메램 강남점",
+    "address_raw": "서울 서초구 강남대로 359 대우도씨에빛2차 지하 1층",
+    "hint": "서초구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg334rNJwuv",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "찌마기 구의점",
+    "search_name": "찌마기 구의점",
+    "address_raw": "서울 광진구 구의로 17",
+    "hint": "광진구",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1RzpmpR8X",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "호떡 조리법 글"
+ },
+ {
+  "code": "DhURsbHiRO6",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 15,
+  "places": [
+   {
+    "name_as_written": "사라오름",
+    "search_name": "사라오름",
+    "address_raw": "제주 서귀포시 남원읍 신례리 산2-1",
+    "hint": "서귀포시 남원읍",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "사려니숲길",
+    "search_name": "사려니숲길",
+    "address_raw": "제주 제주시 조천읍 교래리 산 137-1",
+    "hint": "제주시 조천읍",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "제동목장",
+    "search_name": "제동목장",
+    "address_raw": "제주 제주시 조천읍 교래리",
+    "hint": "제주시 조천읍",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "윗세오름",
+    "search_name": "윗세오름",
+    "address_raw": "제주 서귀포시 서호동",
+    "hint": "서귀포시",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "삼다수숲길",
+    "search_name": "삼다수숲길",
+    "address_raw": "제주 제주시 조천읍 교래리 산70-1",
+    "hint": "제주시 조천읍",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "바리메오름",
+    "search_name": "바리메오름",
+    "address_raw": "제주 제주시 애월읍 상가리 산 123",
+    "hint": "제주시 애월읍",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "샤이니숲길",
+    "search_name": "샤이니숲길",
+    "address_raw": "제주 제주시 조천읍 교래리 719-10",
+    "hint": "제주시 조천읍",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "한라산",
+    "search_name": "한라산",
+    "address_raw": "제주 서귀포시 토평동 산15-1",
+    "hint": "서귀포시",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "이승악오름",
+    "search_name": "이승악오름",
+    "address_raw": "제주 서귀포시 남원읍 서성로 308",
+    "hint": "서귀포시 남원읍",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "물영아리오름",
+    "search_name": "물영아리오름",
+    "address_raw": "제주 서귀포시 남원읍 수망리 산188",
+    "hint": "서귀포시 남원읍",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "안돌오름",
+    "search_name": "안돌오름",
+    "address_raw": "제주 제주시 구좌읍 송당리 산 66-2",
+    "hint": "제주시 구좌읍",
+    "phone": null,
+    "order": 10,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "산정호수",
+    "search_name": "산정호수",
+    "address_raw": "서귀포시 남원읍 신례리 산 2-1",
+    "hint": "서귀포시 남원읍",
+    "phone": null,
+    "order": 11,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "어승샘삼거리",
+    "search_name": "어승샘삼거리",
+    "address_raw": "제주 제주시 해안동",
+    "hint": "제주시",
+    "phone": null,
+    "order": 12,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "1100고지",
+    "search_name": "1100고지",
+    "address_raw": "제주 서귀포시 1100로 1555",
+    "hint": "서귀포시",
+    "phone": null,
+    "order": 13,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "노루손이오름",
+    "search_name": "노루손이오름",
+    "address_raw": "제주 제주시 연동 산137",
+    "hint": "제주시 연동",
+    "phone": null,
+    "order": 14,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSQYQtjJ66",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "도두슈퍼마켓",
+    "search_name": "도두슈퍼마켓",
+    "address_raw": "제주시 서해안로 135 1층",
+    "hint": "제주시",
+    "phone": "0507-1430-0352",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPLk_anBxz",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "해리포터금지된숲체험",
+    "search_name": "해리포터 금지된 숲 체험",
+    "address_raw": "제주 서귀포시 안덕면 일주서로 1836",
+    "hint": "서귀포시 안덕면",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhM_7LcjVau",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "제로정류장",
+    "search_name": "제로정류장",
+    "address_raw": "제주도 서귀포시 중앙로 50 , 1층",
+    "hint": "서귀포시",
+    "phone": "010-5319-0380",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhJ-iF9mW5K",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 14,
+  "places": [
+   {
+    "name_as_written": "에코랜드 겨울기차",
+    "search_name": "에코랜드 겨울기차",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "어승생 천연 삼거리 눈썰매장",
+    "search_name": "어승생 천연 삼거리 눈썰매장",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "보롬왓 산타기차",
+    "search_name": "보롬왓 산타기차",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "제주온쉼",
+    "search_name": "제주온쉼",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "산방산 탄산온천",
+    "search_name": "산방산 탄산온천",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "1100고지 휴게소",
+    "search_name": "1100고지 휴게소",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "세화 오몽 크리스마스 마을",
+    "search_name": "세화 오몽 크리스마스 마을",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "목화오름",
+    "search_name": "목화오름",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "한라산",
+    "search_name": "한라산",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "해리포터 금지된 숲",
+    "search_name": "해리포터 금지된 숲",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 9,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "어린왕자감귤밭",
+    "search_name": "어린왕자감귤밭",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 10,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "카르마커피 제주",
+    "search_name": "카르마커피 제주",
+    "address_raw": null,
+    "hint": "제주",
+    "phone": null,
+    "order": 11,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhHZuMMlsR7",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhE07KVGl-i",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 9,
+  "places": [
+   {
+    "name_as_written": "대정쌍둥이식당",
+    "search_name": "대정쌍둥이식당",
+    "address_raw": "서귀포시 대정읍 하모리 625-3",
+    "hint": "서귀포시 대정읍",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "만배회센터",
+    "search_name": "만배회센터",
+    "address_raw": "제주시 연동 1501-12",
+    "hint": "제주시 연동",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "삼바리회센타",
+    "search_name": "삼바리회센타",
+    "address_raw": "제주시 도남동 921-44",
+    "hint": "제주시 도남동",
+    "phone": null,
+    "order": 2,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "어상횟집",
+    "search_name": "어상횟집",
+    "address_raw": "제주시 2588-1",
+    "hint": "제주시",
+    "phone": null,
+    "order": 3,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "한라회센타",
+    "search_name": "한라회센타",
+    "address_raw": "제주시 일도이동 74-5",
+    "hint": "제주시 일도이동",
+    "phone": null,
+    "order": 4,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "황금물고기",
+    "search_name": "황금물고기",
+    "address_raw": "서귀포시 대정읍 하모리 770-38",
+    "hint": "서귀포시 대정읍",
+    "phone": null,
+    "order": 5,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "신토불이수산",
+    "search_name": "신토불이수산",
+    "address_raw": "제주시 노형동 2514-6",
+    "hint": "제주시 노형동",
+    "phone": null,
+    "order": 6,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "항구식당",
+    "search_name": "항구식당",
+    "address_raw": "서귀포시 대정읍 하모리 770-7",
+    "hint": "서귀포시 대정읍",
+    "phone": null,
+    "order": 7,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "모슬포수산",
+    "search_name": "모슬포수산",
+    "address_raw": "서귀포시 대정읍 하모리 2127-6",
+    "hint": "서귀포시 대정읍",
+    "phone": null,
+    "order": 8,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhCjPSIG29a",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 2,
+  "places": [
+   {
+    "name_as_written": "무신사 제주탑동점",
+    "search_name": "무신사 제주탑동점",
+    "address_raw": "제주시 건입동 1441",
+    "hint": "제주시 건입동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   },
+   {
+    "name_as_written": "목화오름",
+    "search_name": "목화오름",
+    "address_raw": "서귀포시 안덕면 광평리 319",
+    "hint": "서귀포시 안덕면",
+    "phone": null,
+    "order": 1,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhCXqouDw_G",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "산방산",
+    "search_name": "산방산 유채꽃밭",
+    "address_raw": "서귀포시 안덕면 사계리 385-1",
+    "hint": "서귀포시 안덕면 사계리",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "medium"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhCDjyNDzUw",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "화산 제주신화월드점",
+    "search_name": "화산 제주신화월드점",
+    "address_raw": "제주 서귀포시 안덕면 신화역사로 304번길 38",
+    "hint": "서귀포시 안덕면",
+    "phone": "0507-1370-9059",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhAO3U-lHqj",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "베이커리온유",
+    "search_name": "베이커리온유",
+    "address_raw": "제주 제주시 우정로 80",
+    "hint": "제주시",
+    "phone": "0507-1377-4240",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg_rX5qmboa",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg9Oj2pGSh6",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "커먼커먼",
+    "search_name": "커먼커먼",
+    "address_raw": "제주 제주시 용담일동 2822-20",
+    "hint": "제주시 용담일동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg9J-RPjcZO",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "목화오름",
+    "search_name": "목화오름",
+    "address_raw": "제주 서귀포시 안덕면 광평리 319",
+    "hint": "서귀포시 안덕면",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg6h00kGbE7",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg1YKsHCjOA",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "김녕미로공원",
+    "search_name": "김녕미로공원",
+    "address_raw": "제주 제주시 구좌읍 만장굴길 122",
+    "hint": "제주시 구좌읍",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhXWZQHPQEJ",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "장생포 고래문화마을",
+    "search_name": "장생포 고래문화마을",
+    "address_raw": null,
+    "hint": "울산 남구 장생포",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhU7FxJIMVm",
+  "relevant": true,
+  "need_media": true,
+  "overseas": false,
+  "expected": 5,
+  "places": [],
+  "skip_reason": null
+ },
+ {
+  "code": "DhSTygrvQ0U",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "첨성대",
+    "search_name": "경주 첨성대",
+    "address_raw": null,
+    "hint": "경주시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhPtb19PRVL",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "헐스",
+    "search_name": "헐스 카페",
+    "address_raw": null,
+    "hint": "부산",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhNKsjmP6l4",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "거제 농업개발원 거제동백원",
+    "search_name": "거제동백원",
+    "address_raw": null,
+    "hint": "거제시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhKhwHNTpk9",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "겨울 패딩 유머 릴스"
+ },
+ {
+  "code": "DhKBZouvi3_",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "첫눈 근황 글"
+ },
+ {
+  "code": "DhIEPTnPXn3",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "롤링핀 시지점",
+    "search_name": "롤링핀 시지점",
+    "address_raw": null,
+    "hint": "대구 시지",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhFaCpGPd1J",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "아르세",
+    "search_name": "통영 아르세",
+    "address_raw": null,
+    "hint": "통영시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhC4I9bvJaR",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "퍼시먼커피",
+    "search_name": "퍼시먼커피",
+    "address_raw": null,
+    "hint": "창원시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhCFTeXiIl-",
+  "relevant": false,
+  "need_media": false,
+  "overseas": false,
+  "expected": null,
+  "places": [],
+  "skip_reason": "지점 단서 없는 이삭토스트 메뉴 글"
+ },
+ {
+  "code": "Dg9rF2QPCsD",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "양산천",
+    "search_name": "양산천",
+    "address_raw": null,
+    "hint": "양산시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg7G6V0vkVi",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "노산공원",
+    "search_name": "사천 노산공원",
+    "address_raw": null,
+    "hint": "사천시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "Dg15QC-v-nS",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "황산공원",
+    "search_name": "양산 황산공원 불빛정원",
+    "address_raw": null,
+    "hint": "양산시",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ },
+ {
+  "code": "DhXScOLPuJu",
+  "relevant": true,
+  "need_media": false,
+  "overseas": false,
+  "expected": 1,
+  "places": [
+   {
+    "name_as_written": "쇼멘도",
+    "search_name": "쇼멘도",
+    "address_raw": "서울 마포구 동교로46길 24-2 1층",
+    "hint": "마포구 연남동",
+    "phone": null,
+    "order": 0,
+    "from": "caption",
+    "confidence": "high"
+   }
+  ],
+  "skip_reason": null
+ }
+]
