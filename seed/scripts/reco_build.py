@@ -46,6 +46,7 @@ for k, v in GF.items():
     c, o = k.split(":", 1); m = o.startswith("m:"); n = 90 if m else int(o)   # 감사가 찾은 빠진 해외 장소는 글의 칸 뒤
     if k not in F: by[c].append((n, {"provider": "GOOGLE", **v, "name": v.get("missing") or (AC.get(k) or {}).get("name") or v.get("name")}))
 for k, v in js("app_extra.json").items(): c, o = k.rsplit(":", 1); by[c] = [x for x in by[c] if x[0] != int(o)] + [(int(o), v)]   # 카카오맵 웹에서 찾은 되살린 칸
+BEFORE = {r["shortcode"] for r in json.load(open(R / "seed_data.json"))["reels"]} if (R / "seed_data.json").exists() else set()   # 이미 조립한 글은 표지 원본이 없어도 넣는다(운영에 넣은 회차의 사진 폴더는 2026-12-26 에 지웠다)
 places, gplaces, reels, out = {}, {}, [], collections.Counter()
 for c, p in posts.items():
     if c not in by: continue
@@ -63,7 +64,7 @@ for c, p in posts.items():
         ids.append(i); order.append(f"KAKAO:{i}")
         if i not in places: places[i] = {**place(i), "source_address": r.get("address_raw"), "thumbnail_file": f"media/{c}/cover.jpg", "opening_hours": det[i].get("opening_hours") or None, "menus": det[i].get("menus") or None}
     if not order: out["장소 없음"] += 1; continue
-    if not (M / c / "cover.jpg").exists(): out["표지 없음"] += 1; continue
+    if not (M / c / "cover.jpg").exists() and c not in BEFORE: out["표지 없음"] += 1; continue
     mt = int(p["media_type"])
     reels.append({"shortcode": c, "canonical_url": f"https://www.instagram.com/{'reel' if mt == 2 else 'p'}/{c}/", "author_username": p.get("owner") or p["handle"], "description": p.get("caption"), "thumbnail_file": f"media/{c}/cover.jpg",
                   "kakao_place_ids": ids, **({"google_place_ids": [x[7:] for x in order if x.startswith("GOOGLE:")]} if len(order) > len(ids) else {}), **({"place_order": order} if ids and len(order) > len(ids) else {}), "taken_at": int(p["taken_at"]), "media_type": mt, "unresolved_places": missed})
