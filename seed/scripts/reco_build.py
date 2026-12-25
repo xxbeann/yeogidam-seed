@@ -29,7 +29,7 @@ def place(i):
     d, v = det[i], view.get(i)
     if v and v.get("via") == "api" and SIDO.match(v.get("address") or ""): p = {k: v.get(k) for k in ("kakao_place_id", "name", "category", "road_address", "address", "latitude", "longitude", "telephone")}
     else:
-        cat = " > ".join(dict.fromkeys(reversed(d.get("category") or []))) or None
+        cat = " > ".join(dict.fromkeys((d.get("category") or [])[1:])) or None   # 상세의 category 는 [맨 끝 분류, 큰 분류, 중간, 작은] 순서다. 앱은 첫 낱말로 지도 아이콘을 정한다
         p = kakao_form.api_form({"kakao_place_id": i, "name": d["name"], "category": (v or {}).get("category") or cat, "road_address": (v or {}).get("road_address") or d.get("road"), "address": d.get("jibun"), "latitude": d["lat"], "longitude": d["lon"], "telephone": (v or {}).get("telephone")})
     p["kakao_place_id"] = i; p["name"] = p["name"].strip(); p["address"] = (p.get("address") or "").strip() or None
     return {**p, "latitude": float(p["latitude"]), "longitude": float(p["longitude"])}
@@ -70,6 +70,7 @@ for c, p in posts.items():
                   "kakao_place_ids": ids, **({"google_place_ids": [x[7:] for x in order if x.startswith("GOOGLE:")]} if len(order) > len(ids) else {}), **({"place_order": order} if ids and len(order) > len(ids) else {}), "taken_at": int(p["taken_at"]), "media_type": mt, "unresolved_places": missed})
 kakao_form.save_cache()
 ug = {i for r in reels for i in r.get("google_place_ids") or []}; gplaces = {k: v for k, v in gplaces.items() if k in ug}; used = {i for r in reels for i in r["kakao_place_ids"]}; places = {k: v for k, v in places.items() if k in used}
+import seed_guard; seed_guard.check(R / "seed_data.json", len(reels))
 json.dump({"google_places": list(gplaces.values()), "seed_user_id": None, "zone": RZ, "round": RR, "note": META.get("note", "인스타 추천이 겹치고 회원이 공유한 적 있는 55계정의 최근 30일 글(2026-11-24 부터 12-24 까지). 장소 종류를 가리지 않는다."), "places": list(places.values()), "reels": reels}, open(R / "seed_data.json", "w"), ensure_ascii=False, indent=1)
 with open(R / "reels.csv", "w", newline="") as f:
     w = csv.writer(f); w.writerow(["shortcode", "canonical_url", "author_username", "taken_at", "media_type", "thumbnail_file", "place_count"])

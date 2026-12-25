@@ -19,11 +19,13 @@ MONTHS = ["January","February","March","April","May","June","July","August","Sep
 def og_desc(p):
     d = datetime.datetime.fromtimestamp(p["taken_at"]); cap = (p.get("caption") or "").strip()
     return f"{p.get('like_count') or 0:,} likes, 0 comments - {p['author']} - {MONTHS[d.month-1]} {d.day}, {d.year}: \"{cap}\"."
+import seed_guard
+OLD = seed_guard.old_thumbs(ctx.round_dir / "seed_data.json")
 def thumb(code, mt):
     d = ctx.media / code
     for name in ["cover.jpg"] + (["0.jpg"] if mt == 1 else ["slide_00.jpg"] if mt == 8 else ["f01.jpg"]):
         if (d / name).exists(): return str((d / name).relative_to(ctx.zone_dir))   # zone 디렉터리 기준 상대 경로
-    return None
+    return OLD.get(code)   # 이미 넣은 글은 사진 원본을 지웠어도 앞서 적은 경로를 쓴다
 DUP = set(json.load(open(ctx.d("dup_drop")))) if ctx.d("dup_drop").exists() else set()
 CLOSED = set(json.load(open(ctx.data / "closed_place_ids.json"))) if (ctx.data / "closed_place_ids.json").exists() else set()   # 폐업으로 확인한 장소(카카오에는 아직 남아 있어도 붙이지 않는다)
 places, reels = {}, []
@@ -46,7 +48,7 @@ for sc, pls in merged.items():
     if not ids or not t: continue
     reels.append({"shortcode": sc, "canonical_url": f"https://www.instagram.com/{'reel' if p['media_type']==2 else 'p'}/{sc}/", "author_username": p["author"],
                   "description": og_desc(p), "thumbnail_file": t, "kakao_place_ids": ids, "taken_at": p["taken_at"], "media_type": p["media_type"]})
-R = ctx.round_dir
+R = ctx.round_dir; seed_guard.check(R / "seed_data.json", len(reels))
 json.dump({"seed_user_id": SEED_USER, "zone": ctx.zone_id, "round": ctx.round_id, "places": list(places.values()), "reels": reels}, open(R / "seed_data.json", "w"), ensure_ascii=False, indent=1)
 with open(R / "reels.csv", "w", newline="") as f:
     w = csv.writer(f); w.writerow(["shortcode","canonical_url","author_username","taken_at","media_type","thumbnail_file","place_count"])

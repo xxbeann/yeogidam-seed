@@ -12586,21 +12586,6 @@
    "thumbnail_file": "media/DhWtUa8n3wa/cover.jpg"
   },
   {
-   "google_place_id": "ChIJNc0j6G3raDURpwhxJHTL2DU",
-   "name": "부산광역시",
-   "local_name": null,
-   "country_code": "KR",
-   "address": "대한민국 부산광역시",
-   "latitude": 35.173112100000004,
-   "longitude": 129.0714122,
-   "category": null,
-   "existing_place_id": null,
-   "address_place": false,
-   "source": "Places API 텍스트 검색(2026-12-25), 두 번 감사",
-   "note": null,
-   "thumbnail_file": "media/DhWtUa8n3wa/cover.jpg"
-  },
-  {
    "google_place_id": "ChIJ8eKrsHeWTY8RTuV3zE_cbqU",
    "name": "Isla Holbox",
    "local_name": null,
@@ -12674,21 +12659,6 @@
    "source": "Places API 텍스트 검색(2026-12-25), 두 번 감사",
    "note": null,
    "thumbnail_file": "media/DhWtUa8n3wa/cover.jpg"
-  },
-  {
-   "google_place_id": "ChIJiY2WWew3YjURbnqgJX0MFQ4",
-   "name": "강원특별자치도",
-   "local_name": null,
-   "country_code": "KR",
-   "address": "대한민국 강원특별자치도",
-   "latitude": 37.8271997,
-   "longitude": 128.3165725,
-   "category": null,
-   "existing_place_id": null,
-   "address_place": false,
-   "source": "Places API 텍스트 검색(2026-12-25), 두 번 감사",
-   "note": null,
-   "thumbnail_file": "media/DhPQMVNEzPx/cover.jpg"
   },
   {
    "google_place_id": "ChIJk4jbBYqWuEwRAzro8GMtxY8",
@@ -76708,7 +76678,7 @@
   {
    "kakao_place_id": "27190216",
    "name": "금강신관공원",
-   "category": "공원 > 여행",
+   "category": "여행 > 공원",
    "road_address": null,
    "address": "충남 공주시 신관동 439-2",
    "latitude": 36.46733748775051,
@@ -133928,7 +133898,7 @@
   {
    "kakao_place_id": "636198455",
    "name": "멘모찌 광주본점",
-   "category": "일식 > 음식점",
+   "category": "음식점 > 일식",
    "road_address": "전남광주통합특별시 광산구 수완로50번길 44-11",
    "address": "전남광주통합특별시 광산구 수완동 1749",
    "latitude": 35.187921450066334,
@@ -165189,7 +165159,7 @@
   {
    "kakao_place_id": "25294864",
    "name": "수태골",
-   "category": "계곡 > 관광,명소 > 여행",
+   "category": "여행 > 관광,명소 > 계곡",
    "road_address": null,
    "address": "대구 동구 용수동",
    "latitude": 35.98740820322917,
@@ -204889,7 +204859,7 @@
   {
    "kakao_place_id": "10573958",
    "name": "어승생삼거리",
-   "category": "교차로 > 도로시설 > 교통,수송",
+   "category": "교통,수송 > 도로시설 > 교차로",
    "road_address": null,
    "address": "제주특별자치도 제주시 해안동 산 63-43",
    "latitude": 33.41515531871762,
@@ -209573,7 +209543,7 @@
   {
    "kakao_place_id": "8159415",
    "name": "협재해수욕장",
-   "category": "해수욕장,해변 > 관광,명소 > 여행",
+   "category": "여행 > 관광,명소 > 해수욕장,해변",
    "road_address": null,
    "address": "제주특별자치도 제주시 한림읍 협재리",
    "latitude": 33.39431269193594,
@@ -209587,7 +209557,7 @@
   {
    "kakao_place_id": "11055702",
    "name": "사계해변",
-   "category": "해수욕장,해변 > 관광,명소 > 여행",
+   "category": "여행 > 관광,명소 > 해수욕장,해변",
    "road_address": null,
    "address": "제주특별자치도 서귀포시 안덕면 사계리",
    "latitude": 33.22865827037559,
@@ -224546,7 +224516,7 @@
   {
    "kakao_place_id": "2082360167",
    "name": "비바쌀롱",
-   "category": "인테리어 > 건설,건축 > 서비스,산업",
+   "category": "서비스,산업 > 건설,건축 > 인테리어",
    "road_address": "서울 용산구 소월로20길 36",
    "address": "서울 용산구 용산동2가 1-58",
    "latitude": 37.54501205161467,
@@ -231615,7 +231585,7 @@
   {
    "kakao_place_id": "11076839",
    "name": "무악산동봉수대터",
-   "category": "봉수대 > 문화유적 > 관광,명소 > 여행",
+   "category": "여행 > 관광,명소 > 문화유적 > 봉수대",
    "road_address": null,
    "address": "서울 서대문구 봉원동 산 1",
    "latitude": 37.576842390922415,
@@ -231786,7 +231756,7 @@
   {
    "kakao_place_id": "8228404",
    "name": "고삼저수지",
-   "category": "호수 > 관광,명소 > 여행",
+   "category": "여행 > 관광,명소 > 호수",
    "road_address": null,
    "address": "경기 안성시 고삼면 봉산리 495",
    "latitude": 37.0824115777624,
@@ -279989,7 +279959,7 @@
   {
    "kakao_place_id": "8061267",
    "name": "모래시계공원",
-   "category": "도시근린공원 > 공원 > 여행",
+   "category": "여행 > 공원 > 도시근린공원",
    "road_address": null,
    "address": "강원특별자치도 강릉시 강동면 정동진리 7-1",
    "latitude": 37.68710756261275,
@@ -298547,7 +298517,6 @@
     "ChIJoa4nX2HyVDURoQquLKTzHh8",
     "ChIJvQvEyJ4FdZURk8_TwoMB3Zs",
     "ChIJDbBC-TKhLYcR_Y5s-iPFSFU",
-    "ChIJNc0j6G3raDURpwhxJHTL2DU",
     "ChIJ8eKrsHeWTY8RTuV3zE_cbqU",
     "ChIJT8NR6oygLhMR9MdPiCrrOc4",
     "ChIJW9VpO6rvkGsRJdQ1siH39ic",
@@ -298556,7 +298525,9 @@
    ],
    "taken_at": 1798165800,
    "media_type": 8,
-   "unresolved_places": []
+   "unresolved_places": [
+    "부산광역시"
+   ]
   },
   {
    "shortcode": "DhVIBeOn12S",
@@ -298779,7 +298750,6 @@
    "thumbnail_file": "media/DhPQMVNEzPx/cover.jpg",
    "kakao_place_ids": [],
    "google_place_ids": [
-    "ChIJiY2WWew3YjURbnqgJX0MFQ4",
     "ChIJk4jbBYqWuEwRAzro8GMtxY8",
     "ChIJVVVVVcJVBGARuNQU9Pgqjbk",
     "ChIJfyC9NI9-UDcRbm1JfxH2Xg8",
@@ -298792,6 +298762,7 @@
    "taken_at": 1797915601,
    "media_type": 8,
    "unresolved_places": [
+    "강원특별자치도",
     "?"
    ]
   },

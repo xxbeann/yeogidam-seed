@@ -81,11 +81,13 @@ def place_view(pid, cands):   # 후보에 있으면 그 값을, 없으면 카카
     if not d or not d.get("lat"): raise SystemExit(f"카카오 장소 {pid} 를 찾지 못함")
     return {"kakao_place_id": str(pid), "name": d["name"], "category": d.get("category"), "road_address": d.get("road_address"), "address": d.get("jibun"),
             "latitude": float(d["lat"]), "longitude": float(d["lon"]), "telephone": d.get("tel")}
+import seed_guard
+OLD = seed_guard.old_thumbs(ROOT / "seed_data.json")
 def media_file(code):
     d = ROOT / "media" / code
     for n in ("cover.jpg", "0.jpg", "slide_00.jpg"):
         if (d / n).exists(): return f"media/{code}/{n}"
-    return None
+    return OLD.get(code)   # 이미 넣은 글은 사진 원본을 지웠어도 앞서 적은 경로를 쓴다
 
 reels, places, excluded, google_places = [], {}, [], {}
 for code, status, reason, *rest in targets:
@@ -144,6 +146,7 @@ for code, status, reason, *rest in targets:
                   "description": p.get("caption"), "thumbnail_file": media_file(code), "kakao_place_ids": ids, "taken_at": p.get("taken_at"), "media_type": p["media_type"],
                   **afr, "unresolved_places": missed, **extra})
 out = ({"google_places": list(google_places.values())} if google_places else {}) | {"seed_user_id": None, "zone": ROOT.name, "round": ROUND, "note": NOTE, "places": list(places.values()), "reels": reels}
+seed_guard.check(ROOT / "seed_data.json", len(out["reels"]))
 json.dump(out, open(ROOT / "seed_data.json", "w"), ensure_ascii=False, indent=1)
 json.dump(excluded, open(ROOT / "excluded.json", "w"), ensure_ascii=False, indent=1)
 kakao_form.save_cache()

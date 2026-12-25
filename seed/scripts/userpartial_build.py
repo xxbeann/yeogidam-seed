@@ -37,11 +37,13 @@ REMOVE = {(d["code"], str(d["kakao_place_id"])): d for d in json.load(open(DATA 
 kakao_form.use_cache(DATA / "kakao_api_cache.json")
 adds, add_missed = appstd.load(DATA)   # 앱 2.0.0 기준으로 더한 장소(appstd_resolve.py, 2026-10-19)
 api_form = kakao_form.api_form
+import seed_guard
+OLD = seed_guard.old_thumbs(ROOT / "seed_data.json")
 def media_file(code):
     d = ROOT / "media" / code
     for n in ("cover.jpg", "0.jpg", "slide_00.jpg"):
         if (d / n).exists(): return f"media/{code}/{n}"
-    return None
+    return OLD.get(code)   # 이미 넣은 글은 사진 원본을 지웠어도 앞서 적은 경로를 쓴다
 def place_detail(code, pid, source_address):   # 시드 후보 → Supabase 장소 상세 → 카카오맵 웹 상세 순서로 찾는다
     for row in resolved.get(code, []):
         for c in [row.get("picked")] + (row.get("candidates") or []):
@@ -114,6 +116,7 @@ for code, sbids in SB.items():
 out = {"seed_user_id": None, "zone": "_userpartial", "round": "2026-10-17",
        "note": "운영 Supabase 가 장소를 일부만 찾은 실사용자 게시물을 시드 규칙으로 다시 분석한 결과. kakao_place_ids 는 Supabase 가 찾은 장소와 새로 찾은 장소(new_place_ids)를 게시물 순서대로 모두 담는다. 시드 회차가 아니며 data-migration 이 따로 읽는다.",
        "places": list(places.values()), "reels": reels}
+seed_guard.check(ROOT / "seed_data.json", len(out["reels"]))
 json.dump(out, open(ROOT / "seed_data.json", "w"), ensure_ascii=False, indent=1)
 kakao_form.save_cache()
 for w in warn: print("주의", w)
