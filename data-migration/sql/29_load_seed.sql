@@ -122,8 +122,10 @@ SELECT IF(NOT EXISTS (SELECT 1 FROM sl_place
                                  OR (map_provider = 'GOOGLE' AND place_key = CONCAT('GOOGLE:', external_place_id)))
                          OR (expected_place_id IS NOT NULL AND NOT (place_id <=> expected_place_id))), 'ok',
           (SELECT 'stop' UNION SELECT 'place key, provider or expected place is wrong')) AS assert_place_keys;
-SELECT IF(NOT EXISTS (SELECT 1 FROM sl_place p JOIN map_place mm ON mm.kakao_place_id = p.place_key AND mm.gone = 1), 'ok',
-          (SELECT 'stop' UNION SELECT 'map_place row is gone')) AS assert_map_place;
+-- 예전에 우리가 지운 장소(gone = 1)를 새 게시물이 쓰면 다시 넣는다. 지웠다고 적었는데 운영에 있으면 기록이 어긋난 것이라 멈춘다.
+SELECT IF(NOT EXISTS (SELECT 1 FROM sl_place p JOIN map_place mm ON mm.kakao_place_id = p.place_key AND mm.gone = 1
+                      WHERE p.place_new = 0), 'ok',
+          (SELECT 'stop' UNION SELECT 'map_place row is gone but place exists')) AS assert_map_place;
 
 -- 미리 보기: 게시물, 장소, 회원 공유와 보관이 얼마나 바뀌는지
 SELECT COUNT(*) AS reels, SUM(existed = 0) AS new_media, SUM(existed = 1) AS existing_media, SUM(share_new) AS shares_to_add,
@@ -191,6 +193,11 @@ UPDATE sl_place p
 JOIN {{TARGET}}.places c ON c.map_provider = p.map_provider AND c.external_place_id = p.external_place_id
 SET p.place_id = c.id
 WHERE p.place_new = 1;
+-- 예전에 지운 장소를 다시 넣었으면 옛 기록을 빼고 이번 batch로 적는다(되돌리기가 이번 batch에서 지운다).
+DELETE mm FROM map_place mm
+JOIN sl_place p ON p.place_key = mm.kakao_place_id AND p.place_new = 1
+JOIN sl_reel r ON r.ord = p.reel_ord AND r.existed = 0
+WHERE mm.gone = 1;
 INSERT INTO map_place (kakao_place_id, place_id, inserted, batch_id, snap)
 SELECT f.place_key, x.id, f.place_new, @b,
        SHA2(CONCAT_WS('|', x.name, x.category, x.land_lot_address, x.road_address, x.latitude, x.longitude, x.telephone,
