@@ -15,7 +15,7 @@
 
 - 결과물: `rounds/reco2-1225/` 의 `seed_data.json`, `reels.csv`, `places.csv`, `reel_places.csv`, `round.json`, `REVIEW_recommended.md` 와 `accounts.csv`, `collection-log.md`.
 - 숫자: 게시물 1,772, 카카오 장소 2,401, Google 장소 955, 연결 3,988(홈플러스 시화점 글은 곧 문을 닫는 매장이라 2026-12-26 사용자 결정으로 뺌). `reco_ledger.py` 빈틈 0, `reco_prechecks.py` 형식 오류 0.
-- 적재일은 2026-12-26 으로 조립했다. 다른 날에 넣으면 `reco_build.py <적재일>`, `reco_prechecks.py`, `reco_round_files.py <적재일>` 을 다시 돌려 끝난 행사 글을 뺀다. 12월 27일에 끝나는 글이 8개다.
+- 운영 반영 끝(2026-12-26 03:21 KST, batch 107, 새 게시물 1,764, 새 장소 2,097, 연결 3,976, 바뀐 회원 행 0). 앞 회차와 함께 넣었고 운영 게시물 번호는 19712 부터 25570 사이다.
 - 확신이 낮은 연결과 다시 볼 만한 빈칸은 `REVIEW_recommended.md` 에 글 링크와 함께 적었다.
 - 고친 스크립트: `reco_final_check.py` 가 Google 장소도 싣고, 해외 확인 묶음 `in_over.md` 를 만든다.
 
