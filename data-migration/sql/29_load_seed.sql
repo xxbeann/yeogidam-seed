@@ -6,8 +6,8 @@
 -- 규칙
 -- - 게시물이 운영에 없으면 SEEDED, 성공, 버전 0으로 넣는다(캡션, 작성자, 표지 키는 seed 값). 장소는 seed 순서대로 붙인다.
 -- - 게시물이 운영에 이미 있으면 게시물과 장소는 건드리지 않는다. 성공 게시물이 아니거나 추출 중인 공유가 있으면 멈춘다.
--- - 장소는 26_fill_batch.sql처럼 (map_provider, external_place_id)로 찾고, 없으면 넣는다(사진은 그 장소가 처음 나온 게시물의
---   표지 INSTAGRAM). 운영에 있던 장소는 영업시간과 메뉴가 비어 있을 때만 채운다.
+-- - 장소는 26_fill_batch.sql처럼 (map_provider, external_place_id)로 찾고, 없으면 넣는다(사진은 카카오 대표 사진 KAKAO를 먼저 쓰고,
+--   없으면 그 장소가 처음 나온 게시물의 표지 INSTAGRAM). 운영에 있던 장소는 영업시간과 메뉴가 비어 있을 때만 채운다.
 -- - @member가 있으면 게시물마다 그 회원의 공유를 하나 넣는다(지우지 않은 공유가 이미 있으면 넘긴다). 공유한 게시물의 장소는
 --   모두 보관하고(없을 때만) 공유마다 잇는다. 공유 시각은 넣는 시각에서 순서대로 1초씩 앞당겨 첫 게시물이 히스토리 맨 위에 온다.
 -- - 기록은 mg_batch, map_media(넣은 게시물), map_place, map_share(넣은 공유, src_reel_id는 UUID), mg_conv_row(게시물의 장소,
@@ -70,6 +70,7 @@ CREATE TABLE sl_place
     telephone         VARCHAR(30),
     opening_hours     JSON,
     menus             JSON,
+    thumbnail_key     VARCHAR(255),
     place_id          BIGINT,
     place_new         TINYINT         NOT NULL DEFAULT 0,
     PRIMARY KEY (reel_ord, slot),
@@ -176,13 +177,15 @@ SET @now = UTC_TIMESTAMP(6);
 SELECT COUNT(*) INTO @locked_media FROM {{TARGET}}.media WHERE id IN (SELECT media_id FROM sl_reel WHERE existed = 1) FOR UPDATE;
 
 -- ==== apply ====
--- 1. 장소: 새 게시물의 장소 가운데 운영에 없는 장소를 한 번씩 넣는다. 사진은 그 장소가 처음 나온 게시물의 표지를 쓴다.
+-- 1. 장소: 새 게시물의 장소 가운데 운영에 없는 장소를 한 번씩 넣는다. 사진은 카카오 대표 사진을 먼저 쓰고, 없으면 그 장소가 처음 나온 게시물의
+--    표지를 쓴다(앱의 PlaceThumbnailService와 같은 순서).
 INSERT INTO {{TARGET}}.places (map_provider, external_place_id, country_code, kakao_place_id, name, category, land_lot_address,
                                road_address, latitude, longitude, kakao_place_url, telephone, thumbnail_key, thumbnail_source,
                                opening_hours, menus, created_at)
 SELECT p.map_provider, p.external_place_id, p.country_code, IF(p.map_provider = 'KAKAO', p.external_place_id, NULL), p.name,
-       p.category, p.land_lot_address, p.road_address, p.latitude, p.longitude, p.kakao_place_url, p.telephone, r.thumbnail_key,
-       IF(r.thumbnail_key IS NULL, NULL, 'INSTAGRAM'), p.opening_hours, p.menus, @now
+       p.category, p.land_lot_address, p.road_address, p.latitude, p.longitude, p.kakao_place_url, p.telephone,
+       COALESCE(p.thumbnail_key, r.thumbnail_key),
+       CASE WHEN p.thumbnail_key IS NOT NULL THEN 'KAKAO' WHEN r.thumbnail_key IS NOT NULL THEN 'INSTAGRAM' END, p.opening_hours, p.menus, @now
 FROM (SELECT p.place_key, MIN(p.reel_ord) AS reel_ord
       FROM sl_place p JOIN sl_reel r ON r.ord = p.reel_ord
       WHERE r.existed = 0 AND p.place_new = 1 GROUP BY p.place_key) f

@@ -10,6 +10,8 @@
 kakao_place_ids와 places, 해외 장소는 google_places와 google_place_ids). 운영에 이미 있는 게시물은 SQL이 찾아 공유만 붙인다.
 새 게시물의 표지 키는 yeogidam/prod/instagram-thumbnails/<shortcode>.webp이고, upload_thumbnails.py가 올린 기록
 (work/upload/uploaded_keys.txt)에 있을 때만 넣는다. 올리지 않은 게시물은 표지 없이 들어가니 먼저 올린다.
+새 카카오 장소의 사진은 yeogidam/prod/place-thumbnails/<카카오 id>.webp를 먼저 쓰고, 올린 기록에 없으면 게시물 표지를 쓴다.
+그래서 fetch_images.py kakao, prepare_thumbnails.py --only kakao, upload_thumbnails.py --only place를 먼저 돌린다.
 --thumbs-prepared를 주면 prepare_thumbnails.py가 만든 로컬 WebP(work/thumbs/<키>)가 있는 키도 넣는다. 정콩 확인 뒤 표지를
 올리고 바로 넣을 때 쓰고, 넣기 전에 키가 모두 올린 기록에 있는지 다시 본다.
 결과는 work/batch/<이름>/batch.sql, preflight.sql(확인과 미리 보기, 작업용 DB의 sl_* 표만 씀), batch.b64다.
@@ -29,6 +31,7 @@ from make_batch import COLLATION, ROOT, SECTION, google_place_row, place_refs, p
 
 TEMPLATE = os.path.join(ROOT, "sql", "29_load_seed.sql")
 THUMB_PREFIX = "yeogidam/prod/instagram-thumbnails/"
+PLACE_PREFIX = "yeogidam/prod/place-thumbnails/"
 
 
 def sections():
@@ -41,8 +44,9 @@ def uploaded_keys(prepared=False):
     keys = set(open(path, encoding="utf-8").read().split()) if os.path.exists(path) else set()
     if prepared:
         base = os.path.join(ROOT, "work", "thumbs")
-        for folder, _, files in os.walk(os.path.join(base, THUMB_PREFIX.rstrip("/"))):
-            keys |= {os.path.relpath(os.path.join(folder, f), base) for f in files if f.endswith(".webp")}
+        for prefix in (THUMB_PREFIX, PLACE_PREFIX):
+            for folder, _, files in os.walk(os.path.join(base, prefix.rstrip("/"))):
+                keys |= {os.path.relpath(os.path.join(folder, f), base) for f in files if f.endswith(".webp")}
     return keys
 
 
@@ -51,6 +55,16 @@ def ids_list(value):
     if isinstance(value, str):
         value = ast.literal_eval(value) if value.strip() else []
     return [str(v) for v in value or []]
+
+
+def with_photo(row, provider, place_id, uploaded):
+    """place_row가 만든 한 줄 끝에 카카오 대표 사진 키를 더한다. 올린 사진이 없거나 Google 장소면 NULL이고 SQL이 게시물 표지를 쓴다."""
+    key = PLACE_PREFIX + place_id + ".webp"
+    return row[:-1] + ", " + quote(key if provider == "KAKAO" and key in uploaded else None) + ")"
+
+
+def no_place_photo(place_ids, uploaded):
+    return {i for i in place_ids if PLACE_PREFIX + i + ".webp" not in uploaded}
 
 
 def seed_rows(path, round_, shortcodes, fetched, uploaded):
@@ -67,7 +81,7 @@ def seed_rows(path, round_, shortcodes, fetched, uploaded):
         missing = set(shortcodes) - {r["shortcode"] for r in reels}
         if missing:
             raise SystemExit(f"seed 파일에 없는 shortcode가 있습니다: {sorted(missing)}")
-    reel_rows, place_rows, listing, no_thumb = [], [], [], []
+    reel_rows, place_rows, listing, no_thumb, kakao_ids = [], [], [], [], set()
     for reel in reels:
         reel = dict(reel, kakao_place_ids=ids_list(reel.get("kakao_place_ids")), google_place_ids=ids_list(reel.get("google_place_ids")))
         refs = place_refs(reel)
@@ -89,14 +103,15 @@ def seed_rows(path, round_, shortcodes, fetched, uploaded):
         names = []
         for slot, (provider, place_id) in enumerate(refs, start=1):
             if provider == "KAKAO":
-                place_rows.append(place_row(ord_, slot, places[place_id]))
+                kakao_ids.add(place_id)
+                place_rows.append(with_photo(place_row(ord_, slot, places[place_id]), provider, place_id, uploaded))
                 names.append(places[place_id]["name"])
             else:
                 row, name = google_place_row(ord_, slot, google_places[place_id], fetched)
-                place_rows.append(row)
+                place_rows.append(with_photo(row, provider, place_id, uploaded))
                 names.append(f"{name}(Google)")
         listing.append((reel["shortcode"], names))
-    return reel_rows, place_rows, listing, no_thumb, data
+    return reel_rows, place_rows, listing, no_thumb, kakao_ids
 
 
 def existing_rows(path, start):
@@ -136,8 +151,8 @@ def main():
     fetched = json.load(open(args.google, encoding="utf-8"))["places"] if args.google else {}
     reel_rows, place_rows, listing, no_thumb, commit = [], [], [], [], ""
     if args.seed:
-        reel_rows, place_rows, listing, no_thumb, _ = seed_rows(args.seed, args.round, args.shortcodes, fetched,
-                                                                uploaded_keys(args.thumbs_prepared))
+        uploaded = uploaded_keys(args.thumbs_prepared)
+        reel_rows, place_rows, listing, no_thumb, place_ids = seed_rows(args.seed, args.round, args.shortcodes, fetched, uploaded)
         commit = seed_commit(args.seed)
     if args.existing:
         reel_rows += existing_rows(args.existing, len(reel_rows))
@@ -156,7 +171,7 @@ def main():
 
     place_sql = ("INSERT INTO sl_place (reel_ord, slot, place_key, map_provider, external_place_id, country_code, expected_place_id, "
                  "name, category, land_lot_address, road_address, latitude, longitude, kakao_place_url, telephone, opening_hours, "
-                 "menus)\nVALUES\n" + ",\n".join(place_rows) + ";") if place_rows else ""
+                 "menus, thumbnail_key)\nVALUES\n" + ",\n".join(place_rows) + ";") if place_rows else ""
     head = (f"SET NAMES utf8mb4 COLLATE {COLLATION};\n"
             f"SET @seed_commit = {quote(commit)};\n"
             f"SET @note = {quote(note)};\n"
@@ -169,6 +184,10 @@ def main():
         print(f"  {code}: {', '.join(names)}")
     if len(listing) > 40:
         print(f"  ... 외 {len(listing) - 40}개")
+    kakao = no_place_photo(place_ids, uploaded) if args.seed else set()
+    if kakao:
+        print(f"알림: 카카오 대표 사진이 없는 seed 카카오 장소 {len(kakao)}곳은 운영에 없으면 게시물 표지로 들어갑니다"
+              f"(사진을 받지 않았으면 fetch_images.py kakao부터 돌립니다): {', '.join(sorted(kakao)[:10])}")
     if no_thumb:
         print(f"알림: 표지를 올린 기록이 없는 seed 게시물 {len(no_thumb)}개는 운영에 없으면 표지 없이 들어갑니다: {', '.join(no_thumb[:10])}")
 
