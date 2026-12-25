@@ -1,0 +1,4525 @@
+{
+ "note": "카카오맵에 없는 영업시간과 메뉴를 글의 캡션에서 읽은 값. evidence 는 근거 글의 shortcode. reco_caption_info.py merge 가 쓴다.",
+ "created": "2026-12-26",
+ "places": {
+  "9547042": {
+   "name": "태화반점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "소주",
+     "price": 4000
+    },
+    {
+     "name": "이과두주",
+     "price": 4000
+    },
+    {
+     "name": "간짜장",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgwkGdIk9XE"
+   }
+  },
+  "12078205": {
+   "name": "경산명품가구공단",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "4인 식탁",
+     "price": 690000
+    },
+    {
+     "name": "무빙소파",
+     "price": 990000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgMMJpAlZ7l"
+   }
+  },
+  "12873827": {
+   "name": "진부령",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "해피이모 경락 (2시간)",
+     "price": 100000
+    },
+    {
+     "name": "닭발",
+     "price": 13000
+    },
+    {
+     "name": "식혜",
+     "price": 4000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhF_7b_Aurb"
+   }
+  },
+  "15278736": {
+   "name": "굴과찜사랑 본사직영점",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "15:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhMc5Q0oYap",
+    "menus": null
+   }
+  },
+  "15751431": {
+   "name": "대성식품",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "껍데기",
+     "price": 6000
+    },
+    {
+     "name": "계란말이",
+     "price": 7000
+    },
+    {
+     "name": "햄부침",
+     "price": 8000
+    },
+    {
+     "name": "두부부침",
+     "price": 5000
+    },
+    {
+     "name": "짜파구리",
+     "price": 9000
+    },
+    {
+     "name": "만두전골",
+     "price": 10000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhKRkf8k8jr"
+   }
+  },
+  "16891385": {
+   "name": "늘솜",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "19:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhR06pGiXPh",
+    "menus": null
+   }
+  },
+  "17079015": {
+   "name": "추억의도너츠",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "손가락도너츠 (4개)",
+     "price": 2000
+    },
+    {
+     "name": "호떡 (4개)",
+     "price": 2000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgeGIB4soRU"
+   }
+  },
+  "21363101": {
+   "name": "하모니과자점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "모카크림빵",
+     "price": null
+    },
+    {
+     "name": "모카오믈렛",
+     "price": null
+    },
+    {
+     "name": "쌀 크림빵",
+     "price": null
+    },
+    {
+     "name": "키리쉬케이크",
+     "price": 20000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhPzAuJz289"
+   }
+  },
+  "41061647": {
+   "name": "그레이스짐",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "PT 10회",
+     "price": 390000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dgo8zA2oS3H"
+   }
+  },
+  "81081772": {
+   "name": "토모토모동",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "프리미엄 오마카세동",
+     "price": null
+    },
+    {
+     "name": "카이센동",
+     "price": null
+    },
+    {
+     "name": "우나기동",
+     "price": null
+    },
+    {
+     "name": "생연어초밥",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": "Dg9LJn_O_Iu",
+    "menus": "Dg9LJn_O_Iu"
+   }
+  },
+  "89330081": {
+   "name": "스시이 안앤 수원매탄점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "고급 참치",
+     "price": 1990
+    },
+    {
+     "name": "단새우 우니초밥",
+     "price": 1990
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DghOhfTsaAl"
+   }
+  },
+  "94598623": {
+   "name": "아페산 앞산점",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "씨모스 굴 파스타",
+     "price": null
+    },
+    {
+     "name": "고사리 들깨 파스타",
+     "price": null
+    },
+    {
+     "name": "항정살 깻잎 들기름 파스타",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": "DgKDM3QhnWX",
+    "menus": "DgKDM3QhnWX"
+   }
+  },
+  "97311185": {
+   "name": "진원소우 시흥능곡점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "평일 런치 (성인)",
+     "price": 26500
+    },
+    {
+     "name": "디너/주말/공휴일 (성인)",
+     "price": 29000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhEtO8GInXB"
+   }
+  },
+  "123115307": {
+   "name": "약석원 시흥월곶점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "전통좌훈(40분)+쑥온열뜸(1시간)",
+     "price": 30000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgJ8b-hhilZ"
+   }
+  },
+  "147894175": {
+   "name": "누도",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "애플 도넛",
+     "price": null
+    },
+    {
+     "name": "시그니처 누도",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg9gEnbj1eG"
+   }
+  },
+  "164887410": {
+   "name": "리마뷰티",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "기본케어",
+     "price": 15000
+    },
+    {
+     "name": "데일리 원톤(일반/시럽)",
+     "price": 25000
+    },
+    {
+     "name": "자석젤 원톤",
+     "price": 35000
+    },
+    {
+     "name": "이달의 아트",
+     "price": null
+    },
+    {
+     "name": "프렌치·그라데이션",
+     "price": 45000
+    },
+    {
+     "name": "열 손 연장+원톤",
+     "price": 79000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhMj_65iE3a"
+   }
+  },
+  "177156944": {
+   "name": "카페아모르파티",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "연어회",
+     "price": null
+    },
+    {
+     "name": "연어깍뚜기",
+     "price": null
+    },
+    {
+     "name": "연어초밥 (8P)",
+     "price": null
+    },
+    {
+     "name": "육사시미+육회 세트",
+     "price": null
+    },
+    {
+     "name": "아모르 황칠커피 (2잔)",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": "DhGg8PQI1Hr",
+    "menus": "DhGg8PQI1Hr"
+   }
+  },
+  "202277724": {
+   "name": "호아킨바스코",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "클래시카",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dgl-Nk_yZYv"
+   }
+  },
+  "262541132": {
+   "name": "이사부피자 보문점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "슈퍼이사부피자",
+     "price": null
+    },
+    {
+     "name": "솔팅페퍼로니피자",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgO3s9xhfpI"
+   }
+  },
+  "275112194": {
+   "name": "더스트레인지베이커리룸",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "Dgo4PcbI2XA",
+    "menus": null
+   }
+  },
+  "307915800": {
+   "name": "키리샤브",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "마라훠궈 무한 (평일 점심)",
+     "price": 16900
+    },
+    {
+     "name": "마라훠궈 무한 (평일 저녁)",
+     "price": 19900
+    },
+    {
+     "name": "마라훠궈 무한 (주말공휴일)",
+     "price": 19900
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DguoB8gzCSE"
+   }
+  },
+  "315949470": {
+   "name": "올레한입",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "불닭오믈렛",
+     "price": 10000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg_3-WcEyPF"
+   }
+  },
+  "328706940": {
+   "name": "트루",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "레고 (kg)",
+     "price": 5000
+    },
+    {
+     "name": "브루더 소방차",
+     "price": 60000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg1gNcXhQT2"
+   }
+  },
+  "347200550": {
+   "name": "청춘스테이지",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "19:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "19:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "19:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "19:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "19:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "19:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "20:00",
+       "closesAt": "02:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "Dg9p2q0Bspk",
+    "menus": null
+   }
+  },
+  "370642730": {
+   "name": "쿠히치 압구정점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "방어초밥",
+     "price": 28000
+    },
+    {
+     "name": "꽃나베전골",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg-EH2FlCJq"
+   }
+  },
+  "393486213": {
+   "name": "화전리제빵소 롯데백화점상인점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "구름식빵",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhFPtQvzZSR"
+   }
+  },
+  "432100004": {
+   "name": "담솥대구침산점",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "매운가지솥밥",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": "DhUGKmCCcWl",
+    "menus": "DhUGKmCCcWl"
+   }
+  },
+  "432702426": {
+   "name": "용산곱창",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "모듬구이",
+     "price": 27000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhFw_ixFPWR"
+   }
+  },
+  "434318536": {
+   "name": "그랜드하얏트서울 더테라스키친",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "평일 런치",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": "DgcGfyCk7Rs",
+    "menus": "DgcGfyCk7Rs"
+   }
+  },
+  "457715499": {
+   "name": "빈도",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "마틸다 케이크",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dguot5rE2al"
+   }
+  },
+  "486647700": {
+   "name": "이도미트하우스",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "육회",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgXnSB8ShMQ"
+   }
+  },
+  "500771669": {
+   "name": "뼉따구아지매육칼 평택고덕점",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhRgaoSGogk",
+    "menus": null
+   }
+  },
+  "508111471": {
+   "name": "스시이 안앤 부산당감점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "회전초밥",
+     "price": 2200
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhHVWJ1s16O"
+   }
+  },
+  "560444996": {
+   "name": "별마당도서관 스타필드안성",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhSQLxIy9VB",
+    "menus": null
+   }
+  },
+  "572638144": {
+   "name": "화홍칼국수 공릉",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "칼국수",
+     "price": null
+    },
+    {
+     "name": "복닭",
+     "price": 4000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhQIABKTsWk"
+   }
+  },
+  "683305056": {
+   "name": "해어담 광주양동점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "소세지 어묵 (2개)",
+     "price": 5000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg9PRT-zYoW"
+   }
+  },
+  "735392710": {
+   "name": "티티피씨 본리점",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "Dgyfb2CBTF5",
+    "menus": null
+   }
+  },
+  "736119254": {
+   "name": "김삿갓식당",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "두부조림",
+     "price": 15000
+    },
+    {
+     "name": "고기추가",
+     "price": 10000
+    }
+   ],
+   "evidence": {
+    "opening_hours": "Dgo5C_Qvft_",
+    "menus": "Dgo5C_Qvft_"
+   }
+  },
+  "757062776": {
+   "name": "치히로과자점 연남",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "우사기 휘낭시에",
+     "price": null
+    },
+    {
+     "name": "쿠키슈",
+     "price": null
+    },
+    {
+     "name": "솔티드 휘낭시에",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhPrqSlknor"
+   }
+  },
+  "762915996": {
+   "name": "선의호두과자 롯데몰은평점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "피자호두과자",
+     "price": null
+    },
+    {
+     "name": "아몬드 쫀득초코",
+     "price": null
+    },
+    {
+     "name": "인절미 모찌",
+     "price": null
+    },
+    {
+     "name": "팥앙금",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgRjz5Kw21e"
+   }
+  },
+  "764086650": {
+   "name": "봉춘이한우우족도가니탕",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "24:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "한우 도가니탕",
+     "price": 6000
+    },
+    {
+     "name": "소목뼈찜 (소)",
+     "price": 30000
+    },
+    {
+     "name": "소목뼈찜 (중)",
+     "price": 50000
+    },
+    {
+     "name": "소목뼈찜 (대)",
+     "price": 70000
+    }
+   ],
+   "evidence": {
+    "opening_hours": "DhKMwU5TJVL",
+    "menus": "DhKMwU5TJVL"
+   }
+  },
+  "771887951": {
+   "name": "카페 야벳",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhNcppIgXoA",
+    "menus": null
+   }
+  },
+  "785986623": {
+   "name": "골든치즈 현대백화점판교점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "쫀득 찰떡 롤케이크 생초코맛",
+     "price": 29000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhM8tOts41K"
+   }
+  },
+  "817865839": {
+   "name": "올리브팜베이커리",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "소금바게트",
+     "price": null
+    },
+    {
+     "name": "꿀바게트",
+     "price": null
+    },
+    {
+     "name": "단호한 고구마 치아바타",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg1884ZkhcZ"
+   }
+  },
+  "828640256": {
+   "name": "어글리베이커리",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "크림빵",
+     "price": null
+    },
+    {
+     "name": "맘모스빵",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhKDvt5K0nk"
+   }
+  },
+  "830952858": {
+   "name": "치이카와 클리닉 팝업스토어",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "푹 쉬어요간호사마스코트(12종)",
+     "price": null
+    },
+    {
+     "name": "마스코트 우리에게 맡겨주세요(2종)",
+     "price": 27000
+    },
+    {
+     "name": "가글하자! 바이러스오데미니마스코트",
+     "price": 27000
+    },
+    {
+     "name": "손을씻자! 세균고블린미니마스코트",
+     "price": 33000
+    },
+    {
+     "name": "약봉투 파우치",
+     "price": 27000
+    },
+    {
+     "name": "레이어 아크릴 스탠드",
+     "price": 10000
+    },
+    {
+     "name": "엑스레이 클리어 파우치",
+     "price": 19500
+    },
+    {
+     "name": "미니 배스 타올",
+     "price": 37500
+    },
+    {
+     "name": "약 수첩&진료카드 커버",
+     "price": 15000
+    },
+    {
+     "name": "페이스 타올",
+     "price": 30000
+    },
+    {
+     "name": "2종 사이즈 파우치 세트",
+     "price": 34500
+    },
+    {
+     "name": "타올",
+     "price": 14000
+    },
+    {
+     "name": "알약 모양 파우치(3종)",
+     "price": 22500
+    },
+    {
+     "name": "핸드타올(3종)",
+     "price": 10000
+    },
+    {
+     "name": "포켓 숄더 파우치",
+     "price": 40500
+    },
+    {
+     "name": "근황 보고 마그넷",
+     "price": 7500
+    },
+    {
+     "name": "멀티 케이스",
+     "price": 45000
+    },
+    {
+     "name": "비즈 스트랩(3종)",
+     "price": 22500
+    },
+    {
+     "name": "카드 케이스(2종)",
+     "price": 7500
+    },
+    {
+     "name": "넥 스트랩(2종)",
+     "price": 10500
+    },
+    {
+     "name": "부적(3종)",
+     "price": 13500
+    },
+    {
+     "name": "손톱깎이",
+     "price": 7500
+    },
+    {
+     "name": "흔들흔들 키링(2종)",
+     "price": 13500
+    },
+    {
+     "name": "B4 포스터(5종)",
+     "price": 9000
+    },
+    {
+     "name": "엑스레이 친구들 야광 스티커 세트",
+     "price": 9000
+    },
+    {
+     "name": "클리어 파일(2종)",
+     "price": 5200
+    },
+    {
+     "name": "홀로그램 스티커 세트",
+     "price": 9000
+    },
+    {
+     "name": "메탈 클리어 파일(2종)",
+     "price": 6000
+    },
+    {
+     "name": "아크릴 바인더 메모패드",
+     "price": 16500
+    },
+    {
+     "name": "야광 벽면 스티커",
+     "price": 22500
+    },
+    {
+     "name": "조각 스티커 (반창고)",
+     "price": 7500
+    },
+    {
+     "name": "월 스티커",
+     "price": 22500
+    },
+    {
+     "name": "홀로그램 조각 스티커 (여러 가지 장기들)",
+     "price": 7500
+    },
+    {
+     "name": "스마트폰 스티커(15종)",
+     "price": 4500
+    },
+    {
+     "name": "접이식 메모지(2종)",
+     "price": 7500
+    },
+    {
+     "name": "랜덤 캡슐 캔뱃지(8종)",
+     "price": 4500
+    },
+    {
+     "name": "랜덤 아크릴 스탠드(9종)",
+     "price": 5000
+    },
+    {
+     "name": "랜덤 연결형 미니 케이스(8종)",
+     "price": 4500
+    },
+    {
+     "name": "트레이딩 반짝이 카드(10종)",
+     "price": 4500
+    },
+    {
+     "name": "내장 그릇(3종)",
+     "price": 30000
+    },
+    {
+     "name": "티셔츠(3종)",
+     "price": 53500
+    },
+    {
+     "name": "클리어 포켓 가방",
+     "price": 69000
+    },
+    {
+     "name": "긴팔 티셔츠 (칼로리 오버)",
+     "price": 63000
+    },
+    {
+     "name": "시력검사 패턴 데일리 토트백",
+     "price": 52500
+    },
+    {
+     "name": "긴팔 티셔츠 (여러 가지 장기들)",
+     "price": 67500
+    },
+    {
+     "name": "숄더 에코백(2종)",
+     "price": 37500
+    },
+    {
+     "name": "앞치마",
+     "price": 56000
+    },
+    {
+     "name": "양말(4종)",
+     "price": 25500
+    },
+    {
+     "name": "하트 가방",
+     "price": 69000
+    },
+    {
+     "name": "속옷(3종)",
+     "price": 39500
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgcKoEwI_Vs"
+   }
+  },
+  "859291535": {
+   "name": "전통집 월성점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "생맥주 (3잔)",
+     "price": 9900
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg4UENQzdO-"
+   }
+  },
+  "864159937": {
+   "name": "오렌지페블",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "Dgo4PcbI2XA",
+    "menus": null
+   }
+  },
+  "873424845": {
+   "name": "소미다미",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "Dgo4PcbI2XA",
+    "menus": null
+   }
+  },
+  "892734524": {
+   "name": "빙글즈",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "50cm 통갈치모양파이",
+     "price": 9900
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgPT1y0uR0S"
+   }
+  },
+  "901513979": {
+   "name": "꽃피는바다",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "08:05",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "08:05",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "08:05",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "08:05",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "08:05",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "08:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "08:00",
+       "closesAt": "20:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhCQIR5hIlz",
+    "menus": null
+   }
+  },
+  "920647790": {
+   "name": "하스",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "X-mas 후르츠 소금빵",
+     "price": 8500
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DguL5wkI_Uq"
+   }
+  },
+  "947317454": {
+   "name": "아카이브333",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "체리블라썸 레몬에이드",
+     "price": null
+    },
+    {
+     "name": "자스민 레어치즈케이크",
+     "price": null
+    },
+    {
+     "name": "연꽃 말차",
+     "price": null
+    },
+    {
+     "name": "발로나 라즈베리",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg6PcegDmAc"
+   }
+  },
+  "960074702": {
+   "name": "까치솥뚜껑닭도리 남산역점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "솥뚜껑 닭볶음탕",
+     "price": null
+    },
+    {
+     "name": "볶음밥",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhP45wjhRHh"
+   }
+  },
+  "1002225701": {
+   "name": "엠플레이그라운드 성수점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "기모 트레이닝 바지",
+     "price": 9900
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg1W7wTTszz"
+   }
+  },
+  "1022900271": {
+   "name": "노테",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "노테 피자",
+     "price": null
+    },
+    {
+     "name": "단새우 파스타",
+     "price": null
+    },
+    {
+     "name": "트러플 크림파스타",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhM5c77Mblg"
+   }
+  },
+  "1031590741": {
+   "name": "유게",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "수제오뎅모듬 한판",
+     "price": 22000
+    }
+   ],
+   "evidence": {
+    "opening_hours": "DhAFct3PuJd",
+    "menus": "DhF7bh5S_mo"
+   }
+  },
+  "1047138041": {
+   "name": "아뜰리에보네",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "무화과와 방풍 포도를 담은 파이",
+     "price": null
+    },
+    {
+     "name": "메론 우롱 무스타르트",
+     "price": null
+    },
+    {
+     "name": "유자 딸기 타르트",
+     "price": null
+    },
+    {
+     "name": "계절그릇",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhPmvIqGsdE"
+   }
+  },
+  "1131581168": {
+   "name": "H&P스카이라운지",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "도가니 오르께에떼",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhUN0IAioAi"
+   }
+  },
+  "1170127911": {
+   "name": "진미막창 동대구직영점",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "막쫀꾸",
+     "price": 12000
+    },
+    {
+     "name": "모둠구이",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": "DhUm5FTzqqD",
+    "menus": "DhU_PbYIwWG"
+   }
+  },
+  "1174109396": {
+   "name": "세븐일레븐 마키키팝업스토어점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "하정우 결혼식 답례품 한정판 패키지",
+     "price": 78800
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhFh-xiKJxI"
+   }
+  },
+  "1255436227": {
+   "name": "계도 롯데백화점상인점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "스탠다드텐동",
+     "price": null
+    },
+    {
+     "name": "에비텐동",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhFPtQvzZSR"
+   }
+  },
+  "1266356988": {
+   "name": "주연이네 찰호떡&토스트",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "Dgl1tnqh4Dv",
+    "menus": null
+   }
+  },
+  "1292241211": {
+   "name": "엠플레이그라운드 수원AK플라자점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "핫팩",
+     "price": 500
+    },
+    {
+     "name": "귀도리",
+     "price": 3900
+    },
+    {
+     "name": "목도리",
+     "price": 8900
+    },
+    {
+     "name": "장갑",
+     "price": null
+    },
+    {
+     "name": "폴라플리스 점퍼",
+     "price": 23900
+    },
+    {
+     "name": "기모 트레이닝 바지",
+     "price": null
+    },
+    {
+     "name": "페이크퍼 자켓",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhCs8K-hd-Q"
+   }
+  },
+  "1302807726": {
+   "name": "이박포",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "양념돼지갈비",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgeSJe-MeCH"
+   }
+  },
+  "1315401317": {
+   "name": "주식회사 향수공방머뭄광주",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "향수 만들기 (30ml)",
+     "price": 39000
+    },
+    {
+     "name": "향수 만들기 (50ml)",
+     "price": 49000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhNjjskzhUG"
+   }
+  },
+  "1332283786": {
+   "name": "야타이 토리토 우돈",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "05:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "05:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "05:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "05:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "05:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "07:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "07:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhSmMgsNPey",
+    "menus": null
+   }
+  },
+  "1334555221": {
+   "name": "쎄쎄쎄",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhSGuPZTHy-",
+    "menus": null
+   }
+  },
+  "1363997964": {
+   "name": "밀리스트 롯데백화점구리점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "플레인 베이글",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhJywM6EXIS"
+   }
+  },
+  "1375656378": {
+   "name": "다니케이크",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "17:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "Dgo4PcbI2XA",
+    "menus": null
+   }
+  },
+  "1376853425": {
+   "name": "띠목훠궈 건대점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "집게",
+     "price": 500
+    },
+    {
+     "name": "꼬치",
+     "price": 1000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgRuYZBv3t1"
+   }
+  },
+  "1380446904": {
+   "name": "메가바스켓",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "바나나",
+     "price": 990
+    },
+    {
+     "name": "삼겹살 (100g)",
+     "price": 1690
+    },
+    {
+     "name": "통오리 (한마리)",
+     "price": 9500
+    },
+    {
+     "name": "생닭",
+     "price": 3500
+    },
+    {
+     "name": "단감 (10kg)",
+     "price": 10000
+    },
+    {
+     "name": "팽이버섯 (1박스)",
+     "price": 5900
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgeAOpNBg92"
+   }
+  },
+  "1397567668": {
+   "name": "워크업 송파문정점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "경량패딩",
+     "price": 17900
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgteotFzpFQ"
+   }
+  },
+  "1402420345": {
+   "name": "신천궁전떡볶이 동성로별관",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhEm33dCFaU",
+    "menus": null
+   }
+  },
+  "1410912866": {
+   "name": "쿠차라 신세계백화점대구점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "타코",
+     "price": null
+    },
+    {
+     "name": "부리또",
+     "price": null
+    },
+    {
+     "name": "부리또볼",
+     "price": null
+    },
+    {
+     "name": "샐러드",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgPg-NwvNtQ"
+   }
+  },
+  "1415164468": {
+   "name": "위소유",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "위소유 시네마 라떼",
+     "price": 7500
+    },
+    {
+     "name": "아메리카노",
+     "price": 5500
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhNMc17RIUb"
+   }
+  },
+  "1430243743": {
+   "name": "가치 성수점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "초코꿀떡",
+     "price": 7500
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhH_f6qhE0j"
+   }
+  },
+  "1437215855": {
+   "name": "씨네Q 대구경산",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DgelDVGz2-W",
+    "menus": null
+   }
+  },
+  "1439030131": {
+   "name": "흥.피어나다",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "아메리카노",
+     "price": 4500
+    },
+    {
+     "name": "브리치즈견과류",
+     "price": 22000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg4gmrWEd6f"
+   }
+  },
+  "1444009027": {
+   "name": "콘래드서울 플레임즈",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "시그니처 망고 쇼트케이크",
+     "price": null
+    },
+    {
+     "name": "디저트 플래터",
+     "price": null
+    },
+    {
+     "name": "크리스마스 홀리데이 케이크",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhKxLm3Tcp4"
+   }
+  },
+  "1454019737": {
+   "name": "미소곱창 고성점",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "02:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhHpMgJEzu5",
+    "menus": null
+   }
+  },
+  "1459908789": {
+   "name": "미쁘동",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "미쁘동",
+     "price": null
+    },
+    {
+     "name": "토마토연어국수",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhKkze9ABBr"
+   }
+  },
+  "1465617147": {
+   "name": "레몬키드",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "발가락양말 (2개)",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgJm8uFHa0D"
+   }
+  },
+  "1486651216": {
+   "name": "두낫디스터브 마켓 중앙상가점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "딸기 홀케이크",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhMkiiSu5vn"
+   }
+  },
+  "1491948066": {
+   "name": "야장조개",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "대방어+밀치 반반 한상",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhM7-7BTtAN"
+   }
+  },
+  "1497201274": {
+   "name": "고방채 서여의도KBS",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhPx6Vjo1rN",
+    "menus": null
+   }
+  },
+  "1505758174": {
+   "name": "신기방기",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "커플궁합 풀코스",
+     "price": 15000
+    },
+    {
+     "name": "서양사주",
+     "price": 8000
+    },
+    {
+     "name": "타로운세",
+     "price": 6000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhSGKjnOwaB"
+   }
+  },
+  "1525808798": {
+   "name": "진미막창",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DgPTxvZuB74",
+    "menus": null
+   }
+  },
+  "1576297307": {
+   "name": "어계주막",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "Dgr6Is5T2eQ",
+    "menus": null
+   }
+  },
+  "1585118947": {
+   "name": "만선 평택역점",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "24:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "Dgy7dZHIK1m",
+    "menus": null
+   }
+  },
+  "1585348119": {
+   "name": "다이클로 장안현대홈타운점",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DgeVBhyCi4D",
+    "menus": null
+   }
+  },
+  "1594213512": {
+   "name": "스윗아워",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "Dgo4PcbI2XA",
+    "menus": null
+   }
+  },
+  "1618125880": {
+   "name": "까사바리오",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "판 콘 토마테",
+     "price": null
+    },
+    {
+     "name": "뽈뽀",
+     "price": null
+    },
+    {
+     "name": "꿀대구",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgzJFDnM8m9"
+   }
+  },
+  "1619712140": {
+   "name": "투엑스프레젠트",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "Dgo4PcbI2XA",
+    "menus": null
+   }
+  },
+  "1622869151": {
+   "name": "달토끼짬뽕 강남점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "알",
+     "price": 3000
+    },
+    {
+     "name": "곤이",
+     "price": 4000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg36UyQocd3"
+   }
+  },
+  "1646708577": {
+   "name": "제주맥주베이크하우스",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "제주 흑돼지 소시지 핫도그",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhWvIQChQ6F"
+   }
+  },
+  "1649105380": {
+   "name": "대인빵집",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "도나스",
+     "price": 1000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg9PRT-zYoW"
+   }
+  },
+  "1654098497": {
+   "name": "올기 성수",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "쑥단팥",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhSDSO_MCHd"
+   }
+  },
+  "1686936088": {
+   "name": "가나디 우체국 팝업스토어",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "우체부키링인형",
+     "price": 18900
+    },
+    {
+     "name": "중형시팅인형",
+     "price": 26000
+    },
+    {
+     "name": "컬러인형키링 6종",
+     "price": 16300
+    },
+    {
+     "name": "겨울인형키링 3종",
+     "price": 17500
+    },
+    {
+     "name": "알파카대형바디필로우",
+     "price": 37000
+    },
+    {
+     "name": "가나디스티커",
+     "price": null
+    },
+    {
+     "name": "가나디키캡키링",
+     "price": 8900
+    },
+    {
+     "name": "가나디누끼빵세트",
+     "price": 19800
+    },
+    {
+     "name": "일본쿠지 (1회)",
+     "price": 8500
+    },
+    {
+     "name": "진동인형키링 2종",
+     "price": 21000
+    },
+    {
+     "name": "가나디미니카메라",
+     "price": 44900
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhPt6o4I28o"
+   }
+  },
+  "1729510741": {
+   "name": "한가득 김치보쌈",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "보쌈고기 600g+보쌈김치 900g",
+     "price": 15900
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg6dGQVMs2T"
+   }
+  },
+  "1803285843": {
+   "name": "도레도레 팝업 @성수 테이크아웃점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "딸기 모찌케이크",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgovB9VD5Bn"
+   }
+  },
+  "1805811776": {
+   "name": "야묵자식자재마트",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "생굴 (100g)",
+     "price": 2990
+    },
+    {
+     "name": "방어회 (200g)",
+     "price": 21900
+    },
+    {
+     "name": "해남배추 (3포기)",
+     "price": 12000
+    },
+    {
+     "name": "고당도딸기",
+     "price": 19800
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgcdR19ShC8"
+   }
+  },
+  "1817858145": {
+   "name": "케빈분식호떡",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "수제 호떡",
+     "price": 1000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhOzUUskzOK"
+   }
+  },
+  "1835254187": {
+   "name": "리틀바잇모어 더현대서울",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "크리스마스 트리 미니번들",
+     "price": 55000
+    },
+    {
+     "name": "크리스마스 리스 미니번들",
+     "price": 55000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgrgJVBKl1f"
+   }
+  },
+  "1858197230": {
+   "name": "김동훈커피앤테라피",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "구슬커피",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhPrn4uhiEr"
+   }
+  },
+  "1865238304": {
+   "name": "아리랑호오프 수완점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "치킨",
+     "price": null
+    },
+    {
+     "name": "피자",
+     "price": 9900
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgwrTJtRDTP"
+   }
+  },
+  "1866827928": {
+   "name": "바잇더스윗",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "16:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "16:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "16:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "16:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "16:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "13:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "13:30"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "Dgo4PcbI2XA",
+    "menus": null
+   }
+  },
+  "1867973374": {
+   "name": "CHAI797 롯데노원점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "무한누들트립",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgwCAkqqJe2"
+   }
+  },
+  "1927810040": {
+   "name": "일도한라회센타",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhE07KVGl-i",
+    "menus": null
+   }
+  },
+  "1935748803": {
+   "name": "사계절집 마포점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "대방어 한판",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhKigYBToRl"
+   }
+  },
+  "1951029620": {
+   "name": "츠부의방",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "양말 편지지",
+     "price": 10900
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhCKaA5EtsV"
+   }
+  },
+  "1980992994": {
+   "name": "품격한우식육식당 중구",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "한우 1+등심 (100g)",
+     "price": 8900
+    },
+    {
+     "name": "한우 1++등심 (100g)",
+     "price": 9800
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dggz7RuhsC1"
+   }
+  },
+  "2003905208": {
+   "name": "또이스 치킨찜닭 칠곡점",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhHu8ORlMhZ",
+    "menus": null
+   }
+  },
+  "2046992388": {
+   "name": "아벡쉐리 신세계백화점대구점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "쫀득소금롤",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgHyl1vvyZF"
+   }
+  },
+  "2060668036": {
+   "name": "도정식 을지로본점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "명란덮밥",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhIB8chyZgv"
+   }
+  },
+  "2102686133": {
+   "name": "댑스피시 동대구역본점",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    }
+   ],
+   "menus": null,
+   "evidence": {
+    "opening_hours": "DhAHZvMs3Cl",
+    "menus": null
+   }
+  },
+  "2105835396": {
+   "name": "스파오 AK플라자홍대점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "치이카와 패딩",
+     "price": 99900
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgwrvevE5Tk"
+   }
+  },
+  "2109633543": {
+   "name": "기품 장어 상무직영점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "산삼장어",
+     "price": null
+    },
+    {
+     "name": "국수 (추가)",
+     "price": 10000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgpS2wFzT2q"
+   }
+  },
+  "2110787659": {
+   "name": "이모야킨지로 신세계백화점강남점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "초코 코팅 고구마 켄피 (밀크)",
+     "price": 9900
+    },
+    {
+     "name": "초코 코팅 고구마 켄피 (화이트)",
+     "price": 9900
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DhUknp-ozp-"
+   }
+  },
+  "2115955619": {
+   "name": "마뗑킴 더현대서울",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "퍼코트",
+     "price": 368000
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DghcK3MhIsr"
+   }
+  },
+  "2134783919": {
+   "name": "베를린 에스프레소바",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "베를린슈페너",
+     "price": null
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "DgWVvWjne5p"
+   }
+  },
+  "2144746202": {
+   "name": "엠플레이그라운드 홍대3호점",
+   "opening_hours": null,
+   "menus": [
+    {
+     "name": "플리스 점퍼",
+     "price": 9900
+    },
+    {
+     "name": "기모 트레이닝 바지",
+     "price": 9900
+    }
+   ],
+   "evidence": {
+    "opening_hours": null,
+    "menus": "Dg1LnSztkh0"
+   }
+  }
+ }
+}

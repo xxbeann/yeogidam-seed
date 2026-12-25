@@ -8297,7 +8297,20 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "우사기 휘낭시에",
+     "price": null
+    },
+    {
+     "name": "쿠키슈",
+     "price": null
+    },
+    {
+     "name": "솔티드 휘낭시에",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "308462260",
@@ -12168,7 +12181,20 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "소금바게트",
+     "price": null
+    },
+    {
+     "name": "꿀바게트",
+     "price": null
+    },
+    {
+     "name": "단호한 고구마 치아바타",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "611793952",
@@ -12523,7 +12549,24 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "체리블라썸 레몬에이드",
+     "price": null
+    },
+    {
+     "name": "자스민 레어치즈케이크",
+     "price": null
+    },
+    {
+     "name": "연꽃 말차",
+     "price": null
+    },
+    {
+     "name": "발로나 라즈베리",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "745991384",
@@ -21704,7 +21747,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "클래시카",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1212035715",
@@ -23987,7 +24035,12 @@
    "source_address": null,
    "thumbnail_file": "media/DhUN0IAioAi/cover.jpg",
    "opening_hours": null,
-   "menus": null
+   "menus": [
+    {
+     "name": "도가니 오르께에떼",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1654098497",
@@ -24065,7 +24118,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "쑥단팥",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1396093285",
@@ -27103,7 +27161,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "플리스 점퍼",
+     "price": 9900
+    },
+    {
+     "name": "기모 트레이닝 바지",
+     "price": 9900
+    }
+   ]
   },
   {
    "kakao_place_id": "1397107159",
@@ -27623,7 +27690,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "경량패딩",
+     "price": 17900
+    }
+   ]
   },
   {
    "kakao_place_id": "1635908760",
@@ -29279,7 +29351,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "명란덮밥",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1504649128",
@@ -32578,7 +32655,62 @@
    "telephone": null,
    "source_address": "대구 북구 고성북로10길 7-2",
    "thumbnail_file": "media/DhHpMgJEzu5/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "02:00"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -32735,7 +32867,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "스탠다드텐동",
+     "price": null
+    },
+    {
+     "name": "에비텐동",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1722187165",
@@ -32891,7 +33032,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "구름식빵",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1683013707",
@@ -33794,7 +33940,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "생맥주 (3잔)",
+     "price": 9900
+    }
+   ]
   },
   {
    "kakao_place_id": "17584063",
@@ -34574,7 +34725,71 @@
    "telephone": null,
    "source_address": "대구 수성구 범어천로 172",
    "thumbnail_file": "media/Dgr6Is5T2eQ/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -35233,7 +35448,71 @@
    "telephone": "1544-1533",
    "source_address": "경북 경산시 대학로28길 6-5",
    "thumbnail_file": "media/DgelDVGz2-W/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "23:30"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -35522,7 +35801,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "한우 1+등심 (100g)",
+     "price": 8900
+    },
+    {
+     "name": "한우 1++등심 (100g)",
+     "price": 9800
+    }
+   ]
   },
   {
    "kakao_place_id": "578134513",
@@ -39188,7 +39476,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "수제 호떡",
+     "price": 1000
+    }
+   ]
   },
   {
    "kakao_place_id": "1355547464",
@@ -39302,7 +39595,66 @@
    "telephone": "02-2296-9922",
    "source_address": "서울 성동구 행당로17길 23",
    "thumbnail_file": "media/DhMc5Q0oYap/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "15:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "23:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "굴찜(대)",
@@ -44962,7 +45314,66 @@
    "telephone": null,
    "source_address": "경기 고양시 일산서구 중앙로 1431",
    "thumbnail_file": "media/Dgl1tnqh4Dv/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "09:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
    "menus": [
     {
      "name": "링찰떡호떡 (1개)",
@@ -47605,7 +48016,52 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "우체부키링인형",
+     "price": 18900
+    },
+    {
+     "name": "중형시팅인형",
+     "price": 26000
+    },
+    {
+     "name": "컬러인형키링 6종",
+     "price": 16300
+    },
+    {
+     "name": "겨울인형키링 3종",
+     "price": 17500
+    },
+    {
+     "name": "알파카대형바디필로우",
+     "price": 37000
+    },
+    {
+     "name": "가나디스티커",
+     "price": null
+    },
+    {
+     "name": "가나디키캡키링",
+     "price": 8900
+    },
+    {
+     "name": "가나디누끼빵세트",
+     "price": 19800
+    },
+    {
+     "name": "일본쿠지 (1회)",
+     "price": 8500
+    },
+    {
+     "name": "진동인형키링 2종",
+     "price": 21000
+    },
+    {
+     "name": "가나디미니카메라",
+     "price": 44900
+    }
+   ]
   },
   {
    "kakao_place_id": "27383851",
@@ -47761,7 +48217,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "전통좌훈(40분)+쑥온열뜸(1시간)",
+     "price": 30000
+    }
+   ]
   },
   {
    "kakao_place_id": "116210859",
@@ -49448,7 +49909,71 @@
    "telephone": null,
    "source_address": "부산 부산진구 중앙대로680번가길 54 1층",
    "thumbnail_file": "media/DhSmMgsNPey/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "05:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "05:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "05:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "05:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "05:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "07:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "07:00"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -56772,7 +57297,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "방어초밥",
+     "price": 28000
+    },
+    {
+     "name": "꽃나베전골",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "413180610",
@@ -70064,7 +70598,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "위소유 시네마 라떼",
+     "price": 7500
+    },
+    {
+     "name": "아메리카노",
+     "price": 5500
+    }
+   ]
   },
   {
    "kakao_place_id": "417688594",
@@ -71765,7 +72308,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "기모 트레이닝 바지",
+     "price": 9900
+    }
+   ]
   },
   {
    "kakao_place_id": "1578465219",
@@ -73281,7 +73829,12 @@
      "periods": []
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "초코꿀떡",
+     "price": 7500
+    }
+   ]
   },
   {
    "kakao_place_id": "1725115096",
@@ -81208,7 +81761,66 @@
    "telephone": "010-6716-2048",
    "source_address": "서울 성북구 하월곡동 37-85",
    "thumbnail_file": "media/Dgy29p4o_Qt/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
    "menus": [
     {
      "name": "홀케이크",
@@ -84097,7 +84709,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "딸기 모찌케이크",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1968048021",
@@ -84234,7 +84851,66 @@
    "telephone": "0507-1414-2363",
    "source_address": "서울 관악구 신림동 480-17",
    "thumbnail_file": "media/Dgo4PcbI2XA/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -84737,7 +85413,71 @@
    "telephone": null,
    "source_address": "서울 성북구 보문동1가 3-5",
    "thumbnail_file": "media/Dgo4PcbI2XA/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "16:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "16:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "16:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "16:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "16:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "13:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "13:30"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "커스텀케이크",
@@ -84756,7 +85496,71 @@
    "telephone": "0507-1425-8961",
    "source_address": "서울 중랑구 면목동 409-22",
    "thumbnail_file": "media/Dgo4PcbI2XA/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "20:00"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "주문 제작 케이크",
@@ -85209,7 +86013,71 @@
    "telephone": "070-4647-1838",
    "source_address": "서울 마포구 망원동 57-275",
    "thumbnail_file": "media/Dgo4PcbI2XA/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "컵케이크",
@@ -85315,7 +86183,16 @@
    "telephone": "070-8680-6004",
    "source_address": "서울 광진구 화양동 110-40",
    "thumbnail_file": "media/Dgo4PcbI2XA/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
    "menus": [
     {
      "name": "레터링/주문제작케이크",
@@ -86040,7 +86917,16 @@
    "telephone": "010-8115-5746",
    "source_address": "서울 성동구 성수동2가 219-29",
    "thumbnail_file": "media/Dgo4PcbI2XA/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
    "menus": null
   },
   {
@@ -86054,7 +86940,71 @@
    "telephone": "010-5703-5416",
    "source_address": "서울 광진구 중곡동 624-19",
    "thumbnail_file": "media/Dgo4PcbI2XA/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "12:00",
+       "closesAt": "17:00"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "주문제작케이크",
@@ -90988,7 +91938,71 @@
    "telephone": null,
    "source_address": "서울 동대문구 장안동 339-25",
    "thumbnail_file": "media/DgeVBhyCi4D/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -91145,7 +92159,208 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "푹 쉬어요간호사마스코트(12종)",
+     "price": null
+    },
+    {
+     "name": "마스코트 우리에게 맡겨주세요(2종)",
+     "price": 27000
+    },
+    {
+     "name": "가글하자! 바이러스오데미니마스코트",
+     "price": 27000
+    },
+    {
+     "name": "손을씻자! 세균고블린미니마스코트",
+     "price": 33000
+    },
+    {
+     "name": "약봉투 파우치",
+     "price": 27000
+    },
+    {
+     "name": "레이어 아크릴 스탠드",
+     "price": 10000
+    },
+    {
+     "name": "엑스레이 클리어 파우치",
+     "price": 19500
+    },
+    {
+     "name": "미니 배스 타올",
+     "price": 37500
+    },
+    {
+     "name": "약 수첩&진료카드 커버",
+     "price": 15000
+    },
+    {
+     "name": "페이스 타올",
+     "price": 30000
+    },
+    {
+     "name": "2종 사이즈 파우치 세트",
+     "price": 34500
+    },
+    {
+     "name": "타올",
+     "price": 14000
+    },
+    {
+     "name": "알약 모양 파우치(3종)",
+     "price": 22500
+    },
+    {
+     "name": "핸드타올(3종)",
+     "price": 10000
+    },
+    {
+     "name": "포켓 숄더 파우치",
+     "price": 40500
+    },
+    {
+     "name": "근황 보고 마그넷",
+     "price": 7500
+    },
+    {
+     "name": "멀티 케이스",
+     "price": 45000
+    },
+    {
+     "name": "비즈 스트랩(3종)",
+     "price": 22500
+    },
+    {
+     "name": "카드 케이스(2종)",
+     "price": 7500
+    },
+    {
+     "name": "넥 스트랩(2종)",
+     "price": 10500
+    },
+    {
+     "name": "부적(3종)",
+     "price": 13500
+    },
+    {
+     "name": "손톱깎이",
+     "price": 7500
+    },
+    {
+     "name": "흔들흔들 키링(2종)",
+     "price": 13500
+    },
+    {
+     "name": "B4 포스터(5종)",
+     "price": 9000
+    },
+    {
+     "name": "엑스레이 친구들 야광 스티커 세트",
+     "price": 9000
+    },
+    {
+     "name": "클리어 파일(2종)",
+     "price": 5200
+    },
+    {
+     "name": "홀로그램 스티커 세트",
+     "price": 9000
+    },
+    {
+     "name": "메탈 클리어 파일(2종)",
+     "price": 6000
+    },
+    {
+     "name": "아크릴 바인더 메모패드",
+     "price": 16500
+    },
+    {
+     "name": "야광 벽면 스티커",
+     "price": 22500
+    },
+    {
+     "name": "조각 스티커 (반창고)",
+     "price": 7500
+    },
+    {
+     "name": "월 스티커",
+     "price": 22500
+    },
+    {
+     "name": "홀로그램 조각 스티커 (여러 가지 장기들)",
+     "price": 7500
+    },
+    {
+     "name": "스마트폰 스티커(15종)",
+     "price": 4500
+    },
+    {
+     "name": "접이식 메모지(2종)",
+     "price": 7500
+    },
+    {
+     "name": "랜덤 캡슐 캔뱃지(8종)",
+     "price": 4500
+    },
+    {
+     "name": "랜덤 아크릴 스탠드(9종)",
+     "price": 5000
+    },
+    {
+     "name": "랜덤 연결형 미니 케이스(8종)",
+     "price": 4500
+    },
+    {
+     "name": "트레이딩 반짝이 카드(10종)",
+     "price": 4500
+    },
+    {
+     "name": "내장 그릇(3종)",
+     "price": 30000
+    },
+    {
+     "name": "티셔츠(3종)",
+     "price": 53500
+    },
+    {
+     "name": "클리어 포켓 가방",
+     "price": 69000
+    },
+    {
+     "name": "긴팔 티셔츠 (칼로리 오버)",
+     "price": 63000
+    },
+    {
+     "name": "시력검사 패턴 데일리 토트백",
+     "price": 52500
+    },
+    {
+     "name": "긴팔 티셔츠 (여러 가지 장기들)",
+     "price": 67500
+    },
+    {
+     "name": "숄더 에코백(2종)",
+     "price": 37500
+    },
+    {
+     "name": "앞치마",
+     "price": 56000
+    },
+    {
+     "name": "양말(4종)",
+     "price": 25500
+    },
+    {
+     "name": "하트 가방",
+     "price": 69000
+    },
+    {
+     "name": "속옷(3종)",
+     "price": 39500
+    }
+   ]
   },
   {
    "kakao_place_id": "381425980",
@@ -107296,7 +108511,16 @@
    "source_address": null,
    "thumbnail_file": "media/DhUknp-ozp-/cover.jpg",
    "opening_hours": null,
-   "menus": null
+   "menus": [
+    {
+     "name": "초코 코팅 고구마 켄피 (밀크)",
+     "price": 9900
+    },
+    {
+     "name": "초코 코팅 고구마 켄피 (화이트)",
+     "price": 9900
+    }
+   ]
   },
   {
    "kakao_place_id": "765138632",
@@ -109388,7 +110612,12 @@
    "source_address": null,
    "thumbnail_file": "media/DhFh-xiKJxI/cover.jpg",
    "opening_hours": null,
-   "menus": null
+   "menus": [
+    {
+     "name": "하정우 결혼식 답례품 한정판 패키지",
+     "price": 78800
+    }
+   ]
   },
   {
    "kakao_place_id": "17806942",
@@ -114306,7 +115535,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "X-mas 후르츠 소금빵",
+     "price": 8500
+    }
+   ]
   },
   {
    "kakao_place_id": "1656333849",
@@ -117255,7 +118489,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "크리스마스 트리 미니번들",
+     "price": 55000
+    },
+    {
+     "name": "크리스마스 리스 미니번들",
+     "price": 55000
+    }
+   ]
   },
   {
    "kakao_place_id": "717309228",
@@ -121107,8 +122350,77 @@
    "telephone": null,
    "source_address": "서울 마포구 동교로36길 3 1.5층",
    "thumbnail_file": "media/DhAFct3PuJd/cover.jpg",
-   "opening_hours": null,
-   "menus": null
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "18:00",
+       "closesAt": "02:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "수제오뎅모듬 한판",
+     "price": 22000
+    }
+   ]
   },
   {
    "kakao_place_id": "403260966",
@@ -121635,7 +122947,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "평일 런치 (성인)",
+     "price": 26500
+    },
+    {
+     "name": "디너/주말/공휴일 (성인)",
+     "price": 29000
+    }
+   ]
   },
   {
    "kakao_place_id": "2076654941",
@@ -126093,7 +127414,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "치킨",
+     "price": null
+    },
+    {
+     "name": "피자",
+     "price": 9900
+    }
+   ]
   },
   {
    "kakao_place_id": "1665977440",
@@ -127576,7 +128906,32 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "바나나",
+     "price": 990
+    },
+    {
+     "name": "삼겹살 (100g)",
+     "price": 1690
+    },
+    {
+     "name": "통오리 (한마리)",
+     "price": 9500
+    },
+    {
+     "name": "생닭",
+     "price": 3500
+    },
+    {
+     "name": "단감 (10kg)",
+     "price": 10000
+    },
+    {
+     "name": "팽이버섯 (1박스)",
+     "price": 5900
+    }
+   ]
   },
   {
    "kakao_place_id": "1621755337",
@@ -132816,7 +134171,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "집게",
+     "price": 500
+    },
+    {
+     "name": "꼬치",
+     "price": 1000
+    }
+   ]
   },
   {
    "kakao_place_id": "179737555",
@@ -140617,7 +141981,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "베를린슈페너",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "572068865",
@@ -141723,8 +143092,85 @@
    "telephone": null,
    "source_address": "대구 달서구 앞산순환로 221 4층",
    "thumbnail_file": "media/DgKDM3QhnWX/cover.jpg",
-   "opening_hours": null,
-   "menus": null
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "씨모스 굴 파스타",
+     "price": null
+    },
+    {
+     "name": "고사리 들깨 파스타",
+     "price": null
+    },
+    {
+     "name": "항정살 깻잎 들기름 파스타",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1465617147",
@@ -141738,7 +143184,12 @@
    "source_address": "대구 중구 국채보상로 462",
    "thumbnail_file": "media/DgJm8uFHa0D/cover.jpg",
    "opening_hours": null,
-   "menus": null
+   "menus": [
+    {
+     "name": "발가락양말 (2개)",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "938034297",
@@ -142367,8 +143818,81 @@
    "telephone": null,
    "source_address": "대구 동구 동부로30길 29 1층",
    "thumbnail_file": "media/DhUm5FTzqqD/cover.jpg",
-   "opening_hours": null,
-   "menus": null
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "01:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "막쫀꾸",
+     "price": 12000
+    },
+    {
+     "name": "모둠구이",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "239187952",
@@ -142620,8 +144144,77 @@
    "telephone": null,
    "source_address": "대구 북구 침산남로31길 12 2층",
    "thumbnail_file": "media/DhUGKmCCcWl/cover.jpg",
-   "opening_hours": null,
-   "menus": null
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "매운가지솥밥",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1711894778",
@@ -143299,7 +144892,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "솥뚜껑 닭볶음탕",
+     "price": null
+    },
+    {
+     "name": "볶음밥",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1680559239",
@@ -145057,7 +146659,32 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "기본케어",
+     "price": 15000
+    },
+    {
+     "name": "데일리 원톤(일반/시럽)",
+     "price": 25000
+    },
+    {
+     "name": "자석젤 원톤",
+     "price": 35000
+    },
+    {
+     "name": "이달의 아트",
+     "price": null
+    },
+    {
+     "name": "프렌치·그라데이션",
+     "price": 45000
+    },
+    {
+     "name": "열 손 연장+원톤",
+     "price": 79000
+    }
+   ]
   },
   {
    "kakao_place_id": "74789600",
@@ -146342,7 +147969,71 @@
    "telephone": null,
    "source_address": "대구 북구 동천동 952-1",
    "thumbnail_file": "media/DhHu8ORlMhZ/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -153503,7 +155194,71 @@
    "telephone": null,
    "source_address": "대구 동구 동부로 140 상가동 B101, B102호",
    "thumbnail_file": "media/DhAHZvMs3Cl/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -164199,7 +165954,71 @@
    "telephone": null,
    "source_address": "대구 달서구 와룡로 98 6층",
    "thumbnail_file": "media/Dgyfb2CBTF5/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "00:00",
+       "closesAt": "24:00"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -181149,7 +182968,24 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "타코",
+     "price": null
+    },
+    {
+     "name": "부리또",
+     "price": null
+    },
+    {
+     "name": "부리또볼",
+     "price": null
+    },
+    {
+     "name": "샐러드",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "335216758",
@@ -181324,7 +183160,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "슈퍼이사부피자",
+     "price": null
+    },
+    {
+     "name": "솔팅페퍼로니피자",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "815678482",
@@ -181935,7 +183780,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "4인 식탁",
+     "price": 690000
+    },
+    {
+     "name": "무빙소파",
+     "price": 990000
+    }
+   ]
   },
   {
    "kakao_place_id": "1088815991",
@@ -182635,7 +184489,12 @@
    "source_address": null,
    "thumbnail_file": "media/DgHyl1vvyZF/cover.jpg",
    "opening_hours": null,
-   "menus": null
+   "menus": [
+    {
+     "name": "쫀득소금롤",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1199187280",
@@ -185865,7 +187724,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "아메리카노",
+     "price": 4500
+    },
+    {
+     "name": "브리치즈견과류",
+     "price": 22000
+    }
+   ]
   },
   {
    "kakao_place_id": "154069571",
@@ -186946,7 +188814,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "제주 흑돼지 소시지 핫도그",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "395281978",
@@ -188473,7 +190346,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "무한누들트립",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1631356269",
@@ -216598,7 +218476,12 @@
    "source_address": null,
    "thumbnail_file": "media/DhMkiiSu5vn/cover.jpg",
    "opening_hours": null,
-   "menus": null
+   "menus": [
+    {
+     "name": "딸기 홀케이크",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "740519061",
@@ -216840,7 +218723,71 @@
    "telephone": null,
    "source_address": "동성로3길 20 디스퀘어 1층",
    "thumbnail_file": "media/DhEm33dCFaU/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -217087,8 +219034,108 @@
    "telephone": null,
    "source_address": "대구 중구 동성로2길 12-9 1층",
    "thumbnail_file": "media/Dg9LJn_O_Iu/cover.jpg",
-   "opening_hours": null,
-   "menus": null
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "프리미엄 오마카세동",
+     "price": null
+    },
+    {
+     "name": "카이센동",
+     "price": null
+    },
+    {
+     "name": "우나기동",
+     "price": null
+    },
+    {
+     "name": "생연어초밥",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "2139808878",
@@ -221152,7 +223199,71 @@
    "telephone": "053-472-9229",
    "source_address": "대구광역시 중구 공평로 34 1층",
    "thumbnail_file": "media/DgPTxvZuB74/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "01:00"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "珍(진) 모둠구이",
@@ -237490,7 +239601,36 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "핫팩",
+     "price": 500
+    },
+    {
+     "name": "귀도리",
+     "price": 3900
+    },
+    {
+     "name": "목도리",
+     "price": 8900
+    },
+    {
+     "name": "장갑",
+     "price": null
+    },
+    {
+     "name": "폴라플리스 점퍼",
+     "price": 23900
+    },
+    {
+     "name": "기모 트레이닝 바지",
+     "price": null
+    },
+    {
+     "name": "페이크퍼 자켓",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "901513979",
@@ -237503,7 +239643,71 @@
    "telephone": "010-8802-0313",
    "source_address": "경기 수원시 권선구 권선동 1369",
    "thumbnail_file": "media/DhCQIR5hIlz/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "08:05",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "08:05",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "08:05",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "08:05",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "08:05",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "08:00",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "08:00",
+       "closesAt": "20:00"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "매운탕/지리 (소)",
@@ -237782,7 +239986,71 @@
    "telephone": null,
    "source_address": "수원시 장안구 화산로233번길 35 4층",
    "thumbnail_file": "media/Dg9p2q0Bspk/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "19:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "19:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "19:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "19:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "19:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "19:00",
+       "closesAt": "03:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "20:00",
+       "closesAt": "02:00"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "명란 감자 치즈구이",
@@ -243856,7 +246124,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "고급 참치",
+     "price": 1990
+    },
+    {
+     "name": "단새우 우니초밥",
+     "price": 1990
+    }
+   ]
   },
   {
    "kakao_place_id": "2111998910",
@@ -245198,7 +247475,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "손가락도너츠 (4개)",
+     "price": 2000
+    },
+    {
+     "name": "호떡 (4개)",
+     "price": 2000
+    }
+   ]
   },
   {
    "kakao_place_id": "14882965",
@@ -253650,7 +255936,24 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "생굴 (100g)",
+     "price": 2990
+    },
+    {
+     "name": "방어회 (200g)",
+     "price": 21900
+    },
+    {
+     "name": "해남배추 (3포기)",
+     "price": 12000
+    },
+    {
+     "name": "고당도딸기",
+     "price": 19800
+    }
+   ]
   },
   {
    "kakao_place_id": "408383978",
@@ -254080,7 +256383,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "육회",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "426796064",
@@ -256013,7 +258321,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "대방어+밀치 반반 한상",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1935748803",
@@ -256091,7 +258404,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "대방어 한판",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1764239130",
@@ -257213,7 +259531,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "쫀득 찰떡 롤케이크 생초코맛",
+     "price": 29000
+    }
+   ]
   },
   {
    "kakao_place_id": "704759249",
@@ -259973,7 +262296,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "플레인 베이글",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "950437437",
@@ -269324,7 +271652,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "마틸다 케이크",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "865593268",
@@ -270245,7 +272578,20 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "노테 피자",
+     "price": null
+    },
+    {
+     "name": "단새우 파스타",
+     "price": null
+    },
+    {
+     "name": "트러플 크림파스타",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "728371464",
@@ -274162,7 +276508,71 @@
    "telephone": "02-3449-5821",
    "source_address": null,
    "thumbnail_file": "media/DhJoAkdkzix/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "20:30"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "잠봉뵈르",
@@ -316739,7 +319149,86 @@
    "telephone": "02-794-4243",
    "source_address": "종로구 북촌로2길 5-6",
    "thumbnail_file": "media/DhB2gQXCO_r/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "15:30"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:30",
+       "closesAt": "20:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
    "menus": [
     {
      "name": "칼만두 (2인 이상)",
@@ -320963,7 +323452,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "애플 도넛",
+     "price": null
+    },
+    {
+     "name": "시그니처 누도",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "154028101",
@@ -359063,7 +361561,24 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "피자호두과자",
+     "price": null
+    },
+    {
+     "name": "아몬드 쫀득초코",
+     "price": null
+    },
+    {
+     "name": "인절미 모찌",
+     "price": null
+    },
+    {
+     "name": "팥앙금",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "2005375589",
@@ -361516,7 +364031,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "크림빵",
+     "price": null
+    },
+    {
+     "name": "맘모스빵",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "852129186",
@@ -379456,7 +381980,66 @@
    "telephone": "010-9838-7779",
    "source_address": "제주시 일도이동 74-5",
    "thumbnail_file": "media/Dg1YJ9kIENk/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
    "menus": null
   },
   {
@@ -391007,7 +393590,66 @@
    "telephone": "064-712-5425",
    "source_address": null,
    "thumbnail_file": "media/Dgot7vmuKdz/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "19:00"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "오하요스시",
@@ -391908,7 +394550,12 @@
    "source_address": "서귀포시 서귀동 276-17",
    "thumbnail_file": "media/DgjWljosxCq/cover.jpg",
    "opening_hours": null,
-   "menus": null
+   "menus": [
+    {
+     "name": "불닭오믈렛",
+     "price": 10000
+    }
+   ]
   },
   {
    "kakao_place_id": "1624137357",
@@ -399648,7 +402295,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "50cm 통갈치모양파이",
+     "price": 9900
+    }
+   ]
   },
   {
    "kakao_place_id": "826825222",
@@ -401118,7 +403770,71 @@
    "telephone": null,
    "source_address": "경기 안성시 공도읍 서동대로 3930-39, 1F 고메 아트리움 인근",
    "thumbnail_file": "media/DhSQLxIy9VB/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "22:00"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -416051,7 +418767,24 @@
    "source_address": "서울 종로구 성균관로 7-2 2층",
    "thumbnail_file": "media/DhPmvIqGsdE/cover.jpg",
    "opening_hours": null,
-   "menus": null
+   "menus": [
+    {
+     "name": "무화과와 방풍 포도를 담은 파이",
+     "price": null
+    },
+    {
+     "name": "메론 우롱 무스타르트",
+     "price": null
+    },
+    {
+     "name": "유자 딸기 타르트",
+     "price": null
+    },
+    {
+     "name": "계절그릇",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "158278695",
@@ -447514,7 +450247,20 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "판 콘 토마테",
+     "price": null
+    },
+    {
+     "name": "뽈뽀",
+     "price": null
+    },
+    {
+     "name": "꿀대구",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "875527532",
@@ -488437,7 +491183,71 @@
    "telephone": "054-270-5180",
    "source_address": "환호동 산63-1",
    "thumbnail_file": "media/DgWSC2LD1tI/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "18:00"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -533918,7 +536728,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "양말 편지지",
+     "price": 10900
+    }
+   ]
   },
   {
    "kakao_place_id": "2088799388",
@@ -562780,7 +565595,71 @@
    "telephone": "053-661-6985",
    "source_address": null,
    "thumbnail_file": "media/DgrXR7lk57Y/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:30"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "하가우 (4pcs)",
@@ -562923,7 +565802,71 @@
    "telephone": "051-745-2026",
    "source_address": null,
    "thumbnail_file": "media/DgrXR7lk57Y/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "21:00"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "하가우(4pcs)",
@@ -612748,7 +615691,71 @@
    "telephone": null,
    "source_address": "경기 평택시 팽성읍 신대리 52",
    "thumbnail_file": "media/DhR06pGiXPh/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "19:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "19:00"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "에스프레소",
@@ -612911,7 +615918,71 @@
    "telephone": null,
    "source_address": "평택시 고덕여염12길 91 1층",
    "thumbnail_file": "media/DhRgaoSGogk/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "21:00"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -626101,7 +629172,66 @@
    "telephone": null,
    "source_address": "경기 평택시 합정동 733-7",
    "thumbnail_file": "media/Dgy7dZHIK1m/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "16:00",
+       "closesAt": "24:00"
+      }
+     ]
+    }
+   ],
    "menus": null
   },
   {
@@ -628250,7 +631380,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "PT 10회",
+     "price": 390000
+    }
+   ]
   },
   {
    "kakao_place_id": "1018459152",
@@ -640902,7 +644037,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "알",
+     "price": 3000
+    },
+    {
+     "name": "곤이",
+     "price": 4000
+    }
+   ]
   },
   {
    "kakao_place_id": "433911132",
@@ -644873,7 +648017,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "회전초밥",
+     "price": 2200
+    }
+   ]
   },
   {
    "kakao_place_id": "20402606",
@@ -646522,7 +649671,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "보쌈고기 600g+보쌈김치 900g",
+     "price": 15900
+    }
+   ]
   },
   {
    "kakao_place_id": "48557755",
@@ -650717,7 +653871,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "양념돼지갈비",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "691722597",
@@ -673253,7 +676412,16 @@
    "source_address": "경기도 고양시 일산동구 성현로 163 기업은행 성석점 2층",
    "thumbnail_file": "media/Dg1gNcXhQT2/cover.jpg",
    "opening_hours": null,
-   "menus": null
+   "menus": [
+    {
+     "name": "레고 (kg)",
+     "price": 5000
+    },
+    {
+     "name": "브루더 소방차",
+     "price": 60000
+    }
+   ]
   },
   {
    "kakao_place_id": "17064649",
@@ -674502,7 +677670,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "치이카와 패딩",
+     "price": 99900
+    }
+   ]
   },
   {
    "kakao_place_id": "1494412138",
@@ -679340,7 +682513,66 @@
    "telephone": "033-534-6955",
    "source_address": null,
    "thumbnail_file": "media/DgqxlsPk764/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "17:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:00",
+       "closesAt": "17:00"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "입장료(어른)",
@@ -686701,7 +689933,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "퍼코트",
+     "price": 368000
+    }
+   ]
   },
   {
    "kakao_place_id": "1130488202",
@@ -692286,8 +695523,80 @@
    "telephone": null,
    "source_address": "서울특별시 영등포구 영등포로 184-1",
    "thumbnail_file": "media/DhKMwU5TJVL/cover.jpg",
-   "opening_hours": null,
-   "menus": null
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "24:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "한우 도가니탕",
+     "price": 6000
+    },
+    {
+     "name": "소목뼈찜 (소)",
+     "price": 30000
+    },
+    {
+     "name": "소목뼈찜 (중)",
+     "price": 50000
+    },
+    {
+     "name": "소목뼈찜 (대)",
+     "price": 70000
+    }
+   ]
   },
   {
    "kakao_place_id": "689272755",
@@ -710401,7 +713710,12 @@
    "source_address": null,
    "thumbnail_file": "media/DhPrn4uhiEr/cover.jpg",
    "opening_hours": null,
-   "menus": null
+   "menus": [
+    {
+     "name": "구슬커피",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1657117879",
@@ -712947,7 +716261,24 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "모카크림빵",
+     "price": null
+    },
+    {
+     "name": "모카오믈렛",
+     "price": null
+    },
+    {
+     "name": "쌀 크림빵",
+     "price": null
+    },
+    {
+     "name": "키리쉬케이크",
+     "price": 20000
+    }
+   ]
   },
   {
    "kakao_place_id": "371664208",
@@ -717714,7 +721045,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "칼국수",
+     "price": null
+    },
+    {
+     "name": "복닭",
+     "price": 4000
+    }
+   ]
   },
   {
    "kakao_place_id": "1133736675",
@@ -728236,7 +731576,61 @@
    "telephone": "062-973-8001",
    "source_address": null,
    "thumbnail_file": "media/Dg1VQRIIyok/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "05:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
    "menus": [
     {
      "name": "올리브치아바타",
@@ -730715,7 +734109,20 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "해피이모 경락 (2시간)",
+     "price": 100000
+    },
+    {
+     "name": "닭발",
+     "price": 13000
+    },
+    {
+     "name": "식혜",
+     "price": 4000
+    }
+   ]
   },
   {
    "kakao_place_id": "195802694",
@@ -730905,7 +734312,71 @@
    "telephone": "062-225-0111",
    "source_address": "광주 동구 동계로10번길 7, 1층",
    "thumbnail_file": "media/DhSGuPZTHy-/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:30",
+       "closesAt": "21:00"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "뽈레 라따뚜이",
@@ -731277,7 +734748,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "향수 만들기 (30ml)",
+     "price": 39000
+    },
+    {
+     "name": "향수 만들기 (50ml)",
+     "price": 49000
+    }
+   ]
   },
   {
    "kakao_place_id": "735257857",
@@ -731520,7 +735000,12 @@
    "source_address": null,
    "thumbnail_file": "media/Dg9PRT-zYoW/cover.jpg",
    "opening_hours": null,
-   "menus": null
+   "menus": [
+    {
+     "name": "소세지 어묵 (2개)",
+     "price": 5000
+    }
+   ]
   },
   {
    "kakao_place_id": "1649105380",
@@ -731598,7 +735083,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "도나스",
+     "price": 1000
+    }
+   ]
   },
   {
    "kakao_place_id": "16456741",
@@ -732591,7 +736081,20 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "마라훠궈 무한 (평일 점심)",
+     "price": 16900
+    },
+    {
+     "name": "마라훠궈 무한 (평일 저녁)",
+     "price": 19900
+    },
+    {
+     "name": "마라훠궈 무한 (주말공휴일)",
+     "price": 19900
+    }
+   ]
   },
   {
    "kakao_place_id": "1039560732",
@@ -732856,7 +736359,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "산삼장어",
+     "price": null
+    },
+    {
+     "name": "국수 (추가)",
+     "price": 10000
+    }
+   ]
   },
   {
    "kakao_place_id": "1170005456",
@@ -740649,7 +744161,12 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "모듬구이",
+     "price": 27000
+    }
+   ]
   },
   {
    "kakao_place_id": "2101103737",
@@ -747315,8 +750832,81 @@
    "telephone": null,
    "source_address": "경북 경산시 사동 574-1",
    "thumbnail_file": "media/Dgo5C_Qvft_/cover.jpg",
-   "opening_hours": null,
-   "menus": null
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "14:30",
+       "closesAt": "23:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "두부조림",
+     "price": 15000
+    },
+    {
+     "name": "고기추가",
+     "price": 10000
+    }
+   ]
   },
   {
    "kakao_place_id": "21516428",
@@ -751831,7 +755421,32 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "껍데기",
+     "price": 6000
+    },
+    {
+     "name": "계란말이",
+     "price": 7000
+    },
+    {
+     "name": "햄부침",
+     "price": 8000
+    },
+    {
+     "name": "두부부침",
+     "price": 5000
+    },
+    {
+     "name": "짜파구리",
+     "price": 9000
+    },
+    {
+     "name": "만두전골",
+     "price": 10000
+    }
+   ]
   },
   {
    "kakao_place_id": "781633563",
@@ -754910,7 +758525,20 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "소주",
+     "price": 4000
+    },
+    {
+     "name": "이과두주",
+     "price": 4000
+    },
+    {
+     "name": "간짜장",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1382064629",
@@ -760617,7 +764245,66 @@
    "telephone": "02-6953-4063",
    "source_address": "서울 용산구 녹사평대로40길 63 2층",
    "thumbnail_file": "media/DgSNb5ekyOX/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "24:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "17:00",
+       "closesAt": "23:00"
+      }
+     ]
+    }
+   ],
    "menus": [
     {
      "name": "통영석화",
@@ -761557,7 +765244,20 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "시그니처 망고 쇼트케이크",
+     "price": null
+    },
+    {
+     "name": "디저트 플래터",
+     "price": null
+    },
+    {
+     "name": "크리스마스 홀리데이 케이크",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "1299056686",
@@ -764730,7 +768430,90 @@
    "telephone": "0507-1356-1171",
    "source_address": "서울 영등포구 국회대로62길 25 한국교육시설안전원 1층",
    "thumbnail_file": "media/DhPx6Vjo1rN/cover.jpg",
-   "opening_hours": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "11:00",
+       "closesAt": "15:00"
+      },
+      {
+       "opensAt": "17:00",
+       "closesAt": "22:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
    "menus": [
     {
      "name": "고방채 임금님 수라상",
@@ -764988,8 +768771,121 @@
    "telephone": null,
    "source_address": "서울 서초구 방배천로 68 지하 1층",
    "thumbnail_file": "media/DhGg8PQI1Hr/cover.jpg",
-   "opening_hours": null,
-   "menus": null
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "07:00",
+       "closesAt": "17:00"
+      },
+      {
+       "opensAt": "18:00",
+       "closesAt": "23:59"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "연어회",
+     "price": null
+    },
+    {
+     "name": "연어깍뚜기",
+     "price": null
+    },
+    {
+     "name": "연어초밥 (8P)",
+     "price": null
+    },
+    {
+     "name": "육사시미+육회 세트",
+     "price": null
+    },
+    {
+     "name": "아모르 황칠커피 (2잔)",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "12825131",
@@ -765581,7 +769477,16 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "미쁘동",
+     "price": null
+    },
+    {
+     "name": "토마토연어국수",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "2039479898",
@@ -768252,7 +772157,20 @@
      ]
     }
    ],
-   "menus": null
+   "menus": [
+    {
+     "name": "커플궁합 풀코스",
+     "price": 15000
+    },
+    {
+     "name": "서양사주",
+     "price": 8000
+    },
+    {
+     "name": "타로운세",
+     "price": 6000
+    }
+   ]
   },
   {
    "kakao_place_id": "15775866",
@@ -776342,8 +780260,77 @@
    "telephone": "02-799-8166",
    "source_address": "서울 용산구 소월로 322 로비층",
    "thumbnail_file": "media/DgcGfyCk7Rs/cover.jpg",
-   "opening_hours": null,
-   "menus": null
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "06:30",
+       "closesAt": "21:30"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "평일 런치",
+     "price": null
+    }
+   ]
   },
   {
    "kakao_place_id": "27344869",

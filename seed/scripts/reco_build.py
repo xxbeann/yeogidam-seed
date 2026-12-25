@@ -1,5 +1,5 @@
 """zones/_reco 의 최종 판정(data/final.json)으로 회차 폴더를 만든다: rounds/reco-1224/ 의 seed_data.json, reels.csv, places.csv, reel_places.csv(RUNBOOK 5).
-build_seed.py 와 같은 꼴이고 다른 점은 셋이다. 장소 종류를 가리지 않고(사용자 결정), 장소에 카카오맵 상세에서 읽은 영업시간과 메뉴를 함께 적고, 캡션 원문을 description 에 둔다(_rdsfailed, _expo 와 같다).
+build_seed.py 와 같은 꼴이고 다른 점은 셋이다. 장소 종류를 가리지 않고(사용자 결정), 장소에 카카오맵 상세에서 읽은 영업시간과 메뉴를 함께 적고(카카오맵에 없는 칸은 data/caption_info.json 의 캡션 값), 캡션 원문을 description 에 둔다(_rdsfailed, _expo 와 같다).
 장소 값은 카카오 검색 API 후보를 쓰고, 화면이나 감사에서 온 곳은 kakao_form.py 로 검색 API 꼴에 맞춘다. 폐업 목록과 상세에서 없어진 곳, 표지가 없는 글, 장소가 없는 글은 뺀다.
 data/drop_posts.json({"code": 까닭})의 글은 넣지 않는다. 적재일 전에 끝난 행사는 넣지 않는다: data/event_ends.json(글의 캡션에 적힌 끝나는 날)의 글과 data/event_periods.json(카카오 행사 기간, reco_event_periods.py)의 행사 장소.
 사용 (seed/ 에서): KAKAO_REST_API_KEY=... python3 scripts/reco_build.py [적재일 YYYY-MM-DD, 없으면 오늘]
@@ -24,6 +24,7 @@ det = {}
 for l in open(D / "details.jsonl"): x = json.loads(l); det[x["kakao_place_id"]] = x
 closed = set()
 for f in glob.glob(str(Z / "*" / "data" / "closed_place_ids.json")): c = json.load(open(f)); closed |= {str(x["kakao_place_id"] if isinstance(x, dict) else x) for x in (c if isinstance(c, list) else c.get("ids") or list(c))}
+CI = json.load(open(D / "caption_info.json"))["places"] if (D / "caption_info.json").exists() else {}   # 카카오맵에 없는 영업시간과 메뉴를 캡션에서 읽은 값(2026-12-26 사용자 결정, reco_caption_info.py)
 kakao_form.use_cache(D / "kakao_api_cache.json")
 def place(i):
     d, v = det[i], view.get(i)
@@ -62,7 +63,7 @@ for c, p in posts.items():
         if not i or i in closed or i in ended or not det[i]["found"]: missed.append(r.get("name_as_written") or v.get("name") or "?"); continue
         if i in ids: continue
         ids.append(i); order.append(f"KAKAO:{i}")
-        if i not in places: places[i] = {**place(i), "source_address": r.get("address_raw"), "thumbnail_file": f"media/{c}/cover.jpg", "opening_hours": det[i].get("opening_hours") or None, "menus": det[i].get("menus") or None}
+        if i not in places: places[i] = {**place(i), "source_address": r.get("address_raw"), "thumbnail_file": f"media/{c}/cover.jpg", **{k: det[i].get(k) or (CI.get(i) or {}).get(k) or None for k in ("opening_hours", "menus")}}
     if not order: out["장소 없음"] += 1; continue
     if not (M / c / "cover.jpg").exists() and c not in BEFORE: out["표지 없음"] += 1; continue
     mt = int(p["media_type"])
