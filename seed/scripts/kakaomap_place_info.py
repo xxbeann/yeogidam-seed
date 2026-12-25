@@ -21,6 +21,7 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML,
 SPAN = re.compile(r"(\d{1,2}):(\d{2})\s*~\s*(?:익일\s*)?(\d{1,2}):(\d{2})")
 DATED = re.compile(r"(\d{4})년\s*(\d{1,2})월\s*(\d{1,2})일")
 NOTICE = re.compile(r"휴업|폐업|이전|변경\s*예정|리뉴얼|공사|영업\s*종료(?!\s*(?:시간|\d+\s*(?:분|시간)\s*전))|운영\s*중단|휴점")   # 「영업 종료 시간 30분 전 주문 마감」, 「영업종료 30분 전에 마지막 주문」은 라스트오더 안내라 휴업 안내로 보지 않는다(2026-11-11)
+USUAL = re.compile(r"소진\s*시?\s*(?:조기\s*)?영업\s*종료|백화점\s*휴점일(?:\s*(?:참조|휴무))?|(?:우천|기상\s*악화)[^/\n]{0,25}운영\s*중단|영업\s*종료\s*[한두]\s*시간\s*전|주문\s*없을\s*시\s*영업\s*종료|\d+\s*분\s*이전에")   # 평소 일정이 그대로인 안내(「재료소진시 영업종료」, 「백화점 휴점일 휴무」, 「기상악화시 운영중단」)는 휴업 안내로 보지 않는다(2026-12-26)
 DAY = 24 * 60
 PLACEHOLDER = re.compile(r"(메뉴판?|가격표|메뉴(판)?(사진|보기|참고|이미지)|menu)", re.I)
 PLACEHOLDER_TAIL = re.compile(r"(메뉴판|가격표|메뉴(판)?(사진|보기|참고|이미지))$")   # 「우물집 메뉴판」처럼 가게 이름 뒤에 붙은 메뉴판 자리 항목(값 없을 때만, 2026-11-11)
@@ -67,7 +68,7 @@ def observe_hours(oh):
     if not oh: return None, "영업시간 없음", flags
     notes = " ".join(str(v) for v in [(oh.get("headline_addition") or {}).get("business_hours_desc"), (oh.get("all") or {}).get("business_hours_desc"),
                                       (oh.get("all") or {}).get("days_off_desc")] if v)
-    if NOTICE.search(notes): return None, f"안내 문구로 평소 일정을 알 수 없음: {notes[:80]}", ["notice"]
+    if NOTICE.search(USUAL.sub(" ", notes)): return None, f"안내 문구로 평소 일정을 알 수 없음: {notes[:80]}", ["notice"]
     periods = (oh.get("all") or {}).get("periods") or []
     dated = set()
     for p in periods:
