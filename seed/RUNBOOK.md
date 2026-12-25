@@ -39,7 +39,11 @@ python3 scripts/fetch_media.py --zone $Z --round $R           # needs_media 게�
 
 목록 이미지(가게 여러 곳을 칸으로 나눈 이미지)는 맥 OCR(`scripts/ocr_media.py`)로 읽지 않고 Opus 이미지 판독으로 읽는다(PARSE_GUIDE 8). 맥 OCR 은 글자를 줄 순서로 읽어 옆 칸 주소가 붙고 꾸민 글씨를 깨뜨려서, 부산 목록 게시물 135개를 다시 보니 빠진 음식점이 388곳 나왔다(2026-10-10). 이미지 판독이 막혀 OCR 을 써야 하면, 그 회차 안에서 목록 게시물을 이미지로 다시 점검한다(listaudit 방식, `zones/busan/data/region_audit/listaudit_*`).
 
-카카오 확정 전에 두 종류를 `relevant: false`(장소 비움, skip_reason 기록)로 뺀다. 해외 여행 게시물(대만, 오사카 등)은 국내 동명 지점에 잘못 붙고, 권역 밖 장소를 수십 곳 늘어놓은 전국 모음(고속도로 휴게소, 벚꽃 명소)은 엉뚱한 식당에 붙는다. 장소가 20곳 넘는 게시물과 캡션 앞부분의 해외 지명으로 골라 눈으로 확인한다.
+해외 글은 빼지 않는다(2026-12-25 사용자 결정으로 고침). 카카오로 찾으면 국내의 같은 이름 지점에 잘못 붙으므로, 파싱에서 `overseas: true` 로 표시해 카카오 확정에는 넣지 않고 따로 Google 장소로 붙인다. 순서는 `scripts/reco_google.py`(Places API 텍스트 검색으로 후보 뽑기) → Opus 감사(`zones/_reco/GOOGLE.md`) → 다른 모델의 두 번째 감사이고, 게시물에는 `google_place_ids`, 파일 맨 위에는 `google_places` 로 적는다. 국내와 해외가 섞인 글은 `place_order` 에 `KAKAO:<id>`, `GOOGLE:<id>` 를 칸 순서대로 적는다. 도시, 섬, 온천 마을처럼 넓은 곳도 글이 소개했으면 붙인다.
+
+모든 장소 종류를 넣는 회차는 지금 앱이 뽑는 기준을 따른다(2026-12-25 사용자 결정). 기준은 앱 저장소 `be-release` 브랜치의 `GeminiPlaceSearchHintExtractor`(숙소, 쇼핑몰, 편의점, 행사장까지 종류 제한 없음)이고, 카카오에 없는 국내 장소는 앱의 `GoogleDomesticPlaceSearcher` 처럼 Google 에서 한 번 더 찾는다. 장소가 없다고 뺀 글은 `zones/_reco/APPCHECK.md` 로 앱 기준에 맞춰 한 번 더 읽는다. 장소 이름을 DM 으로만 알려 주는 글과 끝난 행사만 다룬 글은 그대로 뺀다.
+
+권역 밖 장소를 수십 곳 늘어놓은 전국 모음(고속도로 휴게소, 벚꽃 명소)은 zone 하나의 권역으로 찾는 회차에서 엉뚱한 식당에 붙으므로 카카오 확정 전에 `relevant: false`(장소 비움, skip_reason 기록)로 뺀다. 장소가 20곳 넘는 게시물을 골라 눈으로 확인한다. 지역을 가리지 않는 회차(`zones/_reco`)는 빼지 않고 칸마다 감사한다.
 
 실사용자 실패 게시물(`zones/_rdsfailed`)의 해외 장소는 빼지 않고 Google 장소로 붙인다(2026-11-19 정콩 지시). 칸마다 가게를 웹까지 써서 특정하고, 로그인한 크롬의 구글 지도 장소 화면 주소의 기능 ID 를 Places API 장소 ID 로 바꿔 `data/google_decisions_<회차>.json` 에 적으면 `usershare_build.py` 가 reel 의 `google_place_ids` 와 `seed_data.json` 맨 위 `google_places` 로 옮긴다. 구글 지도에 가게가 없으면 가게 주소의 주소 장소 ID 에 가게 이름을 붙이고, 체인은 지점 근거가 있을 때만 붙인다(`zones/_rdsfailed/README.md` 의 2026-11-19-2 회차).
 
@@ -63,6 +67,17 @@ KAKAO_REST_API_KEY=$KAKAO_REST_API_KEY python3 scripts/apply_audit.py --zone $Z 
 - 같은 이름 키에 서로 500m 넘게 떨어진 주소가 섞여 있으면 주소마다 따로 정해 `by_address` 에 두고, build_seed 가 게시물 주소에 맞는 것을 쓴다. 송정역 게시물 주소로 고른 모토이시 송정점이 수완지구 게시물 4개에도 붙은 일이 여기서 생겼다.
 - 확정 규칙을 고치면 `python3 scripts/resolve_regression.py` 로 예전에 틀렸던 사례(미술공방, 공장, 산마루, 김금자숯불갈비, 여백, 명품한우, 모토이시 등)가 맞게 나오는지 확인한다.
 - 이미 적재한 게시물의 못 찾은 이름은 `python3 scripts/unresolved_web_candidates.py --zone $Z` 로 훑는다(바로 정할 것은 unres_auto, 판정할 것은 unres_batch_NN). 이름에 붙은 지역 낱말("허브원 정읍", "첨단 쿠우쿠우")은 떼고 비교한다.
+
+### 전국, 모든 장소 회차의 감사 (2026-12-25, `zones/_reco`)
+
+지역이 전국이고 장소 종류를 가리지 않는 회차는 zone 의 권역 규칙으로 틀린 연결을 걸러낼 수 없어서, 자동 확정한 칸까지 전부 두 번 감사한다. 지시문은 `zones/_reco/AUDIT.md`, `AUDIT2.md`, `FINAL.md` 이고 스크립트는 `scripts/reco_*.py` 다.
+
+1. 1차 감사: 글 단위로 모든 칸을 본다(Opus, effort high). 묶음마다 일부러 틀린 장소를 섞어 감사가 잡아내는 비율을 잰다. 정답표와 채점기는 저장소 밖(`~/.cache/yeogidam-reco/`)에 두고, 감사에게 `resolved.json` 도 열지 못하게 한다. 섞은 칸을 놓친 묶음은 다시 감사한다.
+2. 2차 감사: 1차에서 바뀐 칸, 확신이 낮은 칸, 섞은 칸과 무작위 칸을 다른 모델(Fable, effort high)이 1차 판정을 모르는 채 다시 본다. 엇갈린 칸은 본 세션이 정해 `data/final_overrides.json` 에 적는다.
+3. 놓친 칸 다시 찾기: `scripts/reco_leftovers.py` 의 empty, short, tenant, same 을 차례로 돌린다. 이름이 조금 다른 가게(그로브 파스타바와 그로브)는 이름 검색에 나오지 않아 감사도 「후보에 없음」으로 비우는데, 주소로 거꾸로 찾으면 나온다. 이 단계로 빈칸 531개 가운데 90여 개를 채웠다.
+4. 여러 칸을 한 번에 같은 장소로 통일할 때는 이름이 통째로 같은 칸만 바꾼다. 송해공원 등록 두 개를 하나로 맞추면서 「오늘한쌈 송해공원점」 같은 식당 다섯 칸까지 공원으로 덮은 일이 있었고, same 의 「1차 high 를 덮음」 줄이 이런 칸을 찾는다.
+5. 상세 확인: 붙인 장소를 모두 카카오맵 상세로 읽어 없어진 번호를 거른다. 감사가 옛 시드 파일의 번호를 적어 줄 때가 있어서 꼭 거친다(시화커피하우스 564804933).
+6. 적재 전 점검은 `scripts/reco_prechecks.py`, 원본 대조 묶음은 `scripts/reco_final_check.py` 로 만든다.
 
 ## 5. 조립 → 사용자 검토
 

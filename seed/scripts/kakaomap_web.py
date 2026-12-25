@@ -3,6 +3,9 @@
   python3 scripts/kakaomap_web.py search "밍차이 일산"          → ID | 이름 | 도로명 | 지번 | 분류 | 전화 (최대 10줄)
   python3 scripts/kakaomap_web.py search "밍차이" --near 킨텍스로   (주소에 그 말이 든 후보만)
   python3 scripts/kakaomap_web.py detail 1242414909              → 이름, 영업 상태, 분류, 주소, 위경도, 전화, 정보 갱신일
+2026-12-25 부터 search 는 쓸 수 없다. 옛 주소(search.map.kakao.com)는 404 이고, 화면이 쓰는 새 주소(map.kakao.com/api/v1/mapsearch/map)는 스크립트 접속을 403 「Restricted User Agent」로 거부한다. 우회하지 않고 카카오 로컬 API 와 네이버 검색 API(scripts/naver_search.py)로 찾는다.
+두 API 로도 못 찾은 곳만 크롬에서 https://map.kakao.com/?q=<이름 도로명> 을 사람이 보듯 열어 결과의 이름, 주소, 상세보기 번호를 읽는다(2026-12-25 사용자 결정, 차단 화면이 나오면 멈춘다).
+응답을 받지 못하면 빈 결과로 저장하지 않고 오류를 낸다(실패가 「없는 가게」로 남지 않게).
 요청 사이에 0.7초를 쉬고, 같은 요청은 /tmp/kakaomap_web_cache.json(과 새 결과를 덧붙이는 .jsonl)에 저장해 다시 묻지 않는다.
 """
 import json, sys, time, os, fcntl, urllib.request, urllib.parse
@@ -34,7 +37,7 @@ def _get(url, headers):
 def search(q):
     def fn():
         t = _get("https://search.map.kakao.com/mapsearch/map.daum?" + urllib.parse.urlencode({"callback": "cb", "q": q, "msFlag": "A", "sort": "0"}), {"Referer": "https://map.kakao.com/"})
-        if "(" not in t: return []
+        if "(" not in t: raise RuntimeError("카카오맵 웹 검색이 응답하지 않음(위 설명)")
         j = json.loads(t[t.index("(") + 1:t.rindex(")")])
         return [{"kakao_place_id": str(p["confirmid"]), "name": p.get("name"), "road_address": p.get("new_address") or None, "address": p.get("address") or None,
                  "category": " > ".join(x for x in (p.get("cate_name_depth1"), p.get("cate_name_depth2"), p.get("cate_name_depth3")) if x), "tel": p.get("tel") or None,
@@ -43,7 +46,7 @@ def search(q):
 def detail(pid):
     def fn():
         t = _get(f"https://place-api.map.kakao.com/places/panel3/{pid}", {"pf": "web", "Referer": "https://place.map.kakao.com/"})
-        if not t: return None
+        if not t: raise RuntimeError(f"카카오맵 상세 {pid} 를 받지 못함")
         s = (json.loads(t).get("summary") or {})
         ad = s.get("address") or {}; pt = s.get("point") or {}; cat = s.get("category") or {}
         return {"kakao_place_id": str(s.get("confirm_id") or pid), "name": s.get("name"), "status": s.get("status"),
