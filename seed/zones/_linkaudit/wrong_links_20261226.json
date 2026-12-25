@@ -1,0 +1,214 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-26T04:02:23+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 24개에 앱이 붙인 장소 연결 33건 감사(2026-12-25 18:24:47 UTC 조회, media_places.id 46991~67414 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "파주 동백축제 글(DhWvDQ1Bkhg)의 「동백온실」은 이미 붙은 뮌스터담에 딸린 온실인지 옆 건물의 동백온실 화로구이 파주점(카카오 971768982)인지 두 검토의 판단이 갈려 붙이지 않고 ambiguous_links_20261226.json 에 적었다.",
+  "바꾸는 연결 2건은 앞선 판정을 알리지 않은 다른 에이전트가 처음부터 다시 봐서 같은 가게를 골랐다."
+ ],
+ "items": [
+  {
+   "link_id": 47013,
+   "wrong_place_id": 25325,
+   "shortcode": "DhXYcR_Ic9f",
+   "media_id": 19701,
+   "wrong_place_name": "33cm피자존",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1158582551",
+    "name": "33센치피자존",
+    "address": "경기 안양시 만안구 안양동 676-242",
+    "road_address": "경기 안양시 만안구 장내로 119",
+    "latitude": 37.3970847167567,
+    "longitude": 126.920862070812,
+    "category": "음식점 > 양식 > 피자",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션 주소가 카카오 33센치피자존(장내로 119 1층 2호)과 호수까지 같다. 붙은 33cm피자존은 1.6km 떨어진 덕천로152번길 25 의 다른 매장이다."
+  },
+  {
+   "link_id": 47016,
+   "wrong_place_id": 25328,
+   "shortcode": "DgXaO4IMGGC",
+   "media_id": 19704,
+   "wrong_place_name": "신당청구역마취통증의학과의원",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "812235048",
+    "name": "천가식육식당 신당점",
+    "address": "서울 중구 흥인동 15",
+    "road_address": "서울 중구 퇴계로 417",
+    "latitude": 37.56596255659049,
+    "longitude": 127.01767450368592,
+    "category": "음식점 > 한식 > 육류,고기",
+    "telephone": "0502-5553-6048",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "천번칼집삼겹살",
+      "price": 8900
+     },
+     {
+      "name": "한우투뿔차돌사시미",
+      "price": 24000
+     },
+     {
+      "name": "블랙크림한우육회",
+      "price": 17900
+     },
+     {
+      "name": "한우철판스테이크",
+      "price": 19000
+     },
+     {
+      "name": "대전돌판짜장",
+      "price": 9900
+     },
+     {
+      "name": "대구반고개무침회(중)",
+      "price": 7000
+     },
+     {
+      "name": "광주 애호박찌개",
+      "price": 7000
+     },
+     {
+      "name": "부산돌판양념대창",
+      "price": 16900
+     },
+     {
+      "name": "정통오겹살",
+      "price": 8900
+     },
+     {
+      "name": "한우곱창",
+      "price": 9900
+     },
+     {
+      "name": "숙성한우등심",
+      "price": 14000
+     },
+     {
+      "name": "2인 한우세트(400g)",
+      "price": 43800
+     },
+     {
+      "name": "3~4인 한우세트(600g)",
+      "price": 62700
+     },
+     {
+      "name": "스테이크세트",
+      "price": 43700
+     },
+     {
+      "name": "차돌X블랙크림콤보",
+      "price": 30000
+     },
+     {
+      "name": "차돌박이 삼합",
+      "price": 35000
+     },
+     {
+      "name": "한우투뿔 차돌박이(100g)",
+      "price": 16000
+     },
+     {
+      "name": "구름살(100g)",
+      "price": 10900
+     },
+     {
+      "name": "고추장칼삼겹살(100g)",
+      "price": 10900
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/812235048",
+     "menus": "https://place.map.kakao.com/812235048"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "가게 계정이 올린 영상이고 카카오의 서울 천가식육식당은 신당점 한 곳이다. 붙은 병원은 게시물 어디에도 없고 해시태그의 신당역에서 잘못 붙었다."
+  }
+ ],
+ "adds": [],
+ "lists": [],
+ "overseas_only": []
+}

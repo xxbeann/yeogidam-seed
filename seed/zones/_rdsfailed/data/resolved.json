@@ -122634,5 +122634,138 @@
     }
    ]
   }
+ ],
+ "DhWjY-dt_ry": [
+  {
+   "order": 0,
+   "name_as_written": "동백가옥 용산본점",
+   "search_name": "동백가옥 용산본점",
+   "address_raw": "서울 용산구 한강대로54길 20-1",
+   "hint": "용산구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.5324050211702,
+     "lng": 126.972733614042
+    }
+   ],
+   "region_strong": [
+    "서울",
+    "용산구"
+   ],
+   "region_soft": [],
+   "picked": {
+    "kakao_place_id": "875668542",
+    "name": "동백가옥",
+    "category": "음식점 > 한식",
+    "road_address": "서울 용산구 한강대로54길 22",
+    "address": "서울 용산구 한강로2가 27-1",
+    "latitude": 37.53246612208945,
+    "longitude": 126.97279016110895,
+    "telephone": "02-6449-9685",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 8
+    }
+   },
+   "method": "caption_address_300",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "875668542",
+     "name": "동백가옥",
+     "category": "음식점 > 한식",
+     "road_address": "서울 용산구 한강대로54길 22",
+     "address": "서울 용산구 한강로2가 27-1",
+     "latitude": 37.53246612208945,
+     "longitude": 126.97279016110895,
+     "telephone": "02-6449-9685",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 8
+     }
+    },
+    {
+     "kakao_place_id": "416618997",
+     "name": "동백가옥 합정점",
+     "category": "음식점 > 술집 > 호프,요리주점",
+     "road_address": "서울 마포구 양화로6길 38",
+     "address": "서울 마포구 합정동 413-16",
+     "latitude": 37.548808944203,
+     "longitude": 126.916280650956,
+     "telephone": "02-322-9685",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 5301
+     }
+    }
+   ]
+  }
+ ],
+ "DhL53C9geP_": [
+  {
+   "order": 0,
+   "name_as_written": "홍미미 안양범계점",
+   "search_name": "홍미미매운닭발",
+   "address_raw": "안양시 동안구 평촌대로223번길 16 현대프라자 3층",
+   "hint": "안양시 동안구",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 37.3913627249287,
+     "lng": 126.954661026766
+    }
+   ],
+   "region_strong": [
+    "안양시",
+    "동안구"
+   ],
+   "region_soft": [
+    "현대프라자"
+   ],
+   "picked": {
+    "kakao_place_id": "1089455248",
+    "name": "홍미미매운닭발 범계본점",
+    "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+    "road_address": "경기 안양시 동안구 평촌대로223번길 16",
+    "address": "경기 안양시 동안구 호계동 1044-5",
+    "latitude": 37.391362995322,
+    "longitude": 126.954661252455,
+    "telephone": null,
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 0
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1089455248",
+     "name": "홍미미매운닭발 범계본점",
+     "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+     "road_address": "경기 안양시 동안구 평촌대로223번길 16",
+     "address": "경기 안양시 동안구 호계동 1044-5",
+     "latitude": 37.391362995322,
+     "longitude": 126.954661252455,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 0
+     }
+    }
+   ]
+  }
  ]
 }

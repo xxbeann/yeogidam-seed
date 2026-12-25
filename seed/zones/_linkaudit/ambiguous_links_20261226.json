@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-26T04:02:23+09:00",
+ "scope": "두 검토의 판단이 갈려 본 세션이 글을 다시 보고 정한 칸(붙이지 않음)",
+ "items": [
+  {
+   "link_id": null,
+   "media_id": 19699,
+   "shortcode": "DhWvDQ1Bkhg",
+   "place_id": null,
+   "place_name": "동백온실",
+   "kind": "missing",
+   "stage": "본 세션이 정함",
+   "verdict": "branch_unclear",
+   "seen": "캡션 「파주 뮌스터담 & 동백온실, 운정로 113-175」, f03.jpg 의 온실로 이어지는 통로",
+   "reason": "캡션이 「파주 뮌스터담에서」 동백나무를 본다고 적었고 주소도 이미 붙은 뮌스터담(운정로 113-175) 하나라 뮌스터담 안의 온실로 본다. 카카오 후보는 옆 번지 고깃집이라 붙이지 않는다.",
+   "candidate": {
+    "kakao_place_id": "971768982",
+    "name": "동백온실 화로구이 파주점",
+    "road_address": "경기 파주시 운정로 113-170",
+    "address": "경기 파주시 상지석동 167-37"
+   }
+  }
+ ]
+}

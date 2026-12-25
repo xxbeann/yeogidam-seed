@@ -1,0 +1,77 @@
+[
+ {
+  "code": "DhWjY-dt_ry",
+  "handle": "thankle_life",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "동백가옥 용산본점",
+    "search_name": "동백가옥 용산본점",
+    "address_raw": "서울 용산구 한강대로54길 20-1",
+    "hint": "용산구",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "seen": "캡션 「동백가옥 용산본점」, 「서울 용산구 한강대로54길 20-1」, cover.jpg 와 f01.jpg~f07.jpg 위쪽 「POV. 용산에서 역대급 점보분식」",
+    "opening_hours": null,
+    "menus": null
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg"
+  ]
+ },
+ {
+  "code": "DhL53C9geP_",
+  "handle": "koreansoulfood.co",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "홍미미 안양범계점",
+    "search_name": "홍미미매운닭발",
+    "address_raw": "안양시 동안구 평촌대로223번길 16 현대프라자 3층",
+    "hint": "안양시 동안구",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "seen": "캡션 「홍미미 안양범계점」과 주소, cover.jpg 와 f01.jpg~f05.jpg 위쪽 「홍미미매운닭발 ANYANG」, f05.jpg 건물 간판 「홍미미 매운닭발」",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "산더미숙주폭탄 국물닭발",
+      "price": null
+     },
+     {
+      "name": "직화꾸덕닭발",
+      "price": null
+     },
+     {
+      "name": "소주",
+      "price": 4000
+     }
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg"
+  ]
+ }
+]

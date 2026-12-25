@@ -131510,6 +131510,239 @@
     }
    ],
    "menus": null
+  },
+  {
+   "kakao_place_id": "875668542",
+   "name": "동백가옥",
+   "category": "음식점 > 한식",
+   "road_address": "서울 용산구 한강대로54길 22",
+   "address": "서울 용산구 한강로2가 27-1",
+   "latitude": 37.53246612208945,
+   "longitude": 126.97279016110895,
+   "telephone": "02-6449-9685",
+   "source_address": "서울 용산구 한강대로54길 20-1",
+   "thumbnail_file": "media/DhWjY-dt_ry/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "23:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "13:00",
+       "closesAt": "01:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "14:00",
+       "closesAt": "23:00"
+      }
+     ]
+    }
+   ],
+   "menus": null
+  },
+  {
+   "kakao_place_id": "1089455248",
+   "name": "홍미미매운닭발 범계본점",
+   "category": "음식점 > 한식 > 육류,고기 > 닭요리",
+   "road_address": "경기 안양시 동안구 평촌대로223번길 16",
+   "address": "경기 안양시 동안구 호계동 1044-5",
+   "latitude": 37.391362995322,
+   "longitude": 126.954661252455,
+   "telephone": null,
+   "source_address": "안양시 동안구 평촌대로223번길 16 현대프라자 3층",
+   "thumbnail_file": "media/DhL53C9geP_/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "16:30",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "16:30",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "16:30",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "16:30",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "16:30",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "16:30",
+       "closesAt": "02:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "16:30",
+       "closesAt": "02:00"
+      }
+     ]
+    }
+   ],
+   "menus": [
+    {
+     "name": "크래커카나페",
+     "price": null
+    },
+    {
+     "name": "감자튀김",
+     "price": null
+    },
+    {
+     "name": "계란찜",
+     "price": null
+    },
+    {
+     "name": "야채계란말이",
+     "price": null
+    },
+    {
+     "name": "직화매운무뼈닭발",
+     "price": null
+    },
+    {
+     "name": "국물닭발",
+     "price": null
+    },
+    {
+     "name": "간장벌집껍데기",
+     "price": null
+    },
+    {
+     "name": "명동만두전골",
+     "price": null
+    },
+    {
+     "name": "돈까스세트",
+     "price": null
+    },
+    {
+     "name": "바지락탕",
+     "price": null
+    },
+    {
+     "name": "오도독뼈",
+     "price": null
+    },
+    {
+     "name": "김가루주먹밥",
+     "price": null
+    },
+    {
+     "name": "오돌뼈주먹밥",
+     "price": null
+    },
+    {
+     "name": "날치알주먹밥",
+     "price": null
+    },
+    {
+     "name": "참치마요주먹밥",
+     "price": null
+    },
+    {
+     "name": "체다치즈타코야끼",
+     "price": null
+    },
+    {
+     "name": "사각오꼬노미야끼",
+     "price": null
+    },
+    {
+     "name": "쫄면",
+     "price": null
+    },
+    {
+     "name": "대창",
+     "price": null
+    }
+   ]
   }
  ],
  "reels": [
@@ -136148,6 +136381,40 @@
    "rds_media_id": 19662,
    "group": "B_spring",
    "round": "2026-12-25"
+  },
+  {
+   "shortcode": "DhWjY-dt_ry",
+   "canonical_url": "https://www.instagram.com/reel/DhWjY-dt_ry/",
+   "author_username": "thankle_life",
+   "description": "원래 점심 메뉴인데\n사장님이 미친그날푸드를\n만들어버리셨습니다\n\n김밥+라뽁이+순대+닭꼬치+후라이\n한접시에 모든 분식 꿀조합들\n다 모여있어 여친분들 그날에 먹으면\n그냥 미칩니다\n\n특히 직화로 구워주는 꼬치는\n불닭맵기인데 맛있게 매워\n맥주랑 무조건 드세요!\n\n📍 동백가옥 용산본점\n📍 서울 용산구 한강대로54길 20-1 동백가옥 용산본점\n\n#동백가옥 #용산맛집 #용리단길 #삼각지역 #삼각지",
+   "thumbnail_file": "media/DhWjY-dt_ry/cover.jpg",
+   "kakao_place_ids": [
+    "875668542"
+   ],
+   "taken_at": 1798160629,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 19689,
+   "group": "B_spring",
+   "round": "2026-12-26"
+  },
+  {
+   "shortcode": "DhL53C9geP_",
+   "canonical_url": "https://www.instagram.com/reel/DhL53C9geP_/",
+   "author_username": "koreansoulfood.co",
+   "description": "숙주 무한리필로 즐기는 제대로 된 국물닭발. \n스트레스 풀 땐 홍미미! \n편하게 술 한잔하기에도 딱 좋은 곳.\n\n🏔️ 산더미숙주폭탄 국물닭발 \n🌱 숙주 무한리필 \n🌶️ 직화꾸덕닭발 \n🍺 소주 4,000원\n\n홍미미 안양범계점\n\n📍 안양시 동안구 평촌대로223번길 16 현대프라자 3층\n\n#범계맛집 #범계닭발 #범계술집 #안양맛집 #범계역",
+   "thumbnail_file": "media/DhL53C9geP_/cover.jpg",
+   "kakao_place_ids": [
+    "1089455248"
+   ],
+   "taken_at": 1797803276,
+   "media_type": 2,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 19698,
+   "group": "B_spring",
+   "round": "2026-12-26"
   }
  ]
 }
