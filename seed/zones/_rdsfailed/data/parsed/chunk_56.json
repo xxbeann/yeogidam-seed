@@ -1,0 +1,70 @@
+[
+ {
+  "code": "Dg88lJ-sxdx",
+  "handle": "eros_museum",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "에로스박물관",
+    "search_name": "에로스서각박물관",
+    "address_raw": null,
+    "hint": "신안군 암태도",
+    "order": 0,
+    "from": "video",
+    "confidence": "high",
+    "seen": "cover.jpg 와 f01.jpg~f21.jpg 위쪽 「에로스 박물관 EROS MUSEUM 한,중,일 춘화의 세계」, 캡션 「암태도, 신안 섬의 작은 박물관」",
+    "opening_hours": null,
+    "menus": null
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg",
+   "f18.jpg",
+   "f19.jpg",
+   "f20.jpg",
+   "f21.jpg"
+  ]
+ },
+ {
+  "code": "DhAINOjoG3U",
+  "handle": "nexusbooks",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "책 상품 소개이고 AI 프롬프트 활용법과 예약판매 안내뿐이라서 뽑지 않음(캡션 「현재 예약판매 중!」, slide_00~slide_10 은 프롬프트 글과 책 표지임)",
+  "media_read": [
+   "slide_00.jpg",
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg",
+   "slide_07.jpg",
+   "slide_08.jpg",
+   "slide_09.jpg",
+   "slide_10.jpg"
+  ]
+ }
+]

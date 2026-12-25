@@ -1,0 +1,1690 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-25T21:57:35+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 28개에 앱이 붙인 장소 연결 47건 감사(2026-12-25 02:34:19 UTC 조회, media_places.id 46929~46990 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "부천 피크닉박스(46974)는 게시물의 버거 가게가 카카오와 구글 지도에 없고, 빼면 게시물이 실패로 바뀌어 연결을 그대로 두고 러키에게 물었다.",
+  "제주 여행 글(DeInoR3N_5p)의 거부기밥 칸은 동문시장 안 두 매장을 가를 단서가 없어 붙이지 않고 러키에게 물었다.",
+  "청주 짬뽕 TOP5 영상(DhVKB4vSOtI)의 실비반점은 글쓴이 블로그의 같은 매장 사진으로 조치원점을 골랐다."
+ ],
+ "items": [
+  {
+   "link_id": 46944,
+   "wrong_place_id": 25271,
+   "shortcode": "DhNIZ-YmVo5",
+   "media_id": 19651,
+   "wrong_place_name": "사계절식당",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1317864714",
+    "name": "사계절식당 서평택점",
+    "address": "경기 평택시 포승읍 도곡리 843",
+    "road_address": "경기 평택시 포승읍 포승향남로 124",
+    "latitude": 36.9863742957285,
+    "longitude": 126.868430650641,
+    "category": "음식점 > 한식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "14:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "14:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "14:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "14:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "14:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "14:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "어죽",
+      "price": 10000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1317864714",
+     "menus": "https://place.map.kakao.com/1317864714"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "간판에 서평택점이라고 적혀 있고 건물번호 124 가 카카오 사계절식당 서평택점(포승향남로 124)과 같다. 붙은 곳은 당진 순성면 본점(순성로 500-2)이라 다른 지점이다. 영업시간은 카카오맵 값(10:00~14:00)을 썼고 사진 메뉴판에는 10:30~14:00, 일요일 휴무로 적혀 있다."
+  },
+  {
+   "link_id": 46955,
+   "wrong_place_id": 25281,
+   "shortcode": "DeInoR3N_5p",
+   "media_id": 19654,
+   "wrong_place_name": "원조동글갈비",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1266945039",
+    "name": "동글베이커리",
+    "address": "제주특별자치도 제주시 일도일동 1480-3",
+    "road_address": "제주특별자치도 제주시 동문로2길 10",
+    "latitude": 33.51234947010475,
+    "longitude": 126.52666761092584,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": "064-722-4389",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "플레인베이글",
+      "price": 2900
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1266945039",
+     "menus": "https://place.map.kakao.com/1266945039"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션이 태그한 계정 donglebakery 가 네이버 블로그 후기의 동글베이커리(동문로2길 10 1층 4호, 동문시장 8-1번 게이트) 계정과 같고 네이버 공식 검색도 그 주소만 나온다. 후기들이 이 가게를 동글베이글이라고도 부르지만, 카카오의 동글베이글(1740958254, 동문로4길 7)은 주소가 다르고 뒷받침하는 후기를 찾지 못해 고르지 않았다. 붙은 원조동글갈비는 서울 강서구 갈비집이다."
+  },
+  {
+   "link_id": 46968,
+   "wrong_place_id": 25289,
+   "shortcode": "Dgqe89MSjz8",
+   "media_id": 19658,
+   "wrong_place_name": "빨간낙지&통영굴찜",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1268781405",
+    "name": "빨간낙지&통영굴찜 호프",
+    "address": "인천 부평구 부평동 549-52",
+    "road_address": "인천 부평구 경원대로1377번길 14",
+    "latitude": 37.49189191542087,
+    "longitude": 126.72212954677755,
+    "category": "음식점 > 한식 > 해물,생선",
+    "telephone": "032-514-4628",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "14:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "빨간낙지(2인)",
+      "price": 69000
+     },
+     {
+      "name": "꽃게탕",
+      "price": 59000
+     },
+     {
+      "name": "해물탕",
+      "price": 79000
+     },
+     {
+      "name": "굴찜+굴보쌈",
+      "price": 99000
+     },
+     {
+      "name": "굴찜+조개찜",
+      "price": 69000
+     },
+     {
+      "name": "조개탕",
+      "price": 29000
+     },
+     {
+      "name": "가리비회",
+      "price": 29000
+     },
+     {
+      "name": "산낙지",
+      "price": 25000
+     },
+     {
+      "name": "멍게",
+      "price": 25000
+     },
+     {
+      "name": "개불",
+      "price": 25000
+     },
+     {
+      "name": "해삼",
+      "price": 25000
+     },
+     {
+      "name": "빨간낙지(3~4인)",
+      "price": 89000
+     },
+     {
+      "name": "하얀낙지(2인)",
+      "price": 69000
+     },
+     {
+      "name": "하얀낙지(3~4인)",
+      "price": 89000
+     },
+     {
+      "name": "빨간조개(2인)",
+      "price": 69000
+     },
+     {
+      "name": "빨간조개(3~4인)",
+      "price": 89000
+     },
+     {
+      "name": "하얀조개(2인)",
+      "price": 69000
+     },
+     {
+      "name": "하얀조개(3~4인)",
+      "price": 89000
+     },
+     {
+      "name": "빨간낙지+해산물 택1",
+      "price": 89000
+     },
+     {
+      "name": "하얀낙지+해산물 택1",
+      "price": 89000
+     },
+     {
+      "name": "빨간조개+해산물 택1",
+      "price": 89000
+     },
+     {
+      "name": "하얀조개+해산물 택1",
+      "price": 89000
+     },
+     {
+      "name": "통영굴찜(중)",
+      "price": 49000
+     },
+     {
+      "name": "통영굴찜(대)",
+      "price": 69000
+     },
+     {
+      "name": "굴찜+해산물 택1",
+      "price": 69000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1268781405",
+     "menus": "https://place.map.kakao.com/1268781405"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "간판의 호프 글자와 번호판, 캡션 주소와 전화 끝자리 4628 이 모두 카카오 빨간낙지&통영굴찜 호프(032-514-4628)와 같다. 붙은 곳은 경원대로1347번길 22 로, 네이버에는 프랜차이즈 본사로 나온다."
+  },
+  {
+   "link_id": 46985,
+   "wrong_place_id": 25302,
+   "shortcode": "DacM55Mg1lG",
+   "media_id": 19675,
+   "wrong_place_name": "호야네족발",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "2096559251",
+    "name": "호야네족발",
+    "address": "서울 성동구 하왕십리동 966-37",
+    "road_address": "서울 성동구 무학봉26길 9",
+    "latitude": 37.56177057997752,
+    "longitude": 127.03284115648097,
+    "category": "음식점 > 한식 > 육류,고기 > 족발,보쌈",
+    "telephone": "02-2294-2055",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "22:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "22:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "22:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "22:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "22:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:50"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "22:50"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "족발(대)",
+      "price": 48000
+     },
+     {
+      "name": "쟁반막국수(대)",
+      "price": 12000
+     },
+     {
+      "name": "반반메뉴(소)",
+      "price": 44000
+     },
+     {
+      "name": "반반메뉴(중)",
+      "price": 52000
+     },
+     {
+      "name": "반반메뉴(대)",
+      "price": 58000
+     },
+     {
+      "name": "보쌈(중)",
+      "price": 42000
+     },
+     {
+      "name": "불족발(중)",
+      "price": 44000
+     },
+     {
+      "name": "족발(소)",
+      "price": 35000
+     },
+     {
+      "name": "족발(중)",
+      "price": 42000
+     },
+     {
+      "name": "보쌈(소)",
+      "price": 35000
+     },
+     {
+      "name": "보쌈(대)",
+      "price": 48000
+     },
+     {
+      "name": "불족발(소)",
+      "price": 37000
+     },
+     {
+      "name": "불족발(대)",
+      "price": 50000
+     },
+     {
+      "name": "쟁반막국수(소)",
+      "price": 6000
+     },
+     {
+      "name": "쟁반막국수(중)",
+      "price": 9000
+     },
+     {
+      "name": "냉채족발(중)",
+      "price": 48000
+     },
+     {
+      "name": "냉채족발(대)",
+      "price": 54000
+     },
+     {
+      "name": "보쌈+족발+쟁반국수+음료수 세트(소)",
+      "price": 66000
+     },
+     {
+      "name": "보쌈+족발+쟁반국수+음료수 세트(중)",
+      "price": 84000
+     },
+     {
+      "name": "보쌈+족발+쟁반국수+음료수 세트(대)",
+      "price": 96000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2096559251",
+     "menus": "https://place.map.kakao.com/2096559251"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션 주소와 전화가 카카오 2096559251 과 모두 같고 영업 중이다. 붙은 1361685659 는 왕십리로21길 10-1, 02-6326-2056 인 다른 매장이다."
+  },
+  {
+   "link_id": 46988,
+   "wrong_place_id": 25305,
+   "shortcode": "DhUsg0juhqu",
+   "media_id": 19678,
+   "wrong_place_name": "귀빈",
+   "map_provider": "GOOGLE",
+   "correct": {
+    "kakao_place_id": "1623218365",
+    "name": "귀빈식당",
+    "address": "경기 시흥시 정왕동 2317-11",
+    "road_address": "경기 시흥시 오동마을로6번안길 27",
+    "latitude": 37.3519119185607,
+    "longitude": 126.744898001982,
+    "category": "음식점 > 한식",
+    "telephone": "031-433-3352",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "돼지모듬한판(450g)",
+      "price": 37900
+     },
+     {
+      "name": "제육쌈밥(200g)(점심특선)",
+      "price": 9900
+     },
+     {
+      "name": "냉삼쌈밥(150g)(점심특선)",
+      "price": 9900
+     },
+     {
+      "name": "냉동삼겹살(100g)",
+      "price": 6600
+     },
+     {
+      "name": "고추장냉삼(100g)",
+      "price": 6900
+     },
+     {
+      "name": "한돈생삼겹살(150g)",
+      "price": 13900
+     },
+     {
+      "name": "한돈생항정살(150g)",
+      "price": 14900
+     },
+     {
+      "name": "돼지껍데기(120g)",
+      "price": 6000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1623218365",
+     "menus": "https://place.map.kakao.com/1623218365"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션 주소가 카카오 귀빈식당(정왕동 2317-11)과 네이버 공식 검색의 귀빈식당 본점 주소와 같다. 붙은 Google 장소는 이름이 「귀빈」이고 주소가 거모동이며, 장소 ID 에 든 위치값(37.345, 126.785)도 정왕동 가게에서 약 3.6km 떨어진 거모동이라 다른 곳이다. 거모동에는 귀빈보석불가마사우나가 있었다는 글이 있으나 그곳인지는 확인하지 못했다.",
+   "external_place_id": "ChIJPXEaLdlvezURRe4PEE2ayXA",
+   "country_code": "KR"
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DeInoR3N_5p",
+   "media_id": 19654,
+   "order": 3,
+   "name_in_post": "거부기밥",
+   "place": null,
+   "seen": "영상 자막 「시장 안 거부기밥 전복주먹밥도 드세요」와 나무 간판 「거부기밥」(동글 칸 바로 다음, 0.5초 간격 프레임 028, 029). 캡션에는 없음",
+   "reason": "영상 자막 「시장 안 거부기밥 전복주먹밥도 드세요」로 권한 칸이다. 동문시장 안에 거부기밥이 두 곳(8번 게이트 야시장, 동문야시장점)이고 카카오에는 동문야시장점(1505076625)만 있으며 영상에 지점 단서가 없다. 이번에는 붙이지 않고 러키에게 묻는다."
+  },
+  {
+   "shortcode": "DeInoR3N_5p",
+   "media_id": 19654,
+   "order": 11,
+   "name_in_post": "픽업카페 애월",
+   "place": {
+    "kakao_place_id": "1790120384",
+    "name": "픽업카페 애월점",
+    "address": "제주특별자치도 제주시 애월읍 애월리 2527-4",
+    "road_address": "제주특별자치도 제주시 애월읍 애월로1길 24-15",
+    "latitude": 33.46358591952652,
+    "longitude": 126.30978056282305,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": "070-7704-6555",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "명란마요 소금빵",
+      "price": 3800
+     },
+     {
+      "name": "매콤 명란 소금빵",
+      "price": 4300
+     },
+     {
+      "name": "이즈니 소금빵",
+      "price": 2800
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1790120384",
+     "menus": "https://place.map.kakao.com/1790120384"
+    }
+   },
+   "seen": "f22.jpg 자막 「픽업카페 애월」, 「본점보다 웨이팅 적다는 점」(순천미향과 다정이네 사이). 캡션에는 없음",
+   "reason": "핀을 찍어 소개한 칸이고, 카카오 픽업카페 애월점이 이름과 지점이 같으며 메뉴의 매콤 명란 소금빵이 화면과 같다."
+  },
+  {
+   "shortcode": "DhVlVJ2oLAr",
+   "media_id": 19661,
+   "order": 2,
+   "name_in_post": "가메골왕손만두",
+   "place": {
+    "kakao_place_id": "11486129",
+    "name": "가메골손왕만두 남대문본점",
+    "address": "서울 중구 남창동 60-2",
+    "road_address": "서울 중구 남대문시장4길 42",
+    "latitude": 37.55835454736746,
+    "longitude": 126.97711545793453,
+    "category": "음식점 > 분식",
+    "telephone": "02-755-2569",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:20",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:20",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:20",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:20",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:20",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:20",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "고기왕만두(4개)",
+      "price": 5500
+     },
+     {
+      "name": "김치왕만두(4개)",
+      "price": 5500
+     },
+     {
+      "name": "손칼국수",
+      "price": 8000
+     },
+     {
+      "name": "물냉면(계절메뉴)",
+      "price": 9000
+     },
+     {
+      "name": "손왕만두(4개)",
+      "price": 5500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/11486129",
+     "menus": "https://place.map.kakao.com/11486129"
+    }
+   },
+   "seen": "캡션 두 번째 가게 「남대문시장4길 42」, f13.jpg 간판 「가메골손왕만두 남대문본점 02) 755-2569」",
+   "reason": "맛집 3곳 가운데 두 번째로 소개했고, 간판 이름과 전화, 캡션 주소가 카카오 11486129 와 같으며 영업 중이다. 영업시간은 카카오맵의 이번 주 일정에서 읽었다."
+  },
+  {
+   "shortcode": "DhVKB4vSOtI",
+   "media_id": 19681,
+   "order": 2,
+   "name_in_post": "실비반점",
+   "place": {
+    "kakao_place_id": "67468683",
+    "name": "실비반점 조치원점",
+    "address": "세종특별자치시 조치원읍 침산리 270-5",
+    "road_address": "세종특별자치시 조치원읍 행복길 8",
+    "latitude": 36.6030780758067,
+    "longitude": 127.290648555385,
+    "category": "음식점 > 중식 > 중국요리",
+    "telephone": "044-867-0980",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "동죽짬뽕",
+      "price": 10000
+     },
+     {
+      "name": "곱창짬뽕",
+      "price": 13000
+     },
+     {
+      "name": "찹쌀탕수육 (소)",
+      "price": 13000
+     },
+     {
+      "name": "옛날짜장",
+      "price": 7000
+     },
+     {
+      "name": "동죽탕면",
+      "price": 10000
+     },
+     {
+      "name": "간짜장",
+      "price": 9000
+     },
+     {
+      "name": "고추간짜장",
+      "price": 10000
+     },
+     {
+      "name": "철판매콤 갑오징어볶음 (2인)",
+      "price": 30000
+     },
+     {
+      "name": "철판매콤 갑오징어볶음 (3인)",
+      "price": 40000
+     },
+     {
+      "name": "철판매콤 갑오징어볶음 (4인)",
+      "price": 50000
+     },
+     {
+      "name": "찹쌀탕수육 (중)",
+      "price": 24000
+     },
+     {
+      "name": "찹쌀탕수육 (대)",
+      "price": 34000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/67468683",
+     "menus": "https://place.map.kakao.com/67468683"
+    }
+   },
+   "seen": "영상 「4위. 실비반점, 실비김치를 무료로 주는 곱창짬뽕 맛집」과 매장 앞 프레임(「10월 오픈 예정」 현수막)",
+   "reason": "글쓴이 라무먹의 네이버 블로그 글 「실비반점 조치원점」(2026-10-14)에 영상과 같은 매장 외관(현수막, 화환)과 그릇 사진이 있다. 청주 사창동 본점(1235021117)은 외관이 달라 고르지 않았다. 청주 목록이지만 매장은 세종 조치원읍이다."
+  },
+  {
+   "shortcode": "DhVKB4vSOtI",
+   "media_id": 19681,
+   "order": 3,
+   "name_in_post": "중대장",
+   "place": {
+    "kakao_place_id": "1322294630",
+    "name": "중대장",
+    "address": "충북 청주시 상당구 용암동 1404",
+    "road_address": "충북 청주시 상당구 월평로 151",
+    "latitude": 36.6118209907963,
+    "longitude": 127.5017625184,
+    "category": "음식점 > 중식",
+    "telephone": "043-288-3924",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "소고기짬뽕면/밥",
+      "price": 13000
+     },
+     {
+      "name": "해물짬뽕면/밥",
+      "price": 11000
+     },
+     {
+      "name": "미니탕수육",
+      "price": 12000
+     },
+     {
+      "name": "해물쟁반짜장",
+      "price": 10000
+     },
+     {
+      "name": "탕수육",
+      "price": 20000
+     },
+     {
+      "name": "유린기",
+      "price": 28000
+     },
+     {
+      "name": "짜장면",
+      "price": 7000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1322294630",
+     "menus": "https://place.map.kakao.com/1322294630"
+    }
+   },
+   "seen": "영상 「3위. 중대장, 김짬뽕님이 청주 1등으로 뽑은 짬뽕 맛집」과 간판 「중대장」",
+   "reason": "청주의 중대장은 카카오와 네이버 모두 용암동 월평로 151 한 곳이고, 김짬뽕이 청주 1등으로 뽑았다는 후기들도 용암동 중대장이다."
+  },
+  {
+   "shortcode": "DhVKB4vSOtI",
+   "media_id": 19681,
+   "order": 4,
+   "name_in_post": "육진대한뉴스",
+   "place": {
+    "kakao_place_id": "23718221",
+    "name": "육진대한뉴스",
+    "address": "충북 청주시 서원구 개신동 437-14",
+    "road_address": "충북 청주시 서원구 모충로 49",
+    "latitude": 36.62606875274986,
+    "longitude": 127.46902744336762,
+    "category": "음식점 > 한식 > 육류,고기",
+    "telephone": "043-296-3337",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "13:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "13:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "13:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "13:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "13:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "13:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "한우 짬뽕밥",
+      "price": 9500
+     },
+     {
+      "name": "한우 장터 국밥",
+      "price": 7500
+     },
+     {
+      "name": "한우 미역 국밥",
+      "price": 7500
+     },
+     {
+      "name": "한우 라면 정식",
+      "price": 7500
+     },
+     {
+      "name": "한우 미역 짬뽕밥",
+      "price": 10500
+     },
+     {
+      "name": "한우 순두부 짬뽕밥",
+      "price": 10500
+     },
+     {
+      "name": "한우 당면 짬뽕밥",
+      "price": 10500
+     },
+     {
+      "name": "한우 수육 짬뽕밥",
+      "price": 12500
+     },
+     {
+      "name": "한우 해물 볶음밥",
+      "price": 12500
+     },
+     {
+      "name": "한우 육회 비빔밥",
+      "price": 11500
+     },
+     {
+      "name": "한우 돌판 된장죽 (반판)",
+      "price": 6500
+     },
+     {
+      "name": "한돈 보쌈 정식",
+      "price": 12500
+     },
+     {
+      "name": "한우쟁반국수",
+      "price": 12000
+     },
+     {
+      "name": "한우육회 (150g)",
+      "price": 20000
+     },
+     {
+      "name": "숙성새우살 (150g)",
+      "price": 52000
+     },
+     {
+      "name": "살치살 (150g)",
+      "price": 52000
+     },
+     {
+      "name": "한우 돌판 된장죽",
+      "price": 10500
+     },
+     {
+      "name": "꽃등심 (1인분)",
+      "price": 56000
+     },
+     {
+      "name": "새우살 (1인분)",
+      "price": 60000
+     },
+     {
+      "name": "채끝등심 (1인분)",
+      "price": 44000
+     },
+     {
+      "name": "숙성모듬한판 (400g)",
+      "price": 116000
+     },
+     {
+      "name": "숙성꽃등심 (1인분/150g)",
+      "price": 49000
+     },
+     {
+      "name": "숙성안심 (1인분/150g)",
+      "price": 49000
+     },
+     {
+      "name": "숙성모듬 (小(300g))",
+      "price": 65000
+     },
+     {
+      "name": "숙성모듬 (中(450g))",
+      "price": 94000
+     },
+     {
+      "name": "새우살 (100g)",
+      "price": 28000
+     },
+     {
+      "name": "안창살 (100g)",
+      "price": 26000
+     },
+     {
+      "name": "살치살 (100g)",
+      "price": 26000
+     },
+     {
+      "name": "채끝등심 (100g)",
+      "price": 24000
+     },
+     {
+      "name": "등심 (100g)",
+      "price": 19000
+     },
+     {
+      "name": "안심 (100g)",
+      "price": 19000
+     },
+     {
+      "name": "차돌박이 (100g)",
+      "price": 12000
+     },
+     {
+      "name": "모듬버섯",
+      "price": 5000
+     },
+     {
+      "name": "고기추가 (250g)",
+      "price": 13000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/23718221",
+     "menus": "https://place.map.kakao.com/23718221"
+    }
+   },
+   "seen": "영상 「2위. 육진대한뉴스, 한우짬뽕밥」과 모퉁이 건물 간판 「대한뉴스」",
+   "reason": "글쓴이 라무먹의 네이버 블로그 글(2026-08-23)에 영상과 같은 매장 외관 사진과 주소 모충로 49 남산빌딩 1층이 있어 복대동 지점(396359456)이 아닌 개신동 매장이다."
+  },
+  {
+   "shortcode": "DhVKB4vSOtI",
+   "media_id": 19681,
+   "order": 5,
+   "name_in_post": "홍진 중화요리",
+   "place": {
+    "kakao_place_id": "906501142",
+    "name": "홍진중화요리",
+    "address": "충북 청주시 흥덕구 신봉동 222-1",
+    "road_address": "충북 청주시 흥덕구 1순환로394번길 59",
+    "latitude": 36.6576693264245,
+    "longitude": 127.469988554115,
+    "category": "음식점 > 중식 > 중국요리",
+    "telephone": "043-262-2741",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "짬뽕",
+      "price": 10000
+     },
+     {
+      "name": "유니짜장",
+      "price": 7000
+     },
+     {
+      "name": "짜장밥",
+      "price": 8000
+     },
+     {
+      "name": "볶음밥",
+      "price": 9000
+     },
+     {
+      "name": "등심탕수육 (대)",
+      "price": 30000
+     },
+     {
+      "name": "등심탕수육 (중)",
+      "price": 24000
+     },
+     {
+      "name": "등심탕수육 (소)",
+      "price": 17000
+     },
+     {
+      "name": "군만두",
+      "price": 6000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/906501142",
+     "menus": "https://place.map.kakao.com/906501142"
+    }
+   },
+   "seen": "영상 「1위. 홍진 중화요리」와 매장 유리의 전화 262-2741",
+   "reason": "매장 유리의 전화가 카카오 홍진중화요리(043-262-2741)와 같다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DeInoR3N_5p",
+   "media_id": 19654,
+   "list_total": 13,
+   "list": [
+    {
+     "position": 1,
+     "name": "우도근고기",
+     "link_id": 46954,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "동글",
+     "link_id": 46955,
+     "add_kakao_id": null,
+     "note": "붙은 장소가 틀려 동글베이커리(1266945039)로 바꿈"
+    },
+    {
+     "position": 3,
+     "name": "거부기밥",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "영상 자막에만 나옴. 동문시장 안 두 곳 가운데 어느 쪽인지 몰라 사용자에게 물음"
+    },
+    {
+     "position": 4,
+     "name": "명량스낵",
+     "link_id": 46956,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "서쪽벳디",
+     "link_id": 46957,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "옹포횟집",
+     "link_id": 46958,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "위이",
+     "link_id": 46959,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "이디국수",
+     "link_id": 46960,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "마마롱",
+     "link_id": 46961,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "순천미향",
+     "link_id": 46962,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "픽업카페 애월",
+     "link_id": null,
+     "add_kakao_id": "1790120384",
+     "note": "영상에만 나옴"
+    },
+    {
+     "position": 12,
+     "name": "다정이네",
+     "link_id": 46963,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "행복밀",
+     "link_id": 46964,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhVKB4vSOtI",
+   "media_id": 19681,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "오창화짬뽕",
+     "link_id": 46990,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "실비반점",
+     "link_id": null,
+     "add_kakao_id": "67468683",
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "중대장",
+     "link_id": null,
+     "add_kakao_id": "1322294630",
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "육진대한뉴스",
+     "link_id": null,
+     "add_kakao_id": "23718221",
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "홍진 중화요리",
+     "link_id": null,
+     "add_kakao_id": "906501142",
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhVlVJ2oLAr",
+   "media_id": 19661,
+   "list_total": 3,
+   "list": [
+    {
+     "position": 1,
+     "name": "남해식당",
+     "link_id": 46971,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "가메골왕손만두",
+     "link_id": null,
+     "add_kakao_id": "11486129",
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "전주식당",
+     "link_id": 46972,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}

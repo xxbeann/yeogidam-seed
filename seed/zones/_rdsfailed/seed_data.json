@@ -131442,6 +131442,74 @@
      "price": 11900
     }
    ]
+  },
+  {
+   "kakao_place_id": "222732984",
+   "name": "에로스서각박물관",
+   "category": "문화,예술 > 문화시설 > 박물관",
+   "road_address": "전남광주통합특별시 신안군 암태면 박달로 362-26",
+   "address": "전남광주통합특별시 신안군 암태면 신석리 1717",
+   "latitude": 34.8580867931737,
+   "longitude": 126.122444468554,
+   "telephone": null,
+   "source_address": null,
+   "thumbnail_file": "media/Dg88lJ-sxdx/cover.jpg",
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": []
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "09:30",
+       "closesAt": "18:00"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": []
+    }
+   ],
+   "menus": null
   }
  ],
  "reels": [
@@ -136063,6 +136131,23 @@
    "rds_media_id": 19555,
    "group": "B_spring",
    "round": "2026-12-20"
+  },
+  {
+   "shortcode": "Dg88lJ-sxdx",
+   "canonical_url": "https://www.instagram.com/reel/Dg88lJ-sxdx/",
+   "author_username": "eros_museum",
+   "description": "천사대교 건너 암태도, 신안 섬의 작은 박물관. 옛 그림 속 사랑과 삶의 이야기, 정원과 카페까지. 팔로우하고 새 전시 소식을 먼저 받아보세요.",
+   "thumbnail_file": "media/Dg88lJ-sxdx/cover.jpg",
+   "kakao_place_ids": [
+    "222732984"
+   ],
+   "taken_at": 1797301386,
+   "media_type": 2,
+   "app_failure_reason": "PROCESSING_FAILED",
+   "unresolved_places": [],
+   "rds_media_id": 19662,
+   "group": "B_spring",
+   "round": "2026-12-25"
   }
  ]
 }

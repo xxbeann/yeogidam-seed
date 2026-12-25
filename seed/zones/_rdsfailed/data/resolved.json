@@ -122584,5 +122584,55 @@
     }
    ]
   }
+ ],
+ "Dg88lJ-sxdx": [
+  {
+   "order": 0,
+   "name_as_written": "에로스박물관",
+   "search_name": "에로스서각박물관",
+   "address_raw": null,
+   "hint": "신안군 암태도",
+   "phone": null,
+   "from": "video",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "신안군"
+   ],
+   "region_soft": [
+    "암태도"
+   ],
+   "picked": null,
+   "method": "multi",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "222732984",
+     "name": "에로스서각박물관",
+     "category": "문화,예술 > 문화시설 > 박물관",
+     "road_address": "전남광주통합특별시 신안군 암태면 박달로 362-26",
+     "address": "전남광주통합특별시 신안군 암태면 신석리 1717",
+     "latitude": 34.8580867931737,
+     "longitude": 126.122444468554,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    },
+    {
+     "kakao_place_id": "1320924792",
+     "name": "에로스서각박물관 전기차충전소",
+     "category": "교통,수송 > 자동차 > 전기차 충전소",
+     "road_address": "전남광주통합특별시 신안군 암태면 박달로 362-26",
+     "address": "전남광주통합특별시 신안군 암태면 신석리 1717",
+     "latitude": 34.85812703586327,
+     "longitude": 126.12290003200506,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {}
+    }
+   ]
+  }
  ]
 }
