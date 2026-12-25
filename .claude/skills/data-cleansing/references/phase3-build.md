@@ -19,7 +19,7 @@ seed 단계 결과로 운영에 넣을 고치기를 만든다. 고치기마다 `
 ## 회차 batch
 
 - `make_batch.py --round` 는 `seed/zones/_rdsfailed/seed_data.json` 에서 그 회차 reel 을 골라 `sql/26_fill_batch.sql` 로 batch 하나를 만든다. 찍히는 게시물과 장소 이름이 seed 단계 결과와 같은지 본다.
-- 새 장소는 운영에 없을 때만 넣고(사진은 아래 「장소 사진」 순서), 운영에 있던 장소는 영업시간과 메뉴가 비어 있을 때만 채운다. 게시물과 공유를 성공으로 바꾸고 공유한 회원의 보관과 연결을 넣는다. 원래 값은 작업용 DB(`yeogidam_migration`)의 mg_conv_* 표에 남아 `--rollback N` 으로 되돌릴 수 있다.
+- 새 장소는 운영에 없을 때만 넣고(사진은 아래 「장소 사진」 순서), 운영에 있던 장소는 영업시간과 메뉴가 비어 있을 때만 채운다. 게시물과 공유를 성공으로 바꾸고 공유한 회원의 보관과 연결을 넣는다. 운영의 캡션과 작성자가 비어 있으면 seed 값으로 채우며, 캡션은 앱이 저장하는 꼴(`계정 on Instagram: "본문"`)로 감싼다. 예전에 지운 장소를 다시 쓰면 옛 기록을 빼고 새로 적는다. 원래 값은 작업용 DB(`yeogidam_migration`)의 mg_conv_* 표에 남아 `--rollback N` 으로 되돌릴 수 있다.
 - 확인 부분(preflight.sql)은 `make_round_bundle.py` 가 batch.sql 앞부분(`CREATE TABLE IF NOT EXISTS mg_conv_media` 줄 앞까지)으로 만든다.
 
 ## 장소 사진
@@ -31,7 +31,7 @@ seed 단계 결과로 운영에 넣을 고치기를 만든다. 고치기마다 `
 3. 게시물 표지: 대표 사진이 없거나, 받지 못했거나, 긴 변이 400px 보다 짧으면 게시물 표지를 쓴다(INSTAGRAM). 새 Google 장소는 늘 게시물 표지를 쓴다.
 
 - `make_batch.py` 와 `make_relink.py` 보다 먼저 `python3 batch/make_place_photos.py --round <회차>` 를 돌린다. 회차의 새 카카오 장소 사진을 받아 WebP 로 줄이고, 사진을 쓸 곳 수와 표지로 남을 곳을 찍는다. 순서를 바꾸면 새 장소가 모두 게시물 표지로 들어간다.
-- 사진 주소는 seed 가 받아 둔 카카오맵 상세(`data/panel3/`)에서 읽고, 없으면 상세를 2초 간격으로 읽는다. 받지 못한 곳(fail)은 한 번 더 돌린다.
+- 사진 주소는 받아 둔 카카오맵 상세(seed 의 `data/panel3/`, 회차 작업 폴더의 `kakao_raw/`)에서 읽고, 없으면 상세를 2초 간격으로 읽는다. 받지 못한 곳(fail)은 한 번 더 돌린다.
 - 3단계에서는 S3 에 올리지 않는다. 4단계에서 작업자가 넣으라고 한 뒤 `--upload` 로 올린다.
 - 표지 고치기(`make_cover_fix.py`)는 사진이 빈 새 장소에만 표지를 쓰므로, 카카오 대표 사진이 들어간 장소는 건드리지 않는다.
 - 노트북에서 ssh 를 쓸 수 없는 회차는 사진을 S3 에 올릴 수 없다. `PLACE_PHOTOS=off python3 batch/make_batch.py …` 처럼 앞에 붙여 게시물 표지로 넣고, 정콩에게 알린다.
@@ -39,6 +39,8 @@ seed 단계 결과로 운영에 넣을 고치기를 만든다. 고치기마다 `
 ## Google 장소
 
 - 실패 게시물에 Google 장소가 있으면 `seed_data.json` 맨 위 `google_places` 가운데 이번 회차 것만 골라 `work/failed_<꼬리표>/seed_google_round.json` 으로 둔 뒤 `python3 batch/fetch_google_places.py --file work/failed_<꼬리표>/seed_google_round.json` 으로 Places API 값을 받고, `make_batch.py --round <회차> --google work/failed_<꼬리표>/google_places.json` 으로 넘긴다.
+- 운영 앱과 분당 한도를 나눠 쓰므로 스크립트가 1.4초에 한 번만 부르고, 429 가 나오면 65초 쉬었다 다시 부른다(`rules.md` 「외부 서비스」).
+- 카카오 장소와 Google 장소가 섞인 게시물은 seed 의 `place_order` 순서대로 들어간다.
 - 연결 고치기에 `correct_google` 이 있으면 `make_relink.py --google <받은 파일>` 을 더한다(파일 머리 설명 참고).
 - 키 `GOOGLE_PLACES_API_KEY` 는 `data-migration/local.env` 에서 스크립트가 읽고, 값은 찍지 않는다.
 
@@ -51,7 +53,7 @@ seed 단계 결과로 운영에 넣을 고치기를 만든다. 고치기마다 `
 ## 캡션 되돌리기(2026-11-29-2)
 
 - 운영 서버가 인스타 일반 게시물 페이지에서 로그인 페이지로 돌려지면 앱이 로그인 안내 문구(「Instagram을 다시 방문…」)를 캡션으로 저장하고 작성자를 비우며 릴스 표지를 못 받는다. 1단계 뒤 운영에서 그런 게시물 목록을 `work/read/<읽기 폴더>/login_caption.tsv`(media_id, shortcode, thumb N/T)로 읽어 두고, seed 단계에 원본 캡션과 작성자와 첫 화면을 `work/seedwork/<회차>/meta_restore.json` 으로 받는다(원문 캡션은 seed 커밋에 넣지 않는다).
-- `make_meta_fix.py` 는 캡션이 아직 로그인 문구인 행만 바꾸고, 표지 고치기(`cover_<날짜>/files.json`)가 맡지 않은 표지 없는 게시물에 표지를 넣으며(`upload-meta.sh`), 원래 값은 mg_fix_backup 에 남긴다. `make_cover_fix.py` 를 먼저 돌린다.
+- `make_meta_fix.py` 는 캡션이 아직 로그인 문구인 행만 앱이 저장하는 꼴로 감싼 원본 캡션으로 바꾸고, 표지 고치기(`cover_<날짜>/files.json`)가 맡지 않은 표지 없는 게시물에 표지를 넣으며(`upload-meta.sh`), 원래 값은 mg_fix_backup 에 남긴다. `make_cover_fix.py` 를 먼저 돌린다.
 
 ## 연결 고치기와 영업시간
 

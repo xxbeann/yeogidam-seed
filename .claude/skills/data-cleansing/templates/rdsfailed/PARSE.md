@@ -4,7 +4,8 @@
 
 ## 먼저 읽을 것
 
-- `{{SEED}}/PARSE_GUIDE.md` 전체(특히 1~4, 6~14번). 다만 5번(먹고 마시는 가게만)은 이번에 쓰지 않는다. 실사용자 공유 결과는 앱 2.0.0 처럼 장소 유형을 가리지 않고 게시물이 소개한 장소를 모두 넣는다(2026-10-19 사용자 결정). 책방, 음악 감상실, 공원, 숙소도 넣는다.
+- `{{SEED}}/PARSE_GUIDE.md` 전체(특히 1~4, 6~14번). 다만 5번(먹고 마시는 가게만)은 이번에 쓰지 않는다. 실사용자 공유 결과는 앱처럼 장소 유형을 가리지 않고 게시물이 소개한 장소를 모두 넣는다(2026-10-19 사용자 결정). 책방, 음악 감상실, 공원, 숙소도 넣는다. 국내 시, 도, 군, 구, 동 이름은 장소로 적지 않는다.
+- 판단 기준: 저장소 `.claude/skills/data-cleansing/references/decisions.md` 의 「공통」, 「실패 게시물」, 「해외 장소」(DM 글, 지점 목록 글, 체인 지점, 행사). PARSE_GUIDE 와 다르면 `decisions.md` 를 따른다.
 - 입력: `{{SEED}}/zones/_rdsfailed/data/chunks/{{CHUNK}}.json`(게시물 {{N_POSTS}}개, 캡션, 위치 태그, 계정 태그, 앱 실패 사유)
 - 사진과 프레임: `{{SEED}}/zones/_rdsfailed/media/<code>/`(영상은 `cover.jpg` 와 2초 간격 `fNN.jpg`, 캐러셀은 `slide_NN.jpg`)
 - 꼴 예시: `{{SEED}}/zones/_rdsfailed/data/parsed/` 의 지난 회차 파일(가장 큰 번호 둘)

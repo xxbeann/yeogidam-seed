@@ -80,7 +80,7 @@ def main():
             if x["newAppLink"] and x["mapProvider"] == "GOOGLE":
                 if x.get("countryCode") == "KR":
                     seed_check[str(x["linkId"])] = (f"{x.get('roadAddress') or x.get('landLotAddress') or ''} 의 {x['name']}(Google). 앱의 국내 보조 검색이 붙인 Google 장소다. "
-                                                    "캡션과 사진의 가게와 같은지 보고, 카카오에 같은 가게가 있는지 검색 API 와 카카오맵 웹으로 찾아 `kakao_alt` 에 적는다. "
+                                                    "캡션과 사진의 가게와 같은지 보고, 카카오에 같은 가게가 있는지 검색 API 로 찾아 `kakao_alt` 에 적는다(없으면 null 과 찾은 검색어). "
                                                     "같은 가게면 지난 감사처럼 `same` 으로 두고 연결은 바꾸지 않는다.")
                 else:
                     seed_check[str(x["linkId"])] = f"{x.get('roadAddress') or x.get('landLotAddress') or ''} 의 {x['name']}(Google, {x.get('countryCode')}). 캡션과 사진이 소개한 장소와 같은지 본다."

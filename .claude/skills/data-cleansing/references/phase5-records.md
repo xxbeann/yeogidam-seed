@@ -61,6 +61,8 @@ Claude in Chrome 으로 노션을 열고, 화면 입력 대신 노션 내부 API
 
 넣은 뒤 확인이 맞으면 덤프와 읽기 폴더, 묶음 파일을 지우는 명령(`work/ssm/<묶음>/cleanup.txt`)을 작업자에게 준다. 이름이 바뀐 장소 고치기처럼 묶음이 더 있었으면 그 묶음의 덤프(`<묶음>/dump.txt`)와 파일도 명령에 더한다. 명령 끝의 `ls -la` 에 `my.cnf` 와 `mkcnf.sh` 만 남아야 한다. 두 파일은 지우지 않는다.
 
+노트북의 `seed/zones/_rdsfailed/media/` 와 `seed/zones/_linkaudit/media/` 는 넣은 뒤 확인이 맞은 다음에 지워도 된다. 그 전에는 지우지 않는다. `make_cover_fix.py` 가 `_rdsfailed/media` 의 첫 화면을 읽고, 연결 감사가 `_linkaudit/media` 를 읽는다.
+
 ## 6. 알리기
 
 작업자에게 줄 글(정콩께 보낼 요약, 본보기):

@@ -24,7 +24,7 @@
 ## 할 일
 
 1. 프레임에서 칸마다 자막과 함께 나오는 실내, 외관, 간판, 메뉴판, 창밖 풍경을 본다. 주소나 동네가 화면에 있는지 다시 확인한다.
-2. 카카오 검색 API(저장소 `seed` 에서 `set -a; . ./.env.local; set +a` 로 키를 읽고 `https://dapi.kakao.com/v2/local/search/keyword.json`, 헤더 `Authorization: KakaoAK $KAKAO_REST_API_KEY`, 키 값은 절대 출력하거나 파일에 쓰지 않음), 카카오맵 웹(`python3 scripts/kakaomap_web.py search "<검색어>"`, `detail <ID>`), 네이버 공식 API(`python3 scripts/naver_search.py local "<검색어>"`, 블로그는 `blog`)로 같은 이름 가게를 모두 찾는다. 브라우저는 열지 않는다.
+2. 카카오 검색 API(저장소 `seed` 에서 `set -a; . ./.env.local; set +a` 로 키를 읽고 `https://dapi.kakao.com/v2/local/search/keyword.json`, 헤더 `Authorization: KakaoAK $KAKAO_REST_API_KEY`, 키 값은 절대 출력하거나 파일에 쓰지 않음), 카카오맵 상세(`python3 scripts/kakaomap_web.py detail <ID>`), 네이버 공식 API(`python3 scripts/naver_search.py local "<검색어>"`, 블로그는 `blog`)로 같은 이름 가게를 모두 찾는다. 카카오맵 웹 검색(`kakaomap_web.py search`)은 2026-12-25 부터 막혔고 브라우저는 열지 않는다. 검색 API 에 없으면 none 으로 두고 reason 에 「화면 검색 필요」와 이름, 주소를 적는다. 본 세션이 크롬의 카카오맵 화면에서 찾고, 화면에도 없으면 Google 에서 한 번 더 찾는다(`phase2a-failed-posts.md` 7번).
 3. 칸마다 정한다. 이름이 겹치는 서울 후보 가운데 화면(외관, 실내, 메뉴판), 계정 이름, 자막의 동네(부암동, 한남)와 맞고 영업 중인 곳을 고른다. 같은 이름 지점이 여럿인데 단서로 가를 수 없으면 가장 가까운 곳이나 하나뿐인 검색 결과를 고르지 말고 none 과 이유를 적는다. 맥코이는 한남동에 1호점과 2호점이 따로 있는지, 자막 「맥코이 한남」이 어느 매장인지 특히 본다. 바숨은 목동 와인바가 게시물이 소개한 「아지트 카페」와 같은 가게인지(화면과 계정), 소요재는 카페 계정 soyojae_cafe 와 맞는 곳이 어디인지 본다.
 4. 계정 태그만으로 가게를 정하지 않는다. 계정 이름은 화면과 검색 결과를 잇는 단서로만 쓴다. 인스타 페이지를 열어 보지 않는다.
 

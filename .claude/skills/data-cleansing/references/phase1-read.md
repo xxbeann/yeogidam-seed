@@ -66,9 +66,9 @@ python3 batch/decode_read.py --round 2026-12-19 --part 0 --sha16 <16자> --file 
 
 ## 결과 읽기
 
-- **새 제보**: `summary.json` 의 `reports`. 판정 `CHECK_PLACES` 는 성공 공유 뒤 「장소 확인」 제보라 연결 감사에서 그 게시물의 모든 연결을 사진까지 본다(`new_round.py` 가 `report_media` 에 넣는다). `STILL_FAILED` 는 실패 게시물이라 2a 에서 함께 본다. 제보 행은 지우지 않는다.
+- **새 제보**: `summary.json` 의 `reports`. 판정 `CHECK_PLACES` 는 성공 공유 뒤 「장소 확인」 제보라 연결 감사에서 그 게시물의 모든 연결을 사진까지 본다(`new_round.py` 가 `report_media` 에 넣는다). `STILL_FAILED` 는 실패 게시물이라 2a 에서 함께 본다. 새 제보가 온 성공 게시물은 시드로 넣은 글(`media.json` 의 `sourceType` 이 SEEDED)이나 지난 감사에서 본 글이어도 검사 목록에 들어간다(2026-12-26 부터). 제보 행은 지우지 않는다.
 - **새 실패 게시물**: `work/failed_<꼬리표>/failed.json`. `hasThumbnail` 이 false 면 운영에 표지가 없어서(대개 `CONTENT_UNAVAILABLE`) 찾으면 표지 고치기를 함께 만든다. `failedIdsNotInSeed` 가 새 실패 게시물 목록과 같은지, `seedIdsNotFailed` 가 비었는지 본다(다르면 지난 회차 이후 다시 공유되어 성공한 게시물이 있다는 뜻이라 2a 에서 seed 목록에서 뺀다).
-- **성공 게시물 검사**: `work/link_audit_<꼬리표>/media.json`. 연결마다 `newAppLink` 가 true 인 것이 이번 대상이다.
+- **성공 게시물 검사**: `work/link_audit_<꼬리표>/media.json`. 연결마다 `newAppLink` 가 true 인 것이 이번 대상이고, 새 제보 게시물은 `newAppLink` 와 상관없이 모든 연결이 대상이다.
 - **영업시간과 메뉴**: `work/place_details_<꼬리표>/places.json`. data-migration 이 넣은 장소와 Google 장소는 빠진다.
 - **추출 중인 공유**: `extractingShares` 가 0 이 아니면 기준 시각 후보(`checkedUntilCandidate`)를 옮기기 전에 그 공유가 끝났는지 본다.
 

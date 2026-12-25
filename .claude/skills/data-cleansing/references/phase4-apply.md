@@ -21,7 +21,7 @@ open work/ssm/batch_20261123/steps.html
 2. 덩어리 1/N … N/N 붙여 넣기
 3. 풀고 확인하기: sha256 이 맞아야 `run.sh unpack` 까지 간다.
 4. `bash run.sh check && bash impact.sh` → 출력을 Claude 에게 보낸다.
-5. Claude 가 맞다고 하고 작업자가 넣기로 정하면: 표지가 있으면 `bash upload.sh && bash run.sh dump`, 없으면 `bash run.sh dump`.
+5. Claude 가 맞다고 하고 작업자가 넣기로 정하면: 새 카카오 장소가 있는 회차는 Claude 가 먼저 장소 사진을 올리고(아래 「장소 사진 올리기」), 이어서 표지가 있으면 `bash upload.sh && bash run.sh dump`, 없으면 `bash run.sh dump`.
 6. `bash run.sh apply && bash after.sh` → 출력을 Claude 에게 보낸다.
 
 ssh 값이 있으면 2~4번은 붙여 넣기 대신 Claude 가 ssh 로 한다(2026-12-19). 묶음 tgz 를 그대로 보내므로 덩어리를 나누지 않는다.

@@ -41,6 +41,7 @@ for lid, (m, p) in L.items():
     else:
         s = srows[lid]; assert s["verdict"] == "same", (lid, s["verdict"]); r = {"verdict": "same", "reason": s["reason"]}; stage = "Sonnet(캡션)"
     assert not r.get("needs_user"), ("사용자 결정이 남음", lid)
+    assert not r.get("needs_screen"), ("카카오맵 화면 검색이 남음(decisions.json rows 에 답을 적는다)", lid)
     final[lid] = (r, stage)
 c = collections.Counter(r["verdict"] for r, _ in final.values())
 print("final verdicts", dict(c))
@@ -65,6 +66,7 @@ for a in op_adds:
     if key in drop: continue
     a = {**a, **dec.get("adds", {}).get(key, {})}
     assert not a.get("needs_user"), ("사용자 결정이 남은 칸", key)
+    assert not a.get("needs_screen"), ("카카오맵 화면 검색이 남은 칸(decisions.json adds 에 답과 needs_screen null 을 적는다)", key)
     row = {"shortcode": a["shortcode"], "media_id": a["media_id"], "order": a["order"], "name_in_post": a.get("name_in_post"),
            "place": fix_place(a.get("place")), "seen": a.get("seen"), "reason": a["reason"]}
     if a.get("google") is not None or a.get("found_shop") is not None: row |= {"google": a.get("google"), "found_shop": a.get("found_shop")}

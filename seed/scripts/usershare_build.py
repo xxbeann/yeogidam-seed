@@ -12,7 +12,8 @@
 판정 파일 값을 먼저 쓰고, 형식은 조회 API PR #610 꼴(요일 MONDAY~SUNDAY, 시각 HH:mm, 메뉴 이름과 원 단위 정수 가격)인지 검사한다. 두 키가 없는 지난 회차 장소에는 키를 만들지 않는다.
 data/google_decisions_*.json(2026-11-19-2 부터)은 카카오에 없는 장소(해외 장소 등)를 Google 장소로 붙이는 판정이다. decision attach 면 게시물을 성공으로 두고 reel 에 google_place_ids 를,
 파일 맨 위 google_places 에 장소(google_place_id, name, local_name, country_code, address, latitude, longitude, category, existing_place_id, address_place, source, note)를 적는다. round 칸이 있으면 reel 의 round 를 그 값으로 쓴다.
-Google 장소를 붙인 게시물의 kakao_place_ids 는 비워 둔다(카카오 장소와 섞인 게시물이 생기면 place_order 에 KAKAO:<id>, GOOGLE:<id> 를 칸 순서대로 적도록 고친다). decision none 이면 reason 으로 제외 이유를 바꾼다.
+카카오로 확정한 칸과 Google 로 붙인 칸이 섞인 게시물은 두 목록을 모두 적고, place_order 에 KAKAO:<id>, GOOGLE:<id> 를 칸 순서대로 적는다(2026-12-26). 판정의 order 는 파싱과 같은 칸 번호(0부터)로 적고, 한 칸에 둘이 함께 붙어 있으면 멈춘다.
+decision none 이면 reason 으로 제외 이유를 바꾸고, 카카오로 확정한 칸이 있으면 빼지 않고 카카오 장소만 붙인다.
 전시회 데모 시드(zones/_expo, 2026-11-19)는 USERSHARE_ZONE=_expo USERSHARE_ALL_TYPES=1 로 돌린다. targets.tsv 머리 줄에 media_id 가 없고 round 칸만 있으면 round 만 옮기고,
 status 가 SEED 인 게시물(실사용자 실패 게시물이 아님)에는 app_failure_reason 을 적지 않는다.
 """
@@ -90,43 +91,17 @@ def media_file(code):
     return OLD.get(code)   # 이미 넣은 글은 사진 원본을 지웠어도 앞서 적은 경로를 쓴다
 
 reels, places, excluded, google_places = [], {}, [], {}
-for code, status, reason, *rest in targets:
-    extra = {"rds_media_id": int(rest[0]), "group": rest[5], **({"round": rest[6]} if len(rest) >= 7 else {})} if len(rest) >= 6 and "media_id" in HEAD else {}   # _rdsfailed: media_id, created_at, shares, members, reports, group, round
-    if "media_id" not in HEAD and "round" in HEAD: extra = {"round": rest[HEAD.index("round") - 3]}   # _expo: round, likes, plays, source
-    afr = {} if status == "SEED" else {"app_failure_reason": reason or status}
-    ex = {"shortcode": code, "status": status, "failure_reason": reason or None, **extra}
-    g = gdec.get(code)
-    if g and g.get("round"): extra = {**extra, "round": g["round"]}; ex = {**ex, "round": g["round"]}
-    if g and g["decision"] == "none": excluded.append({**ex, "why": f"소개한 장소가 없음({g['reason']})"}); continue
-    if g and g["decision"] == "attach":   # 카카오에 없는 장소를 Google 장소로 붙인 게시물(2026-11-19-2)
-        gids = []
-        for x in sorted(g["places"], key=lambda x: x["order"]):
-            gid = x["google_place_id"]
-            if gid in gids: continue
-            gids.append(gid)
-            if gid not in google_places:
-                google_places[gid] = {k: x.get(k) for k in ("google_place_id", "name", "local_name", "country_code", "address", "latitude", "longitude", "category", "existing_place_id", "source", "note")}
-                google_places[gid]["address_place"] = bool(x.get("address_place"))
-                google_places[gid]["thumbnail_file"] = media_file(code)
-        p = posts[code]
-        reels.append({"shortcode": code, "canonical_url": f"https://www.instagram.com/{'reel' if p['media_type'] == 2 else 'p'}/{code}/", "author_username": p.get("handle"),
-                      "description": p.get("caption"), "thumbnail_file": media_file(code), "kakao_place_ids": [], "google_place_ids": gids, "taken_at": p.get("taken_at"),
-                      "media_type": p["media_type"], **afr, "unresolved_places": [x["name_in_post"] for x in g.get("dropped", [])], **extra})
-        continue
-    if code in unavailable: excluded.append({**ex, "why": unavailable[code]["why"]}); continue
-    e = parsed.get(code)
-    if not e: excluded.append({**ex, "why": "파싱 결과 없음"}); continue
-    if (not e.get("relevant") or not e.get("places")) and code not in adds: excluded.append({**ex, "why": f"{'소개한 장소가 없음' if ALL_TYPES else '먹고 마시는 가게가 없음'}({e.get('skip_reason') or '장소 없음'})"}); continue
-    ids, missed = [], []
+def kakao_cells(code):   # 카카오로 확정한 칸 [(order, 장소 번호)]과 붙이지 못한 칸 [(order, 이름과 까닭)]. 장소 값은 places 에 더한다
+    cells, missed = [], []
     for row in resolved.get(code, []):
         d = decisions.get((code, row["order"]))
         if row["auto"] and row["picked"] and not (d and d["decision"] in ("replace", "none")): pick = row["picked"]
         elif d and d["decision"] == "keep" and row["picked"]: pick = row["picked"]
         elif d and d["decision"] == "replace" and d.get("kakao_place_id"): pick = place_view(d["kakao_place_id"], row["candidates"])
-        else: missed.append(f"{row['search_name']}({(d or {}).get('decision') or row['method']})"); continue
+        else: missed.append((row["order"], f"{row['search_name']}({(d or {}).get('decision') or row['method']})")); continue
         pid = str(pick["kakao_place_id"])
-        if pid in ids: continue
-        ids.append(pid)
+        if pid in [i for _, i in cells]: continue
+        cells.append((row["order"], pid))
         if pid not in places:
             places[pid] = kakao_form.api_form({"kakao_place_id": pid, "name": pick["name"], "category": pick.get("category"), "road_address": pick.get("road_address"), "address": pick.get("address"),
                                                "latitude": pick["latitude"], "longitude": pick["longitude"], "telephone": pick.get("telephone"), "source_address": row.get("address_raw"),
@@ -134,6 +109,43 @@ for code, status, reason, *rest in targets:
         info = place_info(code, row["order"])
         for k, v in (info or {}).items():   # 같은 장소가 앞 게시물에서 값을 받았으면 그 값을 둔다
             if places[pid].get(k) is None: places[pid][k] = v
+    return cells, missed
+
+for code, status, reason, *rest in targets:
+    extra = {"rds_media_id": int(rest[0]), "group": rest[5], **({"round": rest[6]} if len(rest) >= 7 else {})} if len(rest) >= 6 and "media_id" in HEAD else {}   # _rdsfailed: media_id, created_at, shares, members, reports, group, round
+    if "media_id" not in HEAD and "round" in HEAD: extra = {"round": rest[HEAD.index("round") - 3]}   # _expo: round, likes, plays, source
+    afr = {} if status == "SEED" else {"app_failure_reason": reason or status}
+    ex = {"shortcode": code, "status": status, "failure_reason": reason or None, **extra}
+    g = gdec.get(code)
+    if g and g.get("round"): extra = {**extra, "round": g["round"]}; ex = {**ex, "round": g["round"]}
+    if g and g["decision"] == "none" and not kakao_cells(code)[0]: excluded.append({**ex, "why": f"소개한 장소가 없음({g['reason']})"}); continue
+    if g and g["decision"] == "attach":   # 카카오에 없는 장소를 Google 장소로 붙인 게시물(2026-11-19-2)
+        cells, missed = kakao_cells(code); gcells = []
+        if code in adds: raise SystemExit(f"{code}: appstd 로 더한 장소와 Google 장소가 섞인 글은 순서를 정할 수 없음")
+        both = {o for o, _ in cells} & {x["order"] for x in g["places"]}
+        if both: raise SystemExit(f"{code}: 칸 {sorted(both)} 에 카카오 장소와 Google 장소가 함께 붙음. 카카오가 틀렸으면 review_decisions 에 none 을, 맞으면 google_decisions 에서 칸을 뺀다")
+        for x in sorted(g["places"], key=lambda x: x["order"]):
+            gid = x["google_place_id"]
+            if gid in [i for _, i in gcells]: continue
+            gcells.append((x["order"], gid))
+            if gid not in google_places:
+                google_places[gid] = {k: x.get(k) for k in ("google_place_id", "name", "local_name", "country_code", "address", "latitude", "longitude", "category", "existing_place_id", "source", "note")}
+                google_places[gid]["address_place"] = bool(x.get("address_place"))
+                google_places[gid]["thumbnail_file"] = media_file(code)
+        dropped = [x for x in g.get("dropped", []) if x.get("order") not in {o for o, _ in cells}]; unresolved = [x["name_in_post"] for x in dropped]; mixed = {}
+        if cells:   # 카카오와 Google 이 섞인 글
+            mixed = {"place_order": [f"{t}:{i}" for _, t, i in sorted([(o, "KAKAO", i) for o, i in cells] + [(o, "GOOGLE", i) for o, i in gcells], key=lambda t: t[0])]}
+            seen = {x["order"] for x in g["places"]} | {x.get("order") for x in dropped}; unresolved += [m for o, m in missed if o not in seen]
+        p = posts[code]
+        reels.append({"shortcode": code, "canonical_url": f"https://www.instagram.com/{'reel' if p['media_type'] == 2 else 'p'}/{code}/", "author_username": p.get("handle"),
+                      "description": p.get("caption"), "thumbnail_file": media_file(code), "kakao_place_ids": [i for _, i in cells], "google_place_ids": [i for _, i in gcells], **mixed, "taken_at": p.get("taken_at"),
+                      "media_type": p["media_type"], **afr, "unresolved_places": unresolved, **extra})
+        continue
+    if code in unavailable: excluded.append({**ex, "why": unavailable[code]["why"]}); continue
+    e = parsed.get(code)
+    if not e: excluded.append({**ex, "why": "파싱 결과 없음"}); continue
+    if (not e.get("relevant") or not e.get("places")) and code not in adds: excluded.append({**ex, "why": f"{'소개한 장소가 없음' if ALL_TYPES else '먹고 마시는 가게가 없음'}({e.get('skip_reason') or '장소 없음'})"}); continue
+    cells, missed = kakao_cells(code); ids, missed = [i for _, i in cells], [m for _, m in missed]
     for x in adds.get(code, []):
         if x["kakao_place_id"] in places: continue
         pick = appstd.view(x) if x["candidate"] else place_view(x["kakao_place_id"], [])

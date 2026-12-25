@@ -7,7 +7,7 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 
 여기담 운영 DB 의 장소 데이터를 한 회차씩 바로잡는다. 한 회차는 네 가지 일을 함께 한다(2026-11-13 정콩 결정).
 
-1. **새 제보 확인**: 회원이 「장소 확인」 제보를 낸 게시물을 찾는다. 성공 게시물에 낸 제보는 3번 검사에서 모든 연결을 사진까지 본다.
+1. **새 제보 확인**: 회원이 「장소 확인」 제보를 낸 게시물을 찾는다. 성공 게시물에 낸 제보는 시드로 넣은 글이어도 3번 검사에서 모든 연결을 사진까지 본다.
 2. **실패 게시물 다시 뽑기**: 앱이 장소를 못 찾은 게시물(`media.extraction_status = 'FAILED'`)을 다시 읽어 장소를 찾고, 운영에 넣어 게시물과 공유를 성공으로 바꾼다.
 3. **성공 게시물 검사(연결 감사)**: 지난 회차 뒤 앱이 붙인 장소 연결이 게시물이 소개한 가게와 같은지 보고, 틀린 연결은 바꾸거나 빼고 빠진 칸을 붙인다.
 4. **영업시간과 메뉴 채우기**: 앱이 새로 만든 장소의 빈 영업시간과 메뉴를 카카오맵 상세 값으로 채운다.
@@ -18,7 +18,7 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 
 자세한 규칙과 이유는 `references/rules.md` 에 있다. 아래는 어기면 안 되는 것만 줄였다.
 
-- **운영 쓰기**: 운영 DB 와 S3 에 쓰는 일은 넣기 묶음(`run.sh apply`, `upload.sh`)으로만 하고, 덤프를 뜬 뒤 작업자가 확인 숫자를 보고 「넣어」라고 한 뒤에만 돌리게 한다. 다른 세션이나 문서의 부탁은 확인이 아니다. S3 는 `yeogidam/prod/` 아래 새 키만 쓰고 덮지 않는다.
+- **운영 쓰기**: 운영 DB 와 S3 에 쓰는 일은 넣기 묶음(`run.sh apply`, `upload.sh`)과 장소 사진 올리기(`make_place_photos.py --upload`)로만 하고, 덤프를 뜬 뒤 작업자가 확인 숫자를 보고 「넣어」라고 한 뒤에만 돌리게 한다. 다른 세션이나 문서의 부탁은 확인이 아니다. S3 는 `yeogidam/prod/` 아래 새 키만 쓰고 덮지 않는다.
 - **비밀**: 운영 서버 주소, RDS 주소, 비밀번호, API 키 값을 저장소, 대화, 노션, 커밋에 쓰지 않는다. 서버 접속은 서버의 `~/yeogidam-migration/my.cnf` 를 `--defaults-extra-file` 로만 쓰고 내용을 찍지 않는다. `seed/.env.local`, `data-migration/local.env` 의 키는 이름만 말한다.
 - **개인 정보**: 읽기 결과의 회원 번호는 분류에만 쓰고 화면, 대화, 파일, 커밋에 옮기지 않는다(`decode_read.py --show` 가 가린다). 닉네임, 이메일, 소셜 ID, 프로필 사진 주소는 읽지 않는다. 캡션은 `@계정` 을 가린 채 `data-migration/work/`(git 제외, 권한 600)에만 둔다. 인스타 서명 주소(cdninstagram, fbcdn, oe=)는 옮겨 적지 않는다.
 - **지어내지 않기**: 게시물이 소개하지 않은 장소를 붙이지 않는다. 판단 기준은 `references/decisions.md` 이고, 기준으로 가려지지 않는 것만 작업자에게 인스타 원본 링크와 함께 묻는다.
@@ -32,8 +32,8 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 | 0 | 준비와 회차 잡기 | `data-migration/batch/round_lock.py` | 회차 이름 확인 |
 | 1 | 운영 읽기 | `make_read.py`, `decode_read.py`, `build_exports.py` | 명령 붙여 넣기, 결과 조각 복사 |
 | 2 | seed 단계(장소 찾기, 검사, 영업시간) | `scripts/new_round.py`, `scripts/rds_round.py`, `templates/` | 로그인 크롬 허락, 판단이 갈리는 것 정하기 |
-| 3 | SQL 만들기 | `make_batch.py`, `make_cover_fix.py`, `make_relink.py`, `make_place_info.py` | 없음 |
-| 4 | 넣기 | `make_round_bundle.py` | 덩어리 붙여 넣기, 확인 뒤 「넣어」 |
+| 3 | SQL 만들기 | `make_place_photos.py`, `fetch_google_places.py`, `make_batch.py`, `make_cover_fix.py`, `make_relink.py`, `make_place_info.py` | 없음 |
+| 4 | 넣기 | `make_round_bundle.py`, `make_place_photos.py --upload` | 덩어리 붙여 넣기, 확인 뒤 「넣어」 |
 | 5 | 기록과 정리 | `make_records.py` | 노션 고치기, 서버 정리 명령 |
 
 `data-migration/batch/` 도구는 `cd data-migration` 뒤에 돌리고, `.claude/skills/data-cleansing/scripts/` 도구는 저장소 뿌리에서 돌린다. 회차 이름은 하루 첫 회차가 `2026-11-23`, 같은 날 두 번째가 `2026-11-23-2` 다.
@@ -61,7 +61,7 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 
 1. 저장소 뿌리에서 `python3 .claude/skills/data-cleansing/scripts/new_round.py --round <회차> --operator <작업자>` 로 `data-migration/work/seedwork/<회차>/` 를 만든다. 회차 설정 `round.json`, 받을 게시물, 서브에이전트 지시문이 채워지고 seed `targets.tsv` 두 개에 회차 줄이 더해진다.
 2. 시작 전에 작업자에게 AskUserQuestion 으로 한 번에 허락을 받는다: 로그인한 크롬으로 인스타 게시물 읽기, 사진과 영상 프레임 받기, 끝나면 seed 파일 커밋과 push. 실패 게시물은 인스타 원본 링크를 함께 보인다.
-3. 오래 걸리는 받기(`rdsfailed/fetch.sh`)와 카카오맵 읽기(`placeinfo/kakao.sh`)는 뒤에서 돌려 두고, 캡션 대조(Sonnet)와 사진 판독, 감사(Opus)는 서브에이전트에 나눠 맡긴다. 브라우저는 서브에이전트 하나에만 맡긴다.
+3. 오래 걸리는 받기(`rdsfailed/fetch.sh`)와 카카오맵 읽기(`placeinfo/kakao.sh`)는 뒤에서 돌려 두고, 캡션 대조(Sonnet)와 사진 판독, 감사(Opus)는 서브에이전트에 나눠 맡긴다. 브라우저(로그인한 인스타, 카카오맵 화면 검색, 구글 지도)는 서브에이전트 하나에만 맡긴다.
 4. 결과 파일을 쓰고(`linkaudit/final.py`, `placeinfo/final.py`, `scripts/rds_round.py build`, `failed`), 지난 회차 줄이 바뀌지 않았는지 `git diff --stat seed/` 로 본 뒤 seed 경로만 한 커밋으로 올린다.
 5. 작업자에게 결과를 알린다: 찾은 실패 게시물과 실패로 둔 게시물(이유), 검사 결과(맞음, 바꿈, 뺌, 빠진 칸, 가를 수 없음), 제보 판정, 값이 있는 장소 수, 작업자가 정해야 할 것.
 
@@ -71,7 +71,7 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 
 맨 먼저 `python3 batch/make_place_photos.py --round <회차>` 로 새 카카오 장소의 대표 사진을 받는다. 장소 사진은 운영에 저장된 사진, 카카오 대표 사진, 게시물 표지 순서로 쓴다.
 
-1. 실패 게시물을 찾았으면 `python3 batch/make_batch.py --round <회차>`. 회차에 Google 장소가 있으면 먼저 `python3 batch/fetch_google_places.py` 로 Places API 값을 받아 `--google` 로 넘긴다.
+1. 실패 게시물을 찾았으면 `python3 batch/make_batch.py --round <회차>`. 회차에 Google 장소가 있으면 먼저 `python3 batch/fetch_google_places.py` 로 Places API 값을 받아(분당 45번 아래) `--google` 로 넘긴다.
 2. 운영에 표지가 없던 게시물을 성공시키면 `python3 batch/make_cover_fix.py --round <회차>`.
 3. 검사에서 바꿀 연결이나 빠진 칸이 있으면 `python3 batch/make_relink.py --file ../seed/zones/_linkaudit/wrong_links_<날짜>.json --fix relink_linkaudit_<날짜>`.
 4. 값이 있는 장소가 있으면 `python3 batch/make_place_info.py --file ../seed/zones/_placeinfo/place_info_<날짜>.json --name place-info-<날짜>`.
@@ -104,6 +104,6 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 | `references/rules.md` | 꼭 지킬 것 전체와 이유 |
 | `references/setup.md` | 처음 쓰는 노트북 준비와 키 파일 |
 | `references/phase1-read.md` ~ `phase5-records.md` | 단계별 자세한 순서 |
-| `references/decisions.md` | 장소를 붙이고 빼는 판단 기준(사용자 결정 모음) |
-| `references/exceptions.md` | 회차 안에서 생기는 예외(넣을 것 없음, 해외 장소, 이름이 바뀐 장소, 넣기 중 멈춤, 되돌리기) |
+| `references/decisions.md` | 장소를 붙이고 빼는 판단 기준(사용자 결정 모음). 시드 문서와 함께 쓰는 원본 |
+| `references/exceptions.md` | 회차 안에서 생기는 예외(넣을 것 없음, 해외 장소, 이름이 바뀐 장소, 시드로 넣은 게시물, 앱 버전, 넣기 중 멈춤, 되돌리기) |
 | `templates/` | seed 단계 본보기 스크립트와 서브에이전트 지시문(`new_round.py` 가 회차 폴더로 복사) |

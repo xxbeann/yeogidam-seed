@@ -88,6 +88,7 @@ def cmd_resolve(args):
     sys.path.insert(0, str(SEED / "scripts"))
     os.chdir(SEED)
     import usershare_resolve as ur   # 모듈 맨 위 설정만 돌고, 확정은 아래에서 이번 회차 게시물만 한다
+    ur.web_search = lambda q: []   # 카카오맵 웹 검색은 2026-12-25 부터 막혔다. 부르면 오류가 나서 검색 API 로 찾은 후보까지 버리므로 끈다(seed reco_resolve.py 와 같음). 남은 칸은 크롬 화면으로 찾는다
     posts = {p["code"]: p for p in json.load(open(DATA / "posts" / "usershare.json", encoding="utf-8"))}
     parsed = {c: e for c, e in ur.load_parsed().items() if c in codes}
     resolved = json.load(open(DATA / "resolved.json", encoding="utf-8"))
@@ -138,7 +139,8 @@ def cmd_build(args):
     keep = {p: p.read_bytes() for p in (sd_path, ex_path, tg_path)}
     try:   # 이번 회차 줄만 남긴 targets.tsv 로 build 를 돌리고, 결과에서 이번 회차 몫만 꺼낸다
         tg_path.write_text(head + "\n" + "\n".join("\t".join(r) for r in rows) + "\n", encoding="utf-8")
-        res = subprocess.run(["python3", "scripts/usershare_build.py"], cwd=SEED, env=env(), capture_output=True, text=True)
+        # 이번 회차 게시물만 조립하므로 seed_guard.py 의 「글이 크게 줄면 멈춤」을 이 실행에서만 끈다. 지난 회차 글은 아래에서 원래 파일의 것을 그대로 쓴다(2026-12-26)
+        res = subprocess.run(["python3", "scripts/usershare_build.py"], cwd=SEED, env=dict(env(), SEED_ALLOW_SHRINK="1"), capture_output=True, text=True)
         print(res.stdout.strip()[-800:])
         if res.returncode:
             print(res.stderr[-2000:])

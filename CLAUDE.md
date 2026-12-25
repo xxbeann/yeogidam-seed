@@ -4,7 +4,7 @@
 
 ## 회차 진행
 
-- 파싱은 로컬에서 서브에이전트로 한다(클라우드 세션은 쓰지 않는다). 캡션 파싱은 Sonnet, 표본 대조와 이미지 판독과 감사는 Opus 로 돌리고, 규칙은 `seed/PARSE_GUIDE.md`를 따른다.
+- 파싱은 로컬에서 서브에이전트로 한다(클라우드 세션은 쓰지 않는다). 캡션 파싱은 Sonnet, 표본 대조와 이미지 판독과 감사는 Opus 로 돌리고, 규칙은 `seed/PARSE_GUIDE.md`를 따른다. 사용자가 정한 판단 기준의 원본은 `.claude/skills/data-cleansing/references/decisions.md` 하나다.
 - 장소 확정 키는 "이름 | 지역"이다(ADR 결정 8). 지역은 게시물의 주소나 힌트에서 zone.json 의 `region_terms`로 뽑고, 지역이 없으면 이름만 키가 된다. 파싱 때 주소가 없고 캡션에 시, 군, 구 이름이 있으면 hint 에 그 이름을 그대로 적는다.
 - 같은 이름의 다른 지점이 의심되면(감사의 `region_miss`, 캡션 지점과 확정 지점이 다름) 감사에서 판정하고, 추측으로 지점을 고르지 않는다. 옛 이름 키의 지역 어긋남 점검은 `scripts/region_mismatch.py`로 뽑는다.
 - 해외 여행 게시물은 빼지 않는다(2026-12-25 사용자 결정). 카카오로 찾으면 국내 동명 지점에 잘못 붙으므로 카카오 확정에서는 떼어 놓고 Google 장소로 붙인다(RUNBOOK 3단계). 권역 밖 장소를 수십 곳 늘어놓은 전국 모음(휴게소, 벚꽃 명소)은 zone 권역으로 찾는 회차에서만 카카오 확정 전에 `relevant: false`로 뺀다.
@@ -13,24 +13,24 @@
 
 지점 정정, 골든셋 검증, 주소 거리 점검에서 시드의 틀린 장소가 대부분 아래 여섯 가지에서 나왔다. 회차를 돌릴 때 이 규칙을 지키고, 자세한 순서는 RUNBOOK 3~5단계와 PARSE_GUIDE 5, 8~12번에 있다.
 
-- 먹고 마시는 가게만 뽑는다. 관광지, 전시, 상가 건물, 축제 칸을 뽑으면 같은 건물이나 근처의 다른 음식점이 대신 붙는다. 다만 실사용자 공유 결과(`seed/zones/_usershare`, `seed/zones/_userpartial`)는 앱 2.0.0 처럼 장소 유형을 가리지 않고 게시물이 소개한 장소를 모두 넣는다(2026-10-19 사용자 결정, `scripts/appstd_resolve.py`).
+- zone 회차(광주, 부산, 서울)는 먹고 마시는 가게만 뽑는다. 관광지, 전시, 상가 건물, 축제 칸을 뽑으면 같은 건물이나 근처의 다른 음식점이 대신 붙는다. 다만 실사용자 공유 결과(`seed/zones/_usershare`, `_userpartial`, `_rdsfailed`)와 모든 종류를 넣는 회차(`_expo`, `_reco`, `_reco2`)는 앱처럼 장소 유형을 가리지 않고 게시물이 소개한 장소를 모두 넣는다(사용자 결정 2026-10-19, 2026-11-19, 2026-12-25).
 - 목록 이미지는 맥 OCR 이 아니라 Claude 가 직접 읽고, 같은 칸 안의 이름과 주소를 짝짓는다.
-- 카카오 확정은 음식점 분류 후보만 보고, 이름이 겹치는 후보만 고른다. 같은 이름 지점이 여럿인데 주소 단서가 없으면 가장 가까운 곳을 고르지 않고 미확정으로 둔다.
+- 카카오 확정은 이름이 겹치는 후보만 고르고, zone 회차는 음식점 분류 후보만 본다. 같은 이름 지점이 여럿인데 주소 단서가 없으면 가장 가까운 곳을 고르지 않고 미확정으로 둔다.
 - 캡션에 주소가 있으면 그 주소에서 먼 후보는 이름이 하나뿐이어도 고르지 않고, 주소가 서로 다른 게시물끼리는 확정 결과를 나눠 쓰지 않는다(`kakao_resolve.py` 의 `far:` 와 `by_address`).
-- 검색 API 에서 못 찾은 이름은 카카오맵 웹(`scripts/kakaomap_web.py`, `scripts/unresolved_web_candidates.py`)으로 다시 찾는다.
+- 검색 API 에서 못 찾은 이름은 크롬의 카카오맵 화면 「검색」 탭으로 다시 찾는다(`seed/zones/_reco/SCREEN.md`). 스크립트 검색(`scripts/kakaomap_web.py search`)은 2026-12-25 부터 막혔고 우회하지 않는다. 모든 종류를 넣는 회차와 데이터 클렌징은 카카오에 없는 국내 장소를 앱처럼 Google 에서 한 번 더 찾는다.
 - 적재 전에 위치 태그 거리 점검(`scripts/location_tag_check.py`), 캡션 주소 거리 점검(`scripts/addr_distance_check.py`), 표본 원본 대조를 한다.
 
-이 규칙의 일부는 앱 파이프라인(2026-Yeogidam `feat/#322`의 `KakaoPlaceSearcher`, `GeminiPlaceNameExtractor`)과 같다. 앱은 캡션 주소를 좌표로 바꿔 그 반경 안에서만 찾고, 음식점 분류만 받고, 거리순으로 고르지 않으며, 근거 없는 지점명과 주소를 만들지 않는다.
+이 규칙의 일부는 앱 파이프라인(2026-Yeogidam `be-release`의 `KakaoDomesticPlaceSearcher`, `GoogleDomesticPlaceSearcher`, `GeminiPlaceSearchHintExtractor`)과 같다. 앱은 캡션 주소를 좌표로 바꿔 3km 안에서만 찾고, 장소 종류를 가리지 않으며, 거리순으로 고르지 않고, 카카오가 0건이면 Google 에서 한 번 더 찾으며, 근거 없는 지점명과 주소를 만들지 않는다.
 
 ## 운영 DB 안전 규칙
 
 2026-10-19 출시 뒤로 앱은 운영 RDS 를 쓰고, Supabase 는 읽지도 쓰지도 않는다(2026-10-26 사용자 결정으로 고침).
 
-- 시드는 seed-data 가 커밋하고 바뀐 게시물과 장소를 알리면, data-migration 세션이 시드만 새로 읽는 보충 실행(final=1)으로 운영 RDS 에 넣고 data-migration 의 검증으로 맞춘다(`seed/RUNBOOK.md` 6번). seed-data 는 운영 RDS 와 S3 에 직접 쓰지 않는다.
-- 회원 공유나 보관함처럼 실사용자 행이 바뀌는 변경은 data-migration 이 드라이런 숫자를 사용자에게 보여 확인을 받은 뒤 넣는다. 운영 RDS 를 손으로 고치면 다음 보충 실행이 seed 파일과 마지막 내보내기에서 지운 행을 다시 넣을 수 있으므로, seed 파일을 먼저 고친다.
+- 시드는 seed-data 가 커밋하고 바뀐 게시물과 장소를 알리면, data-migration 세션이 `make_seed_load.py` 로 드라이런한 숫자를 사용자에게 보여 확인을 받은 뒤 운영 RDS 와 S3 에 넣고, 넣은 뒤 확인으로 맞춘다(`seed/RUNBOOK.md` 6, 7번, `data-migration/README.md` 「새 시드 회차 넣기」). seed-data 는 운영 RDS 와 S3 에 직접 쓰지 않는다.
+- 회원 공유나 보관함처럼 실사용자 행이 바뀌는 변경은 data-migration 이 드라이런 숫자를 사용자에게 보여 확인을 받은 뒤 넣는다. 운영 RDS 만 손으로 고치면 seed 파일과 어긋나 다시 넣을 때 틀린 값이 돌아올 수 있으므로, seed 파일을 먼저 고친다.
 - 군자 시드 게시물을 지우지 않고, 테이블 스키마를 바꾸지 않는다.
-- `scripts/seed_loader_v10.mjs` 를 비롯한 Supabase 스크립트는 출시 전 기록이며, 2026-11-10 Free 전환 뒤 프로젝트가 멈추면 돌지 않는다.
-- `seed/.env.local`의 키(Supabase service_role, 카카오, 네이버)는 출력하거나 커밋하지 않는다.
+- `scripts/seed_loader_v10.mjs` 를 비롯한 Supabase 스크립트는 출시 전 기록이다. 2026-11-09 에 Supabase 프로젝트를 지워서 돌지 않는다.
+- `seed/.env.local`의 키(카카오, 네이버, 남아 있는 옛 Supabase service_role)와 `data-migration/local.env`의 값은 출력하거나 커밋하지 않는다.
 
 ## data-migration 폴더(2026-11-01부터 이 저장소)
 

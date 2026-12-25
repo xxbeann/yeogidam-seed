@@ -12,16 +12,16 @@
 | 프로그램 | 확인 명령 | 쓰는 곳 |
 |---|---|---|
 | python3(3.10 이상) | `python3 --version` | 모든 도구 |
-| cwebp | `cwebp -version` | 표지 WebP(`prepare_thumbnails.py`), 없으면 `brew install webp` |
+| cwebp | `cwebp -version` | 표지와 장소 사진 WebP(`prepare_thumbnails.py`), 없으면 `brew install webp` |
 | ffmpeg | `ffmpeg -version` | 영상 프레임(`usershare_frames.py`), 없으면 `brew install ffmpeg` |
 | Pillow(선택) | `python3 -c "import PIL"` | 사진 자르기, 없으면 `/usr/bin/python3` 를 쓴다 |
-| Chrome 과 Claude in Chrome 확장 | 브라우저 도구가 탭 목록을 읽는지 | 로그인으로만 열리는 인스타 게시물, 구글 지도 장소 ID |
+| Chrome 과 Claude in Chrome 확장 | 브라우저 도구가 탭 목록을 읽는지 | 로그인으로만 열리는 인스타 게시물, 카카오맵 화면 검색, 구글 지도 장소 ID |
 | mysql 클라이언트(선택) | `/opt/homebrew/opt/mysql@8.0/bin/mysql --version` | 손으로 쓴 SQL 을 로컬 임시 DB 로 시험할 때 |
 
 ## 계정과 권한
 
 - AWS 콘솔에 팀 계정(계정 이름 `yeogidam`)으로 로그인해 운영 앱 서버 EC2(`yeogidam-prod`)에 Session Manager 로 연결할 수 있어야 한다(EC2 → 인스턴스 → 운영 앱 서버 → 연결 → Session Manager). 연결한 뒤 `sudo su - ec2-user` 로 바꾸면 `~/yeogidam-migration/my.cnf` 가 있다. 파일이 없으면 작업자가 `bash ~/yeogidam-migration/mkcnf.sh <RDS 주소>`(원본은 `data-migration/batch/mkcnf.sh`)를 돌려 관리자 계정과 비밀번호를 직접 넣는다. 앱 계정은 작업용 DB `yeogidam_migration` 을 볼 수 없어서 쓰지 못한다.
-- `data-migration/local.env` 에 ssh 값(`YEOGIDAM_SSH_TARGET`, `YEOGIDAM_SSH_KEY`)이 있으면 붙여 넣기 없이 ssh 로 읽고 넣을 수 있다(2026-12-19 서버 이전 뒤에는 어디서나 된다). 넣기는 ssh 여도 작업자 허락을 받은 뒤에만 한다.
+- `data-migration/local.env` 에 ssh 값(`YEOGIDAM_SSH_TARGET`, `YEOGIDAM_SSH_KEY`)이 있으면 붙여 넣기 없이 ssh 로 읽고 넣을 수 있다(2026-12-19 서버 이전 뒤에는 어디서나 된다). 새 카카오 장소의 대표 사진은 노트북에서 ssh 로만 S3 에 올릴 수 있다. 넣기는 ssh 여도 작업자 허락을 받은 뒤에만 한다.
 - 노션 「Data Cleansing」과 「SQL 런북」 페이지를 고칠 권한(팀 워크스페이스 편집)이 있어야 한다.
 - 로그인으로만 열리는 인스타 게시물을 읽으려면 Chrome 에 인스타가 로그인되어 있어야 한다(작업자 계정, 읽기만).
 
@@ -32,7 +32,7 @@
 | `seed/.env.local` | `KAKAO_REST_API_KEY` | 카카오 검색 API(장소 확정, 연결 감사의 옳은 가게 찾기) | 정콩께 따로 받는다 |
 | `seed/.env.local` | `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`(옛 키면 `NAVER_API_LEGACY=1`) | 네이버 지역과 블로그 검색 | 정콩께 따로 받는다 |
 | `data-migration/local.env` | `YEOGIDAM_SSH_TARGET`, `YEOGIDAM_SSH_KEY`(선택) | 운영 앱 서버 ssh(`batch/remote.py`), 없으면 Session Manager 를 쓴다 | 정콩께 따로 받는다 |
-| `data-migration/local.env` | `GOOGLE_PLACES_API_KEY` | 해외 장소와 국내 보조 검색 Google 장소 값(`fetch_google_places.py`) | 정콩께 따로 받는다 |
+| `data-migration/local.env` | `GOOGLE_PLACES_API_KEY` | 해외 장소와 국내 보조 검색 Google 장소 값(`fetch_google_places.py`), Google 텍스트 검색(`seed/scripts/reco_google.py`) | 정콩께 따로 받는다 |
 
 키는 채팅, 저장소, 노션에 붙여 넣지 않고 파일에 직접 적는다. 확인은 `grep -c '^KAKAO_REST_API_KEY=' seed/.env.local` 처럼 이름만 센다.
 

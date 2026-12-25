@@ -24,10 +24,22 @@
 1. 같은 가게인지(주소, 좌표, 업종) 확인하고 작업자에게 알린다. 그 장소가 붙은 다른 게시물에도 새 이름이 보인다는 것을 함께 말한다.
 2. 작업자가 고치기로 하면, 넣은 뒤에 `python3 batch/make_place_refresh.py --fix placefix_<날짜> --place-id <운영 id> --kakao-id <카카오 ID> --old-name "<운영 이름>" --after-media <연결 고치기가 붙인 게시물 id> --source ../seed/zones/_linkaudit/wrong_links_<날짜>.json` 로 이름과 영업시간, 메뉴를 seed 의 지금 카카오맵 값으로 바꾸는 고치기를 만든다. 원래 값은 mg_fix_backup 에 남고, 이름이 아직 옛 이름이고 그 게시물에 연결이 이미 들어갔을 때만 바꾼다(2026-11-22 `placefix_20261122`). `python3 batch/make_ssm_bundle.py --name placefix_<날짜> placefix_<날짜>` 로 덩어리 하나짜리 묶음을 만들어 확인, 덤프, 넣기 순서로 넣는다.
 
+## 시드로 넣은 게시물을 고칠 때
+
+시드로 넣은 게시물과 회차가 성공시킨 게시물은 운영에서 `source_type` 이 SEEDED 다. 새 제보가 온 글만 연결 감사 목록에 들어가고, 나머지는 정기 감사가 보지 않는다. 제보나 확인으로 틀린 연결을 찾으면 이렇게 고친다.
+
+1. 게시물이 든 seed 파일(`seed/zones/<zone>/rounds/<회차>/seed_data.json`, 실사용자 결과는 zone 의 `seed_data.json`)을 먼저 고쳐 커밋한다. 옛 zone 회차는 다시 조립하지 않고 파일에서 고친다(`seed/RUNBOOK.md` 8번).
+2. 같은 내용을 연결 고치기 파일(`wrong_links_<날짜>.json`)에 적어 `make_relink.py` 로 넣는다. 확인, 「넣어」, 덤프, 넣기 순서는 회차와 같다.
+3. 연결을 바꾸거나 빼고 빠진 칸을 붙이는 것은 된다. 장소를 모두 빼는 것은 SEEDED 게시물이 성공 상태여야 해서 멈춘다. 글이 소개한 다른 장소가 없으면 작업자에게 묻는다.
+
+## 앱의 추출 버전이 올랐을 때
+
+시드 게시물(SEEDED)은 앱 버전이 올라도 다시 뽑히지 않는다. 실패 게시물은 저장된 버전이 지금 앱 버전(`application.yml` 의 `pipeline-version`, 2026-12-26 에 3)보다 낮으면 회원이 다시 공유할 때 앱이 새로 뽑는다. 버전이 오른 뒤 첫 회차에서는 실패 목록(`rds_failed.tsv`)과 운영을 맞추고, 일부러 실패로 둔 글(DM 글, 폐업, 지점 불명)에 앱이 틀린 장소를 다시 붙였는지 연결 감사에서 본다.
+
 ## 넣기 중 멈춤과 되돌리기
 
 - 고치기는 하나씩 트랜잭션이라, 멈춘 고치기는 들어가지 않고 앞의 고치기는 들어간 채 남는다. 남은 고치기만 `make_round_bundle.py --fixes` 로 다시 묶는다.
-- 회차 batch 를 되돌릴 때는 `python3 batch/make_batch.py --rollback <batch 번호>` 로 만든 SQL 을 묶음으로 넣는다. 표지 고치기를 함께 넣었으면 그 표지(mg_fix_backup 의 원래 값 NULL)부터 비운다. batch 뒤에 바뀐 행은 되돌리지 않고 남기므로 결과를 확인한다.
+- 회차 batch 를 되돌릴 때는 `python3 batch/make_batch.py --rollback <batch 번호>` 로 만든 SQL 을 묶음으로 넣는다. 표지 고치기를 함께 넣었으면 그 표지(mg_fix_backup 의 원래 값 NULL)부터 비운다. batch 뒤에 바뀐 행은 되돌리지 않고 남기므로 결과를 확인한다. 되돌리기는 늦은 batch 부터 하나씩 한다. 더 늦은 batch 가 남아 있으면 SQL 이 멈춘다(`sql/40_rollback.sql`). 시드 batch 106, 107 을 되돌리려면 뒤에 넣은 109, 108 부터 되돌린다.
 - 연결 고치기와 영업시간 고치기의 원래 값은 mg_fix_backup, mg_conv_place_info 에 있다. 되돌리기 SQL 은 그 값으로 손으로 쓰고 로컬에서 시험한다.
 - 크게 틀렸으면 덤프로 돌리는 것도 방법이지만, 덤프 뒤 들어온 회원 공유까지 사라지므로 작업자를 거쳐 정콩께 먼저 묻는다.
 
