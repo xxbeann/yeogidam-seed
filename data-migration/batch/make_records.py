@@ -73,6 +73,7 @@ def main():
     n_failed = after["failedMedia"] - len(later)
     n_failed_shares = after["failedShares"] - (after["failedAfterCheckpoint"] if later else 0)
     prev = rl.Round(state["lastRound"])
+    prev_label = prev.kst_label() + (f" {prev.seq}번째" if prev.seq > 1 else "")
     rows = []
     for b in batches:
         k = kind(b)
@@ -87,7 +88,7 @@ def main():
             counts = f"게시물 {b['media']}, 장소 {b['mediaPlaces']}(새 {b['placesNew']}), 공유 {b['shares']}, 보관 {b['saved']}"
         elif k == "place_info":
             label = f"장소 상세({b['infoPlaces']})"
-            desc = f"{prev.kst_label()}{f" {prev.seq}번째" if prev.seq > 1 else ""} 회차 뒤 앱이 새로 만든 장소 {b['infoPlaces']}곳의 빈 영업시간과 메뉴를 카카오맵 상세 값으로 채웠습니다"
+            desc = f"{prev_label} 회차 뒤 앱이 새로 만든 장소 {b['infoPlaces']}곳의 빈 영업시간과 메뉴를 카카오맵 상세 값으로 채웠습니다"
             counts = f"장소 {b['infoPlaces']}(영업시간 {b['infoHours']}, 메뉴 {b['infoMenus']})"
         else:
             label, desc, counts = "기타", (b.get("note") or "없음")[:60], "없음"
@@ -127,9 +128,10 @@ def main():
                 state["lastAuditNo"] = cfg.get("linkaudit", {}).get("audit_no", state.get("lastAuditNo"))
             if os.path.exists(rnd.place_info):
                 state["lastPlaceInfoNo"] = cfg.get("placeinfo", {}).get("info_no", state.get("lastPlaceInfoNo"))
+        # 표를 먼저 고친다. 상태를 먼저 저장하면 표에서 멈춘 뒤 다시 돌릴 때 「지난 회차」가 이번 회차로 바뀌어 적힌다.
+        n = table.add(rows)
         rl.save_state(state)
         print(f"round_state.json 을 고쳤습니다: 다음 장소 id {state['nextPlaceFrom']}, 제보 id {state['nextReportFrom']}, 마지막 batch {state['lastBatchId']}")
-        n = table.add(rows)
         table.refresh()
         print(f"BATCHES.md 에 {n}줄을 더하고 루트 README.md 의 지금 상태를 다시 썼습니다.")
 

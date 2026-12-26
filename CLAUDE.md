@@ -34,7 +34,7 @@
 
 ## data-migration 폴더(2026-11-01부터 이 저장소)
 
-`data-migration/`은 운영 RDS에 시드를 넣고 실패 게시물을 채우는 SQL과 스크립트다. 작업 규칙은 `data-migration/CLAUDE.md`, 절차는 `data-migration/README.md`와 노션 「Data Cleansing」에 있다.
+`data-migration/`은 운영 RDS에 시드를 넣고 실패 게시물을 채우는 SQL과 스크립트다. 작업 규칙은 `data-migration/CLAUDE.md`, 절차는 `data-migration/README.md`에 있다.
 
 배치 작업(데이터 클렌징) 한 회차를 운영 읽기부터 seed 단계, 넣기, 기록까지 한 세션에서 도는 순서는 `.claude/skills/data-cleansing/` 스킬(`SKILL.md`, 작업자용 `RUNBOOK.md`)에 있다. 정콩과 러키 누가 돌려도 같은 도구와 판단 기준으로 같은 결과가 나오게 하려는 것이라, 회차 도구나 기준을 바꾸면 스킬 문서도 함께 고친다.
 
