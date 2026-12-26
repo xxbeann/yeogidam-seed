@@ -15,7 +15,7 @@
 5. **사진 판독**(Opus, 묶음마다 하나): `OPUS.md` 의 「이번 감사에서 더 볼 것」을 채운다. 게시물마다 짚을 것(목록 글의 칸 수, 의심 가는 연결과 이유, 빠진 칸 후보, 제보 내용)을 적는다. Opus 는 사진과 프레임을 모두 보고, 틀린 연결의 옳은 가게와 빠진 칸을 카카오 검색 API 에서 찾아(네이버 공식 검색은 주소 확인용) 카카오맵 영업시간과 메뉴까지 적는다. 검색 API 에 없는 곳은 `needs_screen` 에 이름과 주소를 적어 넘긴다. 결과는 `op_out/op_NN.json`.
 6. **판단 정리**: Opus 결과를 본 세션이 다시 본다.
    - `needs_screen` 이 있는 줄은 브라우저 서브에이전트 하나가 카카오맵 화면에서 찾는다(`seed/zones/_reco/SCREEN.md`). 화면에도 없는 국내 장소는 크롬으로 구글 지도를 열어 한 번 더 찾는다(`decisions.md` 「공통」, 텍스트 검색 API 는 2026-12-31 까지 쓰지 않는다). 찾은 답은 `decisions.json` 에 적는다. 바꿀 연결은 `correct` 나 `correct_google`, 빠진 칸은 `place` 나 `google` 이고, 못 찾았으면 null 과 이유를 적는다. 빠진 칸에는 `"needs_screen": null` 도 함께 적어야 `final.py` 가 멈추지 않는다.
-   - `needs_user` 가 있으면 사진, 촘촘한 프레임(`ffmpeg`), 검색으로 한 번 더 보고, 그래도 가려지지 않으면 작업자에게 원본 링크와 함께 묻는다.
+   - `needs_user` 가 있으면 사진, 촘촘한 프레임(`ffmpeg`), 검색으로 한 번 더 보고, 그래도 확인되지 않으면 작업자에게 원본 링크와 함께 묻는다(`phase2-seed.md` 「작업자에게 물을 때」). 폐업한 것으로 보이기만 하는 가게는 본 세션도 스스로 빼지 않는다. `final.py` 는 답하지 않은 것이 남으면 멈춘다.
    - Opus 가 `not_shown`(게시물 어디에도 없음)으로 적은 연결은 `final.py` 가 빼지 않고 ambiguous 로만 넘기므로, 뺄 연결이면 `decisions.json` 에서 `verdict: "wrong"`, `correct: null` 로 바꾼다(`decisions.md` 「게시물 어디에도 없는 장소는 뺀다」, 2026-11-30-2 소롱코지제주).
    - 본 세션이 바꾼 판단과 작업자 결정은 `decisions.json` 에 적는다. 꼴은 `{"rows": {"<link_id>": 덮어쓸 판단}, "adds": {"<shortcode>|<order>": 덮어쓸 칸 또는 null(지움)}, "place_override": {"<카카오 ID>": {"opening_hours", "menus", "evidence"}}, "lists": {"<shortcode>": 칸 목록}, "list_totals": {...}, "prev_audit_items": [...]}` 이다. 판단 하나는 `{"verdict": "same"|"wrong", "correct": 장소 또는 null, "correct_google": ..., "already_linked": ..., "reason": "...", "stage": "seed-data 확인"}` 꼴이다.
    - 해외 장소가 틀렸으면 구글 지도에서 옳은 가게를 찾아 `correct_google` 로 적는다(`decisions.md` 「해외 장소」).
