@@ -1,0 +1,1271 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-26T23:44:37+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 5개에 앱이 붙인 장소 연결 30건 감사(2026-12-26 14:31:08 UTC 조회, media_places.id 67415~67741 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "25863 의 캡션은 19칸이지만 사진 목록(slide_02)은 30칸이라 사진 목록 순서로 칸 번호를 매기고, 사진에만 있는 칸도 카카오에서 이름이 맞는 것은 붙였다.",
+  "시로, 아오이에오, 서프아트, 소품샵 제주 시점, 선물고팡은 확실하지 않아 디스코드로 묻는다."
+ ],
+ "items": [
+  {
+   "link_id": 67713,
+   "wrong_place_id": 37679,
+   "shortcode": "DUkCf1Dia0E",
+   "media_id": 25859,
+   "wrong_place_name": "에너지넷 부산지사",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "255794064",
+    "name": "넷넷",
+    "address": "부산 부산진구 전포동 354-29",
+    "road_address": "부산 부산진구 전포대로186번길 32",
+    "latitude": 35.15301514422348,
+    "longitude": 129.06733910605038,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "아메리카노",
+      "price": 5500
+     },
+     {
+      "name": "라떼",
+      "price": 5800
+     },
+     {
+      "name": "바닐라빈라떼",
+      "price": 6000
+     },
+     {
+      "name": "콜드브루(디카페인)",
+      "price": 6000
+     },
+     {
+      "name": "넷라떼(ICE)",
+      "price": 6800
+     },
+     {
+      "name": "피치아이스티",
+      "price": 5800
+     },
+     {
+      "name": "말차라떼",
+      "price": 6000
+     },
+     {
+      "name": "밀크티",
+      "price": 6000
+     },
+     {
+      "name": "바닐라아이스크림소다",
+      "price": 6800
+     },
+     {
+      "name": "오렌지착즙쥬스",
+      "price": 6800
+     },
+     {
+      "name": "피치우롱/유자피치그린/라벤더민트 티",
+      "price": 6000
+     },
+     {
+      "name": "베이컨치즈키슈",
+      "price": 8000
+     },
+     {
+      "name": "페퍼로니키슈/트러플감자머쉬룸키슈",
+      "price": 8500
+     },
+     {
+      "name": "우피파이",
+      "price": 6000
+     },
+     {
+      "name": "바나나파운드",
+      "price": 6000
+     },
+     {
+      "name": "크림브륄레치즈케이크",
+      "price": 6500
+     },
+     {
+      "name": "라즈베리초코무스",
+      "price": 8000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/255794064",
+     "menus": "https://place.map.kakao.com/255794064"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "영상의 두 번째 칸은 카페 넷넷이다. 계정 태그 netnet.official 도 있고, 카카오에 넷넷은 전포동 한 곳뿐이다. 붙은 에너지넷 부산지사는 에너지 회사이고 남구에 있다."
+  },
+  {
+   "link_id": 67722,
+   "wrong_place_id": 37684,
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "wrong_place_name": "시로",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "글의 시로는 서귀포의 중고명품 빈티지샵인데 울산 남구의 디저트 카페가 붙어 있어 뺀다. 카카오에는 시로편집샵 본점(서귀포시 효돈로 142)만 있고 2호점이 없어 같은 가게인지, 어느 지점인지 디스코드로 묻는다."
+  },
+  {
+   "link_id": 67731,
+   "wrong_place_id": 37693,
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "wrong_place_name": "피제리아오로",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "글의 아오이에오는 제주 소품샵인데 대전의 피자집 피제리아오로가 붙어 있어 뺀다. 카카오 검색 API 에 아오이에오가 없어 디스코드로 묻는다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DUkCf1Dia0E",
+   "media_id": 25859,
+   "order": 1,
+   "name_in_post": "잇인올투고",
+   "place": {
+    "kakao_place_id": "1397561611",
+    "name": "잇인올투고",
+    "address": "부산 부산진구 전포동 243-4",
+    "road_address": "부산 부산진구 동성로 55-1",
+    "latitude": 35.1555014344927,
+    "longitude": 129.0681843808,
+    "category": "음식점 > 카페",
+    "telephone": "0503-7150-5221",
+    "opening_hours": null,
+    "menus": [
+     {
+      "name": "팬크레이프",
+      "price": 7500
+     },
+     {
+      "name": "아메리카노",
+      "price": 5000
+     },
+     {
+      "name": "카페라떼",
+      "price": 5800
+     },
+     {
+      "name": "플랫화이트",
+      "price": 5500
+     },
+     {
+      "name": "바닐라라떼",
+      "price": 6000
+     },
+     {
+      "name": "콜드브루",
+      "price": 6000
+     },
+     {
+      "name": "그라니따",
+      "price": 5000
+     },
+     {
+      "name": "수박 소르베",
+      "price": 6500
+     },
+     {
+      "name": "레몬 소르베",
+      "price": 6500
+     },
+     {
+      "name": "티에이드",
+      "price": 6500
+     },
+     {
+      "name": "청귤&캐모마일티",
+      "price": 6000
+     },
+     {
+      "name": "갈레트",
+      "price": 14000
+     },
+     {
+      "name": "크레무슈",
+      "price": 14000
+     },
+     {
+      "name": "닭가슴살 크레이프",
+      "price": 11500
+     },
+     {
+      "name": "양송이스프",
+      "price": 7500
+     },
+     {
+      "name": "바나나 크레이프",
+      "price": 7500
+     },
+     {
+      "name": "딸기 크레이프",
+      "price": 7500
+     },
+     {
+      "name": "딸기 바나나 크레이프",
+      "price": 8500
+     },
+     {
+      "name": "크레이프롤",
+      "price": 9500
+     },
+     {
+      "name": "크레미수",
+      "price": 8500
+     },
+     {
+      "name": "레어치즈케이크",
+      "price": 7000
+     },
+     {
+      "name": "아이스크림브륄레",
+      "price": 4500
+     },
+     {
+      "name": "쉬림프 크레이프",
+      "price": 11500
+     }
+    ],
+    "evidence": {
+     "opening_hours": null,
+     "menus": "https://place.map.kakao.com/1397561611"
+    }
+   },
+   "seen": "영상 자막 「잇인올투고」(f02.jpg)",
+   "reason": "영상의 첫 칸으로 소개했고 계정 태그 eatin_or_togo 도 있다. 카카오에 전포동 한 곳뿐이다. 임시 휴업 안내가 있어 영업시간은 비운다."
+  },
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 9,
+   "name_in_post": "컴포트플로우",
+   "place": {
+    "kakao_place_id": "2087602173",
+    "name": "컴포트플로우",
+    "address": "제주특별자치도 제주시 삼도이동 598-8",
+    "road_address": "제주특별자치도 제주시 전농로9길 20",
+    "latitude": 33.506171270755985,
+    "longitude": 126.52067545289498,
+    "category": "가정,생활 > 패션 > 의류판매",
+    "telephone": "010-3063-1634",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "13:30",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2087602173",
+     "menus": null
+    }
+   },
+   "seen": "slide_02.jpg 쇼핑 목록의 「컴포트플로우」",
+   "reason": "캡션에는 없고 사진 목록에 이름으로 소개했다. 카카오에서 이름이 같은 제주의 가게가 이 한 곳이다."
+  },
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 10,
+   "name_in_post": "쉘터",
+   "place": {
+    "kakao_place_id": "480342691",
+    "name": "쉘터",
+    "address": "제주특별자치도 서귀포시 서귀동 251-1",
+    "road_address": "제주특별자치도 서귀포시 중정로 123",
+    "latitude": 33.24880619857653,
+    "longitude": 126.56931180214562,
+    "category": "가정,생활 > 패션 > 의류판매",
+    "telephone": "0503-7153-3060",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/480342691",
+     "menus": null
+    }
+   },
+   "seen": "slide_02.jpg 쇼핑 목록의 「쉘터」",
+   "reason": "캡션에는 없고 사진 목록에 이름으로 소개했다. 서귀포의 다른 쉘터는 술집이고, 이 칸은 옷 쇼핑 목록이라 의류판매점이 맞다."
+  },
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 11,
+   "name_in_post": "서프아트",
+   "place": null,
+   "seen": "slide_02.jpg 쇼핑 목록의 「서프아트」",
+   "reason": "카카오에 같은 이름은 없고 이름이 비슷한 리프 바이 서프아트(중문동, 수상용품)뿐이라 디스코드로 묻는다."
+  },
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 20,
+   "name_in_post": "제주규리",
+   "place": {
+    "kakao_place_id": "1546919013",
+    "name": "제주규리",
+    "address": "제주특별자치도 제주시 우도면 연평리 714",
+    "road_address": "제주특별자치도 제주시 우도면 우도해안길 774",
+    "latitude": 33.5166592034571,
+    "longitude": 126.958086101454,
+    "category": "여행 > 기념품판매",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "slide_02.jpg 쇼핑 목록의 「제주규리」",
+   "reason": "캡션에는 없고 사진 목록에 이름으로 소개했다. 카카오에서 이름이 같은 제주의 가게가 이 한 곳이다. 글이 다룬 우도에 있다."
+  },
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 21,
+   "name_in_post": "산잔수잔",
+   "place": {
+    "kakao_place_id": "1535360644",
+    "name": "산잔수잔",
+    "address": "제주특별자치도 서귀포시 안덕면 사계리 2616-9",
+    "road_address": "제주특별자치도 서귀포시 안덕면 사계중앙로 18",
+    "latitude": 33.2303569903386,
+    "longitude": 126.2968682352,
+    "category": "가정,생활 > 생활용품점 > 인테리어장식판매",
+    "telephone": "070-8648-2222",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1535360644",
+     "menus": null
+    }
+   },
+   "seen": "slide_02.jpg 쇼핑 목록의 「산잔수잔」",
+   "reason": "캡션에는 없고 사진 목록에 이름으로 소개했다. 카카오에서 이름이 같은 제주의 가게가 이 한 곳이다. 계정 태그 sanzansuzan 도 있다."
+  },
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 22,
+   "name_in_post": "기억해 제주",
+   "place": {
+    "kakao_place_id": "1535759932",
+    "name": "기억해제주",
+    "address": "제주특별자치도 서귀포시 안덕면 서광리 743-3",
+    "road_address": "제주특별자치도 서귀포시 안덕면 중산간서로 1907",
+    "latitude": 33.2898916452827,
+    "longitude": 126.319438019231,
+    "category": "여행 > 기념품판매",
+    "telephone": "010-2314-5096",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1535759932",
+     "menus": null
+    }
+   },
+   "seen": "slide_02.jpg 쇼핑 목록의 「기억해 제주」",
+   "reason": "캡션에는 없고 사진 목록에 이름으로 소개했다. 카카오에서 이름이 같은 제주의 가게가 이 한 곳이다."
+  },
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 23,
+   "name_in_post": "소품샵 제주 시점",
+   "place": null,
+   "seen": "slide_02.jpg 쇼핑 목록의 「소품샵 제주 시점」",
+   "reason": "카카오 검색 API 에 같은 가게가 없다(「제주시점」은 다른 가게의 제주시 지점만 나옴). 디스코드로 묻는다."
+  },
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 24,
+   "name_in_post": "냠이와 잡화점",
+   "place": {
+    "kakao_place_id": "1565652508",
+    "name": "냠이와잡화점",
+    "address": "제주특별자치도 서귀포시 안덕면 사계리 2818",
+    "road_address": "제주특별자치도 서귀포시 안덕면 산방로 382",
+    "latitude": 33.2315385154327,
+    "longitude": 126.296143200403,
+    "category": "가정,생활 > 생활용품점 > 인테리어장식판매",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "seen": "slide_02.jpg 쇼핑 목록의 「냠이와 잡화점」",
+   "reason": "캡션에는 없고 사진 목록에 이름으로 소개했다. 카카오에서 이름이 같은 제주의 가게가 이 한 곳이다. 임시 휴업 안내가 있어 영업시간은 비운다."
+  },
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 25,
+   "name_in_post": "앤더스제주",
+   "place": {
+    "kakao_place_id": "771975662",
+    "name": "앤더스제주",
+    "address": "제주특별자치도 서귀포시 대정읍 무릉리 2805-3",
+    "road_address": "제주특별자치도 서귀포시 대정읍 서삼중로 100",
+    "latitude": 33.27135343535992,
+    "longitude": 126.20204841294158,
+    "category": "가정,생활 > 생활용품점 > 인테리어장식판매",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/771975662",
+     "menus": null
+    }
+   },
+   "seen": "slide_02.jpg 쇼핑 목록의 「앤더스제주」",
+   "reason": "캡션에는 없고 사진 목록에 이름으로 소개했다. 카카오에서 이름이 같은 제주의 가게가 이 한 곳이다. 계정 태그 andus_jeju 도 있다."
+  },
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 26,
+   "name_in_post": "종달블랑",
+   "place": {
+    "kakao_place_id": "1635554116",
+    "name": "종달블랑",
+    "address": "제주특별자치도 제주시 구좌읍 종달리 799",
+    "road_address": "제주특별자치도 제주시 구좌읍 종달논길 60",
+    "latitude": 33.4918501824154,
+    "longitude": 126.899267490103,
+    "category": "가정,생활 > 식품판매 > 주류판매",
+    "telephone": "010-4272-0988",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "13:00",
+        "closesAt": "19:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "19:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "와인",
+      "price": 22000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1635554116",
+     "menus": "https://place.map.kakao.com/1635554116"
+    }
+   },
+   "seen": "slide_02.jpg 쇼핑 목록의 「종달블랑」",
+   "reason": "캡션에는 없고 사진 목록에 이름으로 소개했다. 카카오에서 이름이 같은 제주의 가게가 이 한 곳이다. 계정 태그 jongdal_blanc 도 있다."
+  },
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 27,
+   "name_in_post": "사계정거장",
+   "place": {
+    "kakao_place_id": "686299746",
+    "name": "제주소품샵 사계정거장",
+    "address": "제주특별자치도 서귀포시 안덕면 사계리 2029-9",
+    "road_address": "제주특별자치도 서귀포시 안덕면 사계남로 202",
+    "latitude": 33.231150571294556,
+    "longitude": 126.30863939520442,
+    "category": "가정,생활 > 생활용품점 > 인테리어장식판매",
+    "telephone": "010-3386-3657",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/686299746",
+     "menus": null
+    }
+   },
+   "seen": "slide_02.jpg 쇼핑 목록의 「사계정거장」",
+   "reason": "캡션에는 없고 사진 목록에 이름으로 소개했다. 카카오에서 이름이 같은 제주의 가게가 이 한 곳이다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "list_total": 30,
+   "list": [
+    {
+     "position": 1,
+     "name": "시로",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "틀린 연결을 빼고 디스코드로 묻는 칸"
+    },
+    {
+     "position": 2,
+     "name": "남쪽제비",
+     "link_id": 67723,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "한라빈티지",
+     "link_id": 67724,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "벤더마켓",
+     "link_id": 67725,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "빈티지어게인",
+     "link_id": 67726,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "소모소",
+     "link_id": 67727,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "금티지 2호점",
+     "link_id": 67728,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "아크테릭스 신세계프리미엄아울렛 제주점",
+     "link_id": 67729,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "컴포트플로우",
+     "link_id": null,
+     "add_kakao_id": "2087602173",
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "쉘터",
+     "link_id": null,
+     "add_kakao_id": "480342691",
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "서프아트",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "카카오에 같은 이름은 없고 이름이 비슷한 리프 바이 서프아트(중문동, 수상용품)뿐이라 디스코드로 묻는다."
+    },
+    {
+     "position": 12,
+     "name": "오월에제주",
+     "link_id": 67730,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "아오이에오",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "틀린 연결을 빼고 디스코드로 묻는 칸"
+    },
+    {
+     "position": 14,
+     "name": "달리센트",
+     "link_id": 67732,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "우도아카이브",
+     "link_id": 67733,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "그런마인드",
+     "link_id": 67734,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "여름문구사",
+     "link_id": 67735,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "주주스튜디오 제주",
+     "link_id": 67736,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "오도소품샵",
+     "link_id": 67737,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "제주규리",
+     "link_id": null,
+     "add_kakao_id": "1546919013",
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "산잔수잔",
+     "link_id": null,
+     "add_kakao_id": "1535360644",
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "기억해 제주",
+     "link_id": null,
+     "add_kakao_id": "1535759932",
+     "note": null
+    },
+    {
+     "position": 23,
+     "name": "소품샵 제주 시점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "카카오 검색 API 에 같은 가게가 없다(「제주시점」은 다른 가게의 제주시 지점만 나옴). 디스코드로 묻는다."
+    },
+    {
+     "position": 24,
+     "name": "냠이와 잡화점",
+     "link_id": null,
+     "add_kakao_id": "1565652508",
+     "note": null
+    },
+    {
+     "position": 25,
+     "name": "앤더스제주",
+     "link_id": null,
+     "add_kakao_id": "771975662",
+     "note": null
+    },
+    {
+     "position": 26,
+     "name": "종달블랑",
+     "link_id": null,
+     "add_kakao_id": "1635554116",
+     "note": null
+    },
+    {
+     "position": 27,
+     "name": "사계정거장",
+     "link_id": null,
+     "add_kakao_id": "686299746",
+     "note": null
+    },
+    {
+     "position": 28,
+     "name": "선물가게바나나 중문점",
+     "link_id": 67738,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 29,
+     "name": "선물고팡 제주소품샵 공항점",
+     "link_id": 67739,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 30,
+     "name": "선물U",
+     "link_id": 67740,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DUkCf1Dia0E",
+   "media_id": 25859,
+   "list_total": 9,
+   "list": [
+    {
+     "position": 1,
+     "name": "잇인올투고",
+     "link_id": null,
+     "add_kakao_id": "1397561611",
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "넷넷",
+     "link_id": 67713,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "223",
+     "link_id": 67714,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "언덕과 물결",
+     "link_id": 67715,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "코이",
+     "link_id": 67716,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "테넌츠커피바",
+     "link_id": 67717,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "트와엣모아",
+     "link_id": 67718,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "무화",
+     "link_id": 67719,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "누하우스",
+     "link_id": 67720,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}
