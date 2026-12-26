@@ -236,7 +236,7 @@ def build_fill(args):
         author = text_or_none((reel.get("author_username") or "").strip().lower(), 100)
         meta[media_id] = (app_caption(author, reel.get("description")), author)
         listing.append((reel["shortcode"], media_id, names))
-    commit = seed_commit(args.zone)
+    commit = getattr(args, "commit", None) or seed_commit(args.zone)   # 서버(server/gate.py)에는 git 저장소가 없어 커밋을 받아 쓴다
     label = args.round or (listing[0][0] + (f"-and-{len(listing) - 1}" if len(listing) > 1 else ""))
     note = args.note or (f"{dt.date.today().isoformat()} 데이터 클렌징 batch: "
                          + (f"회차 {args.round}, " if args.round else "")

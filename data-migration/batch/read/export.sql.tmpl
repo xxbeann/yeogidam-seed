@@ -88,4 +88,9 @@ WHERE p.id > {{PLACE_FROM}} AND p.map_provider = 'KAKAO' AND (p.opening_hours IS
   AND EXISTS (SELECT 1 FROM media_places mp JOIN shared_media sm ON sm.media_id = mp.media_id AND sm.deleted_at IS NULL AND sm.extraction_status = 'SUCCEEDED'
     WHERE mp.place_id = p.id)
 ORDER BY p.id;
+-- posts answered on Discord (ask_discord.py take): current status and links, whatever the audit range is
+SELECT JSON_OBJECT('kind', 'answer', 'mediaId', m.id, 'shortcode', m.media_shortcode, 'status', m.extraction_status,
+  'links', (SELECT JSON_ARRAYAGG(JSON_OBJECT('linkId', mp.id, 'placeId', p.id, 'key', CONCAT(p.map_provider, ':', p.external_place_id), 'name', p.name))
+    FROM media_places mp JOIN places p ON p.id = mp.place_id WHERE mp.media_id = m.id))
+FROM media m WHERE m.media_shortcode IN ({{ANSWER_CODES}}) ORDER BY m.id;
 COMMIT;

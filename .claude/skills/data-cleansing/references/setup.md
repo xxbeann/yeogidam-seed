@@ -25,6 +25,10 @@
 - 노션 「Data Cleansing」과 「SQL 런북」 페이지를 고칠 권한(팀 워크스페이스 편집)이 있어야 한다.
 - 로그인으로만 열리는 인스타 게시물을 읽으려면 Chrome 에 인스타가 로그인되어 있어야 한다(작업자 계정, 읽기만).
 
+## 클라우드에서 돌릴 때(아직 쓰지 않음)
+
+노트북 없이 돌리는 길은 `data-migration/server/`(서버 문지기)와 `data-migration/batch/cloud_run.py` 다. 정콩과 합의해 운영에 깔기 전에는 쓰지 않는다. 깐 뒤에는 붙여 넣기 대신 `cloud_run.py read`, `check`, `apply` 를 쓰고 나머지 단계(`build_exports.py`, seed 단계, `make_records.py`)는 같다. 장치와 남는 위험, 까는 순서는 `data-migration/server/README.md` 에 있다. `sql/26`, `27`, `72` 나 `make_batch.py`, `make_relink.py`, `make_place_info.py`, `make_round_bundle.py` 를 고치면 서버에서 `install.sh` 를 다시 돌려야 한다.
+
 ## 키 파일(커밋하지 않음)
 
 | 파일 | 이름 | 쓰는 곳 | 받는 곳 |
@@ -33,6 +37,7 @@
 | `seed/.env.local` | `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`(옛 키면 `NAVER_API_LEGACY=1`) | 네이버 지역과 블로그 검색 | 정콩께 따로 받는다 |
 | `data-migration/local.env` | `YEOGIDAM_SSH_TARGET`, `YEOGIDAM_SSH_KEY`(선택) | 운영 앱 서버 ssh(`batch/remote.py`), 없으면 Session Manager 를 쓴다 | 정콩께 따로 받는다 |
 | `data-migration/local.env` | `GOOGLE_PLACES_API_KEY` | 해외 장소와 국내 보조 검색 Google 장소 값(`fetch_google_places.py`), Google 텍스트 검색(`seed/scripts/reco_google.py`, 2026-12-31 까지 쓰지 않음) | 정콩께 따로 받는다 |
+| `data-migration/local.env` | `DISCORD_BOT_TOKEN`, `DISCORD_CHANNEL_ID`, `DISCORD_ANSWERERS` | 애매한 장소를 디스코드로 묻고 답 읽기(`batch/ask_discord.py`). 봇에는 그 채널의 채널 보기, 메시지 보내기, 메시지 기록 보기 권한만 주고, 개발자 화면에서 Message Content Intent 를 켠다 | 봇을 만든 사람에게 따로 받는다 |
 
 키는 채팅, 저장소, 노션에 붙여 넣지 않고 파일에 직접 적는다. 확인은 `grep -c '^KAKAO_REST_API_KEY=' seed/.env.local` 처럼 이름만 센다.
 

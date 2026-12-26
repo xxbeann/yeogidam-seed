@@ -56,6 +56,8 @@ class Round:
         self.failed_dir = os.path.join(WORK, f"failed_{self.tag}")
         self.audit_dir = os.path.join(WORK, f"link_audit_{self.tag}")
         self.pd_dir = os.path.join(WORK, f"place_details_{self.tag}")
+        self.answers = os.path.join(WORK, f"answers_{self.tag}", "answers.json")            # ask_discord.py take
+        self.answers_now = os.path.join(WORK, f"answers_{self.tag}", "current.json")        # build_exports.py
 
     def kst_label(self):
         return f"{self.date.month}/{self.date.day}"

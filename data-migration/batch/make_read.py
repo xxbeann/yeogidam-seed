@@ -24,11 +24,13 @@ import hashlib
 import io
 import json
 import os
+import re
 import subprocess
 import tarfile
 
 import roundlib as rl
 
+CODE = re.compile(r"^[A-Za-z0-9_-]{5,20}$")
 TEMPLATES = ("counts.sql", "export.sql", "run.sh", "show.sh")
 
 
@@ -59,6 +61,15 @@ def build(rnd, values):
     return files, gzip.compress(buf.getvalue(), compresslevel=9, mtime=0)
 
 
+def answer_codes(rnd):
+    """디스코드 답을 넣을 게시물(ask_discord.py take). 옛 게시물이라 감사 기준 밖이어도 지금 연결을 함께 읽는다."""
+    answers = rl.load_json(rnd.answers, default={"none": True})
+    codes = sorted({x["shortcode"] for key in ("items", "adds", "failed") for x in answers.get(key, [])})
+    if any(not CODE.match(c) for c in codes):
+        raise SystemExit(f"shortcode 가 이상합니다: {codes}")
+    return codes
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--round", required=True, help="회차 이름(2026-11-23, 같은 날 두 번째는 2026-11-23-2)")
@@ -71,7 +82,9 @@ def main():
     args = p.parse_args()
     rnd = rl.Round(args.round)
     state = rl.load_state()
+    codes = answer_codes(rnd)
     values = {
+        "ANSWER_CODES": ", ".join(f"'{c}'" for c in codes) or "''",
         "CHECKED_UNTIL": args.checked_until or rl.checked_until(),
         "AUDIT_FROM": args.audit_from if args.audit_from is not None else rl.audit_from(),
         "PLACE_FROM": args.place_from if args.place_from is not None else state["nextPlaceFrom"],
@@ -101,7 +114,8 @@ def main():
     if args.copy:
         subprocess.run(["pbcopy"], input=paste.encode("ascii"), check=True)
     print(f"읽기 묶음 {name}: 실패 기준 시각 {values['CHECKED_UNTIL']} UTC, 연결 감사 id {values['AUDIT_FROM']} 뒤, "
-          f"장소 id {values['PLACE_FROM']} 뒤, 제보 id {values['REPORT_FROM']} 뒤")
+          f"장소 id {values['PLACE_FROM']} 뒤, 제보 id {values['REPORT_FROM']} 뒤"
+          + (f", 디스코드 답을 넣을 게시물 {len(codes)}개" if codes else ""))
     print(f"tgz sha256 {sha[:16]}, 붙여 넣을 글자 {len(paste)}자 {paste.count(chr(10))}줄" + (", 클립보드에 넣음" if args.copy else ""))
     print(f"파일: {os.path.join(rnd.read_dir, 'paste.txt')}")
 

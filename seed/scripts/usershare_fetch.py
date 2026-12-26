@@ -4,7 +4,9 @@
 쓰는 것: zones/_usershare/data/posts/usershare.json(피드 번들과 같은 꼴, 서명 URL 이 들어 있어 git 제외)과
          zones/_usershare/media/<code>/ 의 이미지(사진 0.jpg, 캐러셀 slide_NN.jpg, 영상 cover.jpg).
 요청 사이를 1.5초 쉬고, 403 이나 429 가 세 번 이어지면 받은 것을 저장한 뒤 종료 코드 2 로 멈춘다(2026-12-26). 시간을 두고 화면에 찍힌 남은 게시물만 이어 받는다.
-사용 (seed/ 에서): python3 scripts/usershare_fetch.py [--only CODE ...] [--no-media]
+사용 (seed/ 에서): python3 scripts/usershare_fetch.py [--only CODE ...] [--no-media] [--retry-wait 초]
+--retry-wait(또는 USERSHARE_RETRY_WAIT)를 주면 막히거나 영상 주소가 빠진 게시물만 그만큼 쉬고 두 번까지 다시 받는다. 사람이 이어 받을 수 없는 클라우드 회차에서 240 으로 쓰고, 기본은 0(다시 받지 않음)이다.
+끝까지 안 된 게시물은 data/posts/fetch_problems.json 에 적는다(kind: hidden 로그인해야 보이거나 지워짐, blocked 인스타가 막아 하나도 못 읽음, partial 일부만 읽음, no_video 영상 주소만 없음).
 """
 import argparse, json, os, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request
 
@@ -13,13 +15,14 @@ OUT = ROOT / "data" / "posts" / "usershare.json"
 MEDIA = ROOT / "media"
 UA = "Mozilla/5.0"
 HEADERS = {"User-Agent": UA, "Accept-Language": "ko,en;q=0.9"}
+IG = os.environ.get("USERSHARE_IG", "https://www.instagram.com")   # 시험에서만 바꾼다
 DOC_ID = "27130156389949648"   # PolarisLoggedOutDesktopWWWPostRootContentQuery(앱과 같은 값)
-ap = argparse.ArgumentParser(); ap.add_argument("--only", nargs="*"); ap.add_argument("--no-media", action="store_true"); a = ap.parse_args()
+ap = argparse.ArgumentParser(); ap.add_argument("--only", nargs="*"); ap.add_argument("--no-media", action="store_true"); ap.add_argument("--retry-wait", type=int, default=int(os.environ.get("USERSHARE_RETRY_WAIT") or 0)); a = ap.parse_args()
 
 GAP = 1.5     # 인스타 요청 사이 쉬는 시간(초). data-cleansing 스킬 rules.md 「외부 서비스」
 LIMIT = 3     # 403 이나 429 가 이만큼 이어지면 멈춘다
 class Blocked(BaseException): pass   # 게시물마다 오류를 넘기는 except Exception 에 걸리지 않게 BaseException 으로 둔다
-_streak = 0; short = set(); now = None   # short: 막혀서 덜 받은 게시물
+_streak = 0; short = set(); shown = set(); walled = set(); now = None   # short: 막혀서 덜 받은 게시물, shown: embed 화면은 열린 게시물(그런데도 게시물이 없으면 숨겨졌거나 지워진 것), walled: 로그인 화면으로 돌려진 게시물
 def blocked(e):   # 막힌 응답이면 센다
     global _streak
     if getattr(e, "code", None) not in (403, 429): return
@@ -29,7 +32,9 @@ def http(url, data=None, headers=None):
     global _streak
     req = urllib.request.Request(url, data=data, headers={**HEADERS, **(headers or {})})
     try:
-        with urllib.request.urlopen(req, timeout=30) as r: body = r.read().decode("utf-8", "replace")
+        with urllib.request.urlopen(req, timeout=30) as r:
+            if "/accounts/login" in r.geturl(): walled.add(now)   # 화면의 토큰으로 GraphQL 은 될 수 있어 그대로 이어 간다
+            body = r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e: blocked(e); raise
     _streak = 0; return body
 def jload(s):
@@ -117,11 +122,12 @@ def fetch(code):
     got, src = None, []
     for path in ("embed/captioned/", "embed/"):
         try:
-            p = post_in_html(http(f"https://www.instagram.com/p/{code}/{path}"), code); time.sleep(GAP)
+            p = post_in_html(http(f"{IG}/p/{code}/{path}"), code); time.sleep(GAP)
+            if code not in walled: shown.add(code)
         except Exception: p = None; time.sleep(GAP)
         if p: got = normalize(p, code); src.append("embed"); break
     try:
-        html = http(f"https://www.instagram.com/p/{code}/"); time.sleep(GAP)
+        html = http(f"{IG}/p/{code}/"); time.sleep(GAP)
     except Exception: html = ""; time.sleep(GAP)
     p = post_in_html(html, code) if html else None
     if p: got = merge(got, normalize(p, code)); src.append("page")
@@ -131,7 +137,7 @@ def fetch(code):
             form = urllib.parse.urlencode({"lsd": tok.group(1), "fb_api_caller_class": "RelayModern", "fb_api_req_friendly_name": "PolarisLoggedOutDesktopWWWPostRootContentQuery",
                                            "server_timestamps": "true", "variables": json.dumps({"media_id": media_id(code)}), "doc_id": DOC_ID}).encode()
             try:
-                body = http("https://www.instagram.com/api/graphql", data=form, headers={"X-FB-LSD": tok.group(1), "X-IG-App-ID": "936619743392459",
+                body = http(f"{IG}/api/graphql", data=form, headers={"X-FB-LSD": tok.group(1), "X-IG-App-ID": "936619743392459",
                             "Referer": f"https://www.instagram.com/p/{code}/", "Content-Type": "application/x-www-form-urlencoded"}); time.sleep(GAP)
                 p = find_post(jload(body), code)
             except Exception: p = None; time.sleep(GAP)
@@ -149,23 +155,38 @@ targets = [l.split("\t")[0] for l in (ROOT / "targets.tsv").read_text().splitlin
 if a.only: targets = [c for c in targets if c in set(a.only)]
 OUT.parent.mkdir(parents=True, exist_ok=True)
 have = {p["code"]: p for p in json.load(open(OUT))} if OUT.exists() else {}
-miss, stop = [], None
-for i, code in enumerate(targets, 1):
-    now = code; short.discard(code)
-    try: p = have.get(code) if have.get(code, {}).get("caption") is not None and not a.only else fetch(code)
-    except Blocked as e: stop = (e.args[0], targets[i - 1:]); break
-    if p: have[code] = p
-    else: miss.append(code)
-    if p and not a.no_media:
-        d = MEDIA / code; d.mkdir(parents=True, exist_ok=True)
-        try:
-            if p["media_type"] == 8:
-                for k, s in enumerate(p.get("carousel") or []): download(s.get("image_url"), d / f"slide_{k:02d}.jpg")
-            elif p["media_type"] == 2: download(p.get("image_url"), d / "cover.jpg")
-            else: download(p.get("image_url"), d / "0.jpg")
-        except Exception as e: print("MEDIA ERR", code, e, flush=True)
-    if i % 10 == 0:
-        json.dump(list(have.values()), open(OUT, "w"), ensure_ascii=False); print(f"[{i}/{len(targets)}] 받음 {len(have)} 못 받음 {len(miss)}", flush=True)
+def problem(code):   # 덜 받은 까닭. 다 받았으면 None
+    p = have.get(code)
+    if p and p["media_type"] == 2 and not p.get("video_url"): return "no_video"
+    if p: return "partial" if code in short or code in left else None
+    return "hidden" if code in shown and code not in short and code not in left else "blocked"
+todo = targets
+for n in range(3 if a.retry_wait else 1):
+    if n: print(f"{len(todo)}개를 {a.retry_wait}초 뒤 다시 받음({n}번째): " + " ".join(todo), flush=True); time.sleep(a.retry_wait); _streak = 0
+    miss, stop = [], None
+    for i, code in enumerate(todo, 1):
+        now = code; short.discard(code); walled.discard(code)
+        try: p = have.get(code) if have.get(code, {}).get("caption") is not None and not a.only and not n else merge(have.get(code) if n else None, fetch(code))
+        except Blocked as e: stop = (e.args[0], todo[i - 1:]); break
+        if p: have[code] = p
+        else: miss.append(code)
+        if p and not a.no_media:
+            d = MEDIA / code; d.mkdir(parents=True, exist_ok=True)
+            try:
+                if p["media_type"] == 8:
+                    for k, s in enumerate(p.get("carousel") or []): download(s.get("image_url"), d / f"slide_{k:02d}.jpg")
+                elif p["media_type"] == 2: download(p.get("image_url"), d / "cover.jpg")
+                else: download(p.get("image_url"), d / "0.jpg")
+            except Exception as e: print("MEDIA ERR", code, e, flush=True)
+        if i % 10 == 0:
+            json.dump(list(have.values()), open(OUT, "w"), ensure_ascii=False); print(f"[{i}/{len(todo)}] 받음 {len(have)} 못 받음 {len(miss)}", flush=True)
+    left = set(stop[1]) if stop else set()   # 멈춰서 보지 못한 게시물
+    probs = {c: k for c in todo if (k := problem(c))}
+    todo = list(probs)
+    if not todo: break
+PROB = OUT.parent / "fetch_problems.json"
+kept = [x for x in (json.load(open(PROB)) if PROB.exists() else []) if x["code"] not in targets]   # --only 로 이어 받을 때 앞에서 못 읽은 것을 남긴다
+json.dump(kept + [{"code": c, "kind": k} for c, k in probs.items()], open(PROB, "w"), ensure_ascii=False, indent=1)
 json.dump(list(have.values()), open(OUT, "w"), ensure_ascii=False)
 print(f"{'멈춤' if stop else '끝'}: 받음 {len(have)} / 못 받음 {len(miss)} {miss}")
 print("위치 태그", sum(1 for p in have.values() if p.get("location")), "영상 주소", sum(1 for p in have.values() if p.get("video_url") or any((s or {}).get("video_url") for s in p.get("carousel") or [])))

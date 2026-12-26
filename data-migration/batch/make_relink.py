@@ -182,19 +182,9 @@ def list_rows(lists, adds):
     return rows
 
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--file", required=True, help="seed-data가 만든 옳은 장소 파일(JSON, items 목록이나 목록 자체)")
-    parser.add_argument("--fix", required=True, help="mg_fix_backup에 남길 이름(한 번만 쓴다, 예: relink_20261109)")
-    parser.add_argument("--target", default="yeogidam")
-    parser.add_argument("--stage", default="yeogidam_migration")
-    parser.add_argument("--rehearsal", action="store_true", help="로컬 리허설 DB에 돌린다")
-    parser.add_argument("--google", help="fetch_google_places.py가 만든 Places API 값 파일(correct_google 짝이 있을 때)")
-    args = parser.parse_args()
-
-    data = json.load(open(args.file, encoding="utf-8"))
+def build_sql(data, fetched, fix, target="yeogidam", stage="yeogidam_migration"):
+    """seed 결과(data)로 (확인 부분 SQL, 전체 SQL)을 만든다. 노트북과 서버의 넣기 문지기(server/gate.py)가 함께 쓴다."""
     items = data if isinstance(data, list) else pick(data, "items", "pairs", "links", "relinks")
-    fetched = json.load(open(args.google, encoding="utf-8"))["places"] if args.google else {}
     rows = [relink_row(item, fetched) for item in items]
     add_items = [] if isinstance(data, list) else (data.get("adds") or [])
     if not rows and not add_items:
@@ -208,7 +198,7 @@ def main():
     part = sections()
 
     def fill(text):
-        return text.replace("{{TARGET}}", args.target).replace("{{STAGE}}", args.stage)
+        return text.replace("{{TARGET}}", target).replace("{{STAGE}}", stage)
 
     def values(table):
         return ",\n".join("(" + ", ".join(quote(v) for v in row) + ")" for row in table)
@@ -226,18 +216,34 @@ def main():
         if n != 1:
             raise SystemExit("rl_input INSERT 문을 찾지 못했습니다.")
     head = (f"SET NAMES utf8mb4 COLLATE {COLLATION};\n"
-            f"SET @fix = {quote(args.fix)};\n"
+            f"SET @fix = {quote(fix)};\n"
             + head_part.replace("{{ADD_ROWS}}", add_sql).replace("{{LIST_ROWS}}", list_sql))
     sql = head + fill(part["begin"]) + fill(part["apply"]) + fill(part["tail"])
     found = sum(1 for r in rows if r[2] is not None)
     google = sum(1 for r in rows if r[2] == "GOOGLE")
     print(f"연결 바꾸기: 짝 {len(rows)}개(옳은 장소를 찾은 짝 {found}, 그 가운데 Google {google}, 못 찾은 짝 {len(rows) - found}), "
-          f"fix {args.fix}")
+          f"fix {fix}")
     if add_items:
         print(f"새로 붙이기: 칸 {len(adds)}개(장소가 없어 넘긴 칸 {len(add_items) - len(adds)}개), "
               f"게시물 {len({row[0] for row in adds})}개")
     if orders:
         print(f"칸 순서대로 다시 넣기: 게시물 {len({row[0] for row in orders})}개, 칸 {len(orders)}개")
+    return head, sql
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--file", required=True, help="seed-data가 만든 옳은 장소 파일(JSON, items 목록이나 목록 자체)")
+    parser.add_argument("--fix", required=True, help="mg_fix_backup에 남길 이름(한 번만 쓴다, 예: relink_20261109)")
+    parser.add_argument("--target", default="yeogidam")
+    parser.add_argument("--stage", default="yeogidam_migration")
+    parser.add_argument("--rehearsal", action="store_true", help="로컬 리허설 DB에 돌린다")
+    parser.add_argument("--google", help="fetch_google_places.py가 만든 Places API 값 파일(correct_google 짝이 있을 때)")
+    args = parser.parse_args()
+
+    data = json.load(open(args.file, encoding="utf-8"))
+    fetched = json.load(open(args.google, encoding="utf-8"))["places"] if args.google else {}
+    head, sql = build_sql(data, fetched, args.fix, args.target, args.stage)
 
     if args.rehearsal:
         cnf = os.path.join(ROOT, "work", "rehearsal", "client.cnf")

@@ -128,6 +128,8 @@ def main():
         ids = [x for x in (ids or "").split(",") if x]
         if not ids:
             return "공유 없음"  # 공유 행이 모두 없어진 실패 게시물(회원 탈퇴나 게시글 삭제)
+        if ids[0].startswith("m"):
+            return "모름"  # 클라우드 읽기는 서버가 회원 번호를 빼고 준다(server/gate.py)
         return "팀 계정" if ids and all(acc.get(x, {}).get("group") == "team" for x in ids) else "팀 밖 회원"
     failed = [{"mediaId": r["mediaId"], "shortcode": r["shortcode"], "failureReason": r["failureReason"], "sourceType": r["sourceType"],
                "extractionVersion": r["extractionVersion"], "hasThumbnail": bool(r["thumbnailKey"]), "createdAt": r["createdAt"],
@@ -139,6 +141,9 @@ def main():
                           "note": "시각은 모두 UTC다. members는 공유한 회원 수, sharedBy는 회원 구분표(user-report accounts.tsv)로 가른 값이고 회원 번호는 넣지 않았다. 캡션의 @계정은 @…로 가렸다.",
                           "count": len(failed), "media": failed})
 
+    answered = [{k: v for k, v in r.items() if k != "kind"} for r in rows if r["kind"] == "answer"]
+    if answered:
+        rl.dump_private_json(rnd.answers_now, {"snapshotUtc": cp["snapshotUtc"], "media": answered})
     # 캡션이 로그인 문구인 게시물 목록. login_captions.py와 make_meta_fix.py가 읽고, 없으면 두 도구를 돌리지 않는다.
     login = sorted({(r["mediaId"], r["shortcode"], "T" if r["thumbnailKey"] else "N") for r in rows
                     if r["kind"] in ("failed", "media") and LOGIN_CAPTION in (r["caption"] or "")})
@@ -149,7 +154,7 @@ def main():
         os.remove(login_path)
 
     # 숫자 요약(뒤 단계가 읽는다, 개인 정보 없음)
-    ids = [int(x) for x in (vertical(counts, "failed_media_ids") or "").split(",") if x]
+    ids = [int(x) for x in (vertical(counts, "failed_media_ids") or "").split(",") if x and x != "NULL"]   # 실패가 하나도 없으면 NULL 이다
     seed_ids = rl.rds_failed_ids()
     new_failed = sorted(set(ids) - set(seed_ids))
     summary = {

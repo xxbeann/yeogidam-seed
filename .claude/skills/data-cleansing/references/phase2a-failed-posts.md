@@ -24,7 +24,7 @@ seed 의 `usershare_*.py` 는 zone 전체를 다시 만드는 스크립트라, �
    - 판정 파일 이름의 회차 꼬리에는 해를 넣는다. 2027-01-03 회차는 `20270103`, 같은 날 두 번째 회차는 `20270103-2` 다(`resolve` 가 끝에 찍어 준다). 2026-12-26 까지의 파일은 월일만 있고 이름을 바꾸지 않는다. build 는 날짜 순서로 읽어 뒤 회차 판정을 쓰고, 다시 공유된 게시물에는 지난 회차 판정을 쓰지 않는다(`seed/scripts/decision_files.py`).
    - `audit_auto.json` 은 본 세션이 캡션 칸과 하나씩 맞춰 보고 `$Z/data/review_decisions_auto_<회차 꼬리>.json` 에 칸마다 `{"code", "order", "decision": "keep"|"replace"|"none", "kakao_place_id", "name", "reason"}` 을 적는다.
    - `review_batch.json` 은 Opus 에 맡긴다(`AUDIT.example.md` 를 본떠 자료, 칸 표, 할 일, 출력을 적음). 결과는 `$Z/data/review_decisions_<회차 꼬리>.json`. 칸이 몇 개 안 되면 본 세션이 직접 본다. none 칸에는 `none_reason`(`not_on_kakao`, `closed`, `ambiguous_branch`, `moved_unknown`)을 함께 적어야 `failed_posts.py` 가 FAILED_POSTS 를 「카카오에 없음」, 「폐업」, 「지점을 정할 수 없음」으로 나눈다(빠지면 「장소가 없는 글」로 잘못 나뉨, 2026-11-30-2).
-   - 확정 규칙: 이름이 겹치는 후보만 고르고, 캡션 주소와 위치 태그, 동네, 역, 지점명 단서와 맞아야 한다. 같은 이름 지점이 여럿인데 단서가 없으면 가장 가까운 곳을 고르지 않고 none 이다. 검색 API 에 없으면 카카오맵 화면에서 찾고(크롬에서 「검색」 탭에 이름과 도로명을 넣고 「상세보기」 링크 끝의 장소 번호를 읽는다. 방법은 `seed/zones/_reco/SCREEN.md`. `kakaomap_web.py search` 는 2026-12-25 부터 막혔고 `detail` 은 되지만, 403 이나 429 가 나오면 멈추고 시간을 나눈다), 네이버 공식 검색(`naver_search.py local`, `blog`)은 지점 주소와 이전, 폐업을 확인하는 데 쓴다. 폐업한 가게는 고르지 않는다.
+   - 확정 규칙: 이름이 겹치는 후보만 고르고, 캡션 주소와 위치 태그, 동네, 역, 지점명 단서와 맞아야 한다. 같은 이름 지점이 여럿인데 단서가 없으면 가장 가까운 곳을 고르지 않고 none 이다. 검색 API 에 없으면 카카오맵 화면에서 찾고(크롬에서 「검색」 탭에 이름과 도로명을 넣고 「상세보기」 링크 끝의 장소 번호를 읽는다. 방법은 `seed/zones/_reco/SCREEN.md`. `kakaomap_web.py search` 는 2026-12-25 부터 막혔고 `detail` 은 되지만, 403 이나 429 가 나오면 멈추고 시간을 나눈다), 네이버 공식 검색(`naver_search.py local`, `blog`)은 지점 주소와 이전, 폐업을 확인하는 데 쓴다. 폐업한 가게는 고르지 않는다. 크롬이 없는 클라우드 회차에서는 검색 API 로 찾은 데까지만 하고, 남은 칸은 디스코드로 묻는다(아래 「애매한 칸을 디스코드에 물을 때」).
    - 해외 장소는 구글 지도에서 찾아 `$Z/data/google_decisions_<회차 꼬리>.json` 에 적는다(`decisions.md` 「해외 장소」).
    - 카카오 검색 API 와 카카오맵 화면에 모두 없는 국내 장소는 앱처럼 Google 에서 한 번 더 찾는다. 크롬으로 구글 지도를 열어 「가게 이름 주소나 동네」로 찾고(텍스트 검색 API 는 2026-12-31 까지 쓰지 않는다, `rules.md`), `decisions.md` 「공통」의 조건(주소가 같거나, 주소가 없으면 이름과 동네와 업종이 모두 맞음)에 맞을 때만 같은 파일에 `country_code` KR 로 적는다. 못 찾으면 비워 둔다.
    - 판정 파일의 게시물마다 `{"code", "media_id", "round", "decision": "attach"|"none", "reason", "places": [{"order", "google_place_id", "name", "local_name", "country_code", "address", "latitude", "longitude", "category", "source", "note"}], "dropped": [{"order", "name_in_post", "reason"}]}` 를 적는다. `order` 는 파싱과 같은 칸 번호(0부터)다. Google 로 붙인 칸은 카카오 판정 파일에 none(`not_on_kakao`)으로 둔다. 카카오로 확정한 칸과 섞인 글은 build 가 두 목록과 `place_order` 를 칸 순서대로 적고, 한 칸에 둘이 함께 붙어 있으면 멈춘다.
@@ -32,6 +32,23 @@ seed 의 `usershare_*.py` 는 zone 전체를 다시 만드는 스크립트라, �
 9. **build**: `python3 .claude/skills/data-cleansing/scripts/rds_round.py build --round <회차>`. 이번 회차 결과를 `$Z/seed_data.json`, `excluded.json` 에 이어 붙인다. 찍힌 성공, 제외 수가 판단과 같은지 보고, `git diff $Z/seed_data.json` 이 이번 회차 줄만 더한 것인지 본다. 「새 카카오 장소」는 zone seed_data 에 처음 들어간 장소 수이고, 운영에 새로 들어갈 장소 수는 4단계 영향 조회(운영에 이미 있는 장소)를 보고서야 안다.
 10. **실패 목록과 기준 시각**: `python3 .claude/skills/data-cleansing/scripts/rds_round.py failed --round <회차> --operator <작업자>`. 실패로 남긴 게시물을 `seed/zones/_review/rds_failed.tsv` 맨 위에 media_id 내림차순으로 더하고, 전에 실패로 두었다가 이번에 찾은 게시물의 줄은 지우고, `failed_posts_checked.json` 의 `checked_until` 을 1단계 후보 값(읽기 때 운영의 마지막 공유 시각)으로 옮기고, `FAILED_POSTS.md` 를 다시 만든다. 찍힌 실패 수가 「운영 실패 수 − 찾은 게시물 수」와 같아야 하고, 「아직 보지 않음」은 0 이어야 한다. 연결 감사로 장소가 하나도 남지 않는 게시물이 있으면 이어서 `phase2b-link-audit.md` 8번대로 더한다.
 11. **표지**: 운영에 표지가 없던 게시물을 찾았으면 `$Z/media/<code>/` 의 첫 화면(cover.jpg, 캐러셀 slide_00.jpg)이 있는지 본다. 3단계 `make_cover_fix.py` 가 이 파일을 쓴다(git 에 넣지 않는 파일이라 같은 노트북에서 3단계를 한다). 넣은 뒤 확인이 맞기 전에는 `media/` 를 지우지 않는다.
+
+## 인스타가 막거나 로그인해야 보이는 게시물
+
+- 받기 스크립트는 403 이나 429 가 이어지면 멈춘다. 노트북 회차는 시간을 두고 찍힌 `--only` 줄로 이어 받는다. 사람이 이어 받을 수 없는 클라우드 회차는 `USERSHARE_RETRY_WAIT=240 bash $W/rdsfailed/fetch.sh` 로 돌려, 4분 쉬고 안 된 것만 두 번까지 다시 받는다. 끝까지 안 된 것은 `$Z/data/posts/fetch_problems.json` 에 남는다(`hidden`, `blocked`, `partial`, `no_video`).
+- 로그인한 크롬이 없는 회차(클라우드)는 `cd data-migration && python3 batch/ask_discord.py unread --round <회차>` 로 `hidden` 과 `blocked` 게시물의 가게 이름을 묻는 질문을 만든다. 게시물은 실패로 둔다.
+- 답으로 가게 이름이 오면(`ask_discord.py list` 의 「다시 물을 것」) 그 이름과 지역으로 6, 7번처럼 후보를 찾고, 가게마다 `failed` 질문 하나씩(`order` 는 적힌 순서)을 만들어 `ask_discord.py reask --id Q0001 --file 질문.json` 으로 번호를 다시 묻는다. 이름만 보고 바로 넣지 않는다.
+
+## 애매한 칸을 디스코드에 물을 때
+
+- 무엇을 묻는지는 `decisions.md` 「공통」의 `ask_user.tsv` 기준과 같다. 질문의 `recommend` 에 권하는 선택지 번호를 적으면 글에 함께 보인다. `add` 가 `ask_user.tsv` 에 줄을 더하고, 넣은 뒤 `done` 이 답을 적으므로 두 목록을 따로 맞추지 않는다. 작업자에게 바로 물을 수 있는 회차는 디스코드를 쓰지 않는다.
+- 질문은 회차 끝에 `ask_discord.py send` 한 번으로 모아 올린다. 알림이 가는 글은 이것 하나이고, 새 질문이 없으면 아무것도 올리지 않는다. 답을 재촉하거나 반영했다고 따로 알리지 않는다(2026-12-24 사용자 요청).
+
+- 분명한 칸이 하나라도 있으면 그 칸은 이번 회차에 붙이고, 애매한 칸(`none_reason: ambiguous_branch`)은 `slot` 질문으로 묻는다. `slots` 에는 이번에 붙이는 칸의 번호와 `KAKAO:<카카오 ID>` 를 적는다. 답이 오면 `make_relink.py` 가 칸 순서대로 붙인다.
+- 붙일 칸이 하나도 없으면 `failed` 질문으로 묻고 게시물은 실패로 둔다. 답이 오면 다음 회차 `make_batch.py` 가 채운다.
+- 카카오 검색 API 에 없는 가게: 노트북 회차는 7번처럼 크롬의 카카오맵 화면과 구글 지도에서 찾고, 묻지 않는다. 크롬이 없는 클라우드 회차는 브라우저 자동 조작으로 대신하지 않는다. 지점명을 뗀 이름, 한글로 읽은 이름, 전화번호, 캡션 주소 주변까지 검색 API 로 찾고(네이버는 쓰지 않는다), 그래도 없고 게시물이 소개한 가게가 분명하면 질문에 `"search": "가게 이름 지역"` 을 넣어 묻는다(후보가 없으면 `options` 는 `skip` 하나). 답으로 카카오맵 가게 주소가 오면 상세가 자동으로 채워진다.
+- 주소로 받은 가게는 `take` 뒤 캡션의 이름, 주소와 맞는지 본다. 지역이 다르면 넣지 말고 `drop` 으로 빼고 다시 묻는다.
+- 답을 넣는 순서는 `phase2b-link-audit.md` 6번과 같다.
 
 ## 지난 회차 줄을 지키는 법
 

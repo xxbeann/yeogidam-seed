@@ -53,6 +53,22 @@ def load_rows(path, limit):
     return rows[:limit] if limit else rows
 
 
+def build_sql(rows, commit, note, target="yeogidam", stage="yeogidam_migration"):
+    """(확인 부분 SQL, 전체 SQL)을 만든다. 노트북과 서버의 넣기 문지기(server/gate.py)가 함께 쓴다."""
+    part = sections()
+
+    def fill(text):
+        return text.replace("{{TARGET}}", target).replace("{{STAGE}}", stage)
+
+    values = ",\n".join("(" + ", ".join(quote(v) for v in row) + ")" for row in rows)
+    head = (f"SET NAMES utf8mb4 COLLATE {COLLATION};\n"
+            f"SET @seed_commit = {quote(commit)};\n"
+            f"SET @note = {quote(note)};\n"
+            + fill(part["head"]).replace("{{INFO_ROWS}}", values))
+    sql = head + fill(part["begin"]) + fill(part["apply"]) + fill(part["tail"])
+    return head, sql
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--file", default=DEFAULT_FILE, help="seed-data가 만든 장소 영업시간과 메뉴 파일")
@@ -73,17 +89,7 @@ def main():
     rel = os.path.relpath(args.file, os.path.dirname(ROOT))
     note = args.note or (f"{dt.date.today().isoformat()} 영업시간과 메뉴 채우기: {rel}, seed {commit or '없음'}, "
                          f"장소 {len(rows)}곳(영업시간 {hours_n}, 메뉴 {menus_n}), 비어 있는 컬럼만, sql/27_fill_place_info.sql")
-    part = sections()
-
-    def fill(text):
-        return text.replace("{{TARGET}}", args.target).replace("{{STAGE}}", args.stage)
-
-    values = ",\n".join("(" + ", ".join(quote(v) for v in row) + ")" for row in rows)
-    head = (f"SET NAMES utf8mb4 COLLATE {COLLATION};\n"
-            f"SET @seed_commit = {quote(commit)};\n"
-            f"SET @note = {quote(note)};\n"
-            + fill(part["head"]).replace("{{INFO_ROWS}}", values))
-    sql = head + fill(part["begin"]) + fill(part["apply"]) + fill(part["tail"])
+    head, sql = build_sql(rows, commit, note, args.target, args.stage)
     print(f"영업시간과 메뉴 batch: 장소 {len(rows)}곳(영업시간 {hours_n}, 메뉴 {menus_n}), seed {commit or '없음'}")
 
     if args.rehearsal:
