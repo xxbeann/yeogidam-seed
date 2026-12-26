@@ -1,0 +1,757 @@
+{
+ "version": 1,
+ "last_message_id": "1586395090035937391",
+ "questions": [
+  {
+   "id": "Q0001",
+   "status": "open",
+   "round": "2026-12-26-4",
+   "created_at": "2026-12-26T23:47:36+09:00",
+   "kind": "slot",
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "slots": [
+    {
+     "position": 2,
+     "key": "KAKAO:1664012609"
+    },
+    {
+     "position": 3,
+     "key": "KAKAO:660636288"
+    },
+    {
+     "position": 4,
+     "key": "KAKAO:2041631611"
+    },
+    {
+     "position": 5,
+     "key": "KAKAO:1849204006"
+    },
+    {
+     "position": 6,
+     "key": "KAKAO:818264929"
+    },
+    {
+     "position": 7,
+     "key": "KAKAO:1651918646"
+    },
+    {
+     "position": 8,
+     "key": "KAKAO:1400648891"
+    },
+    {
+     "position": 9,
+     "key": "KAKAO:2087602173"
+    },
+    {
+     "position": 10,
+     "key": "KAKAO:480342691"
+    },
+    {
+     "position": 12,
+     "key": "KAKAO:447599254"
+    },
+    {
+     "position": 14,
+     "key": "KAKAO:1754063188"
+    },
+    {
+     "position": 15,
+     "key": "KAKAO:224027068"
+    },
+    {
+     "position": 16,
+     "key": "KAKAO:2053020147"
+    },
+    {
+     "position": 17,
+     "key": "KAKAO:27068214"
+    },
+    {
+     "position": 18,
+     "key": "KAKAO:89248046"
+    },
+    {
+     "position": 19,
+     "key": "KAKAO:221000481"
+    },
+    {
+     "position": 20,
+     "key": "KAKAO:1546919013"
+    },
+    {
+     "position": 21,
+     "key": "KAKAO:1535360644"
+    },
+    {
+     "position": 22,
+     "key": "KAKAO:1535759932"
+    },
+    {
+     "position": 24,
+     "key": "KAKAO:1565652508"
+    },
+    {
+     "position": 25,
+     "key": "KAKAO:771975662"
+    },
+    {
+     "position": 26,
+     "key": "KAKAO:1635554116"
+    },
+    {
+     "position": 27,
+     "key": "KAKAO:686299746"
+    },
+    {
+     "position": 28,
+     "key": "KAKAO:2095612103"
+    },
+    {
+     "position": 29,
+     "key": "KAKAO:2058181539"
+    },
+    {
+     "position": 30,
+     "key": "KAKAO:2057589810"
+    }
+   ],
+   "order": 1,
+   "title": "시로",
+   "where": "4번째 사진",
+   "reason": "글은 「서귀포에 1,2호점이 있는 중고명품 빈티지샵」이라고 적었습니다. 붙어 있던 울산 카페 시로는 뺐습니다. 카카오에는 서귀포의 시로편집샵 본점만 있는 것으로 보아 같은 가게 같지만, 글이 태그한 계정은 2호점(shiro2)입니다. 연결할까요?",
+   "recommend": 1,
+   "search": "시로편집샵 서귀포",
+   "options": [
+    {
+     "action": "add",
+     "place": {
+      "kakao_place_id": "1495178980",
+      "name": "시로편집샵 본점",
+      "address": "제주특별자치도 서귀포시 신효동 841",
+      "road_address": "제주특별자치도 서귀포시 효돈로 142",
+      "latitude": 33.263773114616,
+      "longitude": 126.614022859282,
+      "category": "가정,생활 > 패션 > 패션잡화점",
+      "telephone": "0507-1439-8521",
+      "opening_hours": null,
+      "menus": null,
+      "evidence": {
+       "opening_hours": null,
+       "menus": null
+      }
+     }
+    },
+    {
+     "action": "skip"
+    }
+   ],
+   "message_id": "1586395090035937391",
+   "old_message_ids": [],
+   "answer": null,
+   "hints": [],
+   "sent_at": "2026-12-26T23:47:43+09:00"
+  },
+  {
+   "id": "Q0002",
+   "status": "open",
+   "round": "2026-12-26-4",
+   "created_at": "2026-12-26T23:47:36+09:00",
+   "kind": "slot",
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "slots": [
+    {
+     "position": 2,
+     "key": "KAKAO:1664012609"
+    },
+    {
+     "position": 3,
+     "key": "KAKAO:660636288"
+    },
+    {
+     "position": 4,
+     "key": "KAKAO:2041631611"
+    },
+    {
+     "position": 5,
+     "key": "KAKAO:1849204006"
+    },
+    {
+     "position": 6,
+     "key": "KAKAO:818264929"
+    },
+    {
+     "position": 7,
+     "key": "KAKAO:1651918646"
+    },
+    {
+     "position": 8,
+     "key": "KAKAO:1400648891"
+    },
+    {
+     "position": 9,
+     "key": "KAKAO:2087602173"
+    },
+    {
+     "position": 10,
+     "key": "KAKAO:480342691"
+    },
+    {
+     "position": 12,
+     "key": "KAKAO:447599254"
+    },
+    {
+     "position": 14,
+     "key": "KAKAO:1754063188"
+    },
+    {
+     "position": 15,
+     "key": "KAKAO:224027068"
+    },
+    {
+     "position": 16,
+     "key": "KAKAO:2053020147"
+    },
+    {
+     "position": 17,
+     "key": "KAKAO:27068214"
+    },
+    {
+     "position": 18,
+     "key": "KAKAO:89248046"
+    },
+    {
+     "position": 19,
+     "key": "KAKAO:221000481"
+    },
+    {
+     "position": 20,
+     "key": "KAKAO:1546919013"
+    },
+    {
+     "position": 21,
+     "key": "KAKAO:1535360644"
+    },
+    {
+     "position": 22,
+     "key": "KAKAO:1535759932"
+    },
+    {
+     "position": 24,
+     "key": "KAKAO:1565652508"
+    },
+    {
+     "position": 25,
+     "key": "KAKAO:771975662"
+    },
+    {
+     "position": 26,
+     "key": "KAKAO:1635554116"
+    },
+    {
+     "position": 27,
+     "key": "KAKAO:686299746"
+    },
+    {
+     "position": 28,
+     "key": "KAKAO:2095612103"
+    },
+    {
+     "position": 29,
+     "key": "KAKAO:2058181539"
+    },
+    {
+     "position": 30,
+     "key": "KAKAO:2057589810"
+    }
+   ],
+   "order": 11,
+   "title": "서프아트",
+   "where": "3번째 사진 목록",
+   "reason": "옷 쇼핑 목록에 이름만 있습니다. 카카오에 서프아트라는 이름은 없고 중문의 리프 바이 서프아트(수상용품)만 있는 것으로 보아 같은 가게 같습니다. 연결할까요?",
+   "recommend": 1,
+   "search": "서프아트 제주",
+   "options": [
+    {
+     "action": "add",
+     "place": {
+      "kakao_place_id": "1969290303",
+      "name": "리프 바이 서프아트",
+      "address": "제주특별자치도 서귀포시 중문동 1430-2",
+      "road_address": "제주특별자치도 서귀포시 중문로81번길 5",
+      "latitude": 33.2583900081702,
+      "longitude": 126.426300489407,
+      "category": "스포츠,레저 > 스포츠용품 > 수상,수영용품",
+      "telephone": "010-8248-0286",
+      "opening_hours": [
+       {
+        "dayOfWeek": "MONDAY",
+        "periods": [
+         {
+          "opensAt": "10:30",
+          "closesAt": "12:00"
+         },
+         {
+          "opensAt": "13:00",
+          "closesAt": "18:00"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "TUESDAY",
+        "periods": [
+         {
+          "opensAt": "10:30",
+          "closesAt": "12:00"
+         },
+         {
+          "opensAt": "13:00",
+          "closesAt": "18:00"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "WEDNESDAY",
+        "periods": [
+         {
+          "opensAt": "10:30",
+          "closesAt": "12:00"
+         },
+         {
+          "opensAt": "13:00",
+          "closesAt": "18:00"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "THURSDAY",
+        "periods": [
+         {
+          "opensAt": "10:30",
+          "closesAt": "12:00"
+         },
+         {
+          "opensAt": "13:00",
+          "closesAt": "18:00"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "FRIDAY",
+        "periods": [
+         {
+          "opensAt": "10:30",
+          "closesAt": "12:00"
+         },
+         {
+          "opensAt": "13:00",
+          "closesAt": "18:00"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "SATURDAY",
+        "periods": [
+         {
+          "opensAt": "10:30",
+          "closesAt": "12:00"
+         },
+         {
+          "opensAt": "13:00",
+          "closesAt": "18:00"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "SUNDAY",
+        "periods": []
+       }
+      ],
+      "menus": null,
+      "evidence": {
+       "opening_hours": "https://place.map.kakao.com/1969290303",
+       "menus": null
+      }
+     }
+    },
+    {
+     "action": "skip"
+    }
+   ],
+   "message_id": "1586395090035937391",
+   "old_message_ids": [],
+   "answer": null,
+   "hints": [],
+   "sent_at": "2026-12-26T23:47:43+09:00"
+  },
+  {
+   "id": "Q0003",
+   "status": "open",
+   "round": "2026-12-26-4",
+   "created_at": "2026-12-26T23:47:36+09:00",
+   "kind": "slot",
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "slots": [
+    {
+     "position": 2,
+     "key": "KAKAO:1664012609"
+    },
+    {
+     "position": 3,
+     "key": "KAKAO:660636288"
+    },
+    {
+     "position": 4,
+     "key": "KAKAO:2041631611"
+    },
+    {
+     "position": 5,
+     "key": "KAKAO:1849204006"
+    },
+    {
+     "position": 6,
+     "key": "KAKAO:818264929"
+    },
+    {
+     "position": 7,
+     "key": "KAKAO:1651918646"
+    },
+    {
+     "position": 8,
+     "key": "KAKAO:1400648891"
+    },
+    {
+     "position": 9,
+     "key": "KAKAO:2087602173"
+    },
+    {
+     "position": 10,
+     "key": "KAKAO:480342691"
+    },
+    {
+     "position": 12,
+     "key": "KAKAO:447599254"
+    },
+    {
+     "position": 14,
+     "key": "KAKAO:1754063188"
+    },
+    {
+     "position": 15,
+     "key": "KAKAO:224027068"
+    },
+    {
+     "position": 16,
+     "key": "KAKAO:2053020147"
+    },
+    {
+     "position": 17,
+     "key": "KAKAO:27068214"
+    },
+    {
+     "position": 18,
+     "key": "KAKAO:89248046"
+    },
+    {
+     "position": 19,
+     "key": "KAKAO:221000481"
+    },
+    {
+     "position": 20,
+     "key": "KAKAO:1546919013"
+    },
+    {
+     "position": 21,
+     "key": "KAKAO:1535360644"
+    },
+    {
+     "position": 22,
+     "key": "KAKAO:1535759932"
+    },
+    {
+     "position": 24,
+     "key": "KAKAO:1565652508"
+    },
+    {
+     "position": 25,
+     "key": "KAKAO:771975662"
+    },
+    {
+     "position": 26,
+     "key": "KAKAO:1635554116"
+    },
+    {
+     "position": 27,
+     "key": "KAKAO:686299746"
+    },
+    {
+     "position": 28,
+     "key": "KAKAO:2095612103"
+    },
+    {
+     "position": 29,
+     "key": "KAKAO:2058181539"
+    },
+    {
+     "position": 30,
+     "key": "KAKAO:2057589810"
+    }
+   ],
+   "order": 13,
+   "title": "아오이에오",
+   "where": "13번째 사진",
+   "reason": "제주 소품샵(간판 AOEAO)인데 카카오 검색에 나오지 않습니다. 붙어 있던 대전 피자집 피제리아오로는 뺐습니다.",
+   "search": "아오이에오 제주",
+   "options": [
+    {
+     "action": "skip"
+    }
+   ],
+   "message_id": "1586395090035937391",
+   "old_message_ids": [],
+   "answer": null,
+   "hints": [],
+   "sent_at": "2026-12-26T23:47:43+09:00"
+  },
+  {
+   "id": "Q0004",
+   "status": "open",
+   "round": "2026-12-26-4",
+   "created_at": "2026-12-26T23:47:36+09:00",
+   "kind": "slot",
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "slots": [
+    {
+     "position": 2,
+     "key": "KAKAO:1664012609"
+    },
+    {
+     "position": 3,
+     "key": "KAKAO:660636288"
+    },
+    {
+     "position": 4,
+     "key": "KAKAO:2041631611"
+    },
+    {
+     "position": 5,
+     "key": "KAKAO:1849204006"
+    },
+    {
+     "position": 6,
+     "key": "KAKAO:818264929"
+    },
+    {
+     "position": 7,
+     "key": "KAKAO:1651918646"
+    },
+    {
+     "position": 8,
+     "key": "KAKAO:1400648891"
+    },
+    {
+     "position": 9,
+     "key": "KAKAO:2087602173"
+    },
+    {
+     "position": 10,
+     "key": "KAKAO:480342691"
+    },
+    {
+     "position": 12,
+     "key": "KAKAO:447599254"
+    },
+    {
+     "position": 14,
+     "key": "KAKAO:1754063188"
+    },
+    {
+     "position": 15,
+     "key": "KAKAO:224027068"
+    },
+    {
+     "position": 16,
+     "key": "KAKAO:2053020147"
+    },
+    {
+     "position": 17,
+     "key": "KAKAO:27068214"
+    },
+    {
+     "position": 18,
+     "key": "KAKAO:89248046"
+    },
+    {
+     "position": 19,
+     "key": "KAKAO:221000481"
+    },
+    {
+     "position": 20,
+     "key": "KAKAO:1546919013"
+    },
+    {
+     "position": 21,
+     "key": "KAKAO:1535360644"
+    },
+    {
+     "position": 22,
+     "key": "KAKAO:1535759932"
+    },
+    {
+     "position": 24,
+     "key": "KAKAO:1565652508"
+    },
+    {
+     "position": 25,
+     "key": "KAKAO:771975662"
+    },
+    {
+     "position": 26,
+     "key": "KAKAO:1635554116"
+    },
+    {
+     "position": 27,
+     "key": "KAKAO:686299746"
+    },
+    {
+     "position": 28,
+     "key": "KAKAO:2095612103"
+    },
+    {
+     "position": 29,
+     "key": "KAKAO:2058181539"
+    },
+    {
+     "position": 30,
+     "key": "KAKAO:2057589810"
+    }
+   ],
+   "order": 23,
+   "title": "소품샵 제주 시점",
+   "where": "3번째 사진 목록",
+   "reason": "소품샵 목록에 이름만 있고 카카오 검색에 같은 가게가 나오지 않습니다.",
+   "search": "제주 시점 소품샵",
+   "options": [
+    {
+     "action": "skip"
+    }
+   ],
+   "message_id": "1586395090035937391",
+   "old_message_ids": [],
+   "answer": null,
+   "hints": [],
+   "sent_at": "2026-12-26T23:47:43+09:00"
+  },
+  {
+   "id": "Q0005",
+   "status": "open",
+   "round": "2026-12-26-4",
+   "created_at": "2026-12-26T23:47:36+09:00",
+   "kind": "link",
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "wrong_place_id": 37701,
+   "title": "선물고팡",
+   "where": "3번째 사진 목록",
+   "current": "선물고팡 제주소품샵 공항점 (제주시 월성로 15)",
+   "reason": "글에 지점 표시가 없고 카카오에 공항, 함덕, 중문, 협재 네 곳이 있습니다. 글이 서귀포와 우도 위주라고 적은 것으로 보아 서귀포에 있는 중문점 같습니다. 바꿀까요?",
+   "recommend": 1,
+   "options": [
+    {
+     "action": "replace",
+     "correct": {
+      "kakao_place_id": "1803142031",
+      "name": "선물고팡 제주소품샵 중문",
+      "address": "제주특별자치도 서귀포시 색달동 2950-17",
+      "road_address": "제주특별자치도 서귀포시 중문관광로 154-17",
+      "latitude": 33.2444160307753,
+      "longitude": 126.414938589447,
+      "category": "여행 > 기념품판매",
+      "telephone": "010-7936-4414",
+      "opening_hours": [
+       {
+        "dayOfWeek": "MONDAY",
+        "periods": [
+         {
+          "opensAt": "09:00",
+          "closesAt": "21:00"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "TUESDAY",
+        "periods": [
+         {
+          "opensAt": "09:00",
+          "closesAt": "21:00"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "WEDNESDAY",
+        "periods": [
+         {
+          "opensAt": "09:00",
+          "closesAt": "21:00"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "THURSDAY",
+        "periods": [
+         {
+          "opensAt": "09:00",
+          "closesAt": "21:00"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "FRIDAY",
+        "periods": [
+         {
+          "opensAt": "09:00",
+          "closesAt": "21:00"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "SATURDAY",
+        "periods": [
+         {
+          "opensAt": "09:00",
+          "closesAt": "21:00"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "SUNDAY",
+        "periods": [
+         {
+          "opensAt": "09:00",
+          "closesAt": "21:00"
+         }
+        ]
+       }
+      ],
+      "menus": null,
+      "evidence": {
+       "opening_hours": "https://place.map.kakao.com/1803142031",
+       "menus": null
+      }
+     }
+    },
+    {
+     "action": "keep"
+    }
+   ],
+   "message_id": "1586395090035937391",
+   "old_message_ids": [],
+   "answer": null,
+   "hints": [],
+   "sent_at": "2026-12-26T23:47:43+09:00"
+  }
+ ]
+}
