@@ -139,8 +139,15 @@ def google_api(fetched, ids):
     return {i: {k: fetched[i].get(k) for k in keys} for i in ids if i in fetched}   # 분류가 없는 장소도 있어 빈 칸(null)을 남긴다
 
 
+def round_commit(rnd):
+    """이번 회차의 seed 결과를 마지막으로 바꾼 커밋. 운영 기록(mg_batch)에 남아 어느 seed 로 넣었는지 찾을 때 쓴다."""
+    files = [p for p in (os.path.join(make_batch.DEFAULT_ZONE, "seed_data.json"), rnd.wrong_links, rnd.place_info) if os.path.exists(p)]
+    out = subprocess.run(["git", "-C", rl.SEED, "log", "-1", "--format=%h", "--", *files], capture_output=True, text=True, check=True)
+    return out.stdout.strip()
+
+
 def make_content(rnd, fetched):
-    out = {"version": 1, "round": rnd.name, "seed_commit": make_batch.seed_commit(make_batch.DEFAULT_ZONE), "checked_until": rl.checked_until(),
+    out = {"version": 1, "round": rnd.name, "seed_commit": round_commit(rnd), "checked_until": rl.checked_until(),
            "last_batch_id": int(rl.load_state()["lastBatchId"])}
     summary = rl.load_json(os.path.join(rnd.read_dir, "summary.json"), default={"none": True})
     out["report_media"] = sorted({r["mediaId"] for r in summary.get("reports", []) if r.get("mediaStatus") == "SUCCEEDED"})

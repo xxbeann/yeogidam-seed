@@ -193,7 +193,11 @@ def cmd_build(args):
 
 def cmd_failed(args):
     """이번 회차에서 실패로 남긴 게시물을 rds_failed.tsv 에 더하고 찾은 게시물의 줄은 지운 뒤, 기준 시각을 옮기고 FAILED_POSTS.md 를 다시 만든다."""
-    _, rows = round_rows(args.round)
+    rnd = rl.Round(args.round)
+    if rl.load_json(os.path.join(rnd.failed_dir, "failed.json"), default={}).get("media") == []:   # 1단계 읽기에 새 실패 게시물이 없었던 회차는 기준 시각만 옮긴다
+        rows = []
+    else:
+        _, rows = round_rows(args.round)
     by_code = {r[0]: r for r in rows}
     ex = [e for e in json.load(open(ZONE / "excluded.json", encoding="utf-8")) if e["shortcode"] in by_code]
     review = SEED / "zones" / "_review"
@@ -208,7 +212,6 @@ def cmd_failed(args):
     add = sorted(((int(by_code[e["shortcode"]][3]), e["shortcode"], by_code[e["shortcode"]][2]) for e in ex if e["shortcode"] not in have), reverse=True)
     (review / "rds_failed.tsv").write_text("\n".join([tsv[0]] + [f"{m}\t{c}\t{r}" for m, c, r in add] + tsv[1:]) + "\n", encoding="utf-8")
     total = len(tsv) - 1 + len(add)
-    rnd = rl.Round(args.round)
     summary = rl.load_json(os.path.join(rnd.read_dir, "summary.json"), default={})
     new_cp = args.checked_until or summary.get("checkedUntilCandidate")
     if not new_cp:
@@ -220,7 +223,8 @@ def cmd_failed(args):
         print("기준 시각이 이미 옮겨져 있어 failed_posts_checked.json 은 그대로 두고 FAILED_POSTS.md 만 다시 만듭니다.")
     else:
         note = (f"{args.round} 배치 작업({args.operator})의 후보 값({summary.get('snapshotUtc', '')[:16]} UTC 읽기 조회). 조회 때 운영의 마지막 공유 시각이다. "
-                f"이 회차의 실패 게시물 {len(rows)}개 가운데 {found}개에 장소를 붙이고, {len(add)}개({', '.join(str(m) for m, _, _ in add)})를 rds_failed.tsv 에 더해 {total}개다. "
+                + (f"이 회차에 새로 실패한 게시물은 없어 rds_failed.tsv 는 {total}개 그대로다. " if not rows else
+                   f"이 회차의 실패 게시물 {len(rows)}개 가운데 {found}개에 장소를 붙이고, {len(add)}개({', '.join(str(m) for m, _, _ in add)})를 rds_failed.tsv 에 더해 {total}개다. ")
                 + (f"{', '.join(map(str, kept))} 은 이미 목록에 있던 게시물을 다시 본 것이라 그대로 두었다. " if kept else "")
                 + (f"{', '.join(gone)} 은 목록에 있던 게시물을 이번에 찾아 뺐다. " if gone else "")
                 + (f"같은 조회의 운영 실패 게시물은 {summary['failedMedia']}개, 실패 공유는 {summary['failedShares']}건이었다. " if summary.get("failedMedia") is not None else "")

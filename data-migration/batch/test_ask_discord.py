@@ -418,6 +418,15 @@ class Case(unittest.TestCase):
             out = ad.build_answers(queue["questions"])
             self.assertEqual(want, [x["place"]["kakao_place_id"] for x in out["failed"]], texts)
 
+    def test_numbers_in_order(self):
+        """질문 수만큼 번호만 적은 답은 글의 순서대로 받고, 수가 다르거나 번호가 아닌 것이 섞이면 받지 않는다."""
+        q = self.ask(slot(), slot(order=4), link())["questions"]
+        for text in ("1,2", "1,1,1,1", "1, 1, 대박횟집"):
+            self.say(LUCKY, text, q[0]["message_id"])
+            self.assertEqual({"open"}, {x["status"] for x in self.read()["questions"]}, text)
+        self.say(LUCKY, "1, 2,3", q[0]["message_id"])
+        self.assertEqual([1, 2, 3], [x["answer"]["number"] for x in self.read()["questions"]])
+
     def test_person_row_gets_answer(self):
         """사람이 먼저 적어 둔 줄에도 디스코드 답이 적힌다."""
         with open(self.tsv, "a", encoding="utf-8") as f:
