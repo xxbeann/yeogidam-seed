@@ -1,0 +1,247 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-26",
+ "scope": "2026-12-26 사용자가 정한 기준으로 고칠 연결 하나와 빠진 칸 하나. 정기 연결 감사가 아니다.",
+ "rules": [
+  "link_id 는 운영을 읽어 채운다(media_id 와 wrong_place_id 로 찾는다).",
+  "adds 는 시드 회차 reco2-1225 의 게시물이고 순서는 seed_data.json 과 같다(맨 끝)."
+ ],
+ "items": [
+  {
+   "link_id": null,
+   "wrong_place_id": 24265,
+   "shortcode": "Dg1q0y0hXk8",
+   "media_id": 19386,
+   "wrong_place_name": "지경리해변",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "829776280",
+    "name": "지경리해식동굴",
+    "address": "경북 경주시 양남면 수렴리 558-2",
+    "road_address": null,
+    "latitude": 35.6537341313195,
+    "longitude": 129.450170847617,
+    "category": "여행 > 관광,명소 > 동굴",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "글이 둘째 날 첫 칸으로 소개한 곳은 지경리 해식동굴이다. 2026-12-13 에는 카카오에 이름 장소가 없어 동굴을 품은 지경리해변으로 붙였고, 뒤에 카카오에 지경리해식동굴(829776280, 수렴리 558-2, 관광명소 > 동굴)이 생겨 바꾼다(2026-12-26 사용자 결정)."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DhO1cF7Nyn-",
+   "order": 9,
+   "name_in_post": "아메리칸피자",
+   "place": {
+    "kakao_place_id": "1479403547",
+    "name": "아메리칸피자 전남대본점",
+    "address": "전남광주통합특별시 북구 중흥동 358-26",
+    "road_address": "전남광주통합특별시 북구 우치로 59",
+    "latitude": 35.17267254354066,
+    "longitude": 126.91191489902462,
+    "category": "음식점 > 양식 > 피자 > 아메리칸피자",
+    "telephone": "062-575-3344",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "멜팅치즈 앤 스테이크 피자",
+      "price": null
+     },
+     {
+      "name": "뉴욕 핫도그 피자",
+      "price": null
+     },
+     {
+      "name": "올 포 유 피자",
+      "price": null
+     },
+     {
+      "name": "쉬림프&핫치킨 피자",
+      "price": null
+     },
+     {
+      "name": "쉬림프베이컨 피자",
+      "price": null
+     },
+     {
+      "name": "핫텐더 피자",
+      "price": null
+     },
+     {
+      "name": "대파 BBQ 스테이크 피자",
+      "price": null
+     },
+     {
+      "name": "아보카도 쉬림프치킨 피자",
+      "price": null
+     },
+     {
+      "name": "치폴레 쉬림프 피자",
+      "price": null
+     },
+     {
+      "name": "(4가지맛)올포유 피자",
+      "price": null
+     },
+     {
+      "name": "핫치킨 피자",
+      "price": null
+     },
+     {
+      "name": "핫불고기 피자",
+      "price": null
+     },
+     {
+      "name": "고구마무스 피자",
+      "price": null
+     },
+     {
+      "name": "하와이 피자",
+      "price": null
+     },
+     {
+      "name": "뱀파이어 페퍼로니 피자",
+      "price": null
+     },
+     {
+      "name": "프라이데이파티 피자",
+      "price": null
+     },
+     {
+      "name": "베이컨 포테이토 피자",
+      "price": null
+     },
+     {
+      "name": "감계무량 피자",
+      "price": null
+     },
+     {
+      "name": "진심 불고기 피자",
+      "price": null
+     },
+     {
+      "name": "미트볼 포크 피자",
+      "price": null
+     },
+     {
+      "name": "통마늘 석쇠 불고기 피자",
+      "price": null
+     },
+     {
+      "name": "바질크림뇨끼 피자",
+      "price": null
+     },
+     {
+      "name": "야채 피자",
+      "price": null
+     },
+     {
+      "name": "치즈 피자",
+      "price": null
+     },
+     {
+      "name": "치킨바베큐 피자",
+      "price": null
+     },
+     {
+      "name": "베이컨체다 피자",
+      "price": null
+     },
+     {
+      "name": "스위트콘 피자",
+      "price": null
+     },
+     {
+      "name": "페퍼로니 피자",
+      "price": null
+     },
+     {
+      "name": "불고기 피자",
+      "price": null
+     },
+     {
+      "name": "콤비네이션 피자",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1479403547",
+     "menus": "https://place.map.kakao.com/1479403547"
+    }
+   },
+   "reason": "용봉동에는 지점이 없고 옆 중흥동의 전남대본점이 글의 「#전대맛집」과 맞는다(2026-12-26 사용자 결정)."
+  }
+ ]
+}
