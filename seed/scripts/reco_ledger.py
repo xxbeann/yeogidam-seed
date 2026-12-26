@@ -26,6 +26,7 @@ for k, x in A.items():
     if v["id"] and (v.get("provider") == "KAKAO" or not dom): st["붙임"] += 1
     elif v["id"]: st["국내 Google"] += 1; seen or bad.append((k, x["name"], "카카오맵 웹을 안 봄"))
     elif k in B: st["까닭을 적고 비움"] += 1
+    elif dom and x["google"] is None: bad.append((k, x["name"], "비웠는데 Google 을 안 봄(reco_app_resolve.py blank)"))
     else: st["찾아보고 비움"] += 1; seen or not dom or bad.append((k, x["name"], "비웠는데 까닭도 웹 검색도 없음"))
 print("되살린 칸", len(A), dict(st)); O2 = [f"{e['code']}:{x['order']}" for e in L("overseas.json", []) for x in e["places"] if f"{e['code']}:{x['order']}" not in GF]; print("해외 칸 가운데 감사 결과가 없는 칸", len(O2), O2[:5])
 # 뺀 글은 사진을 다 봤는지

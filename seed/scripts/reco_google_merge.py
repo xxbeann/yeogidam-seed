@@ -7,7 +7,7 @@ G = pathlib.Path(__file__).resolve().parent.parent / "zones" / RZ / "data" / "go
 n = lambda s: re.sub(r"[\W_]", "", (s or "").lower())
 def load(p):
     r = {}
-    for f in sorted(glob.glob(str(G / p))):
+    for f in sorted(glob.glob(str(G / p)), key=lambda f: int(re.search(r"(\d+)\.json$", f).group(1))):   # 번호 순서로 읽어 다시 감사한 칸은 뒤 묶음의 판정을 쓴다
         for x in json.load(open(f)): r[f"{x['code']}:{x['order']}" if x.get("order") is not None else f"{x['code']}:m:{x['id'] or n(x.get('missing'))}"] = x
     return r
 F, J, c = {}, [], collections.Counter()

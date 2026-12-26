@@ -100,7 +100,7 @@ KAKAO_REST_API_KEY=$KAKAO_REST_API_KEY python3 scripts/apply_audit.py --zone $Z 
 - 앞 회차가 읽은 글은 `reco_prepare.py` 가 `zones/_reco*/targets.tsv` 를 보고 자동으로 뺀다. 지시문을 베낄 때 끝난 행사를 가르는 날짜(2026-12-26)를 넣을 날로 바꾸고, `STATE.md` 의 기준 절은 베끼지 않는다(기준은 `decisions.md`).
 - 캡션 파싱 지시(`zones/_reco2/PARSE.md`)에 앱 기준(숙소, 매장, 새로 여는 곳)을 처음부터 넣어 뺀 글을 앱 기준으로 다시 읽는 일을 줄였다. 뺀 글은 사진 훑기(`APPIMG.md`), 되살릴지 정하기(`APPDEC.md`), 캡션 다시 읽기(`RECHECK.md`)로 한 번 더 본다.
 - 계정은 55계정 밖에서 회원 2명 이상이 공유했거나 3번 이상 공유된 곳, 글은 최근 14일이 효율이 좋다. 11월 말과 12월 초로 거꾸로 계산하면 30일 치에서 맞는 글의 74~92%가 14일 치 안에 있었다.
-- Google Places 텍스트 검색(`reco_google.py`, `reco_google_domestic.py`)은 2026-12-31 까지 부르지 않는다(2026-12-26 정콩 결정). 한 달 5,000건까지 무료인 몫을 운영 앱과 함께 쓰는데, 12월에 시드 해외 검색으로 6,134건을 불러 요금이 나왔다. 크롬으로 구글 지도를 열어 하나씩 찾고(`decisions.md` 「해외 장소」), 화면을 자동으로 긁는 스크립트나 다른 계정의 키는 쓰지 않는다.
+- Google Places 텍스트 검색(`reco_google.py`, `reco_google_domestic.py`)은 2026-12-31 까지 부르지 않는다(2026-12-26 정콩 결정). 한 달 5,000건까지 무료인 몫을 운영 앱과 함께 쓰는데, 12월에 앱(2,000~2,200건)과 시드(3,700건쯤)를 더해 6,134건을 불러 요금이 나왔다. 크롬으로 구글 지도를 열어 하나씩 찾고(`decisions.md` 「해외 장소」), 화면을 자동으로 긁는 스크립트나 다른 계정의 키는 쓰지 않는다.
 - 2027년 1월부터는 시드와 배치 작업을 합쳐 한 달 2,500건까지 쓴다(2026-12-26 정콩 결정, 앱은 한 달 2,000~2,200건을 쓴다). 결제 보고서를 읽어 적지 않았거나 한도에 닿으면 스크립트가 멈춘다. 달은 미국 태평양 시간으로 끊겨 1월 몫은 한국 시간 1월 1일 17시부터다. 13번 앞에서 `python3 scripts/google_usage.py --search <새 검색어 수>` 로 모자라지 않는지 본다. 받아 둔 `data/google_cache.json` 은 지우지 않는다.
 - 분당 한도도 운영 앱과 나눠 쓴다. `scripts/reco_google.py` 가 모든 프로세스를 합쳐 분당 45번으로 묶으니 풀지 않는다.
 - 뒤늦게 찾은 칸(`data/extra_places.json`, 해외의 `missing`)은 지금 글의 맨 뒤에 붙는다. 연결 감사는 빠진 칸을 글의 순서 자리에 넣으므로(2026-11-11 결정), 다음 회차 전에 `reco_adjudicate.py` 와 `reco_build.py` 가 칸 번호를 받게 고친다.
@@ -140,6 +140,8 @@ mkdir -p zones/$RECO_ZONE/data
 
 - 9번의 `reco_resolve.py` 를 다시 돌리면 `resolved.json` 이 새로 만들어져 화면에서 찾은 값이 빠지므로, 뒤에 `reco_merge_screen.py` 를 꼭 다시 돌린다.
 - 13번 `reco_google.py`, 14번 `reco_google_domestic.py`, 아래 `reco_app_resolve.py` 는 새 검색어를 Google 텍스트 검색으로 묻는다. 2026-12-31 까지는 첫 검색어에서 멈추고 묶음도 만들지 않는다. 1월부터는 한 달 한도(2,500건)에 닿으면 멈춘다. 한도가 모자란 칸은 크롬의 구글 지도에서 하나씩 찾고, 고른 장소의 값은 `reco_google_fill.py` 가 장소 ID 로 받는다.
+- Google 검색은 세 가지로 아낀다(2026-12-26). 첫째, 국내 칸은 찾는 이름(`search_name`)이 맞는 결과가 나오면 다음 검색어를 묻지 않는다. 「고대점」처럼 지점 이름만 적은 칸이 있어서 쓴 이름이 맞는 것으로는 멈추지 않는다. 둘째, `reco_app_resolve.py` 는 이름이 맞는 카카오 후보가 있는 칸을 Google 에 묻지 않는다. 두 감사를 합친 뒤에도 비어 있는 칸은 `reco_app_resolve.py blank` 로 Google 에서 찾아 `reco_app_audit.py` 로 한 번 더 감사하고, 빠뜨리면 `reco_ledger.py` 가 빈틈으로 잡는다. 셋째, 감사가 `reco_google.py -q` 로 다시 찾은 결과도 `google_cache.json` 에 남아 다음 감사가 다시 부르지 않는다.
+- 위 규칙은 두 회차에서 받아 둔 기록으로 되짚었다. 감사가 고른 Google 장소는 하나도 빠지지 않았다. 검색은 14번이 626건에서 537건으로, 되살린 칸 찾기가 529건에서 165건으로 줄었다. 두 회차를 한 달에 함께 돌리면 그래도 2,500건을 넘으므로 달을 나눈다.
 - `reco_ledger.py` 는 Google 을 봤는지를 `google_cache.json` 의 검색어로만 세므로, 크롬으로만 찾은 칸은 빈틈으로 나온다. 까닭을 하나씩 확인하고 넘긴다.
 - 15번 전에 상세를 미리 읽어 두려면 9번 뒤에 `reco_detail_ids.py auto` 로 자동 확정한 장소 목록을 만들어 뒤에서 돌린다.
 - 나머지 스크립트: `reco_add.py` 는 덜 받은 계정의 글을 뒤늦게 덧붙이고, `reco_stats.py` 는 받은 글과 뺀 글을 까닭별로 센다. `reco_review.py` 는 `review_cells.json` 에 적은 칸으로 검토 권장 목록을 만드는데, 머리글에 1회차 문장이 들어 있어 고쳐 써야 한다.
