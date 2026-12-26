@@ -46,7 +46,7 @@
 
 ## 커밋
 
-- seed 경로만 add 한다: `git add seed/zones/_linkaudit seed/zones/_rdsfailed seed/zones/_placeinfo seed/zones/_review seed/STATUS.md seed/TODO.md seed/README.md`. 받은 미디어와 posts, chunks 는 .gitignore 가 막는다.
+- seed 경로만 add 한다: `git add seed/zones/_linkaudit seed/zones/_rdsfailed seed/zones/_placeinfo seed/zones/_review seed/google_usage.json seed/STATUS.md seed/TODO.md seed/README.md`. 받은 미디어와 posts, chunks 는 .gitignore 가 막는다.
 - 커밋 전에 키 값과 서명 주소가 없는지 본다: `git diff --cached | grep -E 'cdninstagram|fbcdn|oe=' | head`(아무것도 나오지 않아야 한다).
 - 세 zone README 의 이번 회차 절(순서에서 달라진 것, 결과, 판단이 갈릴 수 있는 것)과 `STATUS.md`, `TODO.md` 의 「- [ ]」 줄을 같은 커밋에 넣는다. 지난 회차 절을 본떠 쓴다.
 - 커밋 메시지 본보기: `feat: 11-23 배치 작업으로 <찾은 게시물 요약>을 붙이고 연결 감사 15차와 장소 N곳의 영업시간과 메뉴를 적는다`.

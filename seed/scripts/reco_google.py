@@ -2,7 +2,8 @@
 같은 검색어는 한 번만 묻고, 고르는 일은 감사(GOOGLE.md)가 한다. 키는 ../data-migration/local.env 의 GOOGLE_PLACES_API_KEY 를 읽으며 찍지 않는다.
 쓰는 것: data/google_candidates.json(git 제외), data/google/in_N.md   사용 (seed/ 에서): python3 scripts/reco_google.py [묶음 수]"""
 from reco_env import KEYD, RR, RZ
-import concurrent.futures as cf, datetime, fcntl, json, os, pathlib, re, sys, threading, time, urllib.error, urllib.request, zoneinfo
+import concurrent.futures as cf, fcntl, json, os, pathlib, re, sys, threading, time, urllib.error, urllib.request
+import google_usage
 S = pathlib.Path(__file__).resolve().parent.parent; D = S / "zones" / RZ / "data"; G = D / "google"; G.mkdir(exist_ok=True)
 key = os.environ.get("GOOGLE_PLACES_API_KEY") or next(l.split("=", 1)[1].strip().strip("\"'") for l in open(S.parent / "data-migration" / "local.env") if l.startswith("GOOGLE_PLACES_API_KEY="))
 MASK = ",".join("places." + x for x in "id displayName formattedAddress location primaryType types businessStatus googleMapsUri".split()); CF = D / "google_cache.json"; cache = json.load(open(CF)) if CF.exists() else {}
@@ -11,17 +12,13 @@ def slow():   # 운영 앱이 같은 프로젝트의 분당 한도를 나눠 쓰
     with _lock, open(LF, "a+") as fh:
         fcntl.flock(fh, fcntl.LOCK_EX); fh.seek(0); t = float(fh.read() or 0); w = GAP - (time.time() - t); w > 0 and time.sleep(w); fh.seek(0); fh.truncate(); fh.write(str(time.time())); fh.flush(); _n[0] += 1
         if _n[0] % 50 == 0 and not (len(sys.argv) > 1 and sys.argv[1] == "-q"): CF.write_text(json.dumps(dict(cache), ensure_ascii=False))
-def allowed():   # 텍스트 검색은 한 달 5,000건까지 무료이고 운영 앱과 함께 쓴다. 2026년 12월에 6,134건을 불러 요금이 나와서, 12월 31일까지는 부르지 않고 1월부터는 회차에 쓸 한도를 정해야 돈다(2026-12-26 정콩 결정). 구글은 달을 미국 태평양 시간으로 끊는다(한국 시간 1월 1일 17시부터 1월 몫)
-    day = datetime.datetime.now(zoneinfo.ZoneInfo("America/Los_Angeles")).strftime("%Y-%m-%d"); lim = int(os.environ.get("GOOGLE_SEARCH_MONTH_LIMIT", "0")); f = pathlib.Path.home() / ".cache" / "yeogidam-google" / f"searchtext-{day[:7]}.count"; f.parent.mkdir(parents=True, exist_ok=True)
-    with open(f, "a+") as fh:
-        fcntl.flock(fh, fcntl.LOCK_EX); fh.seek(0); n = int(fh.read() or 0); stop = "2026-12-31 까지 Google 텍스트 검색을 부르지 않는다" if day < "2027-01-01" else "GOOGLE_SEARCH_MONTH_LIMIT 에 이번 달 우리가 쓸 한도를 적어야 한다" if not lim else f"이번 달 한도 {lim}건을 다 썼다" if n >= lim else ""
-        if stop: CF.write_text(json.dumps(dict(cache), ensure_ascii=False)) if cache else None; raise SystemExit(f"{stop}. 크롬으로 구글 지도를 열어 직접 찾는다(decisions.md 「해외 장소」)")
-        fh.seek(0); fh.truncate(); fh.write(str(n + 1))
 def ask(q):
     if q in cache: return
-    allowed(); slow()
+    slow()
     r = urllib.request.Request("https://places.googleapis.com/v1/places:searchText", data=json.dumps({"textQuery": q, "languageCode": "ko", "pageSize": 6}).encode(), headers={"Content-Type": "application/json", "X-Goog-Api-Key": key, "X-Goog-FieldMask": MASK})
     for t in range(3):
+        try: google_usage.take("search")   # 다시 묻는 요청까지 저장소 장부에 센다. 한 달 한도(2,500건)에 닿거나 2026-12-31 까지면 멈춘다
+        except SystemExit: CF.write_text(json.dumps(dict(cache), ensure_ascii=False)) if cache else None; raise
         try: cache[q] = json.load(urllib.request.urlopen(r, timeout=20)).get("places") or []; return
         except urllib.error.HTTPError as e:
             if e.code == 429 and t < 2: time.sleep(65); continue
