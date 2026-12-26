@@ -25,6 +25,7 @@ for l in open(D / "details.jsonl"): x = json.loads(l); det[x["kakao_place_id"]] 
 closed = set()
 for f in glob.glob(str(Z / "*" / "data" / "closed_place_ids.json")): c = json.load(open(f)); closed |= {str(x["kakao_place_id"] if isinstance(x, dict) else x) for x in (c if isinstance(c, list) else c.get("ids") or list(c))}
 CI = json.load(open(D / "caption_info.json"))["places"] if (D / "caption_info.json").exists() else {}   # 카카오맵에 없는 영업시간과 메뉴를 캡션에서 읽은 값(2026-12-26 사용자 결정, reco_caption_info.py)
+PF = {(x["kakao_place_id"], x["menu"], x["wrong"]): x["price"] for x in (json.load(open(D / "price_fixes.json"))["fixes"] if (D / "price_fixes.json").exists() else [])}   # 카카오맵에 잘못 적힌 메뉴 가격(2026-12-26 사용자 결정)
 kakao_form.use_cache(D / "kakao_api_cache.json")
 def place(i):
     d, v = det[i], view.get(i)
@@ -72,6 +73,7 @@ for c, p in posts.items():
 kakao_form.save_cache()
 ug = {i for r in reels for i in r.get("google_place_ids") or []}; gplaces = {k: v for k, v in gplaces.items() if k in ug}; used = {i for r in reels for i in r["kakao_place_ids"]}; places = {k: v for k, v in places.items() if k in used}
 import seed_guard; seed_guard.check(R / "seed_data.json", len(reels))
+for i, p in places.items(): p["menus"] = p["menus"] and [{**m, "price": PF.get((i, m["name"], m["price"]), m["price"])} for m in p["menus"]]
 json.dump({"google_places": list(gplaces.values()), "seed_user_id": None, "zone": RZ, "round": RR, "note": META.get("note", "인스타 추천이 겹치고 회원이 공유한 적 있는 55계정의 최근 30일 글(2026-11-24 부터 12-24 까지). 장소 종류를 가리지 않는다."), "places": list(places.values()), "reels": reels}, open(R / "seed_data.json", "w"), ensure_ascii=False, indent=1)
 with open(R / "reels.csv", "w", newline="") as f:
     w = csv.writer(f); w.writerow(["shortcode", "canonical_url", "author_username", "taken_at", "media_type", "thumbnail_file", "place_count"])
