@@ -32,7 +32,7 @@ Claude Code가 저장소의 `data-cleansing` 스킬로 대부분의 도구를 �
 
 ## 2. 회차 시작 및 운영 DB 조회
 
-1. 저장소 루트에서 Claude Code를 열고 `"배치 작업 해줘"`라고 입력합니다. Claude가 `git pull` 후 현재 진행 중인 다른 회차가 없는지 확인하고, 새 회차 잠금을 걸어 push합니다. 이어서 이번 달 구글 API 사용량과 남은 건수를 알려 줍니다. 한도에 닿았으면 Claude가 구글 API 대신 Chrome의 구글 지도에서 가게를 찾습니다.
+1. 저장소 루트에서 Claude Code를 열고 `"배치 작업 해줘"`라고 입력합니다. Claude가 `git pull` 후 현재 진행 중인 다른 회차가 없는지 확인하고, 새 회차 잠금을 걸어 push합니다. 이어서 Chrome에서 구글 결제 보고서를 열어 이번 달 구글 API 사용량과 남은 건수를 알려 줍니다. Chrome에 여기담 구글 계정이 로그인되어 있어야 합니다. 한도에 닿았으면 Claude가 구글 API 대신 Chrome의 구글 지도에서 가게를 찾습니다.
 2. Claude가 운영 조회 명령어를 클립보드에 복사했다고 안내하면 AWS Session Manager를 엽니다.
    - 경로: `AWS 콘솔 → EC2 → 인스턴스 → yeogidam-prod 선택 → 연결 → Session Manager 탭 → 연결`
    - 터미널이 열리면 `sudo su - ec2-user`를 입력해 계정을 전환합니다.

@@ -8,7 +8,7 @@ DM 글, 체인 지점과 본점, 지점 목록 글, 해외 장소, 행사, 영�
 
 카카오 REST 키와 네이버 검색 키는 `seed/.env.local` 에, Google Places 키는 `data-migration/local.env` 에 있다(git 제외). 셸에서 `set -a; source .env.local; set +a` 로 불러 쓴다.
 
-회차를 시작할 때 `git pull` 뒤 `python3 scripts/google_usage.py` 로 구글 API 를 이번 달에 얼마나 썼고 얼마나 남았는지 보고 사용자에게 알린다.
+회차를 시작할 때 크롬에서 구글 결제 보고서를 열어 이번 달 구글 API 사용량을 읽고 `python3 scripts/google_usage.py --report search=<수> details=<수>` 로 적은 뒤 남은 수를 사용자에게 알린다. 순서는 data-cleansing 스킬 `rules.md` 「외부 서비스」에 있다.
 
 ```bash
 cd /Users/bean/Desktop/Repository/woowa-prototype/seed
@@ -101,7 +101,7 @@ KAKAO_REST_API_KEY=$KAKAO_REST_API_KEY python3 scripts/apply_audit.py --zone $Z 
 - 캡션 파싱 지시(`zones/_reco2/PARSE.md`)에 앱 기준(숙소, 매장, 새로 여는 곳)을 처음부터 넣어 뺀 글을 앱 기준으로 다시 읽는 일을 줄였다. 뺀 글은 사진 훑기(`APPIMG.md`), 되살릴지 정하기(`APPDEC.md`), 캡션 다시 읽기(`RECHECK.md`)로 한 번 더 본다.
 - 계정은 55계정 밖에서 회원 2명 이상이 공유했거나 3번 이상 공유된 곳, 글은 최근 14일이 효율이 좋다. 11월 말과 12월 초로 거꾸로 계산하면 30일 치에서 맞는 글의 74~92%가 14일 치 안에 있었다.
 - Google Places 텍스트 검색(`reco_google.py`, `reco_google_domestic.py`)은 2026-12-31 까지 부르지 않는다(2026-12-26 정콩 결정). 한 달 5,000건까지 무료인 몫을 운영 앱과 함께 쓰는데, 12월에 시드 해외 검색으로 6,134건을 불러 요금이 나왔다. 크롬으로 구글 지도를 열어 하나씩 찾고(`decisions.md` 「해외 장소」), 화면을 자동으로 긁는 스크립트나 다른 계정의 키는 쓰지 않는다.
-- 2027년 1월부터는 시드와 배치 작업을 합쳐 한 달 2,500건까지 쓴다(2026-12-26 정콩 결정, 앱은 한 달 2,000~2,200건을 쓴다). 스크립트가 부를 때마다 `google_usage.json` 에 세고 한도에 닿으면 멈춘다. 달은 미국 태평양 시간으로 끊겨 1월 몫은 한국 시간 1월 1일 17시부터다. 회차를 시작할 때와 13번 앞에서 `python3 scripts/google_usage.py --search <새 검색어 수>` 로 모자라지 않는지 보고, 부른 뒤에는 장부를 커밋해 push 한다. 받아 둔 `data/google_cache.json` 은 지우지 않는다.
+- 2027년 1월부터는 시드와 배치 작업을 합쳐 한 달 2,500건까지 쓴다(2026-12-26 정콩 결정, 앱은 한 달 2,000~2,200건을 쓴다). 결제 보고서를 읽어 적지 않았거나 한도에 닿으면 스크립트가 멈춘다. 달은 미국 태평양 시간으로 끊겨 1월 몫은 한국 시간 1월 1일 17시부터다. 13번 앞에서 `python3 scripts/google_usage.py --search <새 검색어 수>` 로 모자라지 않는지 본다. 받아 둔 `data/google_cache.json` 은 지우지 않는다.
 - 분당 한도도 운영 앱과 나눠 쓴다. `scripts/reco_google.py` 가 모든 프로세스를 합쳐 분당 45번으로 묶으니 풀지 않는다.
 - 뒤늦게 찾은 칸(`data/extra_places.json`, 해외의 `missing`)은 지금 글의 맨 뒤에 붙는다. 연결 감사는 빠진 칸을 글의 순서 자리에 넣으므로(2026-11-11 결정), 다음 회차 전에 `reco_adjudicate.py` 와 `reco_build.py` 가 칸 번호를 받게 고친다.
 - 5시간 한도를 볼 때 이미 도는 감사 에이전트가 더 쓸 양까지 더해서 본다. 73% 에서 감사 셋을 띄웠다가 100% 에 닿아 세 시간 넘게 멈췄다. 60% 를 넘으면 감사 에이전트를 한 번에 둘까지만 띄운다.

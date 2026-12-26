@@ -43,7 +43,7 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 1. `git pull --rebase` 뒤 `python3 data-migration/batch/round_lock.py show` 로 지난 회차와 진행 중인 회차를 본다. 진행 중이면 멈추고 작업자에게 묻는다.
 2. 처음 쓰는 노트북이면 `references/setup.md` 의 준비(파이썬, cwebp, ffmpeg, 로그인한 크롬, 키 파일)를 확인한다. 키 값은 묻지도 찍지도 않고, 파일이 있는지만 본다.
 3. 회차 이름을 정해 `python3 data-migration/batch/round_lock.py start --round <회차> --by <작업자>` 를 돌리고(이름은 늘 같게 적는다. 같은 회차 이름이라도 맡은 사람이 다르면 멈춘다), `data-migration/batch/round_state.json` 만 커밋해 push 한다.
-4. `python3 seed/scripts/google_usage.py` 로 구글 API 를 이번 달에 얼마나 썼는지 본다. 「멈춤」이 나온 것은 이번 회차에서 부르지 않고 크롬의 구글 지도에서 찾는다.
+4. 크롬에서 구글 결제 보고서를 열어 이번 달 구글 API 사용량을 읽고 `python3 seed/scripts/google_usage.py --report search=<수> details=<수>` 로 적는다(순서는 `references/rules.md` 「외부 서비스」). 「멈춤」이 나온 것은 이번 회차에서 부르지 않고 크롬의 구글 지도에서 찾는다.
 5. 작업자에게 무엇을 할지 한 줄로 알린다(네 가지 일, 운영은 읽기만 먼저 한다는 것). 구글 검색과 상세가 몇 건 남았는지도 함께 적는다.
 
 ## 1. 운영 읽기

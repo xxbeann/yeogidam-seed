@@ -17,7 +17,7 @@ def ask(q):
     slow()
     r = urllib.request.Request("https://places.googleapis.com/v1/places:searchText", data=json.dumps({"textQuery": q, "languageCode": "ko", "pageSize": 6}).encode(), headers={"Content-Type": "application/json", "X-Goog-Api-Key": key, "X-Goog-FieldMask": MASK})
     for t in range(3):
-        try: google_usage.take("search")   # 다시 묻는 요청까지 저장소 장부에 센다. 한 달 한도(2,500건)에 닿거나 2026-12-31 까지면 멈춘다
+        try: google_usage.take("search")   # 다시 묻는 요청까지 센다. 결제 보고서를 읽지 않았거나 한 달 한도에 닿거나 2026-12-31 까지면 멈춘다
         except SystemExit: CF.write_text(json.dumps(dict(cache), ensure_ascii=False)) if cache else None; raise
         try: cache[q] = json.load(urllib.request.urlopen(r, timeout=20)).get("places") or []; return
         except urllib.error.HTTPError as e:
