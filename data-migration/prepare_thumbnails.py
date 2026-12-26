@@ -26,6 +26,8 @@ webp       cwebp에 품질 75를 준다. 표본 240장을 같은 640px로 비교
 jpeg       sips에 품질 50을 준다. sips의 품질 척도는 Java ImageIO와 달라서 sips 78은 Spring의 0.78보다 파일이 1.6배에서
            1.8배 크고, sips 50 근처가 Spring 0.78과 크기가 비슷하다(같은 원본을 Spring 코드로 옮긴 Java와 비교, 2026-10-10).
            sips는 원본의 색 프로필을 그대로 두고, 프로필이 없으면 sRGB 프로필을 붙인다.
+sips가 없는 리눅스(클라우드 회차)에서는 크기, 형식, 색 프로필을 Pillow로 읽는다(2026-12-26). webp는 양쪽 모두 cwebp가 만들고,
+jpeg는 sips가 만들므로 macOS에서만 된다.
 같은 폴더의 임시 파일에 쓴 뒤 os.replace로 옮기고, 원본보다 새로운 결과 파일이 있으면 --force가 없는 한 건너뛴다.
 --limit은 원본마다 id를 정렬한 뒤 앞에서부터 센다.
 
@@ -34,11 +36,12 @@ jpeg       sips에 품질 50을 준다. sips의 품질 척도는 Java ImageIO와
   ok              결과 파일이 원본보다 새롭다. bytes, width, height에는 결과 파일의 값을 적는다.
   rejected_small  카카오 사진의 긴 변이 400px보다 짧아 만들지 않았다.
   missing_source  원본 파일이 없다.
-  error           sips나 cwebp가 원본을 읽거나 바꾸지 못했다. 결과 파일을 남기지 않고, 다음 실행에서 다시 만든다.
+  error           sips(리눅스는 Pillow)나 cwebp가 원본을 읽거나 바꾸지 못했다. 결과 파일을 남기지 않고, 다음 실행에서 다시 만든다.
   pending         아직 만들지 않았다. 앞선 실행에서 실패한 대상도 다시 만들기 전까지 pending으로 적는다.
 """
 import argparse
 import glob
+import io
 import json
 import math
 import os
@@ -153,12 +156,42 @@ def first_line(text):
     return next((line.strip() for line in text.splitlines() if line.strip()), "")
 
 
+def pillow_properties(path):
+    """sips -g와 같은 이름으로 속성을 돌려준다. 가로와 세로는 sips와 cwebp처럼 EXIF 회전을 적용하지 않은 값이다."""
+    from PIL import Image, ImageCms
+    with Image.open(path) as image:
+        # 아이폰 사진 같은 MPO는 첫 장이 JPEG인 파일이라 sips처럼 jpeg로 본다
+        image_format = {"MPO": "jpeg"}.get(image.format, image.format.lower())
+        values = {"pixelWidth": str(image.width), "pixelHeight": str(image.height), "format": image_format}
+        icc = image.info.get("icc_profile")
+    if icc:
+        try:
+            values["profile"] = ImageCms.getProfileDescription(ImageCms.ImageCmsProfile(io.BytesIO(icc))).strip() or "unknown"
+        except (ImageCms.PyCMSError, OSError):
+            values["profile"] = "unknown"   # 이름을 읽지 못한 프로필은 sRGB로 보지 않고 그대로 옮긴다
+    return values
+
+
+def read_with_pillow(paths):
+    properties, errors = {}, []
+    for path in paths:
+        try:
+            properties[path] = pillow_properties(path)
+        except Exception as error:   # 깨진 파일은 형식마다 다른 예외를 낸다. sips처럼 그 파일만 건너뛴다
+            errors.append(f"{type(error).__name__}: {error}")
+    return properties, "\n".join(errors)
+
+
 def read_properties(paths, names):
-    """sips -g 한 번으로 여러 파일의 속성을 읽는다.
+    """파일마다 속성을 읽어 (경로별 속성, 오류 글)을 돌려준다. sips가 없으면 Pillow로 읽는다.
+
+    sips -g 한 번으로 여러 파일의 속성을 읽는다.
 
     sips는 심볼릭 링크를 풀고 디스크에 저장된 대소문자로 경로를 찍으므로, 찍힌 경로 대신 넘긴 순서로 맞춘다.
     없는 파일은 경고만 남기고 건너뛰어 순서가 어긋나므로, 개수가 다르면 한 장씩 다시 읽는다.
     """
+    if shutil.which("sips") is None:
+        return read_with_pillow(paths)
     result = sips([argument for name in names for argument in ("-g", name)] + list(paths))
     entries = []
     for line in result.stdout.splitlines():
@@ -307,7 +340,7 @@ def table_rows(targets, verdicts, workers):
         if status == "ok" and target.output in output_sizes:
             values = (os.path.getsize(target.output), *output_sizes[target.output])
         elif status == "ok":
-            status = "error"   # 결과 파일을 sips가 읽지 못한다
+            status = "error"   # 결과 파일을 읽지 못한다
         elif status == "pending" and target.source in source_sizes \
                 and max(source_sizes[target.source]) < MIN_PLACE_LONG_EDGE:
             status = "rejected_small"
@@ -345,9 +378,14 @@ def main():
     parser.add_argument("--force", action="store_true", help="원본보다 새로운 결과 파일이 있어도 다시 만든다")
     args = parser.parse_args()
     if shutil.which("sips") is None:
-        raise SystemExit("sips를 찾지 못했습니다. macOS에서 돌려야 합니다.")
+        if args.format == "jpeg":
+            raise SystemExit("sips를 찾지 못했습니다. jpeg는 macOS에서만 만듭니다.")
+        try:
+            from PIL import Image, ImageCms  # noqa: F401
+        except ImportError:
+            raise SystemExit("sips도 Pillow도 없습니다. pip install pillow 로 설치합니다.")
     if args.format == "webp" and shutil.which("cwebp") is None:
-        raise SystemExit("cwebp를 찾지 못했습니다. brew install webp로 설치합니다.")
+        raise SystemExit("cwebp를 찾지 못했습니다. brew install webp(리눅스는 apt-get install webp)로 설치합니다.")
     table = FORMATS[args.format]["table"]
 
     targets = load_targets(os.path.abspath(args.seed_dir), FORMATS[args.format]["extension"])

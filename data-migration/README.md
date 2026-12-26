@@ -31,7 +31,7 @@ EOF
 
 ## 썸네일 이미지 단계
 
-필요한 것은 macOS(`sips`), `cwebp`(`brew install webp`), Python 3(표준 라이브러리만), supabase CLI 로그인(목록 만들기), 운영 앱 서버 접속 설정(아래 「운영 앱 서버 접속」)이다. 썸네일은 WebP로 만들어 올린다(2026-10-15 결정). 두 스크립트 모두 `--format jpeg`를 주면 10월 10일의 JPEG 규칙으로 돌아간다.
+필요한 것은 macOS(`sips`), `cwebp`(`brew install webp`), Python 3(표준 라이브러리만, `sips`가 없는 리눅스는 `pip install pillow`. 리눅스에서는 WebP만 만든다), supabase CLI 로그인(목록 만들기), 운영 앱 서버 접속 설정(아래 「운영 앱 서버 접속」)이다. 썸네일은 WebP로 만들어 올린다(2026-10-15 결정). 두 스크립트 모두 `--format jpeg`를 주면 10월 10일의 JPEG 규칙으로 돌아간다.
 
 ```bash
 cd woowa-prototype/data-migration

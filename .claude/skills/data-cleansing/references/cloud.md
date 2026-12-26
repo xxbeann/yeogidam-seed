@@ -11,7 +11,7 @@
 
 1. `git fetch origin main && git checkout -B cloud-round origin/main` 으로 최신 main 에서 시작한다.
 2. `python3 data-migration/batch/round_lock.py show` 로 본다. 진행 중인 회차가 있으면 아무것도 하지 않고 끝낸다. 남의 잠금을 풀지 않는다.
-3. 도구를 본다: `pip install -q boto3`, `cwebp`, `ffmpeg`(없으면 `apt-get install -y webp ffmpeg`).
+3. 도구를 본다: `pip install -q boto3 pillow`, `cwebp`, `ffmpeg`(없으면 `apt-get update && apt-get install -y webp ffmpeg`). 대표 사진은 `sips` 대신 Pillow 로 크기를 읽고 `cwebp` 로 줄인다.
 4. 카카오 키와 디스코드 토큰은 네트워크가 요청에 붙여 준다. 스크립트가 값이 있는지만 보므로 `export KAKAO_REST_API_KEY=proxy DISCORD_BOT_TOKEN=proxy` 로 둔다. AWS 키, `YEOGIDAM_INSTANCE_ID`, `DISCORD_CHANNEL_ID`, `DISCORD_ANSWERERS` 는 환경 변수에 있는지만 보고 값을 찍지 않는다.
 5. 넣기 회차면 `round_lock.py start --round <회차> --by 클라우드` 뒤 `round_state.json` 만 커밋해 `git push origin HEAD:main` 한다. push 가 거절되면 다른 회차가 먼저 시작했을 수 있으니, 다시 받아 2번부터 한다. 강제 push 는 쓰지 않는다.
 
