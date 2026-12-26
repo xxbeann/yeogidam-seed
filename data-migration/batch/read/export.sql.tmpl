@@ -45,7 +45,7 @@ SELECT JSON_OBJECT('kind', 'media', 'mediaId', m.id, 'shortcode', m.media_shortc
   'liveShares', (SELECT COUNT(*) FROM shared_media s WHERE s.media_id = m.id AND s.deleted_at IS NULL),
   'firstSharedUtc', (SELECT DATE_FORMAT(MIN(s.created_at), '%Y-%m-%d %H:%i:%s') FROM shared_media s WHERE s.media_id = m.id),
   'lastSharedUtc', (SELECT DATE_FORMAT(MAX(s.created_at), '%Y-%m-%d %H:%i:%s') FROM shared_media s WHERE s.media_id = m.id),
-  'audit', m.id IN (SELECT id FROM audit_media), 'pi', m.id IN (SELECT id FROM pi_media),
+  'audit', m.id IN (SELECT id FROM audit_media), 'pi', m.id IN (SELECT id FROM pi_media), 'thumbnailKey', m.thumbnail_key IS NOT NULL,
   'caption', m.caption)
 FROM media m WHERE m.id IN (SELECT id FROM audit_media) OR m.id IN (SELECT id FROM pi_media)
 ORDER BY m.id;

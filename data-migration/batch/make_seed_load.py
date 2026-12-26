@@ -10,6 +10,8 @@
 kakao_place_ids와 places, 해외 장소는 google_places와 google_place_ids). 운영에 이미 있는 게시물은 SQL이 찾아 공유만 붙인다.
 새 게시물의 표지 키는 yeogidam/prod/instagram-thumbnails/<shortcode>.webp이고, upload_thumbnails.py가 올린 기록
 (work/upload/uploaded_keys.txt)에 있을 때만 넣는다. 올리지 않은 게시물은 표지 없이 들어가니 먼저 올린다.
+표지를 만들거나 올린 기록이 없는 게시물이 있으면 멈추고, 일부러 넣을 때만 --allow-no-cover를 붙인다. 확인(preflight.sql)이 실패했거나
+추출 중인 게시물 때문에 멈추면 걸린 게시물이 표로 나오니 --exclude로 빼고 다시 만든다.
 새 카카오 장소의 사진은 카카오 대표 사진을 먼저 쓰고, 없으면 게시물 표지를 쓴다. 그래서 make_place_photos.py --seed <파일>을 먼저
 돌리고, 넣기 직전에 --upload를 붙여 한 번 더 돌린다.
 --thumbs-prepared를 주면 prepare_thumbnails.py가 만든 로컬 WebP(work/thumbs/<키>)가 있는 키도 넣는다. 정콩 확인 뒤 표지를
@@ -60,7 +62,7 @@ def no_place_photo(place_ids):
     return {i for i in place_ids if photo_key(i) is None}
 
 
-def seed_rows(path, round_, shortcodes, fetched, uploaded):
+def seed_rows(path, round_, shortcodes, fetched, uploaded, exclude=()):
     data = json.load(open(path, encoding="utf-8"))
     places = {str(p["kakao_place_id"]): p for p in data.get("places") or []}
     google_places = {str(g["google_place_id"]): g for g in data.get("google_places") or []}
@@ -74,6 +76,11 @@ def seed_rows(path, round_, shortcodes, fetched, uploaded):
         missing = set(shortcodes) - {r["shortcode"] for r in reels}
         if missing:
             raise SystemExit(f"seed 파일에 없는 shortcode가 있습니다: {sorted(missing)}")
+    if exclude:
+        missing = set(exclude) - {r["shortcode"] for r in reels}
+        if missing:
+            raise SystemExit(f"--exclude에 적은 shortcode가 넣을 게시물에 없습니다: {sorted(missing)}")
+        reels = [r for r in reels if r["shortcode"] not in exclude]
     reel_rows, place_rows, listing, no_thumb, kakao_ids = [], [], [], [], set()
     for reel in reels:
         reel = dict(reel, kakao_place_ids=ids_list(reel.get("kakao_place_ids")), google_place_ids=ids_list(reel.get("google_place_ids")))
@@ -129,6 +136,8 @@ def main():
     parser.add_argument("--seed", help="seed 회차 seed_data.json")
     parser.add_argument("--round", help="seed 파일에서 이 회차(reel의 round 칸)의 게시물만 넣는다")
     parser.add_argument("--shortcodes", nargs="*", help="seed 파일에서 이 게시물만 넣는다")
+    parser.add_argument("--exclude", nargs="*", default=[], help="seed 파일에서 이 게시물은 뺀다(확인이 멈추며 보여 준 게시물)")
+    parser.add_argument("--allow-no-cover", action="store_true", help="표지를 만들거나 올린 기록이 없는 게시물도 넣는다")
     parser.add_argument("--existing", help="공유만 붙일 운영 게시물 번호 파일(한 줄에 하나)")
     parser.add_argument("--member", type=int, help="공유와 보관을 붙일 회원 번호(없으면 게시물만 넣는다)")
     parser.add_argument("--google", help="fetch_google_places.py가 만든 Places API 값 파일(seed에 Google 장소가 있을 때)")
@@ -145,7 +154,8 @@ def main():
     reel_rows, place_rows, listing, no_thumb, commit = [], [], [], [], ""
     if args.seed:
         uploaded = uploaded_keys(args.thumbs_prepared)
-        reel_rows, place_rows, listing, no_thumb, place_ids = seed_rows(args.seed, args.round, args.shortcodes, fetched, uploaded)
+        reel_rows, place_rows, listing, no_thumb, place_ids = seed_rows(args.seed, args.round, args.shortcodes, fetched, uploaded,
+                                                                        args.exclude)
         commit = seed_commit(args.seed)
     if args.existing:
         reel_rows += existing_rows(args.existing, len(reel_rows))
@@ -182,7 +192,12 @@ def main():
         print(f"알림: 카카오 대표 사진이 없는 seed 카카오 장소 {len(kakao)}곳은 운영에 없으면 게시물 표지로 들어갑니다"
               f"(사진을 받지 않았으면 make_place_photos.py --seed부터 돌립니다): {', '.join(sorted(kakao)[:10])}")
     if no_thumb:
-        print(f"알림: 표지를 올린 기록이 없는 seed 게시물 {len(no_thumb)}개는 운영에 없으면 표지 없이 들어갑니다: {', '.join(no_thumb[:10])}")
+        text = f"표지를 올린 기록이 없는 seed 게시물이 {len(no_thumb)}개 있습니다: {', '.join(no_thumb[:10])}"
+        if not args.allow_no_cover:
+            # 표지 없이 넣으면 게시물과 새 Google 장소가 사진 없이 남고, 넣은 뒤 채우는 도구가 없다(2026-12-26).
+            raise SystemExit(f"멈춤: {text}\nprepare_thumbnails.py --only seed로 표지를 만들고 --thumbs-prepared를 붙입니다. "
+                             "운영에 이미 있는 게시물이거나 표지 없이 넣기로 했으면 --allow-no-cover를 붙입니다.")
+        print(f"알림: {text}. 운영에 없으면 표지 없이 들어갑니다.")
 
     out_dir = os.path.join(ROOT, "work", "batch", args.name)
     os.makedirs(out_dir, exist_ok=True)

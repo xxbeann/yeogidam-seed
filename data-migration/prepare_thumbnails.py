@@ -6,7 +6,8 @@
 
 seed       ../seed/zones/*/rounds/*/seed_data.json의 reels[].thumbnail_file을 읽는다. 같은 shortcode가 여러 회차에 있으면
            round.json의 loaded_at이 가장 늦은 회차를 쓰고, 날짜가 같으면 경로를 정렬해 뒤에 오는 회차를 쓴다.
-instagram  work/images/instagram.jsonl에서 id마다 마지막 줄을 보고 status가 ok인 이미지만 쓴다.
+instagram  work/images/instagram.jsonl에서 id마다 마지막 줄을 보고 status가 ok인 이미지만 쓴다. 시드에도 있는 shortcode는 시드 원본을
+           쓰고, 시드 원본 파일이 없을 때만 instagram 원본을 쓴다.
 kakao      work/images/kakao.jsonl을 같은 방식으로 읽는다. fetch_images.py가 덧붙이는 중에 깨진 줄은 건너뛴다.
 
 결과 파일은 work/thumbs/ 아래에 두고, work/thumbs/ 아래 경로를 그대로 S3 키로 쓴다. 확장자는 --format을 따른다.
@@ -122,7 +123,14 @@ def fetched_sources(kind):
 def load_targets(seed_dir, extension=".webp"):
     sources = {"seed_cover": seed_sources(seed_dir), "instagram": fetched_sources("instagram"),
                "kakao": fetched_sources("kakao")}
+    # 적재한 뒤 시드 사진 폴더를 비우므로, 시드 원본이 없는 게시물은 따로 받은 instagram 원본으로 만든다(2026-12-26).
     overlap = sources["instagram"].keys() & sources["seed_cover"].keys()
+    lost = {code for code in overlap if not os.path.exists(sources["seed_cover"][code]) and os.path.exists(sources["instagram"][code])}
+    if lost:
+        print(f"시드 원본이 없는 shortcode {len(lost)}개는 instagram 원본으로 만듭니다.")
+        for shortcode in lost:
+            del sources["seed_cover"][shortcode]
+        overlap -= lost
     if overlap:
         print(f"시드에도 있는 instagram shortcode {len(overlap)}개는 시드 표지로 만듭니다.")
         for shortcode in overlap:

@@ -7,7 +7,7 @@
 -- - 게시물이 운영에 없으면 SEEDED, 성공, 버전 0으로 넣는다(캡션, 작성자, 표지 키는 seed 값). 장소는 seed 순서대로 붙인다.
 -- - 게시물이 운영에 이미 있으면 게시물과 장소는 건드리지 않는다. 성공 게시물이 아니거나 추출 중인 공유가 있으면 멈춘다.
 -- - 장소는 26_fill_batch.sql처럼 (map_provider, external_place_id)로 찾고, 없으면 넣는다(사진은 카카오 대표 사진 KAKAO를 먼저 쓰고,
---   없으면 그 장소가 처음 나온 게시물의 표지 INSTAGRAM). 운영에 있던 장소는 영업시간과 메뉴가 비어 있을 때만 채운다.
+--   없으면 그 장소가 나온 새 게시물 가운데 표지가 있는 첫 게시물의 표지 INSTAGRAM). 운영에 있던 장소는 영업시간과 메뉴가 비어 있을 때만 채운다.
 -- - @member가 있으면 게시물마다 그 회원의 공유를 하나 넣는다(지우지 않은 공유가 이미 있으면 넘긴다). 공유한 게시물의 장소는
 --   모두 보관하고(없을 때만) 공유마다 잇는다. 공유 시각은 넣는 시각에서 순서대로 1초씩 앞당겨 첫 게시물이 히스토리 맨 위에 온다.
 -- - 기록은 mg_batch, map_media(넣은 게시물), map_place, map_share(넣은 공유, src_reel_id는 UUID), mg_conv_row(게시물의 장소,
@@ -105,7 +105,15 @@ SELECT IF(@member IS NULL OR EXISTS (SELECT 1 FROM {{TARGET}}.members WHERE id =
           (SELECT 'stop' UNION SELECT 'member not found')) AS assert_member;
 SELECT IF(NOT EXISTS (SELECT 1 FROM sl_reel WHERE given_media_id IS NOT NULL AND media_id IS NULL), 'ok',
           (SELECT 'stop' UNION SELECT 'given media not found')) AS assert_given_media;
--- 운영에 있던 게시물은 성공 게시물이어야 하고 추출 중인 공유가 없어야 한다.
+-- 운영에 있던 게시물은 성공 게시물이어야 하고 추출 중인 공유가 없어야 한다. 걸린 게시물은 멈추기 전에 표로 보여 주니
+-- make_seed_load.py --exclude로 빼고 다시 만든다.
+SELECT r.shortcode AS blocked_shortcode, r.media_id, r.media_status,
+       (SELECT COUNT(*) FROM {{TARGET}}.shared_media s WHERE s.media_id = r.media_id AND s.extraction_status = 'EXTRACTING') AS extracting_shares
+FROM sl_reel r
+WHERE r.existed = 1
+  AND (r.media_status <> 'SUCCEEDED'
+       OR EXISTS (SELECT 1 FROM {{TARGET}}.shared_media s WHERE s.media_id = r.media_id AND s.extraction_status = 'EXTRACTING'))
+ORDER BY r.ord;
 SELECT IF(NOT EXISTS (SELECT 1 FROM sl_reel r
                       WHERE r.existed = 1
                         AND (r.media_status <> 'SUCCEEDED'
@@ -179,20 +187,20 @@ SET @now = UTC_TIMESTAMP(6);
 SELECT COUNT(*) INTO @locked_media FROM {{TARGET}}.media WHERE id IN (SELECT media_id FROM sl_reel WHERE existed = 1) FOR UPDATE;
 
 -- ==== apply ====
--- 1. 장소: 새 게시물의 장소 가운데 운영에 없는 장소를 한 번씩 넣는다. 사진은 카카오 대표 사진을 먼저 쓰고, 없으면 그 장소가 처음 나온 게시물의
---    표지를 쓴다(앱의 PlaceThumbnailService와 같은 순서).
+-- 1. 장소: 새 게시물의 장소 가운데 운영에 없는 장소를 한 번씩 넣는다. 사진은 카카오 대표 사진을 먼저 쓰고, 없으면 그 장소가 나온 새 게시물 가운데
+--    표지가 있는 첫 게시물의 표지를 쓴다(앱의 PlaceThumbnailService와 같은 순서).
 INSERT INTO {{TARGET}}.places (map_provider, external_place_id, country_code, kakao_place_id, name, category, land_lot_address,
                                road_address, latitude, longitude, kakao_place_url, telephone, thumbnail_key, thumbnail_source,
                                opening_hours, menus, created_at)
 SELECT p.map_provider, p.external_place_id, p.country_code, IF(p.map_provider = 'KAKAO', p.external_place_id, NULL), p.name,
        p.category, p.land_lot_address, p.road_address, p.latitude, p.longitude, p.kakao_place_url, p.telephone,
-       COALESCE(p.thumbnail_key, r.thumbnail_key),
-       CASE WHEN p.thumbnail_key IS NOT NULL THEN 'KAKAO' WHEN r.thumbnail_key IS NOT NULL THEN 'INSTAGRAM' END, p.opening_hours, p.menus, @now
-FROM (SELECT p.place_key, MIN(p.reel_ord) AS reel_ord
+       COALESCE(p.thumbnail_key, c.thumbnail_key),
+       CASE WHEN p.thumbnail_key IS NOT NULL THEN 'KAKAO' WHEN c.thumbnail_key IS NOT NULL THEN 'INSTAGRAM' END, p.opening_hours, p.menus, @now
+FROM (SELECT p.place_key, MIN(p.reel_ord) AS reel_ord, MIN(IF(r.thumbnail_key IS NULL, NULL, p.reel_ord)) AS cover_ord
       FROM sl_place p JOIN sl_reel r ON r.ord = p.reel_ord
       WHERE r.existed = 0 AND p.place_new = 1 GROUP BY p.place_key) f
 JOIN sl_place p ON p.place_key = f.place_key AND p.reel_ord = f.reel_ord
-JOIN sl_reel r ON r.ord = p.reel_ord
+LEFT JOIN sl_reel c ON c.ord = f.cover_ord
 ORDER BY p.reel_ord, p.slot;
 UPDATE sl_place p
 JOIN {{TARGET}}.places c ON c.map_provider = p.map_provider AND c.external_place_id = p.external_place_id

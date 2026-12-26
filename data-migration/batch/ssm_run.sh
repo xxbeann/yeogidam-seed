@@ -3,13 +3,16 @@
 #   bash run.sh unpack  batch-*.sql 앞부분을 잘라 확인 부분(preflight-*.sql)을 만들고 묶음 파일의 sha256을 맞춘다
 #   bash run.sh check   확인 부분만 돌린다(운영은 읽기만 하고, 작업용 DB에는 작업 표만 쓴다)
 #   bash run.sh dump    운영 DB와 작업용 DB 덤프를 ~/yeogidam-migration에 남긴다
-#   bash run.sh apply   덤프가 끝났을 때만 고치기를 차례로 넣는다(하나가 멈추면 뒤의 고치기는 돌리지 않는다)
+#   bash run.sh photos  고치기 SQL에 적힌 사진 키가 S3에 모두 있는지 본다(apply가 넣기 전에 스스로 부른다)
+#   bash run.sh apply   덤프가 끝났고 사진이 S3에 모두 있을 때만 고치기를 차례로 넣는다(하나가 멈추면 뒤의 고치기는 돌리지 않는다)
 # 출력 전체는 이 폴더의 check-*.txt와 apply-*.txt에 남고, 화면에는 행이 많은 표를 앞 3행만 보여 준다.
 set -euo pipefail
 cd "$(dirname "$0")"
 FIXES=(__FIXES__)
 TARGET=__TARGET__
 STAGE=__STAGE__
+BUCKET=__BUCKET__
+REGION=__REGION__
 CNF=${CNF:-$HOME/yeogidam-migration/my.cnf}
 SSL=${SSL-"--ssl"}
 DUMP_DIR=${DUMP_DIR:-$HOME/yeogidam-migration}
@@ -93,6 +96,26 @@ dump() {
     echo "== 덤프 끝: 두 줄 모두 Dump completed면 bash run.sh apply =="
 }
 
+# 올리지 않은 사진 키를 넣으면 앱에서 사진이 깨지므로, SQL에 적힌 키를 S3 목록과 맞춘다.
+photos() {
+    local prefix missing
+    [ -s THUMB_KEYS ] || { echo "SQL에 적힌 사진 키가 없습니다."; return 0; }
+    : > s3-keys.txt
+    while read -r prefix; do
+        aws s3api list-objects-v2 --bucket "$BUCKET" --region "$REGION" --prefix "$prefix" --query 'Contents[].Key' --output text \
+            < /dev/null > s3-list.txt || die "S3 목록을 읽지 못했습니다: $prefix"
+        tr -s '[:space:]' '\n' < s3-list.txt >> s3-keys.txt
+    done < <(sed 's#[^/]*$##' THUMB_KEYS | sort -u)
+    LC_ALL=C sort -u s3-keys.txt -o s3-keys.txt
+    missing=$(LC_ALL=C sort -u THUMB_KEYS | LC_ALL=C comm -23 - s3-keys.txt)
+    rm -f s3-list.txt s3-keys.txt
+    if [ -n "$missing" ]; then
+        printf '%s\n' "$missing" | head -10
+        die "S3에 없는 사진이 $(printf '%s\n' "$missing" | wc -l | tr -d ' ')장 있습니다. 사진을 올린 뒤 다시 돌립니다."
+    fi
+    echo "S3 확인: SQL에 적힌 사진 $(wc -l < THUMB_KEYS | tr -d ' ')장이 모두 있습니다."
+}
+
 apply() {
     local ts f
     [ -s dump.txt ] || die "덤프가 없습니다. 먼저 bash run.sh dump를 돌립니다."
@@ -101,6 +124,7 @@ apply() {
         tail -1 "$f" | grep -q '^-- Dump completed' || die "덤프가 끝나지 않았습니다: $f"
     done
     sha256sum -c SHA256SUMS
+    photos
     run_each 넣기 apply batch
     echo "== 넣기 끝: 화면 출력을 보내 주세요 =="
 }
@@ -109,6 +133,7 @@ case "${1:-}" in
     unpack) unpack ;;
     check) check ;;
     dump) dump ;;
+    photos) photos ;;
     apply) apply ;;
-    *) echo "사용: bash run.sh unpack | check | dump | apply" >&2; exit 2 ;;
+    *) echo "사용: bash run.sh unpack | check | dump | photos | apply" >&2; exit 2 ;;
 esac

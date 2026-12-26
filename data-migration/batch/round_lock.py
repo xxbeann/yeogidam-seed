@@ -2,7 +2,7 @@
 
 사용(data-migration/에서, git pull 바로 뒤):
   python3 batch/round_lock.py show
-  python3 batch/round_lock.py start --round 2026-11-23 --by 러키   # 비어 있을 때만 잡는다. 잡은 뒤 커밋하고 push 해서 알린다
+  python3 batch/round_lock.py start --round 2026-11-23 --by 러키   # 비어 있거나 같은 사람이 잡은 회차일 때만 잡는다. 잡은 뒤 커밋하고 push 해서 알린다
   python3 batch/round_lock.py clear --round 2026-11-23              # 회차를 그만둘 때(넣기까지 마치면 make_records.py --write-state 가 비운다)
 """
 import argparse
@@ -28,6 +28,9 @@ def main():
             raise SystemExit("--by 로 맡은 사람을 적습니다.")
         if cur and cur.get("round") != rnd.name:
             raise SystemExit(f"다른 회차가 진행 중입니다: {cur}. 맡은 사람에게 확인한 뒤에만 clear 합니다.")
+        if cur and cur.get("by") != args.by:
+            raise SystemExit(f"같은 이름의 회차가 이미 있습니다(맡은 사람 {cur.get('by')}, 잡은 시각 {cur.get('startedAt')}). "
+                             "맡은 사람에게 확인하고, 따로 도는 회차면 이름을 바꿉니다(예: 2026-11-23-2).")
         state["inProgress"] = {"round": rnd.name, "by": args.by, "startedAt": dt.datetime.now(rl.KST).isoformat(timespec="minutes")}
         rl.save_state(state)
         print(f"회차 {rnd.name} 을 {args.by} 이름으로 잡았습니다. data-migration/batch/round_state.json 을 커밋하고 push 해서 알립니다.")

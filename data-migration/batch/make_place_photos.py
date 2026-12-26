@@ -15,6 +15,7 @@ ssh를 쓸 수 없어 S3에 올리지 못하는 회차는 사진을 받지 않�
 """
 import argparse
 import ast
+import csv
 import datetime as dt
 import glob
 import json
@@ -124,6 +125,20 @@ def download(fi, place_id, saved):
     return {"status": "ok", "file": name, "bytes": len(body), "type": kind, "source": source, "host": (parts.hostname or "").lower()}
 
 
+def received_photos():
+    """받은 기록(kakao.jsonl)의 마지막 줄이 ok인 장소 번호."""
+    sys.path.insert(0, ROOT)
+    import prepare_thumbnails as pt
+    return set(pt.fetched_sources("kakao"))
+
+
+def thumbnail_states():
+    """prepare_thumbnails.py가 쓴 결과 표에서 카카오 장소마다 상태를 읽는다(ok, rejected_small, error, missing_source)."""
+    path = os.path.join(ROOT, "work", "thumbnails-webp.tsv")
+    with open(path, encoding="utf-8") as f:
+        return {row["id"]: row["status"] for row in csv.DictReader(f, delimiter="\t") if row["origin"] == "kakao"}
+
+
 def fetch(ids):
     sys.path.insert(0, ROOT)
     import fetch_images as fi
@@ -148,9 +163,19 @@ def fetch(ids):
             print(f"  {place_id}: 받지 못했습니다({record['reason']}). 다시 돌리면 다시 받습니다.")
         if blocked >= fi.BLOCKED_LIMIT:
             raise SystemExit("403이나 429가 연달아 나와 멈춥니다. 시간을 두고 다시 돌립니다.")
-    if pending:
+    # 받은 기록이 ok인데 WebP가 없으면 이번에 받은 것이 없어도 줄인다. 앞 실행이 줄이다가 멈춘 사진이 게시물 표지로 남지 않는다(2026-12-26).
+    received = received_photos()
+    if any(i in received and photo_key(i) is None for i in ids):
         subprocess.run(["python3", os.path.join(ROOT, "prepare_thumbnails.py"), "--only", "kakao"], check=True, cwd=ROOT,
                        stdout=subprocess.DEVNULL)
+        states = thumbnail_states()
+        left = [i for i in ids if i in received and photo_key(i) is None]
+        small = [i for i in left if states.get(i) == "rejected_small"]
+        broken = [f"{i}({states.get(i, '결과 표에 없음')})" for i in left if i not in small]
+        if small:
+            print(f"긴 변이 400px보다 짧아 게시물 표지를 쓸 곳 {len(small)}: {', '.join(small[:20])}")
+        if broken:
+            print(f"주의: 사진을 받았는데 WebP로 바꾸지 못한 곳 {len(broken)}: {', '.join(broken[:20])}. 원인을 고치고 다시 돌립니다.")
     ready = [i for i in ids if photo_key(i)]
     rest = [i for i in ids if not photo_key(i)]
     print(f"카카오 사진을 쓸 곳 {len(ready)}, 게시물 표지로 남을 곳 {len(rest)}{': ' + ', '.join(rest[:20]) if rest else ''}")

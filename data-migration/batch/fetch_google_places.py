@@ -16,6 +16,7 @@ import fcntl
 import glob
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -123,6 +124,11 @@ def country(document):
     return None
 
 
+def plain_address(address, country_code):
+    """주소 끝에 붙는 나라 코드를 뗀다. 2026-12-26부터 「…, 506-0025 JP」처럼 오는 때가 있는데, 앞서 넣은 장소에는 없는 표기다."""
+    return re.sub(rf",?\s+{re.escape(country_code)}$", "", address) if address and country_code else address
+
+
 def place_details(place_id, region_code, key):
     # 앱의 Text Search처럼 regionCode에 장소의 나라를 넣는다. 넣지 않으면 formattedAddress에 「일본」 같은 나라 이름이 붙는다.
     query = urllib.parse.urlencode({"languageCode": LANGUAGE_CODE, "regionCode": region_code})
@@ -181,7 +187,7 @@ def main():
             "id": document.get("id"),
             "name": (document.get("displayName") or {}).get("text"),
             "nameLanguage": (document.get("displayName") or {}).get("languageCode"),
-            "address": document.get("formattedAddress"),
+            "address": plain_address(document.get("formattedAddress"), country(document)),
             "latitude": location.get("latitude"),
             "longitude": location.get("longitude"),
             "country": country(document),

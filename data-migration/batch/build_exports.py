@@ -7,6 +7,7 @@
   work/failed_<꼬리표>/failed.json                 기준 시각 뒤 새로 실패한 게시물(1. 실패 게시물 다시 뽑기)
   work/link_audit_<꼬리표>/media.json, checkpoint.json   지난 감사 뒤 앱이 장소를 붙인 성공 게시물(2. 성공 게시물 검사)
   work/place_details_<꼬리표>/places.json, media.json    영업시간이나 메뉴가 빈 앱 KAKAO 장소(3. 영업시간과 메뉴 채우기)
+  work/read/<읽기 폴더>/login_caption.tsv          앱이 인스타 로그인 문구를 캡션으로 저장한 게시물(있을 때만 쓴다)
   work/read/<읽기 폴더>/summary.json               숫자 요약(새 제보, 실패 수, 다음 회차 기준값). 뒤 단계가 읽는다.
 """
 import argparse
@@ -19,6 +20,7 @@ import re
 
 import roundlib as rl
 
+LOGIN_CAPTION = "Instagram을 다시 방문"  # 운영 서버가 인스타 로그인 페이지를 받았을 때 앱이 캡션으로 저장하는 문구(make_meta_fix.py와 같다)
 ACCOUNTS = os.path.join(rl.DM, "user-report", "accounts.tsv")
 
 
@@ -137,6 +139,15 @@ def main():
                           "note": "시각은 모두 UTC다. members는 공유한 회원 수, sharedBy는 회원 구분표(user-report accounts.tsv)로 가른 값이고 회원 번호는 넣지 않았다. 캡션의 @계정은 @…로 가렸다.",
                           "count": len(failed), "media": failed})
 
+    # 캡션이 로그인 문구인 게시물 목록. login_captions.py와 make_meta_fix.py가 읽고, 없으면 두 도구를 돌리지 않는다.
+    login = sorted({(r["mediaId"], r["shortcode"], "T" if r["thumbnailKey"] else "N") for r in rows
+                    if r["kind"] in ("failed", "media") and LOGIN_CAPTION in (r["caption"] or "")})
+    login_path = os.path.join(rnd.read_dir, "login_caption.tsv")
+    if login:
+        rl.write_private(login_path, "media_id\tshortcode\tthumb\n" + "".join("\t".join(map(str, row)) + "\n" for row in login))
+    elif os.path.exists(login_path):
+        os.remove(login_path)
+
     # 숫자 요약(뒤 단계가 읽는다, 개인 정보 없음)
     ids = [int(x) for x in (vertical(counts, "failed_media_ids") or "").split(",") if x]
     seed_ids = rl.rds_failed_ids()
@@ -161,6 +172,8 @@ def main():
 
     print(f"새 제보 {len(summary['reports'])}건: " + ", ".join(f"{r['reportId']}번 {r['mediaId']} {r['shortcode']} {r['verdict']}" for r in summary["reports"]))
     print(f"새 실패 게시물 {len(failed)}개: " + ", ".join(f"{f['mediaId']} {f['failureReason']}{'' if f['hasThumbnail'] else ' 표지 없음'}" for f in failed))
+    if login:
+        print(f"캡션이 인스타 로그인 문구인 게시물 {len(login)}개를 login_caption.tsv에 적었습니다. login_captions.py를 먼저 돌립니다.")
     print(f"운영 실패 게시물 {summary['failedMedia']}, 실패 공유 {summary['failedShares']}, seed 실패 목록 {len(seed_ids)}, seed 밖 실패 {new_failed}, seed 에만 있는 것 {summary['seedIdsNotFailed']}")
     print(f"성공 게시물 검사 {len(amedia)}개, 연결 {audit['links']}건(앱이 새로 붙인 것 {audit['newAppLinks']}, {dict(providers)})")
     print(f"영업시간과 메뉴 대상 장소 {len(plist)}곳, 게시물 {len(pmedia)}개" + (f", 게시물을 못 찾은 media {sorted(lost)}" if lost else ""))

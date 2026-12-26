@@ -122,12 +122,31 @@ python3 run_sql.py --env prod --cnf <접속 파일> --set kind=delta --set final
 2026-11-19부터 새 시드 게시물은 `batch/make_seed_load.py`와 `sql/29_load_seed.sql`로 넣는다. 아래 두 절(「시드 게시물만 먼저 넣기」, 「출시 뒤 시드 반영」)의 보충 실행(`export_data.py`, `20_apply.sql`)은 기록으로만 둔다. 보충 실행은 Google 장소와 영업시간과 메뉴를 읽지 않는다.
 
 1. `round_lock.py show`로 진행 중인 정기 회차가 없는지 본다. 있으면 끝날 때까지 기다린다.
-2. `make_place_photos.py --seed <seed_data.json>`으로 카카오 대표 사진을, `prepare_thumbnails.py --only seed`로 표지를 준비한다. 표지 원본은 seed-data가 지우기 전에 줄여 둔다.
-3. Google 장소가 있으면 `fetch_google_places.py --file <seed_data.json> --out <파일>`로 값을 받는다. 1분에 45번 아래로 부르므로 1,000곳에 25분쯤 걸린다.
-4. `make_seed_load.py --seed <seed_data.json> --round <회차> --google <파일> --thumbs-prepared --name <회차>`로 SQL을 만들고, 운영에서 `preflight.sql`로 확인과 미리 보기를 돌린다(운영은 읽기만 한다). 실패했거나 추출 중인 게시물이 섞이면 멈추므로 그 글은 정기 회차로 넘긴다. 이름이나 도로명이 다른 기존 장소 목록도 본다.
-5. 회원 정보가 없는 표를 로컬 MySQL에 복제해 넣기와 되돌리기를 해 보고, 숫자를 정콩에게 보여 넣으라는 답을 받는다.
-6. 덤프 둘을 뜨고, `upload_thumbnails.py --only instagram --apply`와 `make_place_photos.py --seed <파일> --upload`로 사진을 올린 뒤 `batch.sql`을 넣는다.
-7. 회원 행(공유, 보관, 보관 연결)이 그대로인지와 새 장소의 `thumbnail_source`별 수를 보고, `round_state.json`의 `lastBatchId`, 이 파일, 노션 batch 표에 적은 뒤 덤프를 지운다.
+2. `make_place_photos.py --seed <seed_data.json>`으로 카카오 대표 사진을, `prepare_thumbnails.py --only seed`로 표지를 준비한다. 표지 원본은 seed-data가 지우기 전에 줄여 둔다. 「WebP로 바꾸지 못한 곳」이 나오면 원인을 고치고 다시 돌린다.
+3. Google 장소가 있으면 `fetch_google_places.py --file <seed_data.json> --out <파일>`로 값을 받는다. 1분에 45번 아래로 부르므로 1,000곳에 25분쯤 걸린다. 게시물 몇 개만 넣을 때는 필요한 장소만 `{"google_places": [...]}` 파일로 만들어 넘긴다.
+4. `make_seed_load.py --seed <seed_data.json> --round <회차> --google <파일> --thumbs-prepared --name <이름>`으로 SQL을 만든다. 표지가 없는 게시물이 있으면 멈춘다.
+5. 묶음을 만들어 서버로 보내고 확인만 돌린다. 운영은 읽기만 하고 작업용 DB에는 작업 표만 쓴다.
+
+   ```bash
+   python3 batch/make_ssm_bundle.py --name <묶음> <이름>
+   python3 batch/remote.py --out work/ssm/<묶음>/send.out 'umask 077; cat > ~/yeogidam-migration/<묶음>.tgz && cd ~/yeogidam-migration && tar xzf <묶음>.tgz && cd <묶음> && bash run.sh unpack' < work/ssm/<묶음>/<묶음>.tgz
+   python3 batch/remote.py --out work/ssm/<묶음>/check.out 'cd ~/yeogidam-migration/<묶음> && bash run.sh check' < /dev/null
+   ```
+
+   실패했거나 추출 중인 게시물이 섞이면 `blocked_shortcode` 표에 나오고 멈춘다. 그 글은 `--exclude`로 빼서 4번부터 다시 하고, 정기 회차로 넘긴다. 이름이나 도로명이 다른 기존 장소 목록도 본다.
+6. 회원 정보가 없는 표를 로컬 MySQL에 복제해 넣기와 되돌리기를 해 보고, 숫자를 정콩에게 보여 넣으라는 답을 받는다.
+7. 넣으라는 답을 받으면 사진을 올리고, 덤프를 뜬 뒤 넣는다. `run.sh apply`는 덤프가 끝나지 않았거나 SQL에 적힌 사진이 S3에 하나라도 없으면 멈춘다. 넣기 전과 뒤에 아래 확인 쿼리를 한 번씩 돌린다.
+
+   ```bash
+   python3 upload_thumbnails.py --only instagram --apply
+   python3 batch/make_place_photos.py --seed <seed_data.json> --upload
+   python3 batch/remote.py --out work/ssm/<묶음>/dump.out 'cd ~/yeogidam-migration/<묶음> && bash run.sh dump' < /dev/null
+   python3 batch/remote.py --out work/ssm/<묶음>/apply.out 'cd ~/yeogidam-migration/<묶음> && bash run.sh apply' < /dev/null
+   python3 batch/remote.py --out work/ssm/<묶음>/after.out 'mysql --defaults-extra-file=$HOME/yeogidam-migration/my.cnf --ssl --default-character-set=utf8mb4 --table yeogidam' < sql/32_seed_load_counts.sql
+   ```
+
+8. `sql/32_seed_load_counts.sql`의 회원 행 수가 넣기 전과 같은지 본다. 그 사이 회원이 공유했으면 그만큼만 는다. 마지막 batch가 새로 넣은 장소의 `thumbnail_source`별 수에서 KAKAO 장소의 INSTAGRAM은 카카오 대표 사진이 없는 곳이고, 사진이 없는 게시물과 장소는 0이어야 한다.
+9. `round_state.json`의 `lastBatchId`, 이 파일, 노션 batch 표에 적은 뒤 서버의 덤프와 묶음을 지운다.
 
 되돌리기는 `make_batch.py --rollback <번호>`이고, 늦은 batch부터 하나씩 되돌린다. 뒤에 넣은 batch가 남아 있으면 SQL이 멈춘다.
 
@@ -570,6 +589,13 @@ python3 run_sql.py --env prod --cnf <접속 파일> sql/30_verify.sql           
   - place_photo_20261226_3: 게시물 표지로 남아 있던 카카오 장소 98곳(batch 1, 2, 8, 12의 96곳과 앱이 만든 2곳)의 카카오맵 상세를 다시 읽어, 대표 사진이 있는 19곳을 바꿨다. 나머지는 대표 사진 없음 67, 장소 페이지 없음 11, 사진 형식 오류 1이다. 카카오 장소의 사진은 카카오 대표 사진 22,987곳, 게시물 표지 251곳이 되었다.
   - Places API가 이번에는 주소 끝에 「JP」를 붙여 돌려줘서, 앞서 넣은 일본 장소와 맞추려고 떼고 넣었다.
   - 로컬 복제본에서 네 파일을 차례로 넣어 보고 기존 값이 덮이지 않는 것을 확인했다. 사진 21장은 넣기 전에 S3에 올렸고, 덤프 둘은 확인 뒤 지웠다.
+- 2026-12-26 콜드 리뷰에서 나온 도구 고치기(seed-data가 새 사본에서 두 절차를 돌려 본 결과, 운영 값은 바꾸지 않음). batch 110, 111, relink_reco2_20261226, place_photo_20261226_3에 틀린 값은 없었다.
+  - 사진: `make_place_photos.py`는 받은 사진 가운데 WebP가 없는 것이 있으면 늘 다시 줄이고, 작아서 버린 곳과 바꾸지 못한 곳을 따로 찍는다. `prepare_thumbnails.py`는 시드 원본이 없으면 instagram 원본을 쓴다.
+  - 시드 적재: `make_seed_load.py`는 표지가 없는 게시물이 있으면 멈추고(`--allow-no-cover`로만 허락), `--exclude`로 게시물을 뺄 수 있다. `29_load_seed.sql`은 걸린 게시물을 표로 보여 주고, 새 장소에 표지가 있는 첫 게시물의 표지를 쓴다.
+  - 넣기: `run.sh apply`는 SQL에 적힌 사진이 S3에 모두 있는지 본 뒤에만 넣는다. 사진만 따로 볼 때는 `run.sh photos`를 돌린다.
+  - 회차: `round_lock.py`는 같은 이름이라도 맡은 사람이 다르면 멈춘다. `build_exports.py`는 캡션이 인스타 로그인 문구인 게시물을 `login_caption.tsv`에 적는다.
+  - Google 주소: `fetch_google_places.py`는 주소 끝에 붙은 나라 코드를 뗀다.
+  - 지어낸 자료와 로컬 임시 DB로 고친 길을 모두 돌려 봤고, 읽기 SQL과 S3 대조는 운영 서버에서도 읽기만 해서 확인했다.
 - `40_rollback.sql`은 `25_convert_failed.sql`이 바꾼 행과 이 실행이 넣은 보관과 연결을 되돌린다. `20_apply.sql`이 같은 실행에서 바꾼 C 묶음 게시물과 공유의 상태, 게시물의 장소는 되돌리지 않으므로 실행 전 덤프로 돌린다(batch 7, 8과 같다).
 
 ## 2026-10-17 결정 7 사진 보충

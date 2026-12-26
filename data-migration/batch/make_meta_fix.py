@@ -29,6 +29,8 @@ q = mcf.q
 
 def load_targets(rnd, skip):
     path = os.path.join(rnd.read_dir, "login_caption.tsv")
+    if not os.path.exists(path):   # build_exports.py는 로그인 문구 캡션이 있을 때만 이 파일을 쓴다
+        return []
     rows = list(csv.DictReader(open(path, encoding="utf-8"), delimiter="\t"))
     return [r for r in rows if int(r["media_id"]) not in skip]
 
@@ -48,6 +50,8 @@ def cover_fix_media(rnd):
 
 def pick(rnd, skip):
     targets = load_targets(rnd, skip)
+    if not targets:
+        return []
     restore = load_restore(rnd)
     by_cover = cover_fix_media(rnd)
     items, problems = [], []

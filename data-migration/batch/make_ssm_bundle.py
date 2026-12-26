@@ -15,13 +15,22 @@ import hashlib
 import html
 import io
 import os
+import re
 import tarfile
 
 from make_batch import ROOT
 
+# 고치기 SQL이 넣는 사진 키. run.sh apply가 S3에 모두 있는지 본 뒤에만 넣는다(2026-12-26).
+THUMB_KEY = re.compile(rb"yeogidam/prod/(?:instagram|place)-thumbnails/[A-Za-z0-9_-]+\.(?:webp|jpg)")
 RUN_TEMPLATE = os.path.join(ROOT, "batch", "ssm_run.sh")
 LINE = 76
 PART_CHARS = 12000  # 덩어리 하나에 붙여 넣는 base64 글자 수(넘으면 덩어리를 나눈다)
+
+
+def s3_place():
+    """upload_thumbnails.py의 버킷과 리전을 글자로 읽는다(그 파일은 부르면 local.env의 접속 값을 찾는다)."""
+    text = open(os.path.join(ROOT, "upload_thumbnails.py"), encoding="utf-8").read()
+    return [re.search(rf'^{name} = "([^"]+)"$', text, re.M).group(1) for name in ("BUCKET", "REGION")]
 
 
 def add(tar, path, data, mode, mtime):
@@ -31,12 +40,13 @@ def add(tar, path, data, mode, mtime):
 
 
 def build_tgz(name, fixes, target, stage):
-    files, sums, cuts = {}, [], []
+    files, sums, cuts, keys = {}, [], [], set()
     for fix in fixes:
         folder = os.path.join(ROOT, "work", "batch", fix)
         batch = open(os.path.join(folder, "batch.sql"), "rb").read()
         preflight = open(os.path.join(folder, "preflight.sql"), "rb").read()
         files[f"batch-{fix}.sql"] = batch
+        keys |= set(THUMB_KEY.findall(batch))
         # 확인 부분은 batch.sql 앞부분과 같아서 묶음에 다시 넣지 않고 서버에서 잘라 만든다(run.sh unpack).
         if batch.startswith(preflight):
             cuts.append(f"{fix} {len(preflight)}")
@@ -45,8 +55,12 @@ def build_tgz(name, fixes, target, stage):
         for kind, data in (("batch", batch), ("preflight", preflight)):
             sums.append(f"{hashlib.sha256(data).hexdigest()}  {kind}-{fix}.sql")
     files["PREFLIGHT"] = ("".join(f"{line}\n" for line in cuts)).encode("utf-8")
+    files["THUMB_KEYS"] = b"".join(key + b"\n" for key in sorted(keys))
+    sums.append(f"{hashlib.sha256(files['THUMB_KEYS']).hexdigest()}  THUMB_KEYS")
+    bucket, region = s3_place()
     run = open(RUN_TEMPLATE, encoding="utf-8").read()
     run = run.replace("__FIXES__", " ".join(fixes)).replace("__TARGET__", target).replace("__STAGE__", stage)
+    run = run.replace("__BUCKET__", bucket).replace("__REGION__", region)
     files["run.sh"] = run.encode("utf-8")
     sums.append(f"{hashlib.sha256(files['run.sh']).hexdigest()}  run.sh")
     files["SHA256SUMS"] = ("\n".join(sums) + "\n").encode("utf-8")
