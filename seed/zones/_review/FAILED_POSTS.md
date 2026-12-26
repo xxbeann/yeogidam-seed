@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (167개)
+# 운영 RDS 에 실패로 남은 게시물 (168개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -9,7 +9,7 @@
 | 분류 | 게시물 |
 |---|---|
 | 장소가 없는 글(뉴스, 정보, 일상) | 58 |
-| 장소 이름을 적지 않음 | 50 |
+| 장소 이름을 적지 않음 | 51 |
 | 상품 소개 | 20 |
 | 카카오에 없음 | 11 |
 | 폐업 | 11 |
@@ -143,6 +143,7 @@
 | 16825 | [DfTymHkoJor](https://www.instagram.com/p/DfTymHkoJor/) | PLACE_NOT_EXTRACTED | 상품 소개 | 캡션은 「꿀벌이 꿀찾아왔어요」 한 줄과 꿀단지 이모지, 해시태그 두 개(#레전드 #꿀팁)뿐이고, 영상은 흰 벽 앞에서 한 사람이 「레전드 꿀벌이 알려주는 날먹 앱 TOP3」 자막과 앱스토어 화면으로 설문조사 앱 패널파워, 페이백 쇼핑 앱 챌린저스, 강의 요약 앱 유니브 AI를 차례로 소개하는 장면이며, 화면 글자는 앱 이름과 상품 정보뿐이고 가게 간판, 상호, 주소가 나오지 않아 장소 이름이 화면과 캡션 어디에도 없음 | _rdsfailed 11-06 |
 | 16822 | [DfAC5iKpw84](https://www.instagram.com/p/DfAC5iKpw84/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 타이베이 만두집(꿔티에와 비빔 우육면) 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음, 가게 이름을 적지 않음(캡션 「위치가 궁금하다면 팔로우 + ‘만두꼭’ 댓글 남겨주세요. DM으로 알려드릴게요!」, 중국어 캡션 「追蹤我＋留言「鍋貼」，就私訊告訴你！」, 영상 끝 자막도 같은 안내) | _rdsfailed 11-19-2 |
 | 16820 | [DfMMk8lpA4q](https://www.instagram.com/p/DfMMk8lpA4q/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 타이베이 시장 볶음밥 가게 소개이고 장소를 DM 으로만 알려 준다고 해서 뽑지 않음, 가게 이름을 적지 않음(캡션 「가게 위치가 궁금하시다면? 팔로우하고 댓글에 ‘시장볶음밥’ 남겨주세요!」, 중국어 캡션 「記得追蹤我，並在留言區留下「市場炒飯」，我就把店家資訊傳給你！」, 영상 끝 자막 「어딘지 궁금하시다면? 팔로우하고 댓글에 '시장볶음밥' 남겨주세요!」) | _rdsfailed 11-19-2 |
+| 16817 | [Dd6iEmLvolL](https://www.instagram.com/p/Dd6iEmLvolL/) | PLACE_NOT_MATCHED | 장소 이름을 적지 않음 | 후쿠오카 마사지 글인데 영상과 캡션에 가게 이름을 적지 않음(댓글로만 알려 줌). 국내 라멘집이 잘못 붙어 있어 빼고, 장소가 남지 않아 실패로 바뀜 | _linkaudit 12-26 |
 | 16802 | [DfBMugby4aX](https://www.instagram.com/p/DfBMugby4aX/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 캡션은 인도네시아어 명언 한 줄과 해시태그(#udangronggeng #lobster #reels), 멘션 @sorotan 뿐이고, 영상은 갯가재로 보이는 갑각류가 든 페트병 상자를 시멘트 바닥에 쏟는 장면이며, 간판, 메뉴판, 자막, 워터마크가 없어 장소 이름이 화면과 캡션 어디에도 없음 | _rdsfailed 11-05 |
 | 16758 | [DfG47Osn0TS](https://www.instagram.com/p/DfG47Osn0TS/) | PLACE_NOT_MATCHED | 카카오에 없음 | 캡션은 경남 밀양의 한옥 스테이 고요담을 소개했는데 앱이 창원 사파동의 카페 고요담을 붙였고, 밀양의 고요담은 카카오 검색 API 와 카카오맵 웹에 없어(not_on_kakao) 정콩 결정으로 연결을 뺐더니 장소가 남지 않아 실패로 바뀜(2026-11-09 relink_linkaudit_20261109) | _linkaudit 11-09 |
 | 16744 | [DchUTeiytOR](https://www.instagram.com/p/DchUTeiytOR/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 숙소 정보를 DM 으로만 알려 주고, 캡션과 영상 어디에도 숙소 이름과 지역이 없음 | _rdsfailed 11-03 |

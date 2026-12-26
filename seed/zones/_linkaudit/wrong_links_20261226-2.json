@@ -1,0 +1,814 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-26",
+ "scope": "이슈 683 해외 글 네 개(DVlYTNIk33_, DX4P4OmzonI, Dd2xEwQz4Ul, Dd6iEmLvolL)에 붙은 국내 카카오 장소를 구글 지도의 옳은 가게로 바꾸고 빠진 칸을 붙인다",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct_google 이 null 이면 뺀다.",
+  "adds 는 게시물에서 빠진 칸이고, google 이 null 인 칸은 붙이지 않으며 reason 에 까닭을 적었다.",
+  "address_place 가 true 인 칸은 구글 지도에 가게가 없어 그 주소의 주소 장소에 가게 이름을 붙인 것이다.",
+  "지점을 간접 단서로 고른 칸은 정콩에게 물어 답을 받았다(zones/_review/ask_user.tsv)."
+ ],
+ "items": [
+  {
+   "link_id": 33425,
+   "wrong_place_id": 16710,
+   "shortcode": "DVlYTNIk33_",
+   "media_id": 16507,
+   "wrong_place_name": "츠키시마몬자모헤지",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJoeziRJ6OGGARNqc5WYYfQn4",
+    "name": "츠키시마 몬자 모헤지 우에노점",
+    "local_name": "月島もんじゃ もへじ 上野",
+    "address": "6 Chome-11-2 Ueno, Taito City, Tokyo 110-0005 일본",
+    "latitude": 35.7104315,
+    "longitude": 139.774573,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "already_linked": null,
+   "reason": "해외 글에 붙은 국내 카카오 장소다. 게시물 2번째 칸 「츠키시마 몬자 모헤지 우에노점」의 옳은 가게로 바꾼다. 2번 사진 카드(츠키시마 몬자 모헤지 우에노점, 月島もんじゃ もへじ 上野, 4.8, 리뷰 8,278개, 23:00 종료)와 이름, 일본어 이름, 별점, 닫는 시각이 같음. 지금 리뷰 10,310개. 바로 옆 「모헤지」(6-10-10 Ueno, 리뷰 12,095개)는 이름이 달라 고르지 않음"
+  },
+  {
+   "link_id": 33426,
+   "wrong_place_id": 16711,
+   "shortcode": "DVlYTNIk33_",
+   "media_id": 16507,
+   "wrong_place_name": "쿠라",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJoWc0a7yLGGARhItMlJx8SYI",
+    "name": "쿠라 스시",
+    "local_name": "くら寿司グローバル旗艦店 銀座",
+    "address": "일본 〒104-0061 Tokyo, Chuo City, Ginza, 3 Chome−2−1 マロニエゲート銀座2 7F",
+    "latitude": 35.6737637,
+    "longitude": 139.7651281,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "already_linked": null,
+   "reason": "해외 글에 붙은 국내 카카오 장소다. 게시물 4번째 칸 「쿠라 스시」의 옳은 가게로 바꾼다. 4번 사진 카드(くら寿司グローバル旗艦店 銀座, 4.1, 리뷰 1,227개, 회전초밥집, 23:00 종료)와 이름, 지점, 별점, 닫는 시각이 같고 글이 긴자 지점이라고 적음. 지금 리뷰 1,940개"
+  },
+  {
+   "link_id": 33427,
+   "wrong_place_id": 16712,
+   "shortcode": "DVlYTNIk33_",
+   "media_id": 16507,
+   "wrong_place_name": "메종드팡",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJ_9oVOZ-LGGARTMN4dW-AI-4",
+    "name": "팡 메종 긴자점",
+    "local_name": "pain·maison 銀座店",
+    "address": "일본 〒104-0061 Tokyo, Chuo City, Ginza, 2 Chome−14−5 1階",
+    "latitude": 35.6715607,
+    "longitude": 139.7705344,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "already_linked": null,
+   "reason": "해외 글에 붙은 국내 카카오 장소다. 게시물 10번째 칸 「팡 메종 긴자점」의 옳은 가게로 바꾼다. 10번 사진 카드(팡 메종 긴자점, 塩パン屋 pain・maison 銀座店, 4.4, 리뷰 2,291개, 19:00 종료)와 이름, 지점, 분류, 닫는 시각이 같고 간판도 같음. 지금 4.3, 리뷰 2,952개, 구글 지도의 일본어 이름에서 「塩パン屋」만 빠짐"
+  },
+  {
+   "link_id": 34436,
+   "wrong_place_id": 17495,
+   "shortcode": "DX4P4OmzonI",
+   "media_id": 16882,
+   "wrong_place_name": "잇신카레&라멘 송도타임스페이스점",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJb1on8ZLmAGARjfrrHZK5tyo",
+    "name": "잇신도 한큐 우메다점",
+    "local_name": "一心堂 阪急うめだ本店",
+    "address": "일본 〒530-0017 Osaka, Kita Ward, Kakudacho, 8−7 阪急うめだ本店 B１F",
+    "latitude": 34.7031237,
+    "longitude": 135.4985618,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "already_linked": null,
+   "reason": "해외 글에 붙은 국내 카카오 장소다. 게시물 2번째 칸 「잇신도 과일모찌」의 옳은 가게로 바꾼다. 오사카에 지점이 4곳(한큐 우메다, 사카이 본점, 다카시마야 오사카, 긴테쓰 아베노하루카스). 6초 화면의 진열장(나무 테두리 두 단, 아래 금빛 턱, 베이지 돌바닥)과 가격표(오른쪽에 사진, 초록 점, 레드멜론 대복 497엔)가 한큐 우메다점의 2026년 7월 후기 사진과 모두 같음. 다카시마야와 아베노는 가격표 사진이 글 위에 있고 진열장 아래 턱이 은색이며, 사카이 본점은 진열장과 포장이 다름"
+  },
+  {
+   "link_id": 34683,
+   "wrong_place_id": 17683,
+   "shortcode": "Dd2xEwQz4Ul",
+   "media_id": 16978,
+   "wrong_place_name": "포차주식시장 강남점",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJ-aotdDIQljURSgElEW7CrOU",
+    "name": "타이동 야시장",
+    "local_name": "台东夜市",
+    "address": "중국 칭다오 시 스베이 구 台东 邮政编码: 266023",
+    "latitude": 36.0825043,
+    "longitude": 120.356308,
+    "country_code": "CN",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "already_linked": null,
+   "reason": "해외 글에 붙은 국내 카카오 장소다. 게시물 1번째 칸 「주식맥주(타이동 야시장)」의 옳은 가게로 바꾼다. 맥주 기계 자체는 구글 지도에 없음(「칭다오 주식맥주」, 「啤酒交易所」로 찾음). 캡션이 「타이동야시장 메인에 있어」라고 적었고, 구글 지도 台东夜市 후기 사진(2026년 4월)에 영상과 같은 둥근 TSINGTAO 맥주 기계와 시세 전광판이 있음"
+  },
+  {
+   "link_id": 34684,
+   "wrong_place_id": 17684,
+   "shortcode": "Dd2xEwQz4Ul",
+   "media_id": 16978,
+   "wrong_place_name": "남이섬 스윙까페&베이커리",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칭다오 글에 붙은 국내 카카오 장소다. 게시물이 소개한 칸이 아니라 뺀다."
+  },
+  {
+   "link_id": 34340,
+   "wrong_place_id": 17412,
+   "shortcode": "Dd6iEmLvolL",
+   "media_id": 16817,
+   "wrong_place_name": "수평선라멘&이자카야",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "후쿠오카 마사지 글인데 영상과 캡션에 가게 이름을 적지 않음(댓글로만 알려 줌). 국내 라멘집이 잘못 붙어 있어 빼고, 장소가 남지 않아 실패로 바뀜"
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DVlYTNIk33_",
+   "media_id": 16507,
+   "order": 1,
+   "name_in_post": "Musashi Bettei Ganryūjima",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJ0eYnmOiLGGAROa8hdiPpP-g",
+    "name": "Musashi Bettei Ganryūjima",
+    "local_name": "武蔵別邸 巌流島",
+    "address": "일본 〒104-0061 Tokyo, Chuo City, Ginza, 7 Chome−2−20 PACIFIC GINZA BLDG, 5F",
+    "latitude": 35.6709732,
+    "longitude": 139.7602265,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "Musashi Bettei Ganryūjima",
+   "reason": "1번 사진의 구글 지도 카드(武蔵別邸 巌流島, 야키니쿠 전문식당, 리뷰 670개, 23:30 종료)와 이름, 일본어 이름, 분류가 같음. 지금 리뷰 972개로 늘어남. 앞서 확인된 ID 를 열어 같은 곳으로 확인"
+  },
+  {
+   "shortcode": "DVlYTNIk33_",
+   "media_id": 16507,
+   "order": 3,
+   "name_in_post": "규카츠 모토무라 아키하바라점",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJAQDcSR2MGGARknKoEnnUrTw",
+    "name": "규카츠 모토무라 아키하바라점",
+    "local_name": "牛かつもと村 秋葉原店",
+    "address": "일본 〒101-0021 Tokyo, Chiyoda City, Sotokanda, 1 Chome−15−18 奥山ビル B1F",
+    "latitude": 35.6977251,
+    "longitude": 139.7716177,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "규카츠 모토무라 아키하바라점",
+   "reason": "3번 사진 카드(규카츠 모토무라 아키하바라점, 牛かつもと村 秋葉原店, 4.8, 리뷰 6,787개)와 이름, 지점, 별점, 가격대가 같음. 지금 리뷰 10,973개"
+  },
+  {
+   "shortcode": "DVlYTNIk33_",
+   "media_id": 16507,
+   "order": 5,
+   "name_in_post": "돈카츠 스즈키",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJGeYlX_mLGGARTlIbc1yzJb4",
+    "name": "돈카츠 스즈키",
+    "local_name": "とんかつ 寿々木",
+    "address": "일본 〒100-0005 Tokyo, Chiyoda City, Marunouchi, 1 Chome−9−1 グランスタ八重北 1階 Yaekita Shokudo",
+    "latitude": 35.682558,
+    "longitude": 139.7680901,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "돈카츠 스즈키",
+   "reason": "5번 사진 카드(とんかつ 寿々木, 4.5, 리뷰 1,442개, 돈까스 전문식당, ¥1,000~2,000)와 이름, 일본어 이름, 별점, 분류, 가격대가 같음. 지금 리뷰 1,652개. 앞서 확인된 ID 를 열어 같은 곳으로 확인"
+  },
+  {
+   "shortcode": "DVlYTNIk33_",
+   "media_id": 16507,
+   "order": 6,
+   "name_in_post": "우나테츠",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJmSH7tdmMGGARuuMDL3ipL04",
+    "name": "우나테츠",
+    "local_name": "新宿うな鐵",
+    "address": "1 Chome-11-2 Kabukicho, Shinjuku City, Tokyo 160-0021 일본",
+    "latitude": 35.6946984,
+    "longitude": 139.7026487,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "우나테츠",
+   "reason": "6번 사진 카드(우나테츠, 新宿うな鐵, 4.1, 리뷰 2,063개, 23:00 종료)와 이름, 일본어 이름, 별점, 닫는 시각이 같음. 지금 리뷰 2,293개. 근처 Unatetsu Hanare(1-22-2 Kabukicho, 4.2, 리뷰 690개)는 이름과 리뷰 수가 달라 고르지 않음"
+  },
+  {
+   "shortcode": "DVlYTNIk33_",
+   "media_id": 16507,
+   "order": 7,
+   "name_in_post": "곤파치 니시아자부",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJEwlemnqLGGARhwMuRpwpkBI",
+    "name": "곤파치 니시아자부(킬빌)",
+    "local_name": "権八 西麻布",
+    "address": "1 Chome-13-11 Nishiazabu, Minato City, Tokyo 106-0031 일본",
+    "latitude": 35.6601742,
+    "longitude": 139.7235797,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "곤파치 니시아자부",
+   "reason": "7번 사진 카드(権八 西麻布, 4.2, 리뷰 7,535개, 이자카야)와 이름, 일본어 이름, 분류가 같고 글이 킬빌 촬영지라고 적음. 지금 리뷰 8,799개. 앞서 확인된 ID 를 열어 같은 곳으로 확인"
+  },
+  {
+   "shortcode": "DVlYTNIk33_",
+   "media_id": 16507,
+   "order": 8,
+   "name_in_post": "멘키 야시마",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJWfXGT6qMGGARUBxJQ1emmT0",
+    "name": "멘키 야시마",
+    "local_name": "讃岐うどん 麺喜やしま 渋谷円山町",
+    "address": "일본 〒150-0044 Tokyo, Shibuya, Maruyamacho, 10−13 サンライズビル 1階",
+    "latitude": 35.6590329,
+    "longitude": 139.6943932,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "멘키 야시마",
+   "reason": "8번 사진 카드(讃岐うどん 麺喜やしま 渋谷円山町, 4.2, 리뷰 757개, 우동 전문점, 11:30 시작)와 이름, 지점, 별점, 여는 시각이 같음. 지금 리뷰 825개"
+  },
+  {
+   "shortcode": "DVlYTNIk33_",
+   "media_id": 16507,
+   "order": 9,
+   "name_in_post": "센트레 더 베이커리",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJE8S0lOSLGGAR84AdzQ71F3I",
+    "name": "센트레 더 베이커리",
+    "local_name": "セントル ザ ベーカリー銀座店",
+    "address": "일본 〒104-0061 Tokyo, Chuo City, Ginza, 1 Chome−2−1 紺屋ビル 1F 東京高速道路",
+    "latitude": 35.6755334,
+    "longitude": 139.7665952,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "센트레 더 베이커리",
+   "reason": "9번 사진 카드(セントル ザ ベーカリー 銀座店, 4.2, 리뷰 3,220개, 제과점, 18:00 종료)와 이름, 지점, 별점, 분류, 닫는 시각이 같음. 지금 리뷰 3,423개. 앞서 확인된 ID 를 열어 같은 곳으로 확인"
+  },
+  {
+   "shortcode": "DX4P4OmzonI",
+   "media_id": 16882,
+   "order": 1,
+   "name_in_post": "스시 사카바 사시스",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJ1fY-rpHnAGAR_n_vWe8GHvE",
+    "name": "스시 사카바 사시스 난바점",
+    "local_name": "すし酒場さしす なんばウォーク店",
+    "address": "일본 〒542-0074 Osaka, Chuo Ward, Sennichimae, 1 Chome, 虹の街5-11 なんばウォーク3番街南通り",
+    "latitude": 34.6669629,
+    "longitude": 135.5051421,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "스시 사카바 사시스",
+   "reason": "오사카에 지점이 7곳(제3빌딩 본점, 2호점, 신우메다식도가, 킷테오사카, 화이티 우메다, 서서 먹는 점, 난바점). 2~5초 화면의 회갈색 나뭇결 식탁이 난바점 후기 사진 두 장(카운터 석)과 같고, 나머지 여섯 곳의 후기 사진은 주황빛이나 옹이 있는 밝은 나무 식탁임. 파란 테두리 접시와 노란 가루를 뿌린 유리 접시는 전 지점이 같아 단서가 되지 않음"
+  },
+  {
+   "shortcode": "DX4P4OmzonI",
+   "media_id": 16882,
+   "order": 3,
+   "name_in_post": "이즈모 우나기",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJBWK101HnAGAR8wZ-TxPSNOs",
+    "name": "이즈모 루쿠아",
+    "local_name": "うなぎ 串料理 いづも ルクア",
+    "address": "일본 〒530-0001 Osaka, Kita Ward, Umeda, 3 Chome−1−3 ルクア B2F バルチカ",
+    "latitude": 34.703138,
+    "longitude": 135.4954255,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "이즈모 우나기",
+   "reason": "오사카의 いづも 는 구글 지도에 루쿠아, 후쿠시마 본점(이름이 「이즈모 우나기」), 난바 세 곳. 9~10초 화면의 밝은 짜맞춤 나무 식탁, 옅은 나무 양념 상자와 검은 병과 적갈색 통, 겹쳐 둔 검은 그릇과 검은 숟가락이 루쿠아점 후기 사진과 모두 같음. 후쿠시마 본점은 주황빛 참나무 식탁, 난바점은 이음매 없는 나무 식탁과 물결 타일과 나무 숟가락이라 다름"
+  },
+  {
+   "shortcode": "DX4P4OmzonI",
+   "media_id": 16882,
+   "order": 4,
+   "name_in_post": "야끼니꾸 마루",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJtW5I7RXnAGARoJH5OfmjWCI",
+    "name": "야키니쿠 마루 신사이바시",
+    "local_name": "焼肉マル 心斎橋本店(Yakiniku Maru)",
+    "address": "周防ウイングスビル 1F, 2 Chome-1-27 Higashishinsaibashi, Chuo Ward, Osaka, 542-0083 일본",
+    "latitude": 34.6718428,
+    "longitude": 135.5057557,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "야끼니꾸 마루",
+   "reason": "焼肉マル 지점이 3곳(신사이바시 본점, 나가호리바시, 미나미모리마치). 11~13초 화면의 결이 깊게 팬 짙은 나무 카운터, 화로 밑 검은 원판, 바로 앞에서 고기를 써는 조리대와 노란 소스 통, 타원 은색 접시, 반숙 달걀 냉면이 신사이바시 본점 후기 사진과 같음. 나가호리바시는 주황빛 매끈한 나무와 회색 판, 미나미모리마치는 붉은 벽과 밝은 식탁이라 다름. 리키마루, 기타신치 yakinikumaru 는 다른 가게"
+  },
+  {
+   "shortcode": "DX4P4OmzonI",
+   "media_id": 16882,
+   "order": 5,
+   "name_in_post": "이치란 라멘",
+   "place": null,
+   "google": null,
+   "seen": "이치란 라멘",
+   "reason": "오사카시에만 6곳 이상(도톤보리 별관, 신사이바시, 난바 미도스지, 우메다 한큐히가시도리, 우메다 시바타, 아베노), 오사카부 전체로는 구글 지도 목록에 10곳. 14~15초 화면은 그릇, 호출 단추, 추가 주문 안내지뿐이라 전 지점이 같음. 자막에도 지점 단서가 없음"
+  },
+  {
+   "shortcode": "DX4P4OmzonI",
+   "media_id": 16882,
+   "order": 6,
+   "name_in_post": "월하미인 미타라시당고",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJYYX93EkJAWARZgCFJSUS-Pw",
+    "name": "Gekkabijin Mitarashi Dango",
+    "local_name": "月下美人",
+    "address": "351-14 Masuyacho, Higashiyama Ward, Kyoto, 605-0826 일본",
+    "latitude": 34.998242,
+    "longitude": 135.7809428,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "월하미인 미타라시당고",
+   "reason": "「월하미인」은 간판 月下美人 의 한자를 읽은 이름이고 구글 지도 이름도 Gekkabijin Mitarashi Dango 로 메뉴까지 같음. 교토 니넨자카에 있는 한 곳만 나오고, 바로 다음 칸이 산넨자카라 동선도 맞음. 종이 고깔에 담은 두 알 당고와 초록 대나무 장식도 후기 사진과 같음. 오사카가 아니라 교토"
+  },
+  {
+   "shortcode": "DX4P4OmzonI",
+   "media_id": 16882,
+   "order": 7,
+   "name_in_post": "산센자카 쪽에 있던 노포집?",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJCRqWN_UJAWARYXvjmR7hLpM",
+    "name": "Arashiyama Sousuke Kiyomizu-dera",
+    "local_name": "そうすけ 清水寺店",
+    "address": "6 Chome-541-2 Gojobashihigashi, Higashiyama Ward, Kyoto, 605-0846 일본",
+    "latitude": 34.9959356,
+    "longitude": 135.7801763,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "산센자카 쪽에 있던 노포집?",
+   "reason": "글에 이름이 없는 칸. 영상의 새우 세 마리 꼬치(초록 대나무), 가리비 두 알 꼬치, 흰 접시, 생맥주가 산넨자카 바로 밑 そうすけ 清水寺店 후기 사진과 메뉴에 모두 같다. 같은 가게의 이시베코지점은 350m 떨어져 있고 식탁이 짙은 색이다"
+  },
+  {
+   "shortcode": "DX4P4OmzonI",
+   "media_id": 16882,
+   "order": 8,
+   "name_in_post": "토미타 규카츠",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJxwgCUhPnAGARoz8_83liVEk",
+    "name": "규카츠 토미타",
+    "local_name": "牛かつ 冨田",
+    "address": "일본 〒556-0011 Osaka, Naniwa Ward, Nanbanaka, 2 Chome−3−1 ２階",
+    "latitude": 34.6627484,
+    "longitude": 135.5039325,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "토미타 규카츠",
+   "reason": "자막 「토미타 규카츠」와 이름이 같고 난바의 규카츠 가게임. 앞서 확인된 ID 를 열어 이름과 주소를 다시 확인"
+  },
+  {
+   "shortcode": "DX4P4OmzonI",
+   "media_id": 16882,
+   "order": 9,
+   "name_in_post": "토리진",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJP4oaBJrnAGARvdmuDvPWb-U",
+    "name": "토리진",
+    "local_name": "炭火焼き鳥 鶏尽",
+    "address": "2-21 Nanbasennichimae, Chuo Ward, Osaka, 542-0075 일본",
+    "latitude": 34.6654133,
+    "longitude": 135.5045534,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "토리진",
+   "reason": "구글 지도의 한국어 이름이 자막과 같은 「토리진」이고 오사카의 꼬치구이 가게로 한 곳만 나옴. 22초 화면의 닭꼬치와 옹이 있는 나무 식탁, 물결무늬 유리 그릇에 담은 오이 반찬이 후기 사진과 같음. 가격이 비싸다는 후기와 별점 3.7도 어울림"
+  },
+  {
+   "shortcode": "DX4P4OmzonI",
+   "media_id": 16882,
+   "order": 10,
+   "name_in_post": "호쿠토 스키야키",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJY2nPiI7nAGARviBbZK15_hM",
+    "name": "스키야키 호쿠토",
+    "local_name": "すき焼き・串焼き 北斗 GEMSなんば店",
+    "address": "일본 〒542-0076 Osaka, Chuo Ward, Namba, 3 Chome−7−19 GEMS Namba, 7F",
+    "latitude": 34.6661734,
+    "longitude": 135.5006831,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "호쿠토 스키야키",
+   "reason": "大衆すき焼き 北斗 는 교토, 도쿄에도 있으나 오사카에는 GEMS 난바점 한 곳뿐이고 영상 제목이 오사카. 24~26초 화면의 창가 자리에서 길 건너 간판이 내려다보여 7층과 맞고, 점심 상차림(검은 달걀 그릇, 붉은 안쪽의 된장국 그릇, 나무 쟁반, 휴대용 버너)이 후기 사진과 같음"
+  },
+  {
+   "shortcode": "DX4P4OmzonI",
+   "media_id": 16882,
+   "order": 11,
+   "name_in_post": "츠케멘 스즈메",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJgf5DyRHnAGARxzr2b3OirOo",
+    "name": "츠케멘 스즈메",
+    "local_name": "つけ麺 雀 アメ村本店",
+    "address": "2 Chome-11-11 Nishishinsaibashi, Chuo Ward, Osaka, 542-0086 일본",
+    "latitude": 34.6711874,
+    "longitude": 135.4978522,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "츠케멘 스즈메",
+   "reason": "그릇에 つけ麺 雀 상호가 찍혀 있음. 지점은 아메무라 본점, 유히가오카, 간다이마에, 긴다이마에 네 곳인데 다음 칸 자막이 「츠케멘 먹고 여기(콜로니 카페) 가세요」이고 콜로니 카페가 아메무라 본점에서 같은 길로 100m 안쪽임. 은색 컵을 세운 분홍 깔개 쟁반도 아메무라 본점 후기 영상과 같음"
+  },
+  {
+   "shortcode": "DX4P4OmzonI",
+   "media_id": 16882,
+   "order": 12,
+   "name_in_post": "콜로니 카페",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJJR07whHnAGARffImFYwdu1Q",
+    "name": "COLONY by EQI Shinsaibashi Amemura",
+    "local_name": "COLONY by EQI 心斎橋アメ村店",
+    "address": "일본 〒542-0086 Osaka, Chuo Ward, Nishishinsaibashi, 2 Chome−12−14 1 階A号 OCEAN DRIVE314",
+    "latitude": 34.67042,
+    "longitude": 135.4979008,
+    "country_code": "JP",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "콜로니 카페",
+   "reason": "콜로니 이름의 수플레 팬케이크 카페는 구글 지도에 한 곳만 나오고, 조각 나무 식탁과 흰 접시의 수플레 팬케이크가 후기 사진과 같음. 자막의 「츠케멘 먹고 여기 가세요」대로 츠케멘 스즈메 아메무라 본점과 100m 안쪽"
+  },
+  {
+   "shortcode": "Dd2xEwQz4Ul",
+   "media_id": 16978,
+   "order": 2,
+   "name_in_post": "메이지아인샹 지엔빙",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJ-7vqP0MQljURWhxPPcv2Gfo",
+    "name": "메이지아인샹 지엔빙",
+    "local_name": "美佳印象好吃煎饼果子",
+    "address": "67 Hai Men Lu, Shi Nan Qu, Qing Dao Shi, Shan Dong Sheng, 중국 266071",
+    "latitude": 36.06445,
+    "longitude": 120.37702,
+    "country_code": "CN",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)",
+    "address_place": true
+   },
+   "seen": "메이지아인샹 지엔빙",
+   "reason": "바이두 지도의 美佳印象好吃煎饼果子(市南区 海门路67号). 이름의 중국어 소리가 메이지아인샹과 같고 캡션의 「믹스몰 바로 옆」과 자리가 맞다. 구글 지도에 가게가 없어 그 주소의 주소 장소에 가게 이름을 붙인다"
+  },
+  {
+   "shortcode": "Dd2xEwQz4Ul",
+   "media_id": 16978,
+   "order": 3,
+   "name_in_post": "무예슬거",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJowsuSssRljUR4JKw4fCJl80",
+    "name": "Muye Shi Ge Kao Chuan",
+    "local_name": "牧野石歌烤串",
+    "address": "39号甲 Siping Rd, 39, Shibei District, Qingdao, Shandong, 중국 266021",
+    "latitude": 36.08511,
+    "longitude": 120.36213,
+    "country_code": "CN",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "무예슬거",
+   "reason": "「무예슬거」는 牧野石歌(무예스거)를 읽은 이름이고 양꼬치 가게로 업종이 같음. 영상 11초 연두색 접시의 산 모양 상표가 구글 지도 간판과 그릇의 상표와 같고, 톱니 달린 꼬치, 치즈빵 꼬치, 화로도 후기 사진과 같음. 칭다오에서 이 이름은 구글 지도에 한 곳만 나옴. 영상에 가게 바깥 모습은 없어 지도에 없는 다른 지점일 가능성은 확인하지 못함. 앞서 확인된 ID 를 열어 같은 곳으로 확인"
+  },
+  {
+   "shortcode": "Dd2xEwQz4Ul",
+   "media_id": 16978,
+   "order": 4,
+   "name_in_post": "메이다얼",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJ9aOhF5MPljURdmhF6rkrab4",
+    "name": "Meida'er",
+    "local_name": "美达尔",
+    "address": "125 Zhongshan Rd, 中山路商圈 Shibei District, Qingdao, Shandong, 중국 266001",
+    "latitude": 36.070404,
+    "longitude": 120.3187702,
+    "country_code": "CN",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "메이다얼",
+   "reason": "영상 15.5초에 간판 명패 「SINCE 1989 美达尔 한국인이 가장 좋아하는 찐맛집」과 옆 창 위 「青岛小海鲜 칭다오 해산물 집에서 만든 요리」 간판, 맥주통이 찍힘. 구글 지도의 中山路 125호 지점 정면 사진(문패 125)에 같은 명패와 간판이 같은 자리에 있음. 가지튀김, 개불덮밥, 바지락볶음도 후기 사진과 같음. 美达尔 지점은 칭다오에 10곳이 넘지만 이 명패로 지점이 확정됨"
+  },
+  {
+   "shortcode": "Dd2xEwQz4Ul",
+   "media_id": 16978,
+   "order": 5,
+   "name_in_post": "핑지에훠궈",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJ6_flNVsQljURpLxXx-Iekiw",
+    "name": "핑지에훠궈",
+    "local_name": "萍姐火锅 (万象城 B123)",
+    "address": "중국 산둥 성 칭다오 시 스난 구 湛山 邮政编码: 266072",
+    "latitude": 36.066171,
+    "longitude": 120.3784082,
+    "country_code": "CN",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)",
+    "address_place": true
+   },
+   "seen": "핑지에훠궈",
+   "reason": "영상 21.5초 간판이 萍姐火鍋, 호수가 B123 이고 22.3초 안내판에 「万象城，山东路」가 적혀 칭다오 완샹청(믹스몰) 지점으로 확정됨. 구글 지도 万象城(ChIJkQtRRVsQljURYcnAzjOtRcc) 후기에도 萍姐火鍋 青島萬象城店 b123號 가 적힘. 다만 가게 자체는 구글 지도에 없음(萍姐火锅, 핑지에훠궈, Ping Sister 로 찾으면 청두, 창저우 등 다른 도시 가게만 나오고 믹스몰 입점 목록에서도 Hot Pot 이 0건)"
+  },
+  {
+   "shortcode": "Dd2xEwQz4Ul",
+   "media_id": 16978,
+   "order": 6,
+   "name_in_post": "맥주박물관",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJV5aYKSYQljURyzPaSLnejW0",
+    "name": "Tsingtao Brewery Museum",
+    "local_name": "青岛啤酒博物馆",
+    "address": "중국 Shandong, Qingdao, Shibei District, Dengzhou Rd, 56号-1 邮政编码: 266022",
+    "latitude": 36.07912,
+    "longitude": 120.346834,
+    "country_code": "CN",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "맥주박물관",
+   "reason": "영상 29.8초에 붉은 벽돌 시계탑 건물과 옥상의 TSINGTAO 맥주캔 모양 탱크가 찍혀 구글 지도 대표 사진과 같음. 30.5초 직원 마스크에도 TSINGTAO BEER MUSEUM 이 적힘. 앞서 확인된 ID 를 열어 같은 곳으로 확인"
+  },
+  {
+   "shortcode": "Dd2xEwQz4Ul",
+   "media_id": 16978,
+   "order": 7,
+   "name_in_post": "삼림해선대배당",
+   "place": null,
+   "google": {
+    "google_place_id": "ChIJ69L0UC0QljURZZ-zDGFEQa0",
+    "name": "Mage Beer House",
+    "local_name": "马哥啤酒屋",
+    "address": "Danyang Rd, 台东商圈 Shibei District, Qingdao, Shandong, 중국 266021",
+    "latitude": 36.086408,
+    "longitude": 120.354554,
+    "country_code": "CN",
+    "source": "구글 지도 화면(2026-12-26 seed-data 확인)"
+   },
+   "seen": "삼림해선대배당",
+   "reason": "영상 간판 森林海鲜大排档. 바이두 지도에 칭다오 한 곳뿐이고 이름이 「森林海鲜大排档·原马哥森林啤酒屋(丹阳路店)」, 주소가 台东七路와 丹阳路 교차로다. 구글 지도의 같은 교차로에 옛 이름 马哥啤酒屋로 있다"
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DVlYTNIk33_",
+   "media_id": 16507,
+   "list_total": 10,
+   "list": [
+    {
+     "position": 1,
+     "name": "Musashi Bettei Ganryūjima",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJ0eYnmOiLGGAROa8hdiPpP-g"
+    },
+    {
+     "position": 2,
+     "name": "츠키시마 몬자 모헤지 우에노점",
+     "link_id": 33425,
+     "add_kakao_id": null
+    },
+    {
+     "position": 3,
+     "name": "규카츠 모토무라 아키하바라점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJAQDcSR2MGGARknKoEnnUrTw"
+    },
+    {
+     "position": 4,
+     "name": "쿠라 스시",
+     "link_id": 33426,
+     "add_kakao_id": null
+    },
+    {
+     "position": 5,
+     "name": "돈카츠 스즈키",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJGeYlX_mLGGARTlIbc1yzJb4"
+    },
+    {
+     "position": 6,
+     "name": "우나테츠",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJmSH7tdmMGGARuuMDL3ipL04"
+    },
+    {
+     "position": 7,
+     "name": "곤파치 니시아자부",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJEwlemnqLGGARhwMuRpwpkBI"
+    },
+    {
+     "position": 8,
+     "name": "멘키 야시마",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJWfXGT6qMGGARUBxJQ1emmT0"
+    },
+    {
+     "position": 9,
+     "name": "센트레 더 베이커리",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJE8S0lOSLGGAR84AdzQ71F3I"
+    },
+    {
+     "position": 10,
+     "name": "팡 메종 긴자점",
+     "link_id": 33427,
+     "add_kakao_id": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DX4P4OmzonI",
+   "media_id": 16882,
+   "list_total": 12,
+   "list": [
+    {
+     "position": 1,
+     "name": "스시 사카바 사시스",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJ1fY-rpHnAGAR_n_vWe8GHvE"
+    },
+    {
+     "position": 2,
+     "name": "잇신도 과일모찌",
+     "link_id": 34436,
+     "add_kakao_id": null
+    },
+    {
+     "position": 3,
+     "name": "이즈모 우나기",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJBWK101HnAGAR8wZ-TxPSNOs"
+    },
+    {
+     "position": 4,
+     "name": "야끼니꾸 마루",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJtW5I7RXnAGARoJH5OfmjWCI"
+    },
+    {
+     "position": 5,
+     "name": "이치란 라멘",
+     "link_id": null,
+     "add_kakao_id": null
+    },
+    {
+     "position": 6,
+     "name": "월하미인 미타라시당고",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJYYX93EkJAWARZgCFJSUS-Pw"
+    },
+    {
+     "position": 7,
+     "name": "산센자카 쪽에 있던 노포집?",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJCRqWN_UJAWARYXvjmR7hLpM"
+    },
+    {
+     "position": 8,
+     "name": "토미타 규카츠",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJxwgCUhPnAGARoz8_83liVEk"
+    },
+    {
+     "position": 9,
+     "name": "토리진",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJP4oaBJrnAGARvdmuDvPWb-U"
+    },
+    {
+     "position": 10,
+     "name": "호쿠토 스키야키",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJY2nPiI7nAGARviBbZK15_hM"
+    },
+    {
+     "position": 11,
+     "name": "츠케멘 스즈메",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJgf5DyRHnAGARxzr2b3OirOo"
+    },
+    {
+     "position": 12,
+     "name": "콜로니 카페",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJJR07whHnAGARffImFYwdu1Q"
+    }
+   ]
+  },
+  {
+   "shortcode": "Dd2xEwQz4Ul",
+   "media_id": 16978,
+   "list_total": 7,
+   "list": [
+    {
+     "position": 1,
+     "name": "주식맥주(타이동 야시장)",
+     "link_id": 34683,
+     "add_kakao_id": null
+    },
+    {
+     "position": 2,
+     "name": "메이지아인샹 지엔빙",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJ-7vqP0MQljURWhxPPcv2Gfo"
+    },
+    {
+     "position": 3,
+     "name": "무예슬거",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJowsuSssRljUR4JKw4fCJl80"
+    },
+    {
+     "position": 4,
+     "name": "메이다얼",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJ9aOhF5MPljURdmhF6rkrab4"
+    },
+    {
+     "position": 5,
+     "name": "핑지에훠궈",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJ6_flNVsQljURpLxXx-Iekiw"
+    },
+    {
+     "position": 6,
+     "name": "맥주박물관",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJV5aYKSYQljURyzPaSLnejW0"
+    },
+    {
+     "position": 7,
+     "name": "삼림해선대배당",
+     "link_id": null,
+     "add_kakao_id": null,
+     "add_google_id": "ChIJ69L0UC0QljURZZ-zDGFEQa0"
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}
