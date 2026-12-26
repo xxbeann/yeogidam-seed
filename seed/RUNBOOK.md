@@ -202,7 +202,7 @@ python3 scripts/mark_reviewed.py --zone $Z --round $R         # 검토 완료 ID
 ## 8. 기록과 정리
 
 - seed: accounts.csv 의 collect_status, collected_at, reels_seeded, places_seeded, batch 와 round.json 의 collected_at, loaded_at 을 적는다. collection-log.md 에 회차 항목을 더하고, 넣은 뒤 batch 번호와 시각, 새 게시물과 새 장소 수, 건너뛴 게시물을 적는다. 끝으로 `python3 scripts/status.py` 를 돌린다.
-- data-migration: `README.md` 에 회차 기록을 쓰고, `batch/round_state.json` 의 `lastBatchId` 를 새 batch 번호로 고친다. 고치지 않으면 다음 클렌징 회차의 기록에 시드 batch 가 섞인다. 노션 「Data Cleansing」 6절 표에도 batch 마다 한 줄을 더한다.
+- data-migration: `README.md` 에 회차 기록을 쓰고, `batch/round_state.json` 의 `lastBatchId` 를 새 batch 번호로 고친다. 고치지 않으면 다음 클렌징 회차의 기록에 시드 batch 가 섞인다. 그 뒤 `python3 batch/batches.py add` 로 batch 마다 `data-migration/BATCHES.md` 에 한 줄을 더한다(루트 `README.md` 도 함께 고쳐진다). 노션은 고치지 않는다(2026-12-27 사용자 결정).
 - 사진 폴더(`zones/*/media/`)는 회차가 운영에 들어가고 7번 확인이 맞은 뒤에 지워도 된다. 그 전에는 지우지 않는다. 표지 WebP 와 감사, 마지막 확인이 원본을 읽고, `_rdsfailed/media` 의 첫 화면은 데이터 클렌징의 `make_cover_fix.py` 가 읽는다. 2026-12-26 에 모든 zone 의 사진 폴더를 비웠다.
 - 카카오맵 상세(`data/panel3/`)는 지우지 않는다. `make_place_photos.py` 가 장소 사진 주소를 먼저 읽는 곳이다.
 - 옛 zone 회차(광주, 부산, 서울)는 조립한 뒤 손으로 고친 값이 많아 `build_seed.py` 로 다시 조립하면 값이 달라진다. 다시 조립하지 않고, 고칠 것은 회차의 `seed_data.json` 에서 고친다.

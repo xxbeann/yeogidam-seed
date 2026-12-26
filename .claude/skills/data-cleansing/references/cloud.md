@@ -25,7 +25,7 @@
 6. `python3 batch/make_place_photos.py --round <회차>`, 해외 장소가 있으면 `fetch_google_places.py`, 그 뒤 `python3 batch/cloud_run.py check --round <회차>`(해외 장소가 있으면 `--google`). `make_batch.py`, `make_relink.py`, `make_place_info.py`, `make_round_bundle.py` 는 돌리지 않는다. 서버가 같은 일을 한다.
 7. `check.txt` 의 영향 조회를 `phase4-apply.md` 처럼 seed 결과와 맞춘다. 어긋난 것이 있거나, 회원 보관에서 빠지는 수(`savedPlacesRemoved`)나 실패로 바뀌는 게시물(`postsToFailed`)이 seed 결과로 설명되지 않으면 넣지 않는다.
 8. 넣기 회차면 `python3 batch/cloud_run.py apply --round <회차>`. 멈추면 아래 「넣다가 멈췄을 때」를 따른다. 같은 원인으로 두 번 멈추면 더 돌리지 않는다.
-9. `phase5-records.md` 대로 `make_records.py --write-state`(잠금도 풀린다), seed 와 README 기록, 커밋, push. 서버 정리 명령은 필요 없다. 노션은 고치지 않는다.
+9. `phase5-records.md` 대로 `make_records.py --write-state`(잠금도 풀린다), seed 와 README 기록, 커밋(`BATCHES.md` 와 루트 `README.md` 포함), push. 서버 정리 명령은 필요 없다. 노션은 고치지 않는다.
 10. 답을 넣었으면 `ask_discord.py done`, 새 질문이 있으면 `send` 를 한 번 돌리고, 바뀐 `discord_questions.json` 과 `ask_user.tsv` 를 커밋해 push 한다. push 하지 않으면 다음 회차가 질문과 답을 잃는다.
 
 ## 넣다가 멈췄을 때

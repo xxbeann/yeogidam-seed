@@ -12,7 +12,7 @@ python3 batch/make_records.py --round 2026-11-23 --after work/read/ex1123/after.
 - 연결 감사로 실패가 되는 게시물은 묶음을 만들기 전에 이미 `rds_failed.tsv` 에 있어야 한다(`phase2b-link-audit.md` 8번). 「운영에만 [번호]」로 멈추면 빠뜨린 것이니, 더하고 `cd ../seed && python3 scripts/failed_posts.py` 를 돌린 뒤 다시 돌린다.
 - 운영 실패 게시물 목록이 seed `rds_failed.tsv` 와 같은지, 새 기준 시각 뒤 실패와 batch 10 경우가 0 인지, 새 batch 가 모두 끝났는지 맞춰 본다. 어긋나면 멈추고(round_state.json 을 고치지 않음) 작업자에게 알린다.
 - `work/read/<읽기 폴더>/records.md` 에 README 기록에 쓸 사실, 새 batch 줄, 다음 기준값을 쓴다. 회차 기록은 `data-migration/README.md` 에만 남기고 노션은 고치지 않는다(2026-12-27 정콩).
-- `--write-state` 면 `batch/round_state.json` 의 다음 장소 id, 제보 id, 마지막 batch 번호, 실패 수, 감사와 장소 채우기 차수를 고치고 회차 잠금을 푼다. 실패 기준 시각과 연결 감사 기준은 2단계에서 seed 파일이 이미 옮겼다.
+- `--write-state` 면 `batch/round_state.json` 의 다음 장소 id, 제보 id, 마지막 batch 번호, 실패 수, 감사와 장소 채우기 차수를 고치고 회차 잠금을 푼다. `data-migration/BATCHES.md` 에 새 batch 줄을 더하고 루트 `README.md` 의 「지금 상태」도 다시 쓴다(`batch/batches.py`). 실패 기준 시각과 연결 감사 기준은 2단계에서 seed 파일이 이미 옮겼다.
 
 ## 2. seed 기록
 
@@ -26,7 +26,8 @@ python3 batch/make_records.py --round 2026-11-23 --after work/read/ex1123/after.
 
 - `data-migration/README.md` 의 마지막 회차 기록 다음(「`40_rollback.sql`은 …」 줄 앞)에 이번 회차 기록을 지난 회차와 같은 꼴로 더한다: 지시와 접속 방법, 읽기 시각과 네 목록 수, seed 결과와 커밋, 만든 고치기와 묶음, 확인 수와 덤프 이름, 넣은 시각, batch 와 고치기별 결과, 넣은 뒤 숫자와 다음 기준값, 정리. batch 번호와 수는 `records.md` 의 새 batch 줄을 보고 적는다.
 - `data-migration/CLAUDE.md` 의 회차 줄 목록에 한 줄을 더한다.
-- `batch/round_state.json` 과 두 문서를 한 커밋으로 올린다. 메시지 본보기: `docs: 11-23 배치 작업으로 <요약>을 운영에 넣었다고 적는다`.
+- `BATCHES.md` 의 새 줄에 게시물 설명을 덧붙이고 싶으면 그 줄을 고친 뒤 `python3 batch/batches.py` 를 한 번 돌린다. 루트 `README.md` 의 「지금 상태」는 손으로 고치지 않는다.
+- `batch/round_state.json`, `BATCHES.md`, 루트 `README.md` 와 위 두 문서를 한 커밋으로 올린다. 메시지 본보기: `docs: 11-23 배치 작업으로 <요약>을 운영에 넣었다고 적는다`.
 
 ## 4. 서버 정리
 

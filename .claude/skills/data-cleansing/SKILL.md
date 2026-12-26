@@ -91,8 +91,8 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 
 자세한 것은 `references/phase5-records.md` 에 있다.
 
-1. `python3 batch/make_records.py --round <회차> --after work/read/<읽기 폴더>/after.txt --write-state` 로 확인을 맞추고 `records.md`(README 기록에 쓸 사실과 batch 줄)를 만들며 `round_state.json` 의 다음 기준값을 고치고 회차 잠금을 푼다. 맞지 않으면 멈추고 작업자에게 알린다.
-2. seed 기록(세 README 의 운영 반영 절, `STATUS.md`, `TODO.md`, 새 장소 목록)과 `data-migration/README.md` 회차 기록을 쓰고 커밋해 push 한다. 회차 기록은 README 에만 남기고 노션은 고치지 않는다(2026-12-27 정콩).
+1. `python3 batch/make_records.py --round <회차> --after work/read/<읽기 폴더>/after.txt --write-state` 로 확인을 맞추고 `records.md`(README 기록에 쓸 사실과 batch 줄)를 만들며 `round_state.json` 의 다음 기준값을 고치고 회차 잠금을 푼다. `data-migration/BATCHES.md` 와 루트 `README.md` 도 이때 고쳐진다. 맞지 않으면 멈추고 작업자에게 알린다.
+2. seed 기록(세 README 의 운영 반영 절, `STATUS.md`, `TODO.md`, 새 장소 목록)과 `data-migration/README.md` 회차 기록을 쓰고, 고쳐진 `BATCHES.md`, 루트 `README.md`, `round_state.json` 과 함께 커밋해 push 한다. 회차 기록은 README 에만 남기고 노션은 고치지 않는다(2026-12-27 정콩).
 3. 넣은 뒤 확인이 맞으면 서버 정리 명령(`work/ssm/<묶음>/cleanup.txt`)을 작업자에게 준다. 명령 앞부분이 새 장소 번호를 읽어 seed `new_places_<날짜>.tsv` 에 쓸 수 있게 한다. `my.cnf` 와 `mkcnf.sh` 는 지우지 않는다.
 4. 정콩께 보낼 요약(찾은 것, 넣은 것, 다음 기준값, 남은 것)을 작업자에게 준다.
 

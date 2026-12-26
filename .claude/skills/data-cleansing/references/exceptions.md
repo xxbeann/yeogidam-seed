@@ -2,7 +2,7 @@
 
 ## 넣을 것이 없을 때
 
-- 새 실패 게시물이 모두 실패로 남고 검사도 모두 맞으면 넣기 묶음을 만들지 않는다. seed 단계에서 `rds_round.py failed` 로 실패 목록과 기준 시각을 옮기고 커밋한 뒤, `data-migration/README.md` 에 넣은 것이 없는 회차라고 적는다. `make_records.py` 는 after_json 이 없으므로 쓰지 않고, `round_state.json` 을 손으로 고친 뒤 `round_lock.py clear` 로 잠금을 푼다. 고칠 값은 여덟 가지다. `lastRound` 는 이번 회차 이름, `lastReadUtc` 는 `summary.json` 의 `snapshotUtc`, `nextPlaceFrom` 과 `nextReportFrom` 과 `failedMedia` 와 `failedShares` 는 `summary.json` 의 같은 이름 값, `lastAuditNo` 와 `lastPlaceInfoNo` 는 이번 회차 `round.json` 의 `audit_no` 와 `info_no` 다(결과 파일을 쓴 일만 올린다). 빠뜨리면 다음 회차의 차수가 겹치고 다음 기록의 실패 수가 틀린다. `lastBatchId` 는 넣은 batch 가 없으니 그대로 둔다.
+- 새 실패 게시물이 모두 실패로 남고 검사도 모두 맞으면 넣기 묶음을 만들지 않는다. seed 단계에서 `rds_round.py failed` 로 실패 목록과 기준 시각을 옮기고 커밋한 뒤, `data-migration/README.md` 에 넣은 것이 없는 회차라고 적는다. `make_records.py` 는 after_json 이 없으므로 쓰지 않고, `round_state.json` 을 손으로 고친 뒤 `round_lock.py clear` 로 잠금을 풀고 `python3 batch/batches.py` 로 루트 `README.md` 를 다시 쓴다. 고칠 값은 여덟 가지다. `lastRound` 는 이번 회차 이름, `lastReadUtc` 는 `summary.json` 의 `snapshotUtc`, `nextPlaceFrom` 과 `nextReportFrom` 과 `failedMedia` 와 `failedShares` 는 `summary.json` 의 같은 이름 값, `lastAuditNo` 와 `lastPlaceInfoNo` 는 이번 회차 `round.json` 의 `audit_no` 와 `info_no` 다(결과 파일을 쓴 일만 올린다). 빠뜨리면 다음 회차의 차수가 겹치고 다음 기록의 실패 수가 틀린다. `lastBatchId` 는 넣은 batch 가 없으니 그대로 둔다.
 - 영업시간과 메뉴 대상에 값이 있는 장소가 0 이면 영업시간과 메뉴 고치기만 빼고 넣는다(2026-11-21).
 
 ## 읽기와 넣기 사이에 운영이 바뀌었을 때
