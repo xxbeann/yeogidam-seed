@@ -44,4 +44,10 @@
 | 배치 작업 순서 | [data-cleansing 스킬](.claude/skills/data-cleansing/SKILL.md), [작업자용 순서](.claude/skills/data-cleansing/RUNBOOK.md) |
 | 장소를 붙이고 빼는 판단 기준 | [decisions.md](.claude/skills/data-cleansing/references/decisions.md) |
 
+## 함께 쓰는 규칙
+
+- 매일 오전 9시에 자동 배치 작업이 `main`을 받아 돌고, 끝나면 `main`에 push합니다. **오전 9시부터 10시까지는 시드 적재, 배치 작업, `main` push를 하지 않습니다.** 같은 시간에 올리면 `round_state.json`, `BATCHES.md`, `README.md`가 충돌해 회차가 멈출 수 있습니다.
+- 10시가 지났어도 회차가 아직 돌고 있을 수 있으니, 시작하기 전에 `git pull`을 하고 `python3 data-migration/batch/round_lock.py show`로 확인합니다. 진행 중인 회차가 있으면 끝날 때까지 기다립니다.
+- 스킬 문서나 회차 도구를 고치면 `main`에 올리기 전에 새 세션에서 콜드 리뷰를 합니다. 문서만 보고 한 회차가 처음부터 기록까지 그대로 재현되는지 확인합니다. `main`에 올린 내용은 다음 자동 회차부터 바로 쓰입니다.
+
 공개 저장소이므로 회원 정보, 서버 주소, 비밀번호, API 키는 올리지 않습니다.
