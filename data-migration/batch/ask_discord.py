@@ -686,7 +686,7 @@ def stuck(state, api):
     api.post(f"**배치 작업이 멈춰 있어요: {cur['round']}**\n{cur.get('by')} 이름으로 {str(cur.get('startedAt'))[:16].replace('T', ' ')}에 시작한 회차가 끝나지 않았어요. "
              "끝날 때까지 자동 회차는 새로 시작하지 않아요.\n"
              + ("지금 돌리고 있는 회차면 그대로 두면 돼요. 아니면 " if cur.get("by") != "클라우드" else "")
-             + "Claude Code에서 「" + cur["round"] + " 회차가 어디까지 됐는지 보고 이어서 마쳐 줘」라고 해 주세요.")
+             + ("Claude Code 웹(claude.ai/code)의 배치 작업 클라우드 환경에서 「" if cur.get("by") == "클라우드" else "회차를 돌리던 컴퓨터의 Claude Code에서 「") + cur["round"] + " 회차가 어디까지 됐는지 보고 이어서 마쳐 줘」라고 해 주세요.")
     return True
 
 

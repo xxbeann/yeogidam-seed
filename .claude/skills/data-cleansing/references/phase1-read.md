@@ -73,7 +73,7 @@ python3 batch/decode_read.py --round 2026-12-19 --part 0 --sha16 <16자> --file 
 - **로그인 문구 캡션**: 앱이 인스타 로그인 안내 문구를 캡션으로 저장한 게시물이 있을 때만 `build_exports.py` 가 읽기 폴더에 `login_caption.tsv` 를 쓰고 한 줄로 알린다. 파일이 있으면 2단계에서 `login_captions.py` 를 먼저 돌리고(`phase2-seed.md` 4번), 없으면 두 도구(`login_captions.py`, `make_meta_fix.py`)를 돌리지 않는다.
 - **추출 중인 공유**: `extractingShares` 가 0 이 아닌데 기준 시각을 옮기면, 그 공유가 나중에 실패해도 다음 회차의 새 실패 목록에 나오지 않는다.
   - 5분 뒤 `make_read.py --round <회차> --force` 부터 다시 읽는다. 두 번 다시 읽어도 남아 있으면 앱에서 멈춘 추출이다. 회차는 이어 가고, `rds_round.py failed` 에 `--allow-extracting` 을 붙이고, 결과에 몇 건인지 적는다.
-  - `missedFailed` 가 비어 있지 않으면 지난 회차가 그렇게 놓친 실패 게시물이다. `make_read.py --round <회차> --force --checked-until '<이전 기준 시각>'` 으로 다시 읽는다. 이전 기준 시각은 `seed/zones/_review/failed_posts_checked.json` 의 note 끝 「이전 값은 …」에 있고, 그래도 나오지 않으면 `git log -p` 로 그 파일의 더 앞 값을 쓴다. 이미 실패 목록에 있던 게시물도 함께 나오면 전처럼 실패로 둔다.
+  - `missedFailed` 가 비어 있지 않으면 지난 회차가 그렇게 놓친 실패 게시물이다. `make_read.py --round <회차> --force --checked-until '<이전 기준 시각>'` 으로 다시 읽는다. 이전 기준 시각은 `seed/zones/_review/failed_posts_checked.json` 의 note 끝 「이전 값은 …」에 있고, 그래도 나오지 않으면 `git log -p` 로 그 파일의 더 앞 값을 쓴다. 이미 실패 목록에 있던 게시물도 함께 나온다. `seed/zones/_rdsfailed/excluded.json` 에 있는 글은 전처럼 실패로 두고, 없는 글은 새 실패 게시물처럼 받아서 판독하고 `build` 까지 한다.
 
 ## 작업자에게 알릴 글(본보기)
 

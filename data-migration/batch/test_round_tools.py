@@ -160,6 +160,7 @@ class Stuck(unittest.TestCase):
         self.assertEqual(api.posts, [])
         self.assertTrue(ask_discord.stuck({"inProgress": {"round": ROUND, "by": "클라우드", "startedAt": "2099-12-31T09:00+09:00", "resume": {}}}, api))
         self.assertIn(ROUND, api.posts[0][0])
+        self.assertIn("claude.ai/code", api.posts[0][0])
         self.assertEqual(api.posts[0][1], {})   # 사람이 봐야 하므로 알림이 가게 올린다
 
 

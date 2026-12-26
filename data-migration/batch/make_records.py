@@ -50,7 +50,8 @@ def close_empty(rnd, state, values, write):
     seed = len(rl.rds_failed_ids())
     if seed != values["failedMedia"]:
         raise SystemExit(f"읽을 때 운영 실패 게시물은 {values['failedMedia']}개인데 seed rds_failed.tsv 는 {seed}개입니다. "
-                         "rds_round.py failed 를 돌렸는지, 넣어야 할 것이 남았는지 봅니다. round_state.json 은 고치지 않았습니다.")
+                         "rds_round.py failed 를 돌렸는지, 넣어야 할 것이 남았는지 봅니다. build_exports.py 가 「seed 에만 있는 것」을 적었으면 앱에서 다시 성공한 게시물이니 "
+                         "seed/zones/_review/rds_failed.tsv 에서 그 줄을 지우고 cd seed && python3 scripts/failed_posts.py 를 돌립니다. round_state.json 은 고치지 않았습니다.")
     print(f"# {rnd.name} 회차 기록(넣은 것 없음)\n\n- 운영 실패 게시물 {values['failedMedia']}, 실패 공유 {values['failedShares']}. seed 실패 목록과 같습니다.\n"
           f"- 새 batch: 없음\n- 다음 기준: 실패 {rl.checked_until()} UTC, 연결 감사 {rl.audit_from()}, 장소 id {values['nextPlaceFrom']}, 제보 id {values['nextReportFrom']}\n")
     if not write:
