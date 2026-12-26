@@ -54,7 +54,7 @@ def load_rows(path, limit):
 
 
 def build_sql(rows, commit, note, target="yeogidam", stage="yeogidam_migration"):
-    """(확인 부분 SQL, 전체 SQL)을 만든다. 노트북과 서버의 넣기 문지기(server/gate.py)가 함께 쓴다."""
+    """(확인 부분 SQL, 전체 SQL)을 만든다. 노트북과 서버의 넣기 문지기가 함께 쓴다."""
     part = sections()
 
     def fill(text):

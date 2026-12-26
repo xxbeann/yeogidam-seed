@@ -1,6 +1,6 @@
 # 클라우드 회차
 
-노트북 없이 클라우드 세션에서 도는 회차의 순서다. 판단 기준(`decisions.md`)과 seed 단계는 노트북 회차와 같고, 아래에 적은 것만 다르다. 서버에 문지기가 깔리지 않았으면(`data-migration/server/README.md`) 돌리지 않는다.
+노트북 없이 클라우드 세션에서 도는 회차의 순서다. 판단 기준(`decisions.md`)과 seed 단계는 노트북 회차와 같고, 아래에 적은 것만 다르다.
 
 회차에는 두 가지가 있다. 맡은 글에 「넣기」라고 적혀 있지 않으면 비교 회차다.
 
@@ -12,7 +12,7 @@
 1. `git fetch origin main && git checkout -B cloud-round origin/main` 으로 최신 main 에서 시작한다.
 2. `python3 data-migration/batch/round_lock.py show` 로 본다. 진행 중인 회차가 있으면 아무것도 하지 않고 끝낸다. 남의 잠금을 풀지 않는다.
 3. 도구를 본다: `pip install -q boto3 pillow`, `cwebp`, `ffmpeg`(없으면 `apt-get update && apt-get install -y webp ffmpeg`). 대표 사진은 `sips` 대신 Pillow 로 크기를 읽고 `cwebp` 로 줄인다.
-4. 카카오 키와 디스코드 토큰은 네트워크가 요청에 붙여 준다. 스크립트가 값이 있는지만 보므로 `export KAKAO_REST_API_KEY=proxy DISCORD_BOT_TOKEN=proxy` 로 둔다. AWS 키, `YEOGIDAM_INSTANCE_ID`, `DISCORD_CHANNEL_ID`, `DISCORD_ANSWERERS` 는 환경 변수에 있는지만 보고 값을 찍지 않는다.
+4. 카카오 키와 디스코드 토큰은 네트워크가 요청에 붙여 준다. 스크립트가 값이 있는지만 보므로 `export KAKAO_REST_API_KEY=proxy DISCORD_BOT_TOKEN=proxy` 로 둔다. 운영과 디스코드에 쓰는 나머지 값은 클라우드 환경 설정에 넣어 두었다. 없으면 스크립트가 이름을 말하고 멈춘다. 값은 찍지 않는다.
 5. 넣기 회차면 `round_lock.py start --round <회차> --by 클라우드` 뒤 `round_state.json` 만 커밋해 `git push origin HEAD:main` 한다. push 가 거절되면 다른 회차가 먼저 시작했을 수 있으니, 다시 받아 2번부터 한다. 강제 push 는 쓰지 않는다.
 
 ## 순서
@@ -24,9 +24,17 @@
 5. 넣기 회차면 seed 결과를 커밋해 main 에 push 한다(`phase2-seed.md` 「커밋」).
 6. `python3 batch/make_place_photos.py --round <회차>`, 해외 장소가 있으면 `fetch_google_places.py`, 그 뒤 `python3 batch/cloud_run.py check --round <회차>`(해외 장소가 있으면 `--google`). `make_batch.py`, `make_relink.py`, `make_place_info.py`, `make_round_bundle.py` 는 돌리지 않는다. 서버가 같은 일을 한다.
 7. `check.txt` 의 영향 조회를 `phase4-apply.md` 처럼 seed 결과와 맞춘다. 어긋난 것이 있거나, 회원 보관에서 빠지는 수(`savedPlacesRemoved`)나 실패로 바뀌는 게시물(`postsToFailed`)이 seed 결과로 설명되지 않으면 넣지 않는다.
-8. 넣기 회차면 `python3 batch/cloud_run.py apply --round <회차>`. 멈추면 `data-migration/server/README.md` 「넣다가 멈췄을 때」를 따른다. 같은 원인으로 두 번 멈추면 더 돌리지 않는다.
+8. 넣기 회차면 `python3 batch/cloud_run.py apply --round <회차>`. 멈추면 아래 「넣다가 멈췄을 때」를 따른다. 같은 원인으로 두 번 멈추면 더 돌리지 않는다.
 9. `phase5-records.md` 대로 `make_records.py --write-state`(잠금도 풀린다), 노션, seed 와 README 기록, 커밋, push. 서버 정리 명령은 필요 없다. 노션은 연결된 Notion 도구로 고치고, 도구가 없으면 `records.md` 의 글을 결과에 남긴다.
 10. 답을 넣었으면 `ask_discord.py done`, 새 질문이 있으면 `send` 를 한 번 돌리고, 바뀐 `discord_questions.json` 과 `ask_user.tsv` 를 커밋해 push 한다. push 하지 않으면 다음 회차가 질문과 답을 잃는다.
+
+## 넣다가 멈췄을 때
+
+고치기는 실패 게시물, 연결, 영업시간 순서로 하나씩 들어가고, 하나마다 전부 들어가거나 하나도 들어가지 않는다.
+
+- 고치기 하나에서 멈췄으면 원인을 고친 뒤 같은 회차 이름으로 `check`, `apply` 를 다시 한다. 이미 들어간 고치기는 서버가 건너뛴다. 그 회차가 끝나기 전에는 다른 회차를 넣을 수 없다.
+- 응답만 놓쳤으면 `python3 batch/cloud_run.py result --round <회차>` 로 결과를 다시 받는다.
+- 서버가 도중에 꺼져 어디까지 들어갔는지 모르면 더 돌리지 않고 사람에게 넘긴다.
 
 ## 노트북 회차와 다른 점
 

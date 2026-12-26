@@ -104,7 +104,7 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 | `RUNBOOK.md` | 작업자가 따라 하는 순서(처음 준비, Session Manager, 확인, 노션, 정리, 문제 풀이) |
 | `references/rules.md` | 꼭 지킬 것 전체와 이유 |
 | `references/setup.md` | 처음 쓰는 노트북 준비와 키 파일 |
-| `references/cloud.md` | 노트북 없이 클라우드에서 도는 회차의 순서(서버에 깔기 전에는 쓰지 않는다) |
+| `references/cloud.md` | 노트북 없이 클라우드에서 도는 회차의 순서 |
 | `references/phase1-read.md` ~ `phase5-records.md` | 단계별 자세한 순서 |
 | `references/decisions.md` | 장소를 붙이고 빼는 판단 기준(사용자 결정 모음). 시드 문서와 함께 쓰는 원본 |
 | `references/exceptions.md` | 회차 안에서 생기는 예외(넣을 것 없음, 해외 장소, 이름이 바뀐 장소, 시드로 넣은 게시물, 앱 버전, 넣기 중 멈춤, 되돌리기) |

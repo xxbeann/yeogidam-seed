@@ -129,7 +129,7 @@ def main():
         if not ids:
             return "공유 없음"  # 공유 행이 모두 없어진 실패 게시물(회원 탈퇴나 게시글 삭제)
         if ids[0].startswith("m"):
-            return "모름"  # 클라우드 읽기는 서버가 회원 번호를 빼고 준다(server/gate.py)
+            return "모름"  # 클라우드 읽기는 서버가 회원 번호를 빼고 준다
         return "팀 계정" if ids and all(acc.get(x, {}).get("group") == "team" for x in ids) else "팀 밖 회원"
     failed = [{"mediaId": r["mediaId"], "shortcode": r["shortcode"], "failureReason": r["failureReason"], "sourceType": r["sourceType"],
                "extractionVersion": r["extractionVersion"], "hasThumbnail": bool(r["thumbnailKey"]), "createdAt": r["createdAt"],

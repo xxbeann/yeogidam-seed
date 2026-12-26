@@ -10,3 +10,7 @@ supabase/
 
 # 운영 앱 서버 접속 정보(run_sql.py가 읽는다)
 local.env
+
+# 서버 폴더에는 content.py 만 커밋한다
+server/*
+!server/content.py

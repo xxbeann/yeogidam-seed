@@ -1,4 +1,4 @@
-"""클라우드에서 운영에 닿는 도구. AWS Systems Manager 로 서버의 정해진 명령 네 개만 부른다(server/README.md).
+"""클라우드에서 운영에 닿는 도구. AWS Systems Manager 로 서버의 정해진 명령 네 개만 부른다.
 
 사용(data-migration/에서):
   python3 batch/make_read.py --round 2026-12-27      # 기준값을 정한다(지금과 같다. 붙여 넣을 글은 쓰지 않는다)
@@ -285,7 +285,7 @@ def cmd_result(rnd, args):
             got.append(what)
             print(f"{what}: {path}")
     print("끝까지 들어갔습니다. make_records.py 로 이어 갑니다." if "after" in got
-          else "넣은 뒤 확인이 없습니다. 아직 도는 중이거나 멈춘 것입니다. apply 결과와 server/README.md 「넣다가 멈췄을 때」를 봅니다.")
+          else "넣은 뒤 확인이 없습니다. 아직 도는 중이거나 멈춘 것입니다. apply 결과와 cloud.md 「넣다가 멈췄을 때」를 봅니다.")
 
 
 def result_paths(rnd):

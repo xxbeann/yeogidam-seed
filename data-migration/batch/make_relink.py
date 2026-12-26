@@ -183,7 +183,7 @@ def list_rows(lists, adds):
 
 
 def build_sql(data, fetched, fix, target="yeogidam", stage="yeogidam_migration"):
-    """seed 결과(data)로 (확인 부분 SQL, 전체 SQL)을 만든다. 노트북과 서버의 넣기 문지기(server/gate.py)가 함께 쓴다."""
+    """seed 결과(data)로 (확인 부분 SQL, 전체 SQL)을 만든다. 노트북과 서버의 넣기 문지기가 함께 쓴다."""
     items = data if isinstance(data, list) else pick(data, "items", "pairs", "links", "relinks")
     rows = [relink_row(item, fetched) for item in items]
     add_items = [] if isinstance(data, list) else (data.get("adds") or [])

@@ -75,7 +75,7 @@ STATUS = {"new": "올리기 전", "open": "답 기다림", "reask": "다시 물�
 ACTIONS = {"link": ("replace", "remove", "keep"), "slot": ("add", "skip"), "failed": ("add", "skip"), "name": ("skip",)}
 SLOT_KEY = re.compile(r"^(KAKAO:\d+|GOOGLE:\S+)$")
 LIMIT = 2000   # 디스코드 글 하나의 글자 수
-MAX_CODES = 50   # 한 회차에 꺼내는 게시물 수. 서버 문지기(server/gate.py)가 한 번에 받는 답한 게시물 수와 같다. 남은 답은 다음 회차에 꺼낸다
+MAX_CODES = 50   # 한 회차에 꺼내는 게시물 수. 서버 문지기가 한 번에 받는 답한 게시물 수와 같다. 남은 답은 다음 회차에 꺼낸다
 QID = re.compile(r"(?<![^\s,;(「])Q0*(\d{1,4})(?![0-9A-Za-z])", re.I)   # 주소 안의 글자를 질문 번호로 읽지 않는다
 URL = re.compile(r"https?://[^\s<>|,]+")
 PLACE_URL = re.compile(r"place\.map\.kakao\.com/(?:m/)?(\d+)|map\.kakao\.com/\S*?(?:[?&]itemId=|link/map/|place/|place\?(?:\S*?&)?id=)(\d+)(?![\d.,])")   # 뒤쪽 place?id= 는 앱 공유(applink)
