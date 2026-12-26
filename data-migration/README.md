@@ -123,7 +123,7 @@ python3 run_sql.py --env prod --cnf <접속 파일> --set kind=delta --set final
 
 1. `round_lock.py show`로 진행 중인 정기 회차가 없는지 본다. 있으면 끝날 때까지 기다린다.
 2. `make_place_photos.py --seed <seed_data.json>`으로 카카오 대표 사진을, `prepare_thumbnails.py --only seed`로 표지를 준비한다. 표지 원본은 seed-data가 지우기 전에 줄여 둔다. 「WebP로 바꾸지 못한 곳」이 나오면 원인을 고치고 다시 돌린다.
-3. Google 장소가 있으면 `fetch_google_places.py --file <seed_data.json> --out <파일>`로 값을 받는다. 1분에 45번 아래로 부르므로 1,000곳에 25분쯤 걸린다. 게시물 몇 개만 넣을 때는 필요한 장소만 `{"google_places": [...]}` 파일로 만들어 넘긴다.
+3. Google 장소가 있으면 `fetch_google_places.py --file <seed_data.json> --out <파일>`로 값을 받는다. 먼저 `python3 ../seed/scripts/google_usage.py --details <장소 수>`로 이번 달에 남은 몫을 본다. 1분에 45번 아래로 부르므로 1,000곳에 25분쯤 걸린다. 게시물 몇 개만 넣을 때는 필요한 장소만 `{"google_places": [...]}` 파일로 만들어 넘긴다.
 4. `make_seed_load.py --seed <seed_data.json> --round <회차> --google <파일> --thumbs-prepared --name <이름>`으로 SQL을 만든다. 표지가 없는 게시물이 있으면 멈춘다.
 5. 묶음을 만들어 서버로 보내고 확인만 돌린다. 운영은 읽기만 하고 작업용 DB에는 작업 표만 쓴다.
 
@@ -595,6 +595,7 @@ python3 run_sql.py --env prod --cnf <접속 파일> sql/30_verify.sql           
   - 넣기: `run.sh apply`는 SQL에 적힌 사진이 S3에 모두 있는지 본 뒤에만 넣는다. 사진만 따로 볼 때는 `run.sh photos`를 돌린다.
   - 회차: `round_lock.py`는 같은 이름이라도 맡은 사람이 다르면 멈춘다. `build_exports.py`는 캡션이 인스타 로그인 문구인 게시물을 `login_caption.tsv`에 적는다.
   - Google 주소: `fetch_google_places.py`는 주소 끝에 붙은 나라 코드를 뗀다.
+  - Google 사용량: `fetch_google_places.py`는 부를 때마다 월 사용량 장부(`../seed/google_usage.json`)에 센다. 남은 몫보다 많이 불러야 하면 시작하지 않고 멈추고, 도중에 멈추면 받은 곳까지 적어 두어 같은 명령으로 이어서 받는다. 끝나면 장부를 커밋하고 push한다(2026-12-26 정콩 결정).
   - 지어낸 자료와 로컬 임시 DB로 고친 길을 모두 돌려 봤고, 읽기 SQL과 S3 대조는 운영 서버에서도 읽기만 해서 확인했다.
 - 2026-12-26 틀린 메뉴 가격 고치기(정콩 지시, ssh, fix menu_price_20261226): 카카오맵에 잘못 적힌 시드 메뉴 가격 17개(`../seed/zones/_reco*/data/price_fixes.json`) 가운데 운영에 같은 값으로 있던 14곳 15개를 12-26 00:08 UTC에 고쳤다.
   - 버섯잔치집 본점의 반반샤브전골(20,000원)과 냉삼 마당 본점의 냉동 삼겹살(10,000원)은 게시물에 적힌 값으로 고쳤고, 나머지 13개는 맞는 값을 알 수 없어 가격만 비웠다. 맛이차이나 본점과 엔들리스써머는 운영 메뉴에 그 이름이 없어 고치지 않았다.

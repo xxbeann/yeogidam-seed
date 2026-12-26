@@ -9,6 +9,8 @@
 
 키는 local.env나 환경 변수의 GOOGLE_PLACES_API_KEY에서 읽고, 찍거나 파일에 적지 않는다. 운영에 이미 있는 장소(existing_place_id)는
 부르지 않는다. 결과 파일은 make_relink.py의 --google 옵션으로 넘긴다.
+부를 때마다 월 사용량 장부(seed/google_usage.json)에 센다. 남은 몫보다 많이 불러야 하면 시작하지 않고 멈추고(2026-12-26 정콩 결정),
+끝나면 장부를 커밋하고 push한다.
 """
 import argparse
 import datetime as dt
@@ -26,6 +28,8 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(os.path.dirname(ROOT), "seed", "scripts"))
+import google_usage  # noqa: E402  시드와 배치 작업이 함께 쓰는 월 사용량 장부(seed/google_usage.json)
 import run_sql  # noqa: E402
 
 ENDPOINT = "https://places.googleapis.com/v1/places/"
@@ -136,6 +140,7 @@ def place_details(place_id, region_code, key):
     request = urllib.request.Request(url, headers={"X-Goog-Api-Key": key, "X-Goog-FieldMask": FIELD_MASK})
     for last in (False, False, True):
         wait_turn()
+        google_usage.take("details")   # 다시 부르는 요청도 구글이 세므로 부를 때마다 적는다. 월 한도에 닿으면 멈춘다
         try:
             with urllib.request.urlopen(request, timeout=20) as response:
                 return json.load(response)
@@ -167,7 +172,29 @@ def main():
         google = item.get("google") or (place if isinstance(place, dict) and place.get("google_place_id") else None)
         if google:
             targets.append((item["shortcode"], google))
+    # 월 한도 같은 까닭으로 도중에 멈춘 결과 파일이 있으면 받은 곳은 다시 부르지 않고 이어서 받는다.
     places = {}
+    if os.path.exists(args.out):
+        saved = json.load(open(args.out, encoding="utf-8"))
+        if saved.get("incomplete"):
+            places = saved["places"]
+            print(f"도중에 멈춘 결과 {len(places)}곳을 이어서 받습니다.")
+    need = {google["google_place_id"] for _, google in targets if google.get("existing_place_id") is None} - set(places)
+    stop = google_usage.why_not(google_usage.load(), "details", len(need)) if need else ""
+    if stop:
+        raise SystemExit(f"{stop}. 부르지 않고 멈춥니다. 정콩과 한도를 다시 정합니다.")
+    try:
+        fetch_all(targets, places, key)
+    except (SystemExit, KeyboardInterrupt, OSError):
+        if places:
+            write_result(args, places, incomplete=True)
+            print(f"도중에 멈춰 받은 {len(places)}곳만 {args.out}에 적었습니다. 같은 명령을 다시 돌리면 이어서 받습니다.")
+        raise
+    write_result(args, places)
+    print(f"\n{len(places)}곳을 {args.out}에 적었습니다. 사용량 장부(seed/google_usage.json)를 커밋하고 push합니다.")
+
+
+def fetch_all(targets, places, key):
     for label, google in targets:
         place_id = google["google_place_id"]
         if google.get("existing_place_id") is not None:
@@ -199,11 +226,15 @@ def main():
         }
         print(f"{label} {place_id}: {places[place_id]['name']} | {places[place_id]['category']} | "
               f"{places[place_id]['country']} | {places[place_id]['primaryType']}")
+
+
+def write_result(args, places, incomplete=False):
     result = {"fetchedAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "source": args.file,
               "fieldMask": FIELD_MASK, "languageCode": LANGUAGE_CODE, "places": places}
+    if incomplete:
+        result["incomplete"] = True
     with open(os.open(args.out, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600), "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=1)
-    print(f"\n{len(places)}곳을 {args.out}에 적었습니다.")
 
 
 if __name__ == "__main__":
