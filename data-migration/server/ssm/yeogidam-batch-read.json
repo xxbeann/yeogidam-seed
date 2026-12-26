@@ -30,7 +30,7 @@
     "answerCodes": {
       "type": "String",
       "description": "디스코드로 답한 게시물 코드(없으면 -)",
-      "allowedPattern": "^(-|c:[A-Za-z0-9_,-]{5,1100})$"
+      "allowedPattern": "^(-|c:[A-Za-z0-9_,-]+)$"
     }
   },
   "mainSteps": [
