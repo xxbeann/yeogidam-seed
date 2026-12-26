@@ -1,11 +1,11 @@
-"""배치 작업 5단계: 넣은 뒤 확인(after.sh)의 after_json 한 줄로 확인을 맞추고, 노션에 옮길 글과 다음 회차 기준값을 만든다.
+"""배치 작업 5단계: 넣은 뒤 확인(after.sh)의 after_json 한 줄로 확인을 맞추고, README 회차 기록에 쓸 사실과 다음 회차 기준값을 만든다.
 
 사용(data-migration/에서):
   python3 batch/make_records.py --round 2026-11-23 --after work/read/ex1123/after.txt            # 맞춰 보고 글만 만든다
   python3 batch/make_records.py --round 2026-11-23 --after work/read/ex1123/after.txt --write-state  # 맞으면 round_state.json 도 고친다
 
 --after 파일에는 after.sh 화면 출력을 통째로 붙여 넣어도 되고 「after_json: {...}」 한 줄만 있어도 된다.
-쓰는 파일: work/read/<읽기 폴더>/records.md(노션 Data Cleansing 5절과 6절, SQL 런북 2절에 옮길 글, README 기록에 쓸 사실).
+쓰는 파일: work/read/<읽기 폴더>/records.md(README 기록에 쓸 사실, 새 batch 줄, 다음 기준값). 노션은 고치지 않는다(2026-12-27 정콩).
 맞춰 보는 것: 운영 실패 게시물 목록이 seed rds_failed.tsv 와 같은지, 새 기준 시각 뒤 실패와 batch 10 경우가 0인지, 새 batch 가 모두 끝났는지.
 """
 import argparse
@@ -68,11 +68,9 @@ def main():
         problems.append(f"끝나지 않은 batch: {unfinished}")
 
     checked = rl.checked_until()
-    kst = rl.utc_to_kst(checked)
     md = rnd.kst_label()
     n_failed = after["failedMedia"] - len(later)
     n_failed_shares = after["failedShares"] - (after["failedAfterCheckpoint"] if later else 0)
-    round_batch = next((b for b in batches if kind(b) == "round"), None)
     rows = []
     for b in batches:
         k = kind(b)
@@ -91,7 +89,6 @@ def main():
             label, desc, counts = "[직접 적음]", (b.get("note") or "")[:60], "[직접 적음]"
         rows.append((str(b["id"]), md, label, desc, counts, b.get("seedCommit") or ""))
 
-    old_md = "/".join(str(int(x)) for x in state["lastRound"].split("-")[1:3])
     lines = [f"# {rnd.name} 회차 기록", ""]
     lines += ["## 넣은 뒤 확인", ""]
     lines += [f"- {x}" for x in problems] if problems else ["- 운영 실패 게시물 목록이 seed rds_failed.tsv 와 같고, 새 기준 시각 뒤 실패와 batch 10 경우는 0이며, 새 batch 는 모두 끝났습니다."
@@ -101,23 +98,10 @@ def main():
               f"- 영업시간이 있는 장소 {after['placesWithHours']:,}곳, 메뉴가 있는 장소 {after['placesWithMenus']:,}곳, Google 장소 {after['googlePlaces']}곳",
               f"- 새 batch: " + (", ".join(f"{b['id']}({kind(b)})" for b in batches) or "없음"),
               f"- 고치기 백업: " + json.dumps(after.get("fixes") or {}, ensure_ascii=False), ""]
-    lines += ["## 노션 Data Cleansing", "",
-              "### 5절 인용(블록 e35e99ca)", "",
-              f"- 지금: 「{old_md} 배치 작업 뒤 실패 게시물은 {state['failedMedia']}개이고, …」",
-              f"- 새 글: 「{md} 배치 작업 뒤 실패 게시물은 {n_failed}개이고, 게시물마다 실패로 둔 이유는 seed zones/_review/FAILED_POSTS.md에 있습니다.」", "",
-              "### 5절 기준 시각 문단(블록 97e25644)의 앞 두 문장", "",
-              f"- 새 글: 「지금 기준 시각 {checked}은 {md} 회차를 읽을 때 운영에 들어온 마지막 공유 시각이고, {md} 회차"
-              + (f"(batch {round_batch['id']})" if round_batch else "") + f"를 넣은 뒤 남은 실패 게시물 {n_failed}개를 확인했습니다.」",
-              f"- 새 글: 「운영 DB 시각은 UTC라서 한국 시각으로는 {kst.month}/{kst.day} {kst:%H:%M}입니다.」",
-              f"- 바꿀 곳: 기준 시각 글자(코드 서식) {summary.get('checkedUntilBefore')} → {checked}, 「{old_md} 회차」 두 곳, 실패 수 {state['failedMedia']} → {n_failed}, 한국 시각", "",
-              "### 5절 쿼리 코드(블록 71f4ce52)", "",
-              f"- HAVING 줄의 '{summary.get('checkedUntilBefore')}' → '{checked}'", "",
-              "### 6절 batch 기록 표(블록 fe88610c)에 더할 줄", "",
+    lines += ["## 새 batch 줄(data-migration/README.md 회차 기록에 쓴다)", "",
               "| batch | 날짜 | 회차 | 내용 | 수 | seed |", "|---|---|---|---|---|---|"]
     lines += [f"| {' | '.join(r)} |" for r in rows] or ["| (새 batch 없음) | | | | | |"]
-    lines += ["", "## 노션 SQL 런북 2절(코드 블록 둘)", "",
-              f"- 「-- 쿼리 결과 {state['failedMedia']}개.」 → 「-- 쿼리 결과 {n_failed}개.」",
-              f"- 「-- 결과가 {state['failedMedia']}개보다 증가했다면」 → 「-- 결과가 {n_failed}개보다 증가했다면」", "",
+    lines += ["",
               "## 다음 회차 기준값", "",
               f"- 실패 게시물 기준 시각 {checked}(seed failed_posts_checked.json)",
               f"- 성공 게시물 검사 media_places.id {rl.audit_from()}(seed _linkaudit/checkpoint.json)",

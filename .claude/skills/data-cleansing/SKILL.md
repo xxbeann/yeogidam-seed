@@ -1,6 +1,6 @@
 ---
 name: data-cleansing
-description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회차 돈다. 운영 RDS 를 ssh 나 Session Manager 로 읽어 새 제보, 새 실패 게시물, 성공 게시물 검사(연결 감사) 대상, 영업시간과 메뉴가 빈 장소를 뽑고, seed 단계에서 장소를 찾아 seed 파일에 적은 뒤, 넣기 묶음을 만들어 작업자 확인 뒤 운영에 넣고 노션과 README 기록을 맞춘다. 「배치 작업 해줘」, 「데이터 클렌징 돌려줘」, 「다음 회차 해줘」, 「실패 게시물 채워줘」에 쓴다.
+description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회차 돈다. 운영 RDS 를 ssh 나 Session Manager 로 읽어 새 제보, 새 실패 게시물, 성공 게시물 검사(연결 감사) 대상, 영업시간과 메뉴가 빈 장소를 뽑고, seed 단계에서 장소를 찾아 seed 파일에 적은 뒤, 넣기 묶음을 만들어 작업자 확인 뒤 운영에 넣고 README 에 회차를 기록한다. 「배치 작업 해줘」, 「데이터 클렌징 돌려줘」, 「다음 회차 해줘」, 「실패 게시물 채워줘」에 쓴다.
 ---
 
 # 데이터 클렌징 배치 작업
@@ -34,7 +34,7 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 | 2 | seed 단계(장소 찾기, 검사, 영업시간) | `scripts/new_round.py`, `scripts/rds_round.py`, `templates/` | 로그인 크롬 허락, 판단이 갈리는 것 정하기 |
 | 3 | SQL 만들기 | `make_place_photos.py`, `fetch_google_places.py`, `make_batch.py`, `make_cover_fix.py`, `make_relink.py`, `make_place_info.py` | 없음 |
 | 4 | 넣기 | `make_round_bundle.py`, `make_place_photos.py --upload` | 덩어리 붙여 넣기, 확인 뒤 「넣어」 |
-| 5 | 기록과 정리 | `make_records.py` | 노션 고치기, 서버 정리 명령 |
+| 5 | 기록과 정리 | `make_records.py` | 서버 정리 명령 |
 
 `data-migration/batch/` 도구는 `cd data-migration` 뒤에 돌리고, `.claude/skills/data-cleansing/scripts/` 도구는 저장소 뿌리에서 돌린다. 회차 이름은 하루 첫 회차가 `2026-11-23`, 같은 날 두 번째가 `2026-11-23-2` 다.
 
@@ -91,17 +91,16 @@ description: 여기담 운영 데이터 클렌징 「배치 작업」을 한 회
 
 자세한 것은 `references/phase5-records.md` 에 있다.
 
-1. `python3 batch/make_records.py --round <회차> --after work/read/<읽기 폴더>/after.txt --write-state` 로 확인을 맞추고 `records.md`(노션에 옮길 글)를 만들며 `round_state.json` 의 다음 기준값을 고치고 회차 잠금을 푼다. 맞지 않으면 멈추고 작업자에게 알린다.
-2. 노션 「Data Cleansing」 5절과 6절, 「SQL 런북」 2절을 `records.md` 대로 고친다. 작업자가 직접 고치는 순서는 `RUNBOOK.md` 5장에 있고, 작업자가 Claude 에게 맡기면 `references/phase5-records.md` 의 브라우저 방법을 따른다.
-3. seed 기록(세 README 의 운영 반영 절, `STATUS.md`, `TODO.md`, 새 장소 목록)과 `data-migration/README.md` 회차 기록을 쓰고 커밋해 push 한다.
-4. 넣은 뒤 확인이 맞으면 서버 정리 명령(`work/ssm/<묶음>/cleanup.txt`)을 작업자에게 준다. 명령 앞부분이 새 장소 번호를 읽어 seed `new_places_<날짜>.tsv` 에 쓸 수 있게 한다. `my.cnf` 와 `mkcnf.sh` 는 지우지 않는다.
-5. 정콩께 보낼 요약(찾은 것, 넣은 것, 다음 기준값, 남은 것)을 작업자에게 준다.
+1. `python3 batch/make_records.py --round <회차> --after work/read/<읽기 폴더>/after.txt --write-state` 로 확인을 맞추고 `records.md`(README 기록에 쓸 사실과 batch 줄)를 만들며 `round_state.json` 의 다음 기준값을 고치고 회차 잠금을 푼다. 맞지 않으면 멈추고 작업자에게 알린다.
+2. seed 기록(세 README 의 운영 반영 절, `STATUS.md`, `TODO.md`, 새 장소 목록)과 `data-migration/README.md` 회차 기록을 쓰고 커밋해 push 한다. 회차 기록은 README 에만 남기고 노션은 고치지 않는다(2026-12-27 정콩).
+3. 넣은 뒤 확인이 맞으면 서버 정리 명령(`work/ssm/<묶음>/cleanup.txt`)을 작업자에게 준다. 명령 앞부분이 새 장소 번호를 읽어 seed `new_places_<날짜>.tsv` 에 쓸 수 있게 한다. `my.cnf` 와 `mkcnf.sh` 는 지우지 않는다.
+4. 정콩께 보낼 요약(찾은 것, 넣은 것, 다음 기준값, 남은 것)을 작업자에게 준다.
 
 ## 참고 문서
 
 | 파일 | 내용 |
 |---|---|
-| `RUNBOOK.md` | 작업자가 따라 하는 순서(처음 준비, Session Manager, 확인, 노션, 정리, 문제 풀이) |
+| `RUNBOOK.md` | 작업자가 따라 하는 순서(처음 준비, Session Manager, 확인, 기록, 정리, 문제 풀이) |
 | `references/rules.md` | 꼭 지킬 것 전체와 이유 |
 | `references/setup.md` | 처음 쓰는 노트북 준비와 키 파일 |
 | `references/cloud.md` | 노트북 없이 클라우드에서 도는 회차의 순서 |

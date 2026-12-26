@@ -2,14 +2,14 @@
 
 ## 넣을 것이 없을 때
 
-- 새 실패 게시물이 모두 실패로 남고 검사도 모두 맞으면 넣기 묶음을 만들지 않는다. seed 단계에서 `rds_round.py failed` 로 실패 목록과 기준 시각을 옮기고 커밋한 뒤, 노션 5절(인용 숫자, 기준 시각)과 SQL 런북 숫자만 고친다(6절 표에는 줄을 더하지 않는다). `make_records.py` 는 after_json 이 없으므로 쓰지 않고, `round_state.json` 을 손으로 고친 뒤 `round_lock.py clear` 로 잠금을 푼다. 고칠 값은 여덟 가지다. `lastRound` 는 이번 회차 이름, `lastReadUtc` 는 `summary.json` 의 `snapshotUtc`, `nextPlaceFrom` 과 `nextReportFrom` 과 `failedMedia` 와 `failedShares` 는 `summary.json` 의 같은 이름 값, `lastAuditNo` 와 `lastPlaceInfoNo` 는 이번 회차 `round.json` 의 `audit_no` 와 `info_no` 다(결과 파일을 쓴 일만 올린다). 빠뜨리면 다음 회차의 차수가 겹치고 노션의 「지금」 숫자가 틀린다. `lastBatchId` 는 넣은 batch 가 없으니 그대로 둔다.
+- 새 실패 게시물이 모두 실패로 남고 검사도 모두 맞으면 넣기 묶음을 만들지 않는다. seed 단계에서 `rds_round.py failed` 로 실패 목록과 기준 시각을 옮기고 커밋한 뒤, `data-migration/README.md` 에 넣은 것이 없는 회차라고 적는다. `make_records.py` 는 after_json 이 없으므로 쓰지 않고, `round_state.json` 을 손으로 고친 뒤 `round_lock.py clear` 로 잠금을 푼다. 고칠 값은 여덟 가지다. `lastRound` 는 이번 회차 이름, `lastReadUtc` 는 `summary.json` 의 `snapshotUtc`, `nextPlaceFrom` 과 `nextReportFrom` 과 `failedMedia` 와 `failedShares` 는 `summary.json` 의 같은 이름 값, `lastAuditNo` 와 `lastPlaceInfoNo` 는 이번 회차 `round.json` 의 `audit_no` 와 `info_no` 다(결과 파일을 쓴 일만 올린다). 빠뜨리면 다음 회차의 차수가 겹치고 다음 기록의 실패 수가 틀린다. `lastBatchId` 는 넣은 batch 가 없으니 그대로 둔다.
 - 영업시간과 메뉴 대상에 값이 있는 장소가 0 이면 영업시간과 메뉴 고치기만 빼고 넣는다(2026-11-21).
 
 ## 읽기와 넣기 사이에 운영이 바뀌었을 때
 
 - 실패 게시물이 다시 공유되어 공유가 늘었으면 batch 가 늘어난 공유도 함께 성공으로 바꾼다. 영향 조회의 공유 수로 알 수 있다.
 - 실패 게시물이 읽기와 넣기 사이에 성공했으면(앱이 다시 뽑음) batch 확인이 `assert_media` 에서 멈춘다. 그 게시물을 seed 회차에서 빼거나(seed_data 에서 그 reel 의 round 를 지움) `make_batch.py` 에 나머지 shortcode 만 주어 다시 만들고, 실패 목록에서도 뺀다.
-- 넣은 뒤 확인에서 새 기준 시각 뒤 실패가 0 이 아니면 그 게시물은 다음 회차 대상이다. 작업자가 원하면 같은 날 두 번째 회차(`<날짜>-2`)로 이어 한다. `make_records.py` 는 읽을 때 실패가 아니었고 새 기준 시각 뒤 공유가 있는 게시물을 다음 회차 대상으로 따로 적고, 노션과 round_state 의 실패 수는 seed 목록 수로 쓴다(2026-11-29 18645).
+- 넣은 뒤 확인에서 새 기준 시각 뒤 실패가 0 이 아니면 그 게시물은 다음 회차 대상이다. 작업자가 원하면 같은 날 두 번째 회차(`<날짜>-2`)로 이어 한다. `make_records.py` 는 읽을 때 실패가 아니었고 새 기준 시각 뒤 공유가 있는 게시물을 다음 회차 대상으로 따로 적고, 회차 기록과 round_state 의 실패 수는 seed 목록 수로 쓴다(2026-11-29 18645).
 - 연결 감사 대상 연결이 그 사이 바뀌었으면 relink 확인(`assert_pairs`)이 멈춘다. 그 짝을 seed 파일에서 빼고 다시 만든다.
 
 ## 해외 장소
