@@ -91,6 +91,7 @@ KAKAO_REST_API_KEY=$KAKAO_REST_API_KEY python3 scripts/apply_audit.py --zone $Z 
 5. 상세 확인: 붙인 장소를 모두 카카오맵 상세로 읽어 없어진 번호를 거르고 영업시간과 메뉴를 채운다(`scripts/reco_details.py`). 감사가 옛 시드 파일의 번호를 적어 줄 때가 있어서 꼭 거친다(시화커피하우스 564804933). 카카오맵에 없는 칸은 글의 캡션으로 채운다(2026-12-26 사용자 결정, `decisions.md` 「영업시간과 메뉴」). 시드 파일을 한 번 조립한 뒤 `scripts/reco_caption_info.py` 로 묶음을 만들어 Sonnet 이 읽고(`zones/_reco/CAPTION.md`) Opus 가 대조한 뒤(`CAPTION_AUDIT.md`) 다시 조립한다. 캡션과 자릿수가 다르거나 100원보다 싼 가격, 숙소의 입실과 퇴실 시각으로 보이는 영업시간은 `reco_prechecks.py` 가 잡지 못하므로 손으로 골라 넣기 전에 사용자에게 알린다.
    - 잘못된 메뉴 가격은 zone 의 `data/price_fixes.json` 에 적으면 `reco_build.py` 가 메뉴 이름과 틀린 가격이 모두 같을 때 바꾼다(확인할 수 없으면 `price` 를 null 로 적어 가격만 비운다). 넣기 전에 가게 안에서 다른 메뉴보다 유난히 싸거나 비싼 가격과, 10원이나 111,111원 같은 채움 값을 살펴본다.
 6. 적재 전 점검은 `scripts/reco_prechecks.py`, 원본 대조 묶음은 `scripts/reco_final_check.py` 로 만든다.
+7. 간접 단서로만 한 곳으로 좁혀지는 칸은 비워 둔 채 `zones/_review/ask_user.tsv` 에 올리고, 적재 숫자를 보일 때 답이 빈 줄을 표로 모아 사용자에게 묻는다. 데이터 클렌징과 같은 목록을 쓴다(`decisions.md` 「공통」).
 
 다음 회차를 돌릴 때(2026-12-26, `zones/_reco2` 에서 고친 것)
 
