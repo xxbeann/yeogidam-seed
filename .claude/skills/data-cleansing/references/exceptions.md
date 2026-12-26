@@ -2,7 +2,7 @@
 
 ## 넣을 것이 없을 때
 
-- 새 실패 게시물이 모두 실패로 남고 검사도 모두 맞으면 넣기 묶음을 만들지 않는다. seed 단계에서 `rds_round.py failed` 로 실패 목록과 기준 시각을 옮기고 커밋한 뒤, `data-migration/README.md` 에 넣은 것이 없는 회차라고 적는다. `make_records.py` 는 after_json 이 없으므로 쓰지 않고, `round_state.json` 을 손으로 고친 뒤 `round_lock.py clear` 로 잠금을 풀고 `python3 batch/batches.py` 로 루트 `README.md` 를 다시 쓴다. 고칠 값은 여덟 가지다. `lastRound` 는 이번 회차 이름, `lastReadUtc` 는 `summary.json` 의 `snapshotUtc`, `nextPlaceFrom` 과 `nextReportFrom` 과 `failedMedia` 와 `failedShares` 는 `summary.json` 의 같은 이름 값, `lastAuditNo` 와 `lastPlaceInfoNo` 는 이번 회차 `round.json` 의 `audit_no` 와 `info_no` 다(결과 파일을 쓴 일만 올린다). 빠뜨리면 다음 회차의 차수가 겹치고 다음 기록의 실패 수가 틀린다. `lastBatchId` 는 넣은 batch 가 없으니 그대로 둔다.
+- 새 실패 게시물이 모두 실패로 남고 검사도 모두 맞으면 넣기 묶음을 만들지 않는다. seed 단계에서 `rds_round.py failed` 로 실패 목록과 기준 시각을 옮기고 커밋한 뒤, `data-migration/README.md` 에 넣은 것이 없는 회차라고 적는다. 그 앞에 `cd data-migration && python3 batch/make_records.py --round <회차> --nothing-applied --write-state` 를 돌리면 `round_state.json` 의 다음 기준값과 차수, 루트 `README.md` 를 고치고 잠금을 푼다(`round_state.json` 을 손으로 고치지 않는다). 읽을 때의 운영 실패 게시물 수가 seed 실패 목록과 다르면 멈추니, 넣을 것이 남았는지 다시 본다. 디스코드 답을 꺼낸 회차면(모두 그대로 두기) `ask_discord.py done` 도 돌린다. 바뀐 파일(`round_state.json`, 루트 `README.md`, `data-migration/README.md`, seed 기록, `discord_questions.json`, `ask_user.tsv`)을 모두 커밋해 main 에 push 해야 회차가 끝난다.
 - 영업시간과 메뉴 대상에 값이 있는 장소가 0 이면 영업시간과 메뉴 고치기만 빼고 넣는다(2026-11-21).
 
 ## 읽기와 넣기 사이에 운영이 바뀌었을 때

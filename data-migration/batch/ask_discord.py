@@ -12,6 +12,7 @@
   python3 batch/ask_discord.py release --round 2026-12-25-2        # 넣지 못했을 때. 꺼낸 답을 답 받음으로 되돌린다
   python3 batch/ask_discord.py drop --round 2026-12-25-2 --id Q0001   # 꺼낸 답 하나를 빼고 다시 물을 것으로 돌린다(그 사이 운영 연결이 바뀜)
   python3 batch/ask_discord.py reask --id Q0001 --file 질문.json   # 글로 받은 답을 보고 후보를 바꿔 다시 묻는다
+  python3 batch/ask_discord.py stuck                               # 회차 잠금이 남아 있으면 사람에게 알린다(잠금이 없으면 올리지 않는다)
 
 local.env(커밋하지 않음)나 같은 이름의 환경 변수
   DISCORD_BOT_TOKEN     봇 토큰
@@ -36,7 +37,7 @@ link 는 이미 붙은 연결, slot 은 성공 게시물의 빠진 칸, failed �
 failed 는 붙일 수 있는 칸이 하나도 없을 때만 쓴다. slots 는 그 게시물에 이미 붙었거나 이번 회차에 붙일 장소의 칸 번호다.
 
 알림은 꼭 필요한 것만 보낸다(2026-12-24 사용자 요청)
-  - 알림이 가는 글은 새 질문을 모은 글 하나뿐이다. 새 질문이 없는 회차는 아무것도 올리지 않고, 답이 없다고 다시 재촉하지 않는다.
+  - 알림이 가는 글은 새 질문을 모은 글과, 회차가 멈춰 사람이 봐야 할 때 올리는 stuck 글뿐이다. 새 질문이 없는 회차는 아무것도 올리지 않고, 답이 없다고 다시 재촉하지 않는다.
   - 답을 받았거나 반영했다는 답글은 달지 않는다. 답을 다시 적어야 할 때만 알림 없는 답글을 단다.
 
 답 규칙
@@ -677,9 +678,24 @@ def release(queue, rnd):
     return len(questions)
 
 
-def not_merged(rnd):
+def stuck(state, api):
+    """남은 회차 잠금을 알린다. 회차가 도중에 끊기면 다음 회차가 시작하지 않는데, 알리지 않으면 아무도 모른다(2026-12-27)."""
+    cur = state.get("inProgress")
+    if not cur:
+        return False
+    api.post(f"**배치 작업이 멈춰 있어요: {cur['round']}**\n{cur.get('by')} 이름으로 {str(cur.get('startedAt'))[:16].replace('T', ' ')}에 시작한 회차가 끝나지 않았어요. "
+             "끝날 때까지 자동 회차는 새로 시작하지 않아요.\n"
+             + ("지금 돌리고 있는 회차면 그대로 두면 돼요. 아니면 " if cur.get("by") != "클라우드" else "")
+             + "Claude Code에서 「" + cur["round"] + " 회차가 어디까지 됐는지 보고 이어서 마쳐 줘」라고 해 주세요.")
+    return True
+
+
+def not_merged(queue, rnd):
     """apply_answers.py 가 합친 답 가운데 지금 넣기 파일에 없는 질문 번호. final.py 를 다시 돌리면 합친 답이 사라질 수 있다."""
-    answers = rl.load_json(answers_path(rnd))
+    # 넣은 뒤 다른 세션이 이어서 마칠 때는 answers.json(커밋하지 않음)이 없어 대기 목록에서 다시 만든다.
+    answers = rl.load_json(answers_path(rnd), default={"none": True})
+    if "items" not in answers:
+        answers = build_answers(taken_in(queue, rnd))
     links = rl.load_json(rnd.wrong_links, default={"items": [], "adds": []})
     have = {x.get("question_id") for k in ("items", "adds") for x in links[k]}
     seed = rl.load_json(os.path.join(rl.SEED, "zones", "_rdsfailed", "seed_data.json"), default={"reels": []})
@@ -728,7 +744,7 @@ def reask(queue, qid, items):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("action", choices=("check", "add", "unread", "send", "read", "list", "take", "done", "release", "drop", "reask"))
+    p.add_argument("action", choices=("check", "add", "unread", "send", "read", "list", "take", "done", "release", "drop", "reask", "stuck"))
     p.add_argument("--file")
     p.add_argument("--round")
     p.add_argument("--id")
@@ -764,7 +780,7 @@ def main():
             print("이 회차의 make_read.py 가 답한 게시물의 지금 연결도 함께 읽습니다. seed 단계 뒤 apply_answers.py 로 합칩니다.")
         elif args.action == "done":
             taken_in(queue, rnd)
-            lost = not_merged(rnd)
+            lost = not_merged(queue, rnd)
             if lost:
                 raise SystemExit(f"넣기 파일에 없는 답이 있어 끝내지 않았습니다: {', '.join(lost)}. 넣지 못했으면 release 를 돌리고 다음 회차에 다시 넣습니다.")
             print(f"{done(queue, rnd)}건을 끝냈습니다.")
@@ -787,6 +803,8 @@ def main():
                 bot, ch = api.call("GET", "/users/@me"), api.call("GET", f"/channels/{channel}")
                 api.call("GET", f"/channels/{channel}/messages?limit=1")
                 print(f"봇 {bot['username']} 이 채널 #{ch.get('name')} 의 글을 읽을 수 있습니다. 답할 사람: {', '.join(people.values())}")
+            elif args.action == "stuck":
+                print("멈춘 회차를 알렸습니다." if stuck(rl.load_state(), api) else "남은 잠금이 없어 올리지 않았습니다.")
             elif args.action == "send":
                 print(f"{send(queue, api)}건을 올렸습니다.")
             elif args.action == "read":

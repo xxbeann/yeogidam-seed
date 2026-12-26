@@ -461,7 +461,9 @@ class Case(unittest.TestCase):
             ad.drop(queue, self.rnd, "Q0002")
         with mock.patch.object(type(self.rnd), "wrong_links", os.path.join(self.tmp.name, "none.json"), create=True), mock.patch.object(rl, "SEED", self.tmp.name):
             self.rnd.__dict__.pop("wrong_links", None)
-            self.assertEqual(["Q0002"], ad.not_merged(self.rnd))   # 합친 파일에 없으면 done 을 막는다
+            self.assertEqual(["Q0002"], ad.not_merged(queue, self.rnd))   # 합친 파일에 없으면 done 을 막는다
+            os.remove(self.rnd.answers)
+            self.assertEqual(["Q0002"], ad.not_merged(queue, self.rnd))   # 세션이 끊겨 answers.json 이 없어도 대기 목록으로 같은 확인을 한다
 
     def test_seed_post_links(self):
         """seed 에 있는 게시물의 연결을 바꾸거나 칸을 붙이면 장소 목록과 순서도 맞춘다."""

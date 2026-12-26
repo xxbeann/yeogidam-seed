@@ -157,6 +157,7 @@ def main():
     ids = [int(x) for x in (vertical(counts, "failed_media_ids") or "").split(",") if x and x != "NULL"]   # 실패가 하나도 없으면 NULL 이다
     seed_ids = rl.rds_failed_ids()
     new_failed = sorted(set(ids) - set(seed_ids))
+    missed = sorted(set(new_failed) - {f["mediaId"] for f in failed})   # 기준 시각 앞에 공유됐는데 그때 추출 중이라 지난 회차가 보지 못한 실패 게시물
     summary = {
         "round": rnd.name, "readName": rnd.read_name, "tag": rnd.tag, "snapshotUtc": cp["snapshotUtc"], "lastShareUtc": cp["lastShareUtc"],
         "checkedUntilBefore": prev_checked, "checkedUntilCandidate": cp["lastShareUtc"],
@@ -165,7 +166,7 @@ def main():
         "failedMedia": int(vertical(counts, "failed_media")), "failedShares": int(vertical(counts, "failed_shares")),
         "extractingShares": int(vertical(counts, "extracting_shares")), "placesWithHours": int(vertical(counts, "places_with_hours")),
         "placesWithMenus": int(vertical(counts, "places_with_menus")), "placesByProvider": cp.get("placesByProvider"),
-        "seedFailedCount": len(seed_ids), "failedIdsNotInSeed": new_failed, "seedIdsNotFailed": sorted(set(seed_ids) - set(ids)),
+        "seedFailedCount": len(seed_ids), "failedIdsNotInSeed": new_failed, "missedFailed": missed, "seedIdsNotFailed": sorted(set(seed_ids) - set(ids)),
         "newFailed": [{k: f[k] for k in ("mediaId", "shortcode", "failureReason", "hasThumbnail", "shares", "lastSharedAt", "sharedBy")} for f in failed],
         "reports": reports(counts),
         "audit": {"media": len(amedia), "links": audit["links"], "newAppLinks": audit["newAppLinks"], "byProvider": dict(providers),
@@ -184,7 +185,9 @@ def main():
     print(f"영업시간과 메뉴 대상 장소 {len(plist)}곳, 게시물 {len(pmedia)}개" + (f", 게시물을 못 찾은 media {sorted(lost)}" if lost else ""))
     print(f"새 기준값 후보: 실패 기준 시각 {cp['lastShareUtc']}, 연결 감사 id {cp['maxMediaPlacesId']}, 장소 id {summary['nextPlaceFrom']}, 제보 id {summary['nextReportFrom']}")
     if summary["extractingShares"]:
-        print(f"주의: 추출 중인 공유가 {summary['extractingShares']}건 있어 기준 시각 후보를 옮기기 전에 끝났는지 봅니다.")
+        print(f"주의: 추출 중인 공유가 {summary['extractingShares']}건 있습니다. 5분 뒤 다시 읽습니다(phase1-read.md 「추출 중인 공유」).")
+    if missed:
+        print(f"주의: 지난 회차가 놓친 실패 게시물이 있습니다 {missed}. 기준 시각을 앞으로 당겨 다시 읽습니다(phase1-read.md 「추출 중인 공유」).")
 
 
 if __name__ == "__main__":

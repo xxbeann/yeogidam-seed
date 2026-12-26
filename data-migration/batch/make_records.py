@@ -3,6 +3,7 @@
 사용(data-migration/에서):
   python3 batch/make_records.py --round 2026-11-23 --after work/read/ex1123/after.txt            # 맞춰 보고 글만 만든다
   python3 batch/make_records.py --round 2026-11-23 --after work/read/ex1123/after.txt --write-state  # 맞으면 round_state.json, BATCHES.md, 루트 README.md 도 고친다
+  python3 batch/make_records.py --round 2026-11-23 --nothing-applied --write-state   # 넣을 것이 없어 넣지 않은 회차
 
 --after 파일에는 after.sh 화면 출력을 통째로 붙여 넣어도 되고 「after_json: {...}」 한 줄만 있어도 된다.
 쓰는 파일: work/read/<읽기 폴더>/records.md(README 기록에 쓸 사실, 새 batch 줄, 다음 기준값). 노션은 고치지 않는다(2026-12-27 정콩).
@@ -36,15 +37,47 @@ def kind(batch):
     return "other"
 
 
+def move_numbers(rnd, state, values):
+    """이번 회차 seed 단계 차수(연결 감사, 장소 채우기)를 다음 회차가 이어 쓰게 남긴다. 결과 파일을 쓴 일만 올린다."""
+    if os.path.exists(rnd.wrong_links) and values.get("auditNo"):
+        state["lastAuditNo"] = values["auditNo"]
+    if os.path.exists(rnd.place_info) and values.get("placeInfoNo"):
+        state["lastPlaceInfoNo"] = values["placeInfoNo"]
+
+
+def close_empty(rnd, state, values, write):
+    """넣은 것이 없는 회차를 닫는다. 넣은 뒤 확인이 없으므로 읽을 때의 운영 실패 수가 seed 실패 목록과 같은지만 맞춘다."""
+    seed = len(rl.rds_failed_ids())
+    if seed != values["failedMedia"]:
+        raise SystemExit(f"읽을 때 운영 실패 게시물은 {values['failedMedia']}개인데 seed rds_failed.tsv 는 {seed}개입니다. "
+                         "rds_round.py failed 를 돌렸는지, 넣어야 할 것이 남았는지 봅니다. round_state.json 은 고치지 않았습니다.")
+    print(f"# {rnd.name} 회차 기록(넣은 것 없음)\n\n- 운영 실패 게시물 {values['failedMedia']}, 실패 공유 {values['failedShares']}. seed 실패 목록과 같습니다.\n"
+          f"- 새 batch: 없음\n- 다음 기준: 실패 {rl.checked_until()} UTC, 연결 감사 {rl.audit_from()}, 장소 id {values['nextPlaceFrom']}, 제보 id {values['nextReportFrom']}\n")
+    if not write:
+        return
+    state.update({"lastRound": rnd.name, "lastReadUtc": values["snapshotUtc"], "nextPlaceFrom": values["nextPlaceFrom"], "nextReportFrom": values["nextReportFrom"],
+                  "failedMedia": values["failedMedia"], "failedShares": values["failedShares"], "inProgress": None})
+    move_numbers(rnd, state, values)
+    rl.save_state(state)
+    table.refresh()
+    print("round_state.json 과 루트 README.md 를 고치고 잠금을 풀었습니다. data-migration/README.md 에 회차를 적고 모두 커밋해 push 합니다. push 하지 않으면 다음 회차가 시작하지 않습니다.")
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--round", required=True)
-    p.add_argument("--after", required=True, help="after.sh 출력(또는 after_json 한 줄)을 담은 파일")
+    p.add_argument("--after", help="after.sh 출력(또는 after_json 한 줄)을 담은 파일")
+    p.add_argument("--nothing-applied", action="store_true", help="넣을 것이 없어 넣지 않은 회차. 읽은 값으로 다음 기준값만 고친다")
     p.add_argument("--write-state", action="store_true", help="확인이 맞으면 batch/round_state.json 을 고친다")
     args = p.parse_args()
     rnd = rl.Round(args.round)
     state = rl.load_state()
-    summary = rl.load_json(os.path.join(rnd.read_dir, "summary.json"))
+    if bool(args.after) == args.nothing_applied:
+        raise SystemExit("--after 와 --nothing-applied 가운데 하나만 줍니다.")
+    summary = rl.round_values(rnd, state)
+    if args.nothing_applied:
+        close_empty(rnd, state, summary, args.write_state)
+        return
     after = read_after(args.after)
     if after.get("round") != rnd.name:
         raise SystemExit(f"after_json 의 회차({after.get('round')})가 {rnd.name} 과 다릅니다.")
@@ -80,7 +113,7 @@ def main():
         if k == "round":
             label = f"{md}{'-' + str(rnd.seq) if rnd.seq > 1 else ''}({b['media']})"
             found = b["media"]
-            new_failed = len(summary.get("newFailed") or [])
+            new_failed = summary["newFailedCount"]
             if new_failed > found:
                 desc = f"새로 실패한 {new_failed}개 가운데 {found}개에 장소 {b['mediaPlaces']}곳을 붙였고, 나머지 {new_failed - found}개는 실패로 둡니다"
             else:   # 디스코드 답으로 채운 옛 실패 게시물이 섞이면 새 실패보다 많을 수 있다
@@ -121,13 +154,7 @@ def main():
         state.update({"lastRound": rnd.name, "lastReadUtc": summary["snapshotUtc"], "nextPlaceFrom": summary["nextPlaceFrom"],
                       "nextReportFrom": summary["nextReportFrom"], "lastBatchId": max([b["id"] for b in batches] + [state["lastBatchId"]]),
                       "failedMedia": n_failed, "failedShares": n_failed_shares, "inProgress": None})
-        cfg_path = os.path.join(rl.DM, "work", "seedwork", rnd.name, "round.json")
-        if os.path.exists(cfg_path):   # 이번 회차 seed 단계 차수(연결 감사, 장소 채우기)를 다음 회차가 이어 쓰게 남긴다
-            cfg = rl.load_json(cfg_path)
-            if os.path.exists(rnd.wrong_links):
-                state["lastAuditNo"] = cfg.get("linkaudit", {}).get("audit_no", state.get("lastAuditNo"))
-            if os.path.exists(rnd.place_info):
-                state["lastPlaceInfoNo"] = cfg.get("placeinfo", {}).get("info_no", state.get("lastPlaceInfoNo"))
+        move_numbers(rnd, state, summary)
         # 표를 먼저 고친다. 상태를 먼저 저장하면 표에서 멈춘 뒤 다시 돌릴 때 「지난 회차」가 이번 회차로 바뀌어 적힌다.
         n = table.add(rows)
         rl.save_state(state)

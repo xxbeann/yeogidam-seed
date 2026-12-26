@@ -14,6 +14,8 @@ python3 batch/make_records.py --round 2026-11-23 --after work/read/ex1123/after.
 - `work/read/<읽기 폴더>/records.md` 에 README 기록에 쓸 사실, 새 batch 줄, 다음 기준값을 쓴다. 회차 기록은 `data-migration/README.md` 에만 남기고 노션은 고치지 않는다(2026-12-27 정콩).
 - `--write-state` 면 `batch/round_state.json` 의 다음 장소 id, 제보 id, 마지막 batch 번호, 실패 수, 감사와 장소 채우기 차수를 고치고 회차 잠금을 푼다. `data-migration/BATCHES.md` 에 새 batch 줄을 더하고 루트 `README.md` 의 「지금 상태」도 다시 쓴다(`batch/batches.py`). 실패 기준 시각과 연결 감사 기준은 2단계에서 seed 파일이 이미 옮겼다.
 
+넣을 것이 없던 회차는 `--after` 대신 `--nothing-applied` 를 준다(`exceptions.md` 「넣을 것이 없을 때」).
+
 ## 2. seed 기록
 
 2단계에서 회차 결과를 커밋했으니, 넣은 뒤에는 운영 반영 사실을 더한다.

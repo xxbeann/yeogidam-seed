@@ -194,6 +194,12 @@ def cmd_build(args):
 def cmd_failed(args):
     """이번 회차에서 실패로 남긴 게시물을 rds_failed.tsv 에 더하고 찾은 게시물의 줄은 지운 뒤, 기준 시각을 옮기고 FAILED_POSTS.md 를 다시 만든다."""
     rnd = rl.Round(args.round)
+    read = rl.load_json(os.path.join(rnd.read_dir, "summary.json"), default={"none": True})
+    if read.get("missedFailed"):
+        raise SystemExit(f"지난 회차가 놓친 실패 게시물이 있습니다: {read['missedFailed']}. 기준 시각을 앞으로 당겨 다시 읽습니다(phase1-read.md 「추출 중인 공유」).")
+    if read.get("extractingShares") and not args.allow_extracting:
+        raise SystemExit(f"읽을 때 추출 중인 공유가 {read['extractingShares']}건 있었습니다. 기준 시각을 옮기면 나중에 실패해도 다음 회차가 보지 못합니다. "
+                         "5분 뒤 다시 읽고, 두 번 다시 읽어도 같은 수면 멈춘 추출이니 --allow-extracting 을 붙입니다.")
     if rl.load_json(os.path.join(rnd.failed_dir, "failed.json"), default={}).get("media") == []:   # 1단계 읽기에 새 실패 게시물이 없었던 회차는 기준 시각만 옮긴다
         rows = []
     else:
@@ -245,6 +251,7 @@ def main():
             s.add_argument("--no-unavailable", action="store_true", help="열리지 않은 게시물을 unavailable.json 에 더하지 않는다(로그인한 크롬으로 읽을 때)")
         if name == "failed":
             s.add_argument("--operator", required=True)
+            s.add_argument("--allow-extracting", action="store_true", help="두 번 다시 읽어도 추출 중인 공유가 남아 멈춘 추출로 볼 때")
             s.add_argument("--checked-until", help="새 기준 시각(없으면 1단계 summary.json 의 후보 값)")
     args = p.parse_args()
     {"chunk": cmd_chunk, "resolve": cmd_resolve, "build": cmd_build, "failed": cmd_failed}[args.cmd](args)

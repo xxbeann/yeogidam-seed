@@ -10,23 +10,23 @@
 ## 준비
 
 1. `git fetch origin main && git checkout -B cloud-round origin/main` 으로 최신 main 에서 시작한다.
-2. `python3 data-migration/batch/round_lock.py show` 로 본다. 진행 중인 회차가 있으면 아무것도 하지 않고 끝낸다. 남의 잠금을 풀지 않는다.
+2. `python3 data-migration/batch/round_lock.py show` 로 본다. 진행 중인 회차가 있으면 회차를 시작하지 않는다. 넣기 회차면 `cd data-migration && DISCORD_BOT_TOKEN=proxy python3 batch/ask_discord.py stuck` 으로 사람에게 알린 뒤 끝낸다. 잠금은 풀지 않는다.
 3. 도구를 본다: `pip install -q boto3 pillow`, `cwebp`, `ffmpeg`(없으면 `apt-get update && apt-get install -y webp ffmpeg`). 대표 사진은 `sips` 대신 Pillow 로 크기를 읽고 `cwebp` 로 줄인다.
-4. 카카오 키와 디스코드 토큰은 네트워크가 요청에 붙여 준다. 스크립트가 값이 있는지만 보므로 `export KAKAO_REST_API_KEY=proxy DISCORD_BOT_TOKEN=proxy` 로 둔다. 운영과 디스코드에 쓰는 나머지 값은 클라우드 환경 설정에 넣어 두었다. 없으면 스크립트가 이름을 말하고 멈춘다. 값은 찍지 않는다.
+4. 카카오 키와 디스코드 토큰은 네트워크가 요청에 붙여 준다. 스크립트가 값이 있는지만 보므로 이 두 값을 쓰는 명령 앞에 `KAKAO_REST_API_KEY=proxy DISCORD_BOT_TOKEN=proxy` 를 붙인다(셸이 명령마다 새로 열리면 `export` 한 값은 사라진다). 운영과 디스코드에 쓰는 나머지 값은 클라우드 환경 설정에 넣어 두었다. 없으면 스크립트가 이름을 말하고 멈춘다. 값은 찍지 않는다.
 5. 넣기 회차면 `round_lock.py start --round <회차> --by 클라우드` 뒤 `round_state.json` 만 커밋해 `git push origin HEAD:main` 한다. push 가 거절되면 다른 회차가 먼저 시작했을 수 있으니, 다시 받아 2번부터 한다. 강제 push 는 쓰지 않는다.
 
 ## 순서
 
 1. 넣기 회차면 `cd data-migration && python3 batch/ask_discord.py read`, `take --round <회차>` 로 온 답을 꺼낸다.
-2. `python3 batch/make_read.py --round <회차>`, `python3 batch/cloud_run.py read --round <회차>`, `python3 batch/build_exports.py --round <회차>`. 새로 볼 것도 답도 없으면 「회차를 닫는 법」으로 간다.
+2. `python3 batch/make_read.py --round <회차>`, `python3 batch/cloud_run.py read --round <회차>`, `python3 batch/build_exports.py --round <회차>`. 추출 중인 공유나 놓친 실패 게시물이 있다고 나오면 `phase1-read.md` 「추출 중인 공유」대로 다시 읽는다. 새로 볼 것도 답도 없으면 `rds_round.py failed` 로 기준 시각만 옮기고 「회차를 닫는 법」의 「넣을 것이 없으면」으로 간다.
 3. seed 단계(`phase2-seed.md`). 다른 점은 아래 표와 같다.
 4. 답을 꺼냈으면 `python3 batch/apply_answers.py --round <회차>`.
-5. 넣기 회차면 seed 결과를 커밋해 main 에 push 한다(`phase2-seed.md` 「커밋」).
+5. 넣기 회차면 `python3 batch/round_lock.py save --round <회차>` 로 이어서 기록할 값을 잠금에 담고, `data-migration/batch/round_state.json` 과 seed 결과를 한 커밋으로 main 에 push 한다(`phase2-seed.md` 「커밋」). 넣은 뒤 세션이 끊겨도 다른 세션이 기록을 이어 갈 수 있게 하려는 것이다. 넣을 것이 하나도 없으면 6~10번 대신 「회차를 닫는 법」의 「넣을 것이 없으면」으로 간다.
 6. `python3 batch/make_place_photos.py --round <회차>`, 해외 장소가 있으면 `fetch_google_places.py`, 그 뒤 `python3 batch/cloud_run.py check --round <회차>`(해외 장소가 있으면 `--google`). `make_batch.py`, `make_relink.py`, `make_place_info.py`, `make_round_bundle.py` 는 돌리지 않는다. 서버가 같은 일을 한다.
 7. `check.txt` 의 영향 조회를 `phase4-apply.md` 처럼 seed 결과와 맞춘다. 어긋난 것이 있거나, 회원 보관에서 빠지는 수(`savedPlacesRemoved`)나 실패로 바뀌는 게시물(`postsToFailed`)이 seed 결과로 설명되지 않으면 넣지 않는다.
 8. 넣기 회차면 `python3 batch/cloud_run.py apply --round <회차>`. 멈추면 아래 「넣다가 멈췄을 때」를 따른다. 같은 원인으로 두 번 멈추면 더 돌리지 않는다.
-9. `phase5-records.md` 대로 `make_records.py --write-state`(잠금도 풀린다), seed 와 README 기록, 커밋(`BATCHES.md` 와 루트 `README.md` 포함), push. 서버 정리 명령은 필요 없다. 노션은 고치지 않는다.
-10. 답을 넣었으면 `ask_discord.py done`, 새 질문이 있으면 `send` 를 한 번 돌리고, 바뀐 `discord_questions.json` 과 `ask_user.tsv` 를 커밋해 push 한다. push 하지 않으면 다음 회차가 질문과 답을 잃는다.
+9. 답을 꺼낸 회차면 먼저 `python3 batch/ask_discord.py done --round <회차>` 를 돌린다. 이어서 `phase5-records.md` 대로 `make_records.py --write-state`(잠금도 풀린다), seed 와 README 기록, 커밋(`BATCHES.md`, 루트 `README.md`, `round_state.json`, `discord_questions.json`, `ask_user.tsv` 포함), push. 서버 정리 명령은 필요 없다. 노션은 고치지 않는다.
+10. 새 질문이 있으면 `python3 batch/ask_discord.py send` 를 한 번 돌리고, 바뀐 `discord_questions.json` 과 `ask_user.tsv` 를 커밋해 push 한다. push 하지 않으면 다음 회차가 질문을 잃는다.
 
 ## 넣다가 멈췄을 때
 
@@ -35,6 +35,14 @@
 - 고치기 하나에서 멈췄으면 원인을 고친 뒤 같은 회차 이름으로 `check`, `apply` 를 다시 한다. 이미 들어간 고치기는 서버가 건너뛴다. 그 회차가 끝나기 전에는 다른 회차를 넣을 수 없다.
 - 응답만 놓쳤으면 `python3 batch/cloud_run.py result --round <회차>` 로 결과를 다시 받는다.
 - 서버가 도중에 꺼져 어디까지 들어갔는지 모르면 더 돌리지 않고 사람에게 넘긴다.
+
+## 끊긴 회차를 새 세션에서 이어 갈 때
+
+사람이 「○○ 회차를 이어서 마쳐 줘」라고 했을 때만 한다. 최신 main 을 받고 `round_lock.py show` 로 그 회차의 잠금이 남아 있는지 본다.
+
+1. `cd data-migration && python3 batch/cloud_run.py result --round <회차>` 로 서버에 남은 결과를 받는다.
+2. 「끝까지 들어갔습니다」가 나오고 잠금에 이어서 기록할 값이 있으면, 순서 9번부터 이어서 한다. `--after` 에는 방금 받은 `after.txt` 를 준다. `make_records.py` 는 `summary.json` 이 없으면 잠금에 담아 둔 값을 쓴다.
+3. 「끝까지 들어갔습니다」가 나오지 않으면 넣거나 잠금을 풀지 않는다. 받은 결과와 seed 커밋이 있는지를 사람에게 알리고 정하게 한다.
 
 ## 노트북 회차와 다른 점
 
@@ -50,7 +58,8 @@
 
 ## 회차를 닫는 법
 
-- 넣을 것이 없으면 `exceptions.md` 의 「넣을 것 없음」대로 기록하고 잠금을 푼다.
+- 넣을 것이 없으면 `exceptions.md` 의 「넣을 것이 없을 때」대로 기록하고 잠금을 푼 뒤, 커밋해 main 에 push 한다. **push 까지 해야 끝난다.** 깃허브에 잠금이 남으면 다음 날 회차가 시작하지 않는다. 새 질문이 있으면 순서 10번도 한다.
 - `apply` 를 부르기 전에 멈췄으면 `ask_discord.py release`(답을 꺼냈을 때), `round_lock.py clear --round <회차>` 뒤 push 한다. seed 결과를 이미 push 했으면 잠금을 풀지 말고 사람에게 넘긴다. seed 와 운영이 어긋난 채 다음 회차가 시작되기 때문이다.
 - `apply` 를 부른 뒤 멈췄으면 잠금을 풀지 않는다. 어디까지 들어갔는지 결과에 적고 사람을 기다린다.
+- 잠금을 남긴 채 끝낼 때는 `ask_discord.py stuck` 으로 사람에게 알린다. 갑자기 끊겨 알리지 못했으면 다음 날 회차가 준비 2번에서 알린다.
 - 마지막에 짧게 남긴다: 넣은 수, 디스코드에 물은 수, 못 한 것, 사람이 할 일.

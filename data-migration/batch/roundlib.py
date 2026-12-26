@@ -82,6 +82,33 @@ def save_state(state):
         f.write(text)
 
 
+# 넣은 뒤 세션이 끊기면 work/(커밋하지 않음)가 사라져 기록을 이어 갈 수 없다. make_records.py 가 쓰는 값만 잠금(inProgress.resume)에 담아 커밋한다.
+# 회원 정보, 캡션, 제보 내용은 담지 않는다.
+RESUME_KEYS = ("snapshotUtc", "checkedUntilBefore", "nextPlaceFrom", "nextReportFrom", "failedMedia", "failedShares", "failedIdsNotInSeed")
+
+
+def round_numbers(rnd):
+    """이번 회차의 연결 감사와 장소 채우기 차수(new_round.py 가 만든 round.json). 없으면 빈 값."""
+    cfg = load_json(os.path.join(WORK, "seedwork", rnd.name, "round.json"), default={"none": True})
+    return {"auditNo": cfg.get("linkaudit", {}).get("audit_no"), "placeInfoNo": cfg.get("placeinfo", {}).get("info_no")}
+
+
+def resume_values(summary, rnd):
+    return {**{k: summary.get(k) for k in RESUME_KEYS}, "newFailedCount": len(summary.get("newFailed") or []), **round_numbers(rnd)}
+
+
+def round_values(rnd, state):
+    """기록에 쓸 값. 이 컴퓨터의 summary.json 을 먼저 쓰고, 없으면 잠금에 담아 둔 값을 쓴다."""
+    path = os.path.join(rnd.read_dir, "summary.json")
+    if os.path.exists(path):
+        return resume_values(load_json(path), rnd)
+    cur = state.get("inProgress") or {}
+    if cur.get("round") == rnd.name and cur.get("resume"):
+        print("summary.json 이 없어 round_state.json 의 잠금에 담아 둔 값으로 이어서 기록합니다.")
+        return cur["resume"]
+    raise SystemExit(f"파일이 없습니다: {path} (잠금에 담아 둔 값도 없습니다)")
+
+
 def private_dir(path):
     os.makedirs(path, mode=0o700, exist_ok=True)
     os.chmod(path, 0o700)
