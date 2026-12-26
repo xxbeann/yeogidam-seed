@@ -1,8 +1,8 @@
 """회차 기록 파일을 만든다(RUNBOOK 8): zones/_reco/accounts.csv(다른 zone 과 같은 칸), rounds/reco-1224/round.json. 숫자는 seed_data.json 에서 센다. 사용 (seed/ 에서): python3 scripts/reco_round_files.py <적재일 YYYY-MM-DD>"""
-from reco_env import KEYD, RR, RZ
+from reco_env import KEYD, RR, RZ, bundle
 import collections, csv, json, pathlib, sys
 Z = pathlib.Path(__file__).resolve().parent.parent / "zones"; D = Z / RZ / "data"; R = Z / RZ / "rounds" / RR
-S = json.load(open(R / "seed_data.json")); full = json.load(open(next(iter(sorted(D.glob("feed-bundle-1*.json")))))); META = json.load(open(Z / RZ / "round_meta.json")) if (Z / RZ / "round_meta.json").exists() else {}; posts = {p["code"]: p for p in json.load(open(D / "posts" / "usershare.json"))}
+S = json.load(open(R / "seed_data.json")); full = json.load(open(bundle(D))); META = json.load(open(Z / RZ / "round_meta.json")) if (Z / RZ / "round_meta.json").exists() else {}; posts = {p["code"]: p for p in json.load(open(D / "posts" / "usershare.json"))}
 rec = {r["handle"]: r for r in csv.DictReader(open(Z / "_research" / "recommended-accounts-2026-12-24.tsv"), delimiter="\t")}
 n, pl = collections.Counter(), collections.defaultdict(set)
 for r in S["reels"]: h = posts[r["shortcode"]]["handle"]; n[h] += 1; pl[h] |= set(r["kakao_place_ids"]) | set(r.get("google_place_ids") or [])

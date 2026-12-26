@@ -11,7 +11,7 @@
 ## 기준
 
 - 앱 2.0.0 처럼 장소 종류를 가리지 않는다. 식당과 카페뿐 아니라 공원, 호수, 박물관, 쇼핑몰, 행사장도 붙이며, 시드 계정 회차의 「먹고 마시는 가게만」 규칙은 _expo 에서만 풀었다(2026-11-19 사용자 결정).
-- 해외 장소는 뺀다.
+- 해외 장소는 뺀다(2026-11-19 이 회차의 기준이다. 지금은 해외 장소도 Google 장소로 붙인다. `decisions.md` 「해외 장소」, 2026-12-25 사용자 결정).
 - 실사용자 실패 게시물과 같은 스크립트(`scripts/usershare_*.py`)를 `USERSHARE_ZONE=_expo USERSHARE_ALL_TYPES=1` 로 돌렸다. `targets.tsv` 머리 줄은 shortcode, status(SEED), failure_reason(빈 칸), round, likes, plays, source 이고, `usershare_build.py` 는 머리 줄에 media_id 가 없으면 round 만 옮기고 status 가 SEED 인 게시물에는 app_failure_reason 을 적지 않는다.
 - 장소 판독은 Opus 가 캡션과 화면을 함께 보고 `data/parsed_media/<code>.json` 에 적었고(git 제외), 카카오 확정은 `usershare_resolve.py` 와 Opus 감사(`data/review_decisions_*.json`)로 정했다.
 - 영업시간과 메뉴는 카카오맵 상세 값이다(`scripts/kakaomap_place_info.py`, 2초 간격, `data/place_info_expo.json`).

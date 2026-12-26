@@ -1,6 +1,6 @@
 # 시드 현황 (2026-12-26 기준, scripts/status.py 가 생성)
 
-zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든다. 숫자는 로컬 산출물(accounts.csv, rounds/*/seed_data.json) 기준이며 운영 DB 검증은 RUNBOOK 의 SQL 로 한다.
+zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든다. 숫자는 로컬 산출물(accounts.csv, rounds/*/seed_data.json) 기준이다. 운영에 들어간 수는 zone 의 collection-log.md 와 data-migration/README.md 의 회차 기록에서 보고, 넣은 뒤 확인은 RUNBOOK 7번을 따른다.
 
 | zone | 이름 | 상태 | 방식 | 계정 | 적재완료 | 대기 | 시드 릴스 | 시드 장소 | 회차 | 마지막 수집 | 마지막 적재 | 다음 갱신 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -80,9 +80,9 @@ STATUS.md 아래에 붙는다(scripts/status.py 가 이 파일을 읽어 이어 
 
 - [ ] 1단계: 게시물 2회 이상 언급된 미확정 이름부터 돌려 실제 회수율을 잰다(부산 275, 광주 240, 합계 515건, 한 건 4~5초라 약 40분).
 - [ ] 2단계: 회수율이 쓸 만하면 주소가 있는 미확정 이름으로 넓힌다(부산 1,103, 광주 1,161).
-- [ ] 스크립트화: `scripts/kakao_web_resolve.py`(가칭). 브라우저로 `map.kakao.com/?q=<이름>` 을 열어 결과 링크에서 장소 id 를 읽고, `place-api.map.kakao.com/places/panel3/<id>` 에 헤더 `pf: web` 을 붙여 이름·카테고리·도로명·지번·좌표·전화·대표사진을 받는다.
-- [ ] 확정 결과의 `method` 에 `kakaomap_web:<id>` 처럼 경로를 남겨 REST 확정과 구분한다.
-- [ ] 주의: 공개 API 가 아니라 카카오맵 화면용이라 형식이 바뀌거나 막힐 수 있고, 로그인된 로컬 크롬 세션에서만 부를 수 있다. 회수한 장소는 기존 감사 기준으로 한 번 더 본다.
+- [x] 스크립트화(2026-12-26 하지 않기로 함): 카카오맵 웹 검색은 2026-12-25 부터 스크립트 접속을 403 으로 막아 만들지 않는다. 앞의 1, 2단계도 사람이 쓰듯 크롬의 카카오맵 화면에서 하나씩 찾는다(`zones/_reco/SCREEN.md`). 찾을 이름과 검색어는 `scripts/unresolved_web_candidates.py --zone <zone>` 이 `unres_screen.json` 에 적는다.
+- [ ] 확정 결과의 `method` 에 경로를 남겨 REST 확정과 구분한다(화면에서 찾은 것은 `screen:address`, `screen:region`, `scripts/reco_merge_screen.py` 와 같은 꼴).
+- 화면에서 찾은 장소도 기존 감사 기준으로 한 번 더 본다. 차단이나 경고 화면이 나오면 멈춘다.
 
 현재 미확정(드롭 제외): 부산 1,905, 광주 1,854. 그중 주소가 있는 것 부산 1,103, 광주 1,161.
 

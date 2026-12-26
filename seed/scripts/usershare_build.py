@@ -16,12 +16,14 @@ data/google_decisions_*.json(2026-11-19-2 부터)은 카카오에 없는 장소(
 decision none 이면 reason 으로 제외 이유를 바꾸고, 카카오로 확정한 칸이 있으면 빼지 않고 카카오 장소만 붙인다.
 전시회 데모 시드(zones/_expo, 2026-11-19)는 USERSHARE_ZONE=_expo USERSHARE_ALL_TYPES=1 로 돌린다. targets.tsv 머리 줄에 media_id 가 없고 round 칸만 있으면 round 만 옮기고,
 status 가 SEED 인 게시물(실사용자 실패 게시물이 아님)에는 app_failure_reason 을 적지 않는다.
+판정 파일은 회차 날짜 순서로 읽어 뒤 회차가 이기고, 게시물을 다시 읽은 회차보다 앞선 판정은 쓰지 않는다(decision_files.py, 2026-12-26). 전에는 파일 이름 순서로 읽어 다시 공유된 게시물에서 지난 회차 판정이 이겼다.
 """
 import glob, json, os, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kakaomap_web import detail as web_detail
 import kakao_form
 import appstd
+import decision_files
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / os.environ.get("USERSHARE_ZONE", "_usershare")
 ALL_TYPES = os.environ.get("USERSHARE_ALL_TYPES") == "1"   # 앱 2.0.0 처럼 장소 유형을 가리지 않은 결과(제외 이유 문구만 다르다)
@@ -33,23 +35,17 @@ kakao_form.use_cache(DATA / "kakao_api_cache.json")
 HEAD = (ROOT / "targets.tsv").read_text().splitlines()[0].split("\t")
 targets = [l.split("\t") for l in (ROOT / "targets.tsv").read_text().splitlines()[1:] if l.strip()]
 posts = {p["code"]: p for p in json.load(open(DATA / "posts" / "usershare.json"))}
-parsed = {}
-for f in sorted(glob.glob(str(DATA / "parsed" / "chunk_*.json"))):
-    for e in json.load(open(f)): parsed[e["code"]] = e
-for f in sorted(glob.glob(str(DATA / "parsed_media" / "*.json"))):
-    e = json.load(open(f)); code = e.get("code") or e.get("shortcode") or pathlib.Path(f).stem; parsed[code] = {**parsed.get(code, {}), **e}
+parsed = decision_files.load_parsed(DATA)
 resolved = json.load(open(DATA / "resolved.json"))
-decisions = {}
-for f in sorted(glob.glob(str(DATA / "review_decisions_*.json"))):
-    for d in json.load(open(f)): decisions[(d["code"], d["order"])] = d
+READ = {}   # 게시물을 마지막으로 다시 읽은 회차. 앞선 회차의 판정은 칸 번호가 다를 수 있어 쓰지 않는다
+for t in targets if "round" in HEAD else []:
+    r = decision_files.round_rank(t[HEAD.index("round")] if len(t) > HEAD.index("round") else None)
+    if r: READ[t[0]] = max(r, READ.get(t[0], r))
+decisions = decision_files.read(DATA, "review_decisions", lambda d: (d["code"], d["order"]), ROUND, READ)
 unavailable = {u["shortcode"]: u for u in json.load(open(DATA / "unavailable.json"))}
-gdec = {}
-for f in sorted(glob.glob(str(DATA / "google_decisions_*.json"))):
-    for d in json.load(open(f)): gdec[d["code"]] = d
+gdec = decision_files.read(DATA, "google_decisions", lambda d: d["code"], ROUND, READ)
 adds, add_missed = appstd.load(DATA)   # 앱 2.0.0 기준으로 더한 장소(appstd_resolve.py, 2026-10-19)
-infos = {}   # 감사가 캡션과 영상을 합쳐 정한 영업시간과 메뉴(2026-11-07)
-for f in sorted(glob.glob(str(DATA / "place_info_*.json"))):
-    for d in json.load(open(f)): infos[(d["code"], d["order"])] = d
+infos = decision_files.read(DATA, "place_info", lambda d: (d["code"], d["order"]), ROUND, READ)   # 감사가 캡션과 영상을 합쳐 정한 영업시간과 메뉴(2026-11-07)
 DAYS = ("MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY")
 CLOCK = re.compile(r"(?:[01]\d|2[0-3]):[0-5]\d")   # #610 표기(2026-11-07 정콩 결정): 24:00 은 closesAt 에만, 24시간 영업은 00:00~24:00, closesAt 이 opensAt 보다 이르면 다음 날 닫음
 

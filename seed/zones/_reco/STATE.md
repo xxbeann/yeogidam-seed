@@ -14,7 +14,7 @@
 | 3 해외 글 | 빼지 않고 Google 장소로 붙인다(2026-12-25 사용자 지시로 고침) | 끝(2026-12-25) |
 | 3 20곳 넘는 글 | 장소가 20곳 넘는 글을 눈으로 확인 | 끝(2026-12-25) |
 | 4 확정 | 카카오 API, 카카오맵 웹(화면, `SCREEN.md`), 네이버는 확인용 | 끝 |
-| 4 감사 1차 | 자동 확정까지 글 단위로 전수(`AUDIT.md`, Opus effort high, `reco_audit_batches.py`, `data/audit/out_NNN.json`). 묶음마다 틀린 칸을 섞어 잡는 비율을 잰다(`~/.cache/yeogidam-reco/score.py all`, 감사에게 알리지 않음) | 000~021 끝(4,238칸, 맞음 3,674, 바꿈 297, 뺌 189, 섞은 칸 78/78 잡음, 자동 확정의 진짜 오류 83). 화면 검색을 기다리는 글 745개는 `reco_resolve.py` → `reco_merge_screen.py` → `reco_audit_batches.py --all` 뒤에 감사 |
+| 4 감사 1차 | 자동 확정까지 글 단위로 전수(`AUDIT.md`, Opus effort high, `reco_audit_batches.py`, `data/audit/out_NNN.json`). 묶음마다 틀린 칸을 섞어 잡는 비율을 잰다(`reco_score.py all`, 감사에게 알리지 않음) | 000~021 끝(4,238칸, 맞음 3,674, 바꿈 297, 뺌 189, 섞은 칸 78/78 잡음, 자동 확정의 진짜 오류 83). 화면 검색을 기다리는 글 745개는 `reco_resolve.py` → `reco_merge_screen.py` → `reco_audit_batches.py --all` 뒤에 감사 |
 | 4 감사 2차 | `AUDIT2.md`, `reco_audit2.py`, Fable effort high, 1차 판정 없이 다시 봄(`data/audit2/out_NNN.json`). `reco_adjudicate.py` 가 합쳐 `data/final.json` 을 쓰고, 엇갈린 칸은 본 세션이 정해 `data/final_overrides.json` 에 적음 | 첫 차례 끝(917칸, 무작위 153칸에서 다르게 본 칸 0, 엇갈린 110칸 정함). 4,238칸 중 장소 4,137. 남은 글 745개는 화면 검색 뒤 같은 순서로 한 번 더 |
 | 4 상세 확인 | `scripts/reco_details.py`(2초 간격)로 없어진 장소, 휴업과 폐업과 이전, 옮긴 주소를 거르고 영업시간과 메뉴를 채움(`data/details.jsonl`) | 끝 |
 | 5 재업로드 | 캡션 앞 200자와 표지가 같은 글은 가장 오래된 것만(`find_dups.py` 규칙) | 끝(2026-12-25) |
@@ -30,11 +30,11 @@
 - ADR 탭의 수집 숫자는 고쳤다(4,292개). 운영에 넣으면 판정일과 상태(「장소 확인 단계」)를 고친다.
 - 화면 검색과 합치기 모두 끝(2026-12-25 05:35). 지금부터 `reco_resolve.py` 를 돌리면 `resolved.json` 이 덮이므로 돌리지 않는다(돌렸으면 `reco_merge_screen.py` 를 다시 돌린다).
 - 남은 글 1차 감사: 묶음 022~042(글 746, 칸 4,729, 새로 섞은 칸 17개, 025, 026, 027, 030, 032~036, 039 에만 있음. 모자라서 2차의 무작위 비율을 12%로 올림)를 Opus effort high 에이전트에 하나씩 맡김. 사용자가 「남은 글 감사까지 쭉 진행해」라고 허락함(2026-12-25). 어느 묶음이 남았는지는 `ls data/audit/out_0*.json` 로 본다.
-- 1차가 끝나면: `python3 scripts/reco_check_audit.py all`, `~/.cache/yeogidam-reco/score.py all`(놓친 섞은 칸이 있는 묶음은 다시 감사), `data/audit/missing_*.json` 의 빠진 가게를 확인해 더하기, `reco_audit2.py`(카카오 키 필요) → Fable effort high 로 `AUDIT2.md` → `reco_adjudicate.py` → `adjudicate.json` 의 엇갈린 칸을 정해 `final_overrides.json` 에 적기.
+- 1차가 끝나면: `python3 scripts/reco_check_audit.py all`, `reco_score.py all`(놓친 섞은 칸이 있는 묶음은 다시 감사), `data/audit/missing_*.json` 의 빠진 가게를 확인해 더하기, `reco_audit2.py`(카카오 키 필요) → Fable effort high 로 `AUDIT2.md` → `reco_adjudicate.py` → `adjudicate.json` 의 엇갈린 칸을 정해 `final_overrides.json` 에 적기.
 - 그 뒤: 새 장소 상세 읽기, 폐업 목록 대조, 회차 폴더 `rounds/reco-1224` 조립, 위치 태그와 주소 거리 점검, 무작위 20개 원본 대조, 최종 숫자를 사용자에게 보이고 운영 반영을 묻기.
 - 상세 읽기(`detail_ids_all.txt`)는 뒤에서 도는 중이고, 끊기면 같은 명령으로 이어서 돈다. 2,662곳까지 폐업 0.
 - 5시간 한도와 주간 한도는 묶음을 맡기기 전에 확인한다(05:32 에 5%, 63%).
-- 남은 글 순서: `reco_resolve.py --workers 10` → `reco_merge_screen.py` → `reco_audit_batches.py --all` → 1차 감사(Opus high, `missing_NNN.json` 도 모음) → `~/.cache/yeogidam-reco/score.py all` → `reco_audit2.py` → 2차 감사(Fable high) → `reco_adjudicate.py` → 엇갈린 칸 정하기.
+- 남은 글 순서: `reco_resolve.py --workers 10` → `reco_merge_screen.py` → `reco_audit_batches.py --all` → 1차 감사(Opus high, `missing_NNN.json` 도 모음) → `reco_score.py all` → `reco_audit2.py` → 2차 감사(Fable high) → `reco_adjudicate.py` → 엇갈린 칸 정하기.
 - 넣는 날 전에 끝난 행사 글은 뺀다(행사 글의 기준은 아래 「행사 글 기준」). 스키장 개장 글은 스키장 등록으로 붙인다.
 - 상세 읽기: 새로 고른 장소는 `detail_ids_2.txt` 로 만들어 이어 읽는다(`reco_details.py`).
 - 사용자 요청(2026-12-25): 감사(1차, 2차, 엇갈린 칸)가 끝나면 최종 게시물 수와 장소 수를 보고한다. 받은 글 4,292개에서 줄어든 단계, 새로 늘어나는 장소와 이미 시드에 있는 장소, 비운 칸 수를 함께 적고, 운영 반영은 숫자를 본 사용자에게 묻는다.

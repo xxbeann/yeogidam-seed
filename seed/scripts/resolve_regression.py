@@ -1,11 +1,12 @@
-"""kakao_resolve.py 의 확정 규칙을 고친 뒤, 예전에 틀리게 붙었던 사례로 결과를 확인한다(카카오 REST 와 카카오맵 웹을 실제로 부른다).
+"""kakao_resolve.py 의 확정 규칙을 고친 뒤, 예전에 틀리게 붙었던 사례로 결과를 확인한다(카카오 REST 와 카카오맵 상세를 실제로 부른다).
+카카오맵 웹 검색은 2026-12-25 부터 막혀 kakao_resolve.py 에서 껐다. 웹 검색으로만 찾던 가게는 기대한 번호 대신 미확정으로 나올 수 있고, 틀린 곳을 고르지 않았는지만 본다.
 사용: KAKAO_REST_API_KEY=... python3 scripts/resolve_regression.py
 사례는 2026-10-10 지점 정정, 골든셋 검증, 목록 게시물 점검, 주소 거리 점검에서 나온 것이다. expect 가 None 이면 틀린 곳을 고르지 않고 미확정으로 남아야 한다.
 """
 import sys, json, os, re, time, math, glob, urllib.request, urllib.parse, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from zonelib import Ctx, place_key, in_region
-from kakaomap_web import search as web_search, detail as web_detail
+from kakaomap_web import detail as web_detail
 CASES = {
     "busan": [("미술공방", ["부산 중구 부평동1가 30-46"], "", "1076693211"),          # 예전: 같은 이름 공방(음식점 아님)
               ("녹아웃", [], "부산진구", None),                                   # 예전: 창원 복싱장. 실제 가게는 넉아웃(이름 오타)
@@ -22,7 +23,7 @@ body = src[src.index('KEY = os.environ.get("KAKAO_REST_API_KEY")'):src.index('re
 fails = 0
 for z, cases in CASES.items():
     ns = {"ctx": Ctx(z), "json": json, "os": os, "re": re, "time": time, "math": math, "glob": glob, "urllib": urllib, "place_key": place_key, "in_region": in_region,
-          "web_search": web_search, "web_detail": web_detail}
+          "web_detail": web_detail}
     exec(body, ns)
     for name, addrs, region, expect in cases:
         pick, how, _ = ns["resolve"]({"search_name": name, "addresses": addrs, "region": region})

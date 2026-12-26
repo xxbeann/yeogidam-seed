@@ -7,10 +7,10 @@
 - food_only zone 은 카카오 분류가 "음식점"으로 시작하는 후보만 본다(같은 이름의 공방, 꽃집, 아파트를 고르지 않는다).
 - 유일 후보, 반경 검색 후보는 이름(지점명을 뗀 이름)이 겹쳐야 고른다(같은 건물의 다른 가게, 이름이 비슷한 다른 업종을 거른다).
 - 같은 이름 후보가 여럿인데 주소 단서로 하나를 못 고르면 가장 가까운 곳을 고르지 않고 미확정(method: multi:...)으로 둔다.
-  미확정은 scripts/unresolved_web_candidates.py(카카오맵 웹)와 감사에서 다시 본다.
+  미확정은 카카오맵 화면 검색(zones/_reco/SCREEN.md)과 감사에서 다시 본다.
 - 주소 좌표 반경 검색은 정확도순으로 받는다(거리순은 같은 건물의 다른 가게가 앞에 온다).
-- 검색 API 로 못 정하면 카카오맵 웹 검색(검색 API 에 없는 새 가게가 많다)으로 한 번 더 찾는다. 이름이 겹치는 음식점이
-  캡션 도로명과 번지까지 같으면 web:address, 게시물 지역에 하나뿐이면 web:region_unique 로 정하고, 아니면 미확정으로 둔다.
+- 검색 API 로 못 정한 이름은 미확정으로 두고 찾은 후보를 남긴다. 카카오맵 웹 검색은 2026-12-25 부터 막혀 부르지 않는다. 부르면 오류가 나서
+  검색 API 로 찾은 후보까지 버렸다(2026-12-26 에 끔). 예전 결과의 web:address, web:region_unique 는 막히기 전에 웹에서 정한 것이다.
 캡션 주소를 지키는 규칙(2026-10-10, 주소 거리 점검에서 배운 것):
 - 캡션에 주소가 있으면 이름으로 고르는 단계(core_unique, outer_unique, city 반경, web:region_unique)는 그 주소에서 500m(zone.json 의
   address_guard_m) 안의 후보만 받는다. 멀면 미확정(method: far:...)으로 둔다. 광주 북구 하서로 372 의 명품한우 게시물에 해남의
@@ -20,7 +20,7 @@
 """
 import json, os, re, time, math, glob, urllib.request, urllib.parse
 from zonelib import ctx_from_args, place_key, in_region
-from kakaomap_web import search as web_search, detail as web_detail
+from kakaomap_web import detail as web_detail
 def extra(ap):
     ap.add_argument("--shard", help="i/n: 등록부를 n 조각으로 나눠 i 번째만 조회하고 data/kakao_resolved.shard_i_n.json 에 쓴다(병렬 실행용)")
     ap.add_argument("--merge-shards", action="store_true", help="shard 파일들을 kakao_resolved.json 에 합치고 지운다")
@@ -77,6 +77,7 @@ def web_view(pid):   # 카카오맵 웹 상세 → 검색 API 와 같은 꼴(주
     return {"kakao_place_id": str(pid), "name": d["name"], "category": d.get("category"), "latitude": lat, "longitude": lng, "telephone": d.get("tel"),
             "road_address": ((ad[0].get("road_address") or {}).get("address_name") if ad else None) or d.get("road_address"),
             "address": ((ad[0].get("address") or {}).get("address_name") if ad else None) or d.get("jibun"), "dist_m": round(dist_m(lat, lng))}
+web_search = lambda q: []   # 2026-12-25 부터 막혔다(reco_resolve.py 와 같음). 남은 이름은 카카오맵 화면으로 찾는다
 def web_fallback(entry, region):
     k = entry["search_name"]; tokens = [t for t in (street_token(x) for x in entry.get("addresses", [])) if t]
     queries = ([f"{v} {region.split()[-1]}" for v in name_variants(k)] if region else []) + name_variants(k)[:2] + [re.sub(r"(\d)", r" \1", t, count=1) for t in tokens]

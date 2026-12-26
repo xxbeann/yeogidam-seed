@@ -9,6 +9,7 @@ cd data-migration
 python3 batch/make_records.py --round 2026-11-23 --after work/read/ex1123/after.txt --write-state
 ```
 
+- 연결 감사로 실패가 되는 게시물은 묶음을 만들기 전에 이미 `rds_failed.tsv` 에 있어야 한다(`phase2b-link-audit.md` 8번). 「운영에만 [번호]」로 멈추면 빠뜨린 것이니, 더하고 `cd ../seed && python3 scripts/failed_posts.py` 를 돌린 뒤 다시 돌린다.
 - 운영 실패 게시물 목록이 seed `rds_failed.tsv` 와 같은지, 새 기준 시각 뒤 실패와 batch 10 경우가 0 인지, 새 batch 가 모두 끝났는지 맞춰 본다. 어긋나면 멈추고(round_state.json 을 고치지 않음) 작업자에게 알린다.
 - `work/read/<읽기 폴더>/records.md` 에 노션에 옮길 글과 다음 기준값을 쓴다.
 - `--write-state` 면 `batch/round_state.json` 의 다음 장소 id, 제보 id, 마지막 batch 번호, 실패 수, 감사와 장소 채우기 차수를 고치고 회차 잠금을 푼다. 실패 기준 시각과 연결 감사 기준은 2단계에서 seed 파일이 이미 옮겼다.
@@ -49,7 +50,6 @@ Claude in Chrome 으로 노션을 열고, 화면 입력 대신 노션 내부 API
 - 세 zone README(`_rdsfailed`, `_linkaudit`, `_placeinfo`)의 이번 회차 절 끝에 「운영 반영」 한 단락: 넣은 시각(UTC), batch 와 고치기 이름, 새 장소 번호, 넣은 뒤 실패 수, 기록 커밋.
 - `seed/STATUS.md`, `seed/TODO.md` 의 이번 회차 「- [ ]」 를 「- [x]」 로 바꾸고 반영 사실을 붙인다.
 - 새 장소 목록: 5번 정리 명령(`cleanup.txt`)이 앞에서 읽기 때 최대 장소 id 뒤의 장소를 읽는다. 그 출력 가운데 seed 의 장소 ID 와 맞는 줄(읽기 뒤 앱이 만든 장소는 뺌)을 `zones/_rdsfailed/new_places_<날짜>.tsv`, `zones/_linkaudit/new_places_<날짜>.tsv` 에 `place_id, map_provider, external_place_id, name, shortcode, made_by` 칸으로 적는다.
-- 연결 감사로 장소가 하나도 남지 않아 실패가 된 게시물이 있으면 `rds_failed.tsv` 에 더하고 `scripts/failed_posts.py` 를 다시 돌린다(기준 시각은 그대로).
 
 ## 4. data-migration 기록
 

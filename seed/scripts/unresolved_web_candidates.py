@@ -5,11 +5,13 @@
 광주 50개, 부산 72개 이름 묶음을 판정에서 빠뜨렸다(2026-10-10, unres2_batch_NN.json 으로 다시 판정).
 바로 정하는 경우: 이름(지점명을 뗀 이름)이 같은 음식점 후보가 캡션의 도로명과 번지 또는 지번까지 같을 때만. 나머지 이름 겹치는 후보가 있는 묶음은
 서브에이전트가 판정한다(unres_batch_NN.json → unres_decisions_NN.json).
-사용: python3 scripts/unresolved_web_candidates.py --zone gwangju → data/region_audit/unres_candidates.json, unres_auto.json, unres_batch_NN.json
+2026-12-25 부터 카카오맵 웹 검색이 막혀 후보는 찾지 못한다. 지금은 못 찾은 이름과 검색어를 unres_screen.json 에 적고 끝내며, 앞서 찾은 후보와 판정 파일은 고치지 않는다.
+찾는 일은 카카오맵 화면에서 한다(zones/_reco/SCREEN.md).
+사용: python3 scripts/unresolved_web_candidates.py --zone gwangju → data/region_audit/unres_screen.json
 """
 import json, glob, re, math, collections
 from zonelib import ctx_from_args, place_key
-from kakaomap_web import search
+search = lambda q: []   # 카카오맵 웹 검색은 2026-12-25 부터 막혔다(reco_resolve.py 와 같음)
 from addrlib import CITIES
 ctx, a = ctx_from_args(need_round=False)
 AUD = ctx.data / "region_audit"; AUD.mkdir(exist_ok=True)
@@ -87,6 +89,9 @@ for i, g in enumerate(groups.values(), 1):
                              "reason": f"파싱했지만 처음 확정에서 못 찾은 {g['name']}을 카카오맵 웹에서 이름과 캡션 주소가 같은 {sure[0]['name']}({sure[0].get('road_address') or sure[0].get('address')})로 찾아 덧붙인다."})
     out.append(g)
     if i % 50 == 0: print(f"  {i}/{len(groups)}", flush=True)
+if not any(g["candidates"] for g in out):   # 웹 검색이 꺼져 있으면 화면에서 찾을 목록만 남긴다
+    json.dump([{k: g[k] for k in ("name", "region", "queries", "posts")} for g in out], open(AUD / "unres_screen.json", "w"), ensure_ascii=False, indent=1)
+    print(f"{ctx.zone_id}: 카카오맵 화면에서 찾을 이름 {len(out)}개 → unres_screen.json"); raise SystemExit
 json.dump(out, open(AUD / "unres_candidates.json", "w"), ensure_ascii=False, indent=1)
 json.dump(auto, open(AUD / "unres_auto.json", "w"), ensure_ascii=False, indent=1)
 todo = [g for g in out if not g.get("auto") and any(c["name_hit"] for c in g["candidates"])]

@@ -1,8 +1,8 @@
 """zones/_reco 의 감사가 끝난 최종 수를 센다(data/final.json). 폐업 목록과 상세(details.jsonl)에서 없어진 곳을 뺀다. 사용 (seed/ 에서): python3 scripts/reco_count.py"""
-from reco_env import KEYD, RR, RZ
+from reco_env import KEYD, RR, RZ, bundle
 import collections, glob, json, pathlib, re
 Z = pathlib.Path(__file__).resolve().parent.parent / "zones"; D = Z / RZ / "data"
-F = json.load(open(D / "final.json")); full = json.load(open(D / "feed-bundle-1224.json")); sk = collections.Counter(s["why"] for s in json.load(open(D / "skipped.json")))
+F = json.load(open(D / "final.json")); full = json.load(open(bundle(D))); sk = collections.Counter(s["why"] for s in json.load(open(D / "skipped.json")))
 P = {e["code"]: e for f in sorted(glob.glob(str(D / "parsed" / "chunk_*.json"))) for e in json.load(open(f))}
 for f in glob.glob(str(D / "parsed_media" / "*.json")): e = json.load(open(f)); P[e["code"]] = {**P.get(e["code"], {}), **e}
 closed = set()

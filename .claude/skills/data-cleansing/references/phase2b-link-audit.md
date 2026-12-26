@@ -22,7 +22,7 @@
    - 붙은 장소 자체가 문을 닫아 뺐으면 카카오 번호를 `seed/zones/_linkaudit/data/closed_place_ids.json`(`{"<카카오 번호>": "까닭"}`, 없으면 새로 만듦)에 더한다. 시드 조립 `reco_build.py` 가 모든 zone 의 폐업 목록을 읽어 다시 붙이지 않는다.
    - 운영에 이미 있는 장소를 옳은 가게로 붙일 때는 운영 이름(`media.json` 이나 영향 조회)이 지금 카카오맵 이름과 같은지 본다. 카카오에서 이름이 바뀐 같은 가게면 넣은 뒤 이름 고치기가 필요하다고 작업자에게 알린다(2026-11-22 덕수궁 「사랑」 사례, `exceptions.md`).
 7. **결과 쓰기**: `round.json` 의 `linkaudit.rules_extra`(이번 회차에서 적어 둘 판단, 한 줄씩)와 필요하면 `scope`, `audited_by`(checkpoint.json 의 auditedBy, 없으면 「<작업자> <회차>(배치 작업)」)를 채운 뒤 `python3 final.py`. `final.py` 는 Opus 결과가 `op_in` 의 대상과 하나도 빠짐없이 맞아야 돈다(「Opus 빠짐」으로 멈추면 빠진 묶음을 다시 맡긴다). seed `zones/_linkaudit/` 에 `wrong_links_<날짜>.json`(바꾸거나 뺄 연결 items, 빠진 칸 adds, 칸 순서 lists, 해외만 overseas_only), `link_review_<날짜>.json`(모든 연결의 판단과 근거), 필요하면 `ambiguous_links_<날짜>.json` 을 쓰고, `checkpoint.json` 을 이번 읽기 값으로 옮기며(지난 값은 history), `targets.tsv` 의 회차 줄에 Sonnet 이 가르지 못한 수를 적는다.
-8. 찍힌 counts(맞음, 바꿈, 뺌, 빠진 칸)를 확인하고, 장소가 하나도 남지 않는 게시물(실패로 바뀜. 시드 게시물이면 3단계가 멈추므로 먼저 `exceptions.md` 「시드로 넣은 게시물을 고칠 때」를 본다)이 있으면 2a 10번처럼 실패 목록에 더할 준비를 한다(그 게시물은 넣은 뒤 운영에서 실패가 된다).
+8. 찍힌 counts(맞음, 바꿈, 뺌, 빠진 칸)를 확인하고, 장소가 하나도 남지 않는 게시물(실패로 바뀜. 시드 게시물이면 3단계가 멈추므로 먼저 `exceptions.md` 「시드로 넣은 게시물을 고칠 때」를 본다)이 있으면 넣은 뒤 운영에서 실패가 되므로, 4단계 묶음을 만들기 전에 실패 목록에 더한다. 2a 10번 뒤에 `seed/zones/_review/rds_failed.tsv` 에 `media_id`, `shortcode`, `PLACE_NOT_MATCHED` 를 탭으로 나눠 한 줄씩 적고(media_id 내림차순 자리), `cd seed && python3 scripts/failed_posts.py` 를 다시 돌려 같은 seed 커밋에 넣는다. 기준 시각은 그대로 둔다. 늦게 더하면 묶음의 `failedAfter` 가 운영과 달라지고 `make_records.py` 가 「운영에만」 이라고 멈춘다.
 
 ## 결과 파일 꼴(3단계 make_relink.py 가 읽음)
 

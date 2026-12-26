@@ -2,7 +2,7 @@
 
 ## 넣을 것이 없을 때
 
-- 새 실패 게시물이 모두 실패로 남고 검사도 모두 맞으면 넣기 묶음을 만들지 않는다. seed 단계에서 `rds_round.py failed` 로 실패 목록과 기준 시각을 옮기고 커밋한 뒤, 노션 5절(인용 숫자, 기준 시각)과 SQL 런북 숫자만 고친다(6절 표에는 줄을 더하지 않는다). `make_records.py` 는 after_json 이 없으므로 쓰지 않고, `round_state.json` 의 `lastRound`, `lastReadUtc`, `nextPlaceFrom`, `nextReportFrom` 을 `summary.json` 값으로 손으로 고친 뒤 `round_lock.py clear` 로 잠금을 푼다.
+- 새 실패 게시물이 모두 실패로 남고 검사도 모두 맞으면 넣기 묶음을 만들지 않는다. seed 단계에서 `rds_round.py failed` 로 실패 목록과 기준 시각을 옮기고 커밋한 뒤, 노션 5절(인용 숫자, 기준 시각)과 SQL 런북 숫자만 고친다(6절 표에는 줄을 더하지 않는다). `make_records.py` 는 after_json 이 없으므로 쓰지 않고, `round_state.json` 을 손으로 고친 뒤 `round_lock.py clear` 로 잠금을 푼다. 고칠 값은 여덟 가지다. `lastRound` 는 이번 회차 이름, `lastReadUtc` 는 `summary.json` 의 `snapshotUtc`, `nextPlaceFrom` 과 `nextReportFrom` 과 `failedMedia` 와 `failedShares` 는 `summary.json` 의 같은 이름 값, `lastAuditNo` 와 `lastPlaceInfoNo` 는 이번 회차 `round.json` 의 `audit_no` 와 `info_no` 다(결과 파일을 쓴 일만 올린다). 빠뜨리면 다음 회차의 차수가 겹치고 노션의 「지금」 숫자가 틀린다. `lastBatchId` 는 넣은 batch 가 없으니 그대로 둔다.
 - 영업시간과 메뉴 대상에 값이 있는 장소가 0 이면 영업시간과 메뉴 고치기만 빼고 넣는다(2026-11-21).
 
 ## 읽기와 넣기 사이에 운영이 바뀌었을 때
@@ -14,7 +14,7 @@
 
 ## 해외 장소
 
-- 실패 게시물의 해외 장소는 구글 지도에서 찾아 `seed/zones/_rdsfailed/data/google_decisions_<회차>.json` 에 적고(`decisions.md`), build 가 reel 의 `google_place_ids` 와 맨 위 `google_places` 로 옮긴다. 3단계에서 `fetch_google_places.py` 로 값을 받아 `make_batch.py --google` 로 넘긴다.
+- 실패 게시물의 해외 장소는 구글 지도에서 찾아 `seed/zones/_rdsfailed/data/google_decisions_<회차>.json` 에 적고(회차는 `20270103` 처럼 해를 넣는다, 기준은 `decisions.md`), build 가 reel 의 `google_place_ids` 와 맨 위 `google_places` 로 옮긴다. 3단계에서 `fetch_google_places.py` 로 값을 받아 `make_batch.py --google` 로 넘긴다.
 - 연결 감사의 해외 오연결은 `correct_google` 로 적고 `make_relink.py --google` 로 넘긴다.
 
 ## 이름이 바뀐 기존 장소(2026-11-22 덕수궁 「사랑」)
@@ -45,7 +45,7 @@
 
 ## 같은 회차를 두 사람이 잡았을 때
 
-`round_lock.py start` 가 다른 회차를 보면 멈춘다. 잡은 사람에게 확인하기 전에는 `clear` 하지 않는다. 같은 날 두 사람이 이어서 하려면 앞 회차의 5단계(기록과 push)가 끝난 뒤 `git pull --rebase` 하고 새 회차(`<날짜>-2`)로 시작한다.
+`round_lock.py start` 는 다른 회차를 보거나, 이름이 같아도 맡은 사람(`--by`)이 다르면 멈춘다. `--by` 는 회차마다 같은 이름(정콩, 러키)으로 적는다. 다르게 적으면 자기 회차도 다시 잡지 못한다. 잡은 사람에게 확인하기 전에는 `clear` 하지 않는다. 같은 날 두 사람이 이어서 하려면 앞 회차의 5단계(기록과 push)가 끝난 뒤 `git pull --rebase` 하고 새 회차(`<날짜>-2`)로 시작한다.
 
 ## 키가 없거나 막혔을 때
 

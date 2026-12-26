@@ -1,15 +1,15 @@
 """캡션에 적힌 주소에서 멀리 떨어진 장소가 붙은 연결을 뽑는다(같은 이름의 다른 가게나 다른 지점이 붙었을 가능성).
 처음 확정은 캡션 주소에 맞는 가게를 검색 API 에서 못 찾으면 권역 안에 같은 이름의 음식점이 하나뿐일 때 그곳을 골랐고, 이름이 같은 게시물들은
 그중 한 게시물의 주소로 고른 장소를 함께 썼다. 그래서 해남의 대동명품한우가 광주 북구 명품한우 게시물에, 모토이시 송정점이 수완지구 게시물에 붙었다(2026-10-10).
-캡션 주소(도로명과 번지, 없으면 동과 지번)를 좌표로 바꿔 붙은 장소와의 거리를 재고, 300m 넘게 떨어졌거나 주소 좌표를 못 구한 연결을 모아
-캡션 주소 근처의 카카오맵 웹 후보를 붙인다. 이미지로 다시 읽은 목록 게시물(listaudit_fixes.json)은 파싱 결과의 이름과 주소 짝이 틀릴 수 있어서 빼고,
+캡션 주소(도로명과 번지, 없으면 동과 지번)를 좌표로 바꿔 붙은 장소와의 거리를 재고, 300m 넘게 떨어졌거나 주소 좌표를 못 구한 연결을 모은다.
+카카오맵 웹 후보는 2026-12-25 부터 검색이 막혀 붙이지 않고(candidates 가 빔), 판정할 때 검색어(addrcheck.json 의 queries)로 카카오맵 화면에서 찾는다(zones/_reco/SCREEN.md). 이미지로 다시 읽은 목록 게시물(listaudit_fixes.json)은 파싱 결과의 이름과 주소 짝이 틀릴 수 있어서 빼고,
 앞서 판정에서 keep 으로 둔 연결(addrcheck_review_*.json)도 다시 뽑지 않는다.
 사용: KAKAO_REST_API_KEY=... python3 scripts/addr_distance_check.py --zone gwangju → data/region_audit/addrcheck.json, addrcheck_batch_NN.json
 판정(서브에이전트) → addrcheck_review_NN.json → addrcheck_fixes.json → apply_manual_fixes.py --spec addrcheck_fixes.json
 """
 import json, os, re, math, glob, collections
 from zonelib import ctx_from_args, place_key
-from kakaomap_web import search as web_search
+web_search = lambda q: []   # 카카오맵 웹 검색은 2026-12-25 부터 막혔다(reco_resolve.py 와 같음)
 from addrlib import addr_token, coords, save_cache, dist_m, pick_for, CITY_TOK
 ctx, a = ctx_from_args(need_round=False)
 assert os.environ.get("KAKAO_REST_API_KEY"), "KAKAO_REST_API_KEY 필요"
@@ -86,6 +86,6 @@ json.dump(out, open(AUD / "addrcheck.json", "w"), ensure_ascii=False, indent=1)
 for g in glob.glob(str(AUD / "addrcheck_batch_*.json")): os.remove(g)
 n = max(1, math.ceil(len(out) / 45)) if out else 0; size = math.ceil(len(out) / n) if n else 0
 for k in range(n):
-    json.dump([{x: u[x] for x in ("name", "caption_address", "distance_m", "method", "linked", "posts", "candidates")} for u in out[k * size:(k + 1) * size]],
+    json.dump([{x: u[x] for x in ("name", "caption_address", "distance_m", "method", "linked", "posts", "queries", "candidates")} for u in out[k * size:(k + 1) * size]],
               open(AUD / f"addrcheck_batch_{k:02d}.json", "w"), ensure_ascii=False, indent=1)
 print(f"{ctx.zone_id}: 판정 묶음 {len(out)}(게시물 {len({p['shortcode'] for u in out for p in u['posts']})}) → addrcheck_batch {n}개")

@@ -27,7 +27,6 @@ ROUND = CFG["round"]
 TAG = CFG["tag"]                                  # 1122_1
 SEQ = int(CFG.get("seq", 1))
 YMD = CFG["ymd"]                                  # 20261122
-MMDD = YMD[4:]
 WORK_AUDIT = DM / "work" / f"link_audit_{TAG}"
 WORK_PD = DM / "work" / f"place_details_{TAG}"
 WORK_FAILED = DM / "work" / f"failed_{TAG}"
@@ -38,7 +37,7 @@ WRONG_NAME = f"wrong_links_{YMD}" + (f"-{SEQ}" if SEQ > 1 else "") + ".json"
 REVIEW_NAME = f"link_review_{YMD}" + (f"-{SEQ}" if SEQ > 1 else "") + ".json"
 AMBIG_NAME = f"ambiguous_links_{YMD}" + (f"-{SEQ}" if SEQ > 1 else "") + ".json"
 PLACE_INFO_NAME = f"place_info_{YMD}" + (f"_{SEQ}" if SEQ > 1 else "") + ".json"
-RDS_SUFFIX = MMDD + (f"-{SEQ}" if SEQ > 1 else "")   # rdsfailed data 파일 꼬리(review_decisions_1122.json, place_info_1122.json)
+RDS_SUFFIX = YMD + (f"-{SEQ}" if SEQ > 1 else "")   # rdsfailed data 파일 꼬리(review_decisions_20270103.json, place_info_20270103.json). 해를 빼면 1월 파일이 12월 파일보다 앞에 읽혀 진다(seed/scripts/decision_files.py). 2026-12-26 회차까지는 월일만 썼다
 
 
 def git_show(path, commit=None):

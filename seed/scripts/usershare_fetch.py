@@ -3,9 +3,10 @@
 위치 태그와 영상 주소는 공개 게시물 페이지나 GraphQL 에만 있어서, embed 로 게시물을 찾았어도 두 곳을 한 번 더 본다.
 쓰는 것: zones/_usershare/data/posts/usershare.json(피드 번들과 같은 꼴, 서명 URL 이 들어 있어 git 제외)과
          zones/_usershare/media/<code>/ 의 이미지(사진 0.jpg, 캐러셀 slide_NN.jpg, 영상 cover.jpg).
+요청 사이를 1.5초 쉬고, 403 이나 429 가 세 번 이어지면 받은 것을 저장한 뒤 종료 코드 2 로 멈춘다(2026-12-26). 시간을 두고 화면에 찍힌 남은 게시물만 이어 받는다.
 사용 (seed/ 에서): python3 scripts/usershare_fetch.py [--only CODE ...] [--no-media]
 """
-import argparse, json, os, pathlib, re, time, urllib.parse, urllib.request
+import argparse, json, os, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / os.environ.get("USERSHARE_ZONE", "_usershare")   # 다른 목록은 USERSHARE_ZONE=_userpartial 처럼 zone 을 바꿔 돌린다
 OUT = ROOT / "data" / "posts" / "usershare.json"
@@ -15,9 +16,22 @@ HEADERS = {"User-Agent": UA, "Accept-Language": "ko,en;q=0.9"}
 DOC_ID = "27130156389949648"   # PolarisLoggedOutDesktopWWWPostRootContentQuery(앱과 같은 값)
 ap = argparse.ArgumentParser(); ap.add_argument("--only", nargs="*"); ap.add_argument("--no-media", action="store_true"); a = ap.parse_args()
 
+GAP = 1.5     # 인스타 요청 사이 쉬는 시간(초). data-cleansing 스킬 rules.md 「외부 서비스」
+LIMIT = 3     # 403 이나 429 가 이만큼 이어지면 멈춘다
+class Blocked(BaseException): pass   # 게시물마다 오류를 넘기는 except Exception 에 걸리지 않게 BaseException 으로 둔다
+_streak = 0; short = set(); now = None   # short: 막혀서 덜 받은 게시물
+def blocked(e):   # 막힌 응답이면 센다
+    global _streak
+    if getattr(e, "code", None) not in (403, 429): return
+    _streak += 1; short.add(now)
+    if _streak >= LIMIT: raise Blocked(e.code)
 def http(url, data=None, headers=None):
+    global _streak
     req = urllib.request.Request(url, data=data, headers={**HEADERS, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=30) as r: return r.read().decode("utf-8", "replace")
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r: body = r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e: blocked(e); raise
+    _streak = 0; return body
 def jload(s):
     try: return json.loads(s)
     except Exception: return None
@@ -103,12 +117,12 @@ def fetch(code):
     got, src = None, []
     for path in ("embed/captioned/", "embed/"):
         try:
-            p = post_in_html(http(f"https://www.instagram.com/p/{code}/{path}"), code); time.sleep(1.2)
-        except Exception: p = None; time.sleep(1.2)
+            p = post_in_html(http(f"https://www.instagram.com/p/{code}/{path}"), code); time.sleep(GAP)
+        except Exception: p = None; time.sleep(GAP)
         if p: got = normalize(p, code); src.append("embed"); break
     try:
-        html = http(f"https://www.instagram.com/p/{code}/"); time.sleep(1.2)
-    except Exception: html = ""
+        html = http(f"https://www.instagram.com/p/{code}/"); time.sleep(GAP)
+    except Exception: html = ""; time.sleep(GAP)
     p = post_in_html(html, code) if html else None
     if p: got = merge(got, normalize(p, code)); src.append("page")
     elif html:
@@ -118,9 +132,9 @@ def fetch(code):
                                            "server_timestamps": "true", "variables": json.dumps({"media_id": media_id(code)}), "doc_id": DOC_ID}).encode()
             try:
                 body = http("https://www.instagram.com/api/graphql", data=form, headers={"X-FB-LSD": tok.group(1), "X-IG-App-ID": "936619743392459",
-                            "Referer": f"https://www.instagram.com/p/{code}/", "Content-Type": "application/x-www-form-urlencoded"}); time.sleep(1.2)
+                            "Referer": f"https://www.instagram.com/p/{code}/", "Content-Type": "application/x-www-form-urlencoded"}); time.sleep(GAP)
                 p = find_post(jload(body), code)
-            except Exception: p = None; time.sleep(1.2)
+            except Exception: p = None; time.sleep(GAP)
             if p: got = merge(got, normalize(p, code)); src.append("graphql")
     if got: got["fetched_from"] = src
     return got
@@ -135,9 +149,11 @@ targets = [l.split("\t")[0] for l in (ROOT / "targets.tsv").read_text().splitlin
 if a.only: targets = [c for c in targets if c in set(a.only)]
 OUT.parent.mkdir(parents=True, exist_ok=True)
 have = {p["code"]: p for p in json.load(open(OUT))} if OUT.exists() else {}
-miss = []
+miss, stop = [], None
 for i, code in enumerate(targets, 1):
-    p = have.get(code) if have.get(code, {}).get("caption") is not None and not a.only else fetch(code)
+    now = code; short.discard(code)
+    try: p = have.get(code) if have.get(code, {}).get("caption") is not None and not a.only else fetch(code)
+    except Blocked as e: stop = (e.args[0], targets[i - 1:]); break
     if p: have[code] = p
     else: miss.append(code)
     if p and not a.no_media:
@@ -151,5 +167,8 @@ for i, code in enumerate(targets, 1):
     if i % 10 == 0:
         json.dump(list(have.values()), open(OUT, "w"), ensure_ascii=False); print(f"[{i}/{len(targets)}] 받음 {len(have)} 못 받음 {len(miss)}", flush=True)
 json.dump(list(have.values()), open(OUT, "w"), ensure_ascii=False)
-print(f"끝: 받음 {len(have)} / 못 받음 {len(miss)} {miss}")
+print(f"{'멈춤' if stop else '끝'}: 받음 {len(have)} / 못 받음 {len(miss)} {miss}")
 print("위치 태그", sum(1 for p in have.values() if p.get("location")), "영상 주소", sum(1 for p in have.values() if p.get("video_url") or any((s or {}).get("video_url") for s in p.get("carousel") or [])))
+again = list(dict.fromkeys([c for c in targets if c in short] + (stop[1] if stop else [])))
+if again: print("막혀서 덜 받은 게시물(시간을 두고 이어 받는다): --only " + " ".join(again))
+if stop: print(f"인스타가 막음(HTTP {stop[0]} 가 {LIMIT}번 이어짐): 우회하지 않고 멈춘다"); sys.exit(2)

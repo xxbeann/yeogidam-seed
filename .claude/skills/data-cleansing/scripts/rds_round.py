@@ -11,6 +11,8 @@ data/posts/usershare.json(서명 주소가 있어 git 제외), data/kakao_api_ca
   python3 .claude/skills/data-cleansing/scripts/rds_round.py build --round 2026-11-23     # 이번 회차 결과를 seed_data.json, excluded.json 에 이어 붙임
   python3 .claude/skills/data-cleansing/scripts/rds_round.py failed --round 2026-11-23 --operator 러키   # 실패로 남긴 게시물과 기준 시각, FAILED_POSTS.md
 순서와 사이의 판독, 감사는 references/phase2a-failed-posts.md 에 있다.
+판정 파일 이름 끝에는 해를 넣은 회차 날짜를 쓴다(data/review_decisions_20270103.json, 같은 날 두 번째 회차는 20270103-2). 읽는 차례는 seed/scripts/decision_files.py 에 있고,
+다시 공유된 게시물은 이번 회차 판정만 쓴다(2026-12-26 에 고침).
 """
 import argparse
 import datetime
@@ -51,6 +53,12 @@ def round_rows(round_name):
     return lines[0], rows
 
 
+def suffix(round_name):
+    """판정 파일 이름의 끝. 본보기 roundcfg.py 의 RDS_SUFFIX 와 같다."""
+    r = rl.Round(round_name)
+    return r.ymd + (f"-{r.seq}" if r.seq > 1 else "")
+
+
 def cmd_chunk(args):
     _, rows = round_rows(args.round)
     posts = {p["code"]: p for p in json.load(open(DATA / "posts" / "usershare.json", encoding="utf-8"))}
@@ -69,13 +77,17 @@ def cmd_chunk(args):
     (DATA / "chunks").mkdir(parents=True, exist_ok=True)
     path = DATA / "chunks" / f"chunk_{n:02d}.json"
     json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    if gone and not args.no_unavailable:
-        unav = json.load(open(DATA / "unavailable.json", encoding="utf-8"))
-        have = {u["shortcode"] for u in unav}
-        unav += [g for g in gone if g["shortcode"] not in have]
-        json.dump(unav, open(DATA / "unavailable.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    unav = json.load(open(DATA / "unavailable.json", encoding="utf-8"))
+    read = {p["code"] for p in out}
+    back = [u["shortcode"] for u in unav if u["shortcode"] in read]   # 전에는 열리지 않았지만 이번에 읽은 게시물. 목록에 남기면 장소를 찾아도 build 가 뺀다
+    new = [u for u in unav if u["shortcode"] not in read]
+    if not args.no_unavailable:
+        new += [g for g in gone if g["shortcode"] not in {u["shortcode"] for u in new}]
+    if new != unav:
+        json.dump(new, open(DATA / "unavailable.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"청크 {path.relative_to(SEED)}: 게시물 {len(out)}개, 공개 페이지에서 열리지 않음 {[g['shortcode'] for g in gone]}"
-          + (" (unavailable.json 에 더함)" if gone and not args.no_unavailable else ""))
+          + (" (unavailable.json 에 더함)" if gone and not args.no_unavailable else "")
+          + (f", 이번에는 열려서 unavailable.json 에서 뺌 {back}" if back else ""))
     print(f"판독 결과는 data/parsed/chunk_{n:02d}.json 으로 쓰고, round.json rdsfailed.parsed_chunks 에 \"chunk_{n:02d}\" 를 적습니다.")
 
 
@@ -130,6 +142,7 @@ def cmd_resolve(args):
     n = sum(len(v) for v in mine.values())
     auto = sum(1 for v in mine.values() for r in v if r["auto"])
     print(f"이번 회차 게시물 {len(mine)} / 장소 {n} / 바로 확정 {auto} / 감사 {len(review)} → 감사 입력 {work}/review_batch.json(감사할 것), audit_auto.json(바로 확정, 전수로 다시 봄)")
+    print(f"판정은 seed/zones/_rdsfailed/data/ 의 review_decisions_{suffix(args.round)}.json 과 review_decisions_auto_{suffix(args.round)}.json 에 적습니다.")
 
 
 def cmd_build(args):
@@ -179,12 +192,18 @@ def cmd_build(args):
 
 
 def cmd_failed(args):
-    """이번 회차에서 실패로 남긴 게시물을 rds_failed.tsv 에 더하고, 기준 시각을 옮긴 뒤 FAILED_POSTS.md 를 다시 만든다."""
+    """이번 회차에서 실패로 남긴 게시물을 rds_failed.tsv 에 더하고 찾은 게시물의 줄은 지운 뒤, 기준 시각을 옮기고 FAILED_POSTS.md 를 다시 만든다."""
     _, rows = round_rows(args.round)
     by_code = {r[0]: r for r in rows}
     ex = [e for e in json.load(open(ZONE / "excluded.json", encoding="utf-8")) if e["shortcode"] in by_code]
     review = SEED / "zones" / "_review"
+    ok = {r["shortcode"] for r in json.load(open(ZONE / "seed_data.json", encoding="utf-8"))["reels"]} & set(by_code)
+    unknown = set(by_code) - ok - {e["shortcode"] for e in ex}
+    if unknown:
+        raise SystemExit(f"성공인지 실패인지 정해지지 않은 게시물이 있습니다. build 를 먼저 돌립니다: {sorted(unknown)}")
     tsv = (review / "rds_failed.tsv").read_text(encoding="utf-8").splitlines()
+    gone = [l.split("\t")[0] for l in tsv[1:] if l.strip() and l.split("\t")[1] in ok]   # 실패로 두었다가 다시 공유되어 이번에 찾은 게시물
+    tsv = [tsv[0]] + [l for l in tsv[1:] if not l.strip() or l.split("\t")[1] not in ok]
     have = {l.split("\t")[1] for l in tsv[1:] if l.strip()}
     add = sorted(((int(by_code[e["shortcode"]][3]), e["shortcode"], by_code[e["shortcode"]][2]) for e in ex if e["shortcode"] not in have), reverse=True)
     (review / "rds_failed.tsv").write_text("\n".join([tsv[0]] + [f"{m}\t{c}\t{r}" for m, c, r in add] + tsv[1:]) + "\n", encoding="utf-8")
@@ -203,12 +222,13 @@ def cmd_failed(args):
         note = (f"{args.round} 배치 작업({args.operator})의 후보 값({summary.get('snapshotUtc', '')[:16]} UTC 읽기 조회). 조회 때 운영의 마지막 공유 시각이다. "
                 f"이 회차의 실패 게시물 {len(rows)}개 가운데 {found}개에 장소를 붙이고, {len(add)}개({', '.join(str(m) for m, _, _ in add)})를 rds_failed.tsv 에 더해 {total}개다. "
                 + (f"{', '.join(map(str, kept))} 은 이미 목록에 있던 게시물을 다시 본 것이라 그대로 두었다. " if kept else "")
+                + (f"{', '.join(gone)} 은 목록에 있던 게시물을 이번에 찾아 뺐다. " if gone else "")
                 + (f"같은 조회의 운영 실패 게시물은 {summary['failedMedia']}개, 실패 공유는 {summary['failedShares']}건이었다. " if summary.get("failedMedia") is not None else "")
                 + f"이전 값은 {old['checked_until']} 이다.")
         (review / "failed_posts_checked.json").write_text(json.dumps({"checked_until": new_cp, "note": note}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     res = subprocess.run(["python3", "scripts/failed_posts.py"], cwd=SEED, capture_output=True, text=True)
     print(res.stdout.strip()[-600:] or res.stderr.strip()[-600:])
-    print(f"rds_failed.tsv 에 {len(add)}개를 더해 {total}개, 기준 시각 {old['checked_until']} -> {new_cp}")
+    print(f"rds_failed.tsv 에 {len(add)}개를 더하고 이번에 찾은 {len(gone)}개를 빼서 {total}개, 기준 시각 {old['checked_until']} -> {new_cp}")
 
 
 def main():

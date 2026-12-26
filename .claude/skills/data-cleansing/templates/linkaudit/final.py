@@ -27,7 +27,7 @@ for f in sorted(glob.glob(str(HERE / "op_out" / "op_*.json"))):
 want = {t["link_id"] for f in sorted(glob.glob(str(HERE / "op_in" / "op_*.json"))) for it in json.load(open(f))["items"] for t in it["targets"]}
 assert want == set(op_rows), ("Opus 빠짐", sorted(want - set(op_rows)), sorted(set(op_rows) - want))
 extra = {r["link_id"]: r for r in json.load(open(HERE / "extra_rows.json"))} if (HERE / "extra_rows.json").exists() else {}
-dec = json.load(open(HERE / "decisions.json"))   # {"rows": {link_id: row 덮어쓰기}, "adds": {"shortcode|order": add 덮어쓰기 또는 null(지움)}, "place_override": {kakao_id: {opening_hours, menus, evidence}}}
+dec = json.load(open(HERE / "decisions.json")) if (HERE / "decisions.json").exists() else {}   # 바꿀 판단이 없는 회차에는 파일이 없다. {"rows": {link_id: row 덮어쓰기}, "adds": {"shortcode|order": add 덮어쓰기 또는 null(지움)}, "place_override": {kakao_id: {opening_hours, menus, evidence}}}
 for k, v in dec.get("rows", {}).items(): extra[int(k)] = v
 po = dec.get("place_override", {})
 def fix_place(pl):

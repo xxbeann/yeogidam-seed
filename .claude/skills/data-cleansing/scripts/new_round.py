@@ -128,6 +128,8 @@ def main():
     print(f"회차 설정: 감사 {audit_no}차, 장소 채우기 {info_no}차, 시작 커밋 {base}, 새 제보 게시물 {report_media}, Google 다시 보기 {len(seed_check)}건")
     print(f"받을 게시물: 실패 {len(rds_codes)}개, 성공 게시물 검사 {len(la_codes)}개, 카카오맵 읽을 장소 {len(places)}곳")
     print(f"targets.tsv 에 더한 줄: _rdsfailed {added[0]}, _linkaudit {added[1]}")
+    suffix = rnd.ymd + (f"-{rnd.seq}" if rnd.seq > 1 else "")   # roundcfg.py 의 RDS_SUFFIX 와 같다
+    print(f"실패 게시물 판정 파일 이름의 끝: {suffix} (review_decisions_{suffix}.json, 해를 빼면 지난 회차 판정에 진다)")
 
 
 if __name__ == "__main__":

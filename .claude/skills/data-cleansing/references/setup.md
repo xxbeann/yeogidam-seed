@@ -21,7 +21,7 @@
 ## 계정과 권한
 
 - AWS 콘솔에 팀 계정(계정 이름 `yeogidam`)으로 로그인해 운영 앱 서버 EC2(`yeogidam-prod`)에 Session Manager 로 연결할 수 있어야 한다(EC2 → 인스턴스 → 운영 앱 서버 → 연결 → Session Manager). 연결한 뒤 `sudo su - ec2-user` 로 바꾸면 `~/yeogidam-migration/my.cnf` 가 있다. 파일이 없으면 작업자가 `bash ~/yeogidam-migration/mkcnf.sh <RDS 주소>`(원본은 `data-migration/batch/mkcnf.sh`)를 돌려 관리자 계정과 비밀번호를 직접 넣는다. 앱 계정은 작업용 DB `yeogidam_migration` 을 볼 수 없어서 쓰지 못한다.
-- `data-migration/local.env` 에 ssh 값(`YEOGIDAM_SSH_TARGET`, `YEOGIDAM_SSH_KEY`)이 있으면 붙여 넣기 없이 ssh 로 읽고 넣을 수 있다(2026-12-19 서버 이전 뒤에는 어디서나 된다). 새 카카오 장소의 대표 사진은 노트북에서 ssh 로만 S3 에 올릴 수 있다. 넣기는 ssh 여도 작업자 허락을 받은 뒤에만 한다.
+- `data-migration/local.env` 에 ssh 값(`YEOGIDAM_SSH_TARGET`, `YEOGIDAM_SSH_KEY`)이 있으면 붙여 넣기 없이 Claude 가 ssh 로 읽고 확인하고, 작업자가 「넣어」라고 한 뒤에는 덤프와 넣기까지 ssh 로 돌린다(2026-12-19 서버 이전 뒤에는 어디서나 된다, `rules.md` 「운영 쓰기」). 새 카카오 장소의 대표 사진은 노트북에서 ssh 로만 S3 에 올릴 수 있다.
 - 노션 「Data Cleansing」과 「SQL 런북」 페이지를 고칠 권한(팀 워크스페이스 편집)이 있어야 한다.
 - 로그인으로만 열리는 인스타 게시물을 읽으려면 Chrome 에 인스타가 로그인되어 있어야 한다(작업자 계정, 읽기만).
 

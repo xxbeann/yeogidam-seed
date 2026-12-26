@@ -5,7 +5,7 @@
 | 일 | 입력 | 결과(seed, 커밋함) | 자세한 순서 |
 |---|---|---|---|
 | 성공 게시물 검사(연결 감사) | `work/link_audit_<꼬리표>/media.json` | `zones/_linkaudit/wrong_links_<날짜>.json`, `link_review_<날짜>.json`, `checkpoint.json`, `targets.tsv` | `phase2b-link-audit.md` |
-| 실패 게시물 다시 뽑기 | `work/failed_<꼬리표>/failed.json` | `zones/_rdsfailed/seed_data.json`, `excluded.json`, `targets.tsv`, `data/parsed/chunk_NN.json`, `data/review_decisions*_<회차>.json`, `data/place_info_<회차>.json`, `zones/_review/rds_failed.tsv`, `failed_posts_checked.json`, `FAILED_POSTS.md` | `phase2a-failed-posts.md` |
+| 실패 게시물 다시 뽑기 | `work/failed_<꼬리표>/failed.json` | `zones/_rdsfailed/seed_data.json`, `excluded.json`, `targets.tsv`, `data/parsed/chunk_NN.json`, `data/review_decisions*_<회차>.json`, `data/place_info_<회차>.json`(회차는 `20270103` 처럼 해를 넣는다), `zones/_review/rds_failed.tsv`, `failed_posts_checked.json`, `FAILED_POSTS.md` | `phase2a-failed-posts.md` |
 | 영업시간과 메뉴 채우기 | `work/place_details_<꼬리표>/places.json`, `media.json` | `zones/_placeinfo/place_info_<날짜>.json` | `phase2c-place-details.md` |
 
 ## 순서

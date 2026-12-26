@@ -1,7 +1,7 @@
 """추천이 겹친 계정 55개의 최근 30일 글(브라우저에서 내려받은 JSON {계정: [게시물]})을 zones/_reco 의 입력으로 옮긴다(2026-12-24 정콩 결정).
 이미 시드에 있거나 회원이 공유해 운영에 있는 게시물은 다시 추출하지 않도록 빼고 data/skipped.json 에 이유와 함께 적는다. 같은 글이 공동 작성으로 두 계정에 나오면 한 번만 둔다.
 쓰는 것: targets.tsv(shortcode, status, failure_reason, round), data/posts/usershare.json(서명 URL 이 있어 git 제외), data/chunks/chunk_NN.json(캡션 파싱 입력), data/accounts.tsv
-그 뒤는 usershare_resolve.py, usershare_build.py 를 USERSHARE_ZONE=_reco USERSHARE_ALL_TYPES=1 로 돌린다.
+그 뒤 순서는 RUNBOOK 의 「새 전국 회차 순서」 표를 따른다(reco_media.py --covers, 캡션 파싱, reco_check.py 부터).
 사용 (seed/ 에서): python3 scripts/reco_prepare.py --bundle ~/Downloads/xxx.json --round reco-1224 [--size 60]
 """
 from reco_env import KEYD, RR, RZ

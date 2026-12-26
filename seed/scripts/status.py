@@ -29,7 +29,7 @@ for z in zones:
     detail.append((z, rounds, acc, done))
     tot["accounts"] += len(acc); tot["done"] += len(done); tot["reels"] += reels; all_places |= places
 L = [f"# 시드 현황 ({today.isoformat()} 기준, scripts/status.py 가 생성)\n",
-     "zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든다. 숫자는 로컬 산출물(accounts.csv, rounds/*/seed_data.json) 기준이며 운영 DB 검증은 RUNBOOK 의 SQL 로 한다.\n",
+     "zone 이 늘면 zones.csv 에 한 줄 추가하고 zones/<zone_id>/ 를 만든다. 숫자는 로컬 산출물(accounts.csv, rounds/*/seed_data.json) 기준이다. 운영에 들어간 수는 zone 의 collection-log.md 와 data-migration/README.md 의 회차 기록에서 보고, 넣은 뒤 확인은 RUNBOOK 7번을 따른다.\n",
      "| zone | 이름 | 상태 | 방식 | 계정 | 적재완료 | 대기 | 시드 릴스 | 시드 장소 | 회차 | 마지막 수집 | 마지막 적재 | 다음 갱신 |",
      "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
 for r in rows: L.append("| " + " | ".join(str(x) for x in r) + " |")

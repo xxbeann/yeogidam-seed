@@ -7,6 +7,7 @@ zones/_userpartial/seed_data.json 에서 장소를 모두 뺀 게시물(removed_
 사용 (seed/ 에서): python3 scripts/failed_posts.py
 """
 import collections, json, pathlib, re
+import decision_files
 
 ZONES = pathlib.Path(__file__).resolve().parent.parent / "zones"
 REVIEW = ZONES / "_review"
@@ -14,11 +15,14 @@ rows = [l.split("\t")[:3] for l in (REVIEW / "rds_failed.tsv").read_text().split
 notes = json.load(open(REVIEW / "failed_posts_notes.json")) if (REVIEW / "failed_posts_notes.json").exists() else {}
 NONE_KO = {"closed": "폐업", "not_on_kakao": "카카오에 없음", "ambiguous_branch": "같은 이름 지점이 여럿이라 정할 수 없음", "moved_unknown": "옮긴 곳을 못 찾음"}
 
-def none_reasons(zone, code):   # 감사가 none 으로 둔 이유(closed, not_on_kakao, ambiguous_branch ...)
-    out = []
-    for f in sorted((ZONES / zone / "data").glob("review_decisions_*.json")):
+FIRST = {"_usershare": "2026-10-16", "_rdsfailed": "2026-10-26"}   # zone 의 첫 회차(날짜가 없는 판정 파일의 회차)
+def none_reasons(zone, code):   # 감사가 none 으로 둔 이유(closed, not_on_kakao, ambiguous_branch ...). 다시 공유되어 다시 본 게시물은 마지막 회차의 이유만 쓴다
+    out, last = [], None
+    for rank, f in decision_files.ordered(ZONES / zone / "data", "review_decisions", FIRST[zone]):
         for d in json.load(open(f)):
-            if d.get("code") == code and d.get("decision") == "none" and d.get("none_reason") and d["none_reason"] not in out: out.append(d["none_reason"])
+            if d.get("code") != code: continue
+            if rank != last: out, last = [], rank
+            if d.get("decision") == "none" and d.get("none_reason") and d["none_reason"] not in out: out.append(d["none_reason"])
     return out
 
 why = {}   # shortcode → (이유 원문, 감사가 none 으로 둔 이유, 본 곳)

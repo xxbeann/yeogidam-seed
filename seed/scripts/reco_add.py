@@ -1,12 +1,12 @@
 """이미 준비한 zones/_reco 입력에 다시 받은 계정의 새 글만 덧붙인다(2026-12-25, 멈춤 조건이 틀려 일부 계정이 30일치를 다 받지 못한 일의 뒤처리).
-있던 글과 묶음 번호는 그대로 두고, 새 글은 chunk 번호를 이어서 만든다. feed-bundle-1224.json 의 그 계정 목록도 합친 것으로 바꾼다.
+있던 글과 묶음 번호는 그대로 두고, 새 글은 chunk 번호를 이어서 만든다. feed-bundle-<날짜>.json 의 그 계정 목록도 합친 것으로 바꾼다.
 사용 (seed/ 에서): python3 scripts/reco_add.py --bundle <json> --round reco-1224
 """
-from reco_env import KEYD, RR, RZ
+from reco_env import KEYD, RR, RZ, bundle
 import argparse, csv, datetime, glob, json, pathlib
 SEED = pathlib.Path(__file__).resolve().parent.parent; ROOT = SEED / "zones" / RZ; DATA = ROOT / "data"
 ap = argparse.ArgumentParser(); ap.add_argument("--bundle", required=True); ap.add_argument("--round", required=True); ap.add_argument("--size", type=int, default=60); a = ap.parse_args()
-new = json.load(open(pathlib.Path(a.bundle).expanduser())); B = next(iter(sorted(DATA.glob("feed-bundle-1*.json")))); full = json.load(open(B))
+new = json.load(open(pathlib.Path(a.bundle).expanduser())); B = bundle(DATA); full = json.load(open(B))
 rows = json.load(open(DATA / "posts" / "usershare.json")); skipped = json.load(open(DATA / "skipped.json")); have = {p["code"] for p in rows}
 seeded = set()
 for f in glob.glob(str(SEED / "zones" / "*" / "rounds" / "*" / "seed_data.json")) + glob.glob(str(SEED / "zones" / "_*" / "seed_data.json")):

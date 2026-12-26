@@ -11,7 +11,7 @@
 | 장소 id | `data-migration/batch/round_state.json` 의 `nextPlaceFrom` | 이 id 뒤 앱 KAKAO 장소 가운데 영업시간이나 메뉴가 빈 곳이 채우기 대상이다 |
 | 제보 id | `round_state.json` 의 `nextReportFrom` | 이 번호 뒤 제보가 새 제보다 |
 
-지난 회차가 넣은 뒤 기록까지 마쳤다면 네 값이 이미 다음 회차 값이다. 넣기를 하지 못하고 끝난 회차가 있으면 `make_read.py` 에 `--checked-until` 같은 옵션으로 바로잡는다.
+읽기 SQL 과 도구는 저장소에 있어서, 읽기 전에 `git pull --rebase` 로 받아야 지금 판으로 읽는다(2026-12-26 에 읽기 SQL 이 바뀜). 지난 회차가 넣은 뒤 기록까지 마쳤다면 네 값이 이미 다음 회차 값이다. 넣기를 하지 못하고 끝난 회차가 있으면 `make_read.py` 에 `--checked-until` 같은 옵션으로 바로잡는다.
 
 ## ssh 로 읽기
 
@@ -70,6 +70,7 @@ python3 batch/decode_read.py --round 2026-12-19 --part 0 --sha16 <16자> --file 
 - **새 실패 게시물**: `work/failed_<꼬리표>/failed.json`. `hasThumbnail` 이 false 면 운영에 표지가 없어서(대개 `CONTENT_UNAVAILABLE`) 찾으면 표지 고치기를 함께 만든다. `failedIdsNotInSeed` 가 새 실패 게시물 목록과 같은지, `seedIdsNotFailed` 가 비었는지 본다(다르면 지난 회차 이후 다시 공유되어 성공한 게시물이 있다는 뜻이라 2a 에서 seed 목록에서 뺀다).
 - **성공 게시물 검사**: `work/link_audit_<꼬리표>/media.json`. 연결마다 `newAppLink` 가 true 인 것이 이번 대상이고, 새 제보 게시물은 `newAppLink` 와 상관없이 모든 연결이 대상이다.
 - **영업시간과 메뉴**: `work/place_details_<꼬리표>/places.json`. data-migration 이 넣은 장소와 Google 장소는 빠진다.
+- **로그인 문구 캡션**: 앱이 인스타 로그인 안내 문구를 캡션으로 저장한 게시물이 있을 때만 `build_exports.py` 가 읽기 폴더에 `login_caption.tsv` 를 쓰고 한 줄로 알린다. 파일이 있으면 2단계에서 `login_captions.py` 를 먼저 돌리고(`phase2-seed.md` 4번), 없으면 두 도구(`login_captions.py`, `make_meta_fix.py`)를 돌리지 않는다.
 - **추출 중인 공유**: `extractingShares` 가 0 이 아니면 기준 시각 후보(`checkedUntilCandidate`)를 옮기기 전에 그 공유가 끝났는지 본다.
 
 ## 작업자에게 알릴 글(본보기)

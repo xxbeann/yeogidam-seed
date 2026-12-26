@@ -149,14 +149,7 @@ def resolve(p, post):
     how = "far" if far or (anchors and wv and not any(near_any(v, anchors) for v in wv)) else ("multi" if len(M) + len(wv) > 1 else ("one_outside_region" if M or wv else "none"))
     return {**res, "picked": None, "method": how, "auto": False, "candidates": C}
 
-def load_parsed():
-    out = {}
-    for f in sorted(glob.glob(str(DATA / "parsed" / "chunk_*.json"))):
-        for e in json.load(open(f)): out[e["code"]] = e
-    for f in sorted(glob.glob(str(DATA / "parsed_media" / "*.json"))):
-        e = json.load(open(f)); code = e.get("code") or e.get("shortcode") or pathlib.Path(f).stem
-        out[code] = {**out.get(code, {}), **e, "code": code, "media_read_done": True}
-    return out
+def load_parsed(): return decision_files.load_parsed(DATA)
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--batch", type=int, default=25); a = ap.parse_args()
