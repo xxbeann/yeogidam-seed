@@ -9,8 +9,8 @@
 
 키는 local.env나 환경 변수의 GOOGLE_PLACES_API_KEY에서 읽고, 찍거나 파일에 적지 않는다. 운영에 이미 있는 장소(existing_place_id)는
 부르지 않는다. 결과 파일은 make_relink.py의 --google 옵션으로 넘긴다.
-부를 때마다 월 사용량 장부(seed/google_usage.json)에 센다. 남은 몫보다 많이 불러야 하면 시작하지 않고 멈추고(2026-12-26 정콩 결정),
-끝나면 장부를 커밋하고 push한다.
+부르기 전에 seed/scripts/google_usage.py로 이번 달에 남은 몫을 본다. 구글 결제 보고서를 읽은 지 24시간이 지났거나 남은 몫보다 많이
+불러야 하면 시작하지 않고 멈춘다(2026-12-26 정콩 결정). 보고서를 읽는 순서는 data-cleansing 스킬 rules.md 「외부 서비스」에 있다.
 """
 import argparse
 import datetime as dt
@@ -29,7 +29,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(os.path.dirname(ROOT), "seed", "scripts"))
-import google_usage  # noqa: E402  시드와 배치 작업이 함께 쓰는 월 사용량 장부(seed/google_usage.json)
+import google_usage  # noqa: E402  결제 보고서의 수에 이 노트북이 부른 수를 더해 월 한도를 본다
 import run_sql  # noqa: E402
 
 ENDPOINT = "https://places.googleapis.com/v1/places/"
@@ -140,7 +140,7 @@ def place_details(place_id, region_code, key):
     request = urllib.request.Request(url, headers={"X-Goog-Api-Key": key, "X-Goog-FieldMask": FIELD_MASK})
     for last in (False, False, True):
         wait_turn()
-        google_usage.take("details")   # 다시 부르는 요청도 구글이 세므로 부를 때마다 적는다. 월 한도에 닿으면 멈춘다
+        google_usage.take("details")   # 다시 부르는 요청도 구글이 세므로 부를 때마다 센다. 월 한도에 닿으면 멈춘다
         try:
             with urllib.request.urlopen(request, timeout=20) as response:
                 return json.load(response)
@@ -182,7 +182,7 @@ def main():
     need = {google["google_place_id"] for _, google in targets if google.get("existing_place_id") is None} - set(places)
     stop = google_usage.why_not(google_usage.load(), "details", len(need)) if need else ""
     if stop:
-        raise SystemExit(f"{stop}. 부르지 않고 멈춥니다. 정콩과 한도를 다시 정합니다.")
+        raise SystemExit(f"{stop}. 부르지 않고 멈춥니다.")
     try:
         fetch_all(targets, places, key)
     except (SystemExit, KeyboardInterrupt, OSError):
@@ -191,7 +191,7 @@ def main():
             print(f"도중에 멈춰 받은 {len(places)}곳만 {args.out}에 적었습니다. 같은 명령을 다시 돌리면 이어서 받습니다.")
         raise
     write_result(args, places)
-    print(f"\n{len(places)}곳을 {args.out}에 적었습니다. 사용량 장부(seed/google_usage.json)를 커밋하고 push합니다.")
+    print(f"\n{len(places)}곳을 {args.out}에 적었습니다.")
 
 
 def fetch_all(targets, places, key):
