@@ -1,4 +1,4 @@
--- 배치 작업용 DB 계정 두 개. DB 관리자 계정으로 한 번 돌린다. 돌리기 전에 {{READ_PASSWORD}}, {{WRITE_PASSWORD}} 를 새로 만든 비밀번호로,
+-- 배치 작업용 DB 계정 두 개. setup_accounts.sh 가 값을 채워 DB 관리자 계정으로 한 번 돌린다. 손으로 돌릴 때는 {{READ_PASSWORD}}, {{WRITE_PASSWORD}} 를 새로 만든 비밀번호로,
 -- {{APP_HOST}} 를 운영 앱 서버의 사설 주소로 바꾼다(그 서버에서만 접속된다). 채운 파일은 커밋하지 않고 돌린 뒤 지운다.
 -- 앱의 표는 이름을 하나씩 적었다. 구조 바꾸기(ALTER), 표 지우기(DROP), 표 비우기(DROP 이 있어야 됨)는 앱 DB 에 주지 않는다.
 CREATE USER 'yeogidam_batch_read'@'{{APP_HOST}}' IDENTIFIED BY '{{READ_PASSWORD}}' REQUIRE SSL;

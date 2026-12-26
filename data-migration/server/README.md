@@ -1,6 +1,6 @@
 # 클라우드 배치 작업의 운영 문지기
 
-노트북을 끄고 클라우드에서 배치 작업을 돌릴 때, 클라우드가 운영 서버에서 할 수 있는 일을 네 가지로 묶어 두는 장치다. **아직 운영에 깔지 않았다.** AWS 권한, DB 계정, 서버 설치는 정콩과 합의한 뒤 관리 권한이 있는 사람이 한다.
+노트북을 끄고 클라우드에서 배치 작업을 돌릴 때, 클라우드가 운영 서버에서 할 수 있는 일을 네 가지로 묶어 두는 장치다. **아직 운영에 깔지 않았다.** AWS 권한, DB 계정, 서버 설치는 정콩과 합의한 뒤 관리 권한이 있는 사람이 한다. 회차 순서는 `.claude/skills/data-cleansing/references/cloud.md` 에 있다.
 
 ## 어떻게 도나
 
@@ -54,14 +54,35 @@
 
 ## 까는 순서(관리 권한자)
 
-1. 운영 앱 서버에서 `python3 --version`(3.9 이상), `mysql --version`, `mysqldump --version`, `aws --version`, SSM Agent 상태를 본다. 서버 역할이 S3 목록을 읽을 수 있어야 한다.
-2. `grants.sql` 의 비밀번호와 서버 주소를 채워 DB 관리자 계정으로 돌리고, 채운 파일은 지운다. 이름이 다른 표가 있어 멈추면 표를 만들거나 넓은 권한을 주지 말고 이유를 먼저 본다.
-3. 서버에서 저장소를 받아 `sudo bash data-migration/server/install.sh` 를 돌린다. 코드는 root 것이라 배치 계정이 고칠 수 없다.
-4. `/etc/yeogidam-batch/read.cnf` 와 `write.cnf` 를 직접 적고(`[client]` 아래 host, port, user, password) `install.sh` 를 다시 돌려 권한을 맞춘다. 비밀번호는 채팅이나 저장소에 적지 않는다.
-5. `ssm/` 의 문서 네 개를 파일 이름과 같은 이름의 Command 문서로 등록한다.
-6. `iam-policy.json` 의 계정 번호와 인스턴스 ID 를 채워 배치 전용 사용자에게만 붙이고 키를 만든다.
-7. 클라우드 환경에서 `ssm.ap-northeast-2.amazonaws.com` 과 `yeogidam-thumbnails.s3.ap-northeast-2.amazonaws.com` 을 허용하고 키와 `YEOGIDAM_INSTANCE_ID` 를 넣는다.
-8. `read` 와 `check` 만 며칠 돌려 노트북 결과와 맞춘 뒤 `applyEnabled` 를 true 로 바꾼다. 급히 멈출 때도 이 값을 false 로 바꾼다.
+1. **노트북**: 최신 main 의 `data-migration` 을 서버로 보낸다(접속 값은 `local.env` 에서 읽는다).
+
+   ```
+   cd data-migration && git pull --rebase && git archive origin/main | python3 batch/remote.py --out work/server_copy.txt 'mkdir -p ~/yeogidam-install/data-migration && tar x -C ~/yeogidam-install/data-migration'
+   ```
+
+2. **서버**(Session Manager 나 ssh): 도구를 보고 문지기를 깐다. S3 목록이 권한 오류면 서버 역할에 `yeogidam/prod/place-thumbnails/` 목록 읽기가 필요하다.
+
+   ```
+   python3 --version; mysql --version; mysqldump --version; aws --version; aws s3api list-objects-v2 --region ap-northeast-2 --bucket yeogidam-thumbnails --prefix yeogidam/prod/place-thumbnails/ --max-items 1 --query 'length(Contents)'
+   sudo bash ~/yeogidam-install/data-migration/server/install.sh
+   ```
+
+3. **서버**: DB 계정 두 개를 만든다. DB 관리자 계정 이름과 비밀번호를 물어보고, 새 비밀번호는 만들어 접속 파일에만 쓴다. 이름이 다른 표가 있어 멈추면 표를 만들거나 넓은 권한을 주지 말고 이유를 먼저 본다.
+
+   ```
+   sudo bash ~/yeogidam-install/data-migration/server/setup_accounts.sh ~/yeogidam-migration/my.cnf
+   ```
+
+4. **AWS 콘솔 CloudShell(서울 리전)**: `server/` 폴더를 올려 문서 네 개를 등록하고 배치 전용 사용자를 만든다. 노트북에서 `git archive --format=tar.gz -o ~/Desktop/yeogidam-server.tar.gz origin/main server` 로 파일을 만들어 CloudShell 의 Actions > Upload file 로 올린다.
+
+   ```
+   tar xzf yeogidam-server.tar.gz && bash server/setup_aws.sh <운영 앱 서버 인스턴스 ID>
+   ```
+
+5. **AWS 콘솔**: IAM > 사용자 > `yeogidam-batch` > 보안 자격 증명에서 액세스 키를 만든다. 키는 채팅이나 저장소에 적지 않는다.
+6. **클라우드 환경 `yeogidam-batch` 설정**: 환경 변수에 `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `YEOGIDAM_INSTANCE_ID`, `DISCORD_ANSWERERS`(답할 사람의 디스코드 사용자 번호, 쉼표로 나눔)를 넣는다. 주소 허용과 `DISCORD_CHANNEL_ID` 는 2026-12-26 에 넣었다.
+7. 비교 회차(`.claude/skills/data-cleansing/references/cloud.md`)를 며칠 돌려 노트북 결과와 맞춘다.
+8. 노트북 예약을 끄고, 서버의 `/etc/yeogidam-batch/limits.json` 에서 `applyEnabled` 를 true 로 바꾼 뒤 넣기 회차를 예약한다. 급히 멈출 때도 이 값을 false 로 바꾼다.
 
 함께 권하는 것: 키를 90일마다 바꾸고, `apply` 가 불릴 때 알림이 오게 한다. 처음 몇 회차는 사람이 `check` 출력을 본 뒤 넣는다.
 
@@ -69,4 +90,5 @@
 
 - 연습용 DB(MySQL 8.0)에서 노트북 방식과 넣은 결과가 226줄 모두 같았고(2026-12-26 main 기준, 대표 사진과 빈 캡션 채우기 포함), 막아야 할 경우와 정상 경우 50가지가 정한 대로 됐다. 빼기와 백업 복구도 확인했다.
 - 운영에서만 볼 수 있는 것: 실제 AWS 호출과 권한, 서버의 MariaDB 접속 프로그램, 내용 조각 20,000자가 AWS 매개변수 한도에 드는지(AWS 문서에서 한도를 찾지 못했다). 걸리면 `gate.py` 와 `cloud_run.py` 의 `PART_CHARS` 를 줄인다.
+- `setup_accounts.sh` 는 연습용 DB 에서, `setup_aws.sh` 는 가짜 AWS(moto)에서 돌려 봤다.
 - 형식 시험: `python3 server/test_content.py`

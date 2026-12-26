@@ -27,7 +27,7 @@
 
 ## 클라우드에서 돌릴 때(아직 쓰지 않음)
 
-노트북 없이 돌리는 길은 `data-migration/server/`(서버 문지기)와 `data-migration/batch/cloud_run.py` 다. 정콩과 합의해 운영에 깔기 전에는 쓰지 않는다. 깐 뒤에는 붙여 넣기 대신 `cloud_run.py read`, `check`, `apply` 를 쓰고 나머지 단계(`build_exports.py`, seed 단계, `make_records.py`)는 같다. 장치와 남는 위험, 까는 순서는 `data-migration/server/README.md` 에 있다. `sql/26`, `27`, `72` 나 `make_batch.py`, `make_relink.py`, `make_place_info.py`, `make_round_bundle.py` 를 고치면 서버에서 `install.sh` 를 다시 돌려야 한다.
+노트북 없이 돌리는 길은 `data-migration/server/`(서버 문지기)와 `data-migration/batch/cloud_run.py` 다. 정콩과 합의해 운영에 깔기 전에는 쓰지 않는다. 깐 뒤에는 붙여 넣기 대신 `cloud_run.py read`, `check`, `apply` 를 쓰고 나머지 단계(`build_exports.py`, seed 단계, `make_records.py`)는 같다. 클라우드 회차의 순서는 `cloud.md`, 장치와 남는 위험, 까는 순서는 `data-migration/server/README.md` 에 있다. `sql/26`, `27`, `72` 나 `make_batch.py`, `make_relink.py`, `make_place_info.py`, `make_round_bundle.py` 를 고치면 서버에서 `install.sh` 를 다시 돌려야 한다.
 
 ## 키 파일(커밋하지 않음)
 
