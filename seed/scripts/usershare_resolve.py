@@ -14,6 +14,7 @@
 import argparse, glob, json, os, pathlib, re, sys, time, urllib.parse, urllib.request
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import addrlib
+import decision_files
 from kakaomap_web import search as web_search, detail as web_detail
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "zones" / os.environ.get("USERSHARE_ZONE", "_usershare")   # 다른 목록은 USERSHARE_ZONE=_userpartial 처럼 zone 을 바꿔 돌린다

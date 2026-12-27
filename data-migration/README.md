@@ -146,7 +146,7 @@ python3 run_sql.py --env prod --cnf <접속 파일> --set kind=delta --set final
    ```
 
 8. `sql/32_seed_load_counts.sql`의 회원 행 수가 넣기 전과 같은지 본다. 그 사이 회원이 공유했으면 그만큼만 는다. 마지막 batch가 새로 넣은 장소의 `thumbnail_source`별 수에서 KAKAO 장소의 INSTAGRAM은 카카오 대표 사진이 없는 곳이고, 사진이 없는 게시물과 장소는 0이어야 한다.
-9. `round_state.json`의 `lastBatchId`, 이 파일, 노션 batch 표에 적은 뒤 서버의 덤프와 묶음을 지운다.
+9. `round_state.json`의 `lastBatchId`, 이 파일, `BATCHES.md` 표에 적은 뒤 서버의 덤프와 묶음을 지운다.
 
 되돌리기는 `make_batch.py --rollback <번호>`이고, 늦은 batch부터 하나씩 되돌린다. 뒤에 넣은 batch가 남아 있으면 SQL이 멈춘다.
 
