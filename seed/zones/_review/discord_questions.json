@@ -156,7 +156,8 @@
    "hints": [],
    "sent_at": "2026-12-26T23:47:43+09:00",
    "taken_round": "2026-12-27",
-   "done_at": "2026-12-27T09:21:14+09:00"
+   "done_at": "2026-12-27T09:21:14+09:00",
+   "told": true
   },
   {
    "id": "Q0002",
@@ -395,7 +396,8 @@
    "hints": [],
    "sent_at": "2026-12-26T23:47:43+09:00",
    "taken_round": "2026-12-27",
-   "done_at": "2026-12-27T09:21:14+09:00"
+   "done_at": "2026-12-27T09:21:14+09:00",
+   "told": true
   },
   {
    "id": "Q0003",
@@ -531,7 +533,8 @@
    "hints": [],
    "sent_at": "2026-12-26T23:47:43+09:00",
    "taken_round": "2026-12-27",
-   "done_at": "2026-12-27T09:21:14+09:00"
+   "done_at": "2026-12-27T09:21:14+09:00",
+   "told": true
   },
   {
    "id": "Q0004",
@@ -667,7 +670,8 @@
    "hints": [],
    "sent_at": "2026-12-26T23:47:43+09:00",
    "taken_round": "2026-12-27",
-   "done_at": "2026-12-27T09:21:14+09:00"
+   "done_at": "2026-12-27T09:21:14+09:00",
+   "told": true
   },
   {
    "id": "Q0005",
@@ -781,7 +785,148 @@
    "hints": [],
    "sent_at": "2026-12-26T23:47:43+09:00",
    "taken_round": "2026-12-27",
-   "done_at": "2026-12-27T09:21:14+09:00"
+   "done_at": "2026-12-27T09:21:14+09:00",
+   "told": true
+  },
+  {
+   "id": "Q0006",
+   "status": "open",
+   "round": "2026-12-27",
+   "created_at": "2026-12-27T09:21:36+09:00",
+   "kind": "failed",
+   "shortcode": "DhRkCH6yruY",
+   "media_id": 25867,
+   "order": 1,
+   "title": "기프트치킨",
+   "where": "캡션",
+   "reason": "카카오 검색에 기프트치킨은 없습니다. 글의 주소(대구 수성구 수성로 192 2,3층)와 전화번호가 기프트버거 본점과 같은 것으로 보아 같은 가게 같지만, 카카오맵 메뉴는 버거뿐이라 주인이 바뀐 것인지 확인되지 않습니다. 연결할까요?",
+   "recommend": 1,
+   "search": "기프트치킨 대구 수성구",
+   "options": [
+    {
+     "action": "add",
+     "place": {
+      "kakao_place_id": "1137843864",
+      "name": "기프트버거 본점",
+      "address": "대구 수성구 중동 176-1",
+      "road_address": null,
+      "latitude": 35.8424732911246,
+      "longitude": 128.61285819172633,
+      "category": "음식점 > 양식 > 햄버거",
+      "telephone": "053-286-2020",
+      "opening_hours": [
+       {
+        "dayOfWeek": "MONDAY",
+        "periods": [
+         {
+          "opensAt": "10:50",
+          "closesAt": "20:20"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "TUESDAY",
+        "periods": [
+         {
+          "opensAt": "10:50",
+          "closesAt": "20:20"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "WEDNESDAY",
+        "periods": [
+         {
+          "opensAt": "10:50",
+          "closesAt": "20:20"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "THURSDAY",
+        "periods": [
+         {
+          "opensAt": "10:50",
+          "closesAt": "20:20"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "FRIDAY",
+        "periods": [
+         {
+          "opensAt": "10:50",
+          "closesAt": "20:20"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "SATURDAY",
+        "periods": [
+         {
+          "opensAt": "10:50",
+          "closesAt": "20:20"
+         }
+        ]
+       },
+       {
+        "dayOfWeek": "SUNDAY",
+        "periods": []
+       }
+      ],
+      "menus": [
+       {
+        "name": "더블치즈 버거",
+        "price": 10000
+       },
+       {
+        "name": "라푼쉬림프 버거",
+        "price": 11900
+       },
+       {
+        "name": "불고기 버거",
+        "price": 7800
+       },
+       {
+        "name": "기프트 버거",
+        "price": 8800
+       },
+       {
+        "name": "쥬시 버거",
+        "price": 12000
+       },
+       {
+        "name": "에그몽땅 버거",
+        "price": 9000
+       },
+       {
+        "name": "미스테리 버거",
+        "price": 11500
+       },
+       {
+        "name": "트러플쉬림프 버거",
+        "price": 12900
+       },
+       {
+        "name": "트러플버섯폭탄 버거",
+        "price": 10300
+       }
+      ],
+      "evidence": {
+       "opening_hours": "https://place.map.kakao.com/1137843864",
+       "menus": "https://place.map.kakao.com/1137843864"
+      }
+     }
+    },
+    {
+     "action": "skip"
+    }
+   ],
+   "message_id": "1586539538241683557",
+   "old_message_ids": [],
+   "answer": null,
+   "hints": [],
+   "sent_at": "2026-12-27T09:21:42+09:00"
   }
  ]
 }
