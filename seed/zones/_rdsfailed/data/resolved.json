@@ -122767,5 +122767,52 @@
     }
    ]
   }
+ ],
+ "DhRkCH6yruY": [
+  {
+   "order": 0,
+   "name_as_written": "기프트치킨",
+   "search_name": "기프트치킨",
+   "address_raw": "대구 수성구 수성로192 2,3층 효성병원 정문 앞",
+   "hint": "대구 수성구",
+   "phone": "053-286-2020",
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.8424852577722,
+     "lng": 128.612651470309
+    }
+   ],
+   "region_strong": [
+    "대구",
+    "수성구"
+   ],
+   "region_soft": [
+    "효성병원",
+    "정문"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1137843864",
+     "name": "기프트버거 본점",
+     "category": "음식점 > 양식 > 햄버거",
+     "road_address": null,
+     "address": "대구 수성구 중동 176-1",
+     "latitude": 35.8424732911246,
+     "longitude": 128.61285819172633,
+     "telephone": "053-286-2020",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 19
+     }
+    }
+   ]
+  }
  ]
 }

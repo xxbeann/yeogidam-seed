@@ -1,0 +1,391 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-27T09:19:43+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 1개에 앱이 붙인 장소 연결 1건 감사(2026-12-27 00:09:29 UTC 조회, media_places.id 67742~67805 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다."
+ ],
+ "items": [
+  {
+   "link_id": 67775,
+   "question_id": "Q0005",
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "wrong_place_id": 37701,
+   "wrong_place_name": "선물고팡",
+   "correct": {
+    "kakao_place_id": "1803142031",
+    "name": "선물고팡 제주소품샵 중문",
+    "address": "제주특별자치도 서귀포시 색달동 2950-17",
+    "road_address": "제주특별자치도 서귀포시 중문관광로 154-17",
+    "latitude": 33.2444160307753,
+    "longitude": 126.414938589447,
+    "category": "여행 > 기념품판매",
+    "telephone": "010-7936-4414",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1803142031",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "글에 지점 표시가 없고 카카오에 공항, 함덕, 중문, 협재 네 곳이 있습니다. 글이 서귀포와 우도 위주라고 적은 것으로 보아 서귀포에 있는 중문점 같습니다. 바꿀까요? 러키 이(가) 2026-12-27 디스코드에서 1번 선물고팡 제주소품샵 중문 (제주특별자치도 서귀포시 중문관광로 154-17) 을(를) 정했다.",
+   "map_provider": "KAKAO"
+  }
+ ],
+ "adds": [
+  {
+   "question_id": "Q0001",
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 1,
+   "name_in_post": "시로",
+   "place": {
+    "kakao_place_id": "1495178980",
+    "name": "시로편집샵 본점",
+    "address": "제주특별자치도 서귀포시 신효동 841",
+    "road_address": "제주특별자치도 서귀포시 효돈로 142",
+    "latitude": 33.263773114616,
+    "longitude": 126.614022859282,
+    "category": "가정,생활 > 패션 > 패션잡화점",
+    "telephone": "0507-1439-8521",
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "reason": "글은 「서귀포에 1,2호점이 있는 중고명품 빈티지샵」이라고 적었습니다. 붙어 있던 울산 카페 시로는 뺐습니다. 카카오에는 서귀포의 시로편집샵 본점만 있는 것으로 보아 같은 가게 같지만, 글이 태그한 계정은 2호점(shiro2)입니다. 연결할까요? 러키 이(가) 2026-12-27 디스코드에서 1번 시로편집샵 본점 (제주특별자치도 서귀포시 효돈로 142) 을(를) 정했다."
+  },
+  {
+   "question_id": "Q0002",
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 11,
+   "name_in_post": "서프아트",
+   "place": {
+    "kakao_place_id": "1969290303",
+    "name": "리프 바이 서프아트",
+    "address": "제주특별자치도 서귀포시 중문동 1430-2",
+    "road_address": "제주특별자치도 서귀포시 중문로81번길 5",
+    "latitude": 33.2583900081702,
+    "longitude": 126.426300489407,
+    "category": "스포츠,레저 > 스포츠용품 > 수상,수영용품",
+    "telephone": "010-8248-0286",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "12:00"
+       },
+       {
+        "opensAt": "13:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "12:00"
+       },
+       {
+        "opensAt": "13:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "12:00"
+       },
+       {
+        "opensAt": "13:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "12:00"
+       },
+       {
+        "opensAt": "13:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "12:00"
+       },
+       {
+        "opensAt": "13:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:30",
+        "closesAt": "12:00"
+       },
+       {
+        "opensAt": "13:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1969290303",
+     "menus": null
+    }
+   },
+   "reason": "옷 쇼핑 목록에 이름만 있습니다. 카카오에 서프아트라는 이름은 없고 중문의 리프 바이 서프아트(수상용품)만 있는 것으로 보아 같은 가게 같습니다. 연결할까요? 러키 이(가) 2026-12-27 디스코드에서 1번 리프 바이 서프아트 (제주특별자치도 서귀포시 중문로81번길 5) 을(를) 정했다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "list_total": 28,
+   "list": [
+    {
+     "position": 1,
+     "name": "시로",
+     "link_id": null,
+     "add_kakao_id": "1495178980"
+    },
+    {
+     "position": 2,
+     "link_id": 67751,
+     "add_kakao_id": null
+    },
+    {
+     "position": 3,
+     "link_id": 67752,
+     "add_kakao_id": null
+    },
+    {
+     "position": 4,
+     "link_id": 67753,
+     "add_kakao_id": null
+    },
+    {
+     "position": 5,
+     "link_id": 67754,
+     "add_kakao_id": null
+    },
+    {
+     "position": 6,
+     "link_id": 67755,
+     "add_kakao_id": null
+    },
+    {
+     "position": 7,
+     "link_id": 67756,
+     "add_kakao_id": null
+    },
+    {
+     "position": 8,
+     "link_id": 67757,
+     "add_kakao_id": null
+    },
+    {
+     "position": 9,
+     "link_id": 67758,
+     "add_kakao_id": null
+    },
+    {
+     "position": 10,
+     "link_id": 67759,
+     "add_kakao_id": null
+    },
+    {
+     "position": 11,
+     "name": "서프아트",
+     "link_id": null,
+     "add_kakao_id": "1969290303"
+    },
+    {
+     "position": 12,
+     "link_id": 67760,
+     "add_kakao_id": null
+    },
+    {
+     "position": 14,
+     "link_id": 67761,
+     "add_kakao_id": null
+    },
+    {
+     "position": 15,
+     "link_id": 67762,
+     "add_kakao_id": null
+    },
+    {
+     "position": 16,
+     "link_id": 67763,
+     "add_kakao_id": null
+    },
+    {
+     "position": 17,
+     "link_id": 67764,
+     "add_kakao_id": null
+    },
+    {
+     "position": 18,
+     "link_id": 67765,
+     "add_kakao_id": null
+    },
+    {
+     "position": 19,
+     "link_id": 67766,
+     "add_kakao_id": null
+    },
+    {
+     "position": 20,
+     "link_id": 67767,
+     "add_kakao_id": null
+    },
+    {
+     "position": 21,
+     "link_id": 67768,
+     "add_kakao_id": null
+    },
+    {
+     "position": 22,
+     "link_id": 67769,
+     "add_kakao_id": null
+    },
+    {
+     "position": 24,
+     "link_id": 67770,
+     "add_kakao_id": null
+    },
+    {
+     "position": 25,
+     "link_id": 67771,
+     "add_kakao_id": null
+    },
+    {
+     "position": 26,
+     "link_id": 67772,
+     "add_kakao_id": null
+    },
+    {
+     "position": 27,
+     "link_id": 67773,
+     "add_kakao_id": null
+    },
+    {
+     "position": 28,
+     "link_id": 67774,
+     "add_kakao_id": null
+    },
+    {
+     "position": 29,
+     "link_id": 67775,
+     "add_kakao_id": null
+    },
+    {
+     "position": 30,
+     "link_id": 67776,
+     "add_kakao_id": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}

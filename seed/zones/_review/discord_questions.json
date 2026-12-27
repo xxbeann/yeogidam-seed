@@ -1,10 +1,10 @@
 {
  "version": 1,
- "last_message_id": "1586395090035937391",
+ "last_message_id": "1586397023437983957",
  "questions": [
   {
    "id": "Q0001",
-   "status": "open",
+   "status": "taken",
    "round": "2026-12-26-4",
    "created_at": "2026-12-26T23:47:36+09:00",
    "kind": "slot",
@@ -148,13 +148,18 @@
    ],
    "message_id": "1586395090035937391",
    "old_message_ids": [],
-   "answer": null,
+   "answer": {
+    "number": 1,
+    "by": "러키",
+    "at": "2026-12-27T09:09:24+09:00"
+   },
    "hints": [],
-   "sent_at": "2026-12-26T23:47:43+09:00"
+   "sent_at": "2026-12-26T23:47:43+09:00",
+   "taken_round": "2026-12-27"
   },
   {
    "id": "Q0002",
-   "status": "open",
+   "status": "taken",
    "round": "2026-12-26-4",
    "created_at": "2026-12-26T23:47:36+09:00",
    "kind": "slot",
@@ -381,13 +386,18 @@
    ],
    "message_id": "1586395090035937391",
    "old_message_ids": [],
-   "answer": null,
+   "answer": {
+    "number": 1,
+    "by": "러키",
+    "at": "2026-12-27T09:09:24+09:00"
+   },
    "hints": [],
-   "sent_at": "2026-12-26T23:47:43+09:00"
+   "sent_at": "2026-12-26T23:47:43+09:00",
+   "taken_round": "2026-12-27"
   },
   {
    "id": "Q0003",
-   "status": "open",
+   "status": "taken",
    "round": "2026-12-26-4",
    "created_at": "2026-12-26T23:47:36+09:00",
    "kind": "slot",
@@ -511,13 +521,18 @@
    ],
    "message_id": "1586395090035937391",
    "old_message_ids": [],
-   "answer": null,
+   "answer": {
+    "number": 1,
+    "by": "러키",
+    "at": "2026-12-27T09:09:24+09:00"
+   },
    "hints": [],
-   "sent_at": "2026-12-26T23:47:43+09:00"
+   "sent_at": "2026-12-26T23:47:43+09:00",
+   "taken_round": "2026-12-27"
   },
   {
    "id": "Q0004",
-   "status": "open",
+   "status": "taken",
    "round": "2026-12-26-4",
    "created_at": "2026-12-26T23:47:36+09:00",
    "kind": "slot",
@@ -641,13 +656,18 @@
    ],
    "message_id": "1586395090035937391",
    "old_message_ids": [],
-   "answer": null,
+   "answer": {
+    "number": 1,
+    "by": "러키",
+    "at": "2026-12-27T09:09:24+09:00"
+   },
    "hints": [],
-   "sent_at": "2026-12-26T23:47:43+09:00"
+   "sent_at": "2026-12-26T23:47:43+09:00",
+   "taken_round": "2026-12-27"
   },
   {
    "id": "Q0005",
-   "status": "open",
+   "status": "taken",
    "round": "2026-12-26-4",
    "created_at": "2026-12-26T23:47:36+09:00",
    "kind": "link",
@@ -749,9 +769,14 @@
    ],
    "message_id": "1586395090035937391",
    "old_message_ids": [],
-   "answer": null,
+   "answer": {
+    "number": 1,
+    "by": "러키",
+    "at": "2026-12-27T09:09:24+09:00"
+   },
    "hints": [],
-   "sent_at": "2026-12-26T23:47:43+09:00"
+   "sent_at": "2026-12-26T23:47:43+09:00",
+   "taken_round": "2026-12-27"
   }
  ]
 }
