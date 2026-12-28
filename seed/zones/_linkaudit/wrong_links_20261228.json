@@ -1,0 +1,894 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-28T09:26:34+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 33개에 앱이 붙인 장소 연결 109건 감사(2026-12-28 00:11:01 UTC 조회, media_places.id 67806~67945 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "클라우드 회차라 카카오맵 화면과 구글 지도를 열지 않았다. 카카오 검색 API 에 없는 국내 가게(동백카츠 동명점, 라이옥 대구 매장, 훈's수제왕돈까스)와 주소가 어긋난 로맨틱팔레트 2호점은 디스코드로 묻고 연결을 그대로 두었다.",
+  "옳은 장소가 해외인 연결 네 건(NO COFFEE, 나지마테이, 카레혼포 포트타운점, 오카자키 카페)과 해외 빠진 칸 네 곳(로바타 이토오카시, 오오야마 하카타 데이토스점, 코메다커피 가쓰야마점, 쿄우스시)은 목록으로만 넘기고 노트북 회차에서 구글 지도로 찾는다.",
+  "딸린 전기차충전소가 붙은 뚜쥬루 칸은 본 장소(뚜쥬루 빵돌가마점)로 바꾼다. 동국은 2023 글의 주소(백서로 210)에서 동명로 52 로 옮긴 같은 가게로 보고 그대로 둔다."
+ ],
+ "items": [
+  {
+   "link_id": 67868,
+   "wrong_place_id": 37739,
+   "shortcode": "DN7SmfeCJgl",
+   "media_id": 25879,
+   "wrong_place_name": "뚜쥬루 빵돌가마마을 전기차충전소",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "23578013",
+    "name": "뚜쥬루 빵돌가마점",
+    "address": "충남 천안시 동남구 구룡동 564-27",
+    "road_address": "충남 천안시 동남구 풍세로 706",
+    "latitude": 36.77312336918423,
+    "longitude": 127.13965203895398,
+    "category": "음식점 > 간식 > 제과,베이커리",
+    "telephone": "041-578-0036",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "돌가마만주",
+      "price": 2000
+     },
+     {
+      "name": "거북이빵",
+      "price": 2300
+     },
+     {
+      "name": "우유팥빙수",
+      "price": 10800
+     },
+     {
+      "name": "딸기듬뿍생크림케익",
+      "price": 41000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/23578013",
+     "menus": "https://place.map.kakao.com/23578013"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "딸린 전기차충전소가 붙었다. 본 장소는 카카오에 「뚜쥬루 빵돌가마점」으로 있고 카드의 풍세로 706 과 주소가 같으며 영업 중이다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DdDyHHJjQtt",
+   "media_id": 25877,
+   "order": 3,
+   "name_in_post": "전주왱이콩나물국밥전문점",
+   "place": {
+    "kakao_place_id": "26615208",
+    "name": "전주왱이콩나물국밥전문점",
+    "address": "전북특별자치도 전주시 완산구 경원동2가 12-1",
+    "road_address": "전북특별자치도 전주시 완산구 동문길 88",
+    "latitude": 35.81828668481779,
+    "longitude": 127.14917874864973,
+    "category": "음식점 > 한식 > 국밥",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "07:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "전주왱이국밥",
+      "price": 9000
+     },
+     {
+      "name": "어린이국밥",
+      "price": 7000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/26615208",
+     "menus": "https://place.map.kakao.com/26615208"
+    }
+   },
+   "seen": "slide_01.jpg 왼쪽 아래 「전주왱이콩나물국밥전문점 | 동문길 88」",
+   "reason": "다른 칸과 같은 꼴로 소개했고 카카오 장소의 이름과 도로명(동문길 88)이 같으며 영업 중이다. 신관(동문길 84)과 별관은 주소가 다르다."
+  },
+  {
+   "shortcode": "DhZ4jzBIzXS",
+   "media_id": 25886,
+   "order": 3,
+   "name_in_post": "잇푸도 라멘",
+   "place": null,
+   "seen": "캡션 DAY 3, slide_04.jpg 「잇푸도 라멘」",
+   "reason": "소개한 칸이지만 후쿠오카에 매장이 여럿인 체인이고 지점 이름이나 동네가 없다. 가게 앞 사진은 공식 홈페이지 이미지라 들른 매장의 근거가 아니다. 기준대로 비운다."
+  },
+  {
+   "shortcode": "DhcWVkDDgrP",
+   "media_id": 25887,
+   "order": 4,
+   "name_in_post": "로바타 이토오카시",
+   "place": null,
+   "seen": "캡션 4번, slide_10.jpg 「로바타야키 이토오카시」",
+   "reason": "다른 칸과 같은 꼴로 소개한 아침 식당인데 연결이 없다. 지난 감사 여러 건에서 같은 이름으로 확인한 운영 장소 20127(롯폰마쓰 2-3-13)이 있다.",
+   "google": null,
+   "found_shop": {
+    "name": "로바타노이토오카시",
+    "local_name": "炉端ノいとおかし",
+    "address": "2 Chome-3-13 Ropponmatsu, Fukuoka",
+    "note": "4번 칸. 게시물 화면에는 한글 이름만 있고, 현지어 이름과 주소는 지난 감사 기록(DciZYIZj4i1, DgBUY8ozzb1 의 연결)에서 가져왔다. 운영 place_id 20127."
+   }
+  },
+  {
+   "shortcode": "DhZelgrGENB",
+   "media_id": 25890,
+   "order": 3,
+   "name_in_post": "하카타 모츠나베 오오야마",
+   "place": null,
+   "seen": "slide_05.jpg, slide_06.jpg 「하카타 모츠나베 오오야마, 위치 : 하카타 데이토스 지하 1층」, 매장 외관 사진의 おおやま 간판",
+   "reason": "직접 먹은 맛집 5곳 가운데 하나로 소개했는데 연결이 없다. 층과 건물로 매장이 특정된다",
+   "google": null,
+   "found_shop": {
+    "name": "하카타 모츠나베 오오야마 하카타 데이토스점",
+    "local_name": "博多もつ鍋 おおやま",
+    "address": "하카타 데이토스 지하 1층, 후쿠오카 하카타역",
+    "note": "체인이라 하카타역 근처 다른 매장이 아니라 하카타 데이토스 지하 1층 매장이어야 한다. 번지는 게시물에 없고, 현지 표기는 간판의 おおやま 와 칸 이름으로 적었다"
+   }
+  },
+  {
+   "shortcode": "DhaKkpKGCyD",
+   "media_id": 25891,
+   "order": 1,
+   "name_in_post": "코메다커피 가쓰야마점",
+   "place": null,
+   "seen": "slide_01.jpg 「① 코메다커피 가쓰야마점」과 코메다 로고 컵, 캡션 첫 칸",
+   "reason": "기타큐슈 맛집 11곳의 첫 칸으로 소개했는데 연결이 없다",
+   "google": null,
+   "found_shop": {
+    "name": "코메다커피점 기타큐슈 가쓰야마공원점",
+    "local_name": null,
+    "address": "1-2 Jōnai, Kokurakita Ward, Kitakyushu, Fukuoka 803-0813",
+    "note": "카드에는 주소가 없고 지점 이름(가쓰야마)만 있다. 주소는 운영에 이미 있는 장소(place_id 20890, Google ID ChIJuxt9-oS5QzUR2frKgwJap3I, DhZjFnQmNRs 의 연결 67908)의 값이다"
+   }
+  },
+  {
+   "shortcode": "DhaKkpKGCyD",
+   "media_id": 25891,
+   "order": 7,
+   "name_in_post": "쿄우스시",
+   "place": null,
+   "seen": "slide_07.jpg 「⑦ 쿄우스시, 2 Chome-6-5 Kyomachi, Kokurakita Ward, Kitakyushu, Fukuoka 802-0002」, 주문 화면 「京寿司 kyousushi」",
+   "reason": "기타큐슈 맛집 11곳의 일곱째 칸으로 소개했는데 연결이 없다",
+   "google": null,
+   "found_shop": {
+    "name": "쿄우스시",
+    "local_name": "京寿司",
+    "address": "2 Chome-6-5 Kyomachi, Kokurakita Ward, Kitakyushu, Fukuoka 802-0002",
+    "note": "카드의 주소와 매장 주문 화면의 한자 이름에서 읽음"
+   }
+  },
+  {
+   "shortcode": "DhctfHTGILG",
+   "media_id": 25894,
+   "order": 8,
+   "name_in_post": "훈's수제왕돈까스",
+   "place": null,
+   "seen": "slide_08.jpg 「8. 훈's수제왕돈까스」와 간판 「훈's 수제왕돈까스」, 캡션 「대구 동구 동부로34길 7 1층」",
+   "reason": "동대구 밥집 목록의 여덟째 칸으로 소개했는데 연결이 없다. 훈's수제왕돈까스(대구 동구 동부로34길 7 1층)는 카카오 검색 API 에 없어 디스코드로 묻고 비워 둔다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DdDyHHJjQtt",
+   "media_id": 25877,
+   "list_total": 20,
+   "list": [
+    {
+     "position": 1,
+     "name": "현대옥",
+     "link_id": 67849,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "삼백집",
+     "link_id": 67850,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "전주왱이콩나물국밥전문점",
+     "link_id": null,
+     "add_kakao_id": "26615208",
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "우정식당",
+     "link_id": 67851,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "카츠모리조",
+     "link_id": 67852,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "돈카츠흑심",
+     "link_id": 67853,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "The담다",
+     "link_id": 67854,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "료카츠",
+     "link_id": 67855,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "호시마츠생라멘",
+     "link_id": 67856,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "도파멘",
+     "link_id": 67857,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "치쿠린",
+     "link_id": 67858,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "멘야케이",
+     "link_id": 67859,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "가마",
+     "link_id": 67860,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "50end pizza",
+     "link_id": 67861,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "피콜로",
+     "link_id": 67862,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "구프오프",
+     "link_id": 67863,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "또또분식",
+     "link_id": 67864,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "금암면옥",
+     "link_id": 67865,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "옛날땡땡이상추튀김",
+     "link_id": 67866,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "경아분식",
+     "link_id": 67867,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhZ4jzBIzXS",
+   "media_id": 25886,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "요시즈카 우나기야",
+     "link_id": 67880,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "NO COFFEE",
+     "link_id": 67881,
+     "add_kakao_id": null,
+     "note": "나카스 강변 매장이라 붙은 히라오 매장과 다르다."
+    },
+    {
+     "position": 3,
+     "name": "잇푸도 라멘",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "체인이고 지점 단서가 없어 비운다."
+    },
+    {
+     "position": 4,
+     "name": "야키니쿠 토라지",
+     "link_id": 67882,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "키스이마루 하카타점",
+     "link_id": 67883,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "TIMEZ",
+     "link_id": 67884,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhZelgrGENB",
+   "media_id": 25890,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "하카타 쇼보안",
+     "link_id": 67890,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "유후인 카네야",
+     "link_id": 67891,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "하카타 모츠나베 오오야마",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "해외 빠진 칸, adds 의 found_shop 참고"
+    },
+    {
+     "position": 4,
+     "name": "텐진 오무야",
+     "link_id": 67892,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "하카타 나지마테이",
+     "link_id": 67893,
+     "add_kakao_id": null,
+     "note": "라멘테이가 잘못 붙음, overseas_place 의 名島亭 으로 바꿀 칸"
+    }
+   ]
+  },
+  {
+   "shortcode": "DhaKkpKGCyD",
+   "media_id": 25891,
+   "list_total": 11,
+   "list": [
+    {
+     "position": 1,
+     "name": "코메다커피 가쓰야마점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "해외 빠진 칸, adds 의 found_shop 참고"
+    },
+    {
+     "position": 2,
+     "name": "사카구라 오다이코",
+     "link_id": 67894,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "야키니쿠 니쿠큐",
+     "link_id": 67895,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "타치바나",
+     "link_id": 67896,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "로쿠노야 다이고쿠",
+     "link_id": 67897,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "바이게츠",
+     "link_id": 67898,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "쿄우스시",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "해외 빠진 칸, adds 의 found_shop 참고"
+    },
+    {
+     "position": 8,
+     "name": "타마토야 몬자야키",
+     "link_id": 67899,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "만텐스시",
+     "link_id": 67900,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "뉴로바타 카타나",
+     "link_id": 67901,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "남대문 (南大門)",
+     "link_id": 67902,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhcWVkDDgrP",
+   "media_id": 25887,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "사바타로",
+     "link_id": 67885,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "쇼쿠도 오사이",
+     "link_id": 67886,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "히토니타치",
+     "link_id": 67887,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "로바타 이토오카시",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "해외 가게라 adds 의 found_shop 에 적었다(운영 장소 20127)."
+    },
+    {
+     "position": 5,
+     "name": "우오키치",
+     "link_id": 67888,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhctfHTGILG",
+   "media_id": 25894,
+   "list_total": 19,
+   "list": [
+    {
+     "position": 1,
+     "name": "파티인유어마우스",
+     "link_id": 67918,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "심지",
+     "link_id": 67919,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "초이홍",
+     "link_id": 67920,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "설철수츄카소바",
+     "link_id": 67921,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "따코",
+     "link_id": 67922,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "아에오",
+     "link_id": 67923,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "스시심신",
+     "link_id": 67924,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "훈's수제왕돈까스",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "카카오 검색 API 에 없음, needs_screen"
+    },
+    {
+     "position": 9,
+     "name": "히타스시",
+     "link_id": 67925,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "사파키친",
+     "link_id": 67926,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "출장타코서비스",
+     "link_id": 67927,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "샤이라멘",
+     "link_id": 67928,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "모루",
+     "link_id": 67929,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "라일락식탁",
+     "link_id": 67930,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "공평우동",
+     "link_id": 67931,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "멘야로지",
+     "link_id": 67932,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "향택",
+     "link_id": 67933,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "라이옥",
+     "link_id": 67934,
+     "add_kakao_id": null,
+     "note": "부산 본점이 잘못 붙음, needs_screen"
+    },
+    {
+     "position": 19,
+     "name": "마담카츠",
+     "link_id": 67935,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": [
+  {
+   "link_id": 67881,
+   "wrong_place_id": 22726,
+   "shortcode": "DhZ4jzBIzXS",
+   "media_id": 25886,
+   "wrong_place_name": "노 커피",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "글과 사진은 나카스 강변 야외 테라스의 NO COFFEE 인데 붙은 곳은 히라오 매장이다. 강변 매장이 지도에 있는지 클라우드 회차에서는 구글 지도를 열 수 없어 확인하지 못했다. 연결은 바꾸지 않고 목록으로만 넘겨 노트북 회차에서 구글 지도로 본다.",
+   "external_place_id": "ChIJAQBVUZ2RQTURST5I30wr6m4",
+   "country_code": "JP",
+   "overseas_place": {
+    "name": "NO COFFEE (나카스 강변 매장)",
+    "local_name": "NO COFFEE",
+    "address": "후쿠오카 나카스 강변",
+    "note": "2번 칸. 지점 이름과 번지는 화면에 없다. 강가에 테라스가 있는 후쿠오카 매장을 지도에서 찾아야 하고, 찾지 못하면 지금 연결을 빼지 말고 사용자에게 묻는다."
+   }
+  },
+  {
+   "link_id": 67893,
+   "wrong_place_id": 37754,
+   "shortcode": "DhZelgrGENB",
+   "media_id": 25890,
+   "wrong_place_name": "라멘테이",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸의 가게는 하카타 데이토스 2층 멘카이도의 나지마테이(名島亭)인데 같은 하카타역의 다른 가게 라멘테이가 붙었다. 옳은 장소는 해외라 구글 지도에서 찾아야 하는데 클라우드 회차에서는 열 수 없어, 연결은 바꾸지 않고 목록으로만 넘긴다.",
+   "external_place_id": "ChIJhYgitseRQTURwL39SYcdjpo",
+   "country_code": "JP",
+   "overseas_place": {
+    "name": "나지마테이 하카타 데이토스점",
+    "local_name": "名島亭",
+    "address": "하카타 데이토스 2층 멘카이도(博多めん街道), 후쿠오카 하카타역",
+    "note": "5번째 칸 slide_09, slide_10 의 위치 글자와 그릇의 名島亭 글자에서 읽음. 번지는 게시물에 없다. 다른 지점이 아니라 하카타 데이토스 안 매장이어야 한다"
+   }
+  },
+  {
+   "link_id": 67915,
+   "wrong_place_id": 20893,
+   "shortcode": "DhVUMZsmKNF",
+   "media_id": 25893,
+   "wrong_place_name": "카레혼포 모지코레트로점",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "붙은 곳은 카레혼포 모지코레트로점인데 사진 속 구글 지도 카드는 모지코 포트타운점이고 캡션도 본점 말고 2호점(오션뷰)으로 가라고 적었다. 옳은 장소는 해외라 구글 지도에서 찾아야 하는데 클라우드 회차에서는 열 수 없어, 연결은 바꾸지 않고 목록으로만 넘긴다.",
+   "external_place_id": "ChIJZR1rBCmWQzUREcNT1shalPE",
+   "country_code": "JP",
+   "overseas_place": {
+    "name": "카레혼포 모지코 포트타운점",
+    "local_name": null,
+    "address": "기타큐슈시 모지구 모지코(모지코역 근처)",
+    "note": "6번 칸. 사진의 구글 지도 카드에서 읽은 이름이고 현지어 이름과 번지는 화면에 없다. 캡션 제목은 「모지코 레트로점」이지만 2호점과 오션뷰 설명이 카드의 포트타운점을 가리킨다."
+   }
+  },
+  {
+   "link_id": 67917,
+   "wrong_place_id": 37767,
+   "shortcode": "DhVUMZsmKNF",
+   "media_id": 25893,
+   "wrong_place_name": "CAFE DE FAN FAN",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "CAFE DE FAN FAN 은 게시물에 없고 8번 칸은 오카자키 카페(사진 속 구글 지도 카드 料亭岡崎)다. 옳은 장소는 해외라 구글 지도에서 찾아야 하는데 클라우드 회차에서는 열 수 없어, 연결은 바꾸지 않고 목록으로만 넘긴다.",
+   "external_place_id": "ChIJnyJcL02_QzURiYGoG5Na-WA",
+   "country_code": "JP",
+   "overseas_place": {
+    "name": "오카자키 카페",
+    "local_name": "おかざきCAFE (구글 지도 카드 이름은 料亭岡崎)",
+    "address": "이데미쓰비주쓰칸역 도보 약 8분",
+    "note": "8번 칸. 글쓴이가 붙인 구글 지도 카드 이름이 料亭岡崎(가이세키 레스토랑, 4.1, 후기 9)다. 일본 정원이 있는 주택가 가게다."
+   }
+  }
+ ]
+}

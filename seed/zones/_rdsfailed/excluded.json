@@ -1215,12 +1215,48 @@
   "why": "소개한 장소가 없음(책 상품 소개이고 AI 프롬프트 활용법과 예약판매 안내뿐이라서 뽑지 않음(캡션 「현재 예약판매 중!」, slide_00~slide_10 은 프롬프트 글과 책 표지임))"
  },
  {
-  "shortcode": "DhRkCH6yruY",
+  "shortcode": "DhaCX1FNGS7",
   "status": "FAILED",
   "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 25867,
+  "rds_media_id": 25873,
   "group": "B_spring",
-  "round": "2026-12-27",
-  "why": "카카오에서 장소를 확정하지 못함: 기프트치킨(none)"
+  "round": "2026-12-28",
+  "why": "카카오에서 장소를 확정하지 못함: 오아스커피(none)"
+ },
+ {
+  "shortcode": "Dhb7gd-o0e6",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_EXTRACTED",
+  "rds_media_id": 25883,
+  "group": "B_spring",
+  "round": "2026-12-28",
+  "why": "소개한 장소가 없음(해외(일본 후쿠오카) 쇼핑 지도 카드 글이고 사진 카드가 백화점, 쇼핑몰과 입점 매장 183칸을 적었는데, 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 칸이 많아 노트북 회차에서 어디까지 붙일지 정한 뒤 찾는다)"
+ },
+ {
+  "shortcode": "De-ypmQzHRo",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_MATCHED",
+  "rds_media_id": 25895,
+  "group": "B_spring",
+  "round": "2026-12-28",
+  "why": "소개한 장소가 없음(해외(일본 후쿠오카 하카타) 맛집 골목 글이고 영상 간판에서 VIERRA Hakata terrace, yellow, 麺や 兼虎, APOC COFFEE 네 칸을 읽었는데, 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 노트북 회차에서 구글 지도로 찾는다)"
+ },
+ {
+  "shortcode": "DazwPv9t3HM",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_MATCHED",
+  "rds_media_id": 25897,
+  "group": "B_spring",
+  "round": "2026-12-28",
+  "why": "소개한 장소가 없음(해외(일본 후쿠오카 공항) 모츠나베 가게 글이고 영상 간판에서 元祖もつ鍋楽天地를 읽었는데, 터미널과 층이 화면에 없고 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 노트북 회차에서 구글 지도로 찾는다)"
+ },
+ {
+  "shortcode": "DhCRCE8xo0y",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_MATCHED",
+  "rds_media_id": 25903,
+  "group": "B_spring",
+  "round": "2026-12-28",
+  "why": "카카오에서 장소를 확정하지 못함: 훈스수제왕돈까스(none)"
  }
 ]

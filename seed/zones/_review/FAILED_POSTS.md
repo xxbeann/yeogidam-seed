@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (169개)
+# 운영 RDS 에 실패로 남은 게시물 (173개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -11,12 +11,12 @@
 | 장소가 없는 글(뉴스, 정보, 일상) | 58 |
 | 장소 이름을 적지 않음 | 51 |
 | 상품 소개 | 20 |
-| 카카오에 없음 | 11 |
+| 카카오에 없음 | 13 |
 | 폐업 | 11 |
 | 레시피와 집밥 | 6 |
-| 지점을 정할 수 없음 | 5 |
+| 해외 | 5 |
+| 지점을 정할 수 없음 | 4 |
 | 기간 한정 행사 | 4 |
-| 해외 | 2 |
 | 지워진 게시물 | 1 |
 
 카카오에 없음과 지점을 정할 수 없음은 카카오에 가게가 새로 올라오거나 지점 단서가 생기면 다시 볼 수 있다. 나머지는 게시물에 국내 장소가 없어서 서버가 실패로 둔 판단이 맞다.
@@ -25,7 +25,11 @@
 
 | media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |
 |---|---|---|---|---|---|
-| 25867 | [DhRkCH6yruY](https://www.instagram.com/p/DhRkCH6yruY/) | PLACE_NOT_MATCHED | 지점을 정할 수 없음 | 기프트치킨: 같은 이름 지점이 여럿이라 정할 수 없음 | _rdsfailed 12-27 |
+| 25903 | [DhCRCE8xo0y](https://www.instagram.com/p/DhCRCE8xo0y/) | PLACE_NOT_MATCHED | 카카오에 없음 | 훈스수제왕돈까스: 카카오에 없음 | _rdsfailed 12-28 |
+| 25897 | [DazwPv9t3HM](https://www.instagram.com/p/DazwPv9t3HM/) | PLACE_NOT_MATCHED | 해외 | 해외(일본 후쿠오카 공항) 모츠나베 가게 글이고 영상 간판에서 元祖もつ鍋楽天地를 읽었는데, 터미널과 층이 화면에 없고 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 노트북 회차에서 구글 지도로 찾는다 | _rdsfailed 12-28 |
+| 25895 | [De-ypmQzHRo](https://www.instagram.com/p/De-ypmQzHRo/) | PLACE_NOT_MATCHED | 해외 | 해외(일본 후쿠오카 하카타) 맛집 골목 글이고 영상 간판에서 VIERRA Hakata terrace, yellow, 麺や 兼虎, APOC COFFEE 네 칸을 읽었는데, 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 노트북 회차에서 구글 지도로 찾는다 | _rdsfailed 12-28 |
+| 25883 | [Dhb7gd-o0e6](https://www.instagram.com/p/Dhb7gd-o0e6/) | PLACE_NOT_EXTRACTED | 해외 | 해외(일본 후쿠오카) 쇼핑 지도 카드 글이고 사진 카드가 백화점, 쇼핑몰과 입점 매장 183칸을 적었는데, 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 칸이 많아 노트북 회차에서 어디까지 붙일지 정한 뒤 찾는다 | _rdsfailed 12-28 |
+| 25873 | [DhaCX1FNGS7](https://www.instagram.com/p/DhaCX1FNGS7/) | PLACE_NOT_MATCHED | 카카오에 없음 | 오아스커피: 카카오에 없음 | _rdsfailed 12-28 |
 | 19680 | [DhAINOjoG3U](https://www.instagram.com/p/DhAINOjoG3U/) | PLACE_NOT_EXTRACTED | 상품 소개 | 책 상품 소개이고 AI 프롬프트 활용법과 예약판매 안내뿐이라서 뽑지 않음(캡션 「현재 예약판매 중!」, slide_00~slide_10 은 프롬프트 글과 책 표지임) | _rdsfailed 12-25 |
 | 19635 | [DhAJ85Vsw4r](https://www.instagram.com/p/DhAJ85Vsw4r/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 서울 착한가격업소 1,328곳 지도 소개이고 지도를 DM 으로만 줘서 뽑지 않음(캡션 「댓글을 남겨주시면 DM으로 맛집 지도 링크를 보내드릴게요!」, 영상 속 가게 목록은 지도 앱 화면을 훑는 예시임) | _rdsfailed 12-24 |
 | 19605 | [DhMJG-ckz2n](https://www.instagram.com/p/DhMJG-ckz2n/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 일상을 그린 네 칸 만화이고 소개한 장소가 없어서 뽑지 않음(캡션 「도와주신 분들 그림으로 다 못그려서 아쉽네여」, 그림 2장에도 가게나 장소 이름이 없음) | _rdsfailed 12-22 |
@@ -197,7 +201,7 @@
 
 ## 새로 생긴 실패만 보기
 
-2026-12-26 16:32:01.985517 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
+2026-12-27 23:22:40.697617 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
 줄이 나오면 먼저 위 표에 있는 게시물인지 본다. 이미 본 실패 게시물을 다른 회원이 다시 공유한 경우에도 나오기 때문이다. 새 게시물을 보고 나면 `zones/_review/failed_posts_checked.json` 의 checked_until 을 결과에서 가장 늦은 공유 시각으로 바꾸고 문서를 다시 만든다.
 
 ```sql
@@ -207,7 +211,7 @@ FROM media m
 JOIN shared_media sm ON sm.media_id = m.id
 WHERE m.extraction_status = 'FAILED'
 GROUP BY m.id
-HAVING MAX(sm.created_at) > '2026-12-26 16:32:01.985517'
+HAVING MAX(sm.created_at) > '2026-12-27 23:22:40.697617'
 ORDER BY last_shared_at DESC;
 ```
 

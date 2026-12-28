@@ -131743,6 +131743,82 @@
      "price": null
     }
    ]
+  },
+  {
+   "kakao_place_id": "439475536",
+   "name": "기프트치킨 본점",
+   "address": "대구 수성구 중동 176-1",
+   "road_address": "대구 수성구 수성로 192",
+   "latitude": 35.84248509247715,
+   "longitude": 128.61265036021305,
+   "category_name": "음식점 > 양식 > 햄버거",
+   "phone": null,
+   "opening_hours": [
+    {
+     "dayOfWeek": "MONDAY",
+     "periods": [
+      {
+       "opensAt": "10:50",
+       "closesAt": "22:40"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "TUESDAY",
+     "periods": [
+      {
+       "opensAt": "10:50",
+       "closesAt": "22:40"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "WEDNESDAY",
+     "periods": [
+      {
+       "opensAt": "10:50",
+       "closesAt": "22:40"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "THURSDAY",
+     "periods": [
+      {
+       "opensAt": "10:50",
+       "closesAt": "21:30"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "FRIDAY",
+     "periods": [
+      {
+       "opensAt": "10:50",
+       "closesAt": "22:40"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SATURDAY",
+     "periods": [
+      {
+       "opensAt": "10:50",
+       "closesAt": "22:40"
+      }
+     ]
+    },
+    {
+     "dayOfWeek": "SUNDAY",
+     "periods": [
+      {
+       "opensAt": "10:50",
+       "closesAt": "22:40"
+      }
+     ]
+    }
+   ],
+   "menus": null
   }
  ],
  "reels": [
@@ -136415,6 +136491,26 @@
    "rds_media_id": 19698,
    "group": "B_spring",
    "round": "2026-12-26"
+  },
+  {
+   "shortcode": "DhRkCH6yruY",
+   "canonical_url": "https://www.instagram.com/p/DhRkCH6yruY/",
+   "author_username": null,
+   "description": null,
+   "thumbnail_file": null,
+   "kakao_place_ids": [
+    "439475536"
+   ],
+   "taken_at": null,
+   "media_type": null,
+   "app_failure_reason": "PLACE_NOT_MATCHED",
+   "unresolved_places": [],
+   "rds_media_id": 25867,
+   "group": "B_spring",
+   "round": "2026-12-28",
+   "answered": [
+    "Q0006 카카오 검색에 기프트치킨은 없습니다. 글의 주소(대구 수성구 수성로 192 2,3층)와 전화번호가 기프트버거 본점과 같은 것으로 보아 같은 가게 같지만, 카카오맵 메뉴는 버거뿐이라 주인이 바뀐 것인지 확인되지 않습니다. 연결할까요? 러키 이(가) 2026-12-28 디스코드에서 카카오맵 주소로 기프트치킨 본점 (대구 수성구 수성로 192) 을(를) 정했다."
+   ]
   }
  ]
 }

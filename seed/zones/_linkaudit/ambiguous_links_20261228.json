@@ -1,0 +1,10 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-28T09:26:34+09:00",
+ "scope": "사진과 영상까지 봐도 지점을 가를 수 없거나 게시물에서 칸을 찾지 못해 그대로 두는 연결",
+ "items": [
+  {"link_id": 67847, "media_id": 25875, "shortcode": "DWyNMo6k7rp", "place_id": 37723, "place_name": "동백카츠", "stage": "seed-data 확인", "verdict": "branch_unclear", "seen": "캡션 「동백카츠 동명점, 광주 동구 동계천로 147 1층, 062-226-7799」, f12.jpg 가게 앞 입간판 「동백카츠」, 자막 「동명동」", "reason": "게시물은 동백카츠 동명점(광주 동구 동계천로 147)인데 북구 용봉 매장(Google)이 붙어 있다. 동명점은 카카오 검색 API 에 없고 클라우드 회차는 카카오맵 화면을 열지 않아, 디스코드로 묻고 답이 올 때까지 연결을 그대로 둔다.", "kakao_alt": null},
+  {"link_id": 67873, "media_id": 25879, "shortcode": "DN7SmfeCJgl", "place_id": 37743, "place_name": "로맨틱팔레트 2호점", "stage": "seed-data 확인", "verdict": "branch_unclear", "seen": null, "reason": "사진 카드의 주소는 천안 서북구 선영5길 3 1층인데 붙은 로맨틱팔레트 2호점은 두정로 197 이다. 카카오 검색 API 에는 2호점만 있어 옮긴 것인지 다른 지점인지 확인되지 않는다. 디스코드로 묻고 답이 올 때까지 연결을 그대로 둔다."},
+  {"link_id": 67934, "media_id": 25894, "shortcode": "DhctfHTGILG", "place_id": 37772, "place_name": "라이옥 베트남 쌀국수 본점", "stage": "seed-data 확인", "verdict": "branch_unclear", "seen": "slide_18.jpg 「18. 라이옥, 베트남 쌀국수/돼지국밥 맛집」과 간판, 입간판 「라이옥 쌀국수&국밥」, 캡션 「대구 동구 동부로34길 18 1층」", "reason": "게시물의 라이옥은 대구 동구 동부로34길 18 매장인데 부산 남구 본점(Google)이 붙어 있다. 대구 매장은 카카오 검색 API 에 없고 클라우드 회차는 카카오맵 화면을 열지 않아, 디스코드로 묻고 답이 올 때까지 연결을 그대로 둔다."}
+ ]
+}

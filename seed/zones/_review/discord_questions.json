@@ -1,6 +1,6 @@
 {
  "version": 1,
- "last_message_id": "1586397023437983957",
+ "last_message_id": "1586607926297108725",
  "questions": [
   {
    "id": "Q0001",
@@ -790,7 +790,7 @@
   },
   {
    "id": "Q0006",
-   "status": "open",
+   "status": "taken",
    "round": "2026-12-27",
    "created_at": "2026-12-27T09:21:36+09:00",
    "kind": "failed",
@@ -920,13 +920,257 @@
     },
     {
      "action": "skip"
+    },
+    {
+     "action": "add",
+     "place": {
+      "kakao_place_id": "439475536",
+      "name": "기프트치킨 본점",
+      "address": "대구 수성구 중동 176-1",
+      "road_address": "대구 수성구 수성로 192",
+      "latitude": 35.84248509247715,
+      "longitude": 128.61265036021305,
+      "category_name": "음식점 > 양식 > 햄버거",
+      "phone": null
+     }
     }
    ],
    "message_id": "1586539538241683557",
    "old_message_ids": [],
-   "answer": null,
+   "answer": {
+    "number": 3,
+    "by": "러키",
+    "at": "2026-12-28T09:10:49+09:00",
+    "from_link": true
+   },
    "hints": [],
-   "sent_at": "2026-12-27T09:21:42+09:00"
+   "sent_at": "2026-12-27T09:21:42+09:00",
+   "taken_round": "2026-12-28"
+  },
+  {
+   "id": "Q0007",
+   "status": "new",
+   "round": "2026-12-28",
+   "created_at": "2026-12-28T09:27:54+09:00",
+   "kind": "failed",
+   "shortcode": "DhaCX1FNGS7",
+   "media_id": 25873,
+   "order": 1,
+   "title": "오아스커피",
+   "where": "캡션",
+   "reason": "글이 영광 백수해안도로에 새로 연 카페 오아스커피(영광군 백수읍 해안로 737) 한 곳을 소개했는데, 카카오 검색에는 이 가게가 없습니다. 카카오맵 화면에 있으면 가게 주소를 답장으로 붙여 주세요.",
+   "search": "오아스커피 영광 백수읍",
+   "options": [
+    {
+     "action": "skip"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0008",
+   "status": "new",
+   "round": "2026-12-28",
+   "created_at": "2026-12-28T09:27:54+09:00",
+   "kind": "failed",
+   "shortcode": "DhCRCE8xo0y",
+   "media_id": 25903,
+   "order": 1,
+   "title": "훈's 수제왕돈까스",
+   "where": "캡션",
+   "reason": "글이 동대구역 앞 훈's 수제왕돈까스(대구 동구 동부로34길 7) 한 곳을 소개했는데, 카카오 검색에는 이 가게가 없습니다. 카카오맵 화면에 있으면 가게 주소를 답장으로 붙여 주세요.",
+   "search": "훈's 수제왕돈까스 대구 동구",
+   "options": [
+    {
+     "action": "skip"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0009",
+   "status": "new",
+   "round": "2026-12-28",
+   "created_at": "2026-12-28T09:27:54+09:00",
+   "kind": "slot",
+   "shortcode": "DhctfHTGILG",
+   "media_id": 25894,
+   "order": 8,
+   "title": "훈's수제왕돈까스",
+   "where": "8번째 사진",
+   "reason": "동대구 밥집 목록의 8번 칸 훈's수제왕돈까스(대구 동구 동부로34길 7 1층)가 붙어 있지 않고, 카카오 검색에는 이 가게가 없습니다. 카카오맵 화면에 있으면 가게 주소를 답장으로 붙여 주세요.",
+   "search": "훈's 수제왕돈까스 대구 동구",
+   "slots": [
+    {
+     "position": 1,
+     "key": "KAKAO:619729990"
+    },
+    {
+     "position": 2,
+     "key": "KAKAO:980874686"
+    },
+    {
+     "position": 3,
+     "key": "KAKAO:1424387360"
+    },
+    {
+     "position": 4,
+     "key": "KAKAO:1591428794"
+    },
+    {
+     "position": 5,
+     "key": "KAKAO:276390240"
+    },
+    {
+     "position": 6,
+     "key": "KAKAO:1510105454"
+    },
+    {
+     "position": 7,
+     "key": "GOOGLE:ChIJ7eNKHgDhZTURQamZ-sftc1U"
+    },
+    {
+     "position": 9,
+     "key": "GOOGLE:ChIJfcS9FADhZTURCgCbV5jsldI"
+    },
+    {
+     "position": 10,
+     "key": "KAKAO:52864306"
+    },
+    {
+     "position": 11,
+     "key": "KAKAO:1352894449"
+    },
+    {
+     "position": 12,
+     "key": "KAKAO:1672433575"
+    },
+    {
+     "position": 13,
+     "key": "KAKAO:312769761"
+    },
+    {
+     "position": 14,
+     "key": "KAKAO:1500400140"
+    },
+    {
+     "position": 15,
+     "key": "KAKAO:1632021263"
+    },
+    {
+     "position": 16,
+     "key": "KAKAO:738010720"
+    },
+    {
+     "position": 17,
+     "key": "KAKAO:1114225251"
+    },
+    {
+     "position": 18,
+     "key": "GOOGLE:ChIJswV7MOXsaDURLFej8iDbBvA"
+    },
+    {
+     "position": 19,
+     "key": "KAKAO:1284617109"
+    }
+   ],
+   "options": [
+    {
+     "action": "skip"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0010",
+   "status": "new",
+   "round": "2026-12-28",
+   "created_at": "2026-12-28T09:27:54+09:00",
+   "kind": "link",
+   "shortcode": "DWyNMo6k7rp",
+   "media_id": 25875,
+   "wrong_place_id": 37723,
+   "title": "동백카츠 동명점",
+   "where": "캡션",
+   "current": "동백카츠 (광주 북구 용봉택지로 55, 용봉 매장)",
+   "reason": "글은 동백카츠 동명점(광주 동구 동계천로 147 1층)을 소개했는데 북구 용봉 매장이 붙어 있습니다. 동명점은 카카오 검색에 없습니다. 카카오맵 화면에 동명점이 있으면 가게 주소를 답장으로 붙여 주세요. 없으면 다른 지점인 지금 연결을 지울까요?",
+   "search": "동백카츠 동명점 광주 동구",
+   "options": [
+    {
+     "action": "remove"
+    },
+    {
+     "action": "keep"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0011",
+   "status": "new",
+   "round": "2026-12-28",
+   "created_at": "2026-12-28T09:27:54+09:00",
+   "kind": "link",
+   "shortcode": "DhctfHTGILG",
+   "media_id": 25894,
+   "wrong_place_id": 37772,
+   "title": "라이옥",
+   "where": "18번째 사진",
+   "current": "라이옥 베트남 쌀국수 본점 (부산 남구 용소로7번길 76)",
+   "reason": "글의 라이옥은 대구 동구 동부로34길 18 1층 매장인데 부산 본점이 붙어 있습니다. 대구 매장은 카카오 검색에 없습니다. 카카오맵 화면에 대구 매장이 있으면 가게 주소를 답장으로 붙여 주세요. 없으면 다른 도시 지점인 지금 연결을 지울까요?",
+   "search": "라이옥 대구 동구 동부로34길",
+   "options": [
+    {
+     "action": "remove"
+    },
+    {
+     "action": "keep"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0012",
+   "status": "new",
+   "round": "2026-12-28",
+   "created_at": "2026-12-28T09:27:54+09:00",
+   "kind": "link",
+   "shortcode": "DN7SmfeCJgl",
+   "media_id": 25879,
+   "wrong_place_id": 37743,
+   "title": "로맨틱팔레트",
+   "where": "사진 카드",
+   "current": "로맨틱팔레트 2호점 (충남 천안시 서북구 두정로 197)",
+   "reason": "사진 카드의 주소는 천안 서북구 선영5길 3 1층인데 붙은 곳은 두정로 197 의 2호점입니다. 카카오 검색에는 2호점만 있어 옮긴 것인지 다른 지점인지 확인되지 않습니다. 카카오맵 화면에 선영5길 매장이 있으면 가게 주소를 답장으로 붙여 주세요. 없으면 지금 연결을 그대로 둘까요?",
+   "search": "로맨틱팔레트 천안",
+   "recommend": 2,
+   "options": [
+    {
+     "action": "remove"
+    },
+    {
+     "action": "keep"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
   }
  ]
 }
