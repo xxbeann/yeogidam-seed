@@ -222,7 +222,7 @@ def main():
                                                       "scope": "디스코드에서 받은 답", "rules": [], "items": [], "adds": [], "lists": [], "overseas_only": []})
         merge_links(data, answers, current)
         writes.append((rnd.wrong_links, json.dumps(data, ensure_ascii=False, indent=1) + "\n"))
-    keys = {(m["shortcode"], l["placeId"]): l["key"] for m in current for l in m["links"]}
+    keys = {(m["shortcode"], l["placeId"]): l["key"] for m in current for l in (m["links"] or [])}
     for x in answers["items"]:
         x["wrong_key"] = keys[x["shortcode"], x["wrong_place_id"]]
     writes += merge_failed(answers["failed"], rnd, answers["adds"], answers["items"])
