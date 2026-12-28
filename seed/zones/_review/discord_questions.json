@@ -1,6 +1,6 @@
 {
  "version": 1,
- "last_message_id": "1586607926297108725",
+ "last_message_id": "1586985279586181242",
  "questions": [
   {
    "id": "Q0001",
@@ -951,7 +951,7 @@
   },
   {
    "id": "Q0007",
-   "status": "open",
+   "status": "answered",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "failed",
@@ -965,17 +965,42 @@
    "options": [
     {
      "action": "skip"
+    },
+    {
+     "action": "add",
+     "place": {
+      "kakao_place_id": "1755338031",
+      "name": "오아스커피",
+      "address": "전남광주통합특별시 영광군 백수읍 백암리 50-1",
+      "road_address": "전남광주통합특별시 영광군 백수읍 해안로 737",
+      "latitude": 35.33632177648353,
+      "longitude": 126.38430814352753,
+      "category_name": "음식점",
+      "phone": null
+     }
     }
    ],
    "message_id": "1586904155195441203",
    "old_message_ids": [],
-   "answer": null,
-   "hints": [],
+   "answer": {
+    "number": 2,
+    "by": "러키",
+    "at": "2026-12-28T15:01:56+09:00",
+    "from_link": true,
+    "read_by": "Claude"
+   },
+   "hints": [
+    {
+     "by": "러키",
+     "at": "2026-12-28T15:01:32+09:00",
+     "text": "7. https://map.kakao.com/place/1755338031,\n8. https://map.kakao.com/place/353803699,\n9. https://map.kakao.com/place/353803699\n10. 1 (폐점인듯)"
+    }
+   ],
    "sent_at": "2026-12-28T09:30:34+09:00"
   },
   {
    "id": "Q0008",
-   "status": "open",
+   "status": "answered",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "failed",
@@ -989,17 +1014,42 @@
    "options": [
     {
      "action": "skip"
+    },
+    {
+     "action": "add",
+     "place": {
+      "kakao_place_id": "353803699",
+      "name": "훈스수제왕돈까스",
+      "address": "대구 동구 신천동 393-1",
+      "road_address": "대구 동구 동부로34길 7",
+      "latitude": 35.87688197514666,
+      "longitude": 128.63091256626493,
+      "category_name": "음식점 > 한식",
+      "phone": null
+     }
     }
    ],
    "message_id": "1586904155195441203",
    "old_message_ids": [],
-   "answer": null,
-   "hints": [],
+   "answer": {
+    "number": 2,
+    "by": "러키",
+    "at": "2026-12-28T15:01:56+09:00",
+    "from_link": true,
+    "read_by": "Claude"
+   },
+   "hints": [
+    {
+     "by": "러키",
+     "at": "2026-12-28T15:01:32+09:00",
+     "text": "7. https://map.kakao.com/place/1755338031,\n8. https://map.kakao.com/place/353803699,\n9. https://map.kakao.com/place/353803699\n10. 1 (폐점인듯)"
+    }
+   ],
    "sent_at": "2026-12-28T09:30:34+09:00"
   },
   {
    "id": "Q0009",
-   "status": "open",
+   "status": "answered",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "slot",
@@ -1087,17 +1137,42 @@
    "options": [
     {
      "action": "skip"
+    },
+    {
+     "action": "add",
+     "place": {
+      "kakao_place_id": "353803699",
+      "name": "훈스수제왕돈까스",
+      "address": "대구 동구 신천동 393-1",
+      "road_address": "대구 동구 동부로34길 7",
+      "latitude": 35.87688197514666,
+      "longitude": 128.63091256626493,
+      "category_name": "음식점 > 한식",
+      "phone": null
+     }
     }
    ],
    "message_id": "1586904155195441203",
    "old_message_ids": [],
-   "answer": null,
-   "hints": [],
+   "answer": {
+    "number": 2,
+    "by": "러키",
+    "at": "2026-12-28T15:01:56+09:00",
+    "from_link": true,
+    "read_by": "Claude"
+   },
+   "hints": [
+    {
+     "by": "러키",
+     "at": "2026-12-28T15:01:32+09:00",
+     "text": "7. https://map.kakao.com/place/1755338031,\n8. https://map.kakao.com/place/353803699,\n9. https://map.kakao.com/place/353803699\n10. 1 (폐점인듯)"
+    }
+   ],
    "sent_at": "2026-12-28T09:30:34+09:00"
   },
   {
    "id": "Q0010",
-   "status": "open",
+   "status": "answered",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "link",
@@ -1119,13 +1194,24 @@
    ],
    "message_id": "1586904155195441203",
    "old_message_ids": [],
-   "answer": null,
-   "hints": [],
+   "answer": {
+    "number": 1,
+    "by": "러키",
+    "at": "2026-12-28T15:01:56+09:00",
+    "read_by": "Claude"
+   },
+   "hints": [
+    {
+     "by": "러키",
+     "at": "2026-12-28T15:01:32+09:00",
+     "text": "7. https://map.kakao.com/place/1755338031,\n8. https://map.kakao.com/place/353803699,\n9. https://map.kakao.com/place/353803699\n10. 1 (폐점인듯)"
+    }
+   ],
    "sent_at": "2026-12-28T09:30:34+09:00"
   },
   {
    "id": "Q0011",
-   "status": "open",
+   "status": "answered",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "link",
@@ -1143,17 +1229,42 @@
     },
     {
      "action": "keep"
+    },
+    {
+     "action": "replace",
+     "correct": {
+      "kakao_place_id": "1921037342",
+      "name": "라이옥 동대구역",
+      "address": "대구 동구 신천동 424-2",
+      "road_address": "대구 동구 동부로34길 18",
+      "latitude": 35.87618551916739,
+      "longitude": 128.6315006171992,
+      "category_name": "음식점 > 양식",
+      "phone": null
+     }
     }
    ],
    "message_id": "1586904156629901418",
    "old_message_ids": [],
-   "answer": null,
-   "hints": [],
+   "answer": {
+    "number": 3,
+    "by": "러키",
+    "at": "2026-12-28T15:01:56+09:00",
+    "from_link": true,
+    "read_by": "Claude"
+   },
+   "hints": [
+    {
+     "by": "러키",
+     "at": "2026-12-28T15:01:32+09:00",
+     "text": "11. https://map.kakao.com/place/1921037342\n12. 2"
+    }
+   ],
    "sent_at": "2026-12-28T09:30:34+09:00"
   },
   {
    "id": "Q0012",
-   "status": "open",
+   "status": "answered",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "link",
@@ -1176,8 +1287,19 @@
    ],
    "message_id": "1586904156629901418",
    "old_message_ids": [],
-   "answer": null,
-   "hints": [],
+   "answer": {
+    "number": 2,
+    "by": "러키",
+    "at": "2026-12-28T15:01:56+09:00",
+    "read_by": "Claude"
+   },
+   "hints": [
+    {
+     "by": "러키",
+     "at": "2026-12-28T15:01:32+09:00",
+     "text": "11. https://map.kakao.com/place/1921037342\n12. 2"
+    }
+   ],
    "sent_at": "2026-12-28T09:30:34+09:00"
   }
  ]
