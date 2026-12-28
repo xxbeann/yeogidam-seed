@@ -946,11 +946,12 @@
    "hints": [],
    "sent_at": "2026-12-27T09:21:42+09:00",
    "taken_round": "2026-12-28",
-   "done_at": "2026-12-28T09:29:48+09:00"
+   "done_at": "2026-12-28T09:29:48+09:00",
+   "told": true
   },
   {
    "id": "Q0007",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "failed",
@@ -966,14 +967,15 @@
      "action": "skip"
     }
    ],
-   "message_id": null,
+   "message_id": "1586904155195441203",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-28T09:30:34+09:00"
   },
   {
    "id": "Q0008",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "failed",
@@ -989,14 +991,15 @@
      "action": "skip"
     }
    ],
-   "message_id": null,
+   "message_id": "1586904155195441203",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-28T09:30:34+09:00"
   },
   {
    "id": "Q0009",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "slot",
@@ -1086,14 +1089,15 @@
      "action": "skip"
     }
    ],
-   "message_id": null,
+   "message_id": "1586904155195441203",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-28T09:30:34+09:00"
   },
   {
    "id": "Q0010",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "link",
@@ -1113,14 +1117,15 @@
      "action": "keep"
     }
    ],
-   "message_id": null,
+   "message_id": "1586904155195441203",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-28T09:30:34+09:00"
   },
   {
    "id": "Q0011",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "link",
@@ -1140,14 +1145,15 @@
      "action": "keep"
     }
    ],
-   "message_id": null,
+   "message_id": "1586904156629901418",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-28T09:30:34+09:00"
   },
   {
    "id": "Q0012",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "link",
@@ -1168,10 +1174,11 @@
      "action": "keep"
     }
    ],
-   "message_id": null,
+   "message_id": "1586904156629901418",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-28T09:30:34+09:00"
   }
  ]
 }
