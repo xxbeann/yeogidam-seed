@@ -26,7 +26,11 @@
 7. `check.txt` 의 영향 조회를 `phase4-apply.md` 처럼 seed 결과와 맞춘다. 어긋난 것이 있거나, 회원 보관에서 빠지는 수(`savedPlacesRemoved`)나 실패로 바뀌는 게시물(`postsToFailed`)이 seed 결과로 설명되지 않으면 넣지 않는다.
 8. 넣기 회차면 `python3 batch/cloud_run.py apply --round <회차>`. 멈추면 아래 「넣다가 멈췄을 때」를 따른다. 같은 원인으로 두 번 멈추면 더 돌리지 않는다.
 9. 답을 꺼낸 회차면 먼저 `python3 batch/ask_discord.py done --round <회차>` 를 돌린다. 이어서 `phase5-records.md` 대로 `make_records.py --write-state`(잠금도 풀린다), seed 와 README 기록, 커밋(`BATCHES.md`, 루트 `README.md`, `round_state.json`, `discord_questions.json`, `ask_user.tsv` 포함), push. 서버 정리 명령은 필요 없다. 노션은 고치지 않는다.
-10. 새 질문이 있으면 `python3 batch/ask_discord.py send` 를 한 번 돌리고, 바뀐 `discord_questions.json` 과 `ask_user.tsv` 를 커밋해 push 한다. push 하지 않으면 다음 회차가 질문을 잃는다.
+10. 결과를 디스코드에 알리고, 새 질문이 있으면 이어서 묻는다. 순서를 지킨다(결과 글은 뒤에 질문이 있으면 알림 없이 올라간다).
+    - `python3 batch/report_discord.py --round <회차> --draft` 로 초안을 만든다. 글 이름(`titles`)을 채우고, 이유(`reasons`)와 넣지 못한 것(`left`)을 쉬운 한국어 존댓말로 짧게 고친다. 이유는 「무엇이 잘못 붙어 있었고, 무엇을 보고 고쳤는지」를 적는다. 새로 실패한 글과 노트북 회차로 넘긴 것도 `left` 에 적는다. 디스코드로 물을 것은 「아래에서 여쭤볼게요」처럼 적는다.
+    - `--dry-run` 으로 읽어 본 뒤, 옵션 없이 돌려 올린다. 고친 것도 답도 없으면 올리지 않는다.
+    - 새 질문이 있으면 `python3 batch/ask_discord.py send` 를 한 번 돌린다.
+    - 바뀐 `discord_questions.json` 과 `ask_user.tsv` 를 커밋해 push 한다. push 하지 않으면 다음 회차가 질문을 잃는다.
 
 ## 넣다가 멈췄을 때
 
@@ -60,7 +64,7 @@
 
 ## 회차를 닫는 법
 
-- 넣을 것이 없으면 `exceptions.md` 의 「넣을 것이 없을 때」대로 기록하고 잠금을 푼 뒤, 커밋해 main 에 push 한다. **push 까지 해야 끝난다.** 깃허브에 잠금이 남으면 다음 날 회차가 시작하지 않는다. 새 질문이 있으면 순서 10번도 한다.
+- 넣을 것이 없으면 `exceptions.md` 의 「넣을 것이 없을 때」대로 기록하고 잠금을 푼 뒤, 커밋해 main 에 push 한다. **push 까지 해야 끝난다.** 깃허브에 잠금이 남으면 다음 날 회차가 시작하지 않는다. 그 뒤 순서 10번도 한다(「그대로 둠」으로 답한 것이 있으면 결과로 알린다).
 - `apply` 를 부르기 전에 멈췄으면 `ask_discord.py release`(답을 꺼냈을 때), `round_lock.py clear --round <회차>` 뒤 push 한다. seed 결과를 이미 push 했으면 잠금을 풀지 말고 사람에게 넘긴다. seed 와 운영이 어긋난 채 다음 회차가 시작되기 때문이다.
 - `apply` 를 부른 뒤 멈췄으면 잠금을 풀지 않는다. 어디까지 들어갔는지 결과에 적고 사람을 기다린다.
 - 잠금을 남긴 채 끝낼 때는 `ask_discord.py stuck` 으로 사람에게 알린다. 갑자기 끊겨 알리지 못했으면 다음 날 회차가 준비 2번에서 알린다.

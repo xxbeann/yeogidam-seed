@@ -16,6 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import apply_answers as aa  # noqa: E402
 import ask_discord as ad  # noqa: E402
 import make_relink  # noqa: E402
+import report_discord as rd  # noqa: E402
 import roundlib as rl  # noqa: E402
 
 LUCKY, KONG, STRANGER, BOT = "101", "102", "999", "1"
@@ -348,8 +349,57 @@ class Case(unittest.TestCase):
         self.assertEqual(count, len(self.server.messages))
         ad.add(queue, [slot()], "2026-12-26")
         ad.send(queue, self.api)
-        self.assertIn("지난 답은 모두 처리했습니다: Q0001", self.last())
-        self.assertEqual([], ad.finished_ids(ad.load()))
+        self.assertNotIn("지난 답", self.last())   # 반영한 결과는 report_discord.py 가 알린다
+
+    def test_report(self):
+        """Claude 가 고친 것, 디스코드 답으로 고친 것, 답했지만 그대로 둔 것이 결과 글에 모두 나오고 한 번만 올라간다."""
+        self.rnd.wrong_links = os.path.join(self.tmp.name, "wrong.json")
+        self.rnd.place_info = os.path.join(self.tmp.name, "info.json")
+        rl.dump_private_json(self.rnd.place_info, {"places": [{"menus": [1]}, {"opening_hours": [1], "menus": None}, {"opening_hours": None, "menus": None}]})
+        zone = os.path.join(self.tmp.name, "zones", "_rdsfailed", "seed_data.json")
+        rl.dump_private_json(zone, {"places": [OTHER], "google_places": [SLOT], "reels": [
+            {"shortcode": "failed1", "round": self.rnd.name, "kakao_place_ids": ["1261979382"], "google_place_ids": ["gid"], "place_order": ["GOOGLE:gid", "KAKAO:1261979382"]},
+            {"shortcode": "older", "round": "2026-12-01", "kakao_place_ids": ["9"]}]})
+        q = self.ask(link(), link(wrong_place_id=2, title="둘째"))["questions"]
+        self.say(LUCKY, "1, 4", q[0]["message_id"])
+        queue = self.read()
+        ad.take(queue, self.rnd)
+        ad.done(queue, self.rnd)
+        rl.dump_private_json(self.rnd.wrong_links, {"items": [
+            {"shortcode": "DhNbZ0WGQFG", "wrong_place_name": "대박횟집", "correct": PLACE, "reason": "긴 이유", "question_id": "Q0001"},
+            {"shortcode": "auto1", "wrong_place_name": "엉뚱한 곳", "correct": None, "reason": "다른 도시다."}],
+            "adds": [{"shortcode": "auto1", "name_in_post": "모름", "place": None, "reason": "지점을 모른다."}]})
+        with mock.patch.object(rl, "SEED", self.tmp.name):
+            rows, n_info, blank = rd.collect(self.rnd, queue)
+        words = rd.draft(rows, blank)
+        self.assertEqual((["모름: 지점을 모른다."], 2, 2), (blank, n_info, len(words["reasons"])))
+        with self.assertRaises(SystemExit):   # 글 이름을 채우지 않음
+            rd.polish(rows, words)
+        words["titles"] = {k: "부산 글" for k in words["titles"]}
+        texts = rd.compose(self.rnd, rd.polish(rows, words), n_info, words)
+        text = "\n".join(texts)
+        for part in ("글 3개를 고쳤어요. 장소 2곳", "🔄 바꿈: 대박횟집 → [대박횟집 남포점](<https://place.map.kakao.com/1356727008>)", "러키 님이 디스코드에서 정해 주셨어요. (Q0001)",
+                     "⏸️ 그대로 둠: 둘째", "➖ 뺌: 엉뚱한 곳\n이유: 다른 도시다.", "(장소를 못 찾아 실패했던 글)\n➕ 붙임: [Au Bon Vieux Temps]", "- 모름: 지점을 모른다."):
+            self.assertIn(part, text)
+        self.assertNotIn("긴 이유", text)
+        with self.assertRaises(SystemExit):   # 빠뜨린 이유
+            rd.polish(rows, {**words, "reasons": {}})
+        for state in ({"lastRound": "2026-12-24"}, {"lastRound": self.rnd.name, "inProgress": {"round": self.rnd.name}}):
+            with self.assertRaises(SystemExit):
+                rd.closed(self.rnd, state)
+        rd.closed(self.rnd, {"lastRound": self.rnd.name, "inProgress": None})
+        rd.post(queue, self.api, self.rnd, texts)
+        self.assertIsNone(self.server.messages[-1]["body"].get("flags"))
+        self.assertEqual([self.rnd.name], ad.load()["reported"])
+        ad.add(queue, [slot()], "2026-12-26")   # 질문을 이어서 올릴 회차는 결과를 조용히 올린다
+        rd.post(queue, self.api, self.rnd, texts)
+        self.assertEqual(4096, self.server.messages[-1]["body"]["flags"])
+
+    def test_report_is_split(self):
+        rows = [{"key": str(n), "shortcode": f"code{n // 40}", "action": "add", "text": f"가게{n} " + "가" * 60, "reason": f"이유{n}", "answered": False, "failed": False} for n in range(80)]
+        texts = rd.compose(self.rnd, rows, 0, {"titles": {"code0": "가", "code1": "나"}, "left": []})
+        self.assertTrue(len(texts) > 2 and all(len(t) <= 2000 for t in texts))
+        self.assertTrue(all(f"가게{n} " in "\n".join(texts) for n in range(80)))
 
     def fake_kakao(self):
         def detail(pid):

@@ -39,7 +39,8 @@ link 는 이미 붙은 연결, slot 은 성공 게시물의 빠진 칸, failed �
 failed 는 붙일 수 있는 칸이 하나도 없을 때만 쓴다. slots 는 그 게시물에 이미 붙었거나 이번 회차에 붙일 장소의 칸 번호다.
 
 알림은 꼭 필요한 것만 보낸다(2026-12-24 사용자 요청)
-  - 알림이 가는 글은 새 질문을 모은 글과, 회차가 멈춰 사람이 봐야 할 때 올리는 stuck 글뿐이다. 새 질문이 없는 회차는 아무것도 올리지 않고, 답이 없다고 다시 재촉하지 않는다.
+  - 알림이 가는 글은 배치 작업 결과(report_discord.py, 2026-12-28 사용자 요청), 새 질문을 모은 글, 회차가 멈춰 사람이 봐야 할 때 올리는 stuck 글뿐이다.
+    결과와 질문을 함께 올리는 회차는 질문 글만 알림을 울린다. 고친 것도 새 질문도 없는 회차는 아무것도 올리지 않고, 답이 없다고 다시 재촉하지 않는다.
   - 답을 받았거나 반영했다는 답글은 달지 않는다. 답을 다시 적어야 할 때만 알림 없는 답글을 단다.
 
 답 규칙
@@ -278,7 +279,7 @@ def check_question(q):
     found = FORBIDDEN.search(json.dumps(q, ensure_ascii=False))
     if found:
         raise SystemExit(f"{where}: 올리면 안 되는 값이 있습니다({found.group(0)}).")
-    if len(compose([{**q, "id": "Q0000"}])) > LIMIT - 150:   # 150 은 「지난 답」 줄 자리다
+    if len(compose([{**q, "id": "Q0000"}])) > LIMIT:
         raise SystemExit(f"{where}: 디스코드 글이 2,000자를 넘습니다. reason 을 줄여 주세요.")
 
 
@@ -300,11 +301,9 @@ def block(q):
     return "\n".join(lines)
 
 
-def compose(questions, finished=()):
-    """질문 여럿을 글 하나로 만든다. finished 는 지난번 뒤로 끝난 질문 번호로, 따로 알리지 않고 여기 한 줄로만 적는다."""
+def compose(questions):
+    """질문 여럿을 글 하나로 만든다. 지난 답을 어떻게 반영했는지는 report_discord.py 가 알린다."""
     head = "**여기담 장소 확인**"
-    if finished:
-        head += f"\n지난 답은 모두 처리했습니다: {', '.join(finished[:10])}" + (f" 외 {len(finished) - 10}건" if len(finished) > 10 else "")
     if len(questions) == 1:
         tail = "이 글에 **답장**으로 번호만 적어 주세요. 맞는 것이 없으면 가게 이름이나 지점을 적어 주세요."
     else:
@@ -313,11 +312,11 @@ def compose(questions, finished=()):
     return "\n\n".join([head] + [block(q) for q in questions] + [tail])
 
 
-def pages(questions, finished=()):
+def pages(questions):
     """한 글(2,000자)에 들어가는 만큼 묶는다."""
     out = []
     for q in questions:
-        if out and len(compose(out[-1] + [q], finished)) <= LIMIT:
+        if out and len(compose(out[-1] + [q])) <= LIMIT:
             out[-1].append(q)
         else:
             out.append([q])
@@ -413,21 +412,14 @@ def unread(rnd):
             for m in failed if problems.get(m["shortcode"], {}).get("kind") in why]
 
 
-def finished_ids(queue):
-    return [q["id"] for q in queue["questions"] if q["status"] == "done" and not q.get("told")]
-
-
 def send(queue, api):
     """새 질문을 글 하나로 모아 올린다. 새 질문이 없으면 아무것도 올리지 않는다. 길어서 나뉘면 두 번째 글부터는 알림 없이 올린다."""
-    finished, sent = finished_ids(queue), 0
-    for n, page in enumerate(pages([q for q in queue["questions"] if q["status"] == "new"], finished)):
+    sent = 0
+    for n, page in enumerate(pages([q for q in queue["questions"] if q["status"] == "new"])):
         key = ",".join(f"{q['id']}-{len(q['old_message_ids'])}" for q in page)
-        message = api.post(compose(page, () if n else finished), nonce=hashlib.sha256(key.encode()).hexdigest()[:24], silent=n > 0)
+        message = api.post(compose(page), nonce=hashlib.sha256(key.encode()).hexdigest()[:24], silent=n > 0)
         for q in page:
             q.update(status="open", message_id=message["id"], sent_at=now())
-        for q in queue["questions"]:
-            if q["id"] in finished:
-                q["told"] = True
         # 첫 질문부터 읽기 시작한다. 그 앞의 채널 글은 보지 않는다.
         queue["last_message_id"] = queue["last_message_id"] or message["id"]
         save(queue)
@@ -705,7 +697,7 @@ def taken_in(queue, rnd):
 
 
 def done(queue, rnd):
-    """디스코드에는 올리지 않는다. 다음 질문을 올릴 때 그 글 머리에 한 줄로 적는다."""
+    """디스코드에는 올리지 않는다. 회차를 닫은 뒤 report_discord.py 가 결과로 알린다."""
     questions = taken_in(queue, rnd)
     for q in questions:
         q.update(status="done", done_at=now())
@@ -845,9 +837,8 @@ def main():
             reask(queue, args.id, read_questions(args.file))
             print(f"{args.id} 의 후보를 바꿨습니다. send 로 다시 올립니다.")
         elif args.action == "send" and args.dry_run:
-            finished = finished_ids(queue)
-            for n, page in enumerate(pages([q for q in queue["questions"] if q["status"] == "new"], finished)):
-                print(compose(page, () if n else finished), end="\n\n==========\n\n")
+            for page in pages([q for q in queue["questions"] if q["status"] == "new"]):
+                print(compose(page), end="\n\n==========\n\n")
         else:
             token, channel, people = settings()
             api = Discord(token, channel)
