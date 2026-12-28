@@ -17,7 +17,7 @@
 
 ## 순서
 
-1. 넣기 회차면 `cd data-migration && python3 batch/ask_discord.py read`, `take --round <회차>` 로 온 답을 꺼낸다.
+1. 넣기 회차면 `cd data-migration && python3 batch/ask_discord.py read` 로 답을 읽는다. 「읽고 정할 것」으로 나온 글은 직접 읽고 `answer` 로 적은 뒤(`phase2b-link-audit.md` 「글로 온 답」) `take --round <회차>` 로 꺼낸다.
 2. `python3 batch/make_read.py --round <회차>`, `python3 batch/cloud_run.py read --round <회차>`, `python3 batch/build_exports.py --round <회차>`. 추출 중인 공유나 놓친 실패 게시물이 있다고 나오면 `phase1-read.md` 「추출 중인 공유」대로 다시 읽는다. 새로 볼 것도 답도 없으면 `rds_round.py failed` 로 기준 시각만 옮기고 「회차를 닫는 법」의 「넣을 것이 없으면」으로 간다.
 3. seed 단계(`phase2-seed.md`). 다른 점은 아래 표와 같다.
 4. 답을 꺼냈으면 `python3 batch/apply_answers.py --round <회차>`.

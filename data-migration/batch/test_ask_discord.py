@@ -419,13 +419,43 @@ class Case(unittest.TestCase):
             self.assertEqual(want, [x["place"]["kakao_place_id"] for x in out["failed"]], texts)
 
     def test_numbers_in_order(self):
-        """질문 수만큼 번호만 적은 답은 글의 순서대로 받고, 수가 다르거나 번호가 아닌 것이 섞이면 받지 않는다."""
+        """질문 수만큼 번호만 적은 답은 글의 순서대로 받고, 수가 다르면 받지 않는다."""
         q = self.ask(slot(), slot(order=4), link())["questions"]
-        for text in ("1,2", "1,1,1,1", "1, 1, 대박횟집"):
+        for text in ("1,2", "1,1,1,1"):
             self.say(LUCKY, text, q[0]["message_id"])
             self.assertEqual({"open"}, {x["status"] for x in self.read()["questions"]}, text)
         self.say(LUCKY, "1, 2,3", q[0]["message_id"])
         self.assertEqual([1, 2, 3], [x["answer"]["number"] for x in self.read()["questions"]])
+
+    def test_free_text_is_read_by_claude(self):
+        """꼴을 맞추지 않은 답(2026-12-28 실제 답)은 돌려보내지 않고 적어 두며, Claude 가 글에 있는 것만 답으로 적는다."""
+        self.fake_kakao()
+        base = {"kind": "failed", "shortcode": "DhaCX1FNGS7", "media_id": 7, "order": 1, "title": "오아스커피", "reason": "검색 API 에 없다.", "search": "오아스커피",
+                "options": [{"action": "skip"}]}
+        q = self.ask(base, link(), slot())["questions"]
+        count = len(self.server.messages)
+        self.say(LUCKY, "7. https://map.kakao.com/place/5,\n8. 3 (폐점인듯)", q[0]["message_id"])
+        queue = self.read()
+        self.assertEqual(count + 1, len(self.server.messages))   # 답글 없음
+        self.assertEqual([{"reask"}, 3], [{x["status"] for x in queue["questions"]}, len(ad.to_read(queue))])
+        for qid, text in (("Q0001", "https://map.kakao.com/place/6"), ("Q0001", "가게5"), ("Q0002", "9"), ("Q0009", "1")):   # 글에 없는 가게, 없는 번호
+            with self.assertRaises(SystemExit):
+                ad.answer_text(queue, qid, text)
+        ad.answer_text(queue, "Q0001", "https://map.kakao.com/place/5")
+        with mock.patch.object(sys, "argv", ["ask_discord.py", "answer", "--id", "Q0002", "--text", "3"]):   # 명령으로도 된다
+            ad.main()
+        queue = ad.load()
+        ad.answer_text(queue, "Q0003", "아직")
+        queue = ad.load()
+        self.assertEqual(["answered", "answered", "open"], [x["status"] for x in queue["questions"]])
+        self.assertEqual(("러키", 3, "Claude"), tuple(queue["questions"][1]["answer"][k] for k in ("by", "number", "read_by")))
+        self.say(LUCKY, "Q2 고마워", q[0]["message_id"])   # 답한 뒤의 잡담은 앞의 답을 지우지 않는다
+        queue = self.read()
+        self.assertEqual(("reask", 3), (queue["questions"][1]["status"], queue["questions"][1]["answer"]["number"]))
+        ad.answer_text(queue, "Q0002", "아직")
+        self.assertEqual("answered", queue["questions"][1]["status"])
+        self.say(KONG, "나는 둘 다 1번 같은데", q[0]["message_id"])   # 다른 사람이 먼저 답한 질문은 바뀌지 않는다
+        self.assertEqual(["answered", "answered", "reask"], [x["status"] for x in self.read()["questions"]])
 
     def test_person_row_gets_answer(self):
         """사람이 먼저 적어 둔 줄에도 디스코드 답이 적힌다."""

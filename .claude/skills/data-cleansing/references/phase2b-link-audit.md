@@ -20,7 +20,10 @@
      1. 1단계 읽기 전에 `ask_discord.py read`, `ask_discord.py take --round <회차>`. 그 뒤 `make_read.py` 가 답한 게시물의 지금 연결도 함께 읽는다. 새 실패나 검사 대상이 없어도 답이 있으면 회차를 돈다.
      2. seed 단계(`final.py`, `rds_round.py build`, `failed`) 뒤 `python3 batch/apply_answers.py --round <회차>`. 답을 `wrong_links_<날짜>.json` 과 `seed_data.json` 에 합친다. 물은 뒤 운영이 바뀌었으면 쓰지 않고 멈추니 `ask_discord.py drop` 으로 빼고 다시 묻는다.
      3. 3, 4단계는 평소와 같다. 넣은 뒤 확인까지 맞으면 `ask_discord.py done`, 넣지 못했으면 `release` 를 돌린다. `done` 은 넣기 파일에 없는 답이 있으면 멈춘다(`final.py` 를 `apply_answers.py` 뒤에 다시 돌리면 합친 답이 사라진다). 이번 회차의 새 질문은 그 뒤에 `send` 한 번으로 모아 올린다.
-     - 번호가 아닌 글로 받은 답은 장소를 찾는 단서로만 쓰고 `reask` 로 다시 묻는다.
+     - **글로 온 답**: 사람은 꼴을 맞추지 않고 편하게 답한다(2026-12-28 사용자 요청). `read` 가 「읽고 정할 것」으로 보여 준 글은 회차를 도는 Claude 가 읽고, `take` 전에 질문마다 아래처럼 적는다. 예를 들어 「11. 주소, 12. 2」의 11 은 Q0011 이고 「1 (폐점인듯)」은 1번이다.
+       - 뜻이 하나로 분명하면 `ask_discord.py answer --id Q0010 --text 1`(고른 번호나 그 글에 있는 카카오맵 주소).
+       - 그 글이 다룬 질문이 아니면 `--text 아직`.
+       - 뜻이 갈리거나 주소 없이 새 가게 이름만 있으면 적지 않는다. 그 이름으로 후보를 찾아 `reask` 로 다시 묻는다.
    - Opus 가 `not_shown`(게시물 어디에도 없음)으로 적은 연결은 `final.py` 가 빼지 않고 ambiguous 로만 넘기므로, 뺄 연결이면 `decisions.json` 에서 `verdict: "wrong"`, `correct: null` 로 바꾼다(`decisions.md` 「게시물 어디에도 없는 장소는 뺀다」, 2026-11-30-2 소롱코지제주).
    - 본 세션이 바꾼 판단과 작업자 결정은 `decisions.json` 에 적는다. 꼴은 `{"rows": {"<link_id>": 덮어쓸 판단}, "adds": {"<shortcode>|<order>": 덮어쓸 칸 또는 null(지움)}, "place_override": {"<카카오 ID>": {"opening_hours", "menus", "evidence"}}, "lists": {"<shortcode>": 칸 목록}, "list_totals": {...}, "prev_audit_items": [...]}` 이다. 판단 하나는 `{"verdict": "same"|"wrong", "correct": 장소 또는 null, "correct_google": ..., "already_linked": ..., "reason": "...", "stage": "seed-data 확인"}` 꼴이다.
    - 해외 장소가 틀렸으면 구글 지도에서 옳은 가게를 찾아 `correct_google` 로 적는다(`decisions.md` 「해외 장소」).

@@ -37,7 +37,7 @@ seed 의 `usershare_*.py` 는 zone 전체를 다시 만드는 스크립트라, �
 
 - 받기 스크립트는 403 이나 429 가 이어지면 멈춘다. 노트북 회차는 시간을 두고 찍힌 `--only` 줄로 이어 받는다. 사람이 이어 받을 수 없는 클라우드 회차는 `USERSHARE_RETRY_WAIT=240 bash $W/rdsfailed/fetch.sh` 로 돌려, 4분 쉬고 안 된 것만 두 번까지 다시 받는다. 끝까지 안 된 것은 `$Z/data/posts/fetch_problems.json` 에 남는다(`hidden`, `blocked`, `partial`, `no_video`).
 - 로그인한 크롬이 없는 회차(클라우드)는 `cd data-migration && python3 batch/ask_discord.py unread --round <회차>` 로 `hidden` 과 `blocked` 게시물의 가게 이름을 묻는 질문을 만든다. 게시물은 실패로 둔다.
-- 답으로 가게 이름이 오면(`ask_discord.py list` 의 「다시 물을 것」) 그 이름과 지역으로 6, 7번처럼 후보를 찾고, 가게마다 `failed` 질문 하나씩(`order` 는 적힌 순서)을 만들어 `ask_discord.py reask --id Q0001 --file 질문.json` 으로 번호를 다시 묻는다. 이름만 보고 바로 넣지 않는다.
+- 답으로 가게 이름이 오면(`ask_discord.py list` 의 「읽고 정할 것」) 그 이름과 지역으로 6, 7번처럼 후보를 찾고, 가게마다 `failed` 질문 하나씩(`order` 는 적힌 순서)을 만들어 `ask_discord.py reask --id Q0001 --file 질문.json` 으로 번호를 다시 묻는다. 이름만 보고 바로 넣지 않는다.
 
 ## 애매한 칸을 디스코드에 물을 때
 
