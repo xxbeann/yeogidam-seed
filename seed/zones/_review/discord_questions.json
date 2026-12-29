@@ -1316,7 +1316,7 @@
   },
   {
    "id": "Q0013",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-29",
    "created_at": "2026-12-29T09:40:30+09:00",
    "kind": "link",
@@ -1336,14 +1336,15 @@
      "action": "keep"
     }
    ],
-   "message_id": null,
+   "message_id": "1587270123859878089",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-29T09:44:47+09:00"
   },
   {
    "id": "Q0014",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-29",
    "created_at": "2026-12-29T09:40:30+09:00",
    "kind": "link",
@@ -1364,14 +1365,15 @@
      "action": "keep"
     }
    ],
-   "message_id": null,
+   "message_id": "1587270123859878089",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-29T09:44:47+09:00"
   },
   {
    "id": "Q0015",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-29",
    "created_at": "2026-12-29T09:40:30+09:00",
    "kind": "link",
@@ -1404,14 +1406,15 @@
      "action": "keep"
     }
    ],
-   "message_id": null,
+   "message_id": "1587270123859878089",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-29T09:44:47+09:00"
   },
   {
    "id": "Q0016",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-29",
    "created_at": "2026-12-29T09:40:30+09:00",
    "kind": "slot",
@@ -1517,14 +1520,15 @@
      "action": "skip"
     }
    ],
-   "message_id": null,
+   "message_id": "1587270123859878089",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-29T09:44:47+09:00"
   },
   {
    "id": "Q0017",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-29",
    "created_at": "2026-12-29T09:40:30+09:00",
    "kind": "slot",
@@ -1682,14 +1686,15 @@
      "action": "skip"
     }
    ],
-   "message_id": null,
+   "message_id": "1587270125332070440",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-29T09:44:48+09:00"
   },
   {
    "id": "Q0018",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-29",
    "created_at": "2026-12-29T09:40:30+09:00",
    "kind": "failed",
@@ -1718,10 +1723,14 @@
      "action": "skip"
     }
    ],
-   "message_id": null,
+   "message_id": "1587270125332070440",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-29T09:44:48+09:00"
   }
+ ],
+ "reported": [
+  "2026-12-29"
  ]
 }
