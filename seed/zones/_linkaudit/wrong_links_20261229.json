@@ -1,0 +1,3429 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-29T09:39:01+09:00",
+ "scope": "운영 EXTRACTED 성공 게시물 37개에 앱이 붙인 장소 연결 243건 감사(2026-12-29 00:10:40 UTC 조회, media_places.id 67946~68220 가운데 data-migration 이 넣지 않은 연결)에서 바꾸거나 뺄 연결과 목록 글에서 빠진 장소",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "클라우드 회차라 카카오맵 화면과 구글 지도를 열지 않았다. 카카오 검색 API 에 없는 가게(서면 성공국밥, 전포 네오, 양정 수구레상회, 멘쇼쿠 신세계백화점 대구점)와 이름만 바꾼 가게인지 확인되지 않는 연결(명품돼지국밥 칸의 옛순가 손 돼지국밥)은 디스코드로 묻고 답이 올 때까지 연결과 칸을 그대로 둔다.",
+  "옳은 장소가 해외인 연결(삿포로 라멘 글의 토리큐와 다이마루 백화점 삿포로)은 overseas_only 로만 넘기고, 해외 글의 빠진 칸(하카타 잇코샤 총본점)은 found_shop 만 적었다. 노트북 회차에서 구글 지도로 찾는다.",
+  "한 칸이 두 지점을 함께 적은 「양정 전포 갱상도식」은 이미 붙은 전포직영점에 양정본점을 더했다(2026-11-11 기준).",
+  "칸이 「망원」뿐인 강화통통생고기는 본점과 성산점을 가를 단서가 없어 앱이 붙인 성산점을 그대로 둔다(지점 단서 없음, 같은 도시 매장)."
+ ],
+ "items": [
+  {
+   "link_id": 67994,
+   "wrong_place_id": 19807,
+   "shortcode": "DewOzCah1Nz",
+   "media_id": 25910,
+   "wrong_place_name": "심신",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "442991872",
+    "name": "스시심신",
+    "address": "대구 동구 신천동 426-1",
+    "road_address": "대구 동구 동부로32길 3",
+    "latitude": 35.876662824124494,
+    "longitude": 128.63059361967925,
+    "category": "음식점 > 일식 > 초밥,롤",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "모듬스시(10p)",
+      "price": 18000
+     },
+     {
+      "name": "크림새우(5P)",
+      "price": 8000
+     },
+     {
+      "name": "특선(12p)",
+      "price": 26000
+     },
+     {
+      "name": "반반초밥(광어,연어)(10p)",
+      "price": 18000
+     },
+     {
+      "name": "시마아지초밥(10p)",
+      "price": 30000
+     },
+     {
+      "name": "대방어초밥(10p)(계절메뉴)",
+      "price": 32000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/442991872",
+     "menus": "https://place.map.kakao.com/442991872"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션이 「동대구역 근처 스시심신」이라고 적었고 카카오맵에 동구 신천동 동부로32길 3 의 스시심신(442991872, 영업 중, 초밥)이 있다. 붙은 심신은 중구 교동1길의 횟집으로 다른 가게다. 검색 API 에는 나오지 않고 카카오맵 상세로 확인했으며, 20261123 과 20261217 감사도 같은 판단이다."
+  },
+  {
+   "link_id": 68034,
+   "wrong_place_id": 37815,
+   "shortcode": "DhcAhwdOqwr",
+   "media_id": 25919,
+   "wrong_place_name": "오키초밥",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1849076588",
+    "name": "스시오오키",
+    "address": "부산 부산진구 전포동 677-3",
+    "road_address": "부산 부산진구 서전로38번길 43-8",
+    "latitude": 35.15568980497758,
+    "longitude": 129.06427408123054,
+    "category": "음식점 > 일식 > 초밥,롤",
+    "telephone": "010-8344-0541",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:20"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:20"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:20"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:20"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:20"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "14:20"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "오오키초밥 (10p)",
+      "price": 16500
+     },
+     {
+      "name": "속이 꽉 찬 후토마끼 (5p)",
+      "price": 12000
+     },
+     {
+      "name": "생연어초밥 (10p)",
+      "price": 18000
+     },
+     {
+      "name": "숙성활어초밥(10p)",
+      "price": 18000
+     },
+     {
+      "name": "반반초밥 (10p)",
+      "price": 18000
+     },
+     {
+      "name": "연어사시미",
+      "price": 25000
+     },
+     {
+      "name": "모듬사시미",
+      "price": 27000
+     },
+     {
+      "name": "우동",
+      "price": 5500
+     },
+     {
+      "name": "냉모밀(계절메뉴)",
+      "price": 5500
+     },
+     {
+      "name": "새우튀김(2p)",
+      "price": 3000
+     },
+     {
+      "name": "고로케(2p)",
+      "price": 3000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1849076588",
+     "menus": "https://place.map.kakao.com/1849076588"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "자막은 전포 스시오오키인데 서울 성수동 오키초밥이 붙었다. 카카오의 스시오오키는 전포동 677-3 한 곳이고 메뉴에 후토마끼가 있다."
+  },
+  {
+   "link_id": 68058,
+   "wrong_place_id": 5715,
+   "shortcode": "DhbsTVpiDuh",
+   "media_id": 25922,
+   "wrong_place_name": "사이쿄우",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1672433575",
+    "name": "샤이라멘",
+    "address": "대구 동구 신천동 387-3",
+    "road_address": "대구 동구 동부로32길 2",
+    "latitude": 35.87687200827945,
+    "longitude": 128.63071748883365,
+    "category": "음식점 > 일식 > 일본식라면",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "19:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "돈코츠 라멘",
+      "price": 9000
+     },
+     {
+      "name": "돈코츠소유 라멘",
+      "price": 9000
+     },
+     {
+      "name": "돈코츠시오 라멘(기본 or 칼칼한 맛)",
+      "price": 9000
+     },
+     {
+      "name": "돈코츠미소 라멘",
+      "price": 9000
+     },
+     {
+      "name": "카라미소 라멘(*견과류 알러지 주의)",
+      "price": 9000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1672433575",
+     "menus": "https://place.map.kakao.com/1672433575"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸은 대구 동구의 샤이라멘인데 부산 부산진구의 사이쿄우가 붙었다. 카카오 샤이라멘(1672433575)의 도로명이 칸 주소와 같고 영업 중이다."
+  },
+  {
+   "link_id": 68072,
+   "wrong_place_id": 37839,
+   "shortcode": "DhbsTVpiDuh",
+   "media_id": 25922,
+   "wrong_place_name": "까치솥뚜껑닭도리 영대점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "960074702",
+    "name": "까치솥뚜껑닭도리 남산역점",
+    "address": "대구 남구 대명동 2130-22",
+    "road_address": "대구 남구 명덕로 112",
+    "latitude": 35.85631866400919,
+    "longitude": 128.58235207614845,
+    "category": "음식점 > 한식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/960074702",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸 주소는 남구 명덕로 112 인데 중앙대로 138 의 영대점이 붙었다. 카카오맵의 까치솥뚜껑닭도리 남산역점(960074702, 영업 중)이 칸 주소와 같다. 검색 API 에는 나오지 않고, 같은 계정의 남산역점 글을 넣은 reco-1224 시드의 번호를 카카오맵 상세로 확인했다."
+  },
+  {
+   "link_id": 68079,
+   "wrong_place_id": 37845,
+   "shortcode": "DhbsTVpiDuh",
+   "media_id": 25922,
+   "wrong_place_name": "고맙소육천돼지찌개",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "2116229222",
+    "name": "고맙소육천돼지찌개 서부시장점",
+    "address": "대구 서구 비산동 434-561",
+    "road_address": "대구 서구 달서로 148-1",
+    "latitude": 35.8754178443505,
+    "longitude": 128.571416069848,
+    "category": "음식점 > 한식 > 찌개,전골",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "23:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "돼지찌개",
+      "price": 6900
+     },
+     {
+      "name": "한우막구이 (100g)",
+      "price": 10000
+     },
+     {
+      "name": "한우A++ 업진안살 (100g)",
+      "price": 13900
+     },
+     {
+      "name": "소꼬리구이 (100g)",
+      "price": 8900
+     },
+     {
+      "name": "국내산 양념소갈비살 (100g)",
+      "price": 6900
+     },
+     {
+      "name": "국내산 소갈비살 (100g)",
+      "price": 6900
+     },
+     {
+      "name": "차돌박이 (100g)",
+      "price": 6900
+     },
+     {
+      "name": "국내산 자작 소갈비 (500g)",
+      "price": 35000
+     },
+     {
+      "name": "국내산 매콤 소갈비살 (500g)",
+      "price": 38000
+     },
+     {
+      "name": "소꼬리+소뼈+갈비살 매콤찜 (750g)",
+      "price": 45000
+     },
+     {
+      "name": "소고기 스지찌개",
+      "price": 8900
+     },
+     {
+      "name": "선동 꽃삼겹살(급냉) (130g)",
+      "price": 6900
+     },
+     {
+      "name": "한돈 국내산 생삼겹살 (130g)",
+      "price": 6900
+     },
+     {
+      "name": "한돈 국내산 생목살 (130g)",
+      "price": 6900
+     },
+     {
+      "name": "한돈 국내산 생목덜미살 (130g)",
+      "price": 6900
+     },
+     {
+      "name": "한돈 국내산 생뽈항정살 (130g)",
+      "price": 6900
+     },
+     {
+      "name": "냉면",
+      "price": 6000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2116229222",
+     "menus": "https://place.map.kakao.com/2116229222"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸 주소는 달서로 148-1 인데 달서로28길 6-6 의 매장이 붙었다. 카카오의 서부시장점(2116229222, 영업 중)이 칸 주소와 같다."
+  },
+  {
+   "link_id": 68095,
+   "wrong_place_id": 17547,
+   "shortcode": "Dhd-IRoGV-u",
+   "media_id": 25925,
+   "wrong_place_name": "중앙식당",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "9465794",
+    "name": "중앙반점",
+    "address": "충남 금산군 금산읍 중도리 504-5",
+    "road_address": "충남 금산군 금산읍 금산천1길 81",
+    "latitude": 36.10142774931908,
+    "longitude": 127.49013070309014,
+    "category": "음식점 > 중식 > 중국요리",
+    "telephone": "041-754-2310",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/9465794",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션은 「금산 중앙식당」이지만 사진 카드는 금산 중앙반점이고, 차림표 전화 끝 2310 이 카카오 중앙반점(041-754-2310, 금산읍)과 같다. 붙은 곳은 옥천의 한식집이다."
+  },
+  {
+   "link_id": 68176,
+   "wrong_place_id": 37897,
+   "shortcode": "DhgAkZdKOfH",
+   "media_id": 25946,
+   "wrong_place_name": "수영팔팔돼지국밥 부산본점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "9164170",
+    "name": "수영돼지국밥",
+    "address": "부산 수영구 광안동 117-17",
+    "road_address": "부산 수영구 무학로 6",
+    "latitude": 35.1617436115687,
+    "longitude": 129.114426680968,
+    "category": "음식점 > 한식 > 국밥",
+    "telephone": "051-758-5046",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "15:50"
+       },
+       {
+        "opensAt": "16:50",
+        "closesAt": "22:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "15:50"
+       },
+       {
+        "opensAt": "16:50",
+        "closesAt": "22:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "15:50"
+       },
+       {
+        "opensAt": "16:50",
+        "closesAt": "22:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "15:50"
+       },
+       {
+        "opensAt": "16:50",
+        "closesAt": "22:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "15:50"
+       },
+       {
+        "opensAt": "16:50",
+        "closesAt": "22:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "15:50"
+       },
+       {
+        "opensAt": "16:50",
+        "closesAt": "22:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "15:50"
+       },
+       {
+        "opensAt": "16:50",
+        "closesAt": "22:40"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "수육백반",
+      "price": 14000
+     },
+     {
+      "name": "돼지국밥",
+      "price": 11000
+     },
+     {
+      "name": "내장국밥",
+      "price": 11000
+     },
+     {
+      "name": "섞어국밥",
+      "price": 11000
+     },
+     {
+      "name": "순대국밥",
+      "price": 11000
+     },
+     {
+      "name": "모듬국밥",
+      "price": 11000
+     },
+     {
+      "name": "수육(대)",
+      "price": 40000
+     },
+     {
+      "name": "수육(중)",
+      "price": 35000
+     },
+     {
+      "name": "모듬수육(대)",
+      "price": 41000
+     },
+     {
+      "name": "모듬수육(중)",
+      "price": 36000
+     },
+     {
+      "name": "수제순대(대)",
+      "price": 15000
+     },
+     {
+      "name": "수제순대(소)",
+      "price": 10000
+     },
+     {
+      "name": "맛보기수육",
+      "price": 16000
+     },
+     {
+      "name": "국밥 (특)",
+      "price": 13000
+     },
+     {
+      "name": "아기국밥",
+      "price": 5000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/9164170",
+     "menus": "https://place.map.kakao.com/9164170"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "이름이 똑같은 수영구 수영돼지국밥이 카카오에 따로 있고 돼지국밥 값도 11,000원으로 같다(수영팔팔돼지국밥은 10,000원). 카카오 주소는 수영동 옆 광안동 117-17 이다. 웹 검색 요약에서도 부산돼지국밥대전 20곳에 수영돼지국밥(수영역 근처)이 있다."
+  },
+  {
+   "link_id": 68183,
+   "wrong_place_id": 37899,
+   "shortcode": "DhgAkZdKOfH",
+   "media_id": 25946,
+   "wrong_place_name": "소문난밥상",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "10550261",
+    "name": "소문난돼지국밥",
+    "address": "부산 중구 부평동2가 65-5",
+    "road_address": "부산 중구 부평1길 27",
+    "latitude": 35.1007191864147,
+    "longitude": 129.02568781467,
+    "category": "음식점 > 한식 > 국밥",
+    "telephone": "051-254-5184",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "돼지국밥",
+      "price": 10000
+     },
+     {
+      "name": "섞어국밥",
+      "price": 10000
+     },
+     {
+      "name": "수육백반",
+      "price": 13000
+     },
+     {
+      "name": "순대국밥",
+      "price": 10000
+     },
+     {
+      "name": "맛보기순대 (소)",
+      "price": 12000
+     },
+     {
+      "name": "맛보기순대 (대)",
+      "price": 20000
+     },
+     {
+      "name": "수육 (소)",
+      "price": 25000
+     },
+     {
+      "name": "수육 (대)",
+      "price": 30000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/10550261",
+     "menus": "https://place.map.kakao.com/10550261"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "부산 돼지국밥 표의 칸인데 인천 부평동의 소문난밥상이 붙었다. 부산 중구 부평동2가에 소문난돼지국밥이 있고, 웹 검색 요약의 부산돼지국밥대전 명단도 소문난돼지국밥 부평점이다."
+  },
+  {
+   "link_id": 68190,
+   "wrong_place_id": 37904,
+   "shortcode": "DhPJc-Cg73f",
+   "media_id": 25947,
+   "wrong_place_name": "마부자생삼겹살 합정점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "143245596",
+    "name": "마부자생삼겹살김치찌개",
+    "address": "서울 강서구 마곡동 760",
+    "road_address": "서울 강서구 마곡중앙5로 6",
+    "latitude": 37.567288676626944,
+    "longitude": 126.82641785781315,
+    "category": "음식점 > 한식 > 육류,고기 > 삼겹살",
+    "telephone": "02-3665-0788",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "생삼겹살",
+      "price": 17000
+     },
+     {
+      "name": "목살",
+      "price": 17000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/143245596",
+     "menus": "https://place.map.kakao.com/143245596"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸의 동네는 마곡나루인데 마포구 합정점이 붙었다. 카카오의 마부자생삼겹살김치찌개(143245596, 영업 중)가 마곡나루역 보타닉푸르지오시티 1층에 있고, 강서구에서 나온 마부자는 이곳 하나다."
+  },
+  {
+   "link_id": 67847,
+   "question_id": "Q0010",
+   "shortcode": "DWyNMo6k7rp",
+   "media_id": 25875,
+   "wrong_place_id": 37723,
+   "wrong_place_name": "동백카츠 동명점",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "글은 동백카츠 동명점(광주 동구 동계천로 147 1층)을 소개했는데 북구 용봉 매장이 붙어 있습니다. 동명점은 카카오 검색에 없습니다. 카카오맵 화면에 동명점이 있으면 가게 주소를 답장으로 붙여 주세요. 없으면 다른 지점인 지금 연결을 지울까요? 러키 이(가) 2026-12-28 디스코드에서 1번 연결 빼기 을(를) 정했다.",
+   "map_provider": "GOOGLE"
+  },
+  {
+   "link_id": 67934,
+   "question_id": "Q0011",
+   "shortcode": "DhctfHTGILG",
+   "media_id": 25894,
+   "wrong_place_id": 37772,
+   "wrong_place_name": "라이옥",
+   "correct": {
+    "kakao_place_id": "1921037342",
+    "name": "라이옥 동대구역",
+    "address": "대구 동구 신천동 424-2",
+    "road_address": "대구 동구 동부로34길 18",
+    "latitude": 35.87618551916739,
+    "longitude": 128.6315006171992,
+    "category_name": "음식점 > 양식",
+    "phone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1921037342",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "글의 라이옥은 대구 동구 동부로34길 18 1층 매장인데 부산 본점이 붙어 있습니다. 대구 매장은 카카오 검색에 없습니다. 카카오맵 화면에 대구 매장이 있으면 가게 주소를 답장으로 붙여 주세요. 없으면 다른 도시 지점인 지금 연결을 지울까요? 러키 이(가) 2026-12-28 디스코드에서 카카오맵 주소로 라이옥 동대구역 (대구 동구 동부로34길 18) 을(를) 정했다.",
+   "map_provider": "GOOGLE"
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DhcAhwdOqwr",
+   "media_id": 25919,
+   "order": 8,
+   "name_in_post": "전포 테우치멘이토",
+   "place": {
+    "kakao_place_id": "478225884",
+    "name": "테우치멘 이토",
+    "address": "부산 부산진구 전포동 358-10",
+    "road_address": "부산 부산진구 동성로 30",
+    "latitude": 35.1529846158288,
+    "longitude": 129.068493722877,
+    "category": "음식점 > 일식 > 일본식라면",
+    "telephone": "051-931-8399",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:40"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "08:00",
+        "closesAt": "18:40"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "세아부라소바",
+      "price": 12000
+     },
+     {
+      "name": "다시소바",
+      "price": 11000
+     },
+     {
+      "name": "츄카소바",
+      "price": 11000
+     },
+     {
+      "name": "아부라소바",
+      "price": 12000
+     },
+     {
+      "name": "스테미나멘",
+      "price": 13000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/478225884",
+     "menus": "https://place.map.kakao.com/478225884"
+    }
+   },
+   "seen": "f22.jpg, f23.jpg 자막 「전포 테우치멘이토」",
+   "reason": "다른 칸과 같은 꼴로 소개한 라멘집이고, 카카오에 전포동 테우치멘 이토 한 곳이 있다."
+  },
+  {
+   "shortcode": "DhcAhwdOqwr",
+   "media_id": 25919,
+   "order": 15,
+   "name_in_post": "전포 야키토리세이고",
+   "place": {
+    "kakao_place_id": "641023716",
+    "name": "야키토리세이고",
+    "address": "부산 부산진구 전포동 677-10",
+    "road_address": "부산 부산진구 전포대로209번길 18-1",
+    "latitude": 35.1555905329811,
+    "longitude": 129.064282545287,
+    "category": "음식점 > 술집 > 일본식주점",
+    "telephone": "070-4335-8575",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "01:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "18:00",
+        "closesAt": "02:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "모둠 6꼬치",
+      "price": 21000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/641023716",
+     "menus": "https://place.map.kakao.com/641023716"
+    }
+   },
+   "seen": "f33.jpg, f34.jpg 자막 「전포 야키토리세이고」",
+   "reason": "다른 칸과 같은 꼴로 소개했고, 카카오에 전포동 야키토리세이고 한 곳이 있다."
+  },
+  {
+   "shortcode": "DhcAhwdOqwr",
+   "media_id": 25919,
+   "order": 19,
+   "name_in_post": "양정 전포 갱상도식",
+   "place": {
+    "kakao_place_id": "1019786892",
+    "name": "갱상도식 양정본점",
+    "address": "부산 부산진구 양정동 331-15",
+    "road_address": "부산 부산진구 연수로11번길 1",
+    "latitude": 35.1736724604178,
+    "longitude": 129.072556189031,
+    "category": "음식점 > 한식 > 육류,고기",
+    "telephone": "051-868-2564",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "촌돼지찌개(1인)(2인이상)",
+      "price": 10000
+     },
+     {
+      "name": "돼지불백(2인)",
+      "price": 25000
+     },
+     {
+      "name": "돼지불백(3인)",
+      "price": 35000
+     },
+     {
+      "name": "돼지불백(4인)",
+      "price": 45000
+     },
+     {
+      "name": "돼지두루치기(2인)",
+      "price": 25000
+     },
+     {
+      "name": "돼지두루치기(3인)",
+      "price": 35000
+     },
+     {
+      "name": "돼지두루치기(4인)",
+      "price": 45000
+     },
+     {
+      "name": "짬뽕(돼지+오징어)(2인)",
+      "price": 25000
+     },
+     {
+      "name": "짬뽕(돼지+오징어)(3인)",
+      "price": 35000
+     },
+     {
+      "name": "짬뽕(돼지+오징어)(4인)",
+      "price": 45000
+     },
+     {
+      "name": "오징어볶음(2인)",
+      "price": 25000
+     },
+     {
+      "name": "오징어볶음(3인)",
+      "price": 35000
+     },
+     {
+      "name": "오징어볶음(4인)",
+      "price": 45000
+     },
+     {
+      "name": "양념게장",
+      "price": 10000
+     },
+     {
+      "name": "오징어볶음",
+      "price": 13000
+     },
+     {
+      "name": "청국장",
+      "price": 6000
+     },
+     {
+      "name": "된장찌개",
+      "price": 5000
+     },
+     {
+      "name": "계란찜",
+      "price": 5000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1019786892",
+     "menus": "https://place.map.kakao.com/1019786892"
+    }
+   },
+   "seen": "f39.jpg 자막 「양정 전포 갱상도식」",
+   "reason": "한 칸이 양정과 전포 두 지점을 함께 적었고 카카오에도 두 곳뿐이다. 전포직영점은 이미 붙어 있어 양정본점을 더한다(한 칸이 두 가게를 가리키면 모두 붙이는 기준)."
+  },
+  {
+   "shortcode": "DhcAhwdOqwr",
+   "media_id": 25919,
+   "order": 22,
+   "name_in_post": "양정 수구레상회",
+   "place": null,
+   "seen": "f43.jpg 자막 「양정 수구레상회, 수구레 순대 볶음, 허파전골」",
+   "reason": "자막 「양정 수구레상회」로 다른 칸과 같은 꼴로 소개했지만 카카오 검색 API 에 없다. 클라우드 회차라 디스코드로 묻고 답이 올 때까지 비운다."
+  },
+  {
+   "shortcode": "DhbsTVpiDuh",
+   "media_id": 25922,
+   "order": 2,
+   "name_in_post": "멘쇼쿠",
+   "place": null,
+   "seen": "slide_01.jpg 의 「멘쇼쿠, 대구 동구 동부로 149 지하1층」",
+   "reason": "사진 칸 「멘쇼쿠, 대구 동구 동부로 149 지하1층」(신세계백화점 대구점)으로 소개했지만 카카오 검색 API 에는 서울, 수원, 하남 매장만 있다. 클라우드 회차라 디스코드로 묻고 답이 올 때까지 비운다."
+  },
+  {
+   "shortcode": "DhbsTVpiDuh",
+   "media_id": 25922,
+   "order": 11,
+   "name_in_post": "멘야쿠",
+   "place": {
+    "kakao_place_id": "894560443",
+    "name": "멘야큐",
+    "address": "대구 중구 동성로3가 53-6",
+    "road_address": "대구 중구 중앙대로 379-4",
+    "latitude": 35.867010043085834,
+    "longitude": 128.59324486775668,
+    "category": "음식점 > 일식 > 일본식라면",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "토리청탕 - 시오",
+      "price": 9000
+     },
+     {
+      "name": "토리백탕 - 시오",
+      "price": 9500
+     },
+     {
+      "name": "토리청탕 - 쇼유",
+      "price": 9500
+     },
+     {
+      "name": "토리청탕 - 블랙",
+      "price": 9500
+     },
+     {
+      "name": "카라백탕 - 카라(매운맛)",
+      "price": 9500
+     },
+     {
+      "name": "토리탄멘(백탕) - 시오",
+      "price": 10000
+     },
+     {
+      "name": "토리탄멘(청탕) - 쇼유",
+      "price": 10000
+     },
+     {
+      "name": "토리탄멘(청탕) - 블랙",
+      "price": 10000
+     },
+     {
+      "name": "아부라소바 (비빔라멘)",
+      "price": 10000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/894560443",
+     "menus": "https://place.map.kakao.com/894560443"
+    }
+   },
+   "seen": "slide_03.jpg 의 「멘야쿠, 대구 중구 중앙대로 379-4」",
+   "reason": "라멘 칸으로 소개했다. 카카오의 멘야큐가 칸 주소와 같고 영업 중이며, 칸의 멘야쿠는 멘야큐를 잘못 적은 것이다(DhUL9VJGWeJ 의 멘야큐 칸과 주소가 같음)."
+  },
+  {
+   "shortcode": "DhfQ-OLD40U",
+   "media_id": 25928,
+   "order": 1,
+   "name_in_post": "하카타 잇코샤 博多一幸舎",
+   "place": null,
+   "seen": "캡션 ①과 slide_01.jpg 카드, 그릇의 금색 글자 「博多一幸舎 総本店」",
+   "reason": "첫째 칸으로 소개했다. 체인이지만 사진 속 그릇에 総本店 이라고 적혀 있어 총본점으로 본다.",
+   "google": null,
+   "found_shop": {
+    "name": "하카타 잇코샤 총본점",
+    "local_name": "博多一幸舎 総本店",
+    "address": "〒812-0011 福岡県福岡市博多区博多駅前3-23-12",
+    "note": "1번 칸. 그릇의 総本店 글자와 웹 검색의 주소로 확인. wrong_links_20261129.json 에 같은 가게의 Google 장소 ID 가 있다"
+   }
+  },
+  {
+   "shortcode": "DhfQ-OLD40U",
+   "media_id": 25928,
+   "order": 5,
+   "name_in_post": "멘야 카네토라 하카타점 麺や兼虎 博多店",
+   "place": null,
+   "seen": "캡션 ⑤와 slide_09.jpg 카드",
+   "reason": "소개한 칸이지만 하카타에 博多デイトス店(博多駅中央街 1-1)과 2026-09-18 에 연 博多駅前店 이 있다. 게시물은 博多店 이라고만 적었고 사진에 지점 글자가 없어 매장을 특정할 수 없다."
+  },
+  {
+   "shortcode": "DgpEljdEumt",
+   "media_id": 25929,
+   "order": 1,
+   "name_in_post": "하카타 잇소우 博多一双",
+   "place": null,
+   "seen": "slide_01.jpg, slide_02.jpg 「하카타 잇소우 博多一双」",
+   "reason": "하카타역 동쪽 본점, 기온점, 나카스점이 있는데 캡션과 사진에 매장을 가를 단서가 없다."
+  },
+  {
+   "shortcode": "DgpEljdEumt",
+   "media_id": 25929,
+   "order": 3,
+   "name_in_post": "부타소바 츠키야 豚そば 月や",
+   "place": null,
+   "seen": "slide_05.jpg, slide_06.jpg 「부타소바 츠키야 豚そば 月や」",
+   "reason": "웹에 다이묘점(大名2-2-44)과 나카스 본점이 나오는데 캡션과 사진에 매장을 가를 단서가 없다."
+  },
+  {
+   "shortcode": "Dhcvp-mOikC",
+   "media_id": 25937,
+   "order": 5,
+   "name_in_post": "하하사",
+   "place": {
+    "kakao_place_id": "2061119866",
+    "name": "하하사",
+    "address": "서울 마포구 서교동 461-9",
+    "road_address": "서울 마포구 동교로 131",
+    "latitude": 37.5552875235471,
+    "longitude": 126.91685285007,
+    "category": "음식점 > 카페",
+    "telephone": "0502-5553-9375",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "홈메이드 팬케이크",
+      "price": 7000
+     },
+     {
+      "name": "라임오렌지 에이드",
+      "price": 8000
+     },
+     {
+      "name": "아메리카노",
+      "price": 5000
+     },
+     {
+      "name": "레몬에이드",
+      "price": 7000
+     },
+     {
+      "name": "카페 라떼",
+      "price": 5500
+     },
+     {
+      "name": "바닐라 라떼",
+      "price": 6000
+     },
+     {
+      "name": "필터커피",
+      "price": 7000
+     },
+     {
+      "name": "레몬차",
+      "price": 7000
+     },
+     {
+      "name": "쁘띠 바게트",
+      "price": 3500
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2061119866",
+     "menus": "https://place.map.kakao.com/2061119866"
+    }
+   },
+   "seen": "f06.jpg 자막 「하하사」",
+   "reason": "캡션 목록에는 없지만 영상이 다른 카페와 같은 꼴로 소개했다. 카카오의 마포구 하하사는 한 곳이고, 창 넓은 위층 자리와 영상의 바게트 접시가 3층 주소, 메뉴 쁘띠 바게트와 맞는다."
+  },
+  {
+   "shortcode": "DhgAkZdKOfH",
+   "media_id": 25946,
+   "order": 15,
+   "name_in_post": "목촌(시청역)",
+   "place": {
+    "kakao_place_id": "392816700",
+    "name": "목촌돼지국밥 시청점",
+    "address": "부산 연제구 연산동 1320",
+    "road_address": "부산 연제구 중앙천로 73",
+    "latitude": 35.1806213357031,
+    "longitude": 129.080172217955,
+    "category": "음식점 > 한식 > 국밥",
+    "telephone": "051-865-2213",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "10:00",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "수육백반",
+      "price": 13000
+     },
+     {
+      "name": "돼지국밥",
+      "price": 9500
+     },
+     {
+      "name": "순대국밥",
+      "price": 10000
+     },
+     {
+      "name": "내장국밥",
+      "price": 10000
+     },
+     {
+      "name": "섞어국밥",
+      "price": 10000
+     },
+     {
+      "name": "모듬국밥",
+      "price": 10500
+     },
+     {
+      "name": "항정국밥",
+      "price": 13000
+     },
+     {
+      "name": "어린이국밥",
+      "price": 5000
+     },
+     {
+      "name": "모듬백반",
+      "price": 14000
+     },
+     {
+      "name": "오리정식",
+      "price": 13000
+     },
+     {
+      "name": "맛보기수육",
+      "price": 12000
+     },
+     {
+      "name": "맛보기순대",
+      "price": 12000
+     },
+     {
+      "name": "막국수 (물,비빔)",
+      "price": 8000
+     },
+     {
+      "name": "막국수세트 (물,비빔+수육)",
+      "price": 14000
+     },
+     {
+      "name": "모듬수육 (중)",
+      "price": 35000
+     },
+     {
+      "name": "오리수육 (중)",
+      "price": 35000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/392816700",
+     "menus": "https://place.map.kakao.com/392816700"
+    }
+   },
+   "seen": "캡션 「목촌(시청역)」, cover.jpg 의 B 등급 「목촌, 시청역」",
+   "reason": "목촌돼지국밥 지점이 여럿이지만 시청역 표기와 맞는 곳은 시청점(연산동 1320)이고, 웹 검색 요약의 부산돼지국밥대전 명단도 목촌돼지국밥 연산시청점이다."
+  },
+  {
+   "shortcode": "DhPJc-Cg73f",
+   "media_id": 25947,
+   "order": 16,
+   "name_in_post": "두툼",
+   "place": {
+    "kakao_place_id": "26939037",
+    "name": "두툼",
+    "address": "서울 중구 중림동 200",
+    "road_address": "서울 중구 중림로 10",
+    "latitude": 37.5583573345869,
+    "longitude": 126.966205121367,
+    "category": "음식점 > 한식 > 육류,고기",
+    "telephone": "02-392-8592",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "16:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "16:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "16:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "16:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "16:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "16:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:00",
+        "closesAt": "16:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "두툼삼겹살 (170g)",
+      "price": 18000
+     },
+     {
+      "name": "두툼목살 (170g)",
+      "price": 18000
+     },
+     {
+      "name": "껍데기항정살 (170g)",
+      "price": 18000
+     },
+     {
+      "name": "두툼껍데기 (170g)",
+      "price": 11000
+     },
+     {
+      "name": "한우차돌박이 (150g)",
+      "price": 27000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/26939037",
+     "menus": "https://place.map.kakao.com/26939037"
+    }
+   },
+   "seen": "f11.jpg 카드 「두툼, 충정로역 5번 출구에서 232m」와 끝 표",
+   "reason": "A+ 칸으로 소개했다. 카카오의 두툼(중림로 10)은 충정로역 5번 출구에서 직선 약 220m 이고, 충정로 근처에 같은 이름은 이곳 하나이며 영업 중이다."
+  },
+  {
+   "question_id": "Q0009",
+   "shortcode": "DhctfHTGILG",
+   "media_id": 25894,
+   "order": 8,
+   "name_in_post": "훈's수제왕돈까스",
+   "place": {
+    "kakao_place_id": "353803699",
+    "name": "훈스수제왕돈까스",
+    "address": "대구 동구 신천동 393-1",
+    "road_address": "대구 동구 동부로34길 7",
+    "latitude": 35.87688197514666,
+    "longitude": 128.63091256626493,
+    "category_name": "음식점 > 한식",
+    "phone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "제육덮밥",
+      "price": null
+     },
+     {
+      "name": "수제왕돈까스",
+      "price": null
+     },
+     {
+      "name": "돈까스",
+      "price": null
+     },
+     {
+      "name": "볶음우동",
+      "price": null
+     },
+     {
+      "name": "얼큰포차우동",
+      "price": null
+     },
+     {
+      "name": "우동",
+      "price": null
+     },
+     {
+      "name": "냉모밀",
+      "price": null
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/353803699",
+     "menus": "https://place.map.kakao.com/353803699"
+    }
+   },
+   "reason": "동대구 밥집 목록의 8번 칸 훈's수제왕돈까스(대구 동구 동부로34길 7 1층)가 붙어 있지 않고, 카카오 검색에는 이 가게가 없습니다. 카카오맵 화면에 있으면 가게 주소를 답장으로 붙여 주세요. 러키 이(가) 2026-12-28 디스코드에서 카카오맵 주소로 훈스수제왕돈까스 (대구 동구 동부로34길 7) 을(를) 정했다."
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DgpEljdEumt",
+   "media_id": 25929,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "하카타 잇소우",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "체인, 매장을 가를 단서 없음"
+    },
+    {
+     "position": 2,
+     "name": "간소라멘 나가하마케",
+     "link_id": 68119,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "부타소바 츠키야",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "체인, 매장을 가를 단서 없음"
+    },
+    {
+     "position": 4,
+     "name": "라멘 우나리 나카스점",
+     "link_id": 68120,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "하카타 다루마",
+     "link_id": 68121,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "문라이켄",
+     "link_id": 68122,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhPJc-Cg73f",
+   "media_id": 25947,
+   "list_total": 20,
+   "list": [
+    {
+     "position": 1,
+     "name": "봉고기",
+     "link_id": 68186,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "대삼식당",
+     "link_id": 68187,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "김진목삼",
+     "link_id": 68188,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "직화장인",
+     "link_id": 68189,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "마부자생삼겹살",
+     "link_id": 68190,
+     "add_kakao_id": null,
+     "note": "붙은 장소를 바꿈"
+    },
+    {
+     "position": 6,
+     "name": "탐라도야지",
+     "link_id": 68191,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "영등포꽃삼",
+     "link_id": 68192,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "시집그릴하우스",
+     "link_id": 68193,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "꿀삼겹",
+     "link_id": 68194,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "강화통통생고기",
+     "link_id": 68195,
+     "add_kakao_id": null,
+     "note": "지점 사용자 확인"
+    },
+    {
+     "position": 11,
+     "name": "산청숯불가든",
+     "link_id": 68196,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "땅코참숯구이",
+     "link_id": 68197,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "고도식",
+     "link_id": 68198,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "남영돈",
+     "link_id": 68199,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "숙성부심",
+     "link_id": 68200,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "두툼",
+     "link_id": null,
+     "add_kakao_id": "26939037",
+     "note": "빠진 칸, adds"
+    },
+    {
+     "position": 17,
+     "name": "육전식당",
+     "link_id": 68201,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "나리의 집",
+     "link_id": 68202,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "일미락",
+     "link_id": 68203,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "금돼지식당",
+     "link_id": 68204,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhbsTVpiDuh",
+   "media_id": 25922,
+   "list_total": 36,
+   "list": [
+    {
+     "position": 1,
+     "name": "도쿄슬럽클럽",
+     "link_id": 68050,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "멘쇼쿠",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "빠진 칸, 카카오 검색 API 에 대구 매장이 없어 화면 확인 필요"
+    },
+    {
+     "position": 3,
+     "name": "마코토",
+     "link_id": 68051,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "멘지",
+     "link_id": 68052,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "라멘세타가야",
+     "link_id": 68053,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "라멘도란스",
+     "link_id": 68054,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "라츠라멘",
+     "link_id": 68055,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "라멘다이스키보이즈",
+     "link_id": 68056,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "나의피는라멘으로되어있어",
+     "link_id": 68057,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "샤이라멘",
+     "link_id": 68058,
+     "add_kakao_id": null,
+     "note": "붙은 장소를 바꿈"
+    },
+    {
+     "position": 11,
+     "name": "멘야쿠",
+     "link_id": null,
+     "add_kakao_id": "894560443",
+     "note": "빠진 칸, adds"
+    },
+    {
+     "position": 12,
+     "name": "류센소",
+     "link_id": 68059,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "마선생얼큰국밥",
+     "link_id": 68060,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "김갑동맛국밥",
+     "link_id": 68061,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "산더미 미성돼지국밥",
+     "link_id": 68062,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "김천식당",
+     "link_id": 68063,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "화개장터가마솥국밥",
+     "link_id": 68064,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "신송자 신마산식당",
+     "link_id": 68065,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "엄박사한우가마솥국밥",
+     "link_id": 68066,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "명품돼지국밥",
+     "link_id": 68067,
+     "add_kakao_id": null,
+     "note": "붙은 장소가 틀림, 사용자 확인"
+    },
+    {
+     "position": 21,
+     "name": "미성꿀꿀이",
+     "link_id": 68068,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "웅진달서돼지국밥",
+     "link_id": 68069,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 23,
+     "name": "수리수리국밥",
+     "link_id": 68070,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "성주돼지국밥",
+     "link_id": 68071,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 25,
+     "name": "까치솥뚜껑닭도리",
+     "link_id": 68072,
+     "add_kakao_id": null,
+     "note": "붙은 장소를 바꿈"
+    },
+    {
+     "position": 26,
+     "name": "조선38면옥 조선38육개장",
+     "link_id": 68073,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 27,
+     "name": "닭동가리",
+     "link_id": 68074,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 28,
+     "name": "김씨네 솥뚜껑 닭볶음탕",
+     "link_id": 68075,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 29,
+     "name": "항아리 밥상",
+     "link_id": 68076,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 30,
+     "name": "초원 부대찌개",
+     "link_id": 68077,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 31,
+     "name": "태평관",
+     "link_id": 68078,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 32,
+     "name": "고맙소육천돼지찌개",
+     "link_id": 68079,
+     "add_kakao_id": null,
+     "note": "붙은 장소를 바꿈"
+    },
+    {
+     "position": 33,
+     "name": "굴다리식육식당",
+     "link_id": 68080,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 34,
+     "name": "박가네솥뚜껑매운탕",
+     "link_id": 68081,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 35,
+     "name": "간바지",
+     "link_id": 68082,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 36,
+     "name": "대신옥",
+     "link_id": 68083,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhcAhwdOqwr",
+   "media_id": 25919,
+   "list_total": 23,
+   "list": [
+    {
+     "position": 1,
+     "name": "서면 성공국밥",
+     "link_id": 68025,
+     "add_kakao_id": null,
+     "note": "다른 곳이 붙음, needs_screen"
+    },
+    {
+     "position": 2,
+     "name": "서면 용이네뒷고기",
+     "link_id": 68026,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "서면 후키친",
+     "link_id": 68027,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "서면 사이쿄우",
+     "link_id": 68028,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "서면 멘지",
+     "link_id": 68029,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "서면 간판없는집",
+     "link_id": 68030,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "서면 미미순두부",
+     "link_id": 68031,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "전포 테우치멘이토",
+     "link_id": null,
+     "add_kakao_id": "478225884",
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "전포 박서방네도야지",
+     "link_id": 68032,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "전포 규스지커리바",
+     "link_id": 68033,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "전포 스시오오키",
+     "link_id": 68034,
+     "add_kakao_id": null,
+     "note": "옳은 가게로 바꿈"
+    },
+    {
+     "position": 12,
+     "name": "전포 압로",
+     "link_id": 68035,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "전포 웨이다오",
+     "link_id": 68036,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "전포 네오",
+     "link_id": 68037,
+     "add_kakao_id": null,
+     "note": "다른 곳이 붙음, needs_screen"
+    },
+    {
+     "position": 15,
+     "name": "전포 야키토리세이고",
+     "link_id": null,
+     "add_kakao_id": "641023716",
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "전포 위즈윗",
+     "link_id": 68038,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "전포 순이네",
+     "link_id": 68039,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "당감동 이탈리아피자",
+     "link_id": 68040,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "양정 전포 갱상도식",
+     "link_id": null,
+     "add_kakao_id": "1019786892",
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "양정 전포 갱상도식",
+     "link_id": 68041,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "양정 쌍용이포차",
+     "link_id": 68042,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "양정 수구레상회",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "카카오 검색 API 에 없음, needs_screen"
+    },
+    {
+     "position": 23,
+     "name": "양정 가이단",
+     "link_id": 68043,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "Dhcvp-mOikC",
+   "media_id": 25937,
+   "list_total": 8,
+   "list": [
+    {
+     "position": 1,
+     "name": "카페, 세바",
+     "link_id": 68143,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "일기",
+     "link_id": 68144,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "환대커피워크",
+     "link_id": 68145,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "카페 물루",
+     "link_id": 68146,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "하하사",
+     "link_id": null,
+     "add_kakao_id": "2061119866",
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "카나모노룸",
+     "link_id": 68147,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "뱅연남",
+     "link_id": 68148,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "호핀치",
+     "link_id": 68149,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhfQ-OLD40U",
+   "media_id": 25928,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "하카타 잇코샤 博多一幸舎",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "빠진 칸, 해외 장소(found_shop)"
+    },
+    {
+     "position": 2,
+     "name": "멘도우 하나모코시 麺道はなもこし",
+     "link_id": 68115,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "후쿠짱 라멘 ふくちゃんラーメン",
+     "link_id": 68116,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "하카타 가와바타 도산코 博多川端どさんこ",
+     "link_id": 68117,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "멘야 카네토라 하카타점 麺や兼虎 博多店",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "빠진 칸, 하카타 매장이 둘이라 지점을 가를 수 없음"
+    },
+    {
+     "position": 6,
+     "name": "라멘 우치다야 博多駅前店",
+     "link_id": 68118,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhgAkZdKOfH",
+   "media_id": 25946,
+   "list_total": 20,
+   "list": [
+    {
+     "position": 1,
+     "name": "영진돼지국밥",
+     "link_id": 68167,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "수변최고돼지국밥",
+     "link_id": 68168,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "합천국밥집",
+     "link_id": 68169,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "쌍둥이돼지국밥",
+     "link_id": 68170,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "70년전통할매국밥",
+     "link_id": 68171,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "신창국밥",
+     "link_id": 68172,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "자매국밥",
+     "link_id": 68173,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "1953형제돼지국밥",
+     "link_id": 68174,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "화남정돼지국밥",
+     "link_id": 68175,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "수영돼지국밥",
+     "link_id": 68176,
+     "add_kakao_id": null,
+     "note": "옳은 가게로 바꿈"
+    },
+    {
+     "position": 11,
+     "name": "청화백",
+     "link_id": 68177,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "식복",
+     "link_id": 68178,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "이바구국밥",
+     "link_id": 68179,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "해운대할매집",
+     "link_id": 68180,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "목촌",
+     "link_id": null,
+     "add_kakao_id": "392816700",
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "두번째늘해랑",
+     "link_id": 68181,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "서진섭",
+     "link_id": 68182,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "소문난",
+     "link_id": 68183,
+     "add_kakao_id": null,
+     "note": "옳은 가게로 바꿈"
+    },
+    {
+     "position": 19,
+     "name": "우리돼지국밥",
+     "link_id": 68184,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "오남매",
+     "link_id": 68185,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhctfHTGILG",
+   "media_id": 25894,
+   "list_total": 19,
+   "list": [
+    {
+     "position": 1,
+     "link_id": 67918,
+     "add_kakao_id": null
+    },
+    {
+     "position": 2,
+     "link_id": 67919,
+     "add_kakao_id": null
+    },
+    {
+     "position": 3,
+     "link_id": 67920,
+     "add_kakao_id": null
+    },
+    {
+     "position": 4,
+     "link_id": 67921,
+     "add_kakao_id": null
+    },
+    {
+     "position": 5,
+     "link_id": 67922,
+     "add_kakao_id": null
+    },
+    {
+     "position": 6,
+     "link_id": 67923,
+     "add_kakao_id": null
+    },
+    {
+     "position": 7,
+     "link_id": 67924,
+     "add_kakao_id": null
+    },
+    {
+     "position": 8,
+     "name": "훈's수제왕돈까스",
+     "link_id": null,
+     "add_kakao_id": "353803699"
+    },
+    {
+     "position": 9,
+     "link_id": 67925,
+     "add_kakao_id": null
+    },
+    {
+     "position": 10,
+     "link_id": 67926,
+     "add_kakao_id": null
+    },
+    {
+     "position": 11,
+     "link_id": 67927,
+     "add_kakao_id": null
+    },
+    {
+     "position": 12,
+     "link_id": 67928,
+     "add_kakao_id": null
+    },
+    {
+     "position": 13,
+     "link_id": 67929,
+     "add_kakao_id": null
+    },
+    {
+     "position": 14,
+     "link_id": 67930,
+     "add_kakao_id": null
+    },
+    {
+     "position": 15,
+     "link_id": 67931,
+     "add_kakao_id": null
+    },
+    {
+     "position": 16,
+     "link_id": 67932,
+     "add_kakao_id": null
+    },
+    {
+     "position": 17,
+     "link_id": 67933,
+     "add_kakao_id": null
+    },
+    {
+     "position": 18,
+     "link_id": 67934,
+     "add_kakao_id": null
+    },
+    {
+     "position": 19,
+     "link_id": 67935,
+     "add_kakao_id": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": [
+  {
+   "link_id": 68138,
+   "wrong_place_id": 37879,
+   "shortcode": "DgKKI6Qj6Fz",
+   "media_id": 25935,
+   "wrong_place_name": "토리큐",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "토리큐는 다른 가게다. 칸은 삿포로 라멘집 Q 이고, 웹 검색 요약에 2026-10-03 새 주소로 다시 열었다고 나온다. 클라우드 회차라 구글 지도를 열지 않아 목록으로만 넘긴다.",
+   "external_place_id": "ChIJfayHiYYpC18RWrySfP38mRI",
+   "country_code": "JP",
+   "overseas_place": {
+    "name": "큐 Q",
+    "local_name": "Q（らぁ麺／料理や）, 옛 이름 Japanese Ramen Noodle Lab Q",
+    "address": "北海道札幌市中央区北1条西5丁目1-4 アーバンネット札幌リンクタワーサウス1階",
+    "note": "4번째 칸. 주소는 웹 검색 결과 요약(terukosan.com)에서 확인했고 원문은 열지 못했다. 옛 자리는 北1条西2-1-3 りんどうビルB1F 이고 2026-06 에 영업을 마쳤다고 하니 새 자리의 장소를 찾는다."
+   }
+  },
+  {
+   "link_id": 68141,
+   "wrong_place_id": 33929,
+   "shortcode": "DgKKI6Qj6Fz",
+   "media_id": 25935,
+   "wrong_place_name": "다이마루 백화점 삿포로",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "다이마루 백화점은 게시물에 없다. 칸은 중화요리집 大豚白이고, 사진의 번지판 1-22 가 웹에 나온 주소(북3조니시 28초메 1-22)와 맞는다. 날짜를 알 수 없는 블로그 글에 영업 종료 이야기가 있어 구글 지도에서 폐업 표시부터 본다. 클라우드 회차라 구글 지도를 열지 않아 목록으로만 넘긴다.",
+   "external_place_id": "ChIJMZf131MpC18RQsBQf7NM92s",
+   "country_code": "JP",
+   "overseas_place": {
+    "name": "다이톤파쿠",
+    "local_name": "大豚白",
+    "address": "北海道札幌市中央区北3条西28丁目1-22",
+    "note": "7번째 칸. slide_14.jpg 간판과 번지판 1-22, 웹 검색 요약(hamoni.jp)의 주소로 확인했다. 폐업 여부를 구글 지도에서 먼저 본다. 옛 자리(狸小路5丁目 HUGイート)와 헷갈리지 않는다."
+   }
+  }
+ ]
+}

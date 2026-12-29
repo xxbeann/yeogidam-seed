@@ -1215,15 +1215,6 @@
   "why": "소개한 장소가 없음(책 상품 소개이고 AI 프롬프트 활용법과 예약판매 안내뿐이라서 뽑지 않음(캡션 「현재 예약판매 중!」, slide_00~slide_10 은 프롬프트 글과 책 표지임))"
  },
  {
-  "shortcode": "DhaCX1FNGS7",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 25873,
-  "group": "B_spring",
-  "round": "2026-12-28",
-  "why": "카카오에서 장소를 확정하지 못함: 오아스커피(none)"
- },
- {
   "shortcode": "Dhb7gd-o0e6",
   "status": "FAILED",
   "failure_reason": "PLACE_NOT_EXTRACTED",
@@ -1251,12 +1242,12 @@
   "why": "소개한 장소가 없음(해외(일본 후쿠오카 공항) 모츠나베 가게 글이고 영상 간판에서 元祖もつ鍋楽天地를 읽었는데, 터미널과 층이 화면에 없고 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 노트북 회차에서 구글 지도로 찾는다)"
  },
  {
-  "shortcode": "DhCRCE8xo0y",
+  "shortcode": "DhNUhIRxCVv",
   "status": "FAILED",
-  "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 25903,
+  "failure_reason": "PLACE_NOT_EXTRACTED",
+  "rds_media_id": 25920,
   "group": "B_spring",
-  "round": "2026-12-28",
-  "why": "카카오에서 장소를 확정하지 못함: 훈스수제왕돈까스(none)"
+  "round": "2026-12-29",
+  "why": "소개한 장소가 없음(부산 남구 대연동의 후띠우 쌀국수집 소개이고 가게 이름을 적지 않음이라서 뽑지 않음(캡션 「못골시장, 남구청 근처 가신다면 꼭 가보시길」, cover.jpg 와 f01~f13.jpg 자막 「남구맛집」 「호치민식쌀국수 후띠우」에 상호와 간판이 없음. 카카오 검색 「후띠우」로 대연동 라이옥 본점 한 곳이 나오지만 간접 단서뿐이라 사람에게 물음))"
  }
 ]

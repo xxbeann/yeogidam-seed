@@ -951,7 +951,7 @@
   },
   {
    "id": "Q0007",
-   "status": "answered",
+   "status": "taken",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "failed",
@@ -996,11 +996,12 @@
      "text": "7. https://map.kakao.com/place/1755338031,\n8. https://map.kakao.com/place/353803699,\n9. https://map.kakao.com/place/353803699\n10. 1 (폐점인듯)"
     }
    ],
-   "sent_at": "2026-12-28T09:30:34+09:00"
+   "sent_at": "2026-12-28T09:30:34+09:00",
+   "taken_round": "2026-12-29"
   },
   {
    "id": "Q0008",
-   "status": "answered",
+   "status": "taken",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "failed",
@@ -1045,11 +1046,12 @@
      "text": "7. https://map.kakao.com/place/1755338031,\n8. https://map.kakao.com/place/353803699,\n9. https://map.kakao.com/place/353803699\n10. 1 (폐점인듯)"
     }
    ],
-   "sent_at": "2026-12-28T09:30:34+09:00"
+   "sent_at": "2026-12-28T09:30:34+09:00",
+   "taken_round": "2026-12-29"
   },
   {
    "id": "Q0009",
-   "status": "answered",
+   "status": "taken",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "slot",
@@ -1168,11 +1170,12 @@
      "text": "7. https://map.kakao.com/place/1755338031,\n8. https://map.kakao.com/place/353803699,\n9. https://map.kakao.com/place/353803699\n10. 1 (폐점인듯)"
     }
    ],
-   "sent_at": "2026-12-28T09:30:34+09:00"
+   "sent_at": "2026-12-28T09:30:34+09:00",
+   "taken_round": "2026-12-29"
   },
   {
    "id": "Q0010",
-   "status": "answered",
+   "status": "taken",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "link",
@@ -1207,11 +1210,12 @@
      "text": "7. https://map.kakao.com/place/1755338031,\n8. https://map.kakao.com/place/353803699,\n9. https://map.kakao.com/place/353803699\n10. 1 (폐점인듯)"
     }
    ],
-   "sent_at": "2026-12-28T09:30:34+09:00"
+   "sent_at": "2026-12-28T09:30:34+09:00",
+   "taken_round": "2026-12-29"
   },
   {
    "id": "Q0011",
-   "status": "answered",
+   "status": "taken",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "link",
@@ -1260,11 +1264,12 @@
      "text": "11. https://map.kakao.com/place/1921037342\n12. 2"
     }
    ],
-   "sent_at": "2026-12-28T09:30:34+09:00"
+   "sent_at": "2026-12-28T09:30:34+09:00",
+   "taken_round": "2026-12-29"
   },
   {
    "id": "Q0012",
-   "status": "answered",
+   "status": "taken",
    "round": "2026-12-28",
    "created_at": "2026-12-28T09:27:54+09:00",
    "kind": "link",
@@ -1300,7 +1305,417 @@
      "text": "11. https://map.kakao.com/place/1921037342\n12. 2"
     }
    ],
-   "sent_at": "2026-12-28T09:30:34+09:00"
+   "sent_at": "2026-12-28T09:30:34+09:00",
+   "taken_round": "2026-12-29"
+  },
+  {
+   "id": "Q0013",
+   "status": "new",
+   "round": "2026-12-29",
+   "created_at": "2026-12-29T09:40:30+09:00",
+   "kind": "link",
+   "shortcode": "DhcAhwdOqwr",
+   "media_id": 25919,
+   "wrong_place_id": 37812,
+   "title": "서면 성공국밥",
+   "where": "영상 자막 1번째 가게",
+   "current": "성공국밥 일산점 (경기 고양시 일산동구 고봉로 32-19)",
+   "reason": "부산 서면 맛집 영상의 자막은 「서면 성공국밥」(떡볶이와 순대가 무제한인 국밥집)인데 경기 고양의 일산점이 붙어 있습니다. 카카오 검색에는 서면 매장이 없습니다. 카카오맵 화면에 서면 매장이 있으면 가게 주소를 답장으로 붙여 주세요. 없으면 다른 도시 지점인 지금 연결을 지울까요?",
+   "search": "성공국밥 부산 서면",
+   "options": [
+    {
+     "action": "remove"
+    },
+    {
+     "action": "keep"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0014",
+   "status": "new",
+   "round": "2026-12-29",
+   "created_at": "2026-12-29T09:40:30+09:00",
+   "kind": "link",
+   "shortcode": "DhcAhwdOqwr",
+   "media_id": 25919,
+   "wrong_place_id": 37817,
+   "title": "전포 네오",
+   "where": "영상 자막 14번째 가게",
+   "current": "네오소프트뱅크부산지사 (부산 부산진구 서전로58번길 48, 컴퓨터 주변기기 회사)",
+   "reason": "같은 영상의 자막은 「전포 네오, 안주 싼데 맛있고 심야식당 느낌」인 일본식 술집인데 컴퓨터 주변기기 회사가 붙어 있습니다. 카카오 검색에는 전포의 술집 네오가 없습니다. 카카오맵 화면에 있으면 가게 주소를 답장으로 붙여 주세요. 없으면 글에 없는 곳인 지금 연결을 지울까요?",
+   "search": "네오 전포동 이자카야",
+   "recommend": 1,
+   "options": [
+    {
+     "action": "remove"
+    },
+    {
+     "action": "keep"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0015",
+   "status": "new",
+   "round": "2026-12-29",
+   "created_at": "2026-12-29T09:40:30+09:00",
+   "kind": "link",
+   "shortcode": "DhbsTVpiDuh",
+   "media_id": 25922,
+   "wrong_place_id": 37835,
+   "title": "명품돼지국밥",
+   "where": "5번째 사진",
+   "current": "명품일등돼지국밥 내당점 (대구 서구 달구벌대로337길 45-1)",
+   "reason": "사진 칸은 「명품돼지국밥, 대구 달서구 선원로 283」인데 서구 내당동의 다른 가게가 붙어 있습니다. 같은 주소에 카카오는 「옛순가 손 돼지국밥」만 있고 칸 사진의 반찬 접시에도 「옛순가」가 찍혀 있어, 같은 가게가 이름만 바꾼 것 같습니다. 옛순가 손 돼지국밥으로 바꿀까요?",
+   "recommend": 1,
+   "options": [
+    {
+     "action": "replace",
+     "correct": {
+      "kakao_place_id": "17884218",
+      "name": "옛순가 손 돼지국밥",
+      "address": "대구 달서구 용산동 594-5",
+      "road_address": "대구 달서구 선원로 283",
+      "latitude": 35.8589872938167,
+      "longitude": 128.523707682145,
+      "category_name": "음식점 > 한식 > 국밥",
+      "phone": null
+     }
+    },
+    {
+     "action": "remove"
+    },
+    {
+     "action": "keep"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0016",
+   "status": "new",
+   "round": "2026-12-29",
+   "created_at": "2026-12-29T09:40:30+09:00",
+   "kind": "slot",
+   "shortcode": "DhcAhwdOqwr",
+   "media_id": 25919,
+   "order": 22,
+   "title": "양정 수구레상회",
+   "where": "영상 자막 22번째 칸",
+   "reason": "부산 서면 맛집 영상이 「양정 수구레상회」(수구레 순대 볶음, 허파전골)를 다른 가게와 같은 꼴로 소개했는데 붙어 있지 않고, 카카오 검색에는 이 가게가 없습니다. 카카오맵 화면에 있으면 가게 주소를 답장으로 붙여 주세요.",
+   "search": "수구레상회 부산 양정동",
+   "slots": [
+    {
+     "position": 1,
+     "key": "KAKAO:259537756"
+    },
+    {
+     "position": 2,
+     "key": "KAKAO:1361480978"
+    },
+    {
+     "position": 3,
+     "key": "KAKAO:63362914"
+    },
+    {
+     "position": 4,
+     "key": "KAKAO:2081280274"
+    },
+    {
+     "position": 5,
+     "key": "KAKAO:954243870"
+    },
+    {
+     "position": 6,
+     "key": "KAKAO:8137483"
+    },
+    {
+     "position": 7,
+     "key": "KAKAO:2143819295"
+    },
+    {
+     "position": 8,
+     "key": "KAKAO:478225884"
+    },
+    {
+     "position": 9,
+     "key": "KAKAO:9014599"
+    },
+    {
+     "position": 10,
+     "key": "KAKAO:904186512"
+    },
+    {
+     "position": 11,
+     "key": "KAKAO:1849076588"
+    },
+    {
+     "position": 12,
+     "key": "KAKAO:1985653961"
+    },
+    {
+     "position": 13,
+     "key": "KAKAO:845443349"
+    },
+    {
+     "position": 14,
+     "key": "KAKAO:20124393"
+    },
+    {
+     "position": 15,
+     "key": "KAKAO:641023716"
+    },
+    {
+     "position": 16,
+     "key": "KAKAO:853402151"
+    },
+    {
+     "position": 17,
+     "key": "KAKAO:1876464533"
+    },
+    {
+     "position": 18,
+     "key": "KAKAO:16696065"
+    },
+    {
+     "position": 19,
+     "key": "KAKAO:1019786892"
+    },
+    {
+     "position": 20,
+     "key": "KAKAO:2027206578"
+    },
+    {
+     "position": 21,
+     "key": "KAKAO:186068100"
+    },
+    {
+     "position": 23,
+     "key": "KAKAO:1502021915"
+    }
+   ],
+   "options": [
+    {
+     "action": "skip"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0017",
+   "status": "new",
+   "round": "2026-12-29",
+   "created_at": "2026-12-29T09:40:30+09:00",
+   "kind": "slot",
+   "shortcode": "DhbsTVpiDuh",
+   "media_id": 25922,
+   "order": 2,
+   "title": "멘쇼쿠 신세계백화점 대구점",
+   "where": "1번째 사진",
+   "reason": "대구 국물 맛집 목록의 2번 칸 「멘쇼쿠, 대구 동구 동부로 149 지하1층」(신세계백화점 대구점)이 붙어 있지 않고, 카카오 검색에는 서울, 수원, 하남 매장만 있습니다. 카카오맵 화면에 대구점이 있으면 가게 주소를 답장으로 붙여 주세요.",
+   "search": "멘쇼쿠 신세계백화점 대구점",
+   "slots": [
+    {
+     "position": 1,
+     "key": "KAKAO:1987671782"
+    },
+    {
+     "position": 3,
+     "key": "KAKAO:2121967651"
+    },
+    {
+     "position": 4,
+     "key": "KAKAO:1400264150"
+    },
+    {
+     "position": 5,
+     "key": "KAKAO:1857095563"
+    },
+    {
+     "position": 6,
+     "key": "KAKAO:344542701"
+    },
+    {
+     "position": 7,
+     "key": "KAKAO:2131286776"
+    },
+    {
+     "position": 8,
+     "key": "KAKAO:1937532086"
+    },
+    {
+     "position": 9,
+     "key": "KAKAO:228161684"
+    },
+    {
+     "position": 10,
+     "key": "KAKAO:1672433575"
+    },
+    {
+     "position": 11,
+     "key": "KAKAO:894560443"
+    },
+    {
+     "position": 12,
+     "key": "KAKAO:2025597074"
+    },
+    {
+     "position": 13,
+     "key": "KAKAO:1633909017"
+    },
+    {
+     "position": 14,
+     "key": "GOOGLE:ChIJ6XpYIfniZTUR-DnrjxJ0-D8"
+    },
+    {
+     "position": 15,
+     "key": "KAKAO:1411551256"
+    },
+    {
+     "position": 16,
+     "key": "KAKAO:16671222"
+    },
+    {
+     "position": 17,
+     "key": "KAKAO:17423167"
+    },
+    {
+     "position": 18,
+     "key": "KAKAO:16267168"
+    },
+    {
+     "position": 19,
+     "key": "KAKAO:637043040"
+    },
+    {
+     "position": 20,
+     "key": "KAKAO:1577086019"
+    },
+    {
+     "position": 21,
+     "key": "KAKAO:21306164"
+    },
+    {
+     "position": 22,
+     "key": "KAKAO:1809916772"
+    },
+    {
+     "position": 23,
+     "key": "KAKAO:761124131"
+    },
+    {
+     "position": 24,
+     "key": "KAKAO:11735656"
+    },
+    {
+     "position": 25,
+     "key": "KAKAO:960074702"
+    },
+    {
+     "position": 26,
+     "key": "KAKAO:799013563"
+    },
+    {
+     "position": 27,
+     "key": "KAKAO:1279768374"
+    },
+    {
+     "position": 28,
+     "key": "KAKAO:1843373701"
+    },
+    {
+     "position": 29,
+     "key": "KAKAO:296540190"
+    },
+    {
+     "position": 30,
+     "key": "KAKAO:12418003"
+    },
+    {
+     "position": 31,
+     "key": "KAKAO:415540682"
+    },
+    {
+     "position": 32,
+     "key": "KAKAO:2116229222"
+    },
+    {
+     "position": 33,
+     "key": "KAKAO:27357558"
+    },
+    {
+     "position": 34,
+     "key": "KAKAO:785089890"
+    },
+    {
+     "position": 35,
+     "key": "KAKAO:8728308"
+    },
+    {
+     "position": 36,
+     "key": "KAKAO:2043616037"
+    }
+   ],
+   "options": [
+    {
+     "action": "skip"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0018",
+   "status": "new",
+   "round": "2026-12-29",
+   "created_at": "2026-12-29T09:40:30+09:00",
+   "kind": "failed",
+   "shortcode": "DhNUhIRxCVv",
+   "media_id": 25920,
+   "order": 1,
+   "title": "대연동 후띠우 쌀국수집(글에 가게 이름 없음)",
+   "where": "영상과 캡션",
+   "reason": "부산 남구 대연동의 호치민식 「후띠우」 쌀국수집을 소개한 영상인데 캡션과 화면에 가게 이름이 없습니다. 「메뉴는 쌀국수 1개뿐(기본/얼큰)」, 「못골시장, 남구청 근처」, 망고주스라는 설명과 카카오 검색 「후띠우」 결과로 보아 라이옥 본점(부산 남구 용소로7번길 76) 같습니다. 연결할까요?",
+   "recommend": 1,
+   "options": [
+    {
+     "action": "add",
+     "place": {
+      "kakao_place_id": "27572026",
+      "name": "라이옥 본점",
+      "address": "부산 남구 대연동 34-12",
+      "road_address": "부산 남구 용소로7번길 76",
+      "latitude": 35.13827699380243,
+      "longitude": 129.10405919469017,
+      "category_name": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+      "phone": "010-8454-8005"
+     }
+    },
+    {
+     "action": "skip"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
   }
  ]
 }

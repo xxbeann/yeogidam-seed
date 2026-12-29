@@ -1,33 +1,33 @@
 {
- "snapshotUtc": "2026-12-28 00:11:01.424524",
- "lastShareUtc": "2026-12-27 23:22:40.697617",
- "maxMediaPlacesId": 67945,
+ "snapshotUtc": "2026-12-29 00:10:40.249418",
+ "lastShareUtc": "2026-12-28 22:37:33.421552",
+ "maxMediaPlacesId": 68220,
  "placesByProvider": {
-  "KAKAO": 23308,
-  "GOOGLE": 2819
+  "KAKAO": 23430,
+  "GOOGLE": 2843
  },
- "lastExtractedMediaUtc": "2026-12-27 23:22:40.695552",
- "extractedSucceededMedia": 2877,
- "previousMaxMediaPlacesId": 67805,
+ "lastExtractedMediaUtc": "2026-12-28 22:37:33.419518",
+ "extractedSucceededMedia": 2914,
+ "previousMaxMediaPlacesId": 67945,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "클라우드 2026-12-28(배치 작업)",
+ "auditedBy": "클라우드 2026-12-29(배치 작업)",
  "counts": {
-  "links": 109,
+  "links": 243,
   "branch_unclear": 3,
-  "same": 101,
-  "wrong": 5,
-  "same_by_code": 26,
-  "same_by_sonnet": 17,
-  "same_by_opus": 58,
-  "wrong_with_correct": 1,
+  "same": 229,
+  "wrong": 11,
+  "same_by_code": 65,
+  "same_by_sonnet": 25,
+  "same_by_opus": 138,
+  "wrong_with_correct": 9,
   "wrong_already_linked": 0,
   "wrong_google_correct": 0,
   "prev_audit_items": 0,
   "wrong_no_correct": 0,
   "wrong_google": 0,
-  "overseas_only": 4,
-  "adds": 7,
-  "adds_found": 1,
+  "overseas_only": 2,
+  "adds": 13,
+  "adds_found": 7,
   "adds_not_found": 6
  },
  "history": [
@@ -1373,6 +1373,39 @@
     "adds": 0,
     "adds_found": 0,
     "adds_not_found": 0
+   }
+  },
+  {
+   "snapshotUtc": "2026-12-28 00:11:01.424524",
+   "lastShareUtc": "2026-12-27 23:22:40.697617",
+   "maxMediaPlacesId": 67945,
+   "placesByProvider": {
+    "KAKAO": 23308,
+    "GOOGLE": 2819
+   },
+   "lastExtractedMediaUtc": "2026-12-27 23:22:40.695552",
+   "extractedSucceededMedia": 2877,
+   "previousMaxMediaPlacesId": 67805,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "클라우드 2026-12-28(배치 작업)",
+   "counts": {
+    "links": 109,
+    "branch_unclear": 3,
+    "same": 101,
+    "wrong": 5,
+    "same_by_code": 26,
+    "same_by_sonnet": 17,
+    "same_by_opus": 58,
+    "wrong_with_correct": 1,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 0,
+    "wrong_google": 0,
+    "overseas_only": 4,
+    "adds": 7,
+    "adds_found": 1,
+    "adds_not_found": 6
    }
   }
  ]

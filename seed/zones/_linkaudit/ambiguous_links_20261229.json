@@ -1,0 +1,10 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-29T09:39:01+09:00",
+ "scope": "사진과 영상까지 봐도 지점을 가를 수 없거나 게시물에서 칸을 찾지 못해 그대로 두는 연결",
+ "items": [
+  {"link_id": 68025, "media_id": 25919, "shortcode": "DhcAhwdOqwr", "place_id": 37812, "place_name": "성공국밥 일산점", "stage": "seed-data 확인", "verdict": "branch_unclear", "seen": "f10.jpg, f11.jpg 자막 「서면 성공국밥」", "reason": "자막은 「서면 성공국밥」인데 경기 고양의 일산점이 붙었다. 카카오 검색 API 에는 일산점과 평택점뿐이라 서면 매장을 찾지 못했다. 클라우드 회차라 디스코드로 묻고 답이 올 때까지 연결을 그대로 둔다."},
+  {"link_id": 68037, "media_id": 25919, "shortcode": "DhcAhwdOqwr", "place_id": 37817, "place_name": "네오소프트뱅크부산지사", "stage": "seed-data 확인", "verdict": "branch_unclear", "seen": "f32.jpg 자막 「전포 네오, 안주 싼데 맛있고 심야식당 느낌」", "reason": "자막은 「전포 네오」(일본식 술집)인데 컴퓨터 주변기기 회사 네오소프트뱅크부산지사가 붙었다. 카카오 검색 API 에서 전포의 술집 네오를 찾지 못했다. 클라우드 회차라 디스코드로 묻고 답이 올 때까지 연결을 그대로 둔다."},
+  {"link_id": 68067, "media_id": 25922, "shortcode": "DhbsTVpiDuh", "place_id": 37835, "place_name": "명품일등돼지국밥 내당점", "stage": "seed-data 확인", "verdict": "branch_unclear", "seen": "slide_05.jpg 의 「명품돼지국밥, 대구 달서구 선원로 283」, 반찬 접시의 「옛순가」", "reason": "칸은 「명품돼지국밥, 대구 달서구 선원로 283」인데 서구 내당동 명품일등돼지국밥 내당점이 붙었다. 같은 주소의 카카오 장소는 옛순가 손 돼지국밥(17884218)뿐이고 칸 사진 접시에도 「옛순가」가 있으나, 이름만 바꾼 같은 가게인지 확인되지 않아 디스코드로 묻고 답이 올 때까지 연결을 그대로 둔다."}
+ ]
+}
