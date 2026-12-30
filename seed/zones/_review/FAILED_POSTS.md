@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (173개)
+# 운영 RDS 에 실패로 남은 게시물 (179개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -8,13 +8,13 @@
 
 | 분류 | 게시물 |
 |---|---|
-| 장소가 없는 글(뉴스, 정보, 일상) | 58 |
-| 장소 이름을 적지 않음 | 52 |
+| 장소가 없는 글(뉴스, 정보, 일상) | 60 |
+| 장소 이름을 적지 않음 | 53 |
 | 상품 소개 | 20 |
-| 카카오에 없음 | 12 |
+| 카카오에 없음 | 13 |
 | 폐업 | 11 |
+| 해외 | 7 |
 | 레시피와 집밥 | 6 |
-| 해외 | 5 |
 | 지점을 정할 수 없음 | 4 |
 | 기간 한정 행사 | 4 |
 | 지워진 게시물 | 1 |
@@ -25,7 +25,13 @@
 
 | media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |
 |---|---|---|---|---|---|
-| 25920 | [DhNUhIRxCVv](https://www.instagram.com/p/DhNUhIRxCVv/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 부산 남구 대연동의 후띠우 쌀국수집 소개이고 가게 이름을 적지 않음이라서 뽑지 않음(캡션 「못골시장, 남구청 근처 가신다면 꼭 가보시길」, cover.jpg 와 f01~f13.jpg 자막 「남구맛집」 「호치민식쌀국수 후띠우」에 상호와 간판이 없음. 카카오 검색 「후띠우」로 대연동 라이옥 본점 한 곳이 나오지만 간접 단서뿐이라 사람에게 물음) | _rdsfailed 12-29 |
+| 26014 | [DhhbgR1xI4z](https://www.instagram.com/p/DhhbgR1xI4z/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 부산 발마사지 가게 소개이고 장소를 댓글이나 DM 으로만 알려 준다고 해서 뽑지 않음(캡션 「궁금하면 아무댓글」, f15.jpg~f17.jpg 자막 「궁금하신분은 아무댓글이나 남겨주세요」. 자막은 가게 이름을 공개하지 않음) | _rdsfailed 12-30 |
+| 25999 | [Db4v6kKk4Pc](https://www.instagram.com/p/Db4v6kKk4Pc/) | PLACE_NOT_MATCHED | 카카오에 없음 | 해외(일본 후쿠오카 하카타) 이자카야 酒佳蔵 가게 계정 글이고 캡션이 가게 이름과 주소(福岡市博多区店屋町4-28 We冷泉公園1階), 전화를 적었다. 같은 계정의 다른 글(DhRTo-_n2ep)에 앱이 붙인 Google 장소 酒佳蔵(ChIJm9lM8uqRQTURk6TTdQ5F5tI)가 운영에 있어 같은 장소로 붙이면 되는데, 클라우드 회차는 구글 지도 화면과 Google API 를 쓸 수 없어 좌표를 확인하지 못해 이번 회차에서 붙이지 않음. 노트북 회차에서 이 장소 ID 로 붙인다 | _rdsfailed 12-30 |
+| 25997 | [DNBQHQovfeT](https://www.instagram.com/p/DNBQHQovfeT/) | PROCESSING_FAILED | 장소가 없는 글(뉴스, 정보, 일상) | 인스타 공개 페이지에서 열리지 않음(지워졌거나 비공개) | _rdsfailed 12-30 |
+| 25994 | [DSPxlALD7yd](https://www.instagram.com/p/DSPxlALD7yd/) | PROCESSING_FAILED | 장소가 없는 글(뉴스, 정보, 일상) | 인스타 공개 페이지에서 열리지 않음(지워졌거나 비공개) | _rdsfailed 12-30 |
+| 25990 | [Dd8ygohBYcz](https://www.instagram.com/p/Dd8ygohBYcz/) | PLACE_NOT_EXTRACTED | 해외 | 해외(일본 후쿠오카) 오마카세 스시집 영상인데 캡션과 화면에 가게 이름과 간판이 없어 찾지 않음 | _rdsfailed 12-30 |
+| 25981 | [DdOJmu2S693](https://www.instagram.com/p/DdOJmu2S693/) | PLACE_NOT_MATCHED | 해외 | 후쿠오카현 가스가시의 빵집 MOKUMOKU(캡션 「福岡・春日にある【MOKUMOKU】, 春日市上白水3-41」) 글에 대전 중구의 같은 이름 카페 모쿠모쿠가 붙었다. 게시물에 없는 국내 장소라 뺀다(2026-11-26 기준). 옳은 가게는 해외라 노트북 회차에서 구글 지도로 찾는다. | _linkaudit 12-30 |
+| 25958 | [DhfE9o4Gc0Y](https://www.instagram.com/p/DhfE9o4Gc0Y/) | PLACE_NOT_MATCHED | 장소 이름을 적지 않음 | 부산 전포의 대방어 술집 소개이고 가게 이름을 적지 않음이라서 뽑지 않음(캡션 「개미친대방어 부산<전포편>」, slide_00.jpg~slide_04.jpg 자막과 사진에 상호, 간판, 메뉴판이 없음. 사진에 태그된 계정 izakaya_dandi 가 가게 계정으로 보이지만 화면 글자로 확인되지 않는 간접 단서라 사람에게 물을 것) | _rdsfailed 12-30 |
 | 25897 | [DazwPv9t3HM](https://www.instagram.com/p/DazwPv9t3HM/) | PLACE_NOT_MATCHED | 해외 | 해외(일본 후쿠오카 공항) 모츠나베 가게 글이고 영상 간판에서 元祖もつ鍋楽天地를 읽었는데, 터미널과 층이 화면에 없고 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 노트북 회차에서 구글 지도로 찾는다 | _rdsfailed 12-28 |
 | 25895 | [De-ypmQzHRo](https://www.instagram.com/p/De-ypmQzHRo/) | PLACE_NOT_MATCHED | 해외 | 해외(일본 후쿠오카 하카타) 맛집 골목 글이고 영상 간판에서 VIERRA Hakata terrace, yellow, 麺や 兼虎, APOC COFFEE 네 칸을 읽었는데, 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 노트북 회차에서 구글 지도로 찾는다 | _rdsfailed 12-28 |
 | 25883 | [Dhb7gd-o0e6](https://www.instagram.com/p/Dhb7gd-o0e6/) | PLACE_NOT_EXTRACTED | 해외 | 해외(일본 후쿠오카) 쇼핑 지도 카드 글이고 사진 카드가 백화점, 쇼핑몰과 입점 매장 183칸을 적었는데, 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 칸이 많아 노트북 회차에서 어디까지 붙일지 정한 뒤 찾는다 | _rdsfailed 12-28 |
@@ -201,7 +207,7 @@
 
 ## 새로 생긴 실패만 보기
 
-2026-12-28 22:37:33.421552 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
+2026-12-29 23:23:59.593388 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
 줄이 나오면 먼저 위 표에 있는 게시물인지 본다. 이미 본 실패 게시물을 다른 회원이 다시 공유한 경우에도 나오기 때문이다. 새 게시물을 보고 나면 `zones/_review/failed_posts_checked.json` 의 checked_until 을 결과에서 가장 늦은 공유 시각으로 바꾸고 문서를 다시 만든다.
 
 ```sql
@@ -211,7 +217,7 @@ FROM media m
 JOIN shared_media sm ON sm.media_id = m.id
 WHERE m.extraction_status = 'FAILED'
 GROUP BY m.id
-HAVING MAX(sm.created_at) > '2026-12-28 22:37:33.421552'
+HAVING MAX(sm.created_at) > '2026-12-29 23:23:59.593388'
 ORDER BY last_shared_at DESC;
 ```
 

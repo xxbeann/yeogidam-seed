@@ -1,6 +1,6 @@
 {
  "version": 1,
- "last_message_id": "1586985279586181242",
+ "last_message_id": "1587494819729772808",
  "questions": [
   {
    "id": "Q0001",
@@ -1316,7 +1316,7 @@
   },
   {
    "id": "Q0013",
-   "status": "open",
+   "status": "taken",
    "round": "2026-12-29",
    "created_at": "2026-12-29T09:40:30+09:00",
    "kind": "link",
@@ -1334,17 +1334,43 @@
     },
     {
      "action": "keep"
+    },
+    {
+     "action": "replace",
+     "correct": {
+      "kakao_place_id": "2087382775",
+      "name": "성공국밥",
+      "address": "부산 부산진구 전포동 692-2",
+      "road_address": "부산 부산진구 동천로 58",
+      "latitude": 35.15393617856878,
+      "longitude": 129.06257950408977,
+      "category_name": "음식점 > 한식 > 국밥",
+      "phone": null
+     }
     }
    ],
    "message_id": "1587270123859878089",
    "old_message_ids": [],
-   "answer": null,
-   "hints": [],
-   "sent_at": "2026-12-29T09:44:47+09:00"
+   "answer": {
+    "number": 3,
+    "by": "러키",
+    "at": "2026-12-30T09:11:00+09:00",
+    "from_link": true,
+    "read_by": "Claude"
+   },
+   "hints": [
+    {
+     "by": "러키",
+     "at": "2026-12-30T09:10:48+09:00",
+     "text": "13. https://map.kakao.com/place/2087382775\n14. https://map.kakao.com/place/1862273336\n15. https://map.kakao.com/place/1518401451\n16. https://map.kakao.com/place/243038645"
+    }
+   ],
+   "sent_at": "2026-12-29T09:44:47+09:00",
+   "taken_round": "2026-12-30"
   },
   {
    "id": "Q0014",
-   "status": "open",
+   "status": "taken",
    "round": "2026-12-29",
    "created_at": "2026-12-29T09:40:30+09:00",
    "kind": "link",
@@ -1363,17 +1389,43 @@
     },
     {
      "action": "keep"
+    },
+    {
+     "action": "replace",
+     "correct": {
+      "kakao_place_id": "1862273336",
+      "name": "네오",
+      "address": "부산 부산진구 전포동 680-22",
+      "road_address": "부산 부산진구 서전로38번길 35-14",
+      "latitude": 35.15605364952806,
+      "longitude": 129.0643930037517,
+      "category_name": "음식점 > 일식",
+      "phone": null
+     }
     }
    ],
    "message_id": "1587270123859878089",
    "old_message_ids": [],
-   "answer": null,
-   "hints": [],
-   "sent_at": "2026-12-29T09:44:47+09:00"
+   "answer": {
+    "number": 3,
+    "by": "러키",
+    "at": "2026-12-30T09:11:03+09:00",
+    "from_link": true,
+    "read_by": "Claude"
+   },
+   "hints": [
+    {
+     "by": "러키",
+     "at": "2026-12-30T09:10:48+09:00",
+     "text": "13. https://map.kakao.com/place/2087382775\n14. https://map.kakao.com/place/1862273336\n15. https://map.kakao.com/place/1518401451\n16. https://map.kakao.com/place/243038645"
+    }
+   ],
+   "sent_at": "2026-12-29T09:44:47+09:00",
+   "taken_round": "2026-12-30"
   },
   {
    "id": "Q0015",
-   "status": "open",
+   "status": "taken",
    "round": "2026-12-29",
    "created_at": "2026-12-29T09:40:30+09:00",
    "kind": "link",
@@ -1404,17 +1456,43 @@
     },
     {
      "action": "keep"
+    },
+    {
+     "action": "replace",
+     "correct": {
+      "kakao_place_id": "1518401451",
+      "name": "명품돼지국밥",
+      "address": "대구 달서구 용산동 594-5",
+      "road_address": "대구 달서구 선원로 283",
+      "latitude": 35.85899799273331,
+      "longitude": 128.5237167429584,
+      "category_name": "음식점 > 한식 > 국밥",
+      "phone": null
+     }
     }
    ],
    "message_id": "1587270123859878089",
    "old_message_ids": [],
-   "answer": null,
-   "hints": [],
-   "sent_at": "2026-12-29T09:44:47+09:00"
+   "answer": {
+    "number": 4,
+    "by": "러키",
+    "at": "2026-12-30T09:11:05+09:00",
+    "from_link": true,
+    "read_by": "Claude"
+   },
+   "hints": [
+    {
+     "by": "러키",
+     "at": "2026-12-30T09:10:48+09:00",
+     "text": "13. https://map.kakao.com/place/2087382775\n14. https://map.kakao.com/place/1862273336\n15. https://map.kakao.com/place/1518401451\n16. https://map.kakao.com/place/243038645"
+    }
+   ],
+   "sent_at": "2026-12-29T09:44:47+09:00",
+   "taken_round": "2026-12-30"
   },
   {
    "id": "Q0016",
-   "status": "open",
+   "status": "taken",
    "round": "2026-12-29",
    "created_at": "2026-12-29T09:40:30+09:00",
    "kind": "slot",
@@ -1518,17 +1596,43 @@
    "options": [
     {
      "action": "skip"
+    },
+    {
+     "action": "add",
+     "place": {
+      "kakao_place_id": "243038645",
+      "name": "수구레상회",
+      "address": "부산 부산진구 양정동 333-6",
+      "road_address": "부산 부산진구 연수로 9",
+      "latitude": 35.17351678072282,
+      "longitude": 129.07228005372178,
+      "category_name": "음식점 > 술집",
+      "phone": null
+     }
     }
    ],
    "message_id": "1587270123859878089",
    "old_message_ids": [],
-   "answer": null,
-   "hints": [],
-   "sent_at": "2026-12-29T09:44:47+09:00"
+   "answer": {
+    "number": 2,
+    "by": "러키",
+    "at": "2026-12-30T09:11:07+09:00",
+    "from_link": true,
+    "read_by": "Claude"
+   },
+   "hints": [
+    {
+     "by": "러키",
+     "at": "2026-12-30T09:10:48+09:00",
+     "text": "13. https://map.kakao.com/place/2087382775\n14. https://map.kakao.com/place/1862273336\n15. https://map.kakao.com/place/1518401451\n16. https://map.kakao.com/place/243038645"
+    }
+   ],
+   "sent_at": "2026-12-29T09:44:47+09:00",
+   "taken_round": "2026-12-30"
   },
   {
    "id": "Q0017",
-   "status": "open",
+   "status": "taken",
    "round": "2026-12-29",
    "created_at": "2026-12-29T09:40:30+09:00",
    "kind": "slot",
@@ -1688,13 +1792,25 @@
    ],
    "message_id": "1587270125332070440",
    "old_message_ids": [],
-   "answer": null,
-   "hints": [],
-   "sent_at": "2026-12-29T09:44:48+09:00"
+   "answer": {
+    "number": 1,
+    "by": "러키",
+    "at": "2026-12-30T09:11:07+09:00",
+    "read_by": "Claude"
+   },
+   "hints": [
+    {
+     "by": "러키",
+     "at": "2026-12-30T09:10:48+09:00",
+     "text": "17. 1\n18. https://map.kakao.com/place/653757391"
+    }
+   ],
+   "sent_at": "2026-12-29T09:44:48+09:00",
+   "taken_round": "2026-12-30"
   },
   {
    "id": "Q0018",
-   "status": "open",
+   "status": "taken",
    "round": "2026-12-29",
    "created_at": "2026-12-29T09:40:30+09:00",
    "kind": "failed",
@@ -1721,13 +1837,257 @@
     },
     {
      "action": "skip"
+    },
+    {
+     "action": "add",
+     "place": {
+      "kakao_place_id": "653757391",
+      "name": "목짬",
+      "address": "부산 남구 대연동 1272-2",
+      "road_address": "부산 남구 못골로41번길 13",
+      "latitude": 35.13581609865868,
+      "longitude": 129.08633527019913,
+      "category_name": "음식점 > 한식",
+      "phone": null
+     }
     }
    ],
    "message_id": "1587270125332070440",
    "old_message_ids": [],
+   "answer": {
+    "number": 3,
+    "by": "러키",
+    "at": "2026-12-30T09:11:10+09:00",
+    "from_link": true,
+    "read_by": "Claude"
+   },
+   "hints": [
+    {
+     "by": "러키",
+     "at": "2026-12-30T09:10:48+09:00",
+     "text": "17. 1\n18. https://map.kakao.com/place/653757391"
+    }
+   ],
+   "sent_at": "2026-12-29T09:44:48+09:00",
+   "taken_round": "2026-12-30"
+  },
+  {
+   "id": "Q0019",
+   "status": "new",
+   "round": "2026-12-30",
+   "created_at": "2026-12-30T09:25:33+09:00",
+   "kind": "failed",
+   "shortcode": "DhfE9o4Gc0Y",
+   "media_id": 25958,
+   "order": 1,
+   "title": "전포 대방어 술집(글에 가게 이름 없음)",
+   "where": "사진 5장과 캡션",
+   "reason": "부산 전포의 대방어 술집을 소개한 글인데 캡션과 사진에 가게 이름과 간판이 없습니다. 사진에 태그된 계정이 izakaya_dandi 이고 카카오에 전포동 일본식 주점 「단디」(부산 부산진구 서전로38번길 7-1)가 있는 것으로 보아 이 가게 같습니다. 연결할까요? (이 글에는 회원 제보도 들어와 있습니다)",
+   "recommend": 1,
+   "options": [
+    {
+     "action": "add",
+     "place": {
+      "kakao_place_id": "124886881",
+      "name": "단디",
+      "address": "부산 부산진구 전포동 674-9",
+      "road_address": "부산 부산진구 서전로38번길 7-1",
+      "latitude": 35.1574177739542,
+      "longitude": 129.064089512547,
+      "category_name": "음식점 > 술집 > 일본식주점",
+      "phone": "0502-5551-2283"
+     }
+    },
+    {
+     "action": "skip"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
    "answer": null,
-   "hints": [],
-   "sent_at": "2026-12-29T09:44:48+09:00"
+   "hints": []
+  },
+  {
+   "id": "Q0020",
+   "status": "new",
+   "round": "2026-12-30",
+   "created_at": "2026-12-30T09:25:33+09:00",
+   "kind": "name",
+   "shortcode": "DSPxlALD7yd",
+   "media_id": 25994,
+   "title": "게시물을 읽지 못함",
+   "reason": "인스타가 계속 막아서 읽지 못했습니다(세 번 시도).",
+   "options": [
+    {
+     "action": "skip",
+     "label": "소개한 가게가 없거나 지워진 게시물"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0021",
+   "status": "new",
+   "round": "2026-12-30",
+   "created_at": "2026-12-30T09:25:33+09:00",
+   "kind": "name",
+   "shortcode": "DNBQHQovfeT",
+   "media_id": 25997,
+   "title": "게시물을 읽지 못함",
+   "reason": "로그인해야 보이거나 지워진 게시물이라 읽지 못했습니다.",
+   "options": [
+    {
+     "action": "skip",
+     "label": "소개한 가게가 없거나 지워진 게시물"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0022",
+   "status": "new",
+   "round": "2026-12-30",
+   "created_at": "2026-12-30T09:52:34+09:00",
+   "kind": "link",
+   "shortcode": "DeSzaqsE8BX",
+   "media_id": 25987,
+   "wrong_place_id": 37991,
+   "title": "야키토리나루토 범계점",
+   "where": "캡션 끝 해시태그",
+   "current": "야키토리나루토 범계점 (경기 안양시 동안구 평촌대로223번길 20)",
+   "reason": "후쿠오카 야키토리 가게(焼鳥と鮨 にふ)를 소개한 글인데, 캡션 끝에서 한국의 야키토리 오마카세를 깎아내리는 예로 「야키토리나루토범계」를 말했고 사진에는 이 가게가 나오지 않습니다. 찾아가라고 소개한 곳이 아닌 것으로 보아 연결을 지우는 것이 맞아 보입니다. 지울까요?",
+   "recommend": 1,
+   "options": [
+    {
+     "action": "remove"
+    },
+    {
+     "action": "keep"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0023",
+   "status": "new",
+   "round": "2026-12-30",
+   "created_at": "2026-12-30T09:52:34+09:00",
+   "kind": "link",
+   "shortcode": "DhH2StOgTHp",
+   "media_id": 25995,
+   "wrong_place_id": 20323,
+   "title": "스미게키조 무사시자(후쿠오카 텐진)",
+   "where": "2번째 사진 카드와 캡션",
+   "current": "스미게키죠 무사시자 (후쿠오카 텐진)",
+   "reason": "후쿠오카 맛집 15곳 글의 2번 칸입니다. 사진 카드는 「인생 생선구이를 맛볼 수 있는 곳」으로 추천하지만, 캡션은 「최근 공업용 모래 사용 이슈가 있었으니 가지 마세요」라고 경고합니다. 붙은 장소 자체는 칸과 같은 가게입니다. 글쓴이가 가지 말라고 한 곳이니 연결을 지울까요?",
+   "recommend": 1,
+   "options": [
+    {
+     "action": "remove"
+    },
+    {
+     "action": "keep"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0024",
+   "status": "new",
+   "round": "2026-12-30",
+   "created_at": "2026-12-30T09:52:34+09:00",
+   "kind": "link",
+   "shortcode": "DhVJk7kI757",
+   "media_id": 26009,
+   "wrong_place_id": 38043,
+   "title": "카츠전보(대구 봉산동)",
+   "where": "2번째 사진 카드",
+   "current": "오레노카츠 과천정보타운점 (경기 과천시 과천대로7가길 20)",
+   "reason": "대구 돈까스 글의 2번 카드는 「카츠전보, 봉산동에 새로 생겨서 다녀왔어요」인데 경기 과천의 오레노카츠가 붙어 있습니다. 카카오 검색에는 카츠전보가 없습니다. 카카오맵 화면에 있으면 가게 주소를 답장으로 붙여 주세요. 없으면 글에 없는 곳인 지금 연결을 지울까요?",
+   "search": "카츠전보 대구 봉산동",
+   "recommend": 1,
+   "options": [
+    {
+     "action": "remove"
+    },
+    {
+     "action": "keep"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0025",
+   "status": "new",
+   "round": "2026-12-30",
+   "created_at": "2026-12-30T09:52:34+09:00",
+   "kind": "slot",
+   "shortcode": "DhVJk7kI757",
+   "media_id": 26009,
+   "order": 6,
+   "title": "몬도카츠(대구, 지점 표기 없음)",
+   "where": "6번째 사진 카드",
+   "reason": "같은 글의 6번 카드 「몬도카츠, 특이한 몬도의 치즈카츠」가 붙어 있지 않습니다. 대구에 영업 중인 지점이 셋(삼덕동, 범어점, 더현대 대구점)이고 카드에 지점이 없습니다. 카카오맵 후기에 「범어점의 경우 치즈 카츠 정식도 있어」라고 적힌 것으로 보아 범어점 같습니다. 범어점으로 연결할까요? 다른 지점이면 카카오맵 가게 주소를 답장으로 붙여 주세요.",
+   "recommend": 1,
+   "slots": [
+    {
+     "position": 1,
+     "key": "KAKAO:10091825"
+    },
+    {
+     "position": 2,
+     "key": "KAKAO:1219414302"
+    },
+    {
+     "position": 3,
+     "key": "KAKAO:552228191"
+    },
+    {
+     "position": 4,
+     "key": "KAKAO:1543457605"
+    },
+    {
+     "position": 5,
+     "key": "KAKAO:1038492324"
+    }
+   ],
+   "options": [
+    {
+     "action": "add",
+     "place": {
+      "kakao_place_id": "844187238",
+      "name": "몬도카츠 범어점",
+      "address": "대구 수성구 범어동 156-7",
+      "road_address": "대구 수성구 달구벌대로489안길 30",
+      "latitude": 35.8611221993762,
+      "longitude": 128.63155932216,
+      "category_name": "음식점 > 일식 > 돈까스,우동",
+      "phone": null
+     }
+    },
+    {
+     "action": "skip"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
   }
  ],
  "reported": [

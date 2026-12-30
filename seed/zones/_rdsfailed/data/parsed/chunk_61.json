@@ -1,0 +1,406 @@
+[
+ {
+  "code": "DhPZFxCIsPy",
+  "handle": "ondin_busan",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "코콘",
+    "search_name": "코콘",
+    "address_raw": "동성로 55-1 오천냥포차건물 2층 하얀문",
+    "hint": "부산 부산진구 전포동, 전포역 8번출구 도보 5분",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "20:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "21:30"
+       }
+      ]
+     }
+    ],
+    "opening_hours_text": "11:00-20:00 금-일 -21:30",
+    "menus": [
+     {
+      "name": "딸기 케이크",
+      "price": null
+     },
+     {
+      "name": "라떼",
+      "price": null
+     }
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg"
+  ]
+ },
+ {
+  "code": "DhfE9o4Gc0Y",
+  "handle": "jooryuhankki",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "부산 전포의 대방어 술집 소개이고 가게 이름을 적지 않음이라서 뽑지 않음(캡션 「개미친대방어 부산<전포편>」, slide_00.jpg~slide_04.jpg 자막과 사진에 상호, 간판, 메뉴판이 없음. 사진에 태그된 계정 izakaya_dandi 가 가게 계정으로 보이지만 화면 글자로 확인되지 않는 간접 단서라 사람에게 물을 것)",
+  "media_read": [
+   "slide_00.jpg",
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg"
+  ]
+ },
+ {
+  "code": "Dd8ygohBYcz",
+  "handle": "euljiro_hwarang",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "후쿠오카 오마카세 스시집 소개이고 가게 이름을 적지 않음이라서 뽑지 않음(캡션 「한국이면 20만 원, 후쿠오카에선 6만 원.」, cover.jpg 와 f01.jpg~f15.jpg, 영상 원본을 초당 4장으로 다시 뽑은 프레임의 자막 「40년 한식셰프가 일주일에 두세번 가고싶다는 후쿠오카 스시집」에 상호와 간판이 없음. 위치 태그와 화면의 「을지로화랑」은 글을 올린 서울 가게 계정임)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg"
+  ]
+ },
+ {
+  "code": "Db4v6kKk4Pc",
+  "handle": "hakatasakagura.jp",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "酒佳蔵",
+    "search_name": "博多 酒佳蔵",
+    "address_raw": "福岡市博多区店屋町4-28 We冷泉公園１階",
+    "hint": "일본 후쿠오카 하카타구, 고후쿠마치역 1번 출구에서 레이센공원 쪽 도보 약 5분",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "overseas": true,
+    "phone": "092-282-3300",
+    "seen": "캡션 「当店 酒佳蔵」, 위치 태그 「酒佳蔵」, slide_00.jpg 와 slide_01.jpg 기사 제목 「博多 酒佳蔵(さかぐら)」, slide_00.jpg 간판 사진 「博多 酒佳蔵」. 메뉴는 기사에서 읽었고 엔 가격(イカ活造り 4,000円~, 博多もつ鍋 1,800円~, 馬さし 1,980円)은 원이 아니라 비움",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "13:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "13:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "13:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "13:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "13:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "23:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "16:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": []
+     }
+    ],
+    "menus": [
+     {
+      "name": "イカ活造り",
+      "price": null
+     },
+     {
+      "name": "博多もつ鍋",
+      "price": null
+     },
+     {
+      "name": "馬さし",
+      "price": null
+     }
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "slide_00.jpg",
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg"
+  ]
+ },
+ {
+  "code": "DhhbgR1xI4z",
+  "handle": "suar.co_",
+  "relevant": false,
+  "places": [],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": "부산 발마사지 가게 소개이고 장소를 댓글이나 DM 으로만 알려 준다고 해서 뽑지 않음(캡션 「궁금하면 아무댓글」, f15.jpg~f17.jpg 자막 「궁금하신분은 아무댓글이나 남겨주세요」. 자막은 가게 이름을 공개하지 않음)",
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg",
+   "f07.jpg",
+   "f08.jpg",
+   "f09.jpg",
+   "f10.jpg",
+   "f11.jpg",
+   "f12.jpg",
+   "f13.jpg",
+   "f14.jpg",
+   "f15.jpg",
+   "f16.jpg",
+   "f17.jpg"
+  ]
+ },
+ {
+  "code": "DhhcZP5Trbx",
+  "handle": "boksil_jipsa",
+  "relevant": true,
+  "places": [
+   {
+    "name_as_written": "구르메쇼쿠도 종로점",
+    "search_name": "구르메쇼쿠도 종로점",
+    "address_raw": "대구 중구 중앙대로 391, 1층 130호",
+    "hint": "대구 중구, 중앙로역 1번 출구 도보 약 200m",
+    "order": 0,
+    "from": "caption",
+    "confidence": "high",
+    "seen": "cover.jpg 와 f01.jpg~f06.jpg 자막 「DAEGU グルメ食堂 すき焼き」",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "김치 스키야키",
+      "price": null
+     },
+     {
+      "name": "관동식 스키야키",
+      "price": null
+     }
+    ]
+   }
+  ],
+  "needs_media": false,
+  "media_reason": null,
+  "skip_reason": null,
+  "media_read": [
+   "cover.jpg",
+   "f01.jpg",
+   "f02.jpg",
+   "f03.jpg",
+   "f04.jpg",
+   "f05.jpg",
+   "f06.jpg"
+  ]
+ }
+]

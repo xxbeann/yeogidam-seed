@@ -126977,5 +126977,247 @@
    "auto": false,
    "candidates": []
   }
+ ],
+ "DhPZFxCIsPy": [
+  {
+   "order": 0,
+   "name_as_written": "코콘",
+   "search_name": "코콘",
+   "address_raw": "동성로 55-1 오천냥포차건물 2층 하얀문",
+   "hint": "부산 부산진구 전포동, 전포역 8번출구 도보 5분",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 34.6431968135637,
+     "lng": 126.771899613028
+    }
+   ],
+   "region_strong": [
+    "부산",
+    "부산진구"
+   ],
+   "region_soft": [
+    "동성로",
+    "오천냥포차건물",
+    "하얀문",
+    "전포동",
+    "도보"
+   ],
+   "picked": null,
+   "method": "far",
+   "auto": false,
+   "candidates": [
+    {
+     "kakao_place_id": "1968797593",
+     "name": "코콘",
+     "category": "음식점 > 카페",
+     "road_address": "부산 부산진구 동성로 55-1",
+     "address": "부산 부산진구 전포동 243-4",
+     "latitude": 35.1555014344927,
+     "longitude": 129.0681843808,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 217019
+     }
+    },
+    {
+     "kakao_place_id": "260684180",
+     "name": "메종코콘",
+     "category": "음식점 > 카페",
+     "road_address": "부산 부산진구 동성로 55-1",
+     "address": "부산 부산진구 전포동 243-4",
+     "latitude": 35.1555014344927,
+     "longitude": 129.0681843808,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 217019
+     }
+    },
+    {
+     "kakao_place_id": "906225169",
+     "name": "코콘빌",
+     "category": "부동산 > 주거시설 > 빌라,주택",
+     "road_address": "경기 평택시 고덕면 문곡길 149-4",
+     "address": "경기 평택시 고덕면 문곡리 482-2",
+     "latitude": 37.0670486109898,
+     "longitude": 127.01501122396037,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 270409
+     }
+    },
+    {
+     "kakao_place_id": "1092340611",
+     "name": "코콘",
+     "category": "서비스,산업 > 제조업 > 산업용품",
+     "road_address": "인천 남동구 남동서로83번길 70",
+     "address": "인천 남동구 고잔동 683-2",
+     "latitude": 37.4006151522105,
+     "longitude": 126.681818796816,
+     "telephone": "032-322-5100",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 306718
+     }
+    },
+    {
+     "kakao_place_id": "1496735214",
+     "name": "코콘",
+     "category": "가정,생활 > 패션 > 의류판매",
+     "road_address": "서울 강남구 논현로 58",
+     "address": "서울 강남구 개포동 1228-3",
+     "latitude": 37.4755451043972,
+     "longitude": 127.047222137407,
+     "telephone": "02-6498-8874",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 315913
+     }
+    },
+    {
+     "kakao_place_id": "619499524",
+     "name": "아델앤코콘텐츠랩",
+     "category": "서비스,산업 > 디자인",
+     "road_address": "서울 강남구 압구정로8길 10",
+     "address": "서울 강남구 신사동 525-20",
+     "latitude": 37.5227707521169,
+     "longitude": 127.021308033182,
+     "telephone": "02-6338-1949",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 320977
+     }
+    },
+    {
+     "kakao_place_id": "1924729008",
+     "name": "코쿤하우스 신촌서강대점",
+     "category": "부동산 > 주거시설 > 고시원,고시텔",
+     "road_address": "서울 마포구 신촌로20길 19",
+     "address": "서울 마포구 노고산동 33-22",
+     "latitude": 37.5544799921198,
+     "longitude": 126.938534082877,
+     "telephone": "0503-7151-7464",
+     "via": "api",
+     "name_match": false,
+     "dist_m": {
+      "caption_address": 324066
+     }
+    }
+   ]
+  }
+ ],
+ "Db4v6kKk4Pc": [
+  {
+   "order": 0,
+   "name_as_written": "酒佳蔵",
+   "search_name": "博多 酒佳蔵",
+   "address_raw": "福岡市博多区店屋町4-28 We冷泉公園１階",
+   "hint": "일본 후쿠오카 하카타구, 고후쿠마치역 1번 출구에서 레이센공원 쪽 도보 약 5분",
+   "phone": "092-282-3300",
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [],
+   "region_strong": [
+    "하카타구"
+   ],
+   "region_soft": [
+    "일본",
+    "후쿠오카",
+    "출구에서",
+    "도보"
+   ],
+   "picked": null,
+   "method": "none",
+   "auto": false,
+   "candidates": []
+  }
+ ],
+ "DhhcZP5Trbx": [
+  {
+   "order": 0,
+   "name_as_written": "구르메쇼쿠도 종로점",
+   "search_name": "구르메쇼쿠도 종로점",
+   "address_raw": "대구 중구 중앙대로 391, 1층 130호",
+   "hint": "대구 중구, 중앙로역 1번 출구 도보 약 200m",
+   "phone": null,
+   "from": "caption",
+   "confidence": "high",
+   "anchors": [
+    {
+     "kind": "caption_address",
+     "lat": 35.8679837534297,
+     "lng": 128.593018804908
+    }
+   ],
+   "region_strong": [
+    "대구",
+    "중구"
+   ],
+   "region_soft": [
+    "중앙대로",
+    "도보"
+   ],
+   "picked": {
+    "kakao_place_id": "1066069373",
+    "name": "구르메쇼쿠도 종로직영점",
+    "category": "음식점 > 샤브샤브",
+    "road_address": "대구 중구 중앙대로 391",
+    "address": "대구 중구 동성로3가 8",
+    "latitude": 35.86816419477004,
+    "longitude": 128.59332886766683,
+    "telephone": "0507-1334-5135",
+    "via": "api",
+    "name_match": true,
+    "dist_m": {
+     "caption_address": 34
+    }
+   },
+   "method": "address_exact",
+   "auto": true,
+   "candidates": [
+    {
+     "kakao_place_id": "1066069373",
+     "name": "구르메쇼쿠도 종로직영점",
+     "category": "음식점 > 샤브샤브",
+     "road_address": "대구 중구 중앙대로 391",
+     "address": "대구 중구 동성로3가 8",
+     "latitude": 35.86816419477004,
+     "longitude": 128.59332886766683,
+     "telephone": "0507-1334-5135",
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 34
+     }
+    },
+    {
+     "kakao_place_id": "1862759997",
+     "name": "구르메쇼쿠도",
+     "category": "음식점 > 일식",
+     "road_address": "대구 중구 동성로2길 21-7",
+     "address": "대구 중구 봉산동 3-1",
+     "latitude": 35.8669314605253,
+     "longitude": 128.595905872887,
+     "telephone": null,
+     "via": "api",
+     "name_match": true,
+     "dist_m": {
+      "caption_address": 285
+     }
+    }
+   ]
+  }
  ]
 }
