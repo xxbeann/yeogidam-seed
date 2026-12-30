@@ -1879,7 +1879,7 @@
   },
   {
    "id": "Q0019",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-30",
    "created_at": "2026-12-30T09:25:33+09:00",
    "kind": "failed",
@@ -1908,14 +1908,15 @@
      "action": "skip"
     }
    ],
-   "message_id": null,
+   "message_id": "1587635596598186087",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-30T09:57:03+09:00"
   },
   {
    "id": "Q0020",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-30",
    "created_at": "2026-12-30T09:25:33+09:00",
    "kind": "name",
@@ -1929,14 +1930,15 @@
      "label": "소개한 가게가 없거나 지워진 게시물"
     }
    ],
-   "message_id": null,
+   "message_id": "1587635596598186087",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-30T09:57:03+09:00"
   },
   {
    "id": "Q0021",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-30",
    "created_at": "2026-12-30T09:25:33+09:00",
    "kind": "name",
@@ -1950,14 +1952,15 @@
      "label": "소개한 가게가 없거나 지워진 게시물"
     }
    ],
-   "message_id": null,
+   "message_id": "1587635596598186087",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-30T09:57:03+09:00"
   },
   {
    "id": "Q0022",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-30",
    "created_at": "2026-12-30T09:52:34+09:00",
    "kind": "link",
@@ -1977,14 +1980,15 @@
      "action": "keep"
     }
    ],
-   "message_id": null,
+   "message_id": "1587635596598186087",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-30T09:57:03+09:00"
   },
   {
    "id": "Q0023",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-30",
    "created_at": "2026-12-30T09:52:34+09:00",
    "kind": "link",
@@ -2004,14 +2008,15 @@
      "action": "keep"
     }
    ],
-   "message_id": null,
+   "message_id": "1587635596598186087",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-30T09:57:03+09:00"
   },
   {
    "id": "Q0024",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-30",
    "created_at": "2026-12-30T09:52:34+09:00",
    "kind": "link",
@@ -2032,14 +2037,15 @@
      "action": "keep"
     }
    ],
-   "message_id": null,
+   "message_id": "1587635597554491515",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-30T09:57:03+09:00"
   },
   {
    "id": "Q0025",
-   "status": "new",
+   "status": "open",
    "round": "2026-12-30",
    "created_at": "2026-12-30T09:52:34+09:00",
    "kind": "slot",
@@ -2090,13 +2096,15 @@
      "action": "skip"
     }
    ],
-   "message_id": null,
+   "message_id": "1587635597554491515",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2026-12-30T09:57:03+09:00"
   }
  ],
  "reported": [
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ]
 }
