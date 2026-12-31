@@ -52,6 +52,7 @@
 ## git 과 파일
 
 - 시작할 때 `git pull --rebase`, 커밋 직전에 `git diff --cached --name-only` 로 이번 일의 파일만 올라가는지 본다. `git stash` 와 강제 push 를 쓰지 않는다.
+- 스킬 문서와 회차 도구(`.claude/skills/data-cleansing/`, `data-migration/batch/`, 회차가 부르는 `seed/scripts/`)를 고치면, 앞 대화를 모르는 새 세션이나 새 에이전트가 콜드 리뷰로 문서만 보고 끝까지 재현되는지 확인한 뒤 main 에 올린다(2026-12-27 정콩 결정). 자동 회차가 main 을 바로 쓰기 때문이다. 회차 결과와 기록만 올릴 때는 리뷰하지 않는다.
 - 커밋 메시지는 한국어로 「무엇을 왜」 쓰고, Co-Authored-By, Claude-Session, 「Generated with」 줄을 넣지 않는다.
 - 커밋하지 않는 것: `data-migration/work/`(덤프, 읽기 결과, 작업 폴더), `seed/zones/*/media/`, `seed/zones/*/data/posts/`, `seed/zones/*/data/chunks*/`, `seed/.env.local`, `data-migration/local.env`.
 - seed 파일은 seed 경로만, data-migration 기록은 data-migration 경로만 add 한다.
