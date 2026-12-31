@@ -65,15 +65,18 @@ def cmd_chunk(args):
     used = [int(m.group(1)) for f in glob.glob(str(DATA / "parsed" / "chunk_*.json")) + glob.glob(str(DATA / "chunks" / "chunk_*.json"))
             if (m := re.search(r"chunk_(\d+)\.json$", f))]
     n = max(used, default=-1) + 1
+    sys.path.insert(0, str(SEED / "scripts"))
+    import frame_state
     out, gone = [], []
-    for code, status, reason, *_ in rows:   # usershare_chunks.py 와 같은 꼴
+    for code, status, reason, *_ in rows:   # usershare_chunks.py 와 같은 꼴에 frames_missing(끝까지 보지 못한 영상과 까닭)을 더한다
         p = posts.get(code)
         if not p or p.get("caption") is None and not p.get("image_url"):
             gone.append({"shortcode": code, "status": status, "failure_reason": reason or None, "why": "인스타 공개 페이지에서 열리지 않음(지워졌거나 비공개)"})
             continue
         out.append({"code": code, "handle": p.get("handle"), "date": datetime.date.fromtimestamp(p["taken_at"]).isoformat() if p.get("taken_at") else None,
                     "media_type": p["media_type"], "carousel_count": len(p.get("carousel") or []), "caption": p.get("caption"), "location": p.get("location"),
-                    "usertags": p.get("usertags"), "coauthors": p.get("coauthors"), "app_failure_reason": reason or status})
+                    "usertags": p.get("usertags"), "coauthors": p.get("coauthors"), "app_failure_reason": reason or status,
+                    "frames_missing": frame_state.missing(p, ZONE / "media" / code)})
     (DATA / "chunks").mkdir(parents=True, exist_ok=True)
     path = DATA / "chunks" / f"chunk_{n:02d}.json"
     json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -88,6 +91,8 @@ def cmd_chunk(args):
     print(f"청크 {path.relative_to(SEED)}: 게시물 {len(out)}개, 공개 페이지에서 열리지 않음 {[g['shortcode'] for g in gone]}"
           + (" (unavailable.json 에 더함)" if gone and not args.no_unavailable else "")
           + (f", 이번에는 열려서 unavailable.json 에서 뺌 {back}" if back else ""))
+    if short := {p["code"]: p["frames_missing"] for p in out if p["frames_missing"]}:
+        print(f"영상을 끝까지 보지 못한 글: {short} (phase2a-failed-posts.md 2번)")
     print(f"판독 결과는 data/parsed/chunk_{n:02d}.json 으로 쓰고, round.json rdsfailed.parsed_chunks 에 \"chunk_{n:02d}\" 를 적습니다.")
 
 

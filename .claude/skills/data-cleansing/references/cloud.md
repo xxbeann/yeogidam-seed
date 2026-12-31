@@ -56,6 +56,7 @@
 |---|---|
 | 작업자에게 허락 묻기(`phase2-seed.md` 2번) | 묻지 않는다. 회차를 맡긴 것이 공개 게시물 읽기와 seed 커밋의 허락이다 |
 | 로그인해야 보이는 게시물 | 읽지 않는다. `ask_discord.py unread` 로 묻고 실패로 둔다 |
+| 영상을 끝까지 못 뽑음(`fetch.sh` 의 `FAIL`, `collect.py` 의 `frames missing`) | `phase2a-failed-posts.md` 2번대로 한 번 더 받고, 그래도 남으면 확실한 칸만 정한 뒤 결과의 「못 한 것」에 shortcode 를 적는다 |
 | 인스타가 막음 | `USERSHARE_RETRY_WAIT=240` 으로 돌린다. 그래도 막히면 못 읽은 것만 남긴다 |
 | 카카오 검색 API 에 없는 가게, 애매한 칸 | 디스코드로 묻는다(`phase2a-failed-posts.md`). 카카오맵과 구글 지도 화면은 열지 않는다 |
 | 구글 결제 보고서, 텍스트 검색 | 보고서를 볼 수 없으므로 텍스트 검색 API 를 부르지 않는다. `fetch_google_places.py` 는 사용량을 모르면 스스로 멈춘다. 멈추면 해외 장소는 이번에 넣지 않고 결과에 적는다 |

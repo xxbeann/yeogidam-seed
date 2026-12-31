@@ -26,7 +26,7 @@
 | 일 | 모델 | 지시문(회차 폴더) | 묶음 크기 |
 |---|---|---|---|
 | 연결 감사 캡션 대조 | Sonnet | `linkaudit/SONNET.md` | 게시물 15~20개(`prefilter.py 2` 면 두 묶음) |
-| 연결 감사 사진 판독, 옳은 가게 찾기 | Opus | `linkaudit/OPUS.md` | 사진 130장 안팎(`collect.py 2`) |
+| 연결 감사 사진 판독, 옳은 가게 찾기 | Opus | `linkaudit/OPUS.md` | 사진 130장 안팎(`collect.py 2`, 200장을 넘으면 묶음을 늘림) |
 | 실패 게시물 판독(캡션, 사진, 영상) | Opus | `rdsfailed/PARSE.md` | 게시물 10개 안팎이면 하나 |
 | 실패 게시물 어려운 칸 감사 | Opus | `rdsfailed/AUDIT.example.md` 를 본떠 회차마다 씀 | 칸 몇 개 |
 | 캡션의 영업시간과 메뉴 | Sonnet | `placeinfo/SONNET.md` | 게시물 20개 안팎 |

@@ -6,6 +6,8 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 import roundcfg as rc
 SEED = rc.SEED
+sys.path.insert(0, str(SEED / "scripts"))
+import frame_state
 d = rc.load_media(rc.WORK_AUDIT / "media.json")
 M = {m["mediaId"]: m for m in d["media"]}
 auto = set(json.load(open(HERE / "auto_same.json"))["auto_same"])
@@ -65,14 +67,15 @@ for mid in sorted(M):
     if not targets and not p.get("missing") and not p.get("photo_list"): continue
     code = m["shortcode"]; mdir = SEED / "zones/_linkaudit/media" / code
     files = sorted(f.name for f in mdir.glob("*") if f.suffix.lower() in (".jpg", ".jpeg", ".png")) if mdir.exists() else []
-    items.append({"mediaId": mid, "shortcode": code, "caption": m["caption"], "location": (ush.get(code) or {}).get("location"), "media_dir": str(mdir), "files": files,
+    items.append({"mediaId": mid, "shortcode": code, "caption": m["caption"], "location": (ush.get(code) or {}).get("location"), "media_dir": str(mdir), "files": files, "frames_missing": frame_state.missing(ush.get(code), mdir),
                   "fetched": code in ush, "overseas": p.get("overseas"), "dm_hidden": p.get("dm_hidden"), "photo_list": p.get("photo_list"),
                   "linked_places": [{"link_id": x["linkId"], "place_id": x["placeId"], "kakao_place_id": x["kakaoPlaceId"], "map_provider": x.get("mapProvider"), "country_code": x.get("countryCode"), "external_place_id": x.get("externalPlaceId"), "name": x["name"], "order": x["order"],
                                      "category": x.get("category"), "roadAddress": x.get("roadAddress"), "landLotAddress": x.get("landLotAddress"),
                                      "code_same": x["linkId"] in auto, "sonnet": (rows.get(x["linkId"]) or {}).get("verdict")} for x in m["places"]],
                   "targets": targets, "caption_missing": p.get("missing") or []})
 print("posts to Opus", len(items), "| targets", sum(len(i["targets"]) for i in items), "| caption missing", sum(len(i["caption_missing"]) for i in items),
-      "| images", sum(len(i["files"]) for i in items), "| not fetched", [i["shortcode"] for i in items if not i["fetched"] or not i["files"]])
+      "| images", sum(len(i["files"]) for i in items), "| not fetched", [i["shortcode"] for i in items if not i["fetched"] or not i["files"]],
+      "| frames missing", {i["shortcode"]: i["frames_missing"] for i in items if i["frames_missing"]})
 N = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 0
 if N:
     w = [len(i["files"]) * 3 + len(i["targets"]) * 2 + len(i["caption_missing"]) * 4 + len(i["linked_places"]) for i in items]

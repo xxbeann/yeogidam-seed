@@ -47,6 +47,7 @@ for f in sorted([*(ZONES / "_placeinfo").glob("wrong_links_*.json"), *(ZONES / "
 
 def category(text, nr):
     if "지워짐" in text: return "지워진 게시물"
+    if "영상을 끝까지 보지 못함" in text: return "영상을 끝까지 보지 못함"   # 장소가 없는 글로 단정하지 않는다(2026-12-31)
     if "closed" in nr: return "폐업"
     if "not_on_kakao" in nr or "not_on_kakao" in text: return "카카오에 없음"
     if "ambiguous_branch" in nr or "ambiguous_branch" in text: return "지점을 정할 수 없음"
