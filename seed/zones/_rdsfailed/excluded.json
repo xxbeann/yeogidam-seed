@@ -1294,5 +1294,32 @@
   "group": "B_spring",
   "round": "2026-12-30",
   "why": "소개한 장소가 없음(부산 발마사지 가게 소개이고 장소를 댓글이나 DM 으로만 알려 준다고 해서 뽑지 않음(캡션 「궁금하면 아무댓글」, f15.jpg~f17.jpg 자막 「궁금하신분은 아무댓글이나 남겨주세요」. 자막은 가게 이름을 공개하지 않음))"
+ },
+ {
+  "shortcode": "DhNR4rUTdLJ",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_MATCHED",
+  "rds_media_id": 26031,
+  "group": "B_spring",
+  "round": "2026-12-31",
+  "why": "소개한 장소가 없음(오사카 호텔 소개이고 호텔 이름을 DM 으로만 알려 준다고 해서 뽑지 않음(캡션 「아무 댓글 남겨주시면 호텔 이름이랑 정보 DM으로 보내드릴게요」, cover.jpg 와 f01~f14.jpg 자막에 호텔 이름이 나오지 않고 f13.jpg 자막도 「호텔 정보 보내드려요」임))"
+ },
+ {
+  "shortcode": "DaYE1HOSBbD",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_MATCHED",
+  "rds_media_id": 26039,
+  "group": "B_spring",
+  "round": "2026-12-31",
+  "why": "소개한 장소가 없음(해외(일본 후쿠오카) 돼지 스테이크집 토이치 한 곳을 소개한 영상이다. 캡션 「토이치」, f09.jpg 안내문 로고 「十一 [toichi]」, 건물 위층 치과 간판 「スマイルライン歯科 矯正歯科」와 건물 옆면 글자 「博多駅南」으로 가게를 가를 수 있다. 클라우드 회차는 구글 지도 화면과 Google 검색 API 를 쓸 수 없어 장소 ID 를 찾지 못해 이번 회차에서 붙이지 않음. 노트북 회차에서 구글 지도의 博多駅南 十一 을 찾아 붙인다)"
+ },
+ {
+  "shortcode": "DhkfbcHzZ1e",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_EXTRACTED",
+  "rds_media_id": 26045,
+  "group": "B_spring",
+  "round": "2026-12-31",
+  "why": "소개한 장소가 없음(해외(일본 후쿠오카) 맛집 37곳 목록 글이고 목록이 영상 화면에만 있는데 공개 페이지에서 영상을 받지 못했다. 표지에는 가게 이름이 없어 찾지 않음. 노트북 회차에서 영상을 읽고 구글 지도로 찾는다)"
  }
 ]

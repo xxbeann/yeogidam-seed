@@ -1,35 +1,34 @@
 {
- "snapshotUtc": "2026-12-30 00:11:23.264599",
- "lastShareUtc": "2026-12-29 23:23:59.593388",
- "maxMediaPlacesId": 68607,
+ "snapshotUtc": "2026-12-31 00:10:35.177135",
+ "lastShareUtc": "2026-12-30 23:24:36.239970",
+ "maxMediaPlacesId": 68885,
  "placesByProvider": {
-  "KAKAO": 23484,
-  "GOOGLE": 2947
+  "KAKAO": 23542,
+  "GOOGLE": 2990
  },
- "lastExtractedMediaUtc": "2026-12-29 23:23:59.581270",
- "extractedSucceededMedia": 2976,
- "previousMaxMediaPlacesId": 68220,
+ "lastExtractedMediaUtc": "2026-12-30 23:24:36.237508",
+ "extractedSucceededMedia": 3008,
+ "previousMaxMediaPlacesId": 68607,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "클라우드 2026-12-30(배치 작업)",
+ "auditedBy": "클라우드 2026-12-31(배치 작업)",
  "counts": {
-  "links": 258,
+  "links": 212,
   "branch_unclear": 3,
-  "not_shown": 16,
-  "same": 227,
-  "wrong": 12,
-  "same_by_code": 40,
-  "same_by_sonnet": 28,
-  "same_by_opus": 159,
-  "wrong_with_correct": 3,
-  "wrong_already_linked": 0,
+  "same": 192,
+  "wrong": 17,
+  "same_by_code": 46,
+  "same_by_sonnet": 56,
+  "same_by_opus": 90,
+  "wrong_with_correct": 10,
+  "wrong_already_linked": 1,
   "wrong_google_correct": 0,
   "prev_audit_items": 0,
-  "wrong_no_correct": 1,
+  "wrong_no_correct": 3,
   "wrong_google": 0,
-  "overseas_only": 8,
-  "adds": 45,
-  "adds_found": 3,
-  "adds_not_found": 42
+  "overseas_only": 3,
+  "adds": 32,
+  "adds_found": 14,
+  "adds_not_found": 18
  },
  "history": [
   {
@@ -1440,6 +1439,40 @@
     "adds": 13,
     "adds_found": 7,
     "adds_not_found": 6
+   }
+  },
+  {
+   "snapshotUtc": "2026-12-30 00:11:23.264599",
+   "lastShareUtc": "2026-12-29 23:23:59.593388",
+   "maxMediaPlacesId": 68607,
+   "placesByProvider": {
+    "KAKAO": 23484,
+    "GOOGLE": 2947
+   },
+   "lastExtractedMediaUtc": "2026-12-29 23:23:59.581270",
+   "extractedSucceededMedia": 2976,
+   "previousMaxMediaPlacesId": 68220,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "클라우드 2026-12-30(배치 작업)",
+   "counts": {
+    "links": 258,
+    "branch_unclear": 3,
+    "not_shown": 16,
+    "same": 227,
+    "wrong": 12,
+    "same_by_code": 40,
+    "same_by_sonnet": 28,
+    "same_by_opus": 159,
+    "wrong_with_correct": 3,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 1,
+    "wrong_google": 0,
+    "overseas_only": 8,
+    "adds": 45,
+    "adds_found": 3,
+    "adds_not_found": 42
    }
   }
  ]

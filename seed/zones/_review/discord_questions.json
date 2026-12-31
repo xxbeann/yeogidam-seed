@@ -1,6 +1,6 @@
 {
  "version": 1,
- "last_message_id": "1587494819729772808",
+ "last_message_id": "1587635597554491515",
  "questions": [
   {
    "id": "Q0001",
@@ -2101,6 +2101,99 @@
    "answer": null,
    "hints": [],
    "sent_at": "2026-12-30T09:57:03+09:00"
+  },
+  {
+   "id": "Q0026",
+   "status": "new",
+   "round": "2026-12-31",
+   "created_at": "2026-12-31T09:44:35+09:00",
+   "kind": "link",
+   "shortcode": "DhiECr8nyW9",
+   "media_id": 26032,
+   "wrong_place_id": 38093,
+   "title": "두툼스시(부산 전포동)",
+   "where": "캡션 2번 칸",
+   "current": "두툼 산남본점 (충북 청주시 서원구 두꺼비로 29)",
+   "reason": "부산 올해의 식당 TOP 10 글의 2번 칸은 「전포동 두툼스시」인데 충북 청주의 두툼 산남본점이 붙어 있습니다. 카카오 검색에는 부산 두툼스시가 없습니다. 카카오맵 화면에 있으면 가게 주소를 답장으로 붙여 주세요. 없으면 다른 도시 가게인 지금 연결을 지울까요?",
+   "search": "두툼스시 부산 전포동",
+   "recommend": 1,
+   "options": [
+    {
+     "action": "remove"
+    },
+    {
+     "action": "keep"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0027",
+   "status": "new",
+   "round": "2026-12-31",
+   "created_at": "2026-12-31T09:44:35+09:00",
+   "kind": "link",
+   "shortcode": "DhiECr8nyW9",
+   "media_id": 26032,
+   "wrong_place_id": 38094,
+   "title": "부산선옥(부산 광안리)",
+   "where": "캡션 3번 칸",
+   "current": "선옥빌라 (부산 서구 보동길 196)",
+   "reason": "같은 글의 3번 칸은 지리산 흑돼지를 파는 「광안리 부산선옥」인데 부산 서구의 선옥빌라(빌라 건물)가 붙어 있습니다. 카카오 검색에는 부산선옥이 없습니다. 카카오맵 화면에 있으면 가게 주소를 답장으로 붙여 주세요. 없으면 가게가 아닌 지금 연결을 지울까요?",
+   "search": "부산선옥 광안리",
+   "recommend": 1,
+   "options": [
+    {
+     "action": "remove"
+    },
+    {
+     "action": "keep"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
+  },
+  {
+   "id": "Q0028",
+   "status": "new",
+   "round": "2026-12-31",
+   "created_at": "2026-12-31T09:44:35+09:00",
+   "kind": "link",
+   "shortcode": "DhAT6hPTHUh",
+   "media_id": 26065,
+   "wrong_place_id": 38171,
+   "title": "머거바바 부평시장 매장",
+   "where": "캡션 주소와 영상 끝 간판",
+   "current": "부평맛집머거바바 (인천 부평구 경원대로 1408)",
+   "reason": "글은 부평시장 안 낮 매장(인천 부평구 부흥로304번길 27 가동 7호, 매일 11:00~19:30)을 소개했는데, 약 670m 떨어진 같은 집의 저녁 매장(경원대로 1408)이 붙어 있습니다. 시장 매장은 카카오 검색에 없습니다. 카카오맵 화면에 시장 매장이 있으면 가게 주소를 답장으로 붙여 주세요. 없으면 같은 주소의 시장인 진흥종합시장으로 바꿀까요, 지금 연결을 그대로 둘까요?",
+   "search": "머거바바 부평시장",
+   "options": [
+    {
+     "action": "replace",
+     "correct": {
+      "kakao_place_id": "18525903",
+      "name": "진흥종합시장",
+      "address": "인천 부평구 부평동 252-52",
+      "road_address": "인천 부평구 부흥로304번길 27",
+      "latitude": 37.4969970144254,
+      "longitude": 126.726379581512,
+      "category_name": "가정,생활 > 시장",
+      "phone": null
+     }
+    },
+    {
+     "action": "keep"
+    }
+   ],
+   "message_id": null,
+   "old_message_ids": [],
+   "answer": null,
+   "hints": []
   }
  ],
  "reported": [
