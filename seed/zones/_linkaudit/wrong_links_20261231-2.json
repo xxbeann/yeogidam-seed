@@ -1,0 +1,7143 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-31T18:43:38+09:00",
+ "scope": "클라우드 회차(2026-12-26-4 부터 2026-12-31 까지)가 다룬 게시물의 모든 연결을 처음부터 다시 감사(정콩 요청)하고, 그 뒤 앱이 새로 붙인 연결을 함께 본 것",
+ "rules": [
+  "items 는 바꾸거나 뺄 연결이다. correct 는 게시물이 그 칸에 소개한 옳은 가게이고, 찾지 못했거나 문을 닫았거나 게시물이 소개하지 않은 장소라 빼는 연결이면 null 이며 reason 에 이유를 적었다.",
+  "already_linked 는 옳은 가게가 같은 게시물에 이미 붙어 있을 때의 운영 place_id 이고, 그때는 잘못 붙은 연결만 빼면 된다.",
+  "adds 는 게시물이 소개했는데 연결되지 않은 장소다. order 는 게시물 목록에서 그 장소의 칸 번호(1부터)이고, 기존 연결은 그대로 두는 게시물이라 lists 에 칸마다 지금 연결(link_id)과 새로 붙일 장소(add_kakao_id)를 적었다. place 가 null 인 칸은 붙이지 않고 reason 에 이유를 적었다.",
+  "영업시간과 메뉴는 카카오맵 상세를 먼저 쓰고 카카오맵에 없는 칸만 게시물 값으로 채웠으며(#610 형식), evidence 에 열마다 출처를 적었다.",
+  "판단 기준은 README 의 「사용자가 정한 기준」(2026-11-09)과 2026-11-11 에 사용자가 정한 것(README 2차 절)을 따랐다.",
+  "클라우드 자동 회차가 다룬 게시물(batch 112~119)을 처음부터 다시 검수했다. 본 세션과 seed-data 세션이 서로 결과를 보지 않고 판정한 뒤 비교했다.",
+  "DhPJc-Cg73f 와 DhfMA_-BCsQ 는 지워진 게시물이라 사진을 볼 수 없어, 붙은 연결을 그대로 두었다.",
+  "정콩이 2026-12-31 에 디스코드에 단 답(Q0019, Q0022~Q0028)을 함께 넣었다."
+ ],
+ "items": [
+  {
+   "link_id": 67873,
+   "wrong_place_id": 37743,
+   "shortcode": "DN7SmfeCJgl",
+   "media_id": 25879,
+   "wrong_place_name": "로맨틱팔레트 2호점",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJvedLsmsoezURZtm10H8HXhM",
+    "name": "로맨틱팔레트",
+    "local_name": "로맨틱팔레트",
+    "category": null,
+    "address": "충청남도 천안시 서북구 성정동 163 29번지 대광마트 1층",
+    "latitude": 36.8137538,
+    "longitude": 127.14438489999999,
+    "telephone": null,
+    "country_code": "KR",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 모름: 카카오맵 화면에는 2호점(두정로 197)만 있고, 주소로 찾으면 대광마트만 나온다. 구글 지도에는 글의 주소(선영5길 3, 성정동 163-29)와 같은 기록이 있다. 폐업 표시는 없지만 리뷰가 1개이고 영업시간이 비어 있으며 사진은 2024년 10월 것이라 지금 영업하는지는 화면으로 알 수 없다."
+   },
+   "already_linked": null,
+   "reason": "사진 카드의 주소는 성정본점(선영5길 3)인데 두정동 2호점(두정로 197)이 붙었다. 네이버 지역 검색에는 「로맨틱팔레트카페 성정본점」이 카드와 같은 주소로 있고, 2025-12-21 블로그는 성정본점이 당분간 예약 픽업으로만 운영한다고 적었다."
+  },
+  {
+   "link_id": 67881,
+   "wrong_place_id": 22726,
+   "shortcode": "DhZ4jzBIzXS",
+   "media_id": 25886,
+   "wrong_place_name": "노 커피",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJBatJiEeRQTURhCtlS7SFOto",
+    "name": "NO COFFEE TENJIN PARK",
+    "local_name": null,
+    "category": "음식점 > 카페",
+    "address": "〒810-0002 Fukuoka, Chuo Ward, Nishinakasu, 6−３６ ハレノガーデンEAST",
+    "latitude": 33.592033199999996,
+    "longitude": 130.4043136,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "영상 속 자리가 나카스강 바로 옆이라 히라오점이 아니라 강 옆에 있는 NO COFFEE TENJIN PARK 이다."
+   },
+   "already_linked": null,
+   "reason": "영상 속 자리가 나카스강 바로 옆이라 히라오점이 아니라 강 옆에 있는 NO COFFEE TENJIN PARK 이다.",
+   "external_place_id": "ChIJAQBVUZ2RQTURST5I30wr6m4",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 67893,
+   "wrong_place_id": 37754,
+   "shortcode": "DhZelgrGENB",
+   "media_id": 25890,
+   "wrong_place_name": "라멘테이",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJLb_ElRaRQTUR_6AF3wkuoDA",
+    "name": "名島亭 博多デイトス店",
+    "local_name": null,
+    "category": "음식점 > 일식",
+    "address": "〒812-0012 Fukuoka, Hakata Ward, Hakataekichūōgai, 1−１ JR博多シティ 博多デイトス 2F 博多めん街道",
+    "latitude": 33.58981,
+    "longitude": 130.4204315,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "名代ラーメン亭 이 붙었는데 사진의 가게는 데이토스 2층의 名島亭 이다."
+   },
+   "already_linked": null,
+   "reason": "名代ラーメン亭 이 붙었는데 사진의 가게는 데이토스 2층의 名島亭 이다.",
+   "external_place_id": "ChIJhYgitseRQTURwL39SYcdjpo",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 67915,
+   "wrong_place_id": 20893,
+   "shortcode": "DhVUMZsmKNF",
+   "media_id": 25893,
+   "wrong_place_name": "카레혼포 모지코레트로점",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJLTXTNgCXQzURUyaBl3K-du0",
+    "name": "카레혼포 모지코 포트타운점",
+    "local_name": "화면에 현지 표기 없음",
+    "category": "음식점 > 일식",
+    "address": "1-chōme-4-44 Nishikaigan, Moji Ward, Kitakyushu, Fukuoka 801-0841",
+    "latitude": 33.944865199999995,
+    "longitude": 130.9597727,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 모름: 이름과 평점 4.8이 게시물의 지도 카드와 같고 사진에 바다가 보이는 창가 자리가 있다. 영업시간은 비어 있지만 폐업 표시는 없다. 레트로점(港町 9-2)과는 따로 있는 기록이다."
+   },
+   "already_linked": null,
+   "reason": "글은 본점이 아닌 2호점을 권하고 사진의 지도 카드도 포트타운점인데 港町9-2 의 레트로점이 붙었다.",
+   "external_place_id": "ChIJZR1rBCmWQzUREcNT1shalPE",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 67917,
+   "wrong_place_id": 37767,
+   "shortcode": "DhVUMZsmKNF",
+   "media_id": 25893,
+   "wrong_place_name": "CAFE DE FAN FAN",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJX_xXHjOWQzURbpynsINyvl8",
+    "name": "料亭岡崎",
+    "local_name": null,
+    "category": "음식점 > 일식",
+    "address": "11-7 Oimatsuchō, Moji Ward, Kitakyushu, Fukuoka 801-0864",
+    "latitude": 33.947336199999995,
+    "longitude": 130.9715196,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "CAFE DE FAN FAN 이 붙었는데 사진의 지도 카드와 현판은 모지의 料亭岡崎 이다."
+   },
+   "already_linked": null,
+   "reason": "CAFE DE FAN FAN 이 붙었는데 사진의 지도 카드와 현판은 모지의 料亭岡崎 이다.",
+   "external_place_id": "ChIJnyJcL02_QzURiYGoG5Na-WA",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68138,
+   "wrong_place_id": 37879,
+   "shortcode": "DgKKI6Qj6Fz",
+   "media_id": 25935,
+   "wrong_place_name": "토리큐",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJK7yIcAApC18R7jvbaUBYoEg",
+    "name": "らぁ麺Q",
+    "local_name": "らぁ麺Q",
+    "category": "음식점 > 일식",
+    "address": "5-chōme-3-6 Kita 1 Jōnishi, Chuo Ward, Sapporo, Hokkaido 060-0001",
+    "latitude": 43.0619593,
+    "longitude": 141.3491391,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "연결은 스스키노의 토리큐라는 다른 음식점이고, 글은 옮겨서 다시 연 라멘집 Q 를 소개했다."
+   },
+   "already_linked": null,
+   "reason": "연결은 스스키노의 토리큐라는 다른 음식점이고, 글은 옮겨서 다시 연 라멘집 Q 를 소개했다.",
+   "external_place_id": "ChIJfayHiYYpC18RWrySfP38mRI",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68141,
+   "wrong_place_id": 33929,
+   "shortcode": "DgKKI6Qj6Fz",
+   "media_id": 25935,
+   "wrong_place_name": "다이마루 백화점 삿포로",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJ0RcrbpgpC18RFzmekMIBCBQ",
+    "name": "大豚白",
+    "local_name": "大豚白",
+    "category": "음식점 > 일식",
+    "address": "28-chōme-1-22 Kita 3 Jōnishi, Chuo Ward, Sapporo, Hokkaido 064-0823",
+    "latitude": 43.0598114,
+    "longitude": 141.31461900000002,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "연결은 다이마루 백화점이고, 글은 간판까지 보여 준 라멘집 大豚白 를 소개했다."
+   },
+   "already_linked": null,
+   "reason": "연결은 다이마루 백화점이고, 글은 간판까지 보여 준 라멘집 大豚白 를 소개했다.",
+   "external_place_id": "ChIJMZf131MpC18RQsBQf7NM92s",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68310,
+   "wrong_place_id": 37896,
+   "shortcode": "DhgAkZdKOfH",
+   "media_id": 25946,
+   "wrong_place_name": "쌍둥이돼지국밥 대연점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "349525135",
+    "name": "쌍둥이돼지국밥 본점",
+    "address": "부산 남구 대연동 889-5",
+    "road_address": "부산 남구 유엔평화로 35-1",
+    "latitude": 35.13176966852508,
+    "longitude": 129.09230469795588,
+    "category": "음식점 > 한식 > 국밥",
+    "telephone": "051-628-7021",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "22:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "수육백반",
+      "price": 12000
+     },
+     {
+      "name": "돼지국밥",
+      "price": 10000
+     },
+     {
+      "name": "순대국밥",
+      "price": 10000
+     },
+     {
+      "name": "내장국밥",
+      "price": 10000
+     },
+     {
+      "name": "섞어국밥",
+      "price": 10000
+     },
+     {
+      "name": "순대한접시",
+      "price": 7000
+     },
+     {
+      "name": "돼지수육 (小)",
+      "price": 27000
+     },
+     {
+      "name": "돼지수육 (大)",
+      "price": 32000
+     },
+     {
+      "name": "모듬수육 (小)",
+      "price": 27000
+     },
+     {
+      "name": "모듬수육 (大)",
+      "price": 32000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/349525135",
+     "menus": "https://place.map.kakao.com/349525135"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "대연동에 본점(유엔평화로 35-1)과 대연점(유엔평화로 16)이 있고 영상에도 지점 이름은 없다. 글이 근거로 든 국밥대전 결과를 옮긴 네이버 글 여러 편은 선정된 가게를 본점으로 적었다."
+  },
+  {
+   "link_id": 68391,
+   "wrong_place_id": 20247,
+   "shortcode": "DhZpZCTiJOs",
+   "media_id": 25965,
+   "wrong_place_name": "요시즈카 우나기야",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJO2-0OKqTQTURwbQsOgO4SmQ",
+    "name": "오멘야 시키",
+    "local_name": "おめんや SIKI.",
+    "category": "음식점 > 일식",
+    "address": "〒810-0073 Fukuoka, Chuo Ward, Maizuru, 3-chōme−2−２７ サン舞鶴 2F",
+    "latitude": 33.5902636,
+    "longitude": 130.38781319999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "연결은 장어집 요시즈카 우나기야다. 舞鶴3-2-27 의 おめんや SIKI. 는 한국어 이름이 같고 가게 앞에 担々麺 간판이 있다는 타베로그 후기가 사진의 탄탄멘과 맞는다."
+   },
+   "already_linked": null,
+   "reason": "연결은 장어집 요시즈카 우나기야다. 舞鶴3-2-27 의 おめんや SIKI. 는 한국어 이름이 같고 가게 앞에 担々麺 간판이 있다는 타베로그 후기가 사진의 탄탄멘과 맞는다.",
+   "external_place_id": "ChIJEdRrGJWRQTUR1EMJZc6h5v0",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68404,
+   "wrong_place_id": 37960,
+   "shortcode": "Dhh2KhlmJyk",
+   "media_id": 25971,
+   "wrong_place_name": "타나카노 츄카소바",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJq2p2ff3mAGARVOAHcq-v1gs",
+    "name": "Chukasoba Kazura",
+    "local_name": "中華蕎麦 葛",
+    "category": "음식점 > 일식",
+    "address": "1-chōme-12-21 Awaza, Nishi Ward, Osaka, 550-0011",
+    "latitude": 34.6813723,
+    "longitude": 135.4950022,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 이름과 주소가 물음과 같다. 화면의 건물 이름은 レオイアビル 이다."
+   },
+   "already_linked": null,
+   "reason": "카드의 가게는 中華蕎麦 葛(카즈라)인데 다나카노 츄카소바가 붙음",
+   "external_place_id": "ChIJ4SKRFQDnAGARVlvUSSOqSBA",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68419,
+   "wrong_place_id": 22749,
+   "shortcode": "Dhh2KhlmJyk",
+   "media_id": 25971,
+   "wrong_place_name": "야키니쿠 하나미치",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJ32B_CGDnAGARcBRPp3n3YGo",
+    "name": "Hanamichi",
+    "local_name": "串かつ 花道",
+    "category": "음식점",
+    "address": "2-chōme-4-19 Ebisuhigashi, Naniwa Ward, Osaka, 556-0002",
+    "latitude": 34.6515048,
+    "longitude": 135.5062388,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 노렌에 花道 串かつ 라고 적혀 있고 주소가 물음과 같다. 1개월 전 방문자 글이 있다."
+   },
+   "already_linked": null,
+   "reason": "카드의 하나미치는 쿠시카츠집인데 이름이 비슷한 야키니쿠집이 붙음",
+   "external_place_id": "ChIJO5AxcRTnAGARMfVCsChLUsk",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68420,
+   "wrong_place_id": 37973,
+   "shortcode": "Dhh2KhlmJyk",
+   "media_id": 25971,
+   "wrong_place_name": "Ondoriya Shinsaibashi-ten",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJa_mtxPLnAGARyY4fHseur_Q",
+    "name": "Yakitori Restaurant",
+    "local_name": "焼鳥食堂",
+    "category": "음식점",
+    "address": "〒530-0041 Osaka, Kita Ward, Tenjinbashi, 3-chōme−11−９ 天神橋ビル 1F",
+    "latitude": 34.702728,
+    "longitude": 135.511901,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 현지 이름과 주소가 물음과 같다. 한국어 화면에는 영어 이름으로 나온다."
+   },
+   "already_linked": null,
+   "reason": "카드의 가게는 焼鳥食堂인데 온도리야 신사이바시점이 붙음",
+   "external_place_id": "ChIJ5x_Aoj7nAGARDLrl8I4oAng",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68440,
+   "wrong_place_id": 22944,
+   "shortcode": "DelGXjpEz5z",
+   "media_id": 25982,
+   "wrong_place_name": "하루요시 쇼쿠도",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJuRnqMB-RQTURXkwY--xLyvE",
+    "name": "쇼쿠도 히토니타치",
+    "local_name": null,
+    "category": "음식점",
+    "address": "5-chōme-5-5 Watanabedōri, Chuo Ward, Fukuoka, 810-0004",
+    "latitude": 33.5874166,
+    "longitude": 130.4046233,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "하루요시 쇼쿠도라는 다른 이자카야가 붙었고 글의 가게는 食堂 ひと煮たち 이다."
+   },
+   "already_linked": null,
+   "reason": "하루요시 쇼쿠도라는 다른 이자카야가 붙었고 글의 가게는 食堂 ひと煮たち 이다.",
+   "external_place_id": "ChIJ03woNZGRQTURdcdPgDDkq6E",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68443,
+   "wrong_place_id": 37987,
+   "shortcode": "Dd_C9EiTOk4",
+   "media_id": 25983,
+   "wrong_place_name": "菓子工房 cotori no te",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJ0Q63xHGTQTURXfXl5DP93VY",
+    "name": "창작 쿠시아게 유",
+    "local_name": null,
+    "category": "음식점",
+    "address": "〒810-0023 Fukuoka, Chuo Ward, Kego, 2-chōme−9−１６ ペントハウス警固 ２Ｄ",
+    "latitude": 33.5830304,
+    "longitude": 130.3892215,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "같은 건물의 다른 가게인 과자점 cotori no te 가 붙었다."
+   },
+   "already_linked": null,
+   "reason": "같은 건물의 다른 가게인 과자점 cotori no te 가 붙었다.",
+   "external_place_id": "ChIJv7v2LgKTQTURLbXGwkIClIc",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68448,
+   "wrong_place_id": 37991,
+   "shortcode": "DeSzaqsE8BX",
+   "media_id": 25987,
+   "wrong_place_name": "야키토리나루토 범계점",
+   "map_provider": "KAKAO",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "한국 야키토리집을 비판하며 말한 이름일 뿐이고 게시물이 소개한 장소가 아니라 뺀다. 2026-12-31 정콩 디스코드 답도 빼기이다."
+  },
+  {
+   "link_id": 68487,
+   "wrong_place_id": 20168,
+   "shortcode": "DUaIcZhkgLi",
+   "media_id": 25993,
+   "wrong_place_name": "텐텐테이",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "글이 말한 가게가 맞지만 구글 지도에 폐업함으로 나오고 방문자 글에 2026-10-23 까지만 영업한다고 적혀 있어 문을 닫음으로 뺀다.",
+   "external_place_id": "ChIJe0HHf5KRQTUR-BtgTl31eQs",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68510,
+   "wrong_place_id": 20323,
+   "shortcode": "DhH2StOgTHp",
+   "media_id": 25995,
+   "wrong_place_name": "스미게키죠 무사시자",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "글쓴이가 최근 이슈를 들어 가지 말라고 적은 가게라 연결을 뺀다(2026-12-31 정콩 디스코드 답).",
+   "external_place_id": "ChIJU-HAnpaRQTURwxqU4EbTMYg",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68520,
+   "wrong_place_id": 38033,
+   "shortcode": "DhH2StOgTHp",
+   "media_id": 25995,
+   "wrong_place_name": "스즈카케 본점",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJAQAAAMWRQTURx9Iw2BxImJU",
+    "name": "죠스이안 하카타 에키마에 본점",
+    "local_name": null,
+    "category": "음식점 > 간식",
+    "address": "2-chōme-19-29 Hakata Ekimae, Hakata Ward, Fukuoka, 812-0011",
+    "latitude": 33.5918919,
+    "longitude": 130.4168397,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "글은 죠스이안 하카타역 앞 본점을 소개했는데 다른 화과자점인 스즈카케 본점이 붙었다."
+   },
+   "already_linked": null,
+   "reason": "글은 죠스이안 하카타역 앞 본점을 소개했는데 다른 화과자점인 스즈카케 본점이 붙었다.",
+   "external_place_id": "ChIJ6zU6eMiRQTUR7EQ8viREEcc",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68538,
+   "wrong_place_id": 38043,
+   "shortcode": "DhVJk7kI757",
+   "media_id": 26009,
+   "wrong_place_name": "오레노카츠 과천정보타운점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "2014387180",
+    "name": "전보",
+    "address": "대구 중구 봉산동 136-49",
+    "road_address": "대구 중구 봉산문화2길 40-5",
+    "latitude": 35.86381824453353,
+    "longitude": 128.59717634006503,
+    "category": "음식점 > 일식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "(흑돼지) 특로스카츠 정식 (로스 + 가브리살)",
+      "price": 16000
+     },
+     {
+      "name": "(흑돼지) 로스카츠 정식 (등심)",
+      "price": 13000
+     },
+     {
+      "name": "히레카츠 정식 (안심)",
+      "price": 14000
+     },
+     {
+      "name": "모듬카츠 정식 (로스카츠 + 히레 2p)",
+      "price": 17000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/2014387180",
+     "menus": "https://place.map.kakao.com/2014387180"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "칸의 가게는 대구 봉산동의 새 돈까스집 전보인데, 이름이 비슷한 과천 오레노카츠 과천정보타운점이 붙었다. 카카오의 전보는 봉산동 136-49 에 있고 2026년 11월 신상 돈카츠집이라는 후기가 여럿이다."
+  },
+  {
+   "link_id": 68595,
+   "wrong_place_id": 38073,
+   "shortcode": "Dhh9oeGT2Rd",
+   "media_id": 26027,
+   "wrong_place_name": "간소 하카타 멘타이쥬",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJk7fg25ORQTUR_LiBkFzRC94",
+    "name": "원조 하카타 멘타이쥬",
+    "local_name": "元祖博多めんたい重 西中洲",
+    "category": "음식점 > 일식",
+    "address": "6-15 Nishinakasu, Chuo Ward, Fukuoka, 810-0002",
+    "latitude": 33.591250699999996,
+    "longitude": 130.404067,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 후보 번호를 열어 확인했다. 주소가 물음과 같고 매장 내 식사가 된다고 나오며 화면 소개에 라멘도 있다."
+   },
+   "already_linked": null,
+   "reason": "붙은 곳은 JR 하카타역의 포장 전문 매장인데 화면은 매장 식사라 니시나카스 본점이 맞음",
+   "external_place_id": "ChIJ8RYWpR-RQTURdjjc-5MYwp4",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68606,
+   "wrong_place_id": 19807,
+   "shortcode": "DgwCEEmxvFi",
+   "media_id": 26030,
+   "wrong_place_name": "심신",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "442991872",
+    "name": "스시심신",
+    "address": "대구 동구 신천동 426-1",
+    "road_address": "대구 동구 동부로32길 3",
+    "latitude": 35.876662824124494,
+    "longitude": 128.63059361967925,
+    "category": "음식점 > 일식 > 초밥,롤",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "모듬스시(10p)",
+      "price": 18000
+     },
+     {
+      "name": "크림새우(5P)",
+      "price": 8000
+     },
+     {
+      "name": "특선(12p)",
+      "price": 26000
+     },
+     {
+      "name": "반반초밥(광어,연어)(10p)",
+      "price": 18000
+     },
+     {
+      "name": "시마아지초밥(10p)",
+      "price": 30000
+     },
+     {
+      "name": "대방어초밥(10p)(계절메뉴)",
+      "price": 32000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/442991872",
+     "menus": "https://place.map.kakao.com/442991872"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "스시 심신은 동대구역 근처 동부로32길 3 지하1층의 판초밥집이고, 붙은 심신은 같은 사장이 하는 교동의 이자카야라 다른 매장이다. 카카오 검색 API 에는 안 나오지만 장소 화면이 정상으로 열리는 기록이다(다른 글 DewOzCah1Nz 의 연결 67994 와 같은 장소)."
+  },
+  {
+   "link_id": 68675,
+   "wrong_place_id": 38093,
+   "shortcode": "DhiECr8nyW9",
+   "media_id": 26032,
+   "wrong_place_name": "두툼 산남본점",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1443207558",
+    "name": "두툼스시",
+    "address": "부산 부산진구 전포동 692-3",
+    "road_address": "부산 부산진구 동천로 56",
+    "latitude": 35.15358766595033,
+    "longitude": 129.0627243191289,
+    "category": "음식점 > 일식 > 초밥,롤",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "제대로 한 판 (12p)",
+      "price": 31000
+     },
+     {
+      "name": "두툼한 한 판 (12p)",
+      "price": 25000
+     },
+     {
+      "name": "정갈한 한 판 (10p)",
+      "price": 19000
+     },
+     {
+      "name": "참다랑어 한 판 (10p)",
+      "price": 35000
+     },
+     {
+      "name": "광어 5p 연어 5p 한 판",
+      "price": 24000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1443207558",
+     "menus": "https://place.map.kakao.com/1443207558"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "청주의 두툼 산남본점이 붙었는데 글은 부산 전포동 두툼스시다. 카카오맵 화면에서 같은 이름과 주소의 가게를 확인했다."
+  },
+  {
+   "link_id": 68676,
+   "wrong_place_id": 38094,
+   "shortcode": "DhiECr8nyW9",
+   "media_id": 26032,
+   "wrong_place_name": "선옥빌라",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1596441155",
+    "name": "부산선옥",
+    "address": "부산 수영구 민락동 174-1",
+    "road_address": "부산 수영구 민락로27번길 27",
+    "latitude": 35.1565425925152,
+    "longitude": 129.12099856414955,
+    "category": "음식점 > 한식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "17:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "24:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "15:00",
+        "closesAt": "24:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "시골된장찌개",
+      "price": 6000
+     },
+     {
+      "name": "지리산 흑돼지 모듬 (440g)",
+      "price": 53000
+     },
+     {
+      "name": "지리산 흑돼지 오겹살 (440g)",
+      "price": 52000
+     },
+     {
+      "name": "시골잔치국수 (온/냉)",
+      "price": 6500
+     },
+     {
+      "name": "비빔국수",
+      "price": 6500
+     },
+     {
+      "name": "비빔밥",
+      "price": 3500
+     },
+     {
+      "name": "철마한우 육회",
+      "price": 20000
+     },
+     {
+      "name": "철마한우 육회비빔밥",
+      "price": 12000
+     },
+     {
+      "name": "차돌박이 육회 세트",
+      "price": 55000
+     },
+     {
+      "name": "점심특선 제육정식",
+      "price": 12000
+     },
+     {
+      "name": "지리산 흑돼지 항정살 (110g)",
+      "price": 14000
+     },
+     {
+      "name": "지리산 흑돼지 가브리살 (110g)",
+      "price": 13000
+     },
+     {
+      "name": "강원도 백돼지 오겹살 (440g)",
+      "price": 44000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1596441155",
+     "menus": "https://place.map.kakao.com/1596441155"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "서구 동대신동의 빌라가 붙었는데 글은 광안리 흑돼지집 부산선옥이다. 카카오맵 화면에서 같은 이름과 주소의 가게를 확인했다."
+  },
+  {
+   "link_id": 68689,
+   "wrong_place_id": 38102,
+   "shortcode": "Dhjjn4ykvFX",
+   "media_id": 26034,
+   "wrong_place_name": "카페공공장소",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1971514283",
+    "name": "공공장소",
+    "address": "서울 마포구 대흥동 20-10",
+    "road_address": "서울 마포구 대흥로21길 11",
+    "latitude": 37.5533110731496,
+    "longitude": 126.94519397237046,
+    "category": "음식점 > 카페 > 커피전문점",
+    "telephone": "0502-5554-9282",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": []
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "09:00",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "레몬 망고스틴 에이드 (vegan)",
+      "price": 6000
+     },
+     {
+      "name": "시오콘부 오니기리",
+      "price": 5500
+     },
+     {
+      "name": "시오 오니기리 + 음료 1잔",
+      "price": 8000
+     },
+     {
+      "name": "아메리카노",
+      "price": 4000
+     },
+     {
+      "name": "카페 라떼",
+      "price": 5000
+     },
+     {
+      "name": "바닐라 라떼",
+      "price": 5500
+     },
+     {
+      "name": "아몬드 라떼 (vegan)",
+      "price": 5500
+     },
+     {
+      "name": "콜드브루",
+      "price": 5000
+     },
+     {
+      "name": "자몽 에이드",
+      "price": 6000
+     },
+     {
+      "name": "시즈널 티 (vegan)",
+      "price": 5000
+     },
+     {
+      "name": "말차 라떼",
+      "price": 6500
+     },
+     {
+      "name": "시오 오니기리 (vegan)",
+      "price": 4500
+     },
+     {
+      "name": "명란마요 오니기리",
+      "price": 5500
+     },
+     {
+      "name": "휘낭시에",
+      "price": 3000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1971514283",
+     "menus": "https://place.map.kakao.com/1971514283"
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "캡션 주소로는 암사동 카페공공장소가 맞지만 카드가 이대역, 애견동반, 오니기리라고 적었고, 네이버 12월 후기에서 이대역 근처 대흥동 공공장소가 오니기리를 팔고 애견동반이 되는 것을 확인했다. 캡션 주소와 설명이 다른 지점을 가리키면 설명과 맞는 곳으로 붙인다(2026-11-11 결정)."
+  },
+  {
+   "link_id": 68709,
+   "wrong_place_id": 38118,
+   "shortcode": "DhjlSdaCFkq",
+   "media_id": 26041,
+   "wrong_place_name": "시모키타자와 역",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJw_teZ_8hGGARgsSeLR2OLjM",
+    "name": "시모키타자와",
+    "local_name": "下北沢",
+    "category": null,
+    "address": "Shimokitazawa, Kitazawa, Setagaya City, Tokyo 155-0031",
+    "latitude": 35.665786,
+    "longitude": 139.66986269999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "글은 역이 아니라 빈티지 거리를 소개했으므로 시모키타자와 동네로 바꾼다."
+   },
+   "already_linked": null,
+   "reason": "글은 역이 아니라 빈티지 거리를 소개했으므로 시모키타자와 동네로 바꾼다.",
+   "external_place_id": "ChIJM2EpmmvzGGARXV5tNZ86xGY",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68748,
+   "wrong_place_id": 38142,
+   "shortcode": "DhReE89jBf-",
+   "media_id": 26046,
+   "wrong_place_name": "하코다테 아침시장 에키니 시장",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJeXY1FwDznl8RU1-bH39yyfg",
+    "name": "函館朝市",
+    "local_name": "函館朝市",
+    "category": null,
+    "address": "11-12 Wakamatsuchō, Hakodate, Hokkaido 040-0063",
+    "latitude": 41.7722821,
+    "longitude": 140.7252603,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 모름: 아침시장 전체를 가리키는 상업 지구 기록(리뷰 150개)을 골랐고 폐업 표시는 없다. 화면 번지는 11-12 로 물음의 9-19 와 다르다. 9-19 는 지금 붙은 에키니 시장이고, 후보 ChIJ__8_-aHznl8RZ3sWVLjqLr8 은 딸린 시설인 하코다테 아침 시장 광장(9-22)이라 쓰지 않았다."
+   },
+   "already_linked": null,
+   "reason": "글은 아침시장 전체를 소개했는데 시장 안 건물 하나인 에키니 시장이 붙음",
+   "external_place_id": "ChIJ9Th38KHznl8RlR8a2ny1fuQ",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68752,
+   "wrong_place_id": 33893,
+   "shortcode": "DhPwM2omdos",
+   "media_id": 26050,
+   "wrong_place_name": "후시미이나리 역",
+   "map_provider": "GOOGLE",
+   "correct": null,
+   "correct_google": {
+    "google_place_id": "ChIJIW0uPRUPAWAR6eI6dRzKGns",
+    "name": "후시미 이나리 신사",
+    "local_name": null,
+    "category": "관광명소",
+    "address": "68 Fukakusa Yabunouchichō, Fushimi Ward, Kyoto, 612-0882",
+    "latitude": 34.9676945,
+    "longitude": 135.7791876,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "글은 도리이 터널이 있는 신사를 소개했는데 전철역이 붙었다."
+   },
+   "already_linked": null,
+   "reason": "글은 도리이 터널이 있는 신사를 소개했는데 전철역이 붙었다.",
+   "external_place_id": "ChIJJ8ZxRUAPAWARzn4mLqPWPDg",
+   "country_code": "JP"
+  },
+  {
+   "link_id": 68854,
+   "wrong_place_id": 38171,
+   "shortcode": "DhAT6hPTHUh",
+   "media_id": 26065,
+   "wrong_place_name": "부평맛집머거바바",
+   "map_provider": "KAKAO",
+   "correct": {
+    "kakao_place_id": "1724136857",
+    "name": "부평시장맛집머거바바",
+    "address": "인천 부평구 부평동 252-35",
+    "road_address": "인천 부평구 부흥로304번길 27",
+    "latitude": 37.49694859965175,
+    "longitude": 126.72570577345444,
+    "category": "음식점 > 한식",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:00",
+        "closesAt": "19:30"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1724136857",
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "글은 부평시장 안 2호점(부흥로304번길 27 가동 7호)을 소개했는데 부평역 쪽 1호점(경원대로 1408)이 붙었다. 카카오맵 화면에서 같은 주소의 부평시장맛집머거바바가 영업 중으로 확인됐다."
+  }
+ ],
+ "adds": [
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 13,
+   "name_in_post": "아오이에오",
+   "place": {
+    "kakao_place_id": "896863042",
+    "name": "누키집",
+    "address": "제주특별자치도 서귀포시 성산읍 수산리 1229-6",
+    "road_address": "제주특별자치도 서귀포시 성산읍 중산간동로 3242",
+    "latitude": 33.448878197391636,
+    "longitude": 126.88049967630333,
+    "category": "가정,생활 > 생활용품점 > 인테리어장식판매",
+    "telephone": "0502-5554-8419",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "12:30",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "12:30",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "12:30",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "12:30",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "12:30",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "12:30",
+        "closesAt": "18:00"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "12:30",
+        "closesAt": "18:00"
+       }
+      ]
+     }
+    ],
+    "menus": null,
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/896863042",
+     "menus": null
+    }
+   },
+   "seen": "캡션 감성 소품샵 2번, slide_02.jpg 목록, slide_12.jpg 의 AOEAO 글자",
+   "reason": "블로그 후기가 아오이에오(AOEAO)의 주소를 성산읍 중산간동로 3242 로 적고, 2026년 10월 뒤 같은 가게가 누키집으로 이름을 바꿨다고 적었다. 카카오의 누키집이 같은 주소에서 영업 중이다."
+  },
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "order": 23,
+   "name_in_post": "소품샵 제주 시점",
+   "place": null,
+   "seen": "slide_02.jpg 목록 카드 셋째 줄 맨 위(캡션에는 없음)",
+   "reason": "2026-11-11 블로그 후기가 「제주 시점(현 소품샵 뮤트)」, 「소품샵 뮤트(구 제주 시점)」이라고 적었다. 제주 시점은 사계북로 95 에 있었고 뮤트는 같은 사계리의 사계북로 52 에서 영업 중이며, 둘 다 직접 찍은 제주 풍경 사진 소품을 판다."
+  },
+  {
+   "shortcode": "DhZ4jzBIzXS",
+   "media_id": 25886,
+   "order": 3,
+   "name_in_post": "잇푸도 라멘",
+   "place": null,
+   "seen": "캡션 DAY 3 과 slide_04, slide_01 의 외관 사진",
+   "reason": "들러서 먹은 가게로 소개한 칸이 비어 있음. 같은 여행을 정리한 네이버 블로그 두 편(2026-12-12, 2026-12-26)이 다이묘 본점으로 적음",
+   "google": {
+    "google_place_id": "ChIJp4jr2YWRQTURlukDn-hRPMc",
+    "name": "잇푸도 라멘 다이묘 본점",
+    "local_name": "一風堂 大名本店",
+    "category": "음식점 > 일식",
+    "address": "1-chōme-13-14 Daimyō, Chuo Ward, Fukuoka, 810-0041",
+    "latitude": 33.5878503,
+    "longitude": 130.3958513,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "영업 중: 지점 이름과 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "잇푸도 다이묘 본점",
+    "local_name": "博多一風堂 大名本店",
+    "address": "福岡県福岡市中央区大名1-13-14",
+    "note": "3일차 3번 칸. 같은 여행을 정리한 블로그 두 편으로 지점 확인"
+   }
+  },
+  {
+   "shortcode": "DhZ4jzBIzXS",
+   "media_id": 25886,
+   "order": 7,
+   "name_in_post": "키와미야 함바그",
+   "place": null,
+   "seen": "캡션 DAY 4 「키와미야 함바그도 추천한대」, slide_07 의 極味や 외관 사진",
+   "reason": "들어가지는 못했지만 사진 카드가 꼭 가 보라고 추천한 가게임. 블로그(2026-12-26)가 하카타의 키와미야로 적었고 하카타역 지하 키스이마루로 발길을 돌린 동선과 맞음",
+   "google": {
+    "google_place_id": "ChIJa0q-tceRQTURqf6Iykla6HI",
+    "name": "키와미야 함바그 하카타점",
+    "local_name": "極味や 博多店",
+    "category": "음식점 > 양식",
+    "address": "2-1 Hakataekichūōgai, Hakata Ward, Fukuoka, 812-0012",
+    "latitude": 33.5917564,
+    "longitude": 130.41965840000003,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 후보 번호를 열어 사진을 봤다. 붉은 소 그림의 KIWAMIYA 간판, 검은 골 벽, 나무 창과 문이 slide_07.jpg 와 같다. 위치는 하카타버스터미널이다."
+   },
+   "found_shop": {
+    "name": "키와미야 하카타점",
+    "local_name": "極味や 博多店",
+    "address": "福岡県福岡市博多区博多駅中央街2-1 博多バスターミナル1F",
+    "note": "4일차 마지막 칸. 길가 외관 사진과 하카타역 동선으로 확인"
+   }
+  },
+  {
+   "shortcode": "DhcWVkDDgrP",
+   "media_id": 25887,
+   "order": 4,
+   "name_in_post": "로바타 이토오카시",
+   "place": null,
+   "seen": "캡션 4번과 slide_10.jpg 의 「로바타야키 이토오카시」",
+   "reason": "다섯 곳 가운데 4번으로 소개했는데 연결이 없다. 해외 장소라 구글 지도에서 찾아야 한다.",
+   "google": {
+    "google_place_id": "ChIJP4BrBgCTQTUREyKl7OZ84fs",
+    "name": "로바타노이토오카시",
+    "local_name": null,
+    "category": "음식점 > 일식",
+    "address": "2-chōme-3-13 Ropponmatsu, Chuo Ward, Fukuoka, 810-0044",
+    "latitude": 33.5787435,
+    "longitude": 130.3784287,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "아침에 연어와 장어를 구워 주는 로바타 가게로 설명과 맞고 아침 8시에 연다."
+   },
+   "found_shop": {
+    "name": "로바타노 이토오카시",
+    "local_name": "炉端ノいとおかし",
+    "address": "福岡県福岡市中央区六本松2-3-13",
+    "note": "4번 칸. 타베로그의 가게 주소이고, 숯불에 굽는 연어와 장어, 솥밥 아침 식사 설명이 카드와 맞는다. 하루요시의 자매점 魚ト肴 いとおかし 와 다른 가게다."
+   }
+  },
+  {
+   "shortcode": "DhZelgrGENB",
+   "media_id": 25890,
+   "order": 3,
+   "name_in_post": "하카타 모츠나베 오오야마",
+   "place": null,
+   "seen": "캡션 셋째 칸과 slide_05.jpg, slide_06.jpg",
+   "reason": "아빠가 뽑은 1위로 소개한 식당인데 연결이 없다. 사진에 적힌 건물과 층으로 지점이 하나로 정해진다.",
+   "google": {
+    "google_place_id": "ChIJR1LW7_6RQTURS2u3kBO8Qdo",
+    "name": "하카타 모츠나베 오오야마 하카타 데이토스점",
+    "local_name": "博多もつ鍋 おおやま 博多デイトス店",
+    "category": "음식점",
+    "address": "〒812-0012 Fukuoka, Hakata Ward, Hakataekichūōgai, 1−１ 博多デイトス 地下B1",
+    "latitude": 33.5908784,
+    "longitude": 130.4216258,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 지하 1층 주소와 전화(092-475-8266)가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "하카타 모츠나베 오오야마 하카타 데이토스",
+    "local_name": "博多もつ鍋 おおやま 博多デイトス",
+    "address": "〒812-0012 福岡県福岡市博多区博多駅中央街1-1 博多デイトス B1F",
+    "note": "3번 칸. slide_05.jpg 의 「하카타 데이토스 지하 1층」이 구루나비(https://r.gnavi.co.jp/f158502/) 주소와 같다. 하카타역의 다른 지점(KITTE 博多, 카운터 KITTE 博多, 博多1番街)과 헷갈리지 않는다. 매장 전화 092-475-8266"
+   }
+  },
+  {
+   "shortcode": "DhaKkpKGCyD",
+   "media_id": 25891,
+   "order": 1,
+   "name_in_post": "코메다커피 가쓰야마점",
+   "place": null,
+   "seen": "slide_01.jpg 의 「① 코메다커피 가쓰야마점」, 컵의 Komeda 로고",
+   "reason": "칸 번호를 붙여 소개한 가게인데 연결이 없다. 고쿠라에서 가쓰야마 이름이 붙은 매장으로는 가쓰야마공원점이 확인됐다.",
+   "google": {
+    "google_place_id": "ChIJuxt9-oS5QzUR2frKgwJap3I",
+    "name": "코메다커피점 기타큐슈 가쓰야마공원점",
+    "local_name": null,
+    "category": "음식점 > 카페",
+    "address": "1-2 Jōnai, Kokurakita Ward, Kitakyushu, Fukuoka 803-0813",
+    "latitude": 33.8838928,
+    "longitude": 130.8763045,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "같은 계정의 DhZjFnQmNRs 글에 붙은 가쓰야마공원점과 같은 매장이다."
+   },
+   "found_shop": {
+    "name": "코메다커피 기타큐슈 가쓰야마공원점",
+    "local_name": "珈琲所コメダ珈琲店 北九州勝山公園店",
+    "address": "福岡県北九州市小倉北区城内1-2",
+    "note": "1번 칸. 주소와 이름은 타베로그와 기타큐슈시 공원 시설 안내에서 확인했다."
+   }
+  },
+  {
+   "shortcode": "DhaKkpKGCyD",
+   "media_id": 25891,
+   "order": 7,
+   "name_in_post": "쿄우스시",
+   "place": null,
+   "seen": "slide_07.jpg 의 「⑦ 쿄우스시, 2 Chome-6-5 Kyomachi, Kokurakita Ward」, 주문 화면의 「京寿司」",
+   "reason": "칸 번호와 주소를 붙여 소개한 회전초밥집인데 연결이 없다.",
+   "google": {
+    "google_place_id": "ChIJ-8T4WEy_QzURJF7C4RIyUrQ",
+    "name": "쿄우스시 고쿠라점",
+    "local_name": null,
+    "category": "음식점 > 일식",
+    "address": "2-chōme-6-5 Kyōmachi, Kokurakita Ward, Kitakyushu, Fukuoka 802-0002",
+    "latitude": 33.885961,
+    "longitude": 130.88052199999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "사진 카드의 주소가 고쿠라점과 같다."
+   },
+   "found_shop": {
+    "name": "쿄우스시 고쿠라점",
+    "local_name": "京寿司 小倉店",
+    "address": "福岡県北九州市小倉北区京町2-6-5",
+    "note": "7번 칸. 사진 주소와 핫페퍼 등 웹의 주소가 같다."
+   }
+  },
+  {
+   "shortcode": "DhbsTVpiDuh",
+   "media_id": 25922,
+   "order": 2,
+   "name_in_post": "멘쇼쿠",
+   "place": null,
+   "seen": "slide_01.jpg 오른쪽 위 「멘쇼쿠, 대구 동구 동부로 149 지하1층」",
+   "reason": "사진 목록이 소개한 가게인데 연결이 없다. 카카오 검색 API 에는 서울, 수원, 하남 매장만 있고 대구점이 없다. 네이버에는 「멘쇼쿠 신세계백화점 대구점, 동부로 149 지하1층」이 있고 2026-12 방문 후기도 있다."
+  },
+  {
+   "shortcode": "DhfQ-OLD40U",
+   "media_id": 25928,
+   "order": 1,
+   "name_in_post": "하카타 잇코샤 博多一幸舎",
+   "place": null,
+   "seen": "slide_01.jpg 카드와 그릇 글자 「博多一幸舎」, 「総本店」, 캡션 ①",
+   "reason": "게시물이 소개한 가게이고, 그릇 테두리에 総本店 이라고 적혀 있어 총본점으로 특정했다.",
+   "google": {
+    "google_place_id": "ChIJUR_XzPiRQTURld2g_9CGqto",
+    "name": "하카타 잇코샤 본점",
+    "local_name": "博多一幸舎 総本店",
+    "category": "음식점 > 일식",
+    "address": "3-chōme-23-12 Hakata Ekimae, Hakata Ward, Fukuoka, 812-0011",
+    "latitude": 33.5882183,
+    "longitude": 130.4170536,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 후보 번호를 열어 확인했다. 현지 이름이 総本店 이고 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "하카타 잇코샤 총본점",
+    "local_name": "博多一幸舎 総本店",
+    "address": "福岡県福岡市博多区博多駅前3-23-12",
+    "note": "캡션 ①번 칸. slide_01.jpg 그릇 아래쪽의 総本店 글자로 지점을 골랐고, 주소는 구루나비와 관광 안내 사이트(gltjp, crossroadfukuoka)에서 확인했다."
+   }
+  },
+  {
+   "shortcode": "DhfQ-OLD40U",
+   "media_id": 25928,
+   "order": 5,
+   "name_in_post": "멘야 카네토라 하카타점 麺や兼虎 博多店",
+   "place": null,
+   "seen": "slide_09.jpg 카드 「멘야 카네토라 하카타점 麺や兼虎 博多店」, 캡션 ⑤",
+   "reason": "게시물이 소개한 가게지만 하카타역 근처 매장이 둘(博多デイトス店, 2026-09-18 문을 연 博多駅前店)이고, 사진에는 그릇과 나무 상판만 있어 가를 수 없다."
+  },
+  {
+   "shortcode": "DgpEljdEumt",
+   "media_id": 25929,
+   "order": 1,
+   "name_in_post": "하카타 잇소우",
+   "place": null,
+   "seen": "캡션 1번째 칸, slide_01",
+   "reason": "같은 이름의 매장이 후쿠오카시에 여럿이고 칸에 지점 단서가 없어 비운다. 博多駅東本店, 祇園店, 中洲店 이 있다."
+  },
+  {
+   "shortcode": "DgpEljdEumt",
+   "media_id": 25929,
+   "order": 3,
+   "name_in_post": "부타소바 츠키야",
+   "place": null,
+   "seen": "캡션 3번째 칸, slide_05",
+   "reason": "같은 이름의 매장이 후쿠오카시에 여럿이고 칸에 지점 단서가 없어 비운다. 中洲 본점과 大名店 이 있다."
+  },
+  {
+   "shortcode": "DhUXJIWtw2x",
+   "media_id": 25930,
+   "order": 2,
+   "name_in_post": "멘야 카네토라 하카타역점 (신상 오픈)",
+   "place": null,
+   "seen": "캡션 「📍웨이팅 가장 적은 곳 하카타역점 (신상 오픈), 텐진 니시도리점」",
+   "reason": "글 제목이 웨이팅 가장 적은 곳을 함께 알려 준다고 했고 캡션이 지점 이름을 직접 적었다. 댓글로 주는 것은 구글맵 링크라서 적힌 이름은 찾는다.",
+   "google": {
+    "google_place_id": "ChIJ03ycdgCRQTURU_gpeJzGAt4",
+    "name": "麺や兼虎 博多駅前店",
+    "local_name": "麺や兼虎 博多駅前店",
+    "category": "음식점 > 일식",
+    "address": "4-chōme-38-10 Hakata Ekimae, Hakata Ward, Fukuoka, 812-0011",
+    "latitude": 33.5869263,
+    "longitude": 130.4209096,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "2026-09-18 에 문을 연 博多駅前店 이 「신상 오픈」과 맞는다. 2020년에 연 博多デイトス店 은 아니다."
+   },
+   "found_shop": {
+    "name": "멘야 카네토라 하카타에키마에점",
+    "local_name": "麺や兼虎 博多駅前店",
+    "address": "福岡県福岡市博多区博多駅前4-38-10 ビエラ博多テラス2号",
+    "note": "2026-09-18 개점이라 「신상 오픈」과 맞는다(워커플러스 기사). 2020년에 연 하카타 데이토스점이 아니다. 저장소 Google 조회 기록의 장소 ID 는 ChIJ03ycdgCRQTURU_gpeJzGAt4 이다."
+   }
+  },
+  {
+   "shortcode": "DhUXJIWtw2x",
+   "media_id": 25930,
+   "order": 3,
+   "name_in_post": "멘야 카네토라 텐진 니시도리점",
+   "place": null,
+   "seen": "캡션 「📍웨이팅 가장 적은 곳 하카타역점 (신상 오픈), 텐진 니시도리점」",
+   "reason": "2번 칸과 같은 까닭으로 소개한 장소로 봤고, 지점명과 같은 매장이 한 곳이다.",
+   "google": {
+    "google_place_id": "ChIJga4C29qRQTURebVcUmXjOK0",
+    "name": "멘야카네토라 니시도리점",
+    "local_name": "麺や兼虎 天神西通り店",
+    "category": "음식점 > 일식",
+    "address": "〒810-0041 Fukuoka, Chuo Ward, Daimyō, 1-chōme−14−４５ Qiz Tenjin, 1階",
+    "latitude": 33.5877441,
+    "longitude": 130.39655009999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "2026-03-01 에 문을 연 天神西通り店 이다."
+   },
+   "found_shop": {
+    "name": "멘야 카네토라 텐진 니시도리점",
+    "local_name": "麺や兼虎 天神西通り店",
+    "address": "福岡県福岡市中央区大名1-14-45 Qiz TENJIN 1F",
+    "note": "구루나비와 지역 기사에서 주소를 확인했다. 저장소 Google 조회 기록의 장소 ID 는 ChIJga4C29qRQTURebVcUmXjOK0 이다."
+   }
+  },
+  {
+   "shortcode": "DhfidzTGFpz",
+   "media_id": 25944,
+   "order": 2,
+   "name_in_post": "코킨짱",
+   "place": null,
+   "seen": "slide_08 「여기도 텐진 유명한 야타이 중 하나인 코킨짱, 줄이 제일 길었는데 구글 지도 후기는 낮아서 패스했습니다」와 小金ちゃん 간판",
+   "reason": "글쓴이가 줄이 길고 후기가 낮아 들르지 않았다고 적은 곳이라 붙이지 않는다."
+  },
+  {
+   "shortcode": "DhfidzTGFpz",
+   "media_id": 25944,
+   "order": 3,
+   "name_in_post": "야타이 겐카이",
+   "place": null,
+   "seen": "slide_09 「여기는 튀김이 유명한 야타이 겐카이」와 玄海 천막",
+   "reason": "캡션에는 없지만 사진 카드가 이름과 특징으로 따로 소개한 가게임(2026-11-11 기준)",
+   "google": {
+    "google_place_id": "ChIJo-IIvI-RQTUR0XejZudj370",
+    "name": "야타이 겐카이",
+    "local_name": "玄海",
+    "category": "음식점 > 일식",
+    "address": "2-chōme-14-13 Tenjin, Chuo Ward, Fukuoka, 810-0001",
+    "latitude": 33.5912998,
+    "longitude": 130.3959682,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "영업 중: 한국어 이름이 글과 같고 위치가 Tenjin Mitsui Building 으로 나온다. 소유자가 12월 30일부터 1월 4일까지 쉰다고 이틀 전에 알렸다."
+   },
+   "found_shop": {
+    "name": "야타이 겐카이",
+    "local_name": "玄海",
+    "address": "福岡県福岡市中央区天神2-14-13 天神三井ビル 앞",
+    "note": "텐진의 튀김 포장마차. 타베로그 주소로 확인"
+   }
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "order": 1,
+   "name_in_post": "27위 らーめんMAIKAGURA",
+   "place": null,
+   "seen": "slide_01.jpg",
+   "reason": "순위 사진이 소개한 라멘집인데 연결이 없다. 가게 이름으로 웹에서 주소를 찾았다.",
+   "google": {
+    "google_place_id": "ChIJR_U7xtzzGGARd-tPEvW_Bww",
+    "name": "Ramen MAIKAGURA",
+    "local_name": "らーめんMAIKAGURA",
+    "category": "음식점 > 일식",
+    "address": "1-chōme-38-4 Funabashi, Setagaya City, Tokyo 156-0055",
+    "latitude": 35.6480617,
+    "longitude": 139.6189794,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 현지 이름과 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "라멘 마이카구라",
+    "local_name": "らーめんMAIKAGURA",
+    "address": "東京都世田谷区船橋1-38-4 第3内藤ビル1F",
+    "note": "구루나비 가게 화면의 주소"
+   }
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "order": 2,
+   "name_in_post": "26위 中華そば 児ノ木",
+   "place": null,
+   "seen": "slide_02.jpg",
+   "reason": "순위 사진이 소개한 라멘집인데 연결이 없다. 가게 이름으로 웹에서 주소를 찾았다.",
+   "google": {
+    "google_place_id": "ChIJcfNjq0qNGGAR85uEvWpN2SY",
+    "name": "츄카소바 치고노키",
+    "local_name": "中華そば 児ノ木",
+    "category": "음식점 > 일식",
+    "address": "1-chōme-5-3 Kamiochiai, Shinjuku City, Tokyo 161-0034",
+    "latitude": 35.7112214,
+    "longitude": 139.6912882,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 이름이 게시물과 같고 번지가 물음의 上落合1-5-3 과 같아 주소도 확인됐다."
+   },
+   "found_shop": {
+    "name": "츄카소바 치고노키",
+    "local_name": "中華そば 児ノ木",
+    "address": "東京都新宿区上落合1-5-3",
+    "note": "라멘 게시판 글의 주소이고 오치아이역 니보시 라멘집이다. 근거가 하나라 구글 지도에서 확인한다."
+   }
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "order": 4,
+   "name_in_post": "24위 三馬路 東京店",
+   "place": null,
+   "seen": "slide_04.jpg",
+   "reason": "순위 사진이 소개한 라멘집인데 연결이 없다. 가게 이름으로 웹에서 주소를 찾았다.",
+   "google": {
+    "google_place_id": "ChIJcYmgSLmNGGAR0VKbc24wuTc",
+    "name": "산마로 도쿄점",
+    "local_name": "三馬路 東京店",
+    "category": "음식점 > 일식",
+    "address": "〒101-0047 Tokyo, Chiyoda City, Uchikanda, 2-chōme−9−６ 祥司ビル １F",
+    "latitude": 35.691052,
+    "longitude": 139.768203,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 한국어 이름과 현지 이름이 게시물과 같고 간다(内神田)에 있다."
+   },
+   "found_shop": {
+    "name": "산마로 도쿄점",
+    "local_name": "三馬路 東京店",
+    "address": "東京都千代田区内神田2-9-6 祥司ビル1F",
+    "note": "타베로그 지도 화면 제목과 다른 소개 화면의 주소가 같다."
+   }
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "order": 6,
+   "name_in_post": "22위 中華蕎麦 とみ田(치바 마쓰도)",
+   "place": null,
+   "seen": "slide_06.jpg",
+   "reason": "순위 사진이 소개한 라멘집인데 연결이 없다. 가게 이름으로 웹에서 주소를 찾았다.",
+   "google": {
+    "google_place_id": "ChIJYXI0-PuEGGARXIOhhARUK5A",
+    "name": "중화소바 토미타",
+    "local_name": "中華蕎麦 とみ田",
+    "category": "음식점 > 일식",
+    "address": "〒271-0092 Chiba, Matsudo, １３３９ 高橋ビル",
+    "latitude": 35.7818,
+    "longitude": 139.9009632,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 마쓰도 1339 高橋ビル 주소가 물음과 같다. 화면 이름에는 松戸本店 이 붙어 있지 않다."
+   },
+   "found_shop": {
+    "name": "중화소바 토미타",
+    "local_name": "中華蕎麦 とみ田",
+    "address": "千葉県松戸市松戸1339 高橋ビル1F",
+    "note": "칸의 「치바 마쓰도」와 맞는 본점"
+   }
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "order": 7,
+   "name_in_post": "21위 饗 くろ㐂",
+   "place": null,
+   "seen": "slide_07.jpg",
+   "reason": "순위 사진이 소개한 라멘집인데 연결이 없다. 가게 이름으로 웹에서 주소를 찾았다.",
+   "google": {
+    "google_place_id": "ChIJS8OvPXW7JhUR8k9BFBbhfr4",
+    "name": "모테나시 쿠로키",
+    "local_name": "饗 くろ㐂",
+    "category": "음식점 > 일식",
+    "address": "1-chōme-28-9 Asakusabashi, Taito City, Tokyo 111-0053",
+    "latitude": 35.6979964,
+    "longitude": 139.7854476,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 임시 휴업: 옮긴 뒤의 아사쿠사바시 주소가 맞고, 화면에 폐업이 아니라 임시 휴업으로 나온다."
+   },
+   "found_shop": {
+    "name": "모테나시 쿠로키",
+    "local_name": "饗 くろ㐂",
+    "address": "東京都台東区浅草橋1-28-9 ROJI ASAKUSABASHI 1F",
+    "note": "2023-10 에 아키하바라에서 옮긴 지금 주소"
+   }
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "order": 9,
+   "name_in_post": "19위 麺屋 吉左右",
+   "place": null,
+   "seen": "slide_09.jpg",
+   "reason": "순위 사진이 소개한 라멘집인데 연결이 없다. 가게 이름으로 웹에서 주소를 찾았다.",
+   "google": {
+    "google_place_id": "ChIJUw3I7gCJGGAR6TjWq52Kz5c",
+    "name": "멘야 킷소우",
+    "local_name": "麺屋 吉左右",
+    "category": "음식점 > 일식",
+    "address": "〒135-0016 Tokyo, Koto City, Tōyō, 1-chōme−11−３ 桜興業桜マンション",
+    "latitude": 35.668467899999996,
+    "longitude": 139.8103078,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 주소가 물음과 같다. 영업시간은 비어 있지만 방문자 글이 12월 24일에 먹었다고 적었고 폐업 표시가 없다."
+   },
+   "found_shop": {
+    "name": "멘야 킷소우",
+    "local_name": "麺屋 吉左右",
+    "address": "東京都江東区東陽1-11-3",
+    "note": "東陽4-3-1 로 적은 글도 하나 있어 구글 지도에서 확인한다."
+   }
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "order": 10,
+   "name_in_post": "18위 博多ラーメン 和",
+   "place": null,
+   "seen": "slide_10.jpg",
+   "reason": "순위 사진이 소개한 라멘집인데 연결이 없다. 가게 이름으로 웹에서 주소를 찾았다.",
+   "google": {
+    "google_place_id": "ChIJd9xNX3-MGGARisknBcM_kQk",
+    "name": "하카타라멘 카즈",
+    "local_name": "博多ラーメン 和",
+    "category": "음식점 > 일식",
+    "address": "5-chōme-1-36 Akasaka, Minato City, Tokyo 107-0052",
+    "latitude": 35.6741251,
+    "longitude": 139.73598959999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 주소가 물음과 같다. 도쿄에서 같은 이름으로 다시 찾아도 이곳만 나온다."
+   },
+   "found_shop": {
+    "name": "하카타라멘 카즈",
+    "local_name": "博多ラーメン 和",
+    "address": "東京都港区赤坂5-1-36 すずふりビル1F",
+    "note": "다른 글은 赤坂3-16-3 伊勢幸ビル1F 로 적어 구글 지도에서 지금 주소를 확인한다."
+   }
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "order": 11,
+   "name_in_post": "17위 中華そば しば田",
+   "place": null,
+   "seen": "slide_11.jpg",
+   "reason": "순위 사진이 소개한 라멘집인데 연결이 없다. 가게 이름으로 웹에서 주소를 찾았다.",
+   "google": {
+    "google_place_id": "ChIJk_tBTZ_xGGARqrMDFbzZrdU",
+    "name": "츄카소바 시바타",
+    "local_name": "中華そば しば田",
+    "category": "음식점 > 일식",
+    "address": "1-chōme-8-12 Motoizumi, Komae, Tokyo 201-0013",
+    "latitude": 35.6319124,
+    "longitude": 139.57663119999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 옮긴 뒤의 고마에 주소이고, 한 달 전 방문자 글도 새 자리에 다시 왔다고 적었다. 화면을 본 날은 영업 종료로만 나오고 다음 영업 시각은 없었다."
+   },
+   "found_shop": {
+    "name": "츄카소바 시바타",
+    "local_name": "中華そば しば田",
+    "address": "東京都調布市若葉町2-25-20",
+    "note": "센가와역 매장이고 塩そば 메뉴도 맞는다."
+   }
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "order": 12,
+   "name_in_post": "16위 Homemade Ramen 麦苗",
+   "place": null,
+   "seen": "slide_12.jpg",
+   "reason": "순위 사진이 소개한 라멘집인데 연결이 없다. 가게 이름으로 웹에서 주소를 찾았다.",
+   "google": {
+    "google_place_id": "ChIJrQzBu9JhGGARkSY8fZeEU_8",
+    "name": "무기나에",
+    "local_name": "Homemade Ramen 麦苗",
+    "category": "음식점 > 일식",
+    "address": "6-chōme-11-10 Minamiōi, Shinagawa City, Tokyo 140-0013",
+    "latitude": 35.5907765,
+    "longitude": 139.7328034,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 현지 이름과 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "홈메이드라멘 무기나에",
+    "local_name": "Homemade Ramen 麦苗",
+    "address": "東京都品川区南大井6-11-10",
+    "note": "미슐랭 가이드와 예약 화면의 주소가 같다. 니혼바시 지점은 2023년 개점 기사만 있어 본 매장으로 적었다."
+   }
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "order": 14,
+   "name_in_post": "14위 メヂカそば 吟魚",
+   "place": null,
+   "seen": "slide_14.jpg",
+   "reason": "순위 사진이 소개한 라멘집인데 연결이 없다. 가게 이름으로 웹에서 주소를 찾았다.",
+   "google": {
+    "google_place_id": "ChIJU4tLLSPjGGARl1AM0JbMKfc",
+    "name": "메지카소바 킨교",
+    "local_name": "メヂカそば 吟魚",
+    "category": "음식점 > 일식",
+    "address": "〒191-0021 Tokyo, Hino, Ishida, 2-chōme−９−１ アイビル 101",
+    "latitude": 35.6696094,
+    "longitude": 139.4191274,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 한국어 이름과 현지 이름이 게시물과 같고 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "메지카소바 킨교",
+    "local_name": "メヂカそば 吟魚",
+    "address": "東京都日野市石田2-9-1 アイビル1013",
+    "note": "만간지역 매장(전 이름 中華そば うお青)"
+   }
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "order": 15,
+   "name_in_post": "13위 支那そばや 戸塚本店(요코하마)",
+   "place": null,
+   "seen": "slide_15.jpg",
+   "reason": "순위 사진이 소개한 라멘집인데 연결이 없다. 가게 이름으로 웹에서 주소를 찾았다.",
+   "google": {
+    "google_place_id": "ChIJtzWnrZxaGGAR5HqTIxLJclM",
+    "name": "시나소바야",
+    "local_name": "支那そばや 戸塚本店",
+    "category": "음식점 > 일식",
+    "address": "〒244-0003 Kanagawa, Yokohama, Totsuka Ward, Totsukachō, ６００２−２",
+    "latitude": 35.4014011,
+    "longitude": 139.5318251,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 현지 이름이 게시물과 같다. 화면의 번지는 6002-2 로 물음의 4081-1 과 다르지만, 4081-1 로 찾아도 이 기록만 나오고 소유자가 2026-12-24 에 戸塚本店 메뉴를 올렸다."
+   },
+   "found_shop": {
+    "name": "시나소바야 도쓰카 본점",
+    "local_name": "支那そばや 戸塚本店",
+    "address": "神奈川県横浜市戸塚区戸塚町4081-1",
+    "note": "칸이 본점과 요코하마를 적었다."
+   }
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "order": 17,
+   "name_in_post": "11위 らぁ麺や 嶋",
+   "place": null,
+   "seen": "slide_17.jpg",
+   "reason": "순위 사진이 소개한 라멘집인데 연결이 없다. 가게 이름으로 웹에서 주소를 찾았다.",
+   "google": {
+    "google_place_id": "ChIJTT3M7M7zGGARwooMR53XFLE",
+    "name": "라멘야 시마",
+    "local_name": "らぁ麺や 嶋",
+    "category": "음식점 > 일식",
+    "address": "3-chōme-41-11 Honmachi, Shibuya, Tokyo 151-0071",
+    "latitude": 35.6883441,
+    "longitude": 139.68088749999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 이름이 같고 번지가 3-41-11 로 물음(3-41-12)과 한 자리 다르며 예약이 tablecheck 로 이어진다."
+   },
+   "found_shop": {
+    "name": "라멘야 시마",
+    "local_name": "らぁ麺や 嶋",
+    "address": "東京都渋谷区本町3-41-12",
+    "note": "예약 화면의 주소"
+   }
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "order": 18,
+   "name_in_post": "10위 中村麺三郎商店(본점은 가나가와현)",
+   "place": null,
+   "seen": "slide_18.jpg",
+   "reason": "순위 사진이 소개한 라멘집인데 연결이 없다. 가게 이름으로 웹에서 주소를 찾았다.",
+   "google": {
+    "google_place_id": "ChIJz7jHGQD9GGARU6IVuB-aQ_o",
+    "name": "Nakamura Menzaburo Shoten",
+    "local_name": "中村麺三郎商店",
+    "category": "음식점 > 일식",
+    "address": "〒252-0239 Kanagawa, Sagamihara, Chuo Ward, Chūō, 3-chōme−7−１０ 小野ビル",
+    "latitude": 35.5708145,
+    "longitude": 139.3717083,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 주소가 옛 자리 淵野辺4-37-23 가 아니라 相模原市中央区中央3-7-10 이고, 22시간 전에 올라온 방문자 글이 있어 지금 자리로 보았다."
+   },
+   "found_shop": {
+    "name": "나카무라멘자부로쇼텐",
+    "local_name": "中村麺三郎商店",
+    "address": "神奈川県相模原市中央区淵野辺4-37-23",
+    "note": "먹은 곳은 2026 나카노 라멘 축제이지만 끝난 행사이고, 칸이 가게 이름과 가나가와 본점을 함께 적어 본점으로 적었다."
+   }
+  },
+  {
+   "shortcode": "DhaoGwsn-ZB",
+   "media_id": 25963,
+   "order": 16,
+   "name_in_post": "三馬路 산마로",
+   "place": null,
+   "seen": "slide_16.jpg 의 「30위 三馬路 산마로, 니보시소바 1,200엔」",
+   "reason": "순위 칸으로 소개한 가게인데 연결이 없다.",
+   "google": {
+    "google_place_id": "ChIJcYmgSLmNGGAR0VKbc24wuTc",
+    "name": "산마로 도쿄점",
+    "local_name": "三馬路 東京店",
+    "category": "음식점 > 일식",
+    "address": "〒101-0047 Tokyo, Chiyoda City, Uchikanda, 2-chōme−9−６ 祥司ビル １F",
+    "latitude": 35.691052,
+    "longitude": 139.768203,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: todo2 의 id 229 에서 화면으로 확인한 같은 장소이고 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "산마로 도쿄점",
+    "local_name": "三馬路 東京店",
+    "address": "東京都千代田区内神田2-9-6 祥司ビル1F",
+    "note": "30위 칸. 도쿄 매장은 간다에 있고 煮干しそば 를 파는 것을 웹에서 확인했다."
+   }
+  },
+  {
+   "shortcode": "DhhnGVWApV2",
+   "media_id": 25964,
+   "order": 2,
+   "name_in_post": "츠키시마 몬자 오코게 사카에점",
+   "place": null,
+   "seen": "캡션 02번, slide_02, slide_07 의 주소 「栄3丁目9-29」",
+   "reason": "소개한 가게이고 사진에 이름과 주소가 함께 나온다.",
+   "google": {
+    "google_place_id": "ChIJjwi3GwBxA2ARNvgsyRf5Y58",
+    "name": "츠키시마 몬자 오카게 사카에점",
+    "local_name": null,
+    "category": "음식점 > 일식",
+    "address": "3-chōme-9-29 Sakae, Naka Ward, Nagoya, Aichi 460-0008",
+    "latitude": 35.167275,
+    "longitude": 136.903715,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "화면 확인으로 찾은 곳의 주소가 사진 속 주소와 같음"
+   },
+   "found_shop": {
+    "name": "츠키시마 몬자 오코게 사카에점",
+    "local_name": "月島もんじゃ おこげ 栄",
+    "address": "愛知県名古屋市中区栄3丁目9-29",
+    "note": "2번 칸. slide_07 앱 화면에 주소가 나온다. 웹 검색에서는 이 지점 페이지를 찾지 못했다."
+   }
+  },
+  {
+   "shortcode": "Dhh2KhlmJyk",
+   "media_id": 25971,
+   "order": 10,
+   "name_in_post": "오코노미야키 오모니",
+   "place": null,
+   "seen": "slide_03.jpg 오른쪽 위",
+   "reason": "사진 카드가 소개한 가게인데 연결이 없다. 주소는 타베로그 지도 화면 제목으로 확인했다.",
+   "google": {
+    "google_place_id": "ChIJTxIj5xzeAGARtjW3fhIKmJg",
+    "name": "오코노미야키 오모니",
+    "local_name": "お好み焼 オモニ",
+    "category": "음식점 > 일식",
+    "address": "3-chōme-3-2 Momodani, Ikuno Ward, Osaka, 544-0034",
+    "latitude": 34.6619822,
+    "longitude": 135.5359665,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 주소가 물음의 본점 주소와 같다. 화면 이름에는 본점 표시가 없다."
+   },
+   "found_shop": {
+    "name": "오코노미야키 오모니 본점",
+    "local_name": "お好み焼き オモニ 本店",
+    "address": "大阪府大阪市生野区桃谷3-3-2",
+    "note": "그랑프론트 오사카 지점도 있다. 칸에 지점 이름이 없고 다른 칸은 우메다점처럼 지점을 적었으므로 본점으로 보았다."
+   }
+  },
+  {
+   "shortcode": "Dhh2KhlmJyk",
+   "media_id": 25971,
+   "order": 14,
+   "name_in_post": "후나",
+   "place": null,
+   "seen": "slide_04.jpg 오른쪽 위",
+   "reason": "사진 카드가 소개한 가게인데 연결이 없다. 이름의 읽기, 평점, 업종, 결제 방법이 모두 맞는 곳은 fu-n@ 이다.",
+   "google": {
+    "google_place_id": "ChIJuzhGG7nnAGARkW5cIIPJkjM",
+    "name": "후나",
+    "local_name": "フーナ",
+    "category": "음식점 > 일식",
+    "address": "5-14 Naniwachō, Kita Ward, Osaka, 530-0022",
+    "latitude": 34.7078742,
+    "longitude": 135.51067849999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 게시물 slide_04.jpg 의 파란 줄무늬 접시에 파를 올린 달걀말이가 이 장소의 대표 사진과 같고, 한국어 이름과 정식집 업종도 같다. 현지 표기는 ふな 가 아니라 フーナ 다. 타베로그 평점과 현금 결제는 화면에서 확인하지 않았다."
+   },
+   "found_shop": {
+    "name": "후나",
+    "local_name": "fu-n@",
+    "address": "大阪府大阪市北区浪花町5-14",
+    "note": "웹에 적힌 타베로그 평점 3.65 가 칸과 같고, 식당 업종과 카드 결제 불가가 칸의 「현금 결제만 가능」과 맞는다."
+   }
+  },
+  {
+   "shortcode": "Dhh2KhlmJyk",
+   "media_id": 25971,
+   "order": 21,
+   "name_in_post": "얏코",
+   "place": null,
+   "seen": "slide_06.jpg 왼쪽 위",
+   "reason": "사진 카드가 소개한 쿠시카츠집인데 연결이 없다.",
+   "google": {
+    "google_place_id": "ChIJOWYUCWDnAGAR8C-vKClbT5g",
+    "name": "얏코",
+    "local_name": "名代串かつ やっこ",
+    "category": "음식점",
+    "address": "2-chōme-3-10 Ebisuhigashi, Naniwa Ward, Osaka, 556-0002",
+    "latitude": 34.6515919,
+    "longitude": 135.50613429999999,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 이름, 업종, 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "얏코",
+    "local_name": "串カツ やっこ",
+    "address": "大阪府大阪市浪速区恵美須東2-3-10",
+    "note": "신세카이의 쿠시카츠 노포로 웹 두 곳의 주소가 같다."
+   }
+  },
+  {
+   "shortcode": "De6vNn4vN6l",
+   "media_id": 25980,
+   "order": 2,
+   "name_in_post": "博多豊一",
+   "place": null,
+   "seen": "f03.jpg 와 촘촘한 프레임의 매장 간판 「博多豊一 HAKATA TOYOICHI」",
+   "reason": "초밥을 고르고 담는 장면이 이 간판의 매장으로 보이지만, 캡션은 장소를 湾岸市場 로만 적어 사용자 확인이 필요하다.",
+   "google": {
+    "google_place_id": "ChIJm3cMlvGRQTURjBegg6-RAVc",
+    "name": "하카타 토요이치",
+    "local_name": "博多豊一 ベイサイドプレイス博多",
+    "category": "음식점",
+    "address": "13-6 Chikkōhonmachi, Hakata Ward, Fukuoka, 812-0021",
+    "latitude": 33.603475599999996,
+    "longitude": 130.3989908,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 위치가 베이사이드 플레이스 하카타 1층이고 번지가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "하카타 토요이치 베이사이드 플레이스 하카타",
+    "local_name": "博多豊一 ベイサイドプレイス博多",
+    "address": "福岡県福岡市博多区築港本町13-6 ベイサイドプレイス博多",
+    "note": "영상 간판과 초밥 바이킹 안내판을 봤고, 웹 검색에서 같은 시설의 초밥 바이킹 가게로 확인했다."
+   }
+  },
+  {
+   "shortcode": "DelGXjpEz5z",
+   "media_id": 25982,
+   "order": 4,
+   "name_in_post": "우오키치",
+   "place": null,
+   "seen": "캡션 4번 칸 「우오키치, 텐진역」, slide_10.jpg 「텐진 솔라리아스테이지에서 아침식사로 유명한 곳, 명란젓갈 무제한」",
+   "reason": "사진 카드의 건물과 명란 무제한 설명이 한 매장과 맞는다.",
+   "google": {
+    "google_place_id": "ChIJM7ESsI-RQTURBvDZtmcUCUg",
+    "name": "우오키치",
+    "local_name": null,
+    "category": "음식점",
+    "address": "〒810-0001 Fukuoka, Chuo Ward, Tenjin, 2-chōme−11−３ ソラリアステージ地下 2階",
+    "latitude": 33.5901224,
+    "longitude": 130.3988497,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "건물과 이름과 명란 메뉴가 맞는다."
+   },
+   "found_shop": {
+    "name": "하카타 해산물 식당 우오키치",
+    "local_name": "博多海鮮食堂 魚吉",
+    "address": "福岡県福岡市中央区天神2-11-3 ソラリアステージ B2F",
+    "note": "구루나비에서 솔라리아스테이지 지하 2층과 명란 무제한을 확인했다."
+   }
+  },
+  {
+   "shortcode": "DUaIcZhkgLi",
+   "media_id": 25993,
+   "order": 3,
+   "name_in_post": "모츠나베 타슈",
+   "place": null,
+   "seen": "캡션 S급 식당과 모츠나베 목록",
+   "reason": "같은 이름의 매장이 후쿠오카시에 여럿이고 칸에 지점 단서가 없어 비운다. 大名本店(大名1-3-6)과 博多店(博多バスターミナル 1F) 등이 있다."
+  },
+  {
+   "shortcode": "DUaIcZhkgLi",
+   "media_id": 25993,
+   "order": 6,
+   "name_in_post": "키와미야 함바그",
+   "place": null,
+   "seen": "캡션 S급 식당과 함바그 목록",
+   "reason": "같은 이름의 매장이 후쿠오카시에 여럿이고 칸에 지점 단서가 없어 비운다. 博多店(博多バスターミナル 1F)과 福岡パルコ店(天神2-11-1 B1F)이 있다."
+  },
+  {
+   "shortcode": "DUaIcZhkgLi",
+   "media_id": 25993,
+   "order": 17,
+   "name_in_post": "타츠미스시",
+   "place": null,
+   "seen": "캡션 스시 목록",
+   "reason": "같은 이름의 매장이 후쿠오카시에 여럿이고 칸에 지점 단서가 없어 비운다. 総本店(下川端町8-5)과 岩田屋店 이 있다."
+  },
+  {
+   "shortcode": "DUaIcZhkgLi",
+   "media_id": 25993,
+   "order": 22,
+   "name_in_post": "나가하마우동",
+   "place": null,
+   "seen": "캡션 우동 목록",
+   "reason": "이름과 대표 메뉴(표고 우동)가 한 가게와 맞는다.",
+   "google": {
+    "google_place_id": "ChIJHdELAVaTQTURueDTx7RC80U",
+    "name": "나가하마우동 본점",
+    "local_name": "長浜うどん",
+    "category": "음식점 > 일식",
+    "address": "〒810-0072 Fukuoka, Chuo Ward, Nagahama, 2-chōme−5−5 港ビル 102号",
+    "latitude": 33.5919441,
+    "longitude": 130.38700649999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "표고우동이 간판 메뉴인 長浜うどん 한 곳으로 확인된다."
+   },
+   "found_shop": {
+    "name": "나가하마우동",
+    "local_name": "長浜うどん",
+    "address": "福岡県福岡市中央区長浜2-5 港ビル 1F",
+    "note": "캡션 우동 목록 「나가하마우동 - 표고우동」. 食べログ 와 crossroadfukuoka 의 주소이고 대표 메뉴가 椎茸うどん 이다. 전화 092-791-1333"
+   }
+  },
+  {
+   "shortcode": "DUaIcZhkgLi",
+   "media_id": 25993,
+   "order": 33,
+   "name_in_post": "히노데",
+   "place": null,
+   "seen": "캡션 카이센동 목록 「하카타역 지하1층」",
+   "reason": "이름, 업종, 하카타역 지하 1층이 모두 맞는다.",
+   "google": {
+    "google_place_id": "ChIJJdvBd8iRQTUR1lYxhyEhybQ",
+    "name": "히노데 하카타점",
+    "local_name": "日の出 博多",
+    "category": "음식점 > 일식",
+    "address": "〒812-0012 Fukuoka, Hakata Ward, Hakataekichūōgai, 1−１ デイトス B1F",
+    "latitude": 33.5906392,
+    "longitude": 130.4211291,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "하카타역에 바로 이어진 지하 구역의 海鮮丼 日の出 博多デイトス店 이 설명과 맞는다."
+   },
+   "found_shop": {
+    "name": "카이센동 히노데 하카타 데이토스점",
+    "local_name": "海鮮丼 日の出",
+    "address": "福岡県福岡市博多区博多駅中央街1-1 博多デイトス B1F",
+    "note": "캡션 카이센동 목록 「히노데 - 하카타역 지하1층」. 食べログ 주소와 맞는다."
+   }
+  },
+  {
+   "shortcode": "DUaIcZhkgLi",
+   "media_id": 25993,
+   "order": 38,
+   "name_in_post": "모츠나베 마에다야",
+   "place": null,
+   "seen": "캡션 모츠나베 목록",
+   "reason": "같은 이름의 매장이 후쿠오카시에 여럿이고 칸에 지점 단서가 없어 비운다. 総本店, 大名店, 博多店, 今泉店, 西中洲店 이 있다."
+  },
+  {
+   "shortcode": "DUaIcZhkgLi",
+   "media_id": 25993,
+   "order": 41,
+   "name_in_post": "니쿠이치",
+   "place": null,
+   "seen": "캡션 야키니꾸 목록",
+   "reason": "같은 이름의 매장이 후쿠오카시에 여럿이고 칸에 지점 단서가 없어 비운다. 薬院店(薬院3-16-34)과 博多店(博多駅南1-2-18) 등이 있다."
+  },
+  {
+   "shortcode": "DUaIcZhkgLi",
+   "media_id": 25993,
+   "order": 51,
+   "name_in_post": "타케토라",
+   "place": null,
+   "seen": "캡션 이자카야 목록 「교자+마파두부 (가성비 술집)」",
+   "reason": "春吉 매장과 親不孝通り店(天神3-4-14)이 있다. 마파두부 후기는 春吉 매장 것이고 親不孝通り店 의 ぐるなび 메뉴에는 마파두부가 보이지 않으나, 간접 단서라 사용자에게 묻는다.",
+   "google": {
+    "google_place_id": "ChIJmW_r25aRQTURwuYfgMdC480",
+    "name": "히토쿠치 교자 타케토라",
+    "local_name": "博多一口餃子 たけとら",
+    "category": "음식점",
+    "address": "3-chōme-26-27 Haruyoshi, Chuo Ward, Fukuoka, 810-0003",
+    "latitude": 33.5880133,
+    "longitude": 130.4066819,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "영업 중: 현지 이름과 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "하카타 히토구치교자 타케토라",
+    "local_name": "博多一口餃子 たけとら",
+    "address": "福岡県福岡市中央区春吉3-26-27",
+    "note": "캡션 이자카야 목록 「타케토라 - 교자+마파두부」. 마파두부 후기가 春吉 매장에서 나온다. 사용자가 고른 뒤에만 붙인다."
+   }
+  },
+  {
+   "shortcode": "DUaIcZhkgLi",
+   "media_id": 25993,
+   "order": 65,
+   "name_in_post": "화이트글래스커피",
+   "place": null,
+   "seen": "캡션 카페 목록",
+   "reason": "이름이 같은 후쿠오카 매장이 한 곳이다.",
+   "google": {
+    "google_place_id": "ChIJoVJ-WL6RQTURoC8v9cGoAYQ",
+    "name": "화이트글래스커피 후쿠오카점",
+    "local_name": "ホワイトグラスコーヒー 福岡店",
+    "category": "음식점 > 카페",
+    "address": "〒812-0011 Fukuoka, Hakata Ward, Hakata Ekimae, 3-chōme−16−３ 三州博多駅前ビル 1F 福岡ビジョナリーアーツ",
+    "latitude": 33.5889106,
+    "longitude": 130.41341459999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "후쿠오카 매장은 하카타역 앞 한 곳으로 확인된다."
+   },
+   "found_shop": {
+    "name": "화이트 글래스 커피 후쿠오카",
+    "local_name": "WHITE GLASS COFFEE FUKUOKA",
+    "address": "福岡県福岡市博多区博多駅前3-16-3",
+    "note": "캡션 카페 목록. Fukuoka Now 의 주소이고 후쿠오카 매장은 한 곳만 나왔다. 지금 영업하는지는 구글 지도에서 확인이 필요하다."
+   }
+  },
+  {
+   "shortcode": "DUaIcZhkgLi",
+   "media_id": 25993,
+   "order": 67,
+   "name_in_post": "치카에",
+   "place": null,
+   "seen": "영상 f22, f23 자막 「10. 치카에」",
+   "reason": "캡션에는 없지만 영상이 번호와 이름을 붙여 매장과 음식을 소개했다.",
+   "google": {
+    "google_place_id": "ChIJx7zaE4eRQTURntscDlwa6cE",
+    "name": "치카에",
+    "local_name": "博多料亭 稚加榮",
+    "category": "음식점",
+    "address": "2-chōme-2-17 Daimyō, Chuo Ward, Fukuoka, 810-0041",
+    "latitude": 33.587798,
+    "longitude": 130.392063,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 주소가 물음과 같고 대표 사진이 수조를 둘러싼 카운터 자리다."
+   },
+   "found_shop": {
+    "name": "치카에 후쿠오카점",
+    "local_name": "稚加榮 福岡店",
+    "address": "福岡県福岡市中央区大名2-2-17",
+    "note": "영상 자막 10번. 캡션에는 없다. 큰 생선 수조와 카운터가 있는 매장 모습이 TableCheck 설명과 맞는다. 전화 092-721-4624"
+   }
+  },
+  {
+   "shortcode": "DUaIcZhkgLi",
+   "media_id": 25993,
+   "order": 68,
+   "name_in_post": "이쿠라 텐진점",
+   "place": null,
+   "seen": "영상 f31, f32 자막 「14. 이쿠라 텐진점」",
+   "reason": "캡션에는 없지만 영상이 번호와 이름을 붙여 소개했고, 텐진 지점은 한 곳만 나왔다.",
+   "google": {
+    "google_place_id": "ChIJVYKRRnqRQTURrjeQS-Y3alo",
+    "name": "철판구이 술집 이쿠라 텐진 이마이즈미점",
+    "local_name": "鉄板焼酒場 いくら 天神今泉店",
+    "category": "음식점",
+    "address": "〒810-0021 Fukuoka, Chuo Ward, Imaizumi, 1-chōme−13−２１ フィル・パーク福岡今泉 ２Ｂ",
+    "latitude": 33.5867236,
+    "longitude": 130.3999928,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 지점 이름과 주소가 물음과 같고 대표 사진이 철판 앞 자리다."
+   },
+   "found_shop": {
+    "name": "이쿠라 텐진이마이즈미점",
+    "local_name": "鉄板焼酒場 いくら 天神今泉店",
+    "address": "福岡県福岡市中央区今泉1-13-21 フィルパーク今泉 2F-B",
+    "note": "영상 자막 14번 「이쿠라 텐진점」. 캡션에는 없다. 큰 철판과 함바그 오므라이스가 食べログ 설명과 맞는다."
+   }
+  },
+  {
+   "shortcode": "DhH2StOgTHp",
+   "media_id": 25995,
+   "order": 5,
+   "name_in_post": "스시사카바 사시스 KITTE 하카타점",
+   "place": null,
+   "seen": "캡션 05번 칸 「すし酒場 さしす KITTE博多店」, slide_05_f01.jpg",
+   "reason": "캡션과 사진 카드가 지점까지 적어 소개했는데 연결이 없다.",
+   "google": {
+    "google_place_id": "ChIJK3Ac8iyRQTUR6BPRHpfmfBg",
+    "name": "스시사카바 사시스 킷테하카타점",
+    "local_name": null,
+    "category": "음식점",
+    "address": "〒812-0012 Fukuoka, Hakata Ward, Hakataekichūōgai, 9−１ KITTE博多 B1F",
+    "latitude": 33.588882999999996,
+    "longitude": 130.4191506,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "붙지 않은 칸이다."
+   },
+   "found_shop": {
+    "name": "스시사카바 사시스 KITTE 하카타점",
+    "local_name": "すし酒場 さしす KITTE博多店",
+    "address": "福岡県福岡市博多区博多駅中央街9-1 KITTE博多 B1F",
+    "note": "개점 보도자료에서 KITTE 하카타 지하 1층을 확인했다."
+   }
+  },
+  {
+   "shortcode": "DhH2StOgTHp",
+   "media_id": 25995,
+   "order": 13,
+   "name_in_post": "블랑주 후쿠오카 다이하카타빌딩점",
+   "place": null,
+   "seen": "캡션 13번 칸 「BOUL'ANGE 福岡大博多ビル店」, slide_13.jpg 「블랑주」",
+   "reason": "캡션이 지점까지 적어 소개했는데 연결이 없다.",
+   "google": {
+    "google_place_id": "ChIJu_ygu2uRQTURYO_jiqOjjr4",
+    "name": "BOUL'ANGE",
+    "local_name": null,
+    "category": "음식점 > 간식",
+    "address": "〒812-0011 Fukuoka, Hakata Ward, Hakata Ekimae, 2-chōme−20−１ 大博多ビル １Ｆ",
+    "latitude": 33.592555,
+    "longitude": 130.41569099999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "붙지 않은 칸이다."
+   },
+   "found_shop": {
+    "name": "블랑주 후쿠오카 다이하카타빌딩점",
+    "local_name": "BOUL'ANGE 福岡大博多ビル店",
+    "address": "福岡県福岡市博多区博多駅前2-20-1 大博多ビル1F",
+    "note": "웹과 저장소 Google 조회 기록의 주소가 같다. 장소 ID 는 ChIJu_ygu2uRQTURYO_jiqOjjr4 이다. 텐진 지하상가점과는 다른 매장이다."
+   }
+  },
+  {
+   "shortcode": "DhVJk7kI757",
+   "media_id": 26009,
+   "order": 6,
+   "name_in_post": "몬도카츠",
+   "place": {
+    "kakao_place_id": "844187238",
+    "name": "몬도카츠 범어점",
+    "address": "대구 수성구 범어동 156-7",
+    "road_address": "대구 수성구 달구벌대로489안길 30",
+    "latitude": 35.861121298520814,
+    "longitude": 128.6315593037032,
+    "category": "음식점 > 일식 > 돈까스,우동",
+    "telephone": null,
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "15:00"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "20:30"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "히레카츠정식(안심)",
+      "price": 16000
+     },
+     {
+      "name": "모듬카츠정식(등심,안심,블랙타이거새우 1p)",
+      "price": 19000
+     },
+     {
+      "name": "특로스카츠정식(상등심)",
+      "price": 16000
+     },
+     {
+      "name": "로스카츠정식(등심)",
+      "price": 14000
+     },
+     {
+      "name": "냉모밀",
+      "price": 9000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/844187238",
+     "menus": "https://place.map.kakao.com/844187238"
+    }
+   },
+   "seen": "slide_06.jpg 의 「몬도카츠, 특이한 몬도의 치즈카츠, 토마토소스와 치즈이불」",
+   "reason": "제목이 「대구 돈까스집 6곳」인데 여섯째 카드가 연결되지 않았다. 대구 지점은 셋(삼덕 본점, 범어점, 더현대점)인데, 카드의 흰 상판, 회색 두 칸 소스 접시, 나무 받침의 노란 WIFI(mondokatsu) 안내, 검은 물통, 검은 접시의 치즈카츠가 카카오맵 범어점 사진과 모두 같다. 카카오맵 사진에서 본점과 더현대점은 나무 상판이다. 카카오 영업 중. 카카오 메뉴에 치즈카츠는 없다."
+  },
+  {
+   "shortcode": "Dhh7-eXo8_u",
+   "media_id": 26010,
+   "order": 1,
+   "name_in_post": "카츠디나인",
+   "place": {
+    "kakao_place_id": "1288050492",
+    "name": "카츠디나인 이수직영점",
+    "address": "서울 동작구 사당동 132-14",
+    "road_address": "서울 동작구 동작대로27길 20-4",
+    "latitude": 37.48772562802349,
+    "longitude": 126.98090455010158,
+    "category": "음식점 > 일식 > 돈까스,우동",
+    "telephone": "010-2519-8605",
+    "opening_hours": [
+     {
+      "dayOfWeek": "MONDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:15"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "TUESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:15"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "WEDNESDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:15"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "THURSDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:15"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "FRIDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:15"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SATURDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:15"
+       }
+      ]
+     },
+     {
+      "dayOfWeek": "SUNDAY",
+      "periods": [
+       {
+        "opensAt": "11:30",
+        "closesAt": "14:30"
+       },
+       {
+        "opensAt": "17:00",
+        "closesAt": "21:15"
+       }
+      ]
+     }
+    ],
+    "menus": [
+     {
+      "name": "특모둠카츠",
+      "price": 18000
+     },
+     {
+      "name": "프리미엄특로스카츠",
+      "price": 16500
+     },
+     {
+      "name": "모둠돈카츠",
+      "price": 16500
+     },
+     {
+      "name": "히레카츠",
+      "price": 14000
+     },
+     {
+      "name": "로스카츠",
+      "price": 13000
+     },
+     {
+      "name": "토리카츠",
+      "price": 13000
+     },
+     {
+      "name": "히레 2p 에비후라이2p 정식",
+      "price": 15000
+     },
+     {
+      "name": "로스카츠에비후라이 2p정식",
+      "price": 15000
+     },
+     {
+      "name": "토리카츠에비후라이2p 정식",
+      "price": 14500
+     },
+     {
+      "name": "김치카츠나베",
+      "price": 11000
+     },
+     {
+      "name": "비프키마카레우동",
+      "price": 10000
+     },
+     {
+      "name": "순메밀자루소바",
+      "price": 9000
+     },
+     {
+      "name": "자루소바 로스카츠",
+      "price": 13500
+     },
+     {
+      "name": "자루소바토리카츠",
+      "price": 13000
+     },
+     {
+      "name": "비프 키마카레 카츠",
+      "price": 14000
+     },
+     {
+      "name": "자루소바 에비후라이",
+      "price": 13000
+     }
+    ],
+    "evidence": {
+     "opening_hours": "https://place.map.kakao.com/1288050492",
+     "menus": "https://place.map.kakao.com/1288050492"
+    }
+   },
+   "seen": "slide_01.jpg 의 「카츠디나인, 전체적으로 만족했던 서울의 카츠집」",
+   "reason": "소개한 가게인데 연결이 없다. 지점 글자는 없고 사진 대조로만 이수직영점으로 좁혀져 사람 확인이 필요하다. 두 매장 모두 카카오에서 영업 중이다."
+  },
+  {
+   "shortcode": "DhXfsIqy-7n",
+   "media_id": 26013,
+   "order": 5,
+   "name_in_post": "ざうおビーチ",
+   "place": null,
+   "seen": "cover 와 f03 자막 「ざうおビーチ」, 야자수 그네 장면",
+   "reason": "캡션 목록 네 곳에는 없지만 영상이 이름 자막과 함께 들른 곳으로 보여 준다. 캡션 목록 뒤 순서로 적었다.",
+   "google": {
+    "google_place_id": "ChIJPz_swC_vQTURqK_hUkA-B_Y",
+    "name": "Palm Tree Swing",
+    "local_name": "ヤシの木ブランコ",
+    "category": "관광명소",
+    "address": "79-6 Kota, Nishi Ward, Fukuoka, 819-0203",
+    "latitude": 33.6291602,
+    "longitude": 130.2269752,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "unclear, 영업 중: place 는 권하는 후보다. 구글 지도에 「ざうおビーチ」라는 이름의 해변 기록은 없다. 같은 번지(小田79-6) 해변의 야자나무 그네 기록이 이곳(리뷰 1,352개)이고, 바로 옆에 같은 해변을 담은 ぶらんこ天国(Buranko Tengoku, ざうお本店前 1, 리뷰 102개, ChIJo4Mx1RbtQTURCVo5VBf8DMo)도 있다. 두 곳 사진 모두 모래 해변과 야자나무 그네라 게시물 화면과 같은 해변으로 보이지만, 이름이 달라 사람이 정해야 한다."
+   },
+   "found_shop": {
+    "name": "자우오 비치",
+    "local_name": "ざうおビーチ",
+    "address": "福岡市西区小田79-6 (活魚茶屋ざうお 本店 앞 해변)",
+    "note": "영상 첫 장면. 해변 이름의 장소가 구글 지도에 있으면 해변을 고른다. 주소는 해변을 운영하는 ざうお 本店 의 주소다."
+   }
+  },
+  {
+   "shortcode": "Dhh9oeGT2Rd",
+   "media_id": 26027,
+   "order": 1,
+   "name_in_post": "키와미야 함바그",
+   "place": null,
+   "seen": "영상 자막 「1 키와미야 함바그」",
+   "reason": "번호를 붙여 소개한 맛집인데 연결이 없다. 지점은 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)로 정했다. 영상에 極味や 간판이 있다.",
+   "google": {
+    "google_place_id": "ChIJa0q-tceRQTURqf6Iykla6HI",
+    "name": "키와미야 함바그 하카타점",
+    "local_name": "極味や 博多店",
+    "category": "음식점 > 양식",
+    "address": "2-1 Hakataekichūōgai, Hakata Ward, Fukuoka, 812-0012",
+    "latitude": 33.5917564,
+    "longitude": 130.41965840000003,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "영업 중: todo2 의 id 243 에서 후보 번호를 열어 확인한 같은 장소이고 주소가 물음과 같다. 파르코점 후보는 쓰지 않았다."
+   },
+   "found_shop": {
+    "name": "키와미야 하카타점",
+    "local_name": "極味や 博多店",
+    "address": "福岡市博多区博多駅中央街2-1",
+    "note": "1번 칸. 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)의 지점과 주소."
+   }
+  },
+  {
+   "shortcode": "Dhh9oeGT2Rd",
+   "media_id": 26027,
+   "order": 3,
+   "name_in_post": "하카타 잇소우",
+   "place": null,
+   "seen": "영상 자막 「3 하카타 잇소우」",
+   "reason": "번호를 붙여 소개한 맛집인데 연결이 없다. 지점은 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)로 정했다.",
+   "google": {
+    "google_place_id": "ChIJAQDdFLaRQTURIXKdwYPcIdA",
+    "name": "하카타 잇소우 본점",
+    "local_name": "博多一双 博多駅東本店",
+    "category": "음식점 > 일식",
+    "address": "3-chōme-1-6 Hakataekihigashi, Hakata Ward, Fukuoka, 812-0013",
+    "latitude": 33.586377999999996,
+    "longitude": 130.4250999,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "영업 중: 지점 이름과 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "하카타 잇소우 하카타역 동쪽 본점",
+    "local_name": "博多一双 博多駅東本店",
+    "address": "福岡市博多区博多駅東3-1-6",
+    "note": "3번 칸. 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)의 지점과 주소."
+   }
+  },
+  {
+   "shortcode": "Dhh9oeGT2Rd",
+   "media_id": 26027,
+   "order": 4,
+   "name_in_post": "모츠나베 마에다야",
+   "place": null,
+   "seen": "영상 자막 「4 모츠나베 마에다야」",
+   "reason": "번호를 붙여 소개한 맛집인데 연결이 없다. 지점은 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)로 정했다.",
+   "google": {
+    "google_place_id": "ChIJYRmhcLWRQTURaABumvjNF8w",
+    "name": "모츠나베 마에다야",
+    "local_name": "博多もつ鍋前田屋 総本店",
+    "category": "음식점",
+    "address": "2-chōme-9-20 Hakataekihigashi, Hakata Ward, Fukuoka, 812-0013",
+    "latitude": 33.5877611,
+    "longitude": 130.4254764,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "영업 중: 현지 이름이 総本店 이고 주소가 물음과 같다. 들어 있던 후보 넷은 모두 다른 지점이라 쓰지 않고 검색으로 찾았다."
+   },
+   "found_shop": {
+    "name": "하카타 모츠나베 마에다야 총본점",
+    "local_name": "博多もつ鍋 前田屋 総本店",
+    "address": "福岡市博多区博多駅東2-9-20",
+    "note": "4번 칸. 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)의 지점과 주소."
+   }
+  },
+  {
+   "shortcode": "Dhh9oeGT2Rd",
+   "media_id": 26027,
+   "order": 5,
+   "name_in_post": "니쿠이치",
+   "place": null,
+   "seen": "영상 자막 「5 니쿠이치」",
+   "reason": "번호를 붙여 소개한 맛집인데 연결이 없다. 지점은 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)로 정했다.",
+   "google": {
+    "google_place_id": "ChIJAQDUd7eRQTURAobtV75ACHk",
+    "name": "니쿠이치 하카타점",
+    "local_name": "にく屋 肉いち",
+    "category": "음식점",
+    "address": "〒812-0016 Fukuoka, Hakata Ward, Hakataekiminami, 1-chōme−2−１８ エムビル 1F",
+    "latitude": 33.5862991,
+    "longitude": 130.4218915,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "영업 중: 한국어 이름이 하카타점이고 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "니쿠야 니쿠이치 하카타점",
+    "local_name": "にく屋 肉いち 博多店",
+    "address": "福岡市博多区博多駅南1-2-18",
+    "note": "5번 칸. 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)의 지점과 주소."
+   }
+  },
+  {
+   "shortcode": "Dhh9oeGT2Rd",
+   "media_id": 26027,
+   "order": 7,
+   "name_in_post": "신신라멘",
+   "place": null,
+   "seen": "영상 자막 「7 신신라멘」",
+   "reason": "번호를 붙여 소개한 맛집인데 연결이 없다. 지점은 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)로 정했다. 영상 입간판에도 天神本店 이라고 적혀 있다.",
+   "google": {
+    "google_place_id": "ChIJaVDnv46RQTURWuJE01tjUGk",
+    "name": "신신라멘 텐진본점",
+    "local_name": "博多らーめんShinShin 天神本店",
+    "category": "음식점 > 일식",
+    "address": "3-chōme-2-19 Tenjin, Chuo Ward, Fukuoka, 810-0001",
+    "latitude": 33.5927497,
+    "longitude": 130.39684459999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 후보 번호를 열어 확인했다. 간판의 天神本店 과 주소가 같다."
+   },
+   "found_shop": {
+    "name": "하카타 라멘 신신 텐진 본점",
+    "local_name": "博多らーめん ShinShin 天神本店",
+    "address": "福岡市中央区天神3-2-19",
+    "note": "7번 칸. 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)의 지점과 주소."
+   }
+  },
+  {
+   "shortcode": "Dhh9oeGT2Rd",
+   "media_id": 26027,
+   "order": 9,
+   "name_in_post": "텐푸라 히라오",
+   "place": null,
+   "seen": "영상 자막 「9 텐푸라 히라오」",
+   "reason": "번호를 붙여 소개한 맛집인데 연결이 없다. 지점은 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)로 정했다. 영상에 실내 상가의 ひらお 간판이 있다.",
+   "google": {
+    "google_place_id": "ChIJY3Su9WuRQTUR3yv32fIOW-4",
+    "name": "텐푸라 히라오 텐진 아크로스 후쿠오카점",
+    "local_name": "天麩羅処ひらお 天神アクロス福岡店",
+    "category": "음식점 > 일식",
+    "address": "〒810-0001 Fukuoka, Chuo Ward, Tenjin, 1-chōme−1−１ B2F",
+    "latitude": 33.591050599999996,
+    "longitude": 130.40227199999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "영업 중: todo2 의 id 242 에서 후보 번호를 열어 확인한 같은 장소이고 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "텐푸라 히라오 텐진 아크로스 후쿠오카점",
+    "local_name": "天麩羅処ひらお 天神アクロス福岡店",
+    "address": "福岡市中央区天神1-1-1 アクロス福岡 B2F",
+    "note": "9번 칸. 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)의 지점과 주소."
+   }
+  },
+  {
+   "shortcode": "Dhh9oeGT2Rd",
+   "media_id": 26027,
+   "order": 10,
+   "name_in_post": "돈카츠 와카바",
+   "place": null,
+   "seen": "영상 자막 「10 돈카츠 와카바」",
+   "reason": "번호를 붙여 소개한 맛집인데 연결이 없다. 지점은 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)로 정했다.",
+   "google": {
+    "google_place_id": "ChIJO0SHmbCRQTUR9eU6o66LbMs",
+    "name": "돈카츠 와카바",
+    "local_name": "とんかつ わか葉",
+    "category": "음식점",
+    "address": "1-chōme-15-36 Tenjin, Chuo Ward, Fukuoka, 810-0001",
+    "latitude": 33.5925574,
+    "longitude": 130.4021945,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "영업 중: 주소가 물음의 텐진 본점과 같다. 화면 이름에는 본점 표시가 없다."
+   },
+   "found_shop": {
+    "name": "돈카츠 와카바 텐진 본점",
+    "local_name": "とんかつ わか葉 天神本店",
+    "address": "福岡市中央区天神1-15-36",
+    "note": "10번 칸. 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)의 지점과 주소."
+   }
+  },
+  {
+   "shortcode": "Dhh9oeGT2Rd",
+   "media_id": 26027,
+   "order": 15,
+   "name_in_post": "팡스톡",
+   "place": null,
+   "seen": "영상 자막 「15 팡스톡」",
+   "reason": "번호를 붙여 소개한 맛집인데 연결이 없다. 지점은 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)로 정했다.",
+   "google": {
+    "google_place_id": "ChIJz9ts13KRQTURQyvK5ZS2qTA",
+    "name": "빵 스톡 텐진점",
+    "local_name": "パンストック天神店",
+    "category": "음식점 > 간식",
+    "address": "6-17 Nishinakasu, Chuo Ward, Fukuoka, 810-0002",
+    "latitude": 33.5916517,
+    "longitude": 130.40404189999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 니시나카스 텐진중앙공원 안의 텐진점이다. 물음의 조건대로 사용자가 연결하자고 할 때만 쓴다."
+   },
+   "found_shop": {
+    "name": "팡스톡 텐진점",
+    "local_name": "stock パンストック天神店",
+    "address": "福岡市中央区西中洲6-17",
+    "note": "15번 칸. 영상이 안내한 글쓴이 지도 페이지(nshtravel.com 맛집 지도)의 지점과 주소."
+   }
+  },
+  {
+   "shortcode": "DhkZg2FFSfy",
+   "media_id": 26042,
+   "order": 2,
+   "name_in_post": "산넨자카",
+   "place": null,
+   "seen": "캡션 1일차 2번과 slide_02",
+   "reason": "코스 칸으로 소개했는데 연결이 없음",
+   "google": {
+    "google_place_id": "ChIJr_gZonkIAWARB1xyACZNUKM",
+    "name": "산넨자카",
+    "local_name": null,
+    "category": "관광명소",
+    "address": "2-chōme-211 Kiyomizu, Higashiyama Ward, Kyoto, 605-0862",
+    "latitude": 34.9966644,
+    "longitude": 135.78100799999999,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "칸으로 소개했는데 붙지 않은 언덕길이다."
+   },
+   "found_shop": {
+    "name": "산넨자카",
+    "local_name": "産寧坂(三年坂)",
+    "address": "京都府京都市東山区清水",
+    "note": "기요미즈데라 아래 돌계단 거리"
+   }
+  },
+  {
+   "shortcode": "DhkZg2FFSfy",
+   "media_id": 26042,
+   "order": 18,
+   "name_in_post": "교토가츠규 산조점",
+   "place": null,
+   "seen": "캡션 3일차 6번과 slide_04",
+   "reason": "코스 칸으로 소개했는데 연결이 없음. 웹에서 이름에 산조가 든 매장은 산조가와라마치점 하나로 확인됨",
+   "google": {
+    "google_place_id": "ChIJU5Oa7OMJAWARwF_Lbib3xrs",
+    "name": "규카츠 교토가츠규 산조가와라마치점",
+    "local_name": null,
+    "category": "음식점 > 일식",
+    "address": "〒604-8036 Kyoto, Nakagyo Ward, Ishibashichō, ２８ 河原町三条ＫＳビル B1F",
+    "latitude": 35.0086539,
+    "longitude": 135.7686303,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "이름에 산조가 붙은 매장은 산조가와라마치점 하나다."
+   },
+   "found_shop": {
+    "name": "교토 가츠규 산조가와라마치점",
+    "local_name": "牛カツ京都勝牛 三条河原町店",
+    "address": "京都府京都市中京区石橋町28 河原町三条KSビルB1F (604-8036)",
+    "note": "폰토초 코토시에서 도보 8분이라는 동선과 맞음"
+   }
+  },
+  {
+   "shortcode": "DhKBXUqE0Tu",
+   "media_id": 26043,
+   "order": 10,
+   "name_in_post": "스가모 시장",
+   "place": null,
+   "seen": "slide_08.jpg 「어르신들의 하라주쿠라고 불리는 스가모 시장에서 시치미랑 건과일 쇼핑」, 간판 巣鴨地蔵通り商店街",
+   "reason": "맛집 9곳에는 들지 않지만 사진 한 장을 따로 써서 들른 곳으로 소개했다.",
+   "google": {
+    "google_place_id": "ChIJkYbVMJ2NGGAROsREgUFhIv4",
+    "name": "Sugamo Jizodori Shopping Street",
+    "local_name": "巣鴨地蔵通商店街",
+    "category": "관광명소",
+    "address": "4-chōme-22-8 Sugamo, Toshima City, Tokyo 170-0002",
+    "latitude": 35.734864699999996,
+    "longitude": 139.73645249999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "맛집 9곳에는 들지 않지만 사진 한 장을 따로 써서 들른 곳으로 소개했다."
+   },
+   "found_shop": null
+  },
+  {
+   "shortcode": "DhReE89jBf-",
+   "media_id": 26046,
+   "order": 3,
+   "name_in_post": "스스키노",
+   "place": null,
+   "seen": "slide_01.jpg 의 「18:30 스스키노 저녁」, 「스스키노 겨울 거리」",
+   "reason": "not_found, 모름: 스스키노 동네나 거리 기록을 찾지 못했다. 구글 지도에서 「스스키노 삿포로」, 「すすきの」, 「すすきの 歓楽街 札幌」, 「ススキノ 繁華街」, 「Susukino Entertainment District」로 찾아도 나오는 「스스키노」는 지하철 すすきの駅(0x5f0b29844f69e073:0xd5dd7c4e96e02f85)뿐이고, 나머지는 시장, 빌딩, 라멘요코초 같은 다른 장소다. 지시대로 역은 고르지 않았다. cands.json 의 후보도 모두 스스키노의 가게라 쓰지 않았다."
+  },
+  {
+   "shortcode": "DhReE89jBf-",
+   "media_id": 26046,
+   "order": 4,
+   "name_in_post": "오타루 운하",
+   "place": null,
+   "seen": "slide_02.jpg 의 「10:00 오타루 운하」, 「오타루 운하 석조 창고」",
+   "reason": "일정 칸과 사진으로 소개한 명소인데 연결이 없다.",
+   "google": {
+    "google_place_id": "ChIJ0UxVV2ThCl8RIZdpda0H7gQ",
+    "name": "오타루 운하",
+    "local_name": "小樽運河",
+    "category": "관광명소",
+    "address": "5 Minatomachi, Otaru, Hokkaido 047-0007",
+    "latitude": 43.199041,
+    "longitude": 141.0021176,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 후보 번호를 열어 확인했다. 운하 본체 기록이고 크루즈나 식당이 아니다. 24시간 영업으로 나온다."
+   },
+   "found_shop": {
+    "name": "오타루 운하",
+    "local_name": "小樽運河",
+    "address": "北海道小樽市港町",
+    "note": "2일차 10:00 칸이다. 운하 크루즈가 아니라 운하 자체를 고른다. 주소는 운하 주변의 동네다."
+   }
+  },
+  {
+   "shortcode": "DhReE89jBf-",
+   "media_id": 26046,
+   "order": 9,
+   "name_in_post": "모토마치",
+   "place": null,
+   "seen": "slide_04.jpg 의 「14:15 모토마치 산책」, 「모토마치 언덕길 산책」",
+   "reason": "일정 칸과 사진으로 소개한 동네인데 연결이 없다.",
+   "google": {
+    "google_place_id": "ChIJ77hhGqrznl8R1zqkSw4HcZU",
+    "name": "모토마치",
+    "local_name": "元町",
+    "category": null,
+    "address": "〒040-0054 홋카이도 하코다테시 모토마치",
+    "latitude": 41.763042,
+    "longitude": 140.71205,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 모름: 하코다테시의 동네 기록이다. cands.json 의 후보는 고베와 비에이의 가게라 쓰지 않았다."
+   },
+   "found_shop": {
+    "name": "모토마치",
+    "local_name": "元町",
+    "address": "北海道函館市元町",
+    "note": "4일차 14:15 칸이다. 하코다테의 지역이고, 글에 언덕길 이름은 없다."
+   }
+  },
+  {
+   "shortcode": "DhReE89jBf-",
+   "media_id": 26046,
+   "order": 10,
+   "name_in_post": "하코다테산 로프웨이",
+   "place": null,
+   "seen": "캡션의 「하코다테산 로프웨이는 단축 운영해요」, slide_04.jpg 의 「15:45 로프웨이 탑승 대기」",
+   "reason": "캡션과 일정 칸, 사진으로 소개한 곳인데 연결이 없다.",
+   "google": {
+    "google_place_id": "ChIJ3y9gWwDznl8RQN0L-QFS-qY",
+    "name": "하코다테 산 로프웨이",
+    "local_name": "函館山ロープウェイ",
+    "category": "관광명소",
+    "address": "19-7 Motomachi, Hakodate, Hokkaido 040-0054",
+    "latitude": 41.7609168,
+    "longitude": 140.7143123,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 이름과 주소가 물음과 같다. 주차장 기록은 고르지 않았다."
+   },
+   "found_shop": {
+    "name": "하코다테산 로프웨이",
+    "local_name": "函館山ロープウェイ",
+    "address": "北海道函館市元町19-7",
+    "note": "4일차 15:45 칸이다. 주소는 하코다테시 자료와 WalkerPlus 의 웹 검색 결과로 확인했다."
+   }
+  },
+  {
+   "shortcode": "DhPwM2omdos",
+   "media_id": 26050,
+   "order": 4,
+   "name_in_post": "산넨자카",
+   "place": null,
+   "seen": "slide_01 「니넨, 산넨」, slide_04 의 산넨자카 사진",
+   "reason": "니넨자카와 한 칸으로 소개한 두 거리 가운데 산넨자카가 빠져 있어 함께 붙임",
+   "google": {
+    "google_place_id": "ChIJr_gZonkIAWARB1xyACZNUKM",
+    "name": "산넨자카",
+    "local_name": "産寧坂（三年坂）",
+    "category": "관광명소",
+    "address": "2-chōme-211 Kiyomizu, Higashiyama Ward, Kyoto, 605-0862",
+    "latitude": 34.9966644,
+    "longitude": 135.78100799999999,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 첫 번째 부탁의 id 17 에서 화면으로 확인한 같은 비탈길 기록이다. 길만 가리키는 Sannen-Zaka Path(ChIJXTW5ttEIAWAR1QKT_XL0Q5g) 기록도 따로 있다."
+   },
+   "found_shop": {
+    "name": "산넨자카",
+    "local_name": "産寧坂(三年坂)",
+    "address": "京都府京都市東山区清水",
+    "note": "3번 지점 「니넨, 산넨자카」"
+   }
+  },
+  {
+   "shortcode": "DhPwM2omdos",
+   "media_id": 26050,
+   "order": 5,
+   "name_in_post": "청수사(기요미즈데라)",
+   "place": null,
+   "seen": "캡션 첫 줄과 slide_05",
+   "reason": "코스의 주요 칸인데 연결이 없음",
+   "google": {
+    "google_place_id": "ChIJB_vchdMIAWARujTEUIZlr2I",
+    "name": "기요미즈데라",
+    "local_name": null,
+    "category": "관광명소",
+    "address": "1-chōme-294 Kiyomizu, Higashiyama Ward, Kyoto, 605-0862",
+    "latitude": 34.9946662,
+    "longitude": 135.784661,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "코스에 든 여행지인데 붙지 않았다."
+   },
+   "found_shop": {
+    "name": "기요미즈데라",
+    "local_name": "清水寺",
+    "address": "1-chome-294 Kiyomizu, Higashiyama Ward, Kyoto, 605-0862",
+    "note": "운영 장소 22936 과 같은 곳"
+   }
+  },
+  {
+   "shortcode": "DhPwM2omdos",
+   "media_id": 26050,
+   "order": 7,
+   "name_in_post": "야사카 신사",
+   "place": null,
+   "seen": "slide_07 「야사카 신사, 기온」, slide_11 의 6번 지점",
+   "reason": "사진 카드가 순서와 요금까지 적어 소개한 곳임",
+   "google": {
+    "google_place_id": "ChIJqewQoHkIAWAR6RokWp3Iesc",
+    "name": "야사카 신사",
+    "local_name": "八坂神社",
+    "category": "관광명소",
+    "address": "625 Gionmachi Kitagawa, Higashiyama Ward, Kyoto, 605-0073",
+    "latitude": 35.0036559,
+    "longitude": 135.7785534,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 후보 번호를 열어 확인했다. 리뷰 35,038개의 신사 전체 기록이고 24시간 영업으로 나온다. 서루문, 남루문, 오타비쇼 기록과 오사카의 같은 이름 신사는 고르지 않았다."
+   },
+   "found_shop": {
+    "name": "야사카 신사",
+    "local_name": "八坂神社",
+    "address": "京都府京都市東山区祇園町北側625",
+    "note": "slide_07 의 빨간 문과 八坂神社 돌기둥으로 확인"
+   }
+  },
+  {
+   "shortcode": "DhPwM2omdos",
+   "media_id": 26050,
+   "order": 8,
+   "name_in_post": "기온",
+   "place": null,
+   "seen": "캡션 「기온 먼저냐」, slide_01 「기온 산책」, slide_07 의 하나미코지 사진",
+   "reason": "코스의 처음이나 끝 칸으로 소개한 거리임. 해외 지역도 소개했으면 붙인다는 기준을 따름",
+   "google": {
+    "google_place_id": "ChIJZ3vGwcMIAWARtO-YE6oEyw0",
+    "name": "기온",
+    "local_name": "祇園",
+    "category": null,
+    "address": "Gion, Higashiyama Ward, Kyoto",
+    "latitude": 35.003781599999996,
+    "longitude": 135.777245,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "코스에 든 동네인데 붙지 않았다."
+   },
+   "found_shop": {
+    "name": "기온",
+    "local_name": "祇園",
+    "address": "京都府京都市東山区祇園町",
+    "note": "야사카 신사에서 하나미코지를 거쳐 기온시조역까지 걷는 구간"
+   }
+  },
+  {
+   "shortcode": "DhPwM2omdos",
+   "media_id": 26050,
+   "order": 11,
+   "name_in_post": "미마루 오사카 난바 스테이션",
+   "place": null,
+   "seen": "캡션 추천 숙소 난바",
+   "reason": "추천 숙소로 이름을 적었는데 연결이 없음",
+   "google": {
+    "google_place_id": "ChIJkY1nT4LnAGARcI0g9LC27CA",
+    "name": "미마루 오사카 난바 스테이션",
+    "local_name": null,
+    "category": "여행 > 숙박 > 호텔",
+    "address": "3-chōme-6-24 Nipponbashi, Naniwa Ward, Osaka, 556-0005",
+    "latitude": 34.6630107,
+    "longitude": 135.505436,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "다른 추천 숙소는 붙었는데 빠졌다."
+   },
+   "found_shop": {
+    "name": "미마루 오사카 난바 스테이션",
+    "local_name": "MIMARU大阪 難波STATION",
+    "address": "大阪府大阪市浪速区日本橋3-6-24 (556-0005)",
+    "note": "별관 ANNEX(日本橋3-6-4)와 다른 본관"
+   }
+  },
+  {
+   "shortcode": "Deje3pME_Tw",
+   "media_id": 26063,
+   "order": 7,
+   "name_in_post": "공예별당",
+   "place": null,
+   "seen": "캡션 「공예별당」, 7번 카드 「공예별당, 율곡로3길 4, 공예 전시 10월 1일~10월 29일」",
+   "reason": "서울공예박물관 안의 한옥 전시실이고 소개한 전시는 10월 29일에 끝남. 카카오에 따로 없으며(검색어: 공예별당), 본 장소인 서울공예박물관은 이미 붙어 있음(link 68969)"
+  },
+  {
+   "shortcode": "Deje3pME_Tw",
+   "media_id": 26063,
+   "order": 14,
+   "name_in_post": "옥상정원",
+   "place": null,
+   "seen": "14번 카드 「옥상정원, 서울공예 어린이박물관 4층」",
+   "reason": "서울공예박물관에 딸린 시설로 카카오에 따로 없으며(검색어: 서울공예박물관 옥상정원), 본 장소인 서울공예박물관은 이미 붙어 있음(link 68969)"
+  },
+  {
+   "shortcode": "DhlrVkcDXol",
+   "media_id": 26068,
+   "order": 4,
+   "name_in_post": "텐푸라 히라오",
+   "place": null,
+   "seen": "캡션 1일차 4번, slide_02.jpg",
+   "reason": "소개한 가게지만 후쿠오카 시내에 지점이 여럿이고 지점 이름이 없다. 동선 시간이라는 간접 단서로만 아크로스점으로 좁혀진다.",
+   "google": {
+    "google_place_id": "ChIJY3Su9WuRQTUR3yv32fIOW-4",
+    "name": "텐푸라 히라오 텐진 아크로스 후쿠오카점",
+    "local_name": "天麩羅処ひらお 天神アクロス福岡店",
+    "category": "음식점 > 일식",
+    "address": "〒810-0001 Fukuoka, Chuo Ward, Tenjin, 1-chōme−1−１ B2F",
+    "latitude": 33.591050599999996,
+    "longitude": 130.40227199999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 후보 번호를 열어 확인했다. 구글 지도 길찾기에서 캐널시티 하카타부터 걸어서 아크로스점은 15분(1.1km), 다이묘점은 24분(1.7km)이라 게시물의 「도보 15분」과 아크로스점이 맞는다. 두 지점 모두 영업 중이다."
+   },
+   "found_shop": {
+    "name": "텐푸라 히라오 텐진 아크로스점",
+    "local_name": "天麩羅処ひらお 天神アクロス店",
+    "address": "福岡県福岡市中央区天神1-1-1 アクロス福岡 地下2F",
+    "note": "1일차 4번 칸. 주소는 공식 지점 목록(hirao-foods.net/shop)에서 확인했다. 사용자 답을 받은 뒤 붙인다."
+   }
+  },
+  {
+   "shortcode": "DhlrVkcDXol",
+   "media_id": 26068,
+   "order": 9,
+   "name_in_post": "돈카츠 와카바",
+   "place": null,
+   "seen": "캡션 2일차 3번, slide_03.jpg",
+   "reason": "저온 조리 돈카츠 설명은 とんかつ わか葉 와 같다. 후쿠오카에 텐진본점과 하카타역 지쿠시구치점이 있고 지점 이름이 없어 동선 시간으로만 좁혀진다.",
+   "google": {
+    "google_place_id": "ChIJO0SHmbCRQTUR9eU6o66LbMs",
+    "name": "돈카츠 와카바",
+    "local_name": "とんかつ わか葉",
+    "category": "음식점",
+    "address": "1-chōme-15-36 Tenjin, Chuo Ward, Fukuoka, 810-0001",
+    "latitude": 33.5925574,
+    "longitude": 130.4021945,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "텐진, 이마이즈미 별관, 하카타역 지쿠시구치, E·ZO 등 매장이 여럿이고 사진과 이동 시간으로 한 곳을 가를 수 없어 비운다."
+   },
+   "found_shop": {
+    "name": "돈카츠 와카바 텐진본점",
+    "local_name": "とんかつ わか葉 天神本店",
+    "address": "福岡県福岡市中央区天神1-15-36 天神Aビル 1F・2F",
+    "note": "2일차 3번 칸. 주소는 타베로그 40050758 에서 확인했다. 사용자 답을 받은 뒤 붙인다."
+   }
+  },
+  {
+   "shortcode": "DhlrVkcDXol",
+   "media_id": 26068,
+   "order": 19,
+   "name_in_post": "야쿠인",
+   "place": null,
+   "seen": "캡션 4일차 1번, slide_05.jpg 「야쿠인, 카페거리가 있는 야쿠인 일대」",
+   "reason": "코스의 한 칸으로 소개한 동네다. 해외의 넓은 지역도 게시물이 소개했으면 붙인다는 기준(2026-11-19)을 따른다.",
+   "google": {
+    "google_place_id": "ChIJt9gYD4KRQTUR3b4C1CHBcUc",
+    "name": "야쿠인",
+    "local_name": null,
+    "category": null,
+    "address": "〒810-0022 후쿠오카현 후쿠오카시 주오구 야쿠인",
+    "latitude": 33.5799015,
+    "longitude": 130.399409,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "글이 들를 곳으로 소개한 동네인데 붙지 않았다."
+   },
+   "found_shop": {
+    "name": "야쿠인",
+    "local_name": "薬院",
+    "address": "福岡県福岡市中央区薬院",
+    "note": "4일차 1번 칸. 역이나 가게가 아니라 동네(지역) 장소로 찾는다. 사진은 역 승강장이지만 설명은 카페거리가 있는 동네다."
+   }
+  },
+  {
+   "shortcode": "DhlrVkcDXol",
+   "media_id": 26068,
+   "order": 24,
+   "name_in_post": "하카타 하나미도리",
+   "place": null,
+   "seen": "캡션 4일차 6번, slide_05.jpg",
+   "reason": "소개한 가게지만 후쿠오카에 매장이 11곳(hanamidori.net/shop)이고 지점 이름과 간판이 없다. 하카타 포트 타워에서 버스 23분이라는 단서로도 한 곳으로 좁혀지지 않아 비운다."
+  },
+  {
+   "shortcode": "DhAVpreEweL",
+   "media_id": 26073,
+   "order": 3,
+   "name_in_post": "멘야 쇼 본점",
+   "place": null,
+   "seen": "slide_03 「멘야 쇼 본점, 신주쿠니시구치역 D3 출구 도보 6분」",
+   "reason": "사진 카드가 번호와 이름, 위치를 붙여 소개한 가게이고 웹의 주소가 칸의 위치와 맞는다.",
+   "google": {
+    "google_place_id": "ChIJAQDFhSmNGGARFjICR3zt2F4",
+    "name": "멘야 쇼오 본점",
+    "local_name": "麺屋 翔 本店",
+    "category": "음식점 > 일식",
+    "address": "新宿原田ビル, 102, 7-chōme-22-34 Nishishinjuku, Shinjuku City, Tokyo 160-0023",
+    "latitude": 35.6965935,
+    "longitude": 139.69660059999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 현지 이름이 本店 이고 화면의 번지가 물음에 적힌 7-22-34 와 같다."
+   },
+   "found_shop": {
+    "name": "멘야 쇼 본점",
+    "local_name": "麺屋翔 本店",
+    "address": "東京都新宿区西新宿7-22-34",
+    "note": "slide_03. 食べログ 주소다."
+   }
+  },
+  {
+   "shortcode": "DhAVpreEweL",
+   "media_id": 26073,
+   "order": 4,
+   "name_in_post": "로쿠린샤 도쿄역점",
+   "place": null,
+   "seen": "slide_04 「로쿠린샤 도쿄역점, 도쿄역 야에스 지하 중앙 개찰구 밖 라멘 스트리트」",
+   "reason": "사진 카드가 번호와 이름, 위치를 붙여 소개한 가게이고 웹의 주소가 칸의 위치와 맞는다.",
+   "google": {
+    "google_place_id": "ChIJtxODuv6LGGARnELlksWTmZo",
+    "name": "로쿠린샤 도쿄역점",
+    "local_name": "六厘舎 東京ラーメンストリート店",
+    "category": "음식점 > 일식",
+    "address": "〒100-0005 Tokyo, Chiyoda City, Marunouchi, 1-chōme−9−１ 東京駅一番街 B1F 도쿄 라멘 스트리트 内",
+    "latitude": 35.680051899999995,
+    "longitude": 139.7678455,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 한국어 이름과 지점, 주소가 물음과 같다. 같은 곳의 도쿄 라멘 스트리트 기록은 고르지 않았다."
+   },
+   "found_shop": {
+    "name": "로쿠린샤 도쿄역 라멘 스트리트점",
+    "local_name": "六厘舎 東京駅東京ラーメンストリート店",
+    "address": "東京都千代田区丸の内1-9-1 東京駅一番街 B1F",
+    "note": "slide_04"
+   }
+  },
+  {
+   "shortcode": "DhAVpreEweL",
+   "media_id": 26073,
+   "order": 5,
+   "name_in_post": "긴자 하치고",
+   "place": null,
+   "seen": "slide_05 「긴자 하치고, 히가시긴자역 도보 3분」",
+   "reason": "사진 카드가 번호와 이름, 위치를 붙여 소개한 가게이고 웹의 주소가 칸의 위치와 맞는다.",
+   "google": {
+    "google_place_id": "ChIJX05jZOaLGGAR2rUy9EXaYLk",
+    "name": "긴자 하치고",
+    "local_name": "銀座 八五",
+    "category": "음식점 > 일식",
+    "address": "〒104-0061 Tokyo, Chuo City, Ginza, 3-chōme−14−２ 第一はなぶさビル 1階",
+    "latitude": 35.6705477,
+    "longitude": 139.77015000000003,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 이름과 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "긴자 하치고",
+    "local_name": "中華そば 銀座 八五",
+    "address": "東京都中央区銀座3-14-2 第一はなぶさビル 1F",
+    "note": "slide_05. 미쉐린 가이드와 Time Out 의 주소다."
+   }
+  },
+  {
+   "shortcode": "DhAVpreEweL",
+   "media_id": 26073,
+   "order": 6,
+   "name_in_post": "멘도코로 긴자사",
+   "place": null,
+   "seen": "slide_06 「멘도코로 긴자사, 쓰키지시조역 A3 출구 도보 6분」",
+   "reason": "사진 카드가 번호와 이름, 위치를 붙여 소개한 가게이고 웹의 주소가 칸의 위치와 맞는다.",
+   "google": {
+    "google_place_id": "ChIJmenfWN2LGGARgV38phOeUxw",
+    "name": "긴자사",
+    "local_name": "麺処 銀笹",
+    "category": "음식점 > 일식",
+    "address": "〒104-0061 Tokyo, Chuo City, Ginza, 8-chōme−15−２ 第２ミズホビル 藤ビル 1F",
+    "latitude": 35.6662251,
+    "longitude": 139.76342119999998,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 현지 이름이 같고 번지가 물음에 적힌 8-15-2 와 같다. 3일 전 방문자 글에 2026년 연말연시 휴무 안내 사진이 있다."
+   },
+   "found_shop": {
+    "name": "멘도코로 긴자사",
+    "local_name": "麺処 銀笹",
+    "address": "東京都中央区銀座8-15-2 藤ビル 1F",
+    "note": "slide_06. 도미밥 설명도 맞는다."
+   }
+  },
+  {
+   "shortcode": "DhAVpreEweL",
+   "media_id": 26073,
+   "order": 7,
+   "name_in_post": "이루카 도쿄 롯폰기",
+   "place": null,
+   "seen": "slide_07 「이루카 도쿄 롯폰기, 롯폰기역 7번 출구 도보 2분」",
+   "reason": "사진 카드가 번호와 이름, 위치를 붙여 소개한 가게이고 웹의 주소가 칸의 위치와 맞는다.",
+   "google": {
+    "google_place_id": "ChIJ84McqUSLGGAR8KhSukUSKIs",
+    "name": "이루카 도쿄 롯폰기",
+    "local_name": "入鹿TOKYO 六本木",
+    "category": "음식점 > 일식",
+    "address": "4-chōme-12-12 Roppongi, Minato City, Tokyo 106-0032",
+    "latitude": 35.6648012,
+    "longitude": 139.7316413,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 후보 번호를 열어 확인했다. 이름, 지점, 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "이루카 도쿄 롯폰기",
+    "local_name": "入鹿TOKYO 六本木",
+    "address": "東京都港区六本木4-12-12",
+    "note": "slide_07. 미쉐린 가이드 주소다."
+   }
+  },
+  {
+   "shortcode": "DhAVpreEweL",
+   "media_id": 26073,
+   "order": 8,
+   "name_in_post": "멘도코로 혼다 본점",
+   "place": null,
+   "seen": "slide_08 「멘도코로 혼다 본점, 아키하바라역 중앙 개찰구 앞 고가 아래」",
+   "reason": "사진 카드가 번호와 이름, 위치를 붙여 소개한 가게이고 웹의 주소가 칸의 위치와 맞는다.",
+   "google": {
+    "google_place_id": "ChIJEUyq6OqPGGARHS9zCQiRHIw",
+    "name": "Mendokoro Honda Akihabara Honten",
+    "local_name": "麺処 ほん田 秋葉原本店",
+    "category": "음식점 > 일식",
+    "address": "1-19 Kanda Hanaokachō, Chiyoda City, Tokyo 101-0028",
+    "latitude": 35.698201399999995,
+    "longitude": 139.77420419999999,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 현지 이름과 주소가 물음과 같고 위치가 아키하바라역으로 나온다."
+   },
+   "found_shop": {
+    "name": "멘도코로 혼다 아키하바라 본점",
+    "local_name": "麺処 ほん田 秋葉原本店",
+    "address": "東京都千代田区神田花岡町1-19",
+    "note": "slide_08"
+   }
+  },
+  {
+   "shortcode": "DhAVpreEweL",
+   "media_id": 26073,
+   "order": 10,
+   "name_in_post": "다케스에 도쿄 프리미엄",
+   "place": null,
+   "seen": "slide_10 「다케스에 도쿄 프리미엄, 오시아게역 A2 또는 B3 출구 도보 7분」",
+   "reason": "사진 카드가 번호와 이름, 위치를 붙여 소개한 가게이고 웹의 주소가 칸의 위치와 맞는다.",
+   "google": {
+    "google_place_id": "ChIJ19vTbCuPGGARbVZ0j398a84",
+    "name": "Takesue Tokyo premium",
+    "local_name": "竹末東京Premium",
+    "category": "음식점 > 일식",
+    "address": "〒130-0002 Tokyo, Sumida City, Narihira, 5-chōme−14−７ フラーリシ押上",
+    "latitude": 35.7081435,
+    "longitude": 139.8176397,
+    "telephone": null,
+    "country_code": "JP",
+    "business_status": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 현지 이름과 주소가 물음과 같다."
+   },
+   "found_shop": {
+    "name": "다케스에 도쿄 프리미엄",
+    "local_name": "竹末東京Premium",
+    "address": "東京都墨田区業平5-14-7 フラーリシ押上 1F",
+    "note": "slide_10"
+   }
+  }
+ ],
+ "lists": [
+  {
+   "shortcode": "DQ8yad4kbJc",
+   "media_id": 25863,
+   "list_total": 30,
+   "list": [
+    {
+     "position": 1,
+     "name": "시로",
+     "link_id": 67806,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "남쪽제비",
+     "link_id": 67807,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "한라빈티지",
+     "link_id": 67808,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "벤더마켓",
+     "link_id": 67809,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "빈티지어게인",
+     "link_id": 67810,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "소모소 빈티지",
+     "link_id": 67811,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "금티지",
+     "link_id": 67812,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "아크테릭스 아울렛",
+     "link_id": 67813,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "컴포트플로우",
+     "link_id": 67814,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "쉘터",
+     "link_id": 67815,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "서프아트",
+     "link_id": 67816,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "오월에제주",
+     "link_id": 67817,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "아오이에오",
+     "link_id": null,
+     "add_kakao_id": "896863042",
+     "note": null,
+     "add_google_id": null
+    },
+    {
+     "position": 14,
+     "name": "달리센트",
+     "link_id": 67818,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "우도아카이브",
+     "link_id": 67819,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "그런마인드",
+     "link_id": 67820,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "여름문구사",
+     "link_id": 67821,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "주주스튜디오",
+     "link_id": 67822,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "오도소품샵",
+     "link_id": 67823,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "제주규리",
+     "link_id": 67824,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "산잔수잔",
+     "link_id": 67825,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "기억해 제주",
+     "link_id": 67826,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 23,
+     "name": "소품샵 제주 시점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 24,
+     "name": "냠이와 잡화점",
+     "link_id": 67827,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 25,
+     "name": "앤더스제주",
+     "link_id": 67828,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 26,
+     "name": "종달블랑",
+     "link_id": 67829,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 27,
+     "name": "사계정거장",
+     "link_id": 67830,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 28,
+     "name": "선물가게바나나",
+     "link_id": 67831,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 29,
+     "name": "선물고팡",
+     "link_id": 67832,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 30,
+     "name": "선물U",
+     "link_id": 67833,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DUaIcZhkgLi",
+   "media_id": 25993,
+   "list_total": 68,
+   "list": [
+    {
+     "position": 1,
+     "name": "하카타 고마사바야",
+     "link_id": 68452,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "마코토",
+     "link_id": 68453,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "모츠나베 타슈",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 4,
+     "name": "핫짱라멘",
+     "link_id": 68454,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "돈카츠 요시다",
+     "link_id": 68455,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "키와미야 함바그",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 7,
+     "name": "케고 야키톤",
+     "link_id": 68456,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "피자로코",
+     "link_id": 68457,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "아사고",
+     "link_id": 68458,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "이나다야 선",
+     "link_id": 68459,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "우오츄",
+     "link_id": 68460,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "야타이 무네",
+     "link_id": 68461,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "로바타 신카와바시",
+     "link_id": 68462,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "GARAM",
+     "link_id": 68463,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "스파이스카레 복스",
+     "link_id": 68464,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "효탄스시",
+     "link_id": 68465,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "타츠미스시",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 18,
+     "name": "스시로 오야후코도리점",
+     "link_id": 68466,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "나카스카와바타 키린",
+     "link_id": 68467,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "명경지수 다이묘",
+     "link_id": 68468,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "만다우동",
+     "link_id": 68469,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "나가하마우동",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJHdELAVaTQTURueDTx7RC80U"
+    },
+    {
+     "position": 23,
+     "name": "다이치노 우동",
+     "link_id": 68470,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "하카타 아카쵸코베",
+     "link_id": 68471,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 25,
+     "name": "이이히 돈카츠",
+     "link_id": 68472,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 26,
+     "name": "돈카츠 니시나카",
+     "link_id": 68473,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 27,
+     "name": "신슈소바 무라타",
+     "link_id": 68474,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 28,
+     "name": "와비스케",
+     "link_id": 68475,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 29,
+     "name": "바쿠레",
+     "link_id": 68476,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 30,
+     "name": "히키니쿠토코메",
+     "link_id": 68477,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 31,
+     "name": "야구라",
+     "link_id": 68478,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 32,
+     "name": "쿠로다한",
+     "link_id": 68479,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 33,
+     "name": "히노데",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJJdvBd8iRQTUR1lYxhyEhybQ"
+    },
+    {
+     "position": 34,
+     "name": "쇼쿠도 미츠",
+     "link_id": 68480,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 35,
+     "name": "타케우치",
+     "link_id": 68481,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 36,
+     "name": "덴푸라 다나카",
+     "link_id": 68482,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 37,
+     "name": "텐야스",
+     "link_id": 68483,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 38,
+     "name": "모츠나베 마에다야",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 39,
+     "name": "모츠시게",
+     "link_id": 68484,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 40,
+     "name": "시치린야",
+     "link_id": 68485,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 41,
+     "name": "니쿠이치",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 42,
+     "name": "봄바키친",
+     "link_id": 68486,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 43,
+     "name": "텐텐테이",
+     "link_id": 68487,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 44,
+     "name": "우메야마 텟페이 쇼쿠도",
+     "link_id": 68488,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 45,
+     "name": "우나젠",
+     "link_id": 68489,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 46,
+     "name": "우나기노 에이토",
+     "link_id": 68490,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 47,
+     "name": "우나기진",
+     "link_id": 68491,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 48,
+     "name": "시후도",
+     "link_id": 68492,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 49,
+     "name": "와라야키 미깡",
+     "link_id": 68493,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 50,
+     "name": "하카타사카바 소루리바",
+     "link_id": 68494,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 51,
+     "name": "타케토라",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJmW_r25aRQTURwuYfgMdC480"
+    },
+    {
+     "position": 52,
+     "name": "쇼오와 레트로 사카바 쿠라요시",
+     "link_id": 68495,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 53,
+     "name": "로바타 산코바시",
+     "link_id": 68496,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 54,
+     "name": "로바타 햐쿠시키",
+     "link_id": 68497,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 55,
+     "name": "왕교자",
+     "link_id": 68498,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 56,
+     "name": "시노와 이마이즈미",
+     "link_id": 68499,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 57,
+     "name": "사바타로",
+     "link_id": 68500,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 58,
+     "name": "이토오카시",
+     "link_id": 68501,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 59,
+     "name": "마메후지",
+     "link_id": 68502,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 60,
+     "name": "로바타노이토오카시",
+     "link_id": 68503,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 61,
+     "name": "프랑스과자16구",
+     "link_id": 68504,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 62,
+     "name": "아맘 다코탄",
+     "link_id": 68505,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 63,
+     "name": "마츠빵",
+     "link_id": 68506,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 64,
+     "name": "코히샤 노다",
+     "link_id": 68507,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 65,
+     "name": "화이트글래스커피",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJoVJ-WL6RQTURoC8v9cGoAYQ"
+    },
+    {
+     "position": 66,
+     "name": "카페테라스 주주",
+     "link_id": 68508,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 67,
+     "name": "치카에",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJx7zaE4eRQTURntscDlwa6cE"
+    },
+    {
+     "position": 68,
+     "name": "이쿠라 텐진점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJVYKRRnqRQTURrjeQS-Y3alo"
+    }
+   ]
+  },
+  {
+   "shortcode": "De6vNn4vN6l",
+   "media_id": 25980,
+   "list_total": 1,
+   "list": [
+    {
+     "position": 1,
+     "name": "Wangan Market",
+     "link_id": 68437,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "博多豊一",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJm3cMlvGRQTURjBegg6-RAVc"
+    }
+   ]
+  },
+  {
+   "shortcode": "Deje3pME_Tw",
+   "media_id": 26063,
+   "list_total": 18,
+   "list": [
+    {
+     "position": 1,
+     "name": "리와인드 서울",
+     "link_id": 68981,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "붓쯔",
+     "link_id": 68973,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "안락",
+     "link_id": 68984,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "평강 율",
+     "link_id": 68978,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "콜린스",
+     "link_id": 68975,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "오늘의집",
+     "link_id": 68974,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "공예별당",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 8,
+     "name": "풍년 쌀 농산",
+     "link_id": 68977,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "미술도서관",
+     "link_id": 68970,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "책 읽는 정원",
+     "link_id": 68971,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "카페 이채",
+     "link_id": 68979,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "동백식당",
+     "link_id": 68982,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "송현광장",
+     "link_id": 68972,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "옥상정원",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 15,
+     "name": "공예박물관",
+     "link_id": 68969,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "카페 텅",
+     "link_id": 68980,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "알로로 젤라또",
+     "link_id": 68976,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "깡통만두",
+     "link_id": 68983,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DelGXjpEz5z",
+   "media_id": 25982,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "사바타로",
+     "link_id": 68439,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "히토니타치",
+     "link_id": 68440,
+     "add_kakao_id": null,
+     "note": "다른 가게가 붙어 overseas_place 로 바꿈"
+    },
+    {
+     "position": 3,
+     "name": "쇼쿠도 오사이",
+     "link_id": 68441,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "우오키치",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJM7ESsI-RQTURBvDZtmcUCUg"
+    },
+    {
+     "position": 5,
+     "name": "로바타 이토오카시",
+     "link_id": 68442,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DgpEljdEumt",
+   "media_id": 25929,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "하카타 잇소우",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 2,
+     "name": "간소라멘 나가하마케",
+     "link_id": 68119,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "부타소바 츠키야",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 4,
+     "name": "라멘 우나리 나카스점",
+     "link_id": 68120,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "하카타 다루마",
+     "link_id": 68121,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "문라이켄",
+     "link_id": 68122,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhAVpreEweL",
+   "media_id": 26073,
+   "list_total": 10,
+   "list": [
+    {
+     "position": 1,
+     "name": "하야시",
+     "link_id": 69038,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "츠케멘 고노카미 세이사쿠쇼",
+     "link_id": 69039,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "멘야 쇼 본점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJAQDFhSmNGGARFjICR3zt2F4"
+    },
+    {
+     "position": 4,
+     "name": "로쿠린샤 도쿄역점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJtxODuv6LGGARnELlksWTmZo"
+    },
+    {
+     "position": 5,
+     "name": "긴자 하치고",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJX05jZOaLGGAR2rUy9EXaYLk"
+    },
+    {
+     "position": 6,
+     "name": "멘도코로 긴자사",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJmenfWN2LGGARgV38phOeUxw"
+    },
+    {
+     "position": 7,
+     "name": "이루카 도쿄 롯폰기",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJ84McqUSLGGAR8KhSukUSKIs"
+    },
+    {
+     "position": 8,
+     "name": "멘도코로 혼다 본점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJEUyq6OqPGGARHS9zCQiRHIw"
+    },
+    {
+     "position": 9,
+     "name": "멘 미츠이",
+     "link_id": 69040,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "다케스에 도쿄 프리미엄",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJ19vTbCuPGGARbVZ0j398a84"
+    }
+   ]
+  },
+  {
+   "shortcode": "DhH2StOgTHp",
+   "media_id": 25995,
+   "list_total": 15,
+   "list": [
+    {
+     "position": 1,
+     "name": "하카타 규마부시 무사시 텐진점",
+     "link_id": 68509,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "스미게키조 무사시자",
+     "link_id": 68510,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "낭클 주꾸미 대왕 타코야키",
+     "link_id": 68511,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "하카타 모츠나베 호우라쿠",
+     "link_id": 68512,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "스시사카바 사시스 KITTE 하카타점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJK3Ac8iyRQTUR6BPRHpfmfBg"
+    },
+    {
+     "position": 6,
+     "name": "우동 타이라",
+     "link_id": 68513,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "우나기노 나루세 유후인점",
+     "link_id": 68514,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "에비스야 우동 하카타 스미요시점",
+     "link_id": 68515,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "멘야 가가 텐진점",
+     "link_id": 68516,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "다코멧카",
+     "link_id": 68517,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "이모야 킨지로 텐진 지하상가점",
+     "link_id": 68518,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "이토킹 하카타 마잉점",
+     "link_id": 68519,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "블랑주 후쿠오카 다이하카타빌딩점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJu_ygu2uRQTURYO_jiqOjjr4"
+    },
+    {
+     "position": 14,
+     "name": "죠스이안 하카타역 앞 본점",
+     "link_id": 68520,
+     "add_kakao_id": null,
+     "note": "다른 가게가 붙어 overseas_place 로 바꿈"
+    },
+    {
+     "position": 15,
+     "name": "이몬네 하카타점",
+     "link_id": 68521,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhKBXUqE0Tu",
+   "media_id": 26043,
+   "list_total": 9,
+   "list": [
+    {
+     "position": 1,
+     "name": "후카가와 카마쇼",
+     "link_id": 68733,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "쿠사야 바카라테이",
+     "link_id": 68734,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "Tokyo Abura Soba Hiroo Branch",
+     "link_id": 68735,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "Cafe&Bar SHOP COYORI Hiroo",
+     "link_id": 68736,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "군린도",
+     "link_id": 68737,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "Sugamo Tokiwa Shokudo Honten",
+     "link_id": 68738,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "壺焼き芋専門店 んいも",
+     "link_id": 68739,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "오니기리 본고",
+     "link_id": 68740,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "Robata Akatsuki Akasaka",
+     "link_id": 68741,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "스가모 시장",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJkYbVMJ2NGGAROsREgUFhIv4"
+    }
+   ]
+  },
+  {
+   "shortcode": "DhPwM2omdos",
+   "media_id": 26050,
+   "list_total": 13,
+   "list": [
+    {
+     "position": 1,
+     "name": "후시미이나리",
+     "link_id": 68752,
+     "add_kakao_id": null,
+     "note": "역이 붙어 있어 신사로 바꿔야 함"
+    },
+    {
+     "position": 2,
+     "name": "야사카 탑(호칸지)",
+     "link_id": 68753,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "니넨자카",
+     "link_id": 68754,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "산넨자카",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJr_gZonkIAWARB1xyACZNUKM"
+    },
+    {
+     "position": 5,
+     "name": "청수사",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJB_vchdMIAWARujTEUIZlr2I"
+    },
+    {
+     "position": 6,
+     "name": "고다이지",
+     "link_id": 68755,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "야사카 신사",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJqewQoHkIAWAR6RokWp3Iesc"
+    },
+    {
+     "position": 8,
+     "name": "기온",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJZ3vGwcMIAWARtO-YE6oEyw0"
+    },
+    {
+     "position": 9,
+     "name": "카락사 호텔 오사카 난바",
+     "link_id": 68756,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "칸데오 호텔 오사카 더 타워",
+     "link_id": 68757,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "미마루 오사카 난바 스테이션",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJkY1nT4LnAGARcI0g9LC27CA"
+    },
+    {
+     "position": 12,
+     "name": "호텔 한큐 레스파이어 오사카",
+     "link_id": 68758,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "호텔 그란비아 오사카",
+     "link_id": 68759,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhReE89jBf-",
+   "media_id": 26046,
+   "list_total": 11,
+   "list": [
+    {
+     "position": 1,
+     "name": "오도리공원",
+     "link_id": 68742,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "다누키코지",
+     "link_id": 68743,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "스스키노",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 4,
+     "name": "오타루 운하",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJ0UxVV2ThCl8RIZdpda0H7gQ"
+    },
+    {
+     "position": 5,
+     "name": "사카이마치 거리",
+     "link_id": 68744,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "가네모리 창고",
+     "link_id": 68745,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "고료카쿠 타워",
+     "link_id": 68746,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "고료카쿠 공원",
+     "link_id": 68747,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "모토마치",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJ77hhGqrznl8R1zqkSw4HcZU"
+    },
+    {
+     "position": 10,
+     "name": "하코다테산 로프웨이",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJ3y9gWwDznl8RQN0L-QFS-qY"
+    },
+    {
+     "position": 11,
+     "name": "하코다테 아침시장",
+     "link_id": 68748,
+     "add_kakao_id": null,
+     "note": "본 장소로 바꾼다"
+    }
+   ]
+  },
+  {
+   "shortcode": "DhUXJIWtw2x",
+   "media_id": 25930,
+   "list_total": 3,
+   "list": [
+    {
+     "position": 1,
+     "name": "멘야 카네토라 텐진 본점",
+     "link_id": 68123,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "멘야 카네토라 하카타역점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJ03ycdgCRQTURU_gpeJzGAt4"
+    },
+    {
+     "position": 3,
+     "name": "멘야 카네토라 텐진 니시도리점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJga4C29qRQTURebVcUmXjOK0"
+    }
+   ]
+  },
+  {
+   "shortcode": "DhVJk7kI757",
+   "media_id": 26009,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "전원돈까스",
+     "link_id": 68537,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "카츠전보",
+     "link_id": 68538,
+     "add_kakao_id": null,
+     "note": "과천 오레노카츠를 전보로 바꾼다"
+    },
+    {
+     "position": 3,
+     "name": "오오무",
+     "link_id": 68539,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "심풀",
+     "link_id": 68540,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "카쿠",
+     "link_id": 68541,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "몬도카츠",
+     "link_id": null,
+     "add_kakao_id": "844187238",
+     "note": null,
+     "add_google_id": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhXfsIqy-7n",
+   "media_id": 26013,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "桜井二見ヶ浦",
+     "link_id": 68551,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "火山",
+     "link_id": 68552,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "桜井神社",
+     "link_id": 68553,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "糸島海鮮堂 二見ヶ浦本店",
+     "link_id": 68554,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "ざうおビーチ",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJPz_swC_vQTURqK_hUkA-B_Y"
+    }
+   ]
+  },
+  {
+   "shortcode": "DhZ4jzBIzXS",
+   "media_id": 25886,
+   "list_total": 7,
+   "list": [
+    {
+     "position": 1,
+     "name": "요시즈카 우나기야",
+     "link_id": 67880,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "NO COFFEE",
+     "link_id": 67881,
+     "add_kakao_id": null,
+     "note": "텐진파크점으로 바꿔야 함"
+    },
+    {
+     "position": 3,
+     "name": "잇푸도 라멘",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJp4jr2YWRQTURlukDn-hRPMc"
+    },
+    {
+     "position": 4,
+     "name": "야키니쿠 토라지",
+     "link_id": 67882,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "키스이마루 하카타점",
+     "link_id": 67883,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "TIMEZ",
+     "link_id": 67884,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "키와미야 함바그",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJa0q-tceRQTURqf6Iykla6HI"
+    }
+   ]
+  },
+  {
+   "shortcode": "DhZelgrGENB",
+   "media_id": 25890,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "하카타 쇼보안",
+     "link_id": 67890,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "유후인 카네야",
+     "link_id": 67891,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "하카타 모츠나베 오오야마",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJR1LW7_6RQTURS2u3kBO8Qdo"
+    },
+    {
+     "position": 4,
+     "name": "텐진 오무야",
+     "link_id": 67892,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "하카타 나지마테이",
+     "link_id": 67893,
+     "add_kakao_id": null,
+     "note": "라멘테이가 잘못 붙음, overseas_place 의 名島亭로 바꿈"
+    }
+   ]
+  },
+  {
+   "shortcode": "DhaKkpKGCyD",
+   "media_id": 25891,
+   "list_total": 11,
+   "list": [
+    {
+     "position": 1,
+     "name": "코메다커피 가쓰야마점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJuxt9-oS5QzUR2frKgwJap3I"
+    },
+    {
+     "position": 2,
+     "name": "사카구라 오다이코",
+     "link_id": 67894,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "야키니쿠 니쿠큐",
+     "link_id": 67895,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "타치바나",
+     "link_id": 67896,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "로쿠노야 다이코쿠",
+     "link_id": 67897,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "바이게츠",
+     "link_id": 67898,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "쿄우스시",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJ-8T4WEy_QzURJF7C4RIyUrQ"
+    },
+    {
+     "position": 8,
+     "name": "타마토야",
+     "link_id": 67899,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "만텐스시",
+     "link_id": 67900,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "뉴로바타 카타나",
+     "link_id": 67901,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "남대문",
+     "link_id": 67902,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhaoGwsn-ZB",
+   "media_id": 25963,
+   "list_total": 18,
+   "list": [
+    {
+     "position": 1,
+     "name": "45위 There is Ramen",
+     "link_id": 68367,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "44위 麺屋 周郷",
+     "link_id": 68368,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "43위 RAMEN MUROHOUSE",
+     "link_id": 68369,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "42위 らぁ麺紫陽花",
+     "link_id": 68370,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "41위 三ん寅",
+     "link_id": 68371,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "40위 津軽煮干 ひらこ屋",
+     "link_id": 68372,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "39위 中華そば向日葵",
+     "link_id": 68373,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "38위 Ramen 翡翠",
+     "link_id": 68374,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "37위 無冠 阿佐ヶ谷",
+     "link_id": 68375,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "36위 麺や金時",
+     "link_id": 68376,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "35위 創作麺工房 鳴龍",
+     "link_id": 68377,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "34위 しののめヌードル",
+     "link_id": 68378,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "33위 銀座八五",
+     "link_id": 68379,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "32위 Ramen 翡翠 콜라보",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "앞 칸과 같은 가게"
+    },
+    {
+     "position": 15,
+     "name": "31위 豚骨蒼翔",
+     "link_id": 68380,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "30위 三馬路",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJcYmgSLmNGGAR0VKbc24wuTc"
+    },
+    {
+     "position": 17,
+     "name": "29위 ラーメン屋トイボックス",
+     "link_id": 68381,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "28위 饗 くろ㐂",
+     "link_id": 68382,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhbsTVpiDuh",
+   "media_id": 25922,
+   "list_total": 36,
+   "list": [
+    {
+     "position": 1,
+     "name": "도쿄슬럽클럽",
+     "link_id": 68264,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "멘쇼쿠",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 3,
+     "name": "마코토",
+     "link_id": 68265,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "멘지",
+     "link_id": 68266,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "라멘세타가야",
+     "link_id": 68267,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "라멘도란스",
+     "link_id": 68268,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "라츠라멘",
+     "link_id": 68269,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "라멘다이스키보이즈",
+     "link_id": 68270,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "나의피는라멘으로되어있어",
+     "link_id": 68271,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "샤이라멘",
+     "link_id": 68272,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "멘야큐",
+     "link_id": 68273,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "류센소",
+     "link_id": 68274,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "마선생얼큰국밥",
+     "link_id": 68275,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "김갑동맛국밥",
+     "link_id": 68276,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "산더미 미성돼지국밥",
+     "link_id": 68277,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "김천식당",
+     "link_id": 68278,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "화개장터가마솥국밥",
+     "link_id": 68279,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "신송자 신마산식당",
+     "link_id": 68280,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "엄박사한우가마솥국밥",
+     "link_id": 68281,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "명품돼지국밥",
+     "link_id": 68282,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "미성꿀꿀이",
+     "link_id": 68283,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "웅진달서돼지국밥",
+     "link_id": 68284,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 23,
+     "name": "수리수리국밥",
+     "link_id": 68285,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "성주돼지국밥",
+     "link_id": 68286,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 25,
+     "name": "까치솥뚜껑닭도리",
+     "link_id": 68287,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 26,
+     "name": "조선38면옥 조선38육개장",
+     "link_id": 68288,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 27,
+     "name": "닭동가리",
+     "link_id": 68289,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 28,
+     "name": "김씨네 솥뚜껑 닭볶음탕",
+     "link_id": 68290,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 29,
+     "name": "항아리 밥상",
+     "link_id": 68291,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 30,
+     "name": "초원 부대찌개",
+     "link_id": 68292,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 31,
+     "name": "태평관",
+     "link_id": 68293,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 32,
+     "name": "고맙소육천돼지찌개",
+     "link_id": 68294,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 33,
+     "name": "굴다리식육식당",
+     "link_id": 68295,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 34,
+     "name": "박가네솥뚜껑매운탕",
+     "link_id": 68296,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 35,
+     "name": "간바지",
+     "link_id": 68297,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 36,
+     "name": "대신옥",
+     "link_id": 68298,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhcWVkDDgrP",
+   "media_id": 25887,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "사바타로",
+     "link_id": 67885,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "쇼쿠도 오사이",
+     "link_id": 67886,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "히토니타치",
+     "link_id": 67887,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "로바타 이토오카시",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJP4BrBgCTQTUREyKl7OZ84fs"
+    },
+    {
+     "position": 5,
+     "name": "우오키치",
+     "link_id": 67888,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhfQ-OLD40U",
+   "media_id": 25928,
+   "list_total": 6,
+   "list": [
+    {
+     "position": 1,
+     "name": "하카타 잇코샤",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJUR_XzPiRQTURld2g_9CGqto"
+    },
+    {
+     "position": 2,
+     "name": "멘도우 하나모코시",
+     "link_id": 68115,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "후쿠짱 라멘",
+     "link_id": 68116,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "하카타 가와바타 도산코",
+     "link_id": 68117,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "멘야 카네토라 하카타점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 6,
+     "name": "라멘 우치다야",
+     "link_id": 68118,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhfidzTGFpz",
+   "media_id": 25944,
+   "list_total": 3,
+   "list": [
+    {
+     "position": 1,
+     "name": "야타이 타카짱",
+     "link_id": 68166,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "코킨짱",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    },
+    {
+     "position": 3,
+     "name": "야타이 겐카이",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJo-IIvI-RQTUR0XejZudj370"
+    }
+   ]
+  },
+  {
+   "shortcode": "Dhh2KhlmJyk",
+   "media_id": 25971,
+   "list_total": 24,
+   "list": [
+    {
+     "position": 1,
+     "name": "무기토 멘스케",
+     "link_id": 68401,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "모에요 멘스케",
+     "link_id": 68402,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "진루이 미나멘루이 본점",
+     "link_id": 68403,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "츄카소바 카즈라",
+     "link_id": 68404,
+     "add_kakao_id": null,
+     "note": "옳은 가게로 바꿈(rows 의 overseas_place)"
+    },
+    {
+     "position": 5,
+     "name": "우동 큐타로",
+     "link_id": 68405,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "우동보우 오사카 본점",
+     "link_id": 68406,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "가마타케 우동",
+     "link_id": 68407,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "오도루 우동 우메다점",
+     "link_id": 68408,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "후쿠타로 본점",
+     "link_id": 68409,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "오코노미야키 오모니",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJTxIj5xzeAGARtjW3fhIKmJg"
+    },
+    {
+     "position": 11,
+     "name": "아지쿠라야",
+     "link_id": 68410,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "아지노야 본점",
+     "link_id": 68411,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "이치후지 식당",
+     "link_id": 68412,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "후나",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJuzhGG7nnAGARkW5cIIPJkjM"
+    },
+    {
+     "position": 15,
+     "name": "도나베 고한 아오",
+     "link_id": 68413,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "다이코쿠 가정식",
+     "link_id": 68414,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "뉴베이브 본점",
+     "link_id": 68415,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "돈카츠 아몬",
+     "link_id": 68416,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "돈카츠 카츠 하나",
+     "link_id": 68417,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "돈카츠 겐야",
+     "link_id": 68418,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "얏코",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJOWYUCWDnAGAR8C-vKClbT5g"
+    },
+    {
+     "position": 22,
+     "name": "하나미치",
+     "link_id": 68419,
+     "add_kakao_id": null,
+     "note": "옳은 가게로 바꿈(rows 의 overseas_place)"
+    },
+    {
+     "position": 23,
+     "name": "야키토리 식당",
+     "link_id": 68420,
+     "add_kakao_id": null,
+     "note": "옳은 가게로 바꿈(rows 의 overseas_place)"
+    },
+    {
+     "position": 24,
+     "name": "스탠드 아이다",
+     "link_id": 68421,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "Dhh7-eXo8_u",
+   "media_id": 26010,
+   "list_total": 10,
+   "list": [
+    {
+     "position": 1,
+     "name": "카츠디나인",
+     "link_id": null,
+     "add_kakao_id": "1288050492",
+     "note": null,
+     "add_google_id": null
+    },
+    {
+     "position": 2,
+     "name": "무은유황돼지돈카츠",
+     "link_id": 68642,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "돈카츠흑심",
+     "link_id": 68643,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "마루돈까스",
+     "link_id": 68644,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "광성",
+     "link_id": 68645,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "헤키",
+     "link_id": 68646,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "돈키돈까스",
+     "link_id": 68647,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "남산에",
+     "link_id": 68648,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "카와카츠",
+     "link_id": 68649,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "(이름 없음)",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "캡션에 한 곳을 빠뜨려 댓글에 올렸다고 적혀 있고 사진에는 없어 이름을 알 수 없다"
+    }
+   ]
+  },
+  {
+   "shortcode": "Dhh9oeGT2Rd",
+   "media_id": 26027,
+   "list_total": 18,
+   "list": [
+    {
+     "position": 1,
+     "name": "키와미야 함바그",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJa0q-tceRQTURqf6Iykla6HI"
+    },
+    {
+     "position": 2,
+     "name": "다이치노우동",
+     "link_id": 68589,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "하카타 잇소우",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJAQDdFLaRQTURIXKdwYPcIdA"
+    },
+    {
+     "position": 4,
+     "name": "모츠나베 마에다야",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJYRmhcLWRQTURaABumvjNF8w"
+    },
+    {
+     "position": 5,
+     "name": "니쿠이치",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJAQDUd7eRQTURAobtV75ACHk"
+    },
+    {
+     "position": 6,
+     "name": "기온 테츠나베",
+     "link_id": 68590,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "신신라멘",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJaVDnv46RQTURWuJE01tjUGk"
+    },
+    {
+     "position": 8,
+     "name": "효탄스시",
+     "link_id": 68591,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "텐푸라 히라오",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJY3Su9WuRQTUR3yv32fIOW-4"
+    },
+    {
+     "position": 10,
+     "name": "돈카츠 와카바",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJO0SHmbCRQTUR9eU6o66LbMs"
+    },
+    {
+     "position": 11,
+     "name": "무사시자",
+     "link_id": 68592,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "아임도넛",
+     "link_id": 68593,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "요시즈카 우나기야",
+     "link_id": 68594,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "간소 하카타 멘타이쥬",
+     "link_id": 68595,
+     "add_kakao_id": null,
+     "note": "다른 지점이 붙어 overseas_place 로 바꿈"
+    },
+    {
+     "position": 15,
+     "name": "팡스톡",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJz9ts13KRQTURQyvK5ZS2qTA"
+    },
+    {
+     "position": 16,
+     "name": "이치란 총본점",
+     "link_id": 68596,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "하카타 고마사바야",
+     "link_id": 68597,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "토리카와 스이쿄",
+     "link_id": 68598,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "Dhhlo1Xn0uD",
+   "media_id": 25962,
+   "list_total": 18,
+   "list": [
+    {
+     "position": 1,
+     "name": "27위 らーめんMAIKAGURA",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJR_U7xtzzGGARd-tPEvW_Bww"
+    },
+    {
+     "position": 2,
+     "name": "26위 中華そば 児ノ木",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJcfNjq0qNGGAR85uEvWpN2SY"
+    },
+    {
+     "position": 3,
+     "name": "25위 手打ち 蓮",
+     "link_id": 68365,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "24위 三馬路 東京店",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJcYmgSLmNGGAR0VKbc24wuTc"
+    },
+    {
+     "position": 5,
+     "name": "23위 らーめん かねかつ",
+     "link_id": 68363,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "22위 中華蕎麦 とみ田(치바 마쓰도)",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJYXI0-PuEGGARXIOhhARUK5A"
+    },
+    {
+     "position": 7,
+     "name": "21위 饗 くろ㐂",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJS8OvPXW7JhUR8k9BFBbhfr4"
+    },
+    {
+     "position": 8,
+     "name": "20위 ラーメン屋 トイ・ボックス",
+     "link_id": 68364,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "19위 麺屋 吉左右",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJUw3I7gCJGGAR6TjWq52Kz5c"
+    },
+    {
+     "position": 10,
+     "name": "18위 博多ラーメン 和",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJd9xNX3-MGGARisknBcM_kQk"
+    },
+    {
+     "position": 11,
+     "name": "17위 中華そば しば田",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJk_tBTZ_xGGARqrMDFbzZrdU"
+    },
+    {
+     "position": 12,
+     "name": "16위 Homemade Ramen 麦苗",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJrQzBu9JhGGARkSY8fZeEU_8"
+    },
+    {
+     "position": 13,
+     "name": "15위 ほたて日和",
+     "link_id": 68366,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "14위 メヂカそば 吟魚",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJU4tLLSPjGGARl1AM0JbMKfc"
+    },
+    {
+     "position": 15,
+     "name": "13위 支那そばや 戸塚本店(요코하마)",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJtzWnrZxaGGAR5HqTIxLJclM"
+    },
+    {
+     "position": 16,
+     "name": "12위 ラーメン屋 トイ・ボックス",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "앞 칸과 같은 가게"
+    },
+    {
+     "position": 17,
+     "name": "11위 らぁ麺や 嶋",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJTT3M7M7zGGARwooMR53XFLE"
+    },
+    {
+     "position": 18,
+     "name": "10위 中村麺三郎商店(본점은 가나가와현)",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJz7jHGQD9GGARU6IVuB-aQ_o"
+    }
+   ]
+  },
+  {
+   "shortcode": "DhhnGVWApV2",
+   "media_id": 25964,
+   "list_total": 5,
+   "list": [
+    {
+     "position": 1,
+     "name": "마에사와 규샤 후시미야",
+     "link_id": 68383,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "츠키시마 몬자 오코게 사카에점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJjwi3GwBxA2ARNvgsyRf5Y58"
+    },
+    {
+     "position": 3,
+     "name": "테바사키 무츠미 본점",
+     "link_id": 68384,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "히쓰마부시 나고야 빈쵸 라시크점",
+     "link_id": 68385,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "쿠로부타야 라무치",
+     "link_id": 68386,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhkZg2FFSfy",
+   "media_id": 26042,
+   "list_total": 24,
+   "list": [
+    {
+     "position": 1,
+     "name": "기요미즈데라",
+     "link_id": 68711,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "산넨자카",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJr_gZonkIAWARB1xyACZNUKM"
+    },
+    {
+     "position": 3,
+     "name": "마츠바 본점",
+     "link_id": 68712,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "교토시교세라미술관",
+     "link_id": 68713,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 5,
+     "name": "헤이안 신궁",
+     "link_id": 68714,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "스시노무사시",
+     "link_id": 68715,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "아라시야마 나한",
+     "link_id": 68716,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "이츠키차야",
+     "link_id": 68717,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "닌나지",
+     "link_id": 68718,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 10,
+     "name": "기타노텐만구",
+     "link_id": 68719,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "히라노 신사",
+     "link_id": 68720,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "잇포도차호",
+     "link_id": 68721,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "은각사 참배길",
+     "link_id": 68722,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "긴카쿠지하시",
+     "link_id": 68723,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "난젠지",
+     "link_id": 68724,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "교토시 동물원",
+     "link_id": 68725,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "폰토초 코토시",
+     "link_id": 68726,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "교토가츠규 산조점",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJU5Oa7OMJAWARwF_Lbib3xrs"
+    },
+    {
+     "position": 19,
+     "name": "후시미 이나리 신사",
+     "link_id": 68727,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 20,
+     "name": "산주산겐도",
+     "link_id": 68728,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "교토 국립박물관",
+     "link_id": 68729,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "하치다이메 기헤이",
+     "link_id": 68730,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 23,
+     "name": "교토 포르타",
+     "link_id": 68731,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "혼케 다이이치 아사히",
+     "link_id": 68732,
+     "add_kakao_id": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "shortcode": "DhlrVkcDXol",
+   "media_id": 26068,
+   "list_total": 24,
+   "list": [
+    {
+     "position": 1,
+     "name": "구시다 신사",
+     "link_id": 68866,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 2,
+     "name": "다이치노 우동",
+     "link_id": 68867,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 3,
+     "name": "캐널시티 하카타",
+     "link_id": 68868,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 4,
+     "name": "텐푸라 히라오",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJY3Su9WuRQTUR3yv32fIOW-4"
+    },
+    {
+     "position": 5,
+     "name": "후쿠오카시 미술관",
+     "link_id": 68869,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 6,
+     "name": "니쿠이치 야쿠인점",
+     "link_id": 68870,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 7,
+     "name": "후쿠오카 동식물원",
+     "link_id": 68871,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 8,
+     "name": "후쿠오카 성터",
+     "link_id": 68872,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 9,
+     "name": "돈카츠 와카바",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJO0SHmbCRQTUR9eU6o66LbMs"
+    },
+    {
+     "position": 10,
+     "name": "니시진 상점가",
+     "link_id": 68873,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 11,
+     "name": "후쿠오카 타워",
+     "link_id": 68874,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 12,
+     "name": "야키토리 하치베",
+     "link_id": 68875,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 13,
+     "name": "하코자키 궁",
+     "link_id": 68876,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 14,
+     "name": "하카타 멘타이쥬",
+     "link_id": 68877,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 15,
+     "name": "라라포트 후쿠오카",
+     "link_id": 68878,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 16,
+     "name": "동장사",
+     "link_id": 68879,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 17,
+     "name": "아뮤플라자 하카타",
+     "link_id": 68880,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 18,
+     "name": "라쿠텐치 텐진본점",
+     "link_id": 68881,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 19,
+     "name": "야쿠인",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": null,
+     "add_google_id": "ChIJt9gYD4KRQTUR3b4C1CHBcUc"
+    },
+    {
+     "position": 20,
+     "name": "야마나카 아카사카점",
+     "link_id": 68882,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 21,
+     "name": "후쿠오카시 과학관",
+     "link_id": 68883,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 22,
+     "name": "후쿠오카 아시아 미술관",
+     "link_id": 68884,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 23,
+     "name": "하카타 포트 타워",
+     "link_id": 68885,
+     "add_kakao_id": null,
+     "note": null
+    },
+    {
+     "position": 24,
+     "name": "하카타 하나미도리",
+     "link_id": null,
+     "add_kakao_id": null,
+     "note": "비움",
+     "add_google_id": null
+    }
+   ]
+  }
+ ],
+ "overseas_only": []
+}

@@ -1,34 +1,34 @@
 {
- "snapshotUtc": "2026-12-31 00:10:35.177135",
- "lastShareUtc": "2026-12-30 23:24:36.239970",
- "maxMediaPlacesId": 68885,
+ "snapshotUtc": "2026-12-31 07:40:43.477941",
+ "lastShareUtc": "2026-12-31 05:51:12.140530",
+ "maxMediaPlacesId": 69049,
  "placesByProvider": {
-  "KAKAO": 23542,
-  "GOOGLE": 2990
+  "KAKAO": 23576,
+  "GOOGLE": 2994
  },
- "lastExtractedMediaUtc": "2026-12-30 23:24:36.237508",
- "extractedSucceededMedia": 3008,
- "previousMaxMediaPlacesId": 68607,
+ "lastExtractedMediaUtc": "2026-12-31 05:51:12.132695",
+ "extractedSucceededMedia": 3017,
+ "previousMaxMediaPlacesId": 67414,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "클라우드 2026-12-31(배치 작업)",
+ "auditedBy": "정콩 2026-12-31-2(배치 작업)",
  "counts": {
-  "links": 212,
-  "branch_unclear": 3,
-  "same": 192,
-  "wrong": 17,
-  "same_by_code": 46,
-  "same_by_sonnet": 56,
-  "same_by_opus": 90,
-  "wrong_with_correct": 10,
-  "wrong_already_linked": 1,
-  "wrong_google_correct": 0,
+  "links": 927,
+  "branch_unclear": 20,
+  "same": 879,
+  "wrong": 28,
+  "same_by_code": 158,
+  "same_by_sonnet": 80,
+  "same_by_opus": 641,
+  "wrong_with_correct": 7,
+  "wrong_already_linked": 0,
+  "wrong_google_correct": 18,
   "prev_audit_items": 0,
   "wrong_no_correct": 3,
-  "wrong_google": 0,
-  "overseas_only": 3,
-  "adds": 32,
-  "adds_found": 14,
-  "adds_not_found": 18
+  "wrong_google": 19,
+  "overseas_only": 0,
+  "adds": 86,
+  "adds_found": 71,
+  "adds_not_found": 15
  },
  "history": [
   {
@@ -1473,6 +1473,39 @@
     "adds": 45,
     "adds_found": 3,
     "adds_not_found": 42
+   }
+  },
+  {
+   "snapshotUtc": "2026-12-31 00:10:35.177135",
+   "lastShareUtc": "2026-12-30 23:24:36.239970",
+   "maxMediaPlacesId": 68885,
+   "placesByProvider": {
+    "KAKAO": 23542,
+    "GOOGLE": 2990
+   },
+   "lastExtractedMediaUtc": "2026-12-30 23:24:36.237508",
+   "extractedSucceededMedia": 3008,
+   "previousMaxMediaPlacesId": 68607,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "클라우드 2026-12-31(배치 작업)",
+   "counts": {
+    "links": 212,
+    "branch_unclear": 3,
+    "same": 192,
+    "wrong": 17,
+    "same_by_code": 46,
+    "same_by_sonnet": 56,
+    "same_by_opus": 90,
+    "wrong_with_correct": 10,
+    "wrong_already_linked": 1,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 3,
+    "wrong_google": 0,
+    "overseas_only": 3,
+    "adds": 32,
+    "adds_found": 14,
+    "adds_not_found": 18
    }
   }
  ]

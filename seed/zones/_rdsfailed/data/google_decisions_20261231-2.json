@@ -1,0 +1,640 @@
+[
+ {
+  "code": "Dhb7gd-o0e6",
+  "media_id": 25883,
+  "round": "2026-12-31-2",
+  "decision": "none",
+  "reason": "쇼핑 지도 앱을 DM 으로 알리는 광고 글이고 사진 표가 백화점과 입점 매장 183칸을 적었다. 매장 목록만 적은 광고 글은 넣기 전에 작업자에게 묻기로 해서 이번에는 붙이지 않는다",
+  "places": [],
+  "dropped": []
+ },
+ {
+  "code": "De-ypmQzHRo",
+  "media_id": 25895,
+  "round": "2026-12-31-2",
+  "decision": "attach",
+  "reason": "붙일 곳을 구글 지도에서 찾음",
+  "places": [
+   {
+    "order": 0,
+    "google_place_id": "ChIJw_VBZOmRQTURvpoNQV9IIM8",
+    "name": "VIERRA Hakata Terrace",
+    "local_name": null,
+    "country_code": "JP",
+    "address": "4-chōme-38-10 Hakata Ekimae, Hakata Ward, Fukuoka, 812-0011",
+    "latitude": 33.586951,
+    "longitude": 130.42095039999998,
+    "category": "가정,생활 > 복합쇼핑몰",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "f15.jpg 「VIERRA hakata terrace」 간판과 입점 가게 판, f02.jpg 지도"
+   },
+   {
+    "order": 1,
+    "google_place_id": "ChIJo3EsPQCRQTURkvI-tabgUis",
+    "name": "옐로 하카타점",
+    "local_name": null,
+    "country_code": "JP",
+    "address": "〒812-0011 Fukuoka, Hakata Ward, Hakata Ekimae, 4-chōme−38−１０ VIERRA博多テラス",
+    "latitude": 33.5868277,
+    "longitude": 130.420923,
+    "category": "음식점",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "f07.jpg yellow 간판"
+   },
+   {
+    "order": 2,
+    "google_place_id": "ChIJ03ycdgCRQTURU_gpeJzGAt4",
+    "name": "麺や兼虎 博多駅前店",
+    "local_name": null,
+    "country_code": "JP",
+    "address": "4-chōme-38-10 Hakata Ekimae, Hakata Ward, Fukuoka, 812-0011",
+    "latitude": 33.5869263,
+    "longitude": 130.4209096,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "cover.jpg 麺や兼虎 간판"
+   },
+   {
+    "order": 3,
+    "google_place_id": "ChIJTzdnWQCRQTUREC00qWmy1rM",
+    "name": "APOC COFFEE 筑紫口店",
+    "local_name": null,
+    "country_code": "JP",
+    "address": "〒812-0011 Fukuoka, Hakata Ward, Hakata Ekimae, 4-chōme−38−１０ VIERRA博多テラス",
+    "latitude": 33.586951,
+    "longitude": 130.42095039999998,
+    "category": "음식점 > 카페",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "f09.jpg APOC COFFEE 간판"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "code": "DazwPv9t3HM",
+  "media_id": 25897,
+  "round": "2026-12-31-2",
+  "decision": "attach",
+  "reason": "붙일 곳을 찾음",
+  "places": [
+   {
+    "order": 0,
+    "google_place_id": "ChIJj1kFDLKRQTUR9d2vYA6qTBM",
+    "name": "Motsunabe Rakutenchi",
+    "local_name": "元祖もつ鍋ちゃんぽん楽天地 福岡空港国際線フードホール店",
+    "country_code": "JP",
+    "address": "〒812-0851 Fukuoka, Hakata Ward, Aoki, ７３９ 国際線旅客ターミナルビル 3階 후쿠오카 공항 ゲートラウンジエリア",
+    "latitude": 33.5868798,
+    "longitude": 130.4434678,
+    "category": "음식점",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 국제선 터미널 3층 푸드홀 매장이고 간판 글자가 게시물 간판과 같다."
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "code": "DdOJmu2S693",
+  "media_id": 25981,
+  "round": "2026-12-31-2",
+  "decision": "attach",
+  "reason": "붙일 곳을 구글 지도에서 찾음",
+  "places": [
+   {
+    "order": 0,
+    "google_place_id": "ChIJUZ5EmOKXQTURZNP7dPlbGkk",
+    "name": "パンマルシェ MOKUMOKU",
+    "local_name": null,
+    "country_code": "JP",
+    "address": "3-chōme-41 Kamishirouzu, Kasuga, Fukuoka 816-0844",
+    "latitude": 33.5190097,
+    "longitude": 130.4436797,
+    "category": "음식점 > 간식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "캡션 春日にある【MOKUMOKU】, 📍春日市上白水3-41"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "code": "DSPxlALD7yd",
+  "media_id": 25994,
+  "round": "2026-12-31-2",
+  "decision": "attach",
+  "reason": "캡션은 이름을 고정 댓글로 넘겼지만 사진이 세 곳의 이름을 직접 적었다. 구글 지도에서 장소 번호를 찾으면 붙인다.",
+  "places": [
+   {
+    "order": 0,
+    "google_place_id": "ChIJQ1JTjuiRQTURSrclCb1q0go",
+    "name": "숯불 야키토리 토리아에즈",
+    "local_name": "炭火焼鳥 とりあえず",
+    "country_code": "JP",
+    "address": "〒810-0021 Fukuoka, Chuo Ward, Imaizumi, 2-chōme−4−４ ヴィラージュ天神 １０６",
+    "latitude": 33.5836627,
+    "longitude": 130.3969598,
+    "category": "음식점",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 이름과 건물이 물음과 같다."
+   },
+   {
+    "order": 1,
+    "google_place_id": "ChIJc6Deq0qRQTURyA1EDIQZs1o",
+    "name": "오뎅 카나에",
+    "local_name": "おだしと日本酒の店 かなえ",
+    "country_code": "JP",
+    "address": "〒810-0011 Fukuoka, Chuo Ward, Takasago, 1-chōme−22−１１ AXE M101",
+    "latitude": 33.5811072,
+    "longitude": 130.4050162,
+    "category": "음식점",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 한국어 이름과 현지 이름이 게시물과 같고 주소가 물음과 같다."
+   },
+   {
+    "order": 2,
+    "google_place_id": "ChIJmxpTIGmRQTURa0_I3WIIths",
+    "name": "키자키",
+    "local_name": "焼とり 熟成魚 木崎",
+    "country_code": "JP",
+    "address": "3-chōme-10-3-1 Takamiya, Minami Ward, Fukuoka, 815-0083",
+    "latitude": 33.5689534,
+    "longitude": 130.4115123,
+    "category": "음식점",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 이름과 번지(3-10-3-1)가 물음과 같다."
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "code": "DNBQHQovfeT",
+  "media_id": 25997,
+  "round": "2026-12-31-2",
+  "decision": "attach",
+  "reason": "붙일 곳을 찾음. https://www.instagram.com/p/DNBQHQovfeT/",
+  "places": [
+   {
+    "order": 0,
+    "google_place_id": "ChIJm9lM8uqRQTURk6TTdQ5F5tI",
+    "name": "酒佳蔵",
+    "local_name": "酒佳蔵",
+    "country_code": "JP",
+    "address": "〒812-0025 Fukuoka, Hakata Ward, Tenyamachi, 4−２８ 1F Ｗｅ冷泉公園",
+    "latitude": 33.5954431,
+    "longitude": 130.4093771,
+    "category": "음식점",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 첫 번째 부탁의 id 9 에서 화면으로 확인한 같은 장소이고 주소가 물음과 같다."
+   },
+   {
+    "order": 1,
+    "google_place_id": "ChIJHXEyJh6TQTURcKwJu9w5fps",
+    "name": "하나비 (카이센동)",
+    "local_name": "海鮮丼 花火",
+    "country_code": "JP",
+    "address": "4-chōme-6-25 Ropponmatsu, Chuo Ward, Fukuoka, 810-0044",
+    "latitude": 33.5736786,
+    "longitude": 130.3784059,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 한국어 이름이 게시물과 같고 주소가 물음과 같다. 방문자 글에 11월 임시휴업 안내가 있지만 지금은 영업 중으로 나온다."
+   },
+   {
+    "order": 2,
+    "google_place_id": "ChIJMY-U-oWRQTURk-QQ1fuyMFs",
+    "name": "이치란 텐진 니시도리점",
+    "local_name": "一蘭 天神西通り店",
+    "country_code": "JP",
+    "address": "2-chōme-1-57 Daimyō, Chuo Ward, Fukuoka, 810-0041",
+    "latitude": 33.588915199999995,
+    "longitude": 130.3961798,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 지점 이름과 주소가 물음과 같다. 24시간 영업으로 나온다."
+   },
+   {
+    "order": 3,
+    "google_place_id": "ChIJGyg_64aRQTURnkfvncwS2PY",
+    "name": "호르몬 불고기 Buchi 하카타 다이묘점",
+    "local_name": "ホルモン焼肉ぶち 博多大名店",
+    "country_code": "JP",
+    "address": "1-chōme-11-10 Daimyō, Chuo Ward, Fukuoka, 810-0041",
+    "latitude": 33.586808,
+    "longitude": 130.394241,
+    "category": "음식점",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 한국어 이름이 게시물 글자와 똑같고 주소가 물음과 같다."
+   },
+   {
+    "order": 4,
+    "google_place_id": "ChIJN1g0QIaRQTURHidyU9J4P_8",
+    "name": "텐푸라 히라오 다이묘점",
+    "local_name": "天麩羅処ひらお 大名店",
+    "country_code": "JP",
+    "address": "2-chōme-6-20 Daimyō, Chuo Ward, Fukuoka, 810-0041",
+    "latitude": 33.5888387,
+    "longitude": 130.3942887,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 후보 번호를 열어 확인했다. 지점 이름이 게시물 글자와 같다."
+   },
+   {
+    "order": 5,
+    "google_place_id": "ChIJB9hO_-hdGGARaxbiTarqIVQ",
+    "name": "LINXAS 후쿠오카 텐진점",
+    "local_name": "ウイスキーお酒買取&販売専門店リンクサス福岡天神店",
+    "country_code": "JP",
+    "address": "〒810-0041 Fukuoka, Chuo Ward, Daimyō, 1-chōme−1−７ GEST22ビル 1-B",
+    "latitude": 33.5863503,
+    "longitude": 130.3966412,
+    "category": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 주류 매장이고 주소가 물음과 같다. 하루요시의 바가 아니다."
+   },
+   {
+    "order": 6,
+    "google_place_id": "ChIJe2kjcb2RQTURnYDQbay23I8",
+    "name": "스미요시슈한 하카타본점",
+    "local_name": "住吉酒販 博多本店",
+    "country_code": "JP",
+    "address": "3-chōme-8-27 Sumiyoshi, Hakata Ward, Fukuoka, 812-0018",
+    "latitude": 33.585284699999995,
+    "longitude": 130.4117245,
+    "category": null,
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 지점 이름과 주소가 물음과 같다. 3층 건물인지는 화면에서 확인하지 않았다."
+   },
+   {
+    "order": 8,
+    "google_place_id": "ChIJy9oAd-uPQTURr8LiWNyLttY",
+    "name": "Kouchan Ramen Fukuoka Airport International Terminal",
+    "local_name": "幸ちゃんラーメン 福岡空港国際線ターミナル店",
+    "country_code": "JP",
+    "address": "〒812-0851 Fukuoka, Hakata Ward, Aoki, ７３９ 国際線旅客ターミナルビル 3F 후쿠오카 공항 「HAKATA FOOD HALL」内",
+    "latitude": 33.586878399999996,
+    "longitude": 130.4434681,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 가게 간판 글자가 쟁반 글자(博多ラーメン専門店 幸ちゃんラーメン)와 같다. 물음의 조건대로 사용자가 연결하자고 할 때만 쓴다."
+   }
+  ],
+  "dropped": [
+   {
+    "order": 7,
+    "name_in_post": "키와미야 함바그",
+    "reason": "후쿠오카에 매장이 여럿이고 사진에 지점 단서가 없어 비움"
+   }
+  ]
+ },
+ {
+  "code": "Db4v6kKk4Pc",
+  "media_id": 25999,
+  "round": "2026-12-31-2",
+  "decision": "attach",
+  "reason": "가게 계정 글로, 이름과 주소와 전화가 구글 지도의 酒佳蔵 와 같아 붙인다.",
+  "places": [
+   {
+    "order": 0,
+    "google_place_id": "ChIJm9lM8uqRQTURk6TTdQ5F5tI",
+    "name": "酒佳蔵",
+    "local_name": "酒佳蔵",
+    "country_code": "JP",
+    "address": "〒812-0025 Fukuoka, Hakata Ward, Tenyamachi, 4−２８ 1F Ｗｅ冷泉公園",
+    "latitude": 33.5954431,
+    "longitude": 130.4093771,
+    "category": "음식점",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "캡션의 상호, 주소, 전화"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "code": "DaYE1HOSBbD",
+  "media_id": 26039,
+  "round": "2026-12-31-2",
+  "decision": "attach",
+  "reason": "가게는 메뉴판으로 확인했고, 지점은 구글 지도 사진과 견줘야 정할 수 있다.",
+  "places": [
+   {
+    "order": 0,
+    "google_place_id": "ChIJXd-RrbaRQTURes0BaZhcdN4",
+    "name": "토이치",
+    "local_name": "豚ステーキ 十一",
+    "country_code": "JP",
+    "address": "〒812-0016 Fukuoka, Hakata Ward, Hakataekiminami, 3-chōme−6−２０ 第２梅田ビル",
+    "latitude": 33.5827082,
+    "longitude": 130.4255958,
+    "category": "음식점",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 본점 사진의 スマイルライン歯科 矯正歯科 간판 건물, 연두색 벽, 외벽의 돼지 그림, 안쪽 노란 그림 액자와 커튼이 f03, f04, f06, f07 과 같다. 롯폰마츠점은 붉은 벽돌 건물이라 다르고, 스미요시점과 후타마타세점도 고르지 않았다."
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "code": "DhkfbcHzZ1e",
+  "media_id": 26045,
+  "round": "2026-12-31-2",
+  "decision": "attach",
+  "reason": "영상은 37곳이라고 적었지만 화면의 목록은 라멘 칸부터 철판요리 칸까지 35곳임. 목록 위아래로 더 스크롤되는 장면은 없음",
+  "places": [
+   {
+    "order": 5,
+    "google_place_id": "ChIJtZPPCC6SQTUR2EkWubgg6WE",
+    "name": "시나리",
+    "local_name": "志成",
+    "country_code": "JP",
+    "address": "〒810-0074 Fukuoka, Chuo Ward, Ōtemon, 3-chōme−3−２４ 小金丸ビル １Ｆ 北側",
+    "latitude": 33.590895599999996,
+    "longitude": 130.3811302,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 한국어 이름이 글과 같고 주소가 물음과 같다."
+   },
+   {
+    "order": 10,
+    "google_place_id": "ChIJn7DYcZqRQTUR0hJ8NhzLAwQ",
+    "name": "히키니쿠토코메 함바그",
+    "local_name": "挽肉と米 今泉",
+    "country_code": "JP",
+    "address": "1-chōme-4-11 Imaizumi, Chuo Ward, Fukuoka, 810-0021",
+    "latitude": 33.5836059,
+    "longitude": 130.3991432,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: todo2 의 id 208 에서 화면으로 확인한 같은 장소이고 주소가 물음과 같다."
+   },
+   {
+    "order": 13,
+    "google_place_id": "ChIJW_lTOG2RQTUR3P6F9-Q_LD0",
+    "name": "쿠로부타 돈카츠 쿠로마츠",
+    "local_name": "黒豚とんかつ くろまつ",
+    "country_code": "JP",
+    "address": "2-chōme-1-38 Daimyō, Chuo Ward, Fukuoka, 810-0041",
+    "latitude": 33.5886388,
+    "longitude": 130.39442599999998,
+    "category": "음식점",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 옮긴 뒤의 다이묘 주소가 물음과 같다."
+   },
+   {
+    "order": 18,
+    "google_place_id": "ChIJp8rFoo-RQTURXgrlDgjG8ho",
+    "name": "효탄 스시",
+    "local_name": null,
+    "country_code": "JP",
+    "address": "2-chōme-10-20 Tenjin, Chuo Ward, Fukuoka, 810-0001",
+    "latitude": 33.589633899999995,
+    "longitude": 130.3986846,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "같은 묶음의 다른 글에 붙은 덴진 본점과 같은 가게"
+   },
+   {
+    "order": 19,
+    "google_place_id": "ChIJm3cMlvGRQTURjBegg6-RAVc",
+    "name": "하카타 토요이치",
+    "local_name": "博多豊一 ベイサイドプレイス博多",
+    "country_code": "JP",
+    "address": "13-6 Chikkōhonmachi, Hakata Ward, Fukuoka, 812-0021",
+    "latitude": 33.603475599999996,
+    "longitude": 130.3989908,
+    "category": "음식점",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: todo2 의 id 210 에서 화면으로 확인한 같은 장소이고 주소가 물음과 같다."
+   },
+   {
+    "order": 21,
+    "google_place_id": "ChIJNfgK3CmRQTURhow7addHNgY",
+    "name": "쇼쿠도 미츠",
+    "local_name": "食堂 光",
+    "country_code": "JP",
+    "address": "〒810-0003 Fukuoka, Chuo Ward, Haruyoshi, 1-chōme−6−１ 柳橋連合市場 内",
+    "latitude": 33.5830234,
+    "longitude": 130.4083219,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 이름과 주소가 물음과 같다. 2주 전 방문자 글이 있다."
+   },
+   {
+    "order": 22,
+    "google_place_id": "ChIJEdRrGJWRQTUR1EMJZc6h5v0",
+    "name": "요시즈카 우나기야",
+    "local_name": null,
+    "country_code": "JP",
+    "address": "2-chōme-8-27 Nakasu, Hakata Ward, Fukuoka, 810-0801",
+    "latitude": 33.5926068,
+    "longitude": 130.4089564,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "같은 묶음의 다른 글에 붙은 곳과 같은 가게"
+   },
+   {
+    "order": 23,
+    "google_place_id": "ChIJRWtUuzuRQTURz4Y11F-39kk",
+    "name": "우오덴",
+    "local_name": "博多シーフード うお田",
+    "country_code": "JP",
+    "address": "〒810-0002 Fukuoka, Chuo Ward, Nishinakasu, 4−１７ であい橋ビル 1F",
+    "latitude": 33.5917452,
+    "longitude": 130.4050992,
+    "category": "음식점",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 옮긴 뒤의 주소가 물음과 같다."
+   },
+   {
+    "order": 24,
+    "google_place_id": "ChIJ__8jMoKRQTUR9ZFf2aaAzVI",
+    "name": "봄바키친",
+    "local_name": "ボンバーキッチン薬院本店",
+    "country_code": "JP",
+    "address": "2-chōme-2-18 Yakuin, Chuo Ward, Fukuoka, 810-0022",
+    "latitude": 33.5820789,
+    "longitude": 130.39632459999999,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: todo2 의 id 260 에서 화면으로 확인한 같은 장소이고 주소가 물음과 같다."
+   },
+   {
+    "order": 25,
+    "google_place_id": "ChIJKaOQfZmRQTURC2cXhzokVJA",
+    "name": "사바타로",
+    "local_name": "さばたろう",
+    "country_code": "JP",
+    "address": "1-chōme-5-11 Akasaka, Chuo Ward, Fukuoka, 810-0042",
+    "latitude": 33.5864386,
+    "longitude": 130.3906274,
+    "category": "음식점",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 이름과 주소가 물음과 같고 예약제(tablecheck)이며 아침 7시 30분에 연다."
+   },
+   {
+    "order": 27,
+    "google_place_id": "ChIJk7fg25ORQTUR_LiBkFzRC94",
+    "name": "원조 하카타 멘타이쥬",
+    "local_name": "元祖博多めんたい重 西中洲",
+    "country_code": "JP",
+    "address": "6-15 Nishinakasu, Chuo Ward, Fukuoka, 810-0002",
+    "latitude": 33.591250699999996,
+    "longitude": 130.404067,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: todo3 의 id 304 에서 화면으로 확인한 같은 장소이고 주소가 물음과 같다."
+   },
+   {
+    "order": 29,
+    "google_place_id": "ChIJw0RBL4ORQTUR-OfXJ28DBcU",
+    "name": "교자 리",
+    "local_name": "餃子 李",
+    "country_code": "JP",
+    "address": "〒810-0022 Fukuoka, Chuo Ward, Yakuin, 3-chōme−1−１１ 1F",
+    "latitude": 33.581138599999996,
+    "longitude": 130.4001007,
+    "category": "음식점 > 중식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 이름과 주소가 물음과 같다."
+   },
+   {
+    "order": 30,
+    "google_place_id": "ChIJMargXpSRQTURNkogWlX1Uzw",
+    "name": "왕교자",
+    "local_name": "王餃子",
+    "country_code": "JP",
+    "address": "〒810-0801 Fukuoka, Hakata Ward, Nakasu, 2-chōme−5−９ 三田ビル",
+    "latitude": 33.591863599999996,
+    "longitude": 130.4073124,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 한국어 이름이 글과 같고 현지 표기는 王餃子 다. 「왕교자 후쿠오카」, 「王餃子 福岡市」, 「旺餃子 福岡市」로 찾아도 같은 이름은 이곳 하나뿐이다."
+   },
+   {
+    "order": 31,
+    "google_place_id": "ChIJBw4TDgCRQTURElxqIfJlt3U",
+    "name": "츠키시마 몬자 타마토야 텐진",
+    "local_name": "月島もんじゃ たまとや 天神",
+    "country_code": "JP",
+    "address": "1-chōme-11-11 Tenjin, Chuo Ward, Fukuoka, 810-0001",
+    "latitude": 33.5907388,
+    "longitude": 130.3999665,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 후보 번호를 열어 확인했다. 위치가 원 후쿠오카 빌딩(ONE FUKUOKA BLDG.)이고 가게 앞에 규슈 첫 매장이라는 간판이 있다. 화면 번지는 1-11-11 이다. 고쿠라점은 고르지 않았다."
+   },
+   {
+    "order": 33,
+    "google_place_id": "ChIJE-taEUaRQTURF8mTjjfQbCc",
+    "name": "톤톤톤",
+    "local_name": "広島お好み焼きとんとんとん",
+    "country_code": "JP",
+    "address": "1-chōme-9-17 Daimyō, Chuo Ward, Fukuoka, 810-0041",
+    "latitude": 33.5870635,
+    "longitude": 130.3921752,
+    "category": "음식점 > 일식",
+    "source": "구글 지도 화면(2026-12-31 seed-data 확인)과 Places API 상세",
+    "note": "found, 영업 중: 한국어 이름이 글과 같고 주소가 물음과 같다."
+   }
+  ],
+  "dropped": [
+   {
+    "order": 0,
+    "name_in_post": "이치란 라멘",
+    "reason": "후쿠오카에 총본점, 덴진 니시도리점 등 매장이 여럿이고 지점 단서가 없어 비움"
+   },
+   {
+    "order": 1,
+    "name_in_post": "신신라멘",
+    "reason": "후쿠오카에 덴진 본점, 하카타 데이토스점 등 매장이 여럿이고 지점 단서가 없어 비움"
+   },
+   {
+    "order": 2,
+    "name_in_post": "잇푸도 라멘",
+    "reason": "후쿠오카에 매장이 여럿인 체인이고 지점 단서가 없어 비움"
+   },
+   {
+    "order": 3,
+    "name_in_post": "하카타 잇소우",
+    "reason": "후쿠오카에 하카타역 동쪽 본점, 기온점, 나카스점 등 매장이 여럿이고 지점 단서가 없어 비움"
+   },
+   {
+    "order": 4,
+    "name_in_post": "멘야 카네토라",
+    "reason": "후쿠오카에 덴진 본점, 하카타 데이토스점, 덴진 니시도리점 등 매장이 여럿이고 지점 단서가 없어 비움"
+   },
+   {
+    "order": 6,
+    "name_in_post": "에비스야 우동",
+    "reason": "한 매장으로 확인됨 후쿠오카시에 스미요시, 마이즈루, 이온몰 가시이하마 매장이 있고 목록에 지점 단서가 없어 비운다."
+   },
+   {
+    "order": 7,
+    "name_in_post": "다이치노우동",
+    "reason": "후쿠오카에 본점, 하카타역 지카텐, 후쿠오카 히가시점 등 매장이 여럿이고 지점 단서가 없어 비움"
+   },
+   {
+    "order": 8,
+    "name_in_post": "규카츠 모토무라",
+    "reason": "후쿠오카에 덴진 사잔도리점, 후쿠오카 파르코점, 덴진 니시도리점 등 매장이 여럿이고 지점 단서가 없어 비움"
+   },
+   {
+    "order": 9,
+    "name_in_post": "키와미야 함바그",
+    "reason": "후쿠오카에 매장이 여럿이고 지점 단서가 없어 비움"
+   },
+   {
+    "order": 11,
+    "name_in_post": "이쿠라",
+    "reason": "후쿠오카에 덴진 이마이즈미점, 하카타점 등 매장이 여럿이고 지점 단서가 없어 비움"
+   },
+   {
+    "order": 12,
+    "name_in_post": "돈카츠 와카바",
+    "reason": "후쿠오카에 매장이 여럿이고 사진에 지점 단서가 없어 비움"
+   },
+   {
+    "order": 14,
+    "name_in_post": "돈테키 부타야쇼쿠도",
+    "reason": "덴진과 후쿠다이마에 두 매장이 있어 비움"
+   },
+   {
+    "order": 15,
+    "name_in_post": "라쿠텐치 모츠나베",
+    "reason": "후쿠오카에 매장이 여럿이고 사진에 지점 단서가 없어 비움"
+   },
+   {
+    "order": 16,
+    "name_in_post": "오오야마 모츠나베",
+    "reason": "후쿠오카에 매장이 여럿이고 사진에 지점 단서가 없어 비움"
+   },
+   {
+    "order": 17,
+    "name_in_post": "스시사카바 사시스",
+    "reason": "원후쿠오카빌딩점, 덴진점, KITTE 하카타점이 있고 지점 단서가 없어 비움"
+   },
+   {
+    "order": 20,
+    "name_in_post": "마구로토 고항 쿠로다한",
+    "reason": "다이묘 본점과 하카타점이 있고 지점 단서가 없어 비움"
+   },
+   {
+    "order": 26,
+    "name_in_post": "하카타 규마부시 무사시",
+    "reason": "하카타역 본점과 덴진점이 있고 지점 단서가 없어 비움"
+   },
+   {
+    "order": 28,
+    "name_in_post": "덴푸라 히라오",
+    "reason": "후쿠오카에 매장이 여럿이고 지점 단서가 없어 비움. DNBQHQovfeT 는 다이묘점이라고 적힌 글임"
+   },
+   {
+    "order": 32,
+    "name_in_post": "소후렌",
+    "reason": "후쿠오카에 와타나베도리점, 후쿠오카 인터점, 히바루점 등 매장이 여럿이고 지점 단서가 없어 비움"
+   },
+   {
+    "order": 34,
+    "name_in_post": "텐진호르몬",
+    "reason": "후쿠오카에 덴진 총본점, 하카타역점, 하카타 버스터미널점 등 매장이 여럿이고 지점 단서가 없어 비움"
+   }
+  ]
+ }
+]

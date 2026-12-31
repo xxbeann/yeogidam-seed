@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (182개)
+# 운영 RDS 에 실패로 남은 게시물 (173개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -8,15 +8,15 @@
 
 | 분류 | 게시물 |
 |---|---|
-| 장소가 없는 글(뉴스, 정보, 일상) | 60 |
-| 장소 이름을 적지 않음 | 54 |
+| 장소가 없는 글(뉴스, 정보, 일상) | 58 |
+| 장소 이름을 적지 않음 | 53 |
 | 상품 소개 | 20 |
-| 카카오에 없음 | 14 |
-| 폐업 | 11 |
-| 해외 | 8 |
+| 카카오에 없음 | 12 |
+| 폐업 | 12 |
 | 레시피와 집밥 | 6 |
 | 지점을 정할 수 없음 | 4 |
 | 기간 한정 행사 | 4 |
+| 해외 | 3 |
 | 지워진 게시물 | 1 |
 
 카카오에 없음과 지점을 정할 수 없음은 카카오에 가게가 새로 올라오거나 지점 단서가 생기면 다시 볼 수 있다. 나머지는 게시물에 국내 장소가 없어서 서버가 실패로 둔 판단이 맞다.
@@ -25,20 +25,11 @@
 
 | media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |
 |---|---|---|---|---|---|
-| 26045 | [DhkfbcHzZ1e](https://www.instagram.com/p/DhkfbcHzZ1e/) | PLACE_NOT_EXTRACTED | 해외 | 해외(일본 후쿠오카) 맛집 37곳 목록 글이고 목록이 영상 화면에만 있는데 공개 페이지에서 영상을 받지 못했다. 표지에는 가게 이름이 없어 찾지 않음. 노트북 회차에서 영상을 읽고 구글 지도로 찾는다 | _rdsfailed 12-31 |
-| 26039 | [DaYE1HOSBbD](https://www.instagram.com/p/DaYE1HOSBbD/) | PLACE_NOT_MATCHED | 카카오에 없음 | 해외(일본 후쿠오카) 돼지 스테이크집 토이치 한 곳을 소개한 영상이다. 캡션 「토이치」, f09.jpg 안내문 로고 「十一 [toichi]」, 건물 위층 치과 간판 「スマイルライン歯科 矯正歯科」와 건물 옆면 글자 「博多駅南」으로 가게를 가를 수 있다. 클라우드 회차는 구글 지도 화면과 Google 검색 API 를 쓸 수 없어 장소 ID 를 찾지 못해 이번 회차에서 붙이지 않음. 노트북 회차에서 구글 지도의 博多駅南 十一 을 찾아 붙인다 | _rdsfailed 12-31 |
-| 26031 | [DhNR4rUTdLJ](https://www.instagram.com/p/DhNR4rUTdLJ/) | PLACE_NOT_MATCHED | 장소 이름을 적지 않음 | 오사카 호텔 소개이고 호텔 이름을 DM 으로만 알려 준다고 해서 뽑지 않음(캡션 「아무 댓글 남겨주시면 호텔 이름이랑 정보 DM으로 보내드릴게요」, cover.jpg 와 f01~f14.jpg 자막에 호텔 이름이 나오지 않고 f13.jpg 자막도 「호텔 정보 보내드려요」임) | _rdsfailed 12-31 |
-| 26014 | [DhhbgR1xI4z](https://www.instagram.com/p/DhhbgR1xI4z/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 부산 발마사지 가게 소개이고 장소를 댓글이나 DM 으로만 알려 준다고 해서 뽑지 않음(캡션 「궁금하면 아무댓글」, f15.jpg~f17.jpg 자막 「궁금하신분은 아무댓글이나 남겨주세요」. 자막은 가게 이름을 공개하지 않음) | _rdsfailed 12-30 |
-| 25999 | [Db4v6kKk4Pc](https://www.instagram.com/p/Db4v6kKk4Pc/) | PLACE_NOT_MATCHED | 카카오에 없음 | 해외(일본 후쿠오카 하카타) 이자카야 酒佳蔵 가게 계정 글이고 캡션이 가게 이름과 주소(福岡市博多区店屋町4-28 We冷泉公園1階), 전화를 적었다. 같은 계정의 다른 글(DhRTo-_n2ep)에 앱이 붙인 Google 장소 酒佳蔵(ChIJm9lM8uqRQTURk6TTdQ5F5tI)가 운영에 있어 같은 장소로 붙이면 되는데, 클라우드 회차는 구글 지도 화면과 Google API 를 쓸 수 없어 좌표를 확인하지 못해 이번 회차에서 붙이지 않음. 노트북 회차에서 이 장소 ID 로 붙인다 | _rdsfailed 12-30 |
-| 25997 | [DNBQHQovfeT](https://www.instagram.com/p/DNBQHQovfeT/) | PROCESSING_FAILED | 장소가 없는 글(뉴스, 정보, 일상) | 인스타 공개 페이지에서 열리지 않음(지워졌거나 비공개) | _rdsfailed 12-30 |
-| 25994 | [DSPxlALD7yd](https://www.instagram.com/p/DSPxlALD7yd/) | PROCESSING_FAILED | 장소가 없는 글(뉴스, 정보, 일상) | 인스타 공개 페이지에서 열리지 않음(지워졌거나 비공개) | _rdsfailed 12-30 |
-| 25990 | [Dd8ygohBYcz](https://www.instagram.com/p/Dd8ygohBYcz/) | PLACE_NOT_EXTRACTED | 해외 | 해외(일본 후쿠오카) 오마카세 스시집 영상인데 캡션과 화면에 가게 이름과 간판이 없어 찾지 않음 | _rdsfailed 12-30 |
-| 25981 | [DdOJmu2S693](https://www.instagram.com/p/DdOJmu2S693/) | PLACE_NOT_MATCHED | 해외 | 후쿠오카현 가스가시의 빵집 MOKUMOKU(캡션 「福岡・春日にある【MOKUMOKU】, 春日市上白水3-41」) 글에 대전 중구의 같은 이름 카페 모쿠모쿠가 붙었다. 게시물에 없는 국내 장소라 뺀다(2026-11-26 기준). 옳은 가게는 해외라 노트북 회차에서 구글 지도로 찾는다. | _linkaudit 12-30 |
-| 25958 | [DhfE9o4Gc0Y](https://www.instagram.com/p/DhfE9o4Gc0Y/) | PLACE_NOT_MATCHED | 장소 이름을 적지 않음 | 부산 전포의 대방어 술집 소개이고 가게 이름을 적지 않음이라서 뽑지 않음(캡션 「개미친대방어 부산<전포편>」, slide_00.jpg~slide_04.jpg 자막과 사진에 상호, 간판, 메뉴판이 없음. 사진에 태그된 계정 izakaya_dandi 가 가게 계정으로 보이지만 화면 글자로 확인되지 않는 간접 단서라 사람에게 물을 것) | _rdsfailed 12-30 |
-| 25897 | [DazwPv9t3HM](https://www.instagram.com/p/DazwPv9t3HM/) | PLACE_NOT_MATCHED | 해외 | 해외(일본 후쿠오카 공항) 모츠나베 가게 글이고 영상 간판에서 元祖もつ鍋楽天地를 읽었는데, 터미널과 층이 화면에 없고 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 노트북 회차에서 구글 지도로 찾는다 | _rdsfailed 12-28 |
-| 25895 | [De-ypmQzHRo](https://www.instagram.com/p/De-ypmQzHRo/) | PLACE_NOT_MATCHED | 해외 | 해외(일본 후쿠오카 하카타) 맛집 골목 글이고 영상 간판에서 VIERRA Hakata terrace, yellow, 麺や 兼虎, APOC COFFEE 네 칸을 읽었는데, 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 노트북 회차에서 구글 지도로 찾는다 | _rdsfailed 12-28 |
-| 25883 | [Dhb7gd-o0e6](https://www.instagram.com/p/Dhb7gd-o0e6/) | PLACE_NOT_EXTRACTED | 해외 | 해외(일본 후쿠오카) 쇼핑 지도 카드 글이고 사진 카드가 백화점, 쇼핑몰과 입점 매장 183칸을 적었는데, 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 칸이 많아 노트북 회차에서 어디까지 붙일지 정한 뒤 찾는다 | _rdsfailed 12-28 |
-| 25875 | [DWyNMo6k7rp](https://www.instagram.com/p/DWyNMo6k7rp/) | PLACE_NOT_MATCHED | 카카오에 없음 | 글은 동백카츠 동명점(광주 동구 동계천로 147 1층)을 소개했는데 북구 용봉 매장이 붙어 있습니다. 동명점은 카카오 검색에 없습니다. 카카오맵 화면에 동명점이 있으면 가게 주소를 답장으로 붙여 주세요. 없으면 다른 지점인 지금 연결을 지울까요? 러키 이(가) 2026-12-28 디스코드에서 1번 연결 빼기 을(를) 정했다. | _linkaudit 12-29 |
+| 26031 | [DhNR4rUTdLJ](https://www.instagram.com/p/DhNR4rUTdLJ/) | PLACE_NOT_MATCHED | 장소 이름을 적지 않음 | 오사카 호텔 소개이고 호텔 이름을 DM 으로만 알려 준다고 해서 뽑지 않음(캡션 「아무 댓글 남겨주시면 호텔 이름이랑 정보 DM으로 보내드릴게요」, cover.jpg 와 f01~f14.jpg 자막에 호텔 이름이 나오지 않고 f13.jpg 자막도 「호텔 정보 보내드려요」임) | _rdsfailed 12-31-2 |
+| 26014 | [DhhbgR1xI4z](https://www.instagram.com/p/DhhbgR1xI4z/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 부산 발마사지 가게 소개이고 장소를 댓글이나 DM 으로만 알려 준다고 해서 뽑지 않음(캡션 「궁금하면 아무댓글」, f15.jpg~f17.jpg 자막 「궁금하신분은 아무댓글이나 남겨주세요」. 자막은 가게 이름을 공개하지 않음) | _rdsfailed 12-31-2 |
+| 25990 | [Dd8ygohBYcz](https://www.instagram.com/p/Dd8ygohBYcz/) | PLACE_NOT_EXTRACTED | 해외 | 해외(일본 후쿠오카) 오마카세 스시집 소개이고 가게 이름을 적지 않음이라서 뽑지 않음(캡션 「한국이면 20만 원, 후쿠오카에선 6만 원.」, cover.jpg 와 f01.jpg~f15.jpg, 원본 초당 2장 프레임의 자막 「40년 한식셰프가 일주일에 두세번 가고싶다는 후쿠오카 스시집」에 상호와 간판이 없음. 위치 태그와 화면의 「을지로화랑」은 글을 올린 서울 가게임) | _rdsfailed 12-31-2 |
+| 25883 | [Dhb7gd-o0e6](https://www.instagram.com/p/Dhb7gd-o0e6/) | PLACE_NOT_EXTRACTED | 카카오에 없음 | 쇼핑 지도 앱을 DM 으로 알리는 광고 글이고 사진 표가 백화점과 입점 매장 183칸을 적었다. 매장 목록만 적은 광고 글은 넣기 전에 작업자에게 묻기로 해서 이번에는 붙이지 않는다 | _rdsfailed 12-31-2 |
+| 25875 | [DWyNMo6k7rp](https://www.instagram.com/p/DWyNMo6k7rp/) | PLACE_NOT_MATCHED | 폐업 | 동백카츠 동명점: 폐업 | _rdsfailed 12-31-2 |
 | 19680 | [DhAINOjoG3U](https://www.instagram.com/p/DhAINOjoG3U/) | PLACE_NOT_EXTRACTED | 상품 소개 | 책 상품 소개이고 AI 프롬프트 활용법과 예약판매 안내뿐이라서 뽑지 않음(캡션 「현재 예약판매 중!」, slide_00~slide_10 은 프롬프트 글과 책 표지임) | _rdsfailed 12-25 |
 | 19635 | [DhAJ85Vsw4r](https://www.instagram.com/p/DhAJ85Vsw4r/) | PLACE_NOT_EXTRACTED | 장소 이름을 적지 않음 | 서울 착한가격업소 1,328곳 지도 소개이고 지도를 DM 으로만 줘서 뽑지 않음(캡션 「댓글을 남겨주시면 DM으로 맛집 지도 링크를 보내드릴게요!」, 영상 속 가게 목록은 지도 앱 화면을 훑는 예시임) | _rdsfailed 12-24 |
 | 19605 | [DhMJG-ckz2n](https://www.instagram.com/p/DhMJG-ckz2n/) | PLACE_NOT_EXTRACTED | 장소가 없는 글(뉴스, 정보, 일상) | 일상을 그린 네 칸 만화이고 소개한 장소가 없어서 뽑지 않음(캡션 「도와주신 분들 그림으로 다 못그려서 아쉽네여」, 그림 2장에도 가게나 장소 이름이 없음) | _rdsfailed 12-22 |
@@ -210,7 +201,7 @@
 
 ## 새로 생긴 실패만 보기
 
-2026-12-30 23:24:36.239970 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
+2026-12-31 05:51:12.140530 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
 줄이 나오면 먼저 위 표에 있는 게시물인지 본다. 이미 본 실패 게시물을 다른 회원이 다시 공유한 경우에도 나오기 때문이다. 새 게시물을 보고 나면 `zones/_review/failed_posts_checked.json` 의 checked_until 을 결과에서 가장 늦은 공유 시각으로 바꾸고 문서를 다시 만든다.
 
 ```sql
@@ -220,7 +211,7 @@ FROM media m
 JOIN shared_media sm ON sm.media_id = m.id
 WHERE m.extraction_status = 'FAILED'
 GROUP BY m.id
-HAVING MAX(sm.created_at) > '2026-12-30 23:24:36.239970'
+HAVING MAX(sm.created_at) > '2026-12-31 05:51:12.140530'
 ORDER BY last_shared_at DESC;
 ```
 

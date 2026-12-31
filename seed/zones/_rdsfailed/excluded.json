@@ -1215,40 +1215,22 @@
   "why": "소개한 장소가 없음(책 상품 소개이고 AI 프롬프트 활용법과 예약판매 안내뿐이라서 뽑지 않음(캡션 「현재 예약판매 중!」, slide_00~slide_10 은 프롬프트 글과 책 표지임))"
  },
  {
+  "shortcode": "DWyNMo6k7rp",
+  "status": "FAILED",
+  "failure_reason": "PLACE_NOT_MATCHED",
+  "rds_media_id": 25875,
+  "group": "B_spring",
+  "round": "2026-12-31-2",
+  "why": "카카오에서 장소를 확정하지 못함: 동백카츠 동명점(none)"
+ },
+ {
   "shortcode": "Dhb7gd-o0e6",
   "status": "FAILED",
   "failure_reason": "PLACE_NOT_EXTRACTED",
   "rds_media_id": 25883,
   "group": "B_spring",
-  "round": "2026-12-28",
-  "why": "소개한 장소가 없음(해외(일본 후쿠오카) 쇼핑 지도 카드 글이고 사진 카드가 백화점, 쇼핑몰과 입점 매장 183칸을 적었는데, 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 칸이 많아 노트북 회차에서 어디까지 붙일지 정한 뒤 찾는다)"
- },
- {
-  "shortcode": "De-ypmQzHRo",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 25895,
-  "group": "B_spring",
-  "round": "2026-12-28",
-  "why": "소개한 장소가 없음(해외(일본 후쿠오카 하카타) 맛집 골목 글이고 영상 간판에서 VIERRA Hakata terrace, yellow, 麺や 兼虎, APOC COFFEE 네 칸을 읽었는데, 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 노트북 회차에서 구글 지도로 찾는다)"
- },
- {
-  "shortcode": "DazwPv9t3HM",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 25897,
-  "group": "B_spring",
-  "round": "2026-12-28",
-  "why": "소개한 장소가 없음(해외(일본 후쿠오카 공항) 모츠나베 가게 글이고 영상 간판에서 元祖もつ鍋楽天地를 읽었는데, 터미널과 층이 화면에 없고 클라우드 회차는 구글 지도 화면과 Google 텍스트 검색을 쓸 수 없어 이번 회차에서 찾지 않음. 노트북 회차에서 구글 지도로 찾는다)"
- },
- {
-  "shortcode": "DhfE9o4Gc0Y",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 25958,
-  "group": "B_spring",
-  "round": "2026-12-30",
-  "why": "소개한 장소가 없음(부산 전포의 대방어 술집 소개이고 가게 이름을 적지 않음이라서 뽑지 않음(캡션 「개미친대방어 부산<전포편>」, slide_00.jpg~slide_04.jpg 자막과 사진에 상호, 간판, 메뉴판이 없음. 사진에 태그된 계정 izakaya_dandi 가 가게 계정으로 보이지만 화면 글자로 확인되지 않는 간접 단서라 사람에게 물을 것))"
+  "round": "2026-12-31-2",
+  "why": "소개한 장소가 없음(쇼핑 지도 앱을 DM 으로 알리는 광고 글이고 사진 표가 백화점과 입점 매장 183칸을 적었다. 매장 목록만 적은 광고 글은 넣기 전에 작업자에게 묻기로 해서 이번에는 붙이지 않는다)"
  },
  {
   "shortcode": "Dd8ygohBYcz",
@@ -1256,35 +1238,8 @@
   "failure_reason": "PLACE_NOT_EXTRACTED",
   "rds_media_id": 25990,
   "group": "B_spring",
-  "round": "2026-12-30",
-  "why": "소개한 장소가 없음(해외(일본 후쿠오카) 오마카세 스시집 영상인데 캡션과 화면에 가게 이름과 간판이 없어 찾지 않음)"
- },
- {
-  "shortcode": "DSPxlALD7yd",
-  "status": "FAILED",
-  "failure_reason": "PROCESSING_FAILED",
-  "rds_media_id": 25994,
-  "group": "B_spring",
-  "round": "2026-12-30",
-  "why": "인스타 공개 페이지에서 열리지 않음(지워졌거나 비공개)"
- },
- {
-  "shortcode": "DNBQHQovfeT",
-  "status": "FAILED",
-  "failure_reason": "PROCESSING_FAILED",
-  "rds_media_id": 25997,
-  "group": "B_spring",
-  "round": "2026-12-30",
-  "why": "인스타 공개 페이지에서 열리지 않음(지워졌거나 비공개)"
- },
- {
-  "shortcode": "Db4v6kKk4Pc",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 25999,
-  "group": "B_spring",
-  "round": "2026-12-30",
-  "why": "소개한 장소가 없음(해외(일본 후쿠오카 하카타) 이자카야 酒佳蔵 가게 계정 글이고 캡션이 가게 이름과 주소(福岡市博多区店屋町4-28 We冷泉公園1階), 전화를 적었다. 같은 계정의 다른 글(DhRTo-_n2ep)에 앱이 붙인 Google 장소 酒佳蔵(ChIJm9lM8uqRQTURk6TTdQ5F5tI)가 운영에 있어 같은 장소로 붙이면 되는데, 클라우드 회차는 구글 지도 화면과 Google API 를 쓸 수 없어 좌표를 확인하지 못해 이번 회차에서 붙이지 않음. 노트북 회차에서 이 장소 ID 로 붙인다)"
+  "round": "2026-12-31-2",
+  "why": "소개한 장소가 없음(해외(일본 후쿠오카) 오마카세 스시집 소개이고 가게 이름을 적지 않음이라서 뽑지 않음(캡션 「한국이면 20만 원, 후쿠오카에선 6만 원.」, cover.jpg 와 f01.jpg~f15.jpg, 원본 초당 2장 프레임의 자막 「40년 한식셰프가 일주일에 두세번 가고싶다는 후쿠오카 스시집」에 상호와 간판이 없음. 위치 태그와 화면의 「을지로화랑」은 글을 올린 서울 가게임))"
  },
  {
   "shortcode": "DhhbgR1xI4z",
@@ -1292,7 +1247,7 @@
   "failure_reason": "PLACE_NOT_EXTRACTED",
   "rds_media_id": 26014,
   "group": "B_spring",
-  "round": "2026-12-30",
+  "round": "2026-12-31-2",
   "why": "소개한 장소가 없음(부산 발마사지 가게 소개이고 장소를 댓글이나 DM 으로만 알려 준다고 해서 뽑지 않음(캡션 「궁금하면 아무댓글」, f15.jpg~f17.jpg 자막 「궁금하신분은 아무댓글이나 남겨주세요」. 자막은 가게 이름을 공개하지 않음))"
  },
  {
@@ -1301,25 +1256,7 @@
   "failure_reason": "PLACE_NOT_MATCHED",
   "rds_media_id": 26031,
   "group": "B_spring",
-  "round": "2026-12-31",
+  "round": "2026-12-31-2",
   "why": "소개한 장소가 없음(오사카 호텔 소개이고 호텔 이름을 DM 으로만 알려 준다고 해서 뽑지 않음(캡션 「아무 댓글 남겨주시면 호텔 이름이랑 정보 DM으로 보내드릴게요」, cover.jpg 와 f01~f14.jpg 자막에 호텔 이름이 나오지 않고 f13.jpg 자막도 「호텔 정보 보내드려요」임))"
- },
- {
-  "shortcode": "DaYE1HOSBbD",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_MATCHED",
-  "rds_media_id": 26039,
-  "group": "B_spring",
-  "round": "2026-12-31",
-  "why": "소개한 장소가 없음(해외(일본 후쿠오카) 돼지 스테이크집 토이치 한 곳을 소개한 영상이다. 캡션 「토이치」, f09.jpg 안내문 로고 「十一 [toichi]」, 건물 위층 치과 간판 「スマイルライン歯科 矯正歯科」와 건물 옆면 글자 「博多駅南」으로 가게를 가를 수 있다. 클라우드 회차는 구글 지도 화면과 Google 검색 API 를 쓸 수 없어 장소 ID 를 찾지 못해 이번 회차에서 붙이지 않음. 노트북 회차에서 구글 지도의 博多駅南 十一 을 찾아 붙인다)"
- },
- {
-  "shortcode": "DhkfbcHzZ1e",
-  "status": "FAILED",
-  "failure_reason": "PLACE_NOT_EXTRACTED",
-  "rds_media_id": 26045,
-  "group": "B_spring",
-  "round": "2026-12-31",
-  "why": "소개한 장소가 없음(해외(일본 후쿠오카) 맛집 37곳 목록 글이고 목록이 영상 화면에만 있는데 공개 페이지에서 영상을 받지 못했다. 표지에는 가게 이름이 없어 찾지 않음. 노트북 회차에서 영상을 읽고 구글 지도로 찾는다)"
  }
 ]
