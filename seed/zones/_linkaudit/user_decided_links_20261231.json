@@ -1,0 +1,38 @@
+{
+ "version": 1,
+ "createdAt": "2026-12-31",
+ "scope": "2026-12-31 사용자가 정한 연결 하나. 정기 연결 감사가 아니다.",
+ "rules": [
+  "link_id 는 운영을 읽어 채운다(media_id 와 wrong_place_id 로 찾는다)."
+ ],
+ "items": [
+  {
+   "link_id": null,
+   "wrong_place_id": 38261,
+   "shortcode": "DN7SmfeCJgl",
+   "media_id": 25879,
+   "wrong_place_name": "로맨틱팔레트",
+   "map_provider": "GOOGLE",
+   "correct": {
+    "kakao_place_id": "1461807303",
+    "name": "로맨틱팔레트 2호점",
+    "address": "충남 천안시 서북구 두정동 1265",
+    "road_address": "충남 천안시 서북구 두정로 197",
+    "latitude": 36.83390343221156,
+    "longitude": 127.13880397982274,
+    "category": "음식점 > 카페",
+    "telephone": null,
+    "opening_hours": null,
+    "menus": null,
+    "evidence": {
+     "opening_hours": null,
+     "menus": null
+    }
+   },
+   "correct_google": null,
+   "already_linked": null,
+   "reason": "사진 카드의 주소는 성정본점이지만 본점이 지금 영업하는지 확인되지 않는다. 본점 방문 후기는 2026-02-03 이 마지막이고, 두정동 2호점은 2026-10 까지 후기가 이어진다. 2026-12-28 러키가 디스코드에서 정한 2호점으로 되돌린다."
+  }
+ ],
+ "adds": []
+}
