@@ -6,7 +6,7 @@
 
 `op_in/op_NN.json` 의 `items` 마다 게시물 하나가 있다.
 
-- `shortcode`, `caption`(다른 계정은 `@…`), `location`(인스타 위치 태그), `media_dir`(사진은 `0.jpg`, 캐러셀은 `slide_NN.jpg`, 영상은 `cover.jpg` 와 `fNN.jpg` 프레임, 캐러셀 속 영상은 `slide_NN_fNN.jpg`), `files`
+- `shortcode`, `caption`(다른 계정은 `@…`), `location`(인스타 위치 태그), `media_dir`(사진은 `0.jpg`, 캐러셀은 `slide_NN.jpg`, 영상은 `cover.jpg` 와 끝까지 2초 간격 `fNN.jpg` 프레임, 캐러셀 속 영상은 `slide_NN_fNN.jpg`), `files`
 - `linked_places`: 그 게시물에 붙은 모든 연결(link_id, 운영 place_id, 카카오 ID, 지도 `map_provider` 와 나라 `country_code`, 이름, 분류, 주소, 순서 order, Sonnet 판단 `sonnet`, 코드가 맞다고 본 연결은 `code_same: true`)
 - `targets`: 정할 연결(`kind` 는 Sonnet 판단 `different`, `branch_unclear`, `not_in_caption`, Sonnet 이 어긋나 보인다고 알린 `flagged`, Sonnet 은 같다고 봤지만 본 세션이 사진과 카카오까지 다시 보라고 고른 `seed_check`, 새 제보 게시물의 모든 연결 `report`)
 - `caption_missing`: Sonnet 이 캡션에서 찾은, 연결되지 않은 장소(이름, 단서, 목록 칸 번호, 캡션 인용)
