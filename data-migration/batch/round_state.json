@@ -1,32 +1,13 @@
 {
  "note": "배치 작업 회차 사이에 넘기는 기준값이다. 실패 게시물 기준 시각(checked_until)은 seed zones/_review/failed_posts_checked.json, 연결 감사 기준(maxMediaPlacesId)은 seed zones/_linkaudit/checkpoint.json 이 원본이라 여기에는 두지 않는다. 회차를 넣고 넣은 뒤 확인이 맞으면 batch/make_records.py 가 이 파일을 고친다.",
- "lastRound": "2027-01-01",
- "lastReadUtc": "2027-01-01 00:10:43.484851",
- "nextPlaceFrom": 38451,
+ "lastRound": "2027-01-02",
+ "lastReadUtc": "2027-01-02 00:10:44.437748",
+ "nextPlaceFrom": 38479,
  "nextReportFrom": 47,
- "lastBatchId": 122,
- "lastAuditNo": 50,
- "lastPlaceInfoNo": 49,
- "failedMedia": 175,
- "failedShares": 247,
- "inProgress": {
-  "round": "2027-01-02",
-  "by": "클라우드",
-  "startedAt": "2027-01-02T09:10+09:00",
-  "resume": {
-   "snapshotUtc": "2027-01-02 00:10:44.437748",
-   "checkedUntilBefore": "2026-12-31 22:20:54.534180",
-   "nextPlaceFrom": 38479,
-   "nextReportFrom": 47,
-   "failedMedia": 177,
-   "failedShares": 249,
-   "failedIdsNotInSeed": [
-    26100,
-    26111
-   ],
-   "newFailedCount": 2,
-   "auditNo": 51,
-   "placeInfoNo": 50
-  }
- }
+ "lastBatchId": 123,
+ "lastAuditNo": 51,
+ "lastPlaceInfoNo": 50,
+ "failedMedia": 177,
+ "failedShares": 249,
+ "inProgress": null
 }
