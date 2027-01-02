@@ -2332,7 +2332,7 @@
   },
   {
    "id": "Q0030",
-   "status": "new",
+   "status": "open",
    "round": "2027-01-02",
    "created_at": "2027-01-02T09:39:20+09:00",
    "kind": "failed",
@@ -2453,14 +2453,15 @@
      "action": "skip"
     }
    ],
-   "message_id": null,
+   "message_id": "1588720135664042117",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2027-01-02T09:46:37+09:00"
   },
   {
    "id": "Q0031",
-   "status": "new",
+   "status": "open",
    "round": "2027-01-02",
    "created_at": "2027-01-02T09:39:20+09:00",
    "kind": "slot",
@@ -2874,16 +2875,18 @@
      "action": "skip"
     }
    ],
-   "message_id": null,
+   "message_id": "1588720135664042117",
    "old_message_ids": [],
    "answer": null,
-   "hints": []
+   "hints": [],
+   "sent_at": "2027-01-02T09:46:37+09:00"
   }
  ],
  "reported": [
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ]
 }
