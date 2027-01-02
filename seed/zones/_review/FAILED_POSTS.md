@@ -1,4 +1,4 @@
-# 운영 RDS 에 실패로 남은 게시물 (175개)
+# 운영 RDS 에 실패로 남은 게시물 (177개)
 
 운영 RDS 의 `media` 에서 `extraction_status = 'FAILED'` 인 게시물마다 seed 에서 왜 장소를 붙이지 않았는지 적는다. `scripts/failed_posts.py` 가 `rds_failed.tsv`(사용자가 조회한 실패 게시물)와 seed 파일의 제외 이유를 묶어 만든다. 서버 실패 사유는 서버가 남긴 값이고, 분류와 이유는 seed-data 가 게시물을 직접 보고 정한 것이다.
 
@@ -11,7 +11,7 @@
 | 장소가 없는 글(뉴스, 정보, 일상) | 58 |
 | 장소 이름을 적지 않음 | 53 |
 | 상품 소개 | 20 |
-| 카카오에 없음 | 13 |
+| 카카오에 없음 | 15 |
 | 폐업 | 12 |
 | 레시피와 집밥 | 6 |
 | 해외 | 4 |
@@ -25,6 +25,8 @@
 
 | media_id | 게시물 | 서버 실패 사유 | 분류 | 이유 | 본 곳 |
 |---|---|---|---|---|---|
+| 26111 | [DhpUb1HP0aa](https://www.instagram.com/p/DhpUb1HP0aa/) | PLACE_NOT_MATCHED | 카카오에 없음 | 밋더씨: 카카오에 없음 | _rdsfailed 01-02 |
+| 26100 | [DhSRkkqGQyR](https://www.instagram.com/p/DhSRkkqGQyR/) | PLACE_NOT_EXTRACTED | 카카오에 없음 | 해외(일본) 소도시 11개 지역을 소개한 책 《일본을 만든 동네들》 제작지원 글이다. 카드 13장에서 소도시 13곳과 「꼭 들러야 할 공간」 75곳을 읽었다(data/parsed/chunk_65.json). 클라우드 회차는 구글 지도 화면과 Google 검색 API 를 쓸 수 없어 장소 ID 를 찾지 못해 이번 회차에서 붙이지 않음. 노트북 회차에서 구글 지도로 찾아 붙인다 | _rdsfailed 01-02 |
 | 26087 | [Dfq2wmfvqF1](https://www.instagram.com/p/Dfq2wmfvqF1/) | PLACE_NOT_MATCHED | 카카오에 없음 | 해외(일본 후쿠오카) 야키니쿠집 한 곳을 소개한 영상이다. 캡션에는 이름이 없고 f15.jpg 의 영상 속 구글 지도 카드가 「야키니쿠 돈돈 하카타하루요시 점」 「焼肉どんどん 博多春吉店」을 보여 주어 가게를 가를 수 있다. 클라우드 회차는 구글 지도 화면과 Google 검색 API 를 쓸 수 없어 장소 ID 를 찾지 못해 이번 회차에서 붙이지 않음. 노트북 회차에서 구글 지도의 焼肉どんどん 博多春吉店 을 찾아 붙인다 | _rdsfailed 01-01 |
 | 26083 | [Dg_iPf0kgQ6](https://www.instagram.com/p/Dg_iPf0kgQ6/) | PLACE_NOT_EXTRACTED | 해외 | 해외(일본 오사카) 패밀리 레스토랑 체인 네 곳(사이제리야, 가스토, 빗쿠리 돈키, 로얄 호스트)의 메뉴와 가격을 소개한 글이다. 캡션과 사진 카드 11장에 지점 이름과 주소가 없고 매장 지도는 댓글을 남기면 DM 으로 준다고 적었다. 체인이라 매장을 특정할 단서가 없어 붙이지 않음 | _rdsfailed 01-01 |
 | 26031 | [DhNR4rUTdLJ](https://www.instagram.com/p/DhNR4rUTdLJ/) | PLACE_NOT_MATCHED | 장소 이름을 적지 않음 | 오사카 호텔 소개이고 호텔 이름을 DM 으로만 알려 준다고 해서 뽑지 않음(캡션 「아무 댓글 남겨주시면 호텔 이름이랑 정보 DM으로 보내드릴게요」, cover.jpg 와 f01~f14.jpg 자막에 호텔 이름이 나오지 않고 f13.jpg 자막도 「호텔 정보 보내드려요」임) | _rdsfailed 12-31-2 |
@@ -203,7 +205,7 @@
 
 ## 새로 생긴 실패만 보기
 
-2026-12-31 22:20:54.534180 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
+2027-01-01 22:29:02.062301 까지 들어온 실패 공유는 위 표에 이유를 적었다. 아래 조회문은 그 뒤에 공유가 들어온 실패 게시물만 보여 준다. 결과가 0줄이면 새로 생긴 실패가 없다.
 줄이 나오면 먼저 위 표에 있는 게시물인지 본다. 이미 본 실패 게시물을 다른 회원이 다시 공유한 경우에도 나오기 때문이다. 새 게시물을 보고 나면 `zones/_review/failed_posts_checked.json` 의 checked_until 을 결과에서 가장 늦은 공유 시각으로 바꾸고 문서를 다시 만든다.
 
 ```sql
@@ -213,7 +215,7 @@ FROM media m
 JOIN shared_media sm ON sm.media_id = m.id
 WHERE m.extraction_status = 'FAILED'
 GROUP BY m.id
-HAVING MAX(sm.created_at) > '2026-12-31 22:20:54.534180'
+HAVING MAX(sm.created_at) > '2027-01-01 22:29:02.062301'
 ORDER BY last_shared_at DESC;
 ```
 

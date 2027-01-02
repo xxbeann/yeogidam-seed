@@ -1,34 +1,33 @@
 {
- "snapshotUtc": "2027-01-01 00:10:43.484851",
- "lastShareUtc": "2026-12-31 22:20:54.534180",
- "maxMediaPlacesId": 69787,
+ "snapshotUtc": "2027-01-02 00:10:44.437748",
+ "lastShareUtc": "2027-01-01 22:29:02.062301",
+ "maxMediaPlacesId": 69977,
  "placesByProvider": {
-  "KAKAO": 23663,
+  "KAKAO": 23691,
   "GOOGLE": 3090
  },
- "lastExtractedMediaUtc": "2026-12-31 22:20:54.530543",
- "extractedSucceededMedia": 3033,
- "previousMaxMediaPlacesId": 69049,
+ "lastExtractedMediaUtc": "2027-01-01 22:29:02.060873",
+ "extractedSucceededMedia": 3048,
+ "previousMaxMediaPlacesId": 69787,
  "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
- "auditedBy": "클라우드 2027-01-01(배치 작업)",
+ "auditedBy": "클라우드 2027-01-02(배치 작업)",
  "counts": {
-  "links": 182,
-  "branch_unclear": 1,
-  "same": 174,
-  "wrong": 7,
-  "same_by_code": 19,
-  "same_by_sonnet": 31,
-  "same_by_opus": 124,
-  "wrong_with_correct": 3,
+  "links": 63,
+  "same": 62,
+  "wrong": 1,
+  "same_by_code": 17,
+  "same_by_sonnet": 33,
+  "same_by_opus": 12,
+  "wrong_with_correct": 1,
   "wrong_already_linked": 0,
   "wrong_google_correct": 0,
   "prev_audit_items": 0,
   "wrong_no_correct": 0,
   "wrong_google": 0,
-  "overseas_only": 4,
-  "adds": 13,
-  "adds_found": 4,
-  "adds_not_found": 9
+  "overseas_only": 0,
+  "adds": 92,
+  "adds_found": 90,
+  "adds_not_found": 2
  },
  "history": [
   {
@@ -1539,6 +1538,39 @@
     "adds": 86,
     "adds_found": 71,
     "adds_not_found": 15
+   }
+  },
+  {
+   "snapshotUtc": "2027-01-01 00:10:43.484851",
+   "lastShareUtc": "2026-12-31 22:20:54.534180",
+   "maxMediaPlacesId": 69787,
+   "placesByProvider": {
+    "KAKAO": 23663,
+    "GOOGLE": 3090
+   },
+   "lastExtractedMediaUtc": "2026-12-31 22:20:54.530543",
+   "extractedSucceededMedia": 3033,
+   "previousMaxMediaPlacesId": 69049,
+   "next": "다음 감사는 media_places.id가 maxMediaPlacesId보다 큰 EXTRACTED 성공 게시물의 연결 가운데 data-migration이 넣지 않은 연결만 보면 된다.",
+   "auditedBy": "클라우드 2027-01-01(배치 작업)",
+   "counts": {
+    "links": 182,
+    "branch_unclear": 1,
+    "same": 174,
+    "wrong": 7,
+    "same_by_code": 19,
+    "same_by_sonnet": 31,
+    "same_by_opus": 124,
+    "wrong_with_correct": 3,
+    "wrong_already_linked": 0,
+    "wrong_google_correct": 0,
+    "prev_audit_items": 0,
+    "wrong_no_correct": 0,
+    "wrong_google": 0,
+    "overseas_only": 4,
+    "adds": 13,
+    "adds_found": 4,
+    "adds_not_found": 9
    }
   }
  ]

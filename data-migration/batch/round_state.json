@@ -12,6 +12,21 @@
  "inProgress": {
   "round": "2027-01-02",
   "by": "클라우드",
-  "startedAt": "2027-01-02T09:10+09:00"
+  "startedAt": "2027-01-02T09:10+09:00",
+  "resume": {
+   "snapshotUtc": "2027-01-02 00:10:44.437748",
+   "checkedUntilBefore": "2026-12-31 22:20:54.534180",
+   "nextPlaceFrom": 38479,
+   "nextReportFrom": 47,
+   "failedMedia": 177,
+   "failedShares": 249,
+   "failedIdsNotInSeed": [
+    26100,
+    26111
+   ],
+   "newFailedCount": 2,
+   "auditNo": 51,
+   "placeInfoNo": 50
+  }
  }
 }
